@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/cop31-tartismalarina-akpli-koseden-mecliste-best-cop-yaniti
 bekleme:
   ilk: '2026-11-28T19:15:56+03:00'
-  deneme: 0
-  sonraki: '2026-11-28T21:15:56+03:00'
+  deneme: 1
+  sonraki: '2026-11-29T01:15:56+03:00'
   brief:
     ana_konu: AK Parti Antalya Milletvekili Mustafa Köse'nin Meclis'teki açıklamaları
     olmasi_gereken:

@@ -41,8 +41,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-19-turk-kalp-ve-damar-cerrahisi-dernegi-ulusal-kongresi-basladi-119535629
 bekleme:
   ilk: '2026-11-28T19:15:42+03:00'
-  deneme: 0
-  sonraki: '2026-11-28T21:15:42+03:00'
+  deneme: 1
+  sonraki: '2026-11-29T01:15:42+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen tıp kongresi
     olmasi_gereken:

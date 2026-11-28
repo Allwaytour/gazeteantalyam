@@ -42,8 +42,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/chp-sozcusu-sari-antalyada-konustu-119535436
 bekleme:
   ilk: '2026-11-28T15:14:40+03:00'
-  deneme: 1
-  sonraki: '2026-11-28T21:14:40+03:00'
+  deneme: 2
+  sonraki: '2026-11-29T03:14:40+03:00'
   brief:
     ana_konu: CHP Sözcüsü Müslim Sarı'nın basın toplantısı
     olmasi_gereken:
