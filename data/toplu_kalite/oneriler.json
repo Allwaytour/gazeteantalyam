@@ -6324,7 +6324,7 @@
   },
   "20261126-antalyadan-kayseriye-giden-ucakta-fenalasan-yolcu-771ed.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:35+03:00",
+   "tarih": "2026-11-29T00:15:21+03:00",
    "baslik": "Antalya'dan Kayseri'ye giden uçakta fenalaşan yolcu kurtarılamadı",
    "durum": "bekliyor",
    "metin": {},
@@ -6341,12 +6341,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Uçakta geçen bir olayı temsil ediyor ancak belirli bir uçuşu veya olayı yansıtmayan genel bir uçak görseli.",
-     "gorunen": "Bulutlar üzerinde uçan yolcu uçağı",
+     "puan": 4,
+     "gerekce": "Haber uçakta yaşanan bir sağlık sorunu ile ilgili. Görsel genel bir uçak fotoğrafı, haberle dolaylı yoldan ilgili.",
+     "gorunen": "Bulutların üzerinde uçan bir yolcu uçağı.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "neden": "puan 4 < 7"
     }
    },
    "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
@@ -6358,7 +6358,7 @@
   },
   "20261126-antalyada-koklu-meyhane-yilbasindan-sonra-kapaniyor-011d4.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:35+03:00",
+   "tarih": "2026-11-29T00:15:21+03:00",
    "baslik": "Antalya'da köklü meyhane yılbaşından sonra kapanıyor",
    "durum": "bekliyor",
    "metin": {},
@@ -6376,8 +6376,8 @@
      "kaynak": "pixabay",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Haber meyhanenin kapanmasıyla ilgili ancak görselde doğrudan meyhane yerine klasik bir araba yer alıyor. Dolaylı ve genel bir illüstrasyon.",
-     "gorunen": "Mavi klasik bir otomobil sokakta park halinde duruyor.",
+     "gerekce": "Haber bir meyhanenin kapanmasıyla ilgili. Görseldeki klasik otomobilin haberle doğrudan bir bağı yok, sadece Antalya plakası nedeniyle dolaylı ilişki kurulmuş.",
+     "gorunen": "Antalya plakalı klasik bir otomobil.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
@@ -6419,7 +6419,7 @@
   },
   "20261126-antalya-muratpasada-yeni-otel-yatirimi-icin-ced-sureci-17819.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:35+03:00",
+   "tarih": "2026-11-29T00:15:21+03:00",
    "baslik": "Antalya Muratpaşa'da yeni otel yatırımı için ÇED süreci başladı",
    "durum": "bekliyor",
    "metin": {},
@@ -6436,12 +6436,14 @@
      "kredi": "Temsilî fotoğraf",
      "kaynak": "pixabay",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Yeni otel yatırımı ÇED süreci haberi için genel bir otel binası veya tesis görseli kullanılmış, doğrudan ilgili projeyi göstermiyor.",
-     "gorunen": "Önünde havuz ve palmiyeler bulunan büyük bir otel binası dış görünümü.",
-     "ihlaller": [],
+     "puan": 2,
+     "gerekce": "Haber yeni bir otel projesi ile ilgili. Görselde 'Casino' yazısı bulunması Türkiye'deki yasal durumla çelişiyor ve yanıltıcı bir algı yaratıyor.",
+     "gorunen": "Casino tabelası olan büyük bir otel binası görselleştirmesi.",
+     "ihlaller": [
+      "kacinilacak"
+     ],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "neden": "puan 2 < 7; kesin ret: kacinilacak"
     }
    },
    "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
@@ -6538,7 +6540,7 @@
   },
   "20261126-alanyada-mahalle-macinda-sopali-kavga-tribunler-karisti-95acd.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:36+03:00",
+   "tarih": "2026-11-29T00:15:22+03:00",
    "baslik": "Alanya'da mahalle maçında sopalı kavga: Tribünler karıştı",
    "durum": "bekliyor",
    "metin": {},
@@ -6555,12 +6557,12 @@
      "kredi": "Temsilî fotoğraf",
      "kaynak": "pixabay",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Mahalle maçındaki sopalı kavga haberine karşın büyük stadyum ve meşaleli taraftar grubu gösterilmiş, olayla doğrudan uyuşmuyor.",
-     "gorunen": "Stadyum tribünlerinde meşale yakan ve bayrak sallayan kalabalık taraftarlar.",
+     "puan": 5,
+     "gerekce": "Haber mahalle maçındaki kavgayla ilgili. Görsel profesyonel bir stadyum atmosferini yansıtıyor, mahalle maçı ölçeğiyle uyuşmuyor ancak konuyla ilgili.",
+     "gorunen": "Stadyumda meşale yakan taraftarlar.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "neden": "puan 5 < 7"
     }
    },
    "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
@@ -19019,7 +19021,7 @@
   },
   "20261126-konyaaltinda-bir-sitenin-guvenlik-kulubesi-yandi-4b0b1.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:35+03:00",
+   "tarih": "2026-11-29T00:15:21+03:00",
    "baslik": "Konyaaltı'nda bir sitenin güvenlik kulübesi yandı",
    "durum": "bekliyor",
    "metin": {},
@@ -19036,14 +19038,14 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 3,
-     "gerekce": "Haber küçük bir güvenlik kulübesinin yanmasıyla ilgiliyken, görselde büyük yıkılmış bir konut var (çelişki).",
-     "gorunen": "Ciddi şekilde hasar almış büyük bir ev ve garaj",
+     "puan": 1,
+     "gerekce": "Haber Konyaaltı'nda bir güvenlik kulübesi yangını ile ilgili, ancak görselde büyük bir müstakil ev enkazı var. İçerik tamamen alakasız.",
+     "gorunen": "Tamamen yanmış, harabe halinde müstakil bir ev.",
      "ihlaller": [
-      "celiski"
+      "kacinilacak"
      ],
      "taninir_yuz": false,
-     "neden": "puan 3 < 7; kesin ret: celiski"
+     "neden": "puan 1 < 7; kesin ret: kacinilacak"
     }
    },
    "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
@@ -25603,7 +25605,7 @@
   },
   "20261127-akdeniz-universitesi-ogrencisi-sumeyra-eylul-ayyildiz-vefat-22e6c.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:35+03:00",
+   "tarih": "2026-11-29T00:15:21+03:00",
    "baslik": "Akdeniz Üniversitesi öğrencisi Sümeyra Eylül Ayyıldız vefat etti",
    "durum": "bekliyor",
    "metin": {},
@@ -25621,13 +25623,11 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 2,
-     "gerekce": "Haber Akdeniz Üniversitesi ile ilgili ancak görseldeki yapı Avusturya'daki Graz Üniversitesi kütüphanesidir.",
-     "gorunen": "Modern mimarili büyük bir üniversite kampüs binası",
-     "ihlaller": [
-      "baska_sehir"
-     ],
+     "gerekce": "Vefat haberi için kullanılan bu görsel, Akdeniz Üniversitesi ile ilgisi olmayan yabancı bir mimari yapıyı göstermektedir.",
+     "gorunen": "Modern mimariye sahip bir üniversite binası.",
+     "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 2 < 7; kesin ret: baska_sehir"
+     "neden": "puan 2 < 7"
     }
    },
    "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
@@ -25896,9 +25896,6 @@
     "once": {
      "url": "/images/haber-gorsel/f78ad81c8746e675.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Doğum yardımı konusunu ve anneyi temsil eden uygun bir görsel.",
      "gorunen": "Kucağında bebeğini tutan bir anne",
@@ -32721,10 +32718,7 @@
     "once": {
      "url": "https://images.unsplash.com/photo-1696441567908-6a04d49e1350?fm=jpg&q=80&w=1600&fit=max",
      "tur": "arsiv",
-     "kredi": "Fotoğraf: Hannah Shedrow / Unsplash",
-     "kaynak": "unsplash",
-     "kaynak_karari": "Unsplash (kullanılmıyor)",
-     "neden": "kaynak/izin yeni kurallara uymuyor: Unsplash (kullanılmıyor)"
+     "neden": "kaynak/izin yeni kurallara uymuyor"
     },
     "brief": {
      "ana_konu": "FAO yetkilisi Martial Bernoux, Antalya'daki COP31 konferansında tarım sektörüne yatırım yapılması ve su döngüsüne dikkat çekilmesi çağrısında bulundu.",
@@ -32747,14 +32741,6 @@
       "kapalı stadyum",
       "konser sahnesi"
      ],
-     "sorgular_en": [
-      "agriculture investment climate change",
-      "sustainable farming water management"
-     ],
-     "sorgular_tr": [
-      "tarım yatırımı",
-      "tarım arazisi sulama"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -32762,7 +32748,6 @@
      {
       "id": "ef3c0d4ccf2a6851",
       "url": "https://pixabay.com/get/g8cbc4c63a273977e63ea81135a08750c93369537384208c7a31eec7a470ad69e5e379a1017a56aaa3236eac489ca2ad2cce99adabeaa153d34cc0ee4233b2528_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "İklim değişikliği ve su yönetimi vurgusunu dolaylı olarak destekleyen genel bir görsel.",
       "neden": "puan 5 < 7"
@@ -32770,7 +32755,6 @@
      {
       "id": "c88b1fe2a74965fb",
       "url": "https://pixabay.com/get/gf84ff273b17119e73e3fb27545032a60abedaf78e72f6daf556893955d92ab19a5a71699057dfb06fb852736c0e032f838603c7d284a23c4b1461cdc19f600db_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Tarım sektörüyle ilgili olsa da haberin ana odağı olan yatırım ve su yönetimi ile zayıf bir bağı var.",
       "neden": "puan 4 < 7"
@@ -32778,7 +32762,6 @@
      {
       "id": "badf8ab727d4c776",
       "url": "https://pixabay.com/get/g70dafe48cfdee4c584543b49b2dfa34d17096ac956856837a6b18362679cabebfc2d665328010a950890ad8f5c42345e03d4ed15dec7a9b9f7bf8c6d1f0cbbab_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Su yönetimi ve kuraklık temasına uygun, haberin içeriğini dolaylı yoldan destekleyen bir görsel.",
       "neden": "puan 5 < 7"
@@ -32786,7 +32769,6 @@
      {
       "id": "926ff9c5668dd865",
       "url": "https://pixabay.com/get/g2734855914996cb93b1da510fc061dc8f6a7244336132e1fae4da0c48fddd9970e80aa9001a357a22d03c607a53e4c62ebf2db264c923dfbff0eea8ad813ce46_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Yenilenebilir enerji ile ilgili, ancak tarım yatırımı ve su döngüsü konusuyla doğrudan bir bağlantısı yok.",
       "neden": "puan 4 < 7"
@@ -32794,7 +32776,6 @@
      {
       "id": "979524fc7f1e5955",
       "url": "https://pixabay.com/get/g6c4c5aa884a2565047b79faa56f7b6d849f80b50b7e9ffe7adfc7e37abdeea502c0f0c16fc6ac3848f617800aa2bf7db4b3240fd8d41428ea4a25d56fd54cebe_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Kuraklık ve su ihtiyacı vurgusunu destekleyen, haberle dolaylı ilgili bir görsel.",
       "neden": "puan 5 < 7"
@@ -32802,7 +32783,6 @@
      {
       "id": "f08c05ca5da09e9d",
       "url": "https://pixabay.com/get/g8ad58a9d32f66be1075e5e2961746e0e47d37cdeaeffc9e5a21de14d71d0156a873161d8d6ac94decd88d3eafffef59100d2b39744b86488a80d2b0473956ae3_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Enerji odaklı bir görsel, tarım ve su yönetimi haberinin içeriğiyle doğrudan örtüşmüyor.",
       "neden": "puan 4 < 7"
@@ -32810,7 +32790,6 @@
      {
       "id": "1280af4c5968a626",
       "url": "https://pixabay.com/get/g151d8695e8715ce6fee8a7c54b7c985f02858694a2cbbb2af9defed701fc5ca8d45c45c039f0f67ab66c84a0852b290d5d31c3aa38147669af9145734e4e7cbe_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Su yönetimi ve kuraklık vurgusunu destekleyen, haberle dolaylı ilgili bir görsel.",
       "neden": "puan 5 < 7"
@@ -32818,7 +32797,6 @@
      {
       "id": "e96a0cba33146643",
       "url": "https://pixabay.com/get/g7b5f959a924e6060e2dcef826bf549af84615dd04ee52c0419d8327d25f41a758b08041c89da7c7b0e10f06e332a31961c51d716617589724884fb98592fca5d_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Enerji yatırımı ile ilgili, ancak tarım ve su yönetimi konusuyla doğrudan bir bağı yok.",
       "neden": "puan 4 < 7"
@@ -32826,7 +32804,6 @@
      {
       "id": "f3be7af1c2bd8440",
       "url": "https://pixabay.com/get/g66a9aa6ba7cceb222a1cd778ffe889e8412405fd199244bc856bef8ab7ee574291d391fc57145c8ce463f27a9e250134ce850a91671c8ff568f727c2d2704c02_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Haberin konusu olan tarım ve su yönetimi ile ilgisi bulunmayan, yanıltıcı bir görsel.",
       "neden": "puan 2 < 7"
@@ -32834,15 +32811,10 @@
      {
       "id": "53d856c171570f59",
       "url": "https://pixabay.com/get/g0ac43fa041dc57eeb3854c166f93ebe5ff063a3db18b66431775a9b63c4ef65d5d8d93c2a319870f2e376ba5cc50049985c458b1f20eadf22f19ecdbc3c560c9_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Enerji odaklı bir görsel, tarım ve su yönetimi haberinin içeriğiyle doğrudan örtüşmüyor.",
       "neden": "puan 4 < 7"
      }
-    ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons 'Birleşmiş Milletler Gıda ve Tarım Örgütü': 11 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -32873,10 +32845,7 @@
     "once": {
      "url": "https://images.unsplash.com/photo-1593349783603-654a7069d88d?fm=jpg&q=80&w=1600&fit=max",
      "tur": "arsiv",
-     "kredi": "Fotoğraf: Mike Erskine / Unsplash",
-     "kaynak": "unsplash",
-     "kaynak_karari": "Unsplash (kullanılmıyor)",
-     "neden": "kaynak/izin yeni kurallara uymuyor: Unsplash (kullanılmıyor)"
+     "neden": "kaynak/izin yeni kurallara uymuyor"
     },
     "brief": {
      "ana_konu": "Antalya'da düzenlenen COP31'in son gününde Afrika ülkeleri, gelişmiş ülkelerin yetersiz iklim finansmanı taahhütlerine tepki gösterdi.",
@@ -32895,14 +32864,6 @@
       "futbol maçı",
       "spor salonu"
      ],
-     "sorgular_en": [
-      "climate finance conference delegates",
-      "climate summit negotiation room"
-     ],
-     "sorgular_tr": [
-      "iklim konferansı",
-      "uluslararası zirve toplantısı"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -32910,31 +32871,26 @@
      {
       "id": "be8c5062081591eb",
       "url": "https://pixabay.com/get/g1466ed00da2e67695d60902e31cb14d762a87ad387df3afd65e4d087d1bd97b49c9687b90561a5f453697369a37e6fc9_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261124-antalya-uluslararasi-secim-foru)"
      },
      {
       "id": "fe52796c1a81b5e9",
       "url": "https://pixabay.com/get/g7c0c4eace4400981043d7cc8c68d58f421af503dc5c567b5152055344084cb496f3bbce26ba440f6cfa95032f6e389412519a745389b342c2a4257416426993c_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261121-menderes-turelden-umit-ozlale-h)"
      },
      {
       "id": "02d0a36cf8b15445",
       "url": "https://pixabay.com/get/g345c6fc15cfdcffbfe131e280dfed7574fae54ec353f43293cbace1781c5f8cc9c236525fd5e47e7c59d618ac81b435ad5dd8ff2b28b423ccafdb4085a3ba2dd_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
      },
      {
       "id": "8419d4437caf67fe",
       "url": "https://pixabay.com/get/g62c328856f2c1c592e99d0b93dc5d2d9911b7d5cef54879408c1431a11c7a77f041dca7b53d469d0fe526691e7ef4c2e224f289be3fca336a9ac695a59419815_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
      },
      {
       "id": "ef3c0d4ccf2a6851",
       "url": "https://pixabay.com/get/g4c0191a40a62d6e4cacfc4c9ec00a81e28931e213d4242f4eff7df36d4dd6904bed2fd9d089e57484af8caac9a374bd962cc888d2658a5e29993b85ac13f4f41_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "İklim değişikliğine dolaylı bir atıf olsa da, haberin ana konusu olan finansman müzakerelerini veya konferans ortamını yansıtmıyor.",
       "neden": "puan 5 < 7"
@@ -32942,7 +32898,6 @@
      {
       "id": "707c2367af0d8a16",
       "url": "https://pixabay.com/get/gc114d64f58930c708f1d6989d9ac0ae86f403f7dedd6e1b25d64d3d7a6d99fceb09d333315ca1f34009b91bb1cc805c59f5241b9aba001011fe64cef8eabf75d_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Finansman konusuna değiniyor ancak yabancı para birimi kullanımı ve stok görselin yapaylığı nedeniyle haber değeri düşük.",
       "neden": "puan 4 < 7; kesin ret: yabanci_para"
@@ -32950,7 +32905,6 @@
      {
       "id": "916e01d2c0f74f45",
       "url": "https://pixabay.com/get/gc16c37a211ba4ccbe12002666ec0795e815774c4b8f0f1b46391eac100e33e212fb9426070f3bafc6a15e00aded08b6a68121a7b1012d8fb2c72d4847d2314dd_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Yapay zeka ile üretilmiş, gerçekliği olmayan ve haberin içeriğiyle doğrudan ilgisi bulunmayan yanıltıcı bir görsel.",
       "neden": "puan 2 < 7; kesin ret: yanlis_kisi"
@@ -32958,25 +32912,15 @@
      {
       "id": "badf8ab727d4c776",
       "url": "https://pixabay.com/get/g46b4ba9ebad886104c675882c11f14e5e100f33931f6cedd7c64b6a88e73002260d0b517e8be686eb65a19ea16bec72a90eb49664dc5c7c7b8d0fb468ef14b68_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "İklim değişikliği temasına dolaylı olarak hizmet etse de, haberin odak noktası olan konferans ve finansman tartışmalarını yansıtmıyor.",
       "neden": "puan 5 < 7"
      }
     ],
-    "notlar": [
-     "Antalya Valiliği sayfası aynı haber değil (benzerlik %45)",
-     "Antalya Valiliği sayfası aynı haber değil (benzerlik %45)",
-     "Antalya Valiliği sayfası aynı haber değil (benzerlik %18)",
-     "Antalya Valiliği sayfası aynı haber değil (benzerlik %36)",
-     "Commons 'iklim konferansı': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
-     "Commons 'uluslararası zirve toplantısı': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "bd098f04a3cf13b0",
      "yerel_url": "/images/haber-gorsel/bd098f04a3cf13b0.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Haberin konusu olan iklim konferansı ortamını ve müzakere atmosferini başarıyla yansıtıyor.",
      "gorunen": "Bir konferans salonunda kürsüde duran mikrofon ve arka planda bulanık katılımcılar.",
@@ -33039,10 +32983,7 @@
     "once": {
      "url": "https://images.unsplash.com/photo-1614308460927-5024ba2e1dcb?fm=jpg&q=80&w=1600&fit=max",
      "tur": "arsiv",
-     "kredi": "Fotoğraf: Logan Gutierrez / Unsplash",
-     "kaynak": "unsplash",
-     "kaynak_karari": "Unsplash (kullanılmıyor)",
-     "neden": "kaynak/izin yeni kurallara uymuyor: Unsplash (kullanılmıyor)"
+     "neden": "kaynak/izin yeni kurallara uymuyor"
     },
     "brief": {
      "ana_konu": "Antalya'daki COP31 İklim Zirvesi kapsamında kurulan TÜBİTAK Bilim Merkezi, sergileri ve atölyeleriyle ziyaretçileri ağırlıyor.",
@@ -33061,14 +33002,6 @@
       "tarihi müze kalıntıları",
       "tiyatro sahneleri"
      ],
-     "sorgular_en": [
-      "science center museum exhibition",
-      "tubitak science museum"
-     ],
-     "sorgular_tr": [
-      "bilim merkezi",
-      "TÜBİTAK Bilim Merkezi"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -33076,19 +33009,16 @@
      {
       "id": "b9d1d45860a6f325",
       "url": "https://pixabay.com/get/gf0fca6dad9b8b745465e4bd32c4f055fea1edc6b1e3b3fcd7a818ca381bfd57e12d2eefefdc972344953845422654870949373672ecef100dd5f410e0f7ef2aa_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261127-manavgatta-huzurevi-sakinleri-v)"
      },
      {
       "id": "c52cbed8f27d45a7",
       "url": "https://pixabay.com/get/gc6a0cc41579b440ddaab51fff9cf0d51b0e8aa5f5a2c9090644d6b7cb4a53a9f92075ceba63f7ededc2c8f4f75531bcc859a602d13624dc4e1fd3e10cb4655f7_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261120-tat-ve-sanat-lezzetli-resimler-)"
      },
      {
       "id": "6d29a22815dc0281",
       "url": "https://pixabay.com/get/gf030582d2e49fcda99ca7d130d231d5ee9ab1f056bc306709586c341d876421e2ff45663e88e653168bd782f7ddb3bc146d84f9288e6e4d40072eaa1037328c7_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Haberle ilgisi olmayan, İspanya'da bulunan bir yapıdır. Sadece bilim merkezi konseptiyle dolaylı bir benzerlik taşımaktadır.",
       "neden": "puan 4 < 7"
@@ -33096,7 +33026,6 @@
      {
       "id": "3fabe51ea7ae39db",
       "url": "https://pixabay.com/get/g8758707b0313d290642cd4da85e24e9fd60cfaad6bb8f148ef056b7f22e509fe84104f75316144c9e9435543e2e20748b329e943875de8c82845ba09fb67e811_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Bilim merkezi içeriğiyle ilgili olsa da, görselin Antalya'daki TÜBİTAK Bilim Merkezi ile bir ilgisi bulunmamaktadır.",
       "neden": "puan 5 < 7"
@@ -33104,7 +33033,6 @@
      {
       "id": "355a971929ca7da5",
       "url": "https://pixabay.com/get/g6a3576955c51d446018df73c1d677cb768cb3cc7bcd032a5760860454cf2b36d1a64fc22f4d3960012797d024e54b179f08da279b449e564702bf7401460e6fb_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Bilimsel bir tema olsa da haberin konusu olan TÜBİTAK Bilim Merkezi'ni veya Antalya'daki etkinliği yansıtmamaktadır.",
       "neden": "puan 4 < 7"
@@ -33112,7 +33040,6 @@
      {
       "id": "3076423783cc866b",
       "url": "https://pixabay.com/get/g6c80076c8c1559c9b43e33db109a50c91fbbcfe56107f0630a05462ce0b4ef0c46248d8276550b73b803d8f67bc00d6c14f8af4129fcbe1d83d120d83fb781fc_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Haberle ilgisi olmayan, ABD'de bulunan bir müze binasıdır. Yanıltıcı olabilir.",
       "neden": "puan 4 < 7; kesin ret: baska_sehir (chicago)"
@@ -33120,7 +33047,6 @@
      {
       "id": "ff371496e52132cb",
       "url": "https://pixabay.com/get/g5d98fe3752f9ee1d5da6d603dfe0cec4bf1a4e90732b89bb8feca531ea6c556fb6266b329a6d25ae588221c9fd01c449b8eb64be592e37c99a31d60a7af9bfa5_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Genel bir müze atmosferi yansıtsa da haberin konusu olan TÜBİTAK Bilim Merkezi ile doğrudan bir bağı yoktur.",
       "neden": "puan 4 < 7"
@@ -33128,7 +33054,6 @@
      {
       "id": "ddeb6b153a11ac2b",
       "url": "https://pixabay.com/get/g3b55d5dc3caa030c41481038599a2907a25731b8f25f8da6948e1af3c49484eb1dbd4116ddb17680190339a79586d2e2ca7535d1c1db9701bb548864fdf2eda6_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Haberle ilgisi olmayan, Fransa'da bulunan bir müze binasıdır.",
       "neden": "puan 4 < 7; kesin ret: baska_sehir (paris)"
@@ -33136,7 +33061,6 @@
      {
       "id": "a75177a424064909",
       "url": "https://pixabay.com/get/g900429b5377d7ad63ba7dcd7e5ab1ad7bdb89071098b296817227e8e43b921b647143703f865cb34c88d57f5794b8f20efc4b7d33f181da2c2bea1f56d0f311e_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Haberle ilgisi olmayan, İtalya'da bulunan bir yapıdır.",
       "neden": "puan 4 < 7; kesin ret: baska_sehir (roma, rome)"
@@ -33144,7 +33068,6 @@
      {
       "id": "9811b7dfcb0c912f",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/K%C3%BClt%C3%BCrpark_Ford_Cargo_TIR%27da_Bilim_Merkezi_reklam%C4%B1.jpg/500px-K%C3%BClt%C3%BCrpark_Ford_Cargo_TIR%27da_Bilim_Merkezi_reklam%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "kaynak": "commons",
       "puan": 6,
       "gerekce": "Haberdeki kurumla ilgili olsa da, güncel bir sergi salonu görüntüsü değil, eski bir tır reklamıdır.",
       "neden": "puan 6 < 7"
@@ -33152,7 +33075,6 @@
      {
       "id": "b50ace0c37b0f1fe",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/K%C3%BClt%C3%BCrpark_Ford_Cargo_TIR%27da_Bilim_Merkezi_reklam%C4%B12.jpg/500px-K%C3%BClt%C3%BCrpark_Ford_Cargo_TIR%27da_Bilim_Merkezi_reklam%C4%B12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "kaynak": "commons",
       "puan": 6,
       "gerekce": "Haberdeki kurumla ilgili olsa da, güncel bir sergi salonu görüntüsü değil, eski bir tır reklamıdır.",
       "neden": "puan 6 < 7"
@@ -33160,15 +33082,10 @@
      {
       "id": "d0b924b120e62538",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Esenyurt_Bilim_Sanat_Merkezi.jpg/500px-Esenyurt_Bilim_Sanat_Merkezi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "kaynak": "commons",
       "puan": 3,
       "gerekce": "Haber Antalya'da geçmektedir, bu görsel ise Esenyurt'taki farklı bir kuruma aittir. Yanıltıcıdır.",
       "neden": "puan 3 < 7; kesin ret: logo"
      }
-    ],
-    "notlar": [
-     "Kepez Belediyesi sayfası aynı haber değil (benzerlik %31)",
-     "Commons 'bilim merkezi': 7 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -33181,13 +33098,13 @@
   },
   "20261120-cop31-guvenliginde-atli-polisler-ve-ozel-birimler-gorev-aliy-027d5.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:39+03:00",
+   "tarih": "2026-11-29T00:15:24+03:00",
    "baslik": "COP31 Güvenliğinde Atlı Polisler ve Özel Birimler Görev Alıyor",
    "durum": "bekliyor",
    "metin": {
     "title": {
      "once": "COP31 Güvenliğinde Atlı Polisler ve Özel Birimler Görev Alıyor",
-     "sonra": "COP31 güvenliğinde atlı polisler ve özel birimler görev alıyor"
+     "sonra": "Cop31 güvenliğinde atlı polisler ve özel birimler görev alıyor"
     },
     "etiketler": {
      "once": [
@@ -33200,6 +33117,7 @@
    },
    "metin_mekanik": true,
    "metin_degisiklikleri": [
+    "baslik: COP31 → Cop31",
     "baslik: Güvenliğinde → güvenliğinde",
     "baslik: Atlı → atlı",
     "baslik: Polisler → polisler",
@@ -33225,16 +33143,140 @@
      "kaynak": "commons",
      "kaynak_karari": "CC0/kamu malı (dünya geneli ya da Türkiye) şablonu yok; şablonlar: Cc-by-2.0, Cc-by-layout",
      "neden": "kaynak/izin yeni kurallara uymuyor: CC0/kamu malı (dünya geneli ya da Türkiye) şablonu yok; şablonlar: Cc-by-2.0, Cc-by-layout"
-    }
+    },
+    "brief": {
+     "ana_konu": "COP31 zirvesi kapsamında Antalya'da görev yapan atlı polisler ve güvenlik birimleri.",
+     "olmasi_gereken": [
+      "atlı polis",
+      "polis üniforması",
+      "zirve alanı"
+     ],
+     "varliklar": [
+      {
+       "ad": "Antalya Emniyet Müdürlüğü",
+       "tur": "kurum"
+      },
+      {
+       "ad": "COP31",
+       "tur": "etkinlik"
+      }
+     ],
+     "kacinilacaklar": [
+      "siyasi protesto",
+      "kargaşa",
+      "suç unsuru"
+     ],
+     "sorgular_en": [
+      "mounted police officer",
+      "police patrol city",
+      "security event"
+     ],
+     "sorgular_tr": [
+      "atlı polis",
+      "polis devriyesi",
+      "Antalya emniyet"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "590d50121ae464e9",
+      "url": "https://pixabay.com/get/gcb28c1c0aed547769046b9806e47df37dbc3dde48d8c674c4e6c3fec7ef8cca81e8108198c5a3c2e03deae332da8a6eb1b7b71f506d4deabd74d3e57971f31a1_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberle ilgisi olmayan, Mısır'da çekilmiş bir fotoğraf. Türk polisi veya COP31 ile hiçbir bağı bulunmuyor.",
+      "neden": "puan 1 < 7; kesin ret: yabanci_polis; kesin ret: baska_sehir (cairo)"
+     },
+     {
+      "id": "9379cd94eca41451",
+      "url": "https://pixabay.com/get/gef2eacad9fd06913f3c2e28efe2d8e817e3ad6cea9c248708b1d3a7ea366c808c0110d81b300df36e1ea33548bd68627411e0e4a00ae6ec9201f830f7939bc08_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Genel bir polis aracı görseli. Atlı polis veya COP31 ile doğrudan bir bağlantısı yok, sadece güvenlik temasına uyuyor.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "1ac93c6e959767d2",
+      "url": "https://pixabay.com/get/g62809f19d4827b488e328866c67f58d77e835868bf6366caae52af8f55295a91fe3f3ff7dedad894521a97d6227482b6_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberle ilgisi olmayan bir siyasi figürün fotoğrafı. Haber konusuyla tamamen alakasız.",
+      "neden": "puan 0 < 7; kesin ret: yanlis_kisi"
+     },
+     {
+      "id": "e523ac9b37e2a87b",
+      "url": "https://pixabay.com/get/g1287bea198e1857ea43928704f902c79af377e924f2ca25450447f06213b9d5925117eef9f735bd243ac01d2ac4aa53d3f44d6c5b7aa63274785237357435262_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Yabancı bir ülkenin özel üniformalı polislerini gösteriyor. Türkiye'deki COP31 güvenliği ile uyuşmuyor.",
+      "neden": "puan 2 < 7; kesin ret: yabanci_polis"
+     },
+     {
+      "id": "c8e9839317c90146",
+      "url": "https://pixabay.com/get/gc560eb0ef17a8eb1497ab9fcc691f5c7302b2efa196070449ed4743561c40cebf0d4682eb3dffaf1531ff1da6539d607476227d028a506d2ade94448b0212c48_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Yabancı bir polis aracı. Güvenlik önlemleriyle dolaylı ilgili olsa da Türkiye'deki birimlerle uyuşmuyor.",
+      "neden": "puan 4 < 7; kesin ret: yabanci_polis; kesin ret: baska_sehir (munich)"
+     },
+     {
+      "id": "419eda25d9de8d27",
+      "url": "https://pixabay.com/get/g356b569930d989a2de5ca46c5c37b8a4bec95d6c1d8d1893e9c5ec539130b4daf42c5426ba7dfff09a2bee74c70f0018_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberle ilgisi olmayan, tamamen alakasız bir siyasi figür görseli.",
+      "neden": "puan 0 < 7; kesin ret: yanlis_kisi"
+     },
+     {
+      "id": "6d5b73963fe105fb",
+      "url": "https://pixabay.com/get/g7ad7e4713158121b0b6fdb050f34e8b22931225224637fd0af0599e99222250d835411d70e6c1f309164a17e1a27ce2c0603755ca892c0e7de42f1a533a7b9ba_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Atlı polisleri gösteriyor ancak yabancı bir ülkede çekilmiş. Haberle ilgili ancak yerel değil.",
+      "neden": "puan 5 < 7; kesin ret: baska_sehir (madrid)"
+     },
+     {
+      "id": "fb1acbf01a79eac1",
+      "url": "https://pixabay.com/get/g3e2ad0d4a59e1398da5dcb2f7d60fff5199b94e97c67aac8995c873ac013ee6f4dfa2bbb5d3b1e5b49b5a03dfd1468cf510ab6e82bf6570b5e04ecb8a9107ad8_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Güvenlik birimlerini gösteriyor ancak atlı polis değil ve genel bir görüntü.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "35cd1656d73177ce",
+      "url": "https://pixabay.com/get/gb89ad3ab89eb9e47a300d1edcdf57a801118706aced29bc91c4f0673fd176f29dc09995a262b016c19bda1acee8d76d466a32ad3cbd8ecd933698194dd07108d_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Haberdeki 'özel birimler' ile dolaylı ilgili olsa da atlı polis veya COP31 ile bağı yok.",
+      "neden": "puan 3 < 7"
+     },
+     {
+      "id": "a4ee6d798d3be2a1",
+      "url": "https://pixabay.com/get/gb1da7255ddc539030b11a1d11147bb083268f975a6681fb9092f1dcd2a451356d8f7938cf8585687713f5de9dac425a87caf2c433747458780050fb20e13027c_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Atlı polisleri gösteriyor ancak yabancı bir ülkeye ait. Haberle ilgili ancak yerel değil.",
+      "neden": "puan 5 < 7; kesin ret: yabanci_polis"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'atlı polis': 13 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": true,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "grup": "tek",
+   "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
+   ]
   },
   "20261120-bbp-antalya-il-baskani-yilmazdan-ekonomi-ve-uretim-elestiris-da3bc.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:39+03:00",
+   "tarih": "2026-11-29T00:15:24+03:00",
    "baslik": "BBP Antalya İl Başkanı Yılmaz'dan ekonomi ve üretim eleştirisi",
    "durum": "bekliyor",
    "metin": {},
@@ -33256,16 +33298,141 @@
      "kaynak": "unsplash",
      "kaynak_karari": "Unsplash (kullanılmıyor)",
      "neden": "kaynak/izin yeni kurallara uymuyor: Unsplash (kullanılmıyor)"
-    }
+    },
+    "brief": {
+     "ana_konu": "BBP Antalya İl Başkanı Mustafa Yılmaz'ın ekonomi ve üretim üzerine yaptığı açıklamalar.",
+     "olmasi_gereken": [
+      "siyasetçi",
+      "mikrofon",
+      "basın açıklaması ortamı"
+     ],
+     "varliklar": [
+      {
+       "ad": "Büyük Birlik Partisi",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Mustafa Yılmaz",
+       "tur": "kisi"
+      }
+     ],
+     "kacinilacaklar": [
+      "parti binası dışı",
+      "kalabalık miting alanı"
+     ],
+     "sorgular_en": [
+      "politician speaking at podium",
+      "press conference",
+      "man in suit"
+     ],
+     "sorgular_tr": [
+      "siyasetçi konuşma",
+      "basın açıklaması",
+      "Mustafa Yılmaz"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "3f17460311546db1",
+      "url": "https://pixabay.com/get/gbf337d196a6a425a30e2d0bf166e7790eac2aa05c9ccd86a2c64e8be258e7334ce32d93b1169430b76a0f0adf73bda3a_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberin konusuyla hiçbir ilgisi olmayan, alakasız bir görsel.",
+      "neden": "puan 1 < 7"
+     },
+     {
+      "id": "184c4979623233fa",
+      "url": "https://pixabay.com/get/g450fd6825541b3db7550331bb3be66a1f938fa8d14fa00387043bdeb6a72545b93052bfc498a3c8173ada224b7f8932157d00269f57a88f72430986950aef6a0_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberde adı geçen kişiyle ilgisi olmayan yabancı bir devlet başkanı yer alıyor.",
+      "neden": "puan 1 < 7; kesin ret: yanlis_kisi, yabanci_kurum; kesin ret: baska_sehir (moscow); kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+     },
+     {
+      "id": "d496428319d10a58",
+      "url": "https://pixabay.com/get/g3ed6c2aab4ef670e5080bdad9a92615432940fba998b936b7f96985c375de3401df654e14db56eca81dbb4d355d05c1ab9d188a5d811b25d05a6eefd4b421769_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberin ekonomi ve siyaset açıklamasıyla ilgisi olmayan, pandemi dönemi stok görseli.",
+      "neden": "puan 1 < 7"
+     },
+     {
+      "id": "28c77a79dd500316",
+      "url": "https://pixabay.com/get/ge604bb323e19662afb6abb7f3cb5e3f0a17f02e321c4a739f2e4eea6d76efdabfa622ff2d12ea142ce7bda1d3a40801d2c91a5c96af0f556b56a5e8a23ebe249_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberle ilgisi olmayan yabancı bir siyasetçi ve yabancı bayrak içeriyor.",
+      "neden": "puan 1 < 7; kesin ret: yanlis_kisi, yabanci_bayrak; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+     },
+     {
+      "id": "5bdf422f362858a9",
+      "url": "https://pixabay.com/get/gaeeae5f6feda2a5bfe36dd7f72f709f5a617a6c9b97ec4a6158cbe4cc4e2e345d0b9b9f532920394f77bc1ad81316529c2218b3c8de5f31be2d4b18777165beb_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Basın açıklaması ortamını yansıttığı için dolaylı olarak ilgili ancak genel bir görsel.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "0c985a3ff54aa7b5",
+      "url": "https://pixabay.com/get/g48a6c9c441db5e37e03836f36feafe89223eb1da67fb8931ef61553098a699840520b781a8d4bae0352317fdd02970987a510f37bed992460a789cceb7d7f055_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberin konusuyla tamamen alakasız bir düğün fotoğrafı.",
+      "neden": "puan 1 < 7"
+     },
+     {
+      "id": "098a2063e03c0a6f",
+      "url": "https://pixabay.com/get/g51c04c6abf23c960fff04f70e7ac19b75be3bb637d7e5d31c7aea3f81b905340ededdadfd2f655e23d93b255290b6e64_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberde adı geçen kişiyle ilgisi olmayan yabancı bir siyasetçi.",
+      "neden": "puan 1 < 7; kesin ret: yanlis_kisi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+     },
+     {
+      "id": "32d42a4e8db81469",
+      "url": "https://pixabay.com/get/g2ec23a3a78123ee294ad837ff9e5aeb31495053279c5682c50fc1970a4dc9cda35af5bb2a46bcfc54ecf46158ea32692997da9db16018a41bbc021ad88a4eb16_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberde adı geçen kişiyle ilgisi olmayan yabancı bir siyasetçi.",
+      "neden": "puan 1 < 7; kesin ret: yanlis_kisi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+     },
+     {
+      "id": "6660e42f47ba858f",
+      "url": "https://pixabay.com/get/g47d393ebc4df323dc80e916b87159dab6bfe809189611b16753a869f0c4635b476f9e80e402aafde76265a062e0248c912a7a302e914b8a2143c4ec6518631a6_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberin konusuyla tamamen alakasız bir düğün fotoğrafı.",
+      "neden": "puan 1 < 7"
+     },
+     {
+      "id": "4f054a799fb68b78",
+      "url": "https://pixabay.com/get/g4cd4a66fc51cde7a6e1a707062fd5c1298964b36e7e1ea2e305176b5e2f5da0c718a7cbeab62365aa0a6837d7260cdb09bb3f3a1e04f0d57bfdb4de71fa3aad3_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberle ilgisi olmayan yabancı bir siyasetçi ve yabancı kurum binası.",
+      "neden": "puan 1 < 7; kesin ret: yanlis_kisi, yabanci_bayrak, yabanci_kurum; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Büyük Birlik Partisi': 14 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'Mustafa Yılmaz': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'basın açıklaması': 12 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": true,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "grup": "tek",
+   "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
+   ]
   },
   "20261120-antalyaspor-macinin-gozlemcisi-ali-karatutlu-oldu-0a418.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:40+03:00",
+   "tarih": "2026-11-29T00:15:25+03:00",
    "baslik": "Antalyaspor maçının gözlemcisi Ali Karatutlu oldu",
    "durum": "bekliyor",
    "metin": {},
@@ -33283,22 +33450,163 @@
      "kaynak": "commons",
      "kaynak_karari": "CC0/kamu malı (dünya geneli ya da Türkiye) şablonu yok; şablonlar: Cc-by-sa-4.0, Cc-by-sa-layout",
      "neden": "kaynak/izin yeni kurallara uymuyor: CC0/kamu malı (dünya geneli ya da Türkiye) şablonu yok; şablonlar: Cc-by-sa-4.0, Cc-by-sa-layout"
-    }
+    },
+    "brief": {
+     "ana_konu": "Ali Karatutlu'nun Antalyaspor maçına gözlemci olarak atanması.",
+     "olmasi_gereken": [
+      "futbol sahası",
+      "hakem",
+      "stadyum"
+     ],
+     "varliklar": [
+      {
+       "ad": "Antalyaspor",
+       "tur": "takim"
+      },
+      {
+       "ad": "Esenler Erokspor",
+       "tur": "takim"
+      },
+      {
+       "ad": "Ali Karatutlu",
+       "tur": "kisi"
+      }
+     ],
+     "kacinilacaklar": [
+      "siyasi figür",
+      "maç dışı olaylar"
+     ],
+     "sorgular_en": [
+      "football referee",
+      "soccer stadium",
+      "football match"
+     ],
+     "sorgular_tr": [
+      "futbol hakemi",
+      "stadyum",
+      "Antalyaspor"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "debdb5019cd05e6f",
+      "url": "https://pixabay.com/get/gad2cdf6c7f05303b05c59f714523be8fa9f0bc7ebdfeb1b9edf376c398afae0b64db77b01268a2984bdfd7f9c76dcd0fd9e16c15cccd51696f9372197194bfcc_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyaspor-ve-konyaspor-macinin)"
+     },
+     {
+      "id": "a43f588ba31252a4",
+      "url": "https://pixabay.com/get/g3b6f5dd2131f252815cc58ff6068cd3312f302e7f1981117d52335801e0349adf1f5986af6ee58a71179b0b5ce11352dab53f5680c8748832f4919159a6d0250_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-pfdkdan-super-lig-ve-1-lig-ekip)"
+     },
+     {
+      "id": "f457459fc5fadd2f",
+      "url": "https://pixabay.com/get/g4eb91381735ab19dd65df7943af275b290bf9a1a0dcc3bb6d164ffc0c3efbf304d38f3f267b8c5f2b7dac003d3ed89e199eda72eadbe9837398f9fc7a987a410_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyaspor-kotu-gidise-konyaspo)"
+     },
+     {
+      "id": "b738edef7afac053",
+      "url": "https://pixabay.com/get/gb97480e8fda2939e9594af47abc75c740f53bc6f3f40dd221653598a0ea6572f6aa48ba10dfd9ebfe3ca5552364817979941daf7744da7883a001fe9cf6e2b69_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanyaspor-ile-konyaspor-alanya)"
+     },
+     {
+      "id": "6dffeac25c68afdc",
+      "url": "https://pixabay.com/get/gffd93cc8f556324f2a75ac7cd6fbc150dbee11f1c496f035443b4764a13c11a5cfeea41db485fe28a160c10ce913952260b77eaff54a156f122958b1c76ee657_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Haberin konusu olan futbol maçını ve stadyum atmosferini genel bir görselle destekliyor ancak doğrudan Ali Karatutlu ile ilgili değil.",
+      "neden": "puan 5 < 7; kesin ret: baska_sehir (berlin)"
+     },
+     {
+      "id": "3bc848e42e8f7009",
+      "url": "https://pixabay.com/get/g71fee78bc9bda0af2287767db37b24ee3c891c3358f046b993e3d271c8d804b8b9f3e7b74995c68b5481904719be64b78245120466d4cd5b0747be564f4ca23f_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Futbolla ilgili ancak yabancı bayrak/sembol içerdiği için haberin yerel bağlamıyla zayıf bir ilişki kuruyor.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "73f596298fb9c74c",
+      "url": "https://pixabay.com/get/g5af98a31bb1cf2126cab4280b8dd42c81ffcf75b96b58cf2038a89231d18aea41198e99f4025a0d6fb87fb1251dd621b26c72d255bfbdcdf0e9f82040271f18b_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Haberin konusu olan hakemlik görevini temsil ediyor ancak kişi Ali Karatutlu değil.",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "62268fec2ff34440",
+      "url": "https://pixabay.com/get/gf9c4d4c892534f32740349de859ce5a2297637114a86ef71c18aeb2f8d3d453eebdef9b12f46c525c92331d69f2e5fcc9a335a441761b85e8fd432a49323c559_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Haber erkek futbolu ile ilgili olduğu için görseldeki kadın futbolcular bağlam dışı kalıyor.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "04c3ad8c718ec226",
+      "url": "https://pixabay.com/get/g5ce6636c960cd152e11d3a2c4de727e4d9408f423b958a4fb27892e0af8c79d49760606615bbf1a44b8c8584cb97258f_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Futbol maçını temsil eden genel bir görsel, haberle dolaylı ilgili.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "3e4075b32c690b02",
+      "url": "https://pixabay.com/get/g7f385e8b6690528b126eae3377d90313b7c0b1fc68b75e7c6c6903c58522baed01c48f7d1a2775c9625bfaf0c40bfc6bf6baa28aad23b937823071ab7833cf62_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Spesifik bir turnuva topu olması haberin içeriğiyle çelişiyor.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "5bc37df8b164bb5c",
+      "url": "https://pixabay.com/get/g522d06bc611fa5292d0e55fafeec91fa85b0088beb3fa49d9db7eab90444d4ee72fd4d3216d74bd6029ef911e51413c28295bd337df3f13999d1466f11def5f4_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Hakemlik görevini iyi temsil ediyor ancak kişi Ali Karatutlu değil.",
+      "neden": "puan 6 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+     },
+     {
+      "id": "a67ba138ba651ba3",
+      "url": "https://pixabay.com/get/g1a6ddfd90cc5dd4c846b00071263d9ce32b40aa81ceaf0b5f39bae5c1f53b9f54bc32b314b8af815228007d9277923bd_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Futbol maçını temsil eden genel bir görsel, haberle dolaylı ilgili.",
+      "neden": "puan 5 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Antalyaspor': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'Esenler Erokspor': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'futbol hakemi': 12 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'stadyum': 14 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
+   ]
   },
   "20261120-antalyanin-icme-suyu-ve-iklim-mucadelesi-cop31de-anlatildi-a1a71.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:41+03:00",
+   "tarih": "2026-11-29T00:15:31+03:00",
    "baslik": "Antalya'nın İçme Suyu ve İklim Mücadelesi COP31'de Anlatıldı",
    "durum": "bekliyor",
    "metin": {
     "title": {
      "once": "Antalya'nın İçme Suyu ve İklim Mücadelesi COP31'de Anlatıldı",
      "sonra": "Antalya'nın içme suyu ve iklim mücadelesi COP31'de anlatıldı"
+    },
+    "govde": {
+     "sonra": "COP31 Yeşil Bölge G2 Dirençli Şehirler HUB'ında yer alan Antalya Büyükşehir Belediyesi pavilyonunda çeşitli paneller gerçekleştirildi. Etkinliklerde iklim değişikliğinin yerel ve küresel etkileri, su yönetimi, doğal afetlerin önlenmesi, yenilenebilir enerji kaynakları ve geri dönüşüm gibi başlıklar ele alındı. Uzman isimler, şehirlerin iklim değişikliğiyle mücadelesinde ortak aklın ve iş birliğinin önemine dikkat çekti.\n\nPanellerin ana gündem maddelerinden biri Antalya'nın içme suyu yönetimi oldu. Sürdürülebilir vektör yönetimi, medyanın gücü, mağaralar, sürdürülebilir mimari ve uyum eylem planlarının yanı sıra kentin önleyici çalışmaları değerlendirildi. Zirvenin son günündeki \"İklim Değişikliği Çağında İçme Suyu Yönetimi\" oturumuna Antalya Büyükşehir Belediyesi Genel Sekreteri Ramazan Demir ile ASAT Genel Müdürü Cengiz Gülebay katılarak ASAT'ın çalışmaları hakkında bilgi verdi. Ayrıca İklim Finansmanı Çadırı'ndaki panelde Gov4GreenMed Projesi Yönetici Çevre Mühendisi Fulya Edibe Halıcılar proje çalışmalarını aktardı.\n\nCOP31 kapsamında Antalya Büyükşehir Belediyesi'nin ev sahipliğinde kent genelindeki tarihi mekanlarda farklı etkinlikler de düzenlendi. Konserler, sergiler, söyleşiler ve atölyeler gibi çok sayıda kültür sanat faaliyeti gerçekleştirildi."
     },
     "etiketler": {
      "once": [
@@ -33322,6 +33630,7 @@
     "baslik: İklim → iklim",
     "baslik: Mücadelesi → mücadelesi",
     "baslik: Anlatıldı → anlatıldı",
+    "metin: Belediyesinin → Belediyesi'nin",
     "etiket: Antalya Buyuksehir Belediyesi → Antalya Büyükşehir Belediyesi"
    ],
    "engeller": [],
@@ -33336,16 +33645,183 @@
      "kaynak": "unsplash",
      "kaynak_karari": "Unsplash (kullanılmıyor)",
      "neden": "kaynak/izin yeni kurallara uymuyor: Unsplash (kullanılmıyor)"
+    },
+    "brief": {
+     "ana_konu": "Antalya Büyükşehir Belediyesi'nin COP31'de iklim ve su yönetimi projelerini tanıtması.",
+     "olmasi_gereken": [
+      "panel",
+      "sunum ekranı",
+      "belediye yetkilisi"
+     ],
+     "varliklar": [
+      {
+       "ad": "Antalya Büyükşehir Belediyesi",
+       "tur": "kurum"
+      },
+      {
+       "ad": "COP31",
+       "tur": "etkinlik"
+      }
+     ],
+     "kacinilacaklar": [
+      "kuraklık manzarası",
+      "çöp yığınları"
+     ],
+     "sorgular_en": [
+      "climate change conference",
+      "panel discussion",
+      "sustainability presentation"
+     ],
+     "sorgular_tr": [
+      "Antalya Büyükşehir Belediyesi",
+      "iklim değişikliği paneli",
+      "COP31"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "bd098f04a3cf13b0",
+      "url": "https://pixabay.com/get/gd0ba07de9db3e0f1061ddf161a0e37597e2141d16ca71bb7208101f3485db8a7a38c067e1d6eb1aa45638a9793e7376eccfa900331b96a8ebd8a224d6584092f_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261120-cop31de-afrika-ulkelerinden-gel)"
+     },
+     {
+      "id": "576ab53408403472",
+      "url": "https://pixabay.com/get/g6ccb4f13c4fc557a6cb2e4088ca508f3cb8ebe88c4dfc1932a338c38cc19f2631a5bf564734859db13190c889be027d88adf8cd620f68398d82c5b7ad93998e6_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-antalyada-cocuk-acil-ve-yogun-b)"
+     },
+     {
+      "id": "ef3c0d4ccf2a6851",
+      "url": "https://pixabay.com/get/g00056c51d10d5250db9f45b3b33aae2cc11e133f1d37c4da669d2df3fdcc098fcff29d1ee89ed52d7bc9bb99ccadfa0b4c6593a593eda47f93f573fd13a86f94_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Brief'te açıkça kaçınılması istenen 'kuraklık manzarası' içeriyor ve haberin içeriğiyle doğrudan bir bağı yok.",
+      "neden": "puan 2 < 7; kesin ret: kacinilacak"
+     },
+     {
+      "id": "3b96acd213c79759",
+      "url": "https://pixabay.com/get/g13ca4b65669f5a3ee58f7913c5c703985fdb3a9eac115df5ceda2cbd7795e084ce0089b6529325745b6ebce999be6056_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "İklim değişikliği konusuna dair sembolik bir görsel ancak haberin somut içeriği olan panel ve belediye çalışmasıyla ilgisi zayıf.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "badf8ab727d4c776",
+      "url": "https://pixabay.com/get/geb3500923fd75ce913f0e63664259b384f73abc8f368dc0f74ddb0b1fb34842bbb34ec8c79f2f8e2fa556e2053595a51da86023e074152f35c9699329940b29a_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Brief'te kaçınılması istenen kuraklık görseli. Haberle doğrudan bir ilgisi bulunmuyor.",
+      "neden": "puan 2 < 7; kesin ret: kacinilacak"
+     },
+     {
+      "id": "291ec8f609ab28b5",
+      "url": "https://pixabay.com/get/gcf04ec8a672017b5375524ecac5047fd68df193f09e4cc1e15c8ee6bbc370d539c5ba4da7b6bc5ecb1f78328ac7bdeab5047a403c9bea3e7625fd144d57c36e8_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Çevre ve iklim temasıyla dolaylı ilgili ancak haberin ana konusu olan COP31 paneliyle bir bağı yok.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "979524fc7f1e5955",
+      "url": "https://pixabay.com/get/g7aef9158c685c53515bfe7355abfc7055c6c8a6cb2a4775d56fc16a555dad92246cec00cfaaa3f9bddf4472bd3ad84910fab07dc5a84fafe0e497867d8c96683_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Brief'te kaçınılması istenen kuraklık temalı bir görsel. Haberle ilgisi yok.",
+      "neden": "puan 2 < 7; kesin ret: kacinilacak"
+     },
+     {
+      "id": "5b80a7a3332a29dc",
+      "url": "https://pixabay.com/get/gd0abe10e7329c34afb21266edaaa6e3c0e4bc1a68e8669a317abdc6c57f9020210da244ea2989c38b59de47eadb82558a90fd1f0217451580dcde30f55bff798_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Panel formatına uygun ancak COP31 ile ilgisi belirsiz, genel bir toplantı görseli.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "5a1d5483ec2ca55b",
+      "url": "https://pixabay.com/get/g2eb65223a1802e2418a7d3ea0763bdc365453112a24dda392d0a74f18e2f0997215f4d0f38fd094d23ad820512047445_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Aday 3 ile aynı görsel, sembolik bir anlatım ancak haberin somut içeriğiyle bağı zayıf.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "1280af4c5968a626",
+      "url": "https://pixabay.com/get/ge4a9a7f3aabb99d3c2cc5c6243a010beb031abb2f7f4b2e9be87a5734535a27ad3d746666688181d9e295f333927c67e3c7247b036559d19ad157ad25e5f74c5_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Brief'te kaçınılması istenen kuraklık görseli. Haberle ilgisi yok.",
+      "neden": "puan 2 < 7; kesin ret: kacinilacak"
+     },
+     {
+      "id": "916e01d2c0f74f45",
+      "url": "https://pixabay.com/get/g71141949fa6e001024212beff69b1cdf2b9c2385fdc95fb5b02864aeea85b03f8bbefe67c650ff0ff361ae39f29b75fcb3faacdf23b6d201730cc79d51949d10_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Haberle ilgisi olmayan, tanınabilir yabancı siyasetçilerin yer aldığı stok bir görsel.",
+      "neden": "puan 3 < 7; kesin ret: yanlis_kisi"
+     }
+    ],
+    "notlar": [
+     "kurum sayfası okunamadı (Antalya Büyükşehir Belediyesi): Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.an",
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %21)",
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %42)",
+     "Commons 'Antalya Büyükşehir Belediyesi': 11 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'Antalya Büyükşehir Belediyesi': 11 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'iklim değişikliği paneli': 12 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "856b8c61b2fb4bb6",
+     "yerel_url": "/images/kurum/edf2cc2f518c72cf.jpg",
+     "kaynak": "kurum",
+     "puan": 10,
+     "gerekce": "Haberin konusunu, mekânını ve katılımcılarını birebir yansıtan, kurumun kendi sağladığı güncel ve doğru bir görseldir.",
+     "gorunen": "COP31 zirvesinde panelde konuşan yetkililer ve izleyiciler.",
+     "taninir_yuz": true,
+     "cekim_yili": "2024",
+     "onizleme": "/images/kurum/edf2cc2f518c72cf.jpg"
+    },
+    "secim": {
+     "tur": "gercek",
+     "gorsel": "/images/kurum/edf2cc2f518c72cf.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "COP31 zirvesinde panelde konuşan yetkililer ve izleyiciler.",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 10/10: Haberin konusunu, mekânını ve katılımcılarını birebir yansıtan, kurumun kendi sağladığı güncel ve doğru bir görseldir.",
+     "hat": "b2",
+     "surum": "b2",
+     "konu_imza": "10b59c7fc3b0",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 10,
+      "esik": 7,
+      "gerekce": "Haberin konusunu, mekânını ve katılımcılarını birebir yansıtan, kurumun kendi sağladığı güncel ve doğru bir görseldir.",
+      "tarih": "2026-11-29T00:20:04+03:00"
+     },
+     "kimlik": "856b8c61b2fb4bb6",
+     "phash": "cae25820d976c9e7",
+     "konum": "50% 40%"
     }
    },
-   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": true,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor",
+    "kişi fotoğrafı"
+   ]
   },
   "20261120-antalyadan-kuresel-iklim-politikalari-icin-yeni-kalkinma-cag-368a6.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:41+03:00",
+   "tarih": "2026-11-29T00:15:31+03:00",
    "baslik": "Antalya'dan küresel iklim politikaları için yeni kalkınma çağrısı",
    "durum": "bekliyor",
    "metin": {},
@@ -33367,12 +33843,161 @@
      "kaynak": "unsplash",
      "kaynak_karari": "Unsplash (kullanılmıyor)",
      "neden": "kaynak/izin yeni kurallara uymuyor: Unsplash (kullanılmıyor)"
+    },
+    "brief": {
+     "ana_konu": "COP31 kapsamında küresel iklim politikaları için yeni kalkınma modeli önerisi.",
+     "olmasi_gereken": [
+      "doğa",
+      "yeşil enerji",
+      "şehir planlama"
+     ],
+     "varliklar": [
+      {
+       "ad": "COP31",
+       "tur": "etkinlik"
+      }
+     ],
+     "kacinilacaklar": [
+      "fabrika bacası",
+      "duman",
+      "kirlilik"
+     ],
+     "sorgular_en": [
+      "renewable energy",
+      "sustainable city",
+      "green development"
+     ],
+     "sorgular_tr": [
+      "yenilenebilir enerji",
+      "sürdürülebilir şehir",
+      "doğa koruma"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "6af4e5c782cf3fc1",
+      "url": "https://pixabay.com/get/g3e7db744a99ec0170eb44cf283fbcbc5bbffd16dcdfb530ee1321ffb166c4b1d9deacdecdf37c697e8a2725aa03e9a86ace4ae655875ecb30af5aec90204f002_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Yenilenebilir enerji temasını yansıtıyor ancak çok genel bir stok görsel, haberin özgünlüğünü yansıtmıyor.",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "ec63f249e0f4e5e1",
+      "url": "https://pixabay.com/get/g3108edbfa8840c764a6dccac94bab0f321ae8bbb86204298344797877c7ae86c325302aed88d35bbc314324eeaf51396d2f18ded18240e60a76b2490812ef6ea_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Sürdürülebilir ulaşım ile ilgili ancak görseldeki şehir dokusu Türkiye'ye ait değil, genel bir stok fotoğraf.",
+      "neden": "puan 5 < 7; kesin ret: baska_sehir (san francisco)"
+     },
+     {
+      "id": "7430176660b0cb24",
+      "url": "https://pixabay.com/get/gec3c99d5c7a1e1b3f4861e9b5612291a1d7c9ccdcccb099d6f195c69e142cbb885273f8a7c2f2cd557d0922988441d4a_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Ekonomik büyüme ve doğa ilişkisini metaforik olarak anlatmaya çalışsa da çok klişe ve zayıf bir görsel.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "1980ff68c8d74c84",
+      "url": "https://pixabay.com/get/gc93c7447d2b2abe1994a19a786d8c2ec95b0cb066f8f3d8caa351aec78c22afce2c1899a724046515df20e49d9f1144538748a13e2b8b0013dcb56344933d9b9_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Yenilenebilir enerji konusunu doğrudan temsil ediyor, teknik bir görsel olarak kullanılabilir.",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "25a1c7cf8bbce855",
+      "url": "https://pixabay.com/get/g90b1a72d8b25160311a349328659d3b7931340a80ea9e6079a4a44592dfa86c0f9620d61ec2c0112e449ed3fdaa44d39_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Toplu taşıma ve sürdürülebilirlik ile ilgili ancak yabancı bir şehirde çekildiği çok belli.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "3edef1896b2d0324",
+      "url": "https://pixabay.com/get/g5233b3fb9a457901625690cfd72fceed7b18e08b6d6332ce59ac480c74d12af0f9841a8c1ba5f548432c362bc22345453a5d1a0607837bb396ed4ddd935b9078_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Doğa koruma temasını temsil ediyor ancak çok genel ve haberin içeriğinden uzak bir stok görsel.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "e96a0cba33146643",
+      "url": "https://pixabay.com/get/g9d6a5db15f2c3eddc63fbfcb2bab8c5a1045cc1da18cea30b62bbf5e48b05c9d8428be8bec6ee8a37f18083376a39fbd1c55679f0e99582e8f19efe51c0b71ac_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Yenilenebilir enerji ve doğa temasını iyi birleştiriyor, görsel kalitesi yüksek.",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "d0be26a06424d1ae",
+      "url": "https://pixabay.com/get/gece8ec0f7f8ea1108bbd97efc2e7c94962bff4d264a48caeb97bf099f7bba87fdf8cadf3319896a7482f9bcd6e589bd5d96b03a01991d328a03e090fc51eab3e_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Sürdürülebilir şehir ve enerji konusuna uygun ancak yabancı bir ülkede çekildiği belli oluyor.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "5914115c85c99453",
+      "url": "https://pixabay.com/get/g27e8a8c9617a57d027d60271f4ae50835d0abd0943374226e97c940cf2dbece393292027a8f52a007b0803a3ae6f10efbc4471309ea09611ff166ead37c62613_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Fazla kurgusal ve yapay bir görsel, haberin ciddiyetiyle örtüşmüyor.",
+      "neden": "puan 3 < 7"
+     }
+    ],
+    "notlar": [
+     "Alanya Belediyesi sayfası aynı haber değil (benzerlik %35)",
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %35)",
+     "Commons 'yenilenebilir enerji': 11 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'sürdürülebilir şehir': 5 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "fc75e61495878497",
+     "yerel_url": "/images/haber-gorsel/fc75e61495878497.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Doğa ve yenilenebilir enerji dengesini en iyi yansıtan görsel, haberin içeriğine uygun.",
+     "gorunen": "Yeşil bir alanda kurulu güneş panelleri.",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "onizleme": "https://pixabay.com/get/g9fce746d06903ccf4d70e82ae5220aba2a75c6d4c38ed626b708b6aaae8cc24798f2c3e597f29f6a3738ff0e067639f1eef52f14bcc3d86d844d74e2755f5f19_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/fc75e61495878497.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Yeşil bir alanda kurulu güneş panelleri.",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Doğa ve yenilenebilir enerji dengesini en iyi yansıtan görsel, haberin içeriğine uygun.",
+     "hat": "b2",
+     "surum": "b2",
+     "konu_imza": "dec2af8ee450",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Doğa ve yenilenebilir enerji dengesini en iyi yansıtan görsel, haberin içeriğine uygun.",
+      "tarih": "2026-11-29T00:20:41+03:00"
+     },
+     "kimlik": "fc75e61495878497",
+     "phash": "8287179475bb6c74",
+     "konum": "50% 50%"
     }
    },
-   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": true,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   },
   "20261120-antalyadaki-antik-kentlerde-kacak-kazi-riski-icin-yeni-onlem-0749c.md": {
    "surum": "t2",
@@ -37716,7 +38341,7 @@
   },
   "20261128-yavuz-bingol-12-gunluk-hastane-surecinin-ardindan-taburcu-c715d.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:26+03:00",
+   "tarih": "2026-11-29T00:15:10+03:00",
    "baslik": "Yavuz Bingöl 12 günlük hastane sürecinin ardından taburcu oldu",
    "durum": "bekliyor",
    "metin": {},
@@ -37734,8 +38359,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
-     "gerekce": "Haber Yavuz Bingöl'ün taburcu olmasıyla ilgili ancak fotoğrafta sanatçı yer almıyor, sadece genel bir hastane binası var.",
-     "gorunen": "Modern hastane binası dış görünümü ve yeşillik alan",
+     "gerekce": "Haber Yavuz Bingöl'ün taburcu olmasıyla ilgili ancak fotoğrafta sadece genel bir hastane binası var, kişi veya olayla doğrudan bir bağ kurulmamış.",
+     "gorunen": "Modern bir hastane binası dış görünüşü.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 4 < 7"
@@ -37748,7 +38373,7 @@
   },
   "20261128-pfdkdan-super-lig-ve-1-lig-ekiplerine-para-cezasi-048ef.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:26+03:00",
+   "tarih": "2026-11-29T00:15:10+03:00",
    "baslik": "PFDK'dan Süper Lig ve 1. Lig ekiplerine para cezası",
    "durum": "bekliyor",
    "metin": {},
@@ -37766,8 +38391,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Haber PFDK cezalarıyla ilgili genel bir hukuki süreç olsa da, futbol temalı bir hakem görseli dolaylı olarak uyum sağlıyor.",
-     "gorunen": "Futbol sahasında bayrak kaldıran yan hakem ve çim sahadaki futbolcu",
+     "gerekce": "Haber PFDK'nın verdiği para cezalarıyla ilgili, görsel ise sadece genel bir futbol maçı anını yansıtıyor, disiplin kurulu veya ceza ile ilgisi yok.",
+     "gorunen": "Futbol sahasında bayrak kaldıran bir yan hakem ve diz çökmüş bir futbolcu.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
@@ -37794,9 +38419,6 @@
     "once": {
      "url": "/images/haber-gorsel/e46b5d59b0f77b38.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 9,
      "gerekce": "Haber Manavgat'taki muz üreticilerinin ortak kararıyla ilgili olup, doğrudan yeşil muz salkımlarını gösteriyor.",
      "gorunen": "Ağaçta dalında henüz olgunlaşmamış yeşil muz salkımları",
@@ -37826,9 +38448,6 @@
     "once": {
      "url": "/images/haber-gorsel/4f6113750b60c0d6.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Manavgat Belediyespor'un futbol maçı haberini destekleyen net ve başarılı bir futbol aksiyon karesi.",
      "gorunen": "Futbol maçında topa vuran futbolcunun bacakları ve havadaki futbol topu",
@@ -37844,7 +38463,7 @@
   },
   "20261128-hisarcandirdaki-afet-bolgesi-kararinda-hukuki-surec-yeterli-17b4d.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:29+03:00",
+   "tarih": "2026-11-29T00:15:12+03:00",
    "baslik": "Hisarçandır'daki afet bölgesi kararında hukuki süreç yeterli mi",
    "durum": "bekliyor",
    "metin": {},
@@ -37861,12 +38480,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 6,
-     "gerekce": "Haber Hisarçandır'daki afet bölgesi kararıyla ilgili; dağlık ve kırsal bölgeyi gösterse de spesifik mahalleyi doğrulamıyor.",
-     "gorunen": "Karlı dağlar ve eteklerindeki vadide yer alan küçük dağ köyü",
+     "puan": 5,
+     "gerekce": "Haber hukuki bir süreç ve afet bölgesi kararı ile ilgili, görsel ise sadece genel bir dağ manzarası sunuyor, haberin özüyle doğrudan ilişkisi zayıf.",
+     "gorunen": "Karlı dağlar ve eteklerinde küçük bir yerleşim yeri.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 6 < 7"
+     "neden": "puan 5 < 7"
     }
    },
    "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
@@ -37890,9 +38509,6 @@
     "once": {
      "url": "/images/haber-gorsel/232a1f67f003ec39.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Dertour'un Alanya tatil sezonu programına odaklanan turizm haberi için sahil ve şezlonglar uygun bir atmosfer sunuyor.",
      "gorunen": "Kuplu plajda düzenli dizilmiş şezlonglar, güneş şemsiyeleri ve deniz",
@@ -37908,7 +38524,7 @@
   },
   "20261128-btp-antalya-teskilatindan-gaziler-ve-egitimcilere-anlamli-e7d72.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:30+03:00",
+   "tarih": "2026-11-29T00:15:12+03:00",
    "baslik": "BTP Antalya teşkilatından gaziler ve eğitimcilere anlamlı ziyaret",
    "durum": "bekliyor",
    "metin": {},
@@ -37925,12 +38541,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Toplantı ve ziyaret haberini genel bir ofis masası görseliyle temsil ediyor, doğrudan olay anını yansıtmıyor.",
-     "gorunen": "Büyük pencereli modern bir toplantı odasında uzun beyaz bir masa ve siyah sandalyeler",
+     "puan": 4,
+     "gerekce": "Haber bir siyasi partinin ziyaretlerini konu alıyor, görsel ise sadece boş bir toplantı odası. İnsanlar veya ziyaret edilen kurumlar görünmüyor.",
+     "gorunen": "Boş bir toplantı masası ve sandalyeler.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "neden": "puan 4 < 7"
     }
    },
    "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
@@ -37940,7 +38556,7 @@
   },
   "20261128-antalyadaki-cop31-zirvesi-sonrasi-guney-afrikadan-farkli-ac4e6.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:32+03:00",
+   "tarih": "2026-11-29T00:15:14+03:00",
    "baslik": "Antalya'daki COP31 zirvesi sonrası Güney Afrika'dan farklı değerlendirmeler",
    "durum": "bekliyor",
    "metin": {},
@@ -37957,12 +38573,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Zirve haberi için genel bir kalabalık salon görüntüsü kullanılmış, Güney Afrika heyeti veya Antalya belirtilmemiş.",
-     "gorunen": "Büyük kalabalıkların katıldığı kapalı bir salondaki sahne ve tribünler",
+     "puan": 5,
+     "gerekce": "Haber COP31 zirvesi ve Güney Afrika heyeti ile ilgili, görsel ise sadece genel bir kalabalık salon görüntüsü, zirveye dair özel bir detay yok.",
+     "gorunen": "Kalabalık bir konferans salonu veya stadyum içi görünümü.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "neden": "puan 5 < 7"
     }
    },
    "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
@@ -37972,12 +38588,19 @@
   },
   "20261128-antalyada-sokak-roportaji-vatandaslarin-gundeminde-ne-var-0f8e8.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:33+03:00",
+   "tarih": "2026-11-29T00:15:15+03:00",
    "baslik": "Antalya'da sokak röportajı: Vatandaşların gündeminde ne var",
    "durum": "bekliyor",
-   "metin": {},
-   "metin_mekanik": true,
-   "metin_degisiklikleri": [],
+   "metin": {
+    "title": {
+     "once": "Antalya'da sokak röportajı: Vatandaşların gündeminde ne var",
+     "sonra": "Antalya'da sokak röportajı: Vatandaşların gündeminde ne var?"
+    }
+   },
+   "metin_mekanik": false,
+   "metin_degisiklikleri": [
+    "baslik:  → ?"
+   ],
    "engeller": [],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
@@ -37989,27 +38612,35 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Sokak röportajı haberine genel bir sokak fotoğrafı eşlik ediyor, röportaj yapılan vatandaşlar görünmüyor.",
-     "gorunen": "Binaların bulunduğu şehir caddesi ve sokak görünümü",
+     "puan": 4,
+     "gerekce": "Haber sokak röportajı ve vatandaşın sorunları ile ilgili, görsel ise sadece boş bir cadde manzarası. Vatandaş veya röportajdan bir iz yok.",
+     "gorunen": "Antalya'da boş bir cadde ve binalar.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "neden": "puan 4 < 7"
     }
    },
    "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
-   "degisiklik_var": false,
+   "degisiklik_var": true,
    "grup": "bekliyor",
-   "grup_nedeni": []
+   "grup_nedeni": [
+    "anlam düzeyinde yazım düzeltmesi"
+   ]
   },
   "20261128-antalyada-hafta-sonu-sanat-etkinlikleri-muzikseverleri-67cab.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:34+03:00",
+   "tarih": "2026-11-29T00:15:17+03:00",
    "baslik": "Antalya'da hafta sonu sanat etkinlikleri müzikseverleri bekliyor",
    "durum": "bekliyor",
-   "metin": {},
+   "metin": {
+    "govde": {
+     "sonra": "Antalya'da hafta sonu boyunca konser, tiyatro, bale ve çocuk gösterileri kent sakinlerine hareketli bir sanat programı sunuyor. Antalya Büyükşehir Belediyesi tarafından düzenlenen 26. Uluslararası Antalya Piyano Festivali, hafta sonunda iki önemli konsere ev sahipliği yapıyor. Festival kapsamında 28 Kasım Cumartesi günü Duo Fidelis, Atatürk Kültür Merkezi Aspendos Salonu'nda müzikseverlerle buluşurken, 29 Kasım Pazar günü ise Fransız piyanist Hugues Leclère aynı salonda sahne alacak. Festival 13 Aralık tarihine kadar devam edecek.\n\nPiyano festivalinin yanı sıra kent genelinde farklı mekanlarda çeşitli konserler düzenleniyor. Bora Duran ve Chris Potter 28 Kasım Cumartesi akşamı farklı mekanlarda sahne alırken, rap müzik sanatçısı Keskin ile Venüs Alanya'daki sahnelerde hayranlarıyla buluşacak. Öte yandan Antalya Devlet Opera ve Balesi, Pyotr İlyiç Çaykovski'nin klasik eseri Fındıkkıran balesini Haşim İşcan Kültür Merkezi'nde 7 yaş ve üzeri izleyiciler için sahneleyecek.\n\nHafta sonu programında çocuklara ve tiyatroseverlere yönelik çok sayıda etkinlik de yer alıyor. Çeşitli kültür merkezlerinde çocuk oyunları ve hologram sirki gösterileri düzenlenirken, farklı sahnelerde tiyatro oyunları izleyiciyle buluşacak. Etkinliklerin bilet ve güncel saat bilgileri organizatörler ile bilet satış platformları üzerinden takip edilebiliyor."
+    }
+   },
    "metin_mekanik": true,
-   "metin_degisiklikleri": [],
+   "metin_degisiklikleri": [
+    "metin: tiyatro severlere → tiyatroseverlere"
+   ],
    "engeller": [],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
@@ -38022,15 +38653,15 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Kültür sanat ve konser etkinlikleri için genel bir salon ve org görseli kullanılmış.",
-     "gorunen": "Büyük bir konser salonu veya kilisede devasa ahşap borulu org ve sahne",
+     "gerekce": "Antalya'daki etkinlikleri temsil eden genel bir konser salonu görseli, doğrudan bir mekânı veya etkinliği göstermiyor.",
+     "gorunen": "Boş bir konser salonu ve sahnedeki piyano.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
     }
    },
    "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
-   "degisiklik_var": false,
+   "degisiklik_var": true,
    "grup": "bekliyor",
    "grup_nedeni": [
     "ölüm/suç/intihar/çocuk haberi"
@@ -38038,7 +38669,7 @@
   },
   "20261128-antalyada-22-mahallede-planli-su-kesintisi-yapilacak-16959.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:34+03:00",
+   "tarih": "2026-11-29T00:15:17+03:00",
    "baslik": "Antalya'da 22 mahallede planlı su kesintisi yapılacak",
    "durum": "bekliyor",
    "metin": {},
@@ -38056,8 +38687,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
-     "gerekce": "Su kesintisi haberini doğrudan musluk ve akan su görseliyle destekliyor ancak spesifik bir yer belirtmiyor.",
-     "gorunen": "Mutfak tezgahındaki eviyede musluktan akan su",
+     "gerekce": "Su kesintisi haberini dolaylı olarak temsil eden stok bir görsel, okuru yanıltmıyor ancak spesifik bir çalışma alanını göstermiyor.",
+     "gorunen": "Mutfak lavabosunda akan bir musluk.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 6 < 7"
@@ -38070,12 +38701,18 @@
   },
   "20261128-antalya-polis-amirligi-sinavi-merkezleri-arasinda-yer-aldi-b1785.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:35+03:00",
+   "tarih": "2026-11-29T00:15:20+03:00",
    "baslik": "Antalya, polis amirliği sınavı merkezleri arasında yer aldı",
    "durum": "bekliyor",
-   "metin": {},
+   "metin": {
+    "govde": {
+     "sonra": "Polis Akademisi Başkanlığı ile Anadolu Üniversitesi Rektörlüğü iş birliğinde hayata geçirilen protokol çerçevesinde, 11. Dönem İlk Derece Amirlik Eğitimi Yazılı Sınavı'nın takvimi netleşti. Sınav, 27 Aralık 2026 Pazar günü saat 14.00'te ülke genelindeki altı merkezde eş zamanlı olarak yapılacak.\n\nBelirlenen sınav merkezleri arasında Antalya'da bulunuyor. Sınavın yapılacağı diğer iller ise Ankara, İstanbul Avrupa yakası, İzmir, Malatya ve Sivas olarak açıklandı. Adayların sınava katılım sağlayabilmesi için başvuru işlemlerini 1-4 Aralık 2026 tarihleri arasında tamamlaması şart koşuluyor.\n\nSınav için başvurular Anadolu Üniversitesi'nin internet sistemi üzerinden alınacak. Kayıt sürecinde tercihlerini yapmayan ve işlemlerini tamamlamayan adaylar Sınav Giriş Belgesi alamayacak ve sınava katılamayacak. Süreç içerisinde teknik aksaklık yaşayan adaylar ise üniversitenin duyurulan iletişim kanalları üzerinden destek alabilecek.\n\nSınav sonuçları ile sonraki aşamalarda gerçekleştirilecek Fiziki Yeterlik ve Mülakat Sınavlarına dair tüm duyurular Polis Akademisi Başkanlığı'nın resmî internet adresi üzerinden ilan edilecek."
+    }
+   },
    "metin_mekanik": true,
-   "metin_degisiklikleri": [],
+   "metin_degisiklikleri": [
+    "metin:   → '"
+   ],
    "engeller": [],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
@@ -38087,16 +38724,16 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 6,
-     "gerekce": "Polis amirliği sınavı haberini genel bir sınav/test çözme görseliyle yansıtıyor.",
-     "gorunen": "Fizik sorularının yer aldığı test kağıdı ve kalem tutan bir el",
+     "puan": 5,
+     "gerekce": "Sınav haberini genel olarak temsil ediyor ancak polis amirliği sınavına dair özel bir detay içermiyor.",
+     "gorunen": "Sınav kâğıdı üzerinde kalem tutan bir el.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 6 < 7"
+     "neden": "puan 5 < 7"
     }
    },
    "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
-   "degisiklik_var": false,
+   "degisiklik_var": true,
    "grup": "bekliyor",
    "grup_nedeni": []
   },
@@ -38116,9 +38753,6 @@
     "once": {
      "url": "/images/haber-gorsel/ae3cdd5a045e6109.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Basketbol maçını ve mücadeleyi net şekilde gösteriyor, haberle doğrudan ilgili.",
      "gorunen": "Parkede basketbol mücadelesi veren oyuncular ve top",
@@ -38134,7 +38768,7 @@
   },
   "20261128-akaryakit-fiyatlarinda-1-aralik-itibariyla-vergi-kaynakli-af0f5.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:35+03:00",
+   "tarih": "2026-11-29T00:15:21+03:00",
    "baslik": "Akaryakıt fiyatlarında 1 Aralık itibarıyla vergi kaynaklı artış bekleniyor",
    "durum": "bekliyor",
    "metin": {},
@@ -38151,14 +38785,14 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Akaryakıt fiyatlarını simgeliyor ancak yabancı para/birim formatı ve tabelası içeriyor.",
-     "gorunen": "Dijital akaryakıt fiyat tabelası ve rakamlar",
+     "puan": 2,
+     "gerekce": "Türkiye'deki akaryakıt zammı haberinde yabancı para birimi ve fiyatlandırma içeren bir görsel kullanılması yanıltıcıdır.",
+     "gorunen": "Yabancı bir akaryakıt istasyonundaki fiyat tabelası.",
      "ihlaller": [
       "yabanci_para"
      ],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7; kesin ret: yabanci_para"
+     "neden": "puan 2 < 7; kesin ret: yabanci_para"
     }
    },
    "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
@@ -38168,14 +38802,18 @@
   },
   "20261120-alanyadan-praga-ayak-tenisinde-cifte-gurur-3faeb.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:43+03:00",
+   "tarih": "2026-11-29T00:15:32+03:00",
    "baslik": "Alanya'dan Prag'a ayak tenisinde çifte gurur",
    "durum": "bekliyor",
    "metin": {},
    "metin_mekanik": true,
    "metin_degisiklikleri": [],
    "engeller": [],
-   "reddedilen_duzeltmeler": [],
+   "reddedilen_duzeltmeler": [
+    "metin: Üç→3 (sayı değişti)",
+    "metin: altı→6 (sayı değişti)",
+    "metin: iki bin yirmi altı→2026 (sayı değişti)"
+   ],
    "notlar": [],
    "hassas": false,
    "gorsel": {
@@ -38184,16 +38822,147 @@
      "tur": "tipografik",
      "kredi": "Görsel: Gazete Antalya",
      "neden": "başlık kartı/fotoğrafsız (artık kullanılmıyor)"
-    }
+    },
+    "brief": {
+     "ana_konu": "Alanyalı sporcuların ayak tenisi turnuvasında milli takıma seçilmesi.",
+     "olmasi_gereken": [
+      "ayak tenisi",
+      "sporcular",
+      "file"
+     ],
+     "varliklar": [
+      {
+       "ad": "Semih Yalçın",
+       "tur": "kisi"
+      },
+      {
+       "ad": "Egemen Sevinç",
+       "tur": "kisi"
+      }
+     ],
+     "kacinilacaklar": [
+      "futbol maçı",
+      "tenis raketi"
+     ],
+     "sorgular_en": [
+      "footvolley",
+      "athletes playing",
+      "sports tournament"
+     ],
+     "sorgular_tr": [
+      "ayak tenisi",
+      "sporcular",
+      "milli takım"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "00837e950ece5812",
+      "url": "https://pixabay.com/get/ge5dc71b0e7e3c11d6f9255a44ae410cb7dfd5f9da09ca1aafb91813f267fe645cae72f964ed6c9e2b15656518806a1bb9d427b96ad2e8ecdc6130347b3b31f9d_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyaspor-maci-oncesi-fethiye)"
+     },
+     {
+      "id": "23130f2269138d63",
+      "url": "https://pixabay.com/get/g8de13fe636d242d1afcf7745ed48a709faf0aece56c72ddf528d27ca9f99167864e44a9ca9439851d7040cb63fa7ce68a78e6257c94135387b0325ae1abba536_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Ayak tenisi ile ilgili bir top ancak sporcuların veya turnuva atmosferinin eksikliği nedeniyle sadece dolaylı bir görsel.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "5a83dc6bf40359bf",
+      "url": "https://pixabay.com/get/gd035f9c7f76ad40da9871449adbda507fbbb20b6f4626b5522d518f35892ef228a341cf26c90490a58ab718328718b74c79ead0ef17b0319eacf5b1346dcb1c4_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haberdeki sporcularla ilgisi yok, yaş grubu ve bağlam haberle uyuşmuyor.",
+      "neden": "puan 2 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+     },
+     {
+      "id": "6ac16be97b33a93d",
+      "url": "https://pixabay.com/get/g278eff9323b9233eb2ec29a2e871daaa3570aad1ab0f8c416872d9cccea5fba8aff9ee9e219c28e4812cf69d6149647a20d46f77d55b7ff941471c4222c8af55_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberle tamamen ilgisiz bir spor dalı.",
+      "neden": "puan 0 < 7"
+     },
+     {
+      "id": "f4f17ef35139e164",
+      "url": "https://pixabay.com/get/g79a8f76ecfe29ce45f9f226cb66152947d2714ec78c4ed08e8bc6838db462f0e238a56d560adc35e475e9bc61f8e3a6702c4746504a3aa144aff3c3c7902c339_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Ayak tenisi için gerekli olan fileyi gösteriyor ancak sporcular yok.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "636e7b2f1107f568",
+      "url": "https://pixabay.com/get/g0c79980f33062041bf1312a5d50903001c148d71c655d79e29a45a6b9f4a4e7eba19adfcda0571f0d6450333b975a22c48a1e1b91fc03777e10a476ed2598f31_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Futbol maçı görüntüsü olduğu için brief'teki kaçınılacaklar listesine giriyor.",
+      "neden": "puan 3 < 7"
+     },
+     {
+      "id": "952c8ce101125c97",
+      "url": "https://pixabay.com/get/g6ea0fe2052c9d930189de807c2f12c543fd40766c8085bac7e2f8af37b30bbc6d24e632bf9e597315776af822cd54c49addb042c38a1a1510e67c88fc94c72dd_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Ayak tenisi ile benzer bir ortam ancak haberdeki sporcularla ilgisi yok.",
+      "neden": "puan 4 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+     },
+     {
+      "id": "9fe3d30b63652bb3",
+      "url": "https://pixabay.com/get/g33b70f4de98dc59460bd9dccfee0595e285770d2b71a92e377a590d0f1981311ea6208bbfa99fce4add1ff038827eabb4a6c1ccbaeb26a2cd83e621baa7c236a_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Ayak tenisi (footvolley) aksiyonunu gösteriyor ancak haberdeki sporcular değil.",
+      "neden": "puan 6 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+     },
+     {
+      "id": "d29bdfeb13d9dcca",
+      "url": "https://pixabay.com/get/g0293ce3ada512965089a82640c5be7ad20fa676b1d9994528fc0474f0b990a667f3ed390195ae238bd37c6d7e6701b868bf428167e355f98fabcbc396f8414a9_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haberle ilgisi olmayan bir spor dalı ve uzak çekim.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "958ca4d32f759270",
+      "url": "https://pixabay.com/get/gee6f5390615253cb9452e12e926059ac2fa95f37b2f7ab3cd77cc46615b5f7086aa574b321ae1f1b9f2b9145a55d32bab3c0fc3812dbbeaa4b99cb0ef90832c3_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Ayak tenisi/footvolley aksiyonunu çok iyi yansıtıyor, haberin ruhuna uygun.",
+      "neden": "kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+     },
+     {
+      "id": "ffc89623cfa3ebcc",
+      "url": "https://pixabay.com/get/ga823e77b04c24c0adaa32d6b1edb55195dbca309519779e43f456c23757737dc0f4166486d4ddaffa0c3f93c7346899a88661fe2253ac0f632ad9eeed9a26051_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Tenis raketi kullanılması yasak ve haberle ilgisi yok.",
+      "neden": "puan 0 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Semih Yalçın': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'ayak tenisi': 5 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'sporcular': 12 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
+   ]
   },
   "20261120-alanyadaki-olumlu-tir-kazasinin-ilk-durusmasi-goruldu-3e286.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:44+03:00",
+   "tarih": "2026-11-29T00:15:34+03:00",
    "baslik": "Alanya'daki ölümlü tır kazasının ilk duruşması görüldü",
    "durum": "bekliyor",
    "metin": {},
@@ -38213,18 +38982,136 @@
      "kaynak": "commons",
      "kaynak_karari": "CC0/kamu malı (dünya geneli ya da Türkiye) şablonu yok; şablonlar: Cc-by-sa-4.0, Cc-by-sa-layout",
      "neden": "kaynak/izin yeni kurallara uymuyor: CC0/kamu malı (dünya geneli ya da Türkiye) şablonu yok; şablonlar: Cc-by-sa-4.0, Cc-by-sa-layout"
-    }
+    },
+    "brief": {
+     "ana_konu": "Alanya'daki ölümlü tır kazası davasının ilk duruşması.",
+     "olmasi_gereken": [
+      "adliye binası",
+      "mahkeme salonu girişi"
+     ],
+     "varliklar": [
+      {
+       "ad": "Alanya 3. Ağır Ceza Mahkemesi",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "kaza anı",
+      "yaralılar",
+      "cenaze",
+      "kan"
+     ],
+     "sorgular_en": [
+      "courthouse building",
+      "law court",
+      "justice building"
+     ],
+     "sorgular_tr": [
+      "adliye binası",
+      "Alanya Adliyesi"
+     ],
+     "tarihi_haber": false,
+     "hassas": true
+    },
+    "reddedilen": [
+     {
+      "id": "25959fffabcb08de",
+      "url": "https://pixabay.com/get/g40597b163ed3c979d431d73cfbe64c5ed99fdea0c96d8e19696eca51022dc518e6f03c277c0ecd5985be3e0750c0eb2dd871092a1040f8d7e390c34018c42dc4_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Alanya haberi için yabancı bir ülkeye ait adliye binası ve bayrağı kullanılması okuru yanıltır.",
+      "neden": "puan 3 < 7; kesin ret: baska_sehir, yabanci_bayrak; kesin ret: baska_sehir (munich)"
+     },
+     {
+      "id": "d832c383db39e693",
+      "url": "https://pixabay.com/get/gf3b52baf26bdaecced27b5da885a7afd31e491f865bd558fb7b925eff36e912ae3c47cec94bc30e3ce3d0026616beb3b334034f976378406cbba6973b371b055_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Türk yargısında kullanılmayan Amerikan tarzı hakim tokmağı görseli kullanılmıştır. Genel bir hukuk sembolüdür.",
+      "neden": "puan 4 < 7; kesin ret: hakim_tokmagi"
+     },
+     {
+      "id": "f0cd564b6bb72ace",
+      "url": "https://pixabay.com/get/gf86bf8f82a9be5d04940ac5a896413d5a98eb10ac09767b7a6c34f1da34a19c4bfbb7d7e7a9e25e659d9b828de2bb7ef_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Alanya haberi için İngiltere'deki bir adliye binasının kullanılması coğrafi olarak yanlıştır.",
+      "neden": "puan 3 < 7; kesin ret: baska_sehir"
+     },
+     {
+      "id": "f5a8c87e9fbaf642",
+      "url": "https://pixabay.com/get/gfb652edd8fa9d3ff2e92d7a9099dd7f68c8556ab1ce26a0b6d34739d31dc8d554381fbc8f2b0e3152bf514a037ca3f9e8cd096acd69a1a922d370b21fdd62ce6_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Alanya haberi için Almanya'daki bir adliye binasının kullanılması coğrafi olarak yanlıştır.",
+      "neden": "puan 3 < 7; kesin ret: baska_sehir"
+     },
+     {
+      "id": "8b85e62e66b9ce7a",
+      "url": "https://pixabay.com/get/g5c3f77462095d4b10d63d313e7ed4b4007312914e396e148f1dc3bf016ead461f19c5ef96f16dc99c5c7292e826faaf10dbfaece6c2376fc9178e7227f840795_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Hukuk ve adaletle ilgili genel bir semboldür, doğrudan Alanya Adliyesi'ni göstermese de konuyla dolaylı ilgilidir.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "a8703977a4249901",
+      "url": "https://pixabay.com/get/g4c948a9d159f075ad3fab4fe56fb9700c302815cff1b65e7ef18f303648834e8f851b1a194091022e251ab83f6f53b85c88585645f46dac9431aa3d2d4a35eca_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Alanya haberi için yabancı bir ülkeye ait mimari detay kullanılması uygun değildir.",
+      "neden": "puan 3 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (brussels, bruksel)"
+     },
+     {
+      "id": "bb3dfbc95d09d0ec",
+      "url": "https://pixabay.com/get/g49a87cdc11728b632b33a5b59cc1a0d4c1cab9c50fa41de8e605f21115a8eea91464b13ab87c9c6839e0e42b1c1ee5a30fb6f793689ea482cd3f9de1edd6cae3_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Hukuk ve adaletle ilgili genel bir semboldür, konuyla dolaylı ilgilidir.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "f6583dabf37f9f4e",
+      "url": "https://pixabay.com/get/gbbe63a591b7b91b27c0d83577425896b2d3547a26464f454c50314abcae5794bb929904836ab81fb4722522f666cdcb5e1066d8bb76dda3760b6a787b909ce44_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Alanya haberi için yabancı bir ülkeye ait adliye binası kullanılması yanlıştır.",
+      "neden": "puan 3 < 7; kesin ret: baska_sehir"
+     },
+     {
+      "id": "7a9cbedeb5d8f7df",
+      "url": "https://pixabay.com/get/gc10f9785b43a7cc506b65edac9d201fa6b3e71db7d797d3fb18500516c30e633935cf84733799c54da6b6ac1671bebbfac91d0bdce3e7e80be3b8e8cbcc7400d_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Hangi binaya ait olduğu belirsiz, genel bir mimari detaydır. Haberle doğrudan bir bağı yoktur.",
+      "neden": "puan 3 < 7"
+     },
+     {
+      "id": "444c00631d350f57",
+      "url": "https://pixabay.com/get/g0ad935adf962e6f6b530645faa03dd41d0e26df843dedb24668ce3d483cd68eab8c2ad7280d8a8bf316da003bdf38bd5_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Türk yargısında kullanılmayan hakim tokmağı içerdiği için puanı düşüktür.",
+      "neden": "puan 4 < 7; kesin ret: hakim_tokmagi"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'adliye binası': 11 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "tek",
    "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)",
     "ölüm/suç/intihar/çocuk haberi"
    ]
   },
   "20261120-alanyada-evinde-bicaklanan-moldovali-kadin-hayatini-kaybetti-26cca.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:44+03:00",
+   "tarih": "2026-11-29T00:15:34+03:00",
    "baslik": "Alanya'da evinde bıçaklanan Moldovalı kadın hayatını kaybetti",
    "durum": "bekliyor",
    "metin": {},
@@ -38242,18 +39129,146 @@
      "kaynak": "unsplash",
      "kaynak_karari": "Unsplash (kullanılmıyor)",
      "neden": "kaynak/izin yeni kurallara uymuyor: Unsplash (kullanılmıyor)"
-    }
+    },
+    "brief": {
+     "ana_konu": "Alanya'da bir kadının evinde bıçaklanarak öldürülmesi.",
+     "olmasi_gereken": [
+      "polis şeridi",
+      "olay yeri inceleme ekibi",
+      "apartman binası"
+     ],
+     "varliklar": [
+      {
+       "ad": "Alanya",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "ceset",
+      "bıçak",
+      "kan",
+      "şüpheli",
+      "mağdur"
+     ],
+     "sorgular_en": [
+      "police tape",
+      "crime scene investigation",
+      "residential building"
+     ],
+     "sorgular_tr": [
+      "polis şeridi",
+      "olay yeri inceleme",
+      "apartman"
+     ],
+     "tarihi_haber": false,
+     "hassas": true
+    },
+    "reddedilen": [
+     {
+      "id": "49b3c689112ab5d7",
+      "url": "https://pixabay.com/get/g5b4cb4e4c00bc6535b267fb3c0cf6dd414e7e6148c40c86d3c694d4047fb3f9050b6cd50af2d915f64b2a6248753ed2fde9f492f43cf6f84bd3fc5e24d195866_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261121-alanya-kestelde-daire-yangini-c)"
+     },
+     {
+      "id": "c90d442273800368",
+      "url": "https://pixabay.com/get/g6f07570f9e36dd8f9beefc49c8d5513f27aa27606d994a18c49f8849ecb196f9733c3a632d00edea5b28f5c1d9335997baa3c744cfd53fe8dcc76a6711ad7f16_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Polis şeridi ve araç genel bir asayiş görüntüsü sunuyor ancak yabancı dildeki şerit yazısı nedeniyle puan kırdım.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "2df87508462abb78",
+      "url": "https://pixabay.com/get/gbe95983f1f08a7d25770699a6b35448d95ceaaecdd365089513495830d943f51c1208c38ce0af629dd576054ae4a54f916b0d3854febcd86680ac6ab5ea4ea0b_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Minyatür figürler ve emoji kullanımı haberin ciddiyetiyle bağdaşmıyor, kaçınılacak unsurlar içeriyor.",
+      "neden": "puan 2 < 7; kesin ret: kacinilacak"
+     },
+     {
+      "id": "68ec9c633e6c0ca4",
+      "url": "https://pixabay.com/get/g537017f635a47f480f082808ae1cdacc78195e22bb6e70a02ed580e7b3bed2d103b956c2ebe6de93b8e16772a3744e600467ffe9ebe5c43984bf5bc39079d339_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Sadece polis şeridi görünüyor, haberin içeriğiyle çok dolaylı bir bağ kuruyor.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "eed779c1d45e3ad4",
+      "url": "https://pixabay.com/get/g7aa665fe1586e268d82e61dc1f2b69a078f5530e545bda7e494e24d38b9b6b5f56d7ebbdcc3162bc41b083b8df114e7d7cad995f2518c6458d3193fb91173adb_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Brief'te kaçınılması istenen bıçak görseli doğrudan yer alıyor.",
+      "neden": "puan 1 < 7; kesin ret: kacinilacak"
+     },
+     {
+      "id": "2c5738a607d202f5",
+      "url": "https://pixabay.com/get/g4f7e92d3c1713a3ab36e283900254a10d46fa237b4515b41a06250e9efb840fdffe68ecf4fdec49c17c3fd3ee83c11503dd3a7561779135561c2fadd67f9deb8_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Apartman binası ihtiyacını karşılıyor ancak Alanya'ya ait olmadığı çok belirgin.",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "a6d7c2e2e764326c",
+      "url": "https://pixabay.com/get/ge27cf9731e27c9a50716c7031708b82c8360a0ba6efc0e950148a82f06ffab87b59997ce0401337913833f391a1cc31f311166dc4e3d7bdd49d10b6112718a94_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Yabancı polis üniforması ve yabancı dilde şerit içeriyor, haberle doğrudan ilgisi zayıf.",
+      "neden": "puan 3 < 7; kesin ret: yabanci_polis"
+     },
+     {
+      "id": "2391543d3ff21851",
+      "url": "https://pixabay.com/get/g28e4db4090f25fb53fe14f79b171a443a08991d98fe6ce6bf591a29448dd5762b35eb585bb436cf9fe9d2cf150cee3333370aac3c02d477ee1a379b2425563bb_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberle tamamen ilgisiz, kurgusal ve yanıltıcı bir görsel.",
+      "neden": "puan 0 < 7"
+     },
+     {
+      "id": "c17f03bb59ea4f6d",
+      "url": "https://pixabay.com/get/g73f3b313e83c120a9eb3fa4887c1ba6f8b905f68e30eba80fad328ac8cacdde3b43c1db2139035a47589cf5dfaf84f017f0fe9da4eb143d1afba5109aedc56af_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Apartman binası ihtiyacını karşılıyor ancak çok genel bir stok fotoğraf.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "66997882dee028f4",
+      "url": "https://pixabay.com/get/gda5c3851cbba1bb9f927265f3f6903dbd003189cf684091ea455bad38f7176bb693aac3792961ea323ffa4d4a5f389deb6f5721cb9e3cc521c0e6501087f12e9_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberin konusuyla hiçbir ilgisi olmayan, oyuncak figürlerden oluşan bir görsel.",
+      "neden": "puan 1 < 7"
+     },
+     {
+      "id": "cc2a996d573a75dd",
+      "url": "https://pixabay.com/get/gb2cdd9336757b2714368760c4abfaa71ccdb7ae86a00d6170435e3457653e4295bbb69d8756bf5822120b5e64870744daa919c260358ab9759f4e56ca0d64c06_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberin ciddiyetine uygun olmayan, oyuncak figür içeren bir görsel.",
+      "neden": "puan 1 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Alanya': 1 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'olay yeri inceleme': 5 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "tek",
    "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)",
     "ölüm/suç/intihar/çocuk haberi"
    ]
   },
   "20261120-alanya-yatirimlarinda-siyasi-denge-ozcelik-ve-ozdemir-bir-ar-b8511.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:44+03:00",
+   "tarih": "2026-11-29T00:15:34+03:00",
    "baslik": "Alanya yatırımlarında siyasi denge: Özçelik ve Özdemir bir araya gelecek mi?",
    "durum": "bekliyor",
    "metin": {},
@@ -38275,16 +39290,156 @@
      "kaynak": "unsplash",
      "kaynak_karari": "Unsplash (kullanılmıyor)",
      "neden": "kaynak/izin yeni kurallara uymuyor: Unsplash (kullanılmıyor)"
-    }
+    },
+    "brief": {
+     "ana_konu": "Alanya'nın altyapı ve yatırım projeleri için yerel yönetimler arasındaki iş birliği arayışı.",
+     "olmasi_gereken": [
+      "belediye binası",
+      "şehir merkezi tabelası",
+      "altyapı çalışması"
+     ],
+     "varliklar": [
+      {
+       "ad": "Alanya Belediyesi",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Antalya Büyükşehir Belediyesi",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Osman Tarık Özçelik",
+       "tur": "kisi"
+      },
+      {
+       "ad": "Büşra Özdemir",
+       "tur": "kisi"
+      }
+     ],
+     "kacinilacaklar": [
+      "seçim sandığı",
+      "miting alanı"
+     ],
+     "sorgular_en": [
+      "Alanya city hall",
+      "urban infrastructure construction",
+      "city council meeting"
+     ],
+     "sorgular_tr": [
+      "Alanya Belediyesi",
+      "Alanya şehir merkezi",
+      "altyapı çalışması"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "232a1f67f003ec39",
+      "url": "https://pixabay.com/get/g0d287af9040c209a9b1dfac6982d52c119a72364ccc119dee4a06f04d9b446f0f3730ec0de76deef7eafa5154915e3d6f6a46d11f0670390be3e7e7859a104c2_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-dertour-2027-yaz-sezonunda-alan)"
+     },
+     {
+      "id": "ba412211ec7dfba8",
+      "url": "https://pixabay.com/get/g6a5e34de1601d514888c25cd4c82cd03c8d8d2fdb50667dee1fa9f010669af75f87075f07f9d89a138d858fd0288ebd280a93785658f68dc0736ec2bbdd4ec1c_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Alanya ile ilgisi olmayan, Avrupa'da bir şehirde çekilmiş tarihi bir bina. Haberle doğrudan bir bağı yok.",
+      "neden": "puan 2 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (cesme)"
+     },
+     {
+      "id": "7bf2f54f2209335d",
+      "url": "https://pixabay.com/get/ge939ba74e4a232bf757edb7f90e70a0c1c1d25f1efd6479bf16455536afcb3e570c001a443903feb8c24e76df4cd0d0fa877267ff6184162cbf96db634c7dd07_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Alanya'da tren hattı bulunmamaktadır, haberin konusuyla çelişmektedir. Sadece genel bir inşaat/altyapı havası veriyor.",
+      "neden": "puan 3 < 7"
+     },
+     {
+      "id": "6bfa56a51341331e",
+      "url": "https://pixabay.com/get/gfc1f43964b12879edca3747b3c4c26573d010cb2da76974de7b3c190433755f4cee2f836651a947dad8a864246f89f32587496f1e86bb8ee1e9ec3cccae426b9_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Alanya ile hiçbir ilgisi olmayan, Romanya'dan bir şehir merkezi görüntüsü. Haberle alakasız.",
+      "neden": "puan 2 < 7; kesin ret: baska_sehir"
+     },
+     {
+      "id": "03741f70b925103d",
+      "url": "https://pixabay.com/get/g8824cad61b41376d9ca9793893d7ad3c50cfd2d8a54cb9fadff7875c3791fa896daba4a6e647a24c28e8b52d8762536e8370a5d16d9fa5de9c1ca08feb37cbbe_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Altyapı ve yatırım projeleri için genel bir görsel olarak kullanılabilir ancak Alanya'ya ait değil.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "31c4acf41f049c81",
+      "url": "https://pixabay.com/get/g940a78fc728f17303725f514d17ec3e60ad13ff2acba0e648ba0a2449b6e836c1fae13ae3a3ab2ea4b18f0cae620ee3252f9cddea117da10f6816b9cfef6a0e8_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberin konusu olan siyasi denge ve altyapı yatırımlarıyla hiçbir ilgisi olmayan, tamamen alakasız bir görsel.",
+      "neden": "puan 1 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+     },
+     {
+      "id": "4445a5d000f2f8c4",
+      "url": "https://pixabay.com/get/gf721ecf471bddf8e2f3db5652317b93d87c3064edbdd830b0aefbcad719f1d9af270cce35458a22ced51e8f14feff784b94bae72fd426f428ad645e2abda7328_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Alanya haberi için tamamen yanlış bir şehir silueti. Haberle ilgisi yok.",
+      "neden": "puan 2 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (londra)"
+     },
+     {
+      "id": "7d8008ee9d86a56f",
+      "url": "https://pixabay.com/get/gf11c3579ef8c4251ec30b92261dac7a10f1fbc37ce3aa8bd8640dc89de43f2a49169c52eb7d57e581e630db1a0afd2592d2f6f78d901f8d877560028e3ddba0d_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Altyapı ve yatırım temasına dolaylı olarak uyuyor ancak Alanya ile ilgisi yok.",
+      "neden": "puan 4 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+     },
+     {
+      "id": "3501a93ff123e29c",
+      "url": "https://pixabay.com/get/g2dcb5b108d21abdd93c4d991b3fba44cc9469e81b752e03cecc9a9484e4ebaee47cb01cdf5bad0545139a235eca380f5_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Yabancı bir ülkenin parlamento binası. Türkiye'deki yerel yönetim haberinde kullanılması yanıltıcıdır.",
+      "neden": "puan 3 < 7; kesin ret: yabanci_kurum"
+     },
+     {
+      "id": "b10751baaa3a4aea",
+      "url": "https://pixabay.com/get/g0072a5c881cd4796a7575db5cd1ded629479d392d816297b818910562d3a97033124443db8816c1521cf0824d1816fe267a4b79de9987326536eeae15e73db22_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Alanya'daki altyapı ve belediye yatırımlarıyla ilgisi olmayan, mimari bir yapı görseli.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "038bc9f4d09b1320",
+      "url": "https://pixabay.com/get/gb90a4413096976669708f1687534cdc039ae286363b8e3e1667e5a15f59f2946b1166a5042e74180aaa289e82123548a466046babf155c8495597cb28ed88c2c_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Altyapı ve yatırım projeleri için genel bir görsel olarak kullanılabilir, konuyla dolaylı olarak ilgili.",
+      "neden": "puan 6 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Alanya Belediyesi': 13 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'Antalya Büyükşehir Belediyesi': 11 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'Alanya Belediyesi': 13 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'Alanya şehir merkezi': 13 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": true,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "grup": "tek",
+   "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
+   ]
   },
   "20261120-alanya-seralarinda-yapay-zeka-donemi-ilac-maliyetleri-dusuyo-04059.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:46+03:00",
+   "tarih": "2026-11-29T00:15:36+03:00",
    "baslik": "Alanya seralarında yapay zeka dönemi: İlaç maliyetleri düşüyor",
    "durum": "bekliyor",
    "metin": {
@@ -38335,7 +39490,7 @@
   },
   "20261120-alanya-meclisinde-koltuklar-miniklere-kaldi-9e90b.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:47+03:00",
+   "tarih": "2026-11-29T00:15:37+03:00",
    "baslik": "Alanya Meclisi'nde koltuklar miniklere kaldı",
    "durum": "bekliyor",
    "metin": {},
@@ -38364,7 +39519,7 @@
   },
   "20261120-alanya-kizilay-subesinden-ihtiyac-sahibi-ailelere-destek-eli-533a2.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:47+03:00",
+   "tarih": "2026-11-29T00:15:37+03:00",
    "baslik": "Alanya Kızılay Şubesi'nden İhtiyaç Sahibi Ailelere Destek Eli",
    "durum": "bekliyor",
    "metin": {
@@ -38398,7 +39553,7 @@
   },
   "20261120-alanya-alaaddin-keykubat-universitesi-disiplinlerarasi-bilim-6e187.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:47+03:00",
+   "tarih": "2026-11-29T00:15:37+03:00",
    "baslik": "Alanya Alaaddin Keykubat Üniversitesi Disiplinlerarası Bilim Sıralaması'nda Yükseldi",
    "durum": "bekliyor",
    "metin": {
@@ -38432,7 +39587,7 @@
   },
   "20261120-2026-tus-2-donem-ek-yerlestirme-tercih-sureci-basladi-55039.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:47+03:00",
+   "tarih": "2026-11-29T00:15:37+03:00",
    "baslik": "2026-TUS 2. dönem ek yerleştirme tercih süreci başladı",
    "durum": "bekliyor",
    "metin": {},
@@ -38459,7 +39614,7 @@
   },
   "20261119-yeni-partiden-antalyadaki-siyasi-gecislere-tepki-393fc.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:48+03:00",
+   "tarih": "2026-11-29T00:15:38+03:00",
    "baslik": "Yeni Parti'den Antalya'daki siyasi geçişlere tepki",
    "durum": "bekliyor",
    "metin": {},
@@ -38486,7 +39641,7 @@
   },
   "20261119-yeni-parti-alanya-ilce-baskani-bulent-kandemir-ameliyat-oldu-e5177.md": {
    "surum": "t2",
-   "tarih": "2026-11-28T23:31:48+03:00",
+   "tarih": "2026-11-29T00:15:38+03:00",
    "baslik": "Yeni Parti Alanya İlçe Başkanı Bülent Kandemir ameliyat oldu",
    "durum": "bekliyor",
    "metin": {},
@@ -38510,20 +39665,307 @@
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
+  },
+  "20261128-aliye-cosardan-cakirlardaki-toki-projesine-taskin-uyarisi-09da4.md": {
+   "surum": "t2",
+   "tarih": "2026-11-29T00:15:21+03:00",
+   "baslik": "Aliye Coşar'dan Çakırlar'daki TOKİ projesine taşkın uyarısı",
+   "durum": "bekliyor",
+   "metin": {
+    "govde": {
+     "sonra": "Yeni Parti Antalya Milletvekili Aliye Coşar, Konyaaltı ilçesi Çakırlar Mahallesi'nde Çandır Çayı yatağı üzerinde yapılması planlanan 4 bin 570 konutluk Toplu Konut İdaresi Başkanlığı projesine tepki gösterdi. AFAD ve Devlet Su İşleri raporlarında taşkın riskine dikkat çekildiğini belirten Coşar, proje nedeniyle yaşanabilecek can ve mal kayıplarına karşı uyarıda bulundu.\n\nCoşar, TBMM Plan ve Bütçe Komisyonu'nda yaptığı konuşmada, Antalya'daki projeyi gündeme taşıdı. Bölgede taşkın ve zemin riskleri bulunduğunu ifade eden Coşar, AFAD ve Devlet Su İşleri raporlarının yanı sıra meslek odalarının da proje hakkındaki görüşlerini dile getirdiğini kaydetti. Projeye ilişkin ÇED olumlu kararının yargı süreci sonucunda iptal edildiğini hatırlatan Coşar, buna rağmen yeniden ÇED süreci başlatılarak inşaat faaliyetlerine geçilmesine tepki gösterdi ve risklerin göz ardı edildiğini savundu.\n\nTürkiye'de dere yatakları üzerine inşa edilen projelerde yaşanan taşkınlar nedeniyle geçmişte can ve mal kayıpları meydana geldiğine dikkat çeken Coşar, benzer acı olayların yaşanmaması için yetkililere çağrıda bulundu. Coşar, geçmişteki hatalardan ders çıkarılması gerektiğini vurgulayarak projedeki ısrarın nedenini sordu."
+    }
+   },
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [
+    "metin: Komisyonunda → Komisyonu'nda"
+   ],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/063f6407f1d8ab11.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "TOKİ projesini temsil eden genel bir inşaat görseli, haberin içeriğiyle dolaylı olarak ilgili.",
+     "gorunen": "İnşaat alanındaki iki kule vinç.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 6 < 7"
+    }
+   },
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
+   "degisiklik_var": true,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261119-unlulerin-antalya-tatili-murat-yildirim-ailesiyle-belekte-eg-17b8a.md": {
+   "surum": "t2",
+   "tarih": "2026-11-29T00:16:44+03:00",
+   "baslik": "Ünlülerin Antalya tatili: Murat Yıldırım ailesiyle Belek'te eğlendi",
+   "durum": "bekliyor",
+   "metin": {
+    "etiketler": {
+     "once": [
+      "Murat Yildirim",
+      "The Land of Legends Tema Park"
+     ],
+     "sonra": [
+      "Murat Yıldırım",
+      "The Land of Legends Tema Park"
+     ]
+    }
+   },
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [
+    "etiket: Murat Yildirim → Murat Yıldırım"
+   ],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "adres": {
+    "once": "/haber/20261119-unlulerin-antalya-tatili-murat-yildirim-ailesiyle-belekte-eg-17b8a/",
+    "sonra": "/haber/20261119-unlulerin-antalya-tatili-murat-yildirim-ailesiyle-belekte-17b8a/"
+   },
+   "gorsel": {
+    "once": {
+     "url": "https://images.unsplash.com/photo-1775314054195-85f31de0c944?fm=jpg&q=80&w=1600&fit=max",
+     "tur": "arsiv",
+     "kredi": "Fotoğraf: Euronewsweek Media / Unsplash",
+     "kaynak": "unsplash",
+     "kaynak_karari": "Unsplash (kullanılmıyor)",
+     "neden": "kaynak/izin yeni kurallara uymuyor: Unsplash (kullanılmıyor)"
+    }
+   },
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
+   "degisiklik_var": true,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261119-uluslararasi-heyetten-cw-enerji-tesislerine-ziyaret-dc6e5.md": {
+   "surum": "t2",
+   "tarih": "2026-11-29T00:16:46+03:00",
+   "baslik": "Uluslararası heyetten CW Enerji tesislerine ziyaret",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "https://images.unsplash.com/photo-1655300256335-beef51a914fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTE5NDg2fDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwaG91c2UlMjByb29mJTIwc29sYXJ8ZW58MXwwfHx8MTc5NDE1MzgyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+     "tur": "arsiv",
+     "kredi": "Fotoğraf: Watt A Lot / Unsplash",
+     "kaynak": "unsplash",
+     "kaynak_karari": "Unsplash (kullanılmıyor)",
+     "neden": "kaynak/izin yeni kurallara uymuyor: Unsplash (kullanılmıyor)"
+    }
+   },
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261119-turist-rehberleri-antalya-zirvesinde-bulustu-4b07f.md": {
+   "surum": "t2",
+   "tarih": "2026-11-29T00:16:47+03:00",
+   "baslik": "Turist Rehberleri Antalya Zirvesinde Buluştu",
+   "durum": "bekliyor",
+   "metin": {
+    "title": {
+     "once": "Turist Rehberleri Antalya Zirvesinde Buluştu",
+     "sonra": "Turist rehberleri Antalya zirvesinde buluştu"
+    },
+    "ozet": {
+     "once": "Kültür ve Turizm Bakanlığının davetiyle Antalya'da temaslarda bulunan oda başkanları, ARO üyeleriyle istişare toplantısında bir araya geldi.",
+     "sonra": "Kültür ve Turizm Bakanlığı'nın davetiyle Antalya'da temaslarda bulunan oda başkanları, ARO üyeleriyle istişare toplantısında bir araya geldi."
+    },
+    "govde": {
+     "sonra": "Küresel iklim zirvesi COP31 dolayısıyla Kültür ve Turizm Bakanlığı'nın davetlisi olarak Antalya'da bulunan Başkan Abdulkadir Tanrıdağlı ile İstanbul Turist Rehberleri Odası Başkanı Selçuk Eracun, Antalya Turist Rehberleri Odası üyeleriyle düzenlenen istişare toplantısında bir araya geldi.\n\nTurizm sektörünün sahadaki önemli temsilcileri olan turist rehberlerinin yoğun ilgi gösterdiği buluşmada, mesleğin mevcut sorunları, sahada karşılaşılan zorluklar ve çözüm önerileri detaylı şekilde ele alındı. Görüşme boyunca rehberlerin mesleki gelişimini destekleyecek yeni eğitim modelleri de masaya yatırıldı.\n\nToplantıda ayrıca sürdürülebilir turizm uygulamaları ve odalar arası iş birliğinin güçlendirilmesine yönelik karşılıklı fikir alışverişinde bulunuldu. Sektör temsilcileri, Antalya'daki bu buluşmanın mesleki dayanışmayı artıracağını belirtti."
+    }
+   },
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [
+    "baslik: Rehberleri → rehberleri",
+    "baslik: Zirvesinde → zirvesinde",
+    "baslik: Buluştu → buluştu",
+    "spot: Bakanlığının → Bakanlığı'nın",
+    "metin: Bakanlığının → Bakanlığı'nın"
+   ],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "https://images.unsplash.com/photo-1679205691826-9157415559c2?fm=jpg&q=80&w=1600&fit=max",
+     "tur": "arsiv",
+     "kredi": "Fotoğraf: Mars Plex / Unsplash",
+     "kaynak": "unsplash",
+     "kaynak_karari": "Unsplash (kullanılmıyor)",
+     "neden": "kaynak/izin yeni kurallara uymuyor: Unsplash (kullanılmıyor)"
+    }
+   },
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
+   "degisiklik_var": true,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261119-trendyoldan-antalyadaki-cop31de-surdurulebilirlik-hamlesi-1e2cf.md": {
+   "surum": "t2",
+   "tarih": "2026-11-29T00:16:49+03:00",
+   "baslik": "Trendyol'dan Antalya'daki COP31'de sürdürülebilirlik hamlesi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "https://images.unsplash.com/photo-1763568258286-721c164171e0?fm=jpg&q=80&w=1600&fit=max",
+     "tur": "arsiv",
+     "kredi": "Fotoğraf: Daniil Komov / Unsplash",
+     "kaynak": "unsplash",
+     "kaynak_karari": "Unsplash (kullanılmıyor)",
+     "neden": "kaynak/izin yeni kurallara uymuyor: Unsplash (kullanılmıyor)"
+    }
+   },
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261119-muratpasa-belediye-baskani-umit-uysaldan-dikkat-ceken-paylas-093b6.md": {
+   "surum": "t2",
+   "tarih": "2026-11-29T00:16:53+03:00",
+   "baslik": "Muratpaşa Belediye Başkanı Ümit Uysal'dan dikkat çeken paylaşım",
+   "durum": "bekliyor",
+   "metin": {
+    "etiketler": {
+     "once": [
+      "Umit Uysal",
+      "Muratpasa Belediyesi",
+      "Antalya Buyuksehir Belediyesi"
+     ],
+     "sonra": [
+      "Ümit Uysal",
+      "Muratpaşa Belediyesi",
+      "Antalya Büyükşehir Belediyesi"
+     ]
+    }
+   },
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [
+    "etiket: Umit Uysal → Ümit Uysal",
+    "etiket: Muratpasa Belediyesi → Muratpaşa Belediyesi",
+    "etiket: Antalya Buyuksehir Belediyesi → Antalya Büyükşehir Belediyesi"
+   ],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "adres": {
+    "once": "/haber/20261119-muratpasa-belediye-baskani-umit-uysaldan-dikkat-ceken-paylas-093b6/",
+    "sonra": "/haber/20261119-muratpasa-belediye-baskani-umit-uysaldan-dikkat-ceken-093b6/"
+   },
+   "gorsel": {
+    "once": {
+     "url": "https://images.unsplash.com/photo-1521791055366-0d553872125f?fm=jpg&q=80&w=1600&fit=max",
+     "tur": "arsiv",
+     "kredi": "Fotoğraf: Cytonn Photography / Unsplash",
+     "kaynak": "unsplash",
+     "kaynak_karari": "Unsplash (kullanılmıyor)",
+     "neden": "kaynak/izin yeni kurallara uymuyor: Unsplash (kullanılmıyor)"
+    }
+   },
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
+   "degisiklik_var": true,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261119-manavgat-yolunda-seyir-halindeki-araca-yorgun-mermi-isabet-e-d5cae.md": {
+   "surum": "t2",
+   "tarih": "2026-11-29T00:16:55+03:00",
+   "baslik": "Manavgat yolunda seyir halindeki araca yorgun mermi isabet etti",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "adres": {
+    "once": "/haber/20261119-manavgat-yolunda-seyir-halindeki-araca-yorgun-mermi-isabet-e-d5cae/",
+    "sonra": "/haber/20261119-manavgat-yolunda-seyir-halindeki-araca-yorgun-mermi-isabet-d5cae/"
+   },
+   "gorsel": {
+    "once": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Emergency_Ambulance_%28Sa%C4%9Fl%C4%B1k_Bakanl%C4%B1%C4%9F%C4%B1%29_%28T%C3%BCrkiye%29.jpg",
+     "tur": "arsiv",
+     "kredi": "Fotoğraf: Zalasem1 / Wikimedia Commons (CC BY 4.0)",
+     "kaynak": "commons",
+     "kaynak_karari": "CC0/kamu malı (dünya geneli ya da Türkiye) şablonu yok; şablonlar: Cc-by-4.0, Cc-by-layout",
+     "neden": "kaynak/izin yeni kurallara uymuyor: CC0/kamu malı (dünya geneli ya da Türkiye) şablonu yok; şablonlar: Cc-by-4.0, Cc-by-layout"
+    }
+   },
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
+   "degisiklik_var": true,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261119-kumlucada-ureticilere-dijital-sensor-destegi-saglandi-43c43.md": {
+   "surum": "t2",
+   "tarih": "2026-11-29T00:16:57+03:00",
+   "baslik": "Kumluca'da üreticilere dijital sensör desteği sağlandı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Cherry-Tomatoes-Greenhouse-Sitia-Crete-Greece-3.jpg",
+     "tur": "arsiv",
+     "kredi": "Fotoğraf: Petro Stelte / Wikimedia Commons (CC BY-SA 4.0)",
+     "kaynak": "commons",
+     "kaynak_karari": "CC0/kamu malı (dünya geneli ya da Türkiye) şablonu yok; şablonlar: Cc-by-sa-4.0, Cc-by-sa-layout",
+     "neden": "kaynak/izin yeni kurallara uymuyor: CC0/kamu malı (dünya geneli ya da Türkiye) şablonu yok; şablonlar: Cc-by-sa-4.0, Cc-by-sa-layout"
+    }
+   },
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-11-28T23:36:06+03:00",
-  "islenen": 333,
+  "guncelleme": "2026-11-29T00:21:53+03:00",
+  "islenen": 341,
   "toplu_grup": 45,
-  "tek_tek_grup": 256,
-  "degisiklik_yok": 24,
-  "gorsel_yenilenen": 124,
-  "yayindan_kaldirilacak": 129,
+  "tek_tek_grup": 265,
+  "degisiklik_yok": 20,
+  "gorsel_yenilenen": 126,
+  "yayindan_kaldirilacak": 136,
   "gorsel_korunan": 48,
   "karantina_onerisi": 5,
-  "adres_degisen": 61,
-  "bekleyen": 32,
+  "adres_degisen": 64,
+  "bekleyen": 31,
   "uygulanan": 1
  }
 }
