@@ -44,8 +44,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyadaki-siyasi-gecislere-unsaldan-tepki-ilkeler-degismez
 bekleme:
   ilk: '2026-11-28T18:17:39+03:00'
-  deneme: 0
-  sonraki: '2026-11-28T20:17:39+03:00'
+  deneme: 1
+  sonraki: '2026-11-29T00:17:39+03:00'
   brief:
     ana_konu: Antalya Büyükşehir Belediye Meclis Üyesi Müge Gezginci Ünsal'ın istifa açıklaması
     olmasi_gereken:

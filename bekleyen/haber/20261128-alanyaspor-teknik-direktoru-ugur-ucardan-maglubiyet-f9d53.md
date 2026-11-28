@@ -43,8 +43,8 @@ kaynak: Antalya Haber - Kanal V
 kaynak_url: https://www.kanalv.com.tr/ugur-ucar-son-dakikalarda-yasadigimiz-kayiplarin-ustesinden-gelecegiz
 bekleme:
   ilk: '2026-11-28T17:47:40+03:00'
-  deneme: 0
-  sonraki: '2026-11-28T19:47:40+03:00'
+  deneme: 1
+  sonraki: '2026-11-28T23:47:40+03:00'
   brief:
     ana_konu: Alanyaspor teknik direktörü maç sonrası basın toplantısında konuşuyor.
     olmasi_gereken:
