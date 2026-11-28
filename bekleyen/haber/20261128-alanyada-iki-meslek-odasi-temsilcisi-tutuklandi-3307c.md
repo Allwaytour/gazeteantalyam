@@ -42,8 +42,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanyadaki-iki-oda-temsilcisi-cezaevine-gonderildi
 bekleme:
   ilk: '2026-11-28T15:17:38+03:00'
-  deneme: 0
-  sonraki: '2026-11-28T17:17:38+03:00'
+  deneme: 1
+  sonraki: '2026-11-28T21:17:38+03:00'
   brief:
     ana_konu: Alanya'da iki oda temsilcisinin tutuklanması olayı
     olmasi_gereken:
