@@ -41,8 +41,8 @@ kaynak: Hürriyet
 kaynak_url: https://www.hurriyet.com.tr/gundem/antalyada-gogsunden-bicaklanan-genc-hayatini-kaybetti-olmeden-katilinin-ismini-verdi-43394384
 bekleme:
   ilk: '2026-11-28T15:45:53+03:00'
-  deneme: 1
-  sonraki: '2026-11-28T21:45:53+03:00'
+  deneme: 2
+  sonraki: '2026-11-29T03:45:53+03:00'
   brief:
     ana_konu: Korkuteli'nde yaşanan bıçaklı olay ve polis soruşturması
     olmasi_gereken:

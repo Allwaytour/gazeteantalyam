@@ -43,8 +43,8 @@ kaynak: Antalyam.com
 kaynak_url: https://antalyam.com/detay/antalyaspora-erol-bulut-faturasi
 bekleme:
   ilk: '2026-11-28T19:46:26+03:00'
-  deneme: 0
-  sonraki: '2026-11-28T21:46:26+03:00'
+  deneme: 1
+  sonraki: '2026-11-29T01:46:26+03:00'
   brief:
     ana_konu: Antalyaspor kulübü hakkında Tahkim Kurulu'nun verdiği tazminat kararı
     olmasi_gereken:

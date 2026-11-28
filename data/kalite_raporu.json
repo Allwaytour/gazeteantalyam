@@ -1574,6 +1574,27 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-11-28T21:45:04+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Antalya'da Holodomor kurbanları anıldı",
+     "kaynak": "Kırım Haber Ajansı",
+     "url": "https://www.qha.com.tr/gundem/antalya-da-holodomor-kurbanlari-anildi-tarihsel-hafiza-gelecek-kusaklara-aktarilmali-538832"
+    }
+   ],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 5
   }
  ],
  "haberler": [
@@ -6538,6 +6559,72 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 01:15)"
+  },
+  {
+   "tarih": "2026-11-28T21:49:22+03:00",
+   "baslik": "Antalya'da Holodomor kurbanları anıldı",
+   "kaynak": "Kırım Haber Ajansı",
+   "kaynak_url": "https://www.qha.com.tr/gundem/antalya-da-holodomor-kurbanlari-anildi-tarihsel-hafiza-gelecek-kusaklara-aktarilmali-538832",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+   },
+   "dosya": "karantina/haber/20261128-antalyada-holodomor-kurbanlari-anildi-efb0a.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-11-28T21:49:36+03:00",
+   "baslik": "Antalya'daki COP31 zirvesi sonrası Güney Afrika'dan farklı değerlendirmeler",
+   "kaynak": "TR724",
+   "kaynak_url": "https://www.tr724.com/guney-afrikali-basmuzakereci-kekana-antalya-cop31den-hayal-kirikligi-ve-endiseyle-donduk/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261128-antalyadaki-cop31-zirvesi-sonrasi-guney-afrikadan-farkli-ac4e6.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "1eb3ed09ea17537c",
+    "puan": 8,
+    "gerekce": "Zirve ortamını ve katılımcı yoğunluğunu yansıttığı için haberin içeriğine uygun bir görsel.",
+    "gorunen": "Kalabalık bir konferans salonu veya arena.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-11-28T21:52:15+03:00",
+   "baslik": "Antalyaspor'a Erol Bulut kararı: Yaklaşık 15 milyon lira ödeme",
+   "dosya": "20261128-antalyaspora-erol-bulut-karari-yaklasik-15-milyon-lira-odeme-24dc3.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:46)"
+  },
+  {
+   "tarih": "2026-11-28T21:52:15+03:00",
+   "baslik": "Korkuteli'nde bıçaklı saldırıya uğrayan genç hastanede hayatını kaybetti",
+   "dosya": "20261128-korkutelinde-bicakli-saldiriya-ugrayan-genc-hastanede-56301.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:45)"
+  },
+  {
+   "tarih": "2026-11-28T21:52:15+03:00",
+   "baslik": "Mustafa Köse'den COP31 değerlendirmesi: Bugüne kadarki en başarılı zirve",
+   "dosya": "20261128-mustafa-koseden-cop31-degerlendirmesi-bugune-kadarki-en-7ec69.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:45)"
   }
  ]
 }
