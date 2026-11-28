@@ -40,8 +40,8 @@ kaynak: Konhaber
 kaynak_url: https://www.konhaber.com/guncel/konya_antalya_yolunda_kis_cilesi_bitecek_mi_alacabel_den_yeni_haber_var-2014534h
 bekleme:
   ilk: '2026-11-28T20:45:28+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T02:45:28+03:00'
+  deneme: 2
+  sonraki: '2026-11-29T08:45:28+03:00'
   brief:
     ana_konu: Alacabel Tüneli ve bağlantı yolları projesindeki çalışmalar
     olmasi_gereken:
