@@ -45,8 +45,8 @@ kaynak: Antalya Körfez Gazetesi
 kaynak_url: https://www.antalyakorfez.com/vicdan-polemigi-buyuyor-gulen-ercandan-yeni-aciklama
 bekleme:
   ilk: '2026-11-28T18:17:25+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T00:17:25+03:00'
+  deneme: 2
+  sonraki: '2026-11-29T06:17:25+03:00'
   brief:
     ana_konu: Yeni Parti Grup Sözcüsü Gülen Ercan'ın meclis tartışması sonrası yaptığı siyasi açıklama.
     olmasi_gereken:
