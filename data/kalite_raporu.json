@@ -1625,6 +1625,19 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-11-28T22:45:03+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
@@ -6811,6 +6824,54 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 04:16)"
+  },
+  {
+   "tarih": "2026-11-28T22:45:16+03:00",
+   "baslik": "Antalyaspor'un eski oyuncusu Nikola Storm'dan dikkat çeken açıklamalar",
+   "kaynak": "Antalyam.com",
+   "kaynak_url": "https://antalyam.com/detay/stormdan-hayal-kirikligi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin:   → -"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261128-antalyasporun-eski-oyuncusu-nikola-stormdan-dikkat-ceken-a6503.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-11-28T22:45:33+03:00",
+   "baslik": "Alanyaspor evinde Konyaspor'a mağlup oldu",
+   "kaynak": "10Haber",
+   "kaynak_url": "https://10haber.net/spor/konya-alanyayi-2-1-yendi-758960/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261128-alanyaspor-evinde-konyaspora-maglup-oldu-50eff.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-11-28T22:45:58+03:00",
+   "baslik": "Alacabel Tüneli'nde sona yaklaşıldı: Antalya yolu kısalıyor",
+   "dosya": "20261128-alacabel-tunelinde-sona-yaklasildi-antalya-yolu-kisaliyor-01fcf.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:45)"
   }
  ]
 }
