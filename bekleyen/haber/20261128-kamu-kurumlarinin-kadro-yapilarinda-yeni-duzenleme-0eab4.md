@@ -42,8 +42,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalyayi-da-ilgilendiren-karar-kamuda-kadrolar-degisti
 bekleme:
   ilk: '2026-11-28T20:46:21+03:00'
-  deneme: 0
-  sonraki: '2026-11-28T22:46:21+03:00'
+  deneme: 1
+  sonraki: '2026-11-29T02:46:21+03:00'
   brief:
     ana_konu: Kamu kurumlarının kadro yapılarını değiştiren Cumhurbaşkanı Kararı Resmi Gazete'de yayımlandı.
     olmasi_gereken:
