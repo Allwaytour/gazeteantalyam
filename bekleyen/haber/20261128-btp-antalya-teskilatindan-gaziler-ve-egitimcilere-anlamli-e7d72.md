@@ -45,8 +45,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/btp-antalyadan-gaziler-egitimciler-ve-emekli-subaylara-ziyaret/390228
 bekleme:
   ilk: '2026-11-28T17:14:57+03:00'
-  deneme: 0
-  sonraki: '2026-11-28T19:14:57+03:00'
+  deneme: 1
+  sonraki: '2026-11-28T23:14:57+03:00'
   brief:
     ana_konu: Bağımsız Türkiye Partisi Antalya İl Başkanlığı'nın sivil toplum ve meslek kuruluşlarına gerçekleştirdiği ziyaretler.
     olmasi_gereken:
