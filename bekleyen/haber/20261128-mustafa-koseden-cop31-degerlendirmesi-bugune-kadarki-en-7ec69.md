@@ -42,8 +42,8 @@ kaynak: Antalya Körfez Gazetesi
 kaynak_url: https://www.antalyakorfez.com/mustafa-kose-cop31-bugune-kadarki-en-basarili-zirveydi
 bekleme:
   ilk: '2026-11-28T19:45:19+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T01:45:19+03:00'
+  deneme: 2
+  sonraki: '2026-11-29T07:45:19+03:00'
   brief:
     ana_konu: Mustafa Köse'nin TBMM'deki konuşması
     olmasi_gereken:
