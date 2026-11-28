@@ -41,8 +41,8 @@ kaynak: Nehir Haber
 kaynak_url: https://www.nehir.net/amp/manavgat-son-dakika-haberleri/manavgat-halki-gazze-icin-tek-yurek-oldu-27248552
 bekleme:
   ilk: '2026-11-28T21:17:03+03:00'
-  deneme: 0
-  sonraki: '2026-11-28T23:17:03+03:00'
+  deneme: 1
+  sonraki: '2026-11-29T03:17:03+03:00'
   brief:
     ana_konu: Manavgat'ta Gazze yararına düzenlenen hayır kermesi
     olmasi_gereken:

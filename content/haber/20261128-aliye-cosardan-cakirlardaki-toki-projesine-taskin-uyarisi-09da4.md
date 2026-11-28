@@ -2,8 +2,6 @@
 title: Aliye Coşar'dan Çakırlar'daki TOKİ projesine taşkın uyarısı
 date: '2026-11-28T11:27:00+03:00'
 ozet: Yeni Parti Antalya Milletvekili Aliye Coşar, Konyaaltı'ndaki Çakırlar projesi için taşkın riskine dikkat çekerek tepki gösterdi.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler:
@@ -17,24 +15,31 @@ gorsel_sinif: insaat
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: İnşaat alanında kullanılan iki adet kule vinç.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Haberin ana konusu olan inşaat projesini temsil eden uygun bir görsel.'
+  surum: b2
   konu_imza: 97ecb449570d
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/063f6407f1d8ab11.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Haberin ana konusu olan inşaat projesini temsil eden uygun bir görsel.
+    tarih: '2026-11-28T23:46:26+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -42,34 +47,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/cosardan-tokinin-cakirlar-projesine-tepki-neden-israr-ediyorsunuz
-bekleme:
-  ilk: '2026-11-28T11:45:32+03:00'
-  deneme: 2
-  sonraki: '2026-11-28T23:45:32+03:00'
-  brief:
-    ana_konu: Aliye Coşar'ın Çakırlar'daki TOKİ projesine yönelik taşkın uyarısı.
-    olmasi_gereken:
-    - inşaat sahası
-    - dere yatağı
-    varliklar:
-    - ad: Aliye Coşar
-      tur: kisi
-    - ad: TOKİ
-      tur: kurum
-    kacinilacaklar:
-    - sel
-    - taşkın
-    - zarar
-    sorgular_en:
-    - construction site
-    - river bed Turkey
-    sorgular_tr:
-    - inşaat alanı
-    - dere yatağı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1795854420
+gorsel: /images/haber-gorsel/063f6407f1d8ab11.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Yeni Parti Antalya Milletvekili Aliye Coşar, Konyaaltı ilçesi Çakırlar Mahallesi'nde Çandır Çayı yatağı üzerinde yapılması planlanan 4 bin 570 konutluk Toplu Konut İdaresi Başkanlığı projesine tepki gösterdi. AFAD ve Devlet Su İşleri raporlarında taşkın riskine dikkat çekildiğini belirten Coşar, proje nedeniyle yaşanabilecek can ve mal kayıplarına karşı uyarıda bulundu.
 
