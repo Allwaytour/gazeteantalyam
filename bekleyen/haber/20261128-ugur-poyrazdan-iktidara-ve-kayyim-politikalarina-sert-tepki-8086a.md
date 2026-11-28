@@ -43,8 +43,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/ugur-poyrazdan-sert-cikis-gun-olur-devran-doner
 bekleme:
   ilk: '2026-11-28T16:16:10+03:00'
-  deneme: 0
-  sonraki: '2026-11-28T18:16:10+03:00'
+  deneme: 1
+  sonraki: '2026-11-28T22:16:10+03:00'
   brief:
     ana_konu: İYİ Parti Antalya Milletvekili Uğur Poyraz'ın siyasi açıklamaları ve eleştirileri
     olmasi_gereken:

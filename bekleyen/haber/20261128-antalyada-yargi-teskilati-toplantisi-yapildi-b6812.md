@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-adalet-zirvesi-bakan-gurlek-yargidaki-dosya-sayisini-acikladi/390209
 bekleme:
   ilk: '2026-11-28T12:16:47+03:00'
-  deneme: 1
-  sonraki: '2026-11-28T18:16:47+03:00'
+  deneme: 2
+  sonraki: '2026-11-29T00:16:47+03:00'
   brief:
     ana_konu: Antalya'da gerçekleştirilen Yargı Teşkilatı Toplantısı
     olmasi_gereken:
