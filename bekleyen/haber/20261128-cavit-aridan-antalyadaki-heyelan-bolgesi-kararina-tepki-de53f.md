@@ -43,8 +43,8 @@ kaynak: Avrupa Gazete
 kaynak_url: https://www.avrupagazete.co.uk/yeni-parti-antalya-milletvekili-av-cavit-aridan-heyelan-karari-tepkisi-vatandasimiz-cozum-bekliyor
 bekleme:
   ilk: '2026-11-28T22:08:31+03:00'
-  deneme: 0
-  sonraki: '2026-11-29T00:08:31+03:00'
+  deneme: 1
+  sonraki: '2026-11-29T04:08:31+03:00'
   brief:
     ana_konu: Cavit Arı'nın TBMM'de yaptığı açıklama
     olmasi_gereken:
