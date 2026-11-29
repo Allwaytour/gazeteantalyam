@@ -44,8 +44,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/bbp-muratpasa-sahaya-iniyor
 bekleme:
   ilk: '2026-11-29T14:17:13+03:00'
-  deneme: 0
-  sonraki: '2026-11-29T16:17:13+03:00'
+  deneme: 1
+  sonraki: '2026-11-29T20:17:13+03:00'
   brief:
     ana_konu: BBP Muratpaşa İlçe Teşkilatı'nın yeni dönem toplantısı ve saha hazırlıkları
     olmasi_gereken:
