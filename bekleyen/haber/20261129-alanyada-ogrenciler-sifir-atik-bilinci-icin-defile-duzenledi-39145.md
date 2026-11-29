@@ -43,8 +43,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-ogrencilerden-geri-donusum-defilesi
 bekleme:
   ilk: '2026-11-29T11:30:06+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T17:30:06+03:00'
+  deneme: 2
+  sonraki: '2026-11-29T23:30:06+03:00'
   brief:
     ana_konu: Alanya'da öğrencilerin hazırladığı geri dönüşüm temalı defile ve sıfır atık etkinliği
     olmasi_gereken:
