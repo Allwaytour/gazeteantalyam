@@ -2343,25 +2343,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-11-29T22:46:56+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-27T08:12:17+03:00",
-   "baslik": "Antalyalı şehit askerlerin naaşları memleketine ulaştı",
-   "dosya": "20261126-antalyali-sehit-askerlerin-naaslari-memleketine-ulasti-dad34.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-11-27T08:42:16+03:00",
-   "baslik": "Serik'te emekli öğretmenler kahvaltıda bir araya geldi",
-   "dosya": "20261126-serikte-emekli-ogretmenler-kahvaltida-bir-araya-geldi-7bf18.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-11-27T09:12:16+03:00",
    "baslik": "Alanya'da otomobilde fenalaşan turist yaşamını yitirdi",
@@ -8492,6 +8491,53 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 04:17)"
+  },
+  {
+   "tarih": "2026-11-29T22:47:40+03:00",
+   "baslik": "Antalya'da göç yönetimi zirvesi: 81 il müdürü bir araya geldi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/goc-idaresinden-antalyada-3-gunluk-zirve-81-il-muduru-toplandi/390321",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Başkan → başkan"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261129-antalyada-goc-yonetimi-zirvesi-81-il-muduru-bir-araya-geldi-989a5.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-11-29T22:48:15+03:00",
+   "baslik": "Antalya ve Şanlıurfa arasındaki uçak seferleri ertelendi",
+   "kaynak": "Urfa News",
+   "kaynak_url": "https://www.urfanews.com/sanliurfa-antalya-ucak-seferleri-ertelendi/30019",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: a → e"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261129-antalya-ve-sanliurfa-arasindaki-ucak-seferleri-ertelendi-feb7b.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "12b6b1c5ed0c7e00",
+    "puan": 8,
+    "gerekce": "Havalimanı atmosferini ve yolcu mağduriyetini yansıtan, haberin içeriğiyle uyumlu genel bir görsel.",
+    "gorunen": "Havalimanı terminalinde bekleyen yolcuların siluetleri.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
