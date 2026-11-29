@@ -2,8 +2,6 @@
 title: Antalya Atatürk Devlet Hastanesi binasının yıkımı için ihale tarihi açıklandı
 date: '2026-11-29T14:35:00+03:00'
 ozet: Antalya Valiliği YİKOB, Atatürk Devlet Hastanesi binalarının hurda karşılığı yıkımı için ihale düzenliyor. Çalışmaları üstlenecek yükleniciye 45 gün süre tanınacak.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler:
@@ -18,24 +16,31 @@ onem: 4
 yazim_denetim: y1
 yazim_duzeltme: İstiklilerden→İsteklilerden
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Modern mimariye sahip büyük bir hastane binasının dış cephesi
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Brief''te istenen hastane binası dış görünümünü net şekilde yansıtır, ancak spesifik olarak Antalya''daki bina değildir.'
+  surum: b2
   konu_imza: c149fe2f3e8c
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/df75919b814d5aa1.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Brief'te istenen hastane binası dış görünümünü net şekilde yansıtır, ancak spesifik olarak Antalya'daki bina değildir.
+    tarih: '2026-11-29T16:51:10+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -43,31 +48,9 @@ otomatik: true
 yz: true
 kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/antalya-ataturk-devlet-hastanesi-icin-yikim-ihalesi
-bekleme:
-  ilk: '2026-11-29T14:46:35+03:00'
-  deneme: 0
-  sonraki: '2026-11-29T16:46:35+03:00'
-  brief:
-    ana_konu: Antalya Atatürk Devlet Hastanesi binalarının yıkım ihalesi süreci
-    olmasi_gereken:
-    - hastane binası dış görünümü
-    varliklar:
-    - ad: Atatürk Devlet Hastanesi
-      tur: kurum
-    kacinilacaklar:
-    - doktor
-    - hasta
-    - ameliyat
-    sorgular_en:
-    - hospital building exterior
-    - state hospital Turkey
-    sorgular_tr:
-    - Atatürk Devlet Hastanesi
-    - hastane binası
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1795952100
+gorsel: /images/haber-gorsel/df75919b814d5aa1.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya Valiliği Yatırım İzleme ve Koordinasyon Başkanlığı (YİKOB), Atatürk Devlet Hastanesi binaları ve eklentilerinin yıkımı için resmi süreci başlattı. Muratpaşa ilçesinde bulunan hastane yapıları, hurda karşılığı açık artırma usulüyle yıkılacak. Yıkım ihalesi için muhammen bedel 8 milyon 437 bin 747 lira 98 kuruş olarak kararlaştırıldı.
 
