@@ -5,6 +5,9 @@ date: 2026-11-29T17:38:00+03:00
 ozet: Annemi bazen bir yemek tarifi sormak için arıyorum. Vişneli mantının hamurunu onun kadar ince açmayı hâlâ beceremiyorum. Telefonu açar açmaz “İyiyiz, merak etme” diyor. Ben de “Gece uyuyabildiniz mi anne?” diye soruyorum. Biraz konuşup kapatıyoruz. Hamuru sormak yine aklımdan çıkıyor.
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261129-rusyanin-yasattigi-bu-zulum-artik-bitmeli/
+aliases:
+- '/kose/20261129-rusya-nın-yasattıgı-bu-zuluem-artık-bıtmelı/'
 ---
 
 Bir gazeteci olarak bana sık sık “Ukrayna’da savaş ne durumda?” diye soruluyor. Çoğu zaman cephede neler olduğunu, ateşkes görüşmelerinden ne çıktığını anlatıyorum. Bugünse aklım Zaporijya’dan gelen bir haberde kaldı. Kurtarma ekipleri on dört yaşında bir kız çocuğunu enkazdan sağ çıkarmış. Okurken içimden “Çok şükür” dedim. Bir sonraki cümlede annesinin aynı saldırıda hayatını kaybettiğini öğrendim. 
