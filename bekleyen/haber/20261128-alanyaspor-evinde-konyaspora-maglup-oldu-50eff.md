@@ -42,8 +42,8 @@ kaynak: 10Haber
 kaynak_url: https://10haber.net/spor/konya-alanyayi-2-1-yendi-758960/
 bekleme:
   ilk: '2026-11-28T22:45:44+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T04:45:44+03:00'
+  deneme: 2
+  sonraki: '2026-11-29T10:45:44+03:00'
   brief:
     ana_konu: Alanyaspor ve Konyaspor arasındaki futbol maçı
     olmasi_gereken:

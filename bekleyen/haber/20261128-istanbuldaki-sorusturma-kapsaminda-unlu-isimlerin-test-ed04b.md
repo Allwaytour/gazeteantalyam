@@ -41,8 +41,8 @@ kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/unlulerin-test-sonucu-cikti/578635/
 bekleme:
   ilk: '2026-11-28T22:16:14+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T04:16:14+03:00'
+  deneme: 2
+  sonraki: '2026-11-29T10:16:14+03:00'
   brief:
     ana_konu: Soruşturma kapsamında ünlü isimlerin test sonuçlarının açıklanması
     olmasi_gereken:

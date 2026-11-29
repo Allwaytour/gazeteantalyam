@@ -42,8 +42,8 @@ kaynak: Antalyam.com
 kaynak_url: https://antalyam.com/detay/stormdan-hayal-kirikligi
 bekleme:
   ilk: '2026-11-28T22:45:20+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T04:45:20+03:00'
+  deneme: 2
+  sonraki: '2026-11-29T10:45:20+03:00'
   brief:
     ana_konu: Nikola Storm'un Antalyaspor hakkındaki açıklamaları
     olmasi_gereken:
