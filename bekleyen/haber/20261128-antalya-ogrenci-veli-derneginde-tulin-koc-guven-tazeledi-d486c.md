@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-ogrenci-veli-derneginde-yeni-yonetim-belli-oldu/390238
 bekleme:
   ilk: '2026-11-28T22:08:54+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T04:08:54+03:00'
+  deneme: 2
+  sonraki: '2026-11-29T10:08:54+03:00'
   brief:
     ana_konu: Antalya Öğrenci Veli Derneği'nin genel kurul toplantısı ve yeni yönetim seçimi.
     olmasi_gereken:

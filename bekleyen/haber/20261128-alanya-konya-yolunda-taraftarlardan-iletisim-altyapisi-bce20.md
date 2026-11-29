@@ -43,8 +43,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/alanyadan-donen-taraftarlardan-gsm-operatorlerine-tepki
 bekleme:
   ilk: '2026-11-28T22:06:35+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T04:06:35+03:00'
+  deneme: 2
+  sonraki: '2026-11-29T10:06:35+03:00'
   brief:
     ana_konu: Alanya-Konya yolunda yaşanan mobil iletişim ve internet kapsama sorunu.
     olmasi_gereken:
