@@ -43,8 +43,8 @@ kaynak: Aksiyon.com.TR
 kaynak_url: https://www.aksiyon.com.tr/manavgat-ta-inegini-kaybeden-79-yasindaki-hapa-teyzenin-agidina-belediye-el-uzatti-404899
 bekleme:
   ilk: '2026-11-29T16:50:34+03:00'
-  deneme: 0
-  sonraki: '2026-11-29T18:50:34+03:00'
+  deneme: 1
+  sonraki: '2026-11-29T22:50:34+03:00'
   brief:
     ana_konu: Manavgat'ta ineğini kaybeden Hapa Dönek'e belediye yetkililerinin destek ziyareti
     olmasi_gereken:

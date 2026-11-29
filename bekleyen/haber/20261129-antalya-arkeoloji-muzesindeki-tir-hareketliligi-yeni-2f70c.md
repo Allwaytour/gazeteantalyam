@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/yikilan-antalya-muzesinde-yeni-tartisma-eserler-tirlarla-mi-tasiniyor/390304
 bekleme:
   ilk: '2026-11-29T17:16:39+03:00'
-  deneme: 0
-  sonraki: '2026-11-29T19:16:39+03:00'
+  deneme: 1
+  sonraki: '2026-11-29T23:16:39+03:00'
   brief:
     ana_konu: Yıkılan Antalya Arkeoloji Müzesi alanında eser taşındığı iddiaları
     olmasi_gereken:
