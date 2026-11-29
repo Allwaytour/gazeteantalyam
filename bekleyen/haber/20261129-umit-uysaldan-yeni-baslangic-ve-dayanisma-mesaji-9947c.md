@@ -42,8 +42,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/uysal-yeni-baslangiclara-ihtiyac-var
 bekleme:
   ilk: '2026-11-29T16:17:32+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T22:17:32+03:00'
+  deneme: 2
+  sonraki: '2026-11-30T04:17:32+03:00'
   brief:
     ana_konu: Muratpaşa Belediye Başkanı Ümit Uysal'ın dayanışma ve yeni başlangıçlar üzerine yaptığı açıklama.
     olmasi_gereken:
