@@ -42,8 +42,8 @@ kaynak: EHA Medya
 kaynak_url: https://ehamedya.com.tr/haber/bakan-gurlekten-antalyada-kadina-yonelik-siddet-olayina-iliskin-aciklama
 bekleme:
   ilk: '2026-11-29T16:16:46+03:00'
-  deneme: 0
-  sonraki: '2026-11-29T18:16:46+03:00'
+  deneme: 1
+  sonraki: '2026-11-29T22:16:46+03:00'
   brief:
     ana_konu: Adalet Bakanı Akın Gürlek'in Antalya'daki şiddet olayına ilişkin açıklaması ve adli süreç.
     olmasi_gereken:
