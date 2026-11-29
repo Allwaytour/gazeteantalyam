@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-protokolu-bu-nisanda-bulustu-gazeteci-vedat-gurhanin-kizi-evlilige-ilk-adimi-atti/390320
 bekleme:
   ilk: '2026-11-29T22:17:28+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T00:17:28+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T04:17:28+03:00'
   brief:
     ana_konu: Elin Sude Gürhan ve Enes Topuz'un nişan töreni
     olmasi_gereken:

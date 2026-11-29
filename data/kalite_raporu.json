@@ -2384,86 +2384,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-11-30T00:16:59+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-27T11:13:23+03:00",
-   "baslik": "Konyaaltı'nda bir sitenin güvenlik kulübesi yandı",
-   "dosya": "20261126-konyaaltinda-bir-sitenin-guvenlik-kulubesi-yandi-4b0b1.md",
-   "deneme": 3,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-11-27T11:42:29+03:00",
-   "baslik": "Anahtar Parti Antalya İl Başkanlığı'ndan TEMAD'a taziye ziyareti",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/anahtar-partiden-temada-sehitler-icin-bassagligi-ziyareti/562104",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261127-anahtar-parti-antalya-il-baskanligindan-temada-taziye-4eba1.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-11-27T11:44:02+03:00",
-   "baslik": "Batı Antalya Çevre Yolu projesine AK Parti'den destek",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyanin-trafik-yukunu-hafifletecek-projeye-ak-partiden-destek",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261127-bati-antalya-cevre-yolu-projesine-ak-partiden-destek-d2f38.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "ff2391a4b31e4cd4",
-    "puan": 7,
-    "gerekce": "Antalya'nın coğrafi yapısına ve yol projesine uygun bir kırsal çevre yolu görseli.",
-    "gorunen": "Dağlar arasında kıvrılarak ilerleyen asfalt bir kara yolu.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-27T11:46:37+03:00",
-   "baslik": "Antalya uçuşunda rötar krizi: Park alanına dönen sefer iptal edildi",
-   "kaynak": "mygazete",
-   "kaynak_url": "https://www.mygazete.com/ajetin-ercan-antalya-ucaginda-kriz-ucak-iki-defa-pistten-park-yerine-geri-dondu/789125",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: pisti → piste"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261127-antalya-ucusunda-rotar-krizi-park-alanina-donen-sefer-iptal-887a6.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "7baa408bb3967081",
-    "puan": 7,
-    "gerekce": "Uçak ve havalimanı apronunu net şekilde gösteriyor, haberin rötar ve park alanı temasına çok uygun.",
-    "gorunen": "Havalimanı apronunda park halindeki bir yolcu uçağı ve yer hizmetleri araçları.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-11-27T11:49:18+03:00",
    "baslik": "Antalya'da keratokonus hastasına CAIRS yöntemiyle umut",
@@ -8546,6 +8482,48 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-11-30T00:18:35+03:00",
+   "baslik": "Konyaaltı Belediyesi Çandır fasulyesinin geleceği için hasat yaptı",
+   "kaynak": "Antalya Hürses",
+   "kaynak_url": "https://www.antalyahurses.com/konyaalti-belediyesi-candir-fasulyesini-gelecege-tasiyor/562135",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+   },
+   "dosya": "karantina/haber/20261130-konyaalti-belediyesi-candir-fasulyesinin-gelecegi-icin-hasat-d169d.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-11-30T00:18:56+03:00",
+   "baslik": "Antalya protokolü Gürhan ve Topuz ailelerinin nişan töreninde buluştu",
+   "dosya": "20261129-antalya-protokolu-gurhan-ve-topuz-ailelerinin-nisan-2c48e.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:17)"
+  },
+  {
+   "tarih": "2026-11-30T00:18:56+03:00",
+   "baslik": "Antalyaspor'un eski kalecisi Helton Leite Brezilya'da tarih yazdı",
+   "dosya": "20261129-antalyasporun-eski-kalecisi-helton-leite-brezilyada-tarih-408e3.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-11-30T00:18:56+03:00",
+   "baslik": "Atatürk Kültür Parkı'nın doğal zenginliği tanıtım panolarıyla anlatılıyor",
+   "dosya": "20261129-ataturk-kultur-parkinin-dogal-zenginligi-tanitim-panolariyla-b0dc9.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:50)"
   }
  ]
 }
