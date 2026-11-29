@@ -43,8 +43,8 @@ kaynak: https://www.ajansturkhaber.com/
 kaynak_url: https://ajansturkhaber.com/haber/mutlu-gezer-kesanli-esnafin-sorunlarini-antalyadaki-seminerde-dile-getirdi-432084
 bekleme:
   ilk: '2026-11-29T14:49:12+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T20:49:12+03:00'
+  deneme: 2
+  sonraki: '2026-11-30T02:49:12+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen esnaf ve meslek odaları eğitim semineri
     olmasi_gereken:

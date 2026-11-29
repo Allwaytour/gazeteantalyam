@@ -43,8 +43,8 @@ kaynak: haber antalya
 kaynak_url: https://www.haberantalya.com/amp/huda-par-antalyada-4-olagan-il-kongresine-hazirlaniyor/534309
 bekleme:
   ilk: '2026-11-29T18:47:16+03:00'
-  deneme: 0
-  sonraki: '2026-11-29T20:47:16+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T00:47:16+03:00'
   brief:
     ana_konu: Hüda Par Antalya 4. Olağan İl Kongresi hazırlıkları
     olmasi_gereken:

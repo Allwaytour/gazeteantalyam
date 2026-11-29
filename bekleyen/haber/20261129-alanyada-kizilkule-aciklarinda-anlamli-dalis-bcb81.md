@@ -41,8 +41,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanya-kizilkule-aciklarinda-anlamli-dalis
 bekleme:
   ilk: '2026-11-29T14:47:14+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T20:47:14+03:00'
+  deneme: 2
+  sonraki: '2026-11-30T02:47:14+03:00'
   brief:
     ana_konu: Uzman dalgıçların Alanya Kızılkule açıklarında su altında bayrak açması
     olmasi_gereken:
