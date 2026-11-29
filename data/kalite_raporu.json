@@ -2012,6 +2012,27 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-11-29T12:15:59+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Antalya'da Kuzey Antalya İçme Suyu Tesisi Projesi tamamlandı",
+     "kaynak": "Anka Haber",
+     "url": "https://ankahaber.net/haber/asat-kuzey-antalya-icme-suyu-tesisi-insaati-projesi-ni-tamamladi-cacfd20d"
+    }
+   ],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 3
   }
  ],
  "haberler": [
@@ -7905,6 +7926,75 @@
     "gorunen": "Antalya falezler ve sahil şeridi genel görünümü",
     "taninir_yuz": false,
     "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-11-29T12:16:27+03:00",
+   "baslik": "Antalya'da Kuzey Antalya İçme Suyu Tesisi Projesi tamamlandı",
+   "kaynak": "Anka Haber",
+   "kaynak_url": "https://ankahaber.net/haber/asat-kuzey-antalya-icme-suyu-tesisi-insaati-projesi-ni-tamamladi-cacfd20d",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261129-antalyada-kuzey-antalya-icme-suyu-tesisi-projesi-tamamlandi-84d3e.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "885b9bc6f607925d",
+    "puan": 9,
+    "gerekce": "Su tesisi altyapısını ve havuzlarını doğrudan gösteren yüksek kaliteli bir illüstrasyon.",
+    "gorunen": "Havadan çekilmiş geniş bir su arıtma ve işleme tesisi görünümü.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-11-29T12:17:13+03:00",
+   "baslik": "Efootball oyunundan 60 kulüp kaldırılacak: Listede Antalyaspor da var",
+   "kaynak": "Teknoloji Turu",
+   "kaynak_url": "https://www.teknolojituru.com/oyun/efootballdan-60-takim-kaldiriliyor-turkiyeden-3-kulup-listede-41980h",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: eFootball oyunundan 60 kulüp kaldırılacak: Listede Antalyaspor da var → Efootball oyunundan 60 kulüp kaldırılacak: Listede Antalyaspor da var"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261129-efootball-oyunundan-60-kulup-kaldirilacak-listede-fb301.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "d48189d55c62216c",
+    "puan": 9,
+    "gerekce": "Haberin konusunu doğrudan yansıtan bir video oyunu ekranı ve oyun kollarını gösteriyor.",
+    "gorunen": "Televizyonda futbol oyunu oynayan kişilerin ellerinde oyun kolları",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-11-29T12:17:29+03:00",
+   "baslik": "Antalyaspor'un eski kalecisi Helton Leite Brezilya'da tarih yazdı",
+   "kaynak": "Antalyam.com",
+   "kaynak_url": "https://antalyam.com/detay/helton-leite-41-yil-sonra-takimi-sampiyon-yapti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261129-antalyasporun-eski-kalecisi-helton-leite-brezilyada-tarih-408e3.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    }
   }
  ]
