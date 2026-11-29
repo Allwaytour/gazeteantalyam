@@ -43,8 +43,8 @@ kaynak: Alanya Gazetesi
 kaynak_url: https://www.alanyagazetesi.com.tr/alanya-da-gece-operasyonu-2-hamam-muhurlendi-7-yabanci-sinir-disi-edildi-4416
 bekleme:
   ilk: '2026-11-29T23:47:59+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T01:47:59+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T05:47:59+03:00'
   brief:
     ana_konu: Alanya'da emniyet ekiplerinin gerçekleştirdiği asayiş denetimi.
     olmasi_gereken:
