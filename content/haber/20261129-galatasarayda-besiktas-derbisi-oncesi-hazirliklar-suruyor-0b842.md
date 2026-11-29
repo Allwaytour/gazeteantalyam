@@ -2,8 +2,6 @@
 title: Galatasaray'da Beşiktaş derbisi öncesi hazırlıklar sürüyor
 date: '2026-11-29T11:04:00+03:00'
 ozet: Süper Lig'in 13. haftasında Beşiktaş ile karşılaşacak olan Galatasaray, zorlu deplasmandan galibiyetle dönmeyi hedefliyor.
-gorsel: /images/kategori/spor.png
-gorsel_kredi: ''
 kategoriler:
 - Spor
 ilceler: []
@@ -15,24 +13,31 @@ gorsel_sinif: futbol
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Çim saha üzerinde duran futbol topu.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Futbol topu ve saha öğesini gösteriyor ancak doğrudan antrenman yapan futbolcuları içermiyor.'
+  surum: b2
   konu_imza: 13572c6e1dce
-  gorsel_url: /images/kategori/spor.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/830dd293f12a2aa5.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Futbol topu ve saha öğesini gösteriyor ancak doğrudan antrenman yapan futbolcuları içermiyor.
+    tarih: '2026-11-29T17:18:34+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,33 +45,9 @@ otomatik: true
 yz: true
 kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/spor/galatasaray-besiktas-derbisinde-hata-istemiyor-iste-detaylar/390259
-bekleme:
-  ilk: '2026-11-29T11:17:19+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T17:17:19+03:00'
-  brief:
-    ana_konu: Galatasaray ve Beşiktaş futbol takımlarının derbi maçı öncesi hazırlıkları.
-    olmasi_gereken:
-    - futbol sahası
-    - antrenman yapan futbolcular
-    varliklar:
-    - ad: Galatasaray
-      tur: takim
-    - ad: Beşiktaş
-      tur: takim
-    kacinilacaklar:
-    - maç skoru tabelası
-    - kırmızı kart
-    sorgular_en:
-    - Galatasaray training football
-    - Turkish Super Lig match
-    sorgular_tr:
-    - Galatasaray antrenman
-    - Süper Lig futbol maçı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1795939440
+gorsel: /images/haber-gorsel/830dd293f12a2aa5.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Trendyol Süper Lig'in 13. haftasında Galatasaray ile Beşiktaş kozlarını paylaşacak. Ligde oynadığı 12 müsabakada 10 galibiyet, 1 beraberlik ve 1 mağlubiyet yaşayan sarı-kırmızılı ekip, topladığı 31 puanla liderlik koltuğunda oturuyor. Deplasmanda çıktığı 5 karşılaşmanın 4'ünü kazanan lider, bu kritik randevudan da üstünlükle ayrılarak zirvedeki yerini sağlamlaştırmayı amaçlıyor.
 
