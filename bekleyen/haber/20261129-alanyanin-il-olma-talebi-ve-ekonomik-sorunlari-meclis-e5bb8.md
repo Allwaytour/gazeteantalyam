@@ -44,8 +44,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/alanyanin-il-olma-talebi-ankarada-yeniden-gundeme-geldi-yrpden-kritik-temaslar
 bekleme:
   ilk: '2026-11-29T19:17:38+03:00'
-  deneme: 0
-  sonraki: '2026-11-29T21:17:38+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T01:17:38+03:00'
   brief:
     ana_konu: Yeniden Refah Partisi Alanya heyetinin Ankara temasları
     olmasi_gereken:
