@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/manavgat/manavgatta-hayvanciligi-degistirecek-proje-ihale-gunu-belli-oldu/390294
 bekleme:
   ilk: '2026-11-29T15:17:53+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T21:17:53+03:00'
+  deneme: 2
+  sonraki: '2026-11-30T03:17:53+03:00'
   brief:
     ana_konu: Manavgat Belediyesi canlı hayvan pazarı yapım ihalesi
     olmasi_gereken:

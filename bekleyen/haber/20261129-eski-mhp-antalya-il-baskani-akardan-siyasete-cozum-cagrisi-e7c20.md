@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/eski-mhp-il-baskani-akar-isyan-etti-artik-slogan-degil-cozum-istiyoruz/390298
 bekleme:
   ilk: '2026-11-29T15:48:34+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T21:48:34+03:00'
+  deneme: 2
+  sonraki: '2026-11-30T03:48:34+03:00'
   brief:
     ana_konu: Mustafa Akar'ın siyaset gündemine dair değerlendirmeleri.
     olmasi_gereken:

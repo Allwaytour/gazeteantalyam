@@ -41,8 +41,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyadaki-kurye-saldirisi-sonrasi-dikkat-ceken-cikis
 bekleme:
   ilk: '2026-11-29T19:47:44+03:00'
-  deneme: 0
-  sonraki: '2026-11-29T21:47:44+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T01:47:44+03:00'
   brief:
     ana_konu: Antalya'da kurye federasyonu ve derneğinin saldırı karşıtı açıklaması
     olmasi_gereken:

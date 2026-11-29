@@ -44,8 +44,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/alanya-siyasetinde-z-raporu-2
 bekleme:
   ilk: '2026-11-29T19:17:53+03:00'
-  deneme: 0
-  sonraki: '2026-11-29T21:17:53+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T01:17:53+03:00'
   brief:
     ana_konu: Alanya'daki siyasi parti teşkilatlarının hafta boyunca gerçekleştirdiği faaliyetler.
     olmasi_gereken:

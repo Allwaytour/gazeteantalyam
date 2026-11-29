@@ -45,8 +45,8 @@ kaynak: Alanya Gazetesi
 kaynak_url: https://www.alanyagazetesi.com.tr/yeni-parti-den-alanya-konakli-da-yeni-temsilcilik-acilisi-4412
 bekleme:
   ilk: '2026-11-29T15:18:58+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T21:18:58+03:00'
+  deneme: 2
+  sonraki: '2026-11-30T03:18:58+03:00'
   brief:
     ana_konu: Yeni Parti Alanya Konaklı Bölge Temsilciliği'nin açılış töreni.
     olmasi_gereken:
