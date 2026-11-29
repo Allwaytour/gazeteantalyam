@@ -42,8 +42,8 @@ kaynak: Antalyam.com
 kaynak_url: https://antalyam.com/detay/helton-leite-41-yil-sonra-takimi-sampiyon-yapti
 bekleme:
   ilk: '2026-11-29T12:17:39+03:00'
-  deneme: 1
-  sonraki: '2026-11-29T18:17:39+03:00'
+  deneme: 2
+  sonraki: '2026-11-30T00:17:39+03:00'
   brief:
     ana_konu: Helton Leite'nin takımıyla yaşadığı şampiyonluk başarısı
     olmasi_gereken:

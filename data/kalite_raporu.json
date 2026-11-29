@@ -2214,53 +2214,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-11-29T18:46:34+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-26T23:12:37+03:00",
-   "baslik": "Alanya'da otomobilde fenalaşan turist yaşamını yitirdi",
-   "dosya": "20261126-alanyada-otomobilde-fenalasan-turist-yasamini-yitirdi-ea06f.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:11)"
-  },
-  {
-   "tarih": "2026-11-26T23:12:37+03:00",
-   "baslik": "Antalya Büyükşehir Belediye Meclisi'nde parti değişimi sonrası dikkat çeken hamle",
-   "dosya": "20261126-antalya-buyuksehir-belediye-meclisinde-parti-degisimi-9195a.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:43)"
-  },
-  {
-   "tarih": "2026-11-26T23:12:37+03:00",
-   "baslik": "Antalyalı iş insanı Barış Kurucu'nun 15 yıllık yardım hikayesi",
-   "dosya": "20261126-antalyali-is-insani-baris-kurucunun-15-yillik-yardim-0fe11.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:44)"
-  },
-  {
-   "tarih": "2026-11-26T23:41:49+03:00",
-   "baslik": "Antalya turizminde 2027 hedefi: Kaynak verimliliği ve maliyet yönetimi",
-   "kaynak": "İndigo Dergisi",
-   "kaynak_url": "https://indigodergisi.com/2026/11/otellerde-maliyet-antalya-2027/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "etiketler: Türkçe karakteri eksik kelimeler: Suite"
-    ],
-    "degisiklikler": [
-     "metin: karlılığını → kârlılığını"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261126-antalya-turizminde-2027-hedefi-kaynak-verimliligi-ve-maliyet-ba1b6.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-11-27T00:11:35+03:00",
    "baslik": "Dj Burak Yeter uyuşturucu ve fuhuş soruşturmasında gözaltına alındı",
@@ -8185,6 +8156,65 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:46)"
+  },
+  {
+   "tarih": "2026-11-29T18:47:07+03:00",
+   "baslik": "Hüda Par Antalya İl Teşkilatı 4. olağan kongresine hazırlanıyor",
+   "kaynak": "haber antalya",
+   "kaynak_url": "https://www.haberantalya.com/amp/huda-par-antalyada-4-olagan-il-kongresine-hazirlaniyor/534309",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261129-huda-par-antalya-il-teskilati-4-olagan-kongresine-2f6fc.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-11-29T18:47:23+03:00",
+   "baslik": "Alanya'da farenjit uyarısı: Her boğaz ağrısında antibiyotik kullanılmamalı",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/alanyada-kis-aylarinda-bu-hastaliga-dikkat-uzmanindan-antibiyotik-uyarisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261129-alanyada-farenjit-uyarisi-her-bogaz-agrisinda-antibiyotik-937fc.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "8331f3b2368558d0",
+    "puan": 8,
+    "gerekce": "Doktor-hasta iletişimini ve klinik ortamını başarılı şekilde temsil ediyor.",
+    "gorunen": "Doktorun hastanın elini tutarak muayene ettiği an",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-11-29T18:47:53+03:00",
+   "baslik": "Antalyaspor'un eski kalecisi Helton Leite Brezilya'da tarih yazdı",
+   "dosya": "20261129-antalyasporun-eski-kalecisi-helton-leite-brezilyada-tarih-408e3.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:17)"
+  },
+  {
+   "tarih": "2026-11-29T18:47:53+03:00",
+   "baslik": "Ümit Uysal'dan yeni başlangıç ve dayanışma mesajı",
+   "dosya": "20261129-umit-uysaldan-yeni-baslangic-ve-dayanisma-mesaji-9947c.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 14 column 7 (char 283)",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }
