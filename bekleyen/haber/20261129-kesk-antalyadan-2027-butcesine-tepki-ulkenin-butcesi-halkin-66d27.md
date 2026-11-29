@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/keskten-2027-butcesine-tepki-ulkenin-butcesi-halkin-gelecegidir
 bekleme:
   ilk: '2026-11-29T11:46:49+03:00'
-  deneme: 0
-  sonraki: '2026-11-29T13:46:49+03:00'
+  deneme: 1
+  sonraki: '2026-11-29T17:46:49+03:00'
   brief:
     ana_konu: KESK Antalya Şubeleri Platformu'nun Attalos Anıtı önündeki bütçe protestosu basın açıklaması
     olmasi_gereken:

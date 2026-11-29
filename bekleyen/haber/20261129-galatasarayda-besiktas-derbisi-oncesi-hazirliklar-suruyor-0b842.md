@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/spor/galatasaray-besiktas-derbisinde-hata-istemiyor-iste-detaylar/390259
 bekleme:
   ilk: '2026-11-29T11:17:19+03:00'
-  deneme: 0
-  sonraki: '2026-11-29T13:17:19+03:00'
+  deneme: 1
+  sonraki: '2026-11-29T17:17:19+03:00'
   brief:
     ana_konu: Galatasaray ve Beşiktaş futbol takımlarının derbi maçı öncesi hazırlıkları.
     olmasi_gereken:

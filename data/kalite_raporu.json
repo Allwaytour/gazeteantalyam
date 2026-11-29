@@ -2063,124 +2063,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-11-29T13:46:11+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1,
+    "kurum": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-26T16:42:30+03:00",
-   "baslik": "Antalya için demir yolu ve raylı sistem yatırımı çağrısı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/antalya-icin-demir-yolu-cagrisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261126-antalya-icin-demir-yolu-ve-rayli-sistem-yatirimi-cagrisi-b0fd8.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "03018b741d676251",
-    "puan": 8,
-    "gerekce": "Raylı sistem yatırımı ve tren görseli talebini doğrudan karşılar, konuyla uyumludur.",
-    "gorunen": "İstanbul'da Haliç Metro Köprüsü ve hareket halindeki metro treni",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-26T16:45:44+03:00",
-   "baslik": "Alanya'da CHP'den soda şişeli eylem: AK Parti hukuki süreç başlatıyor",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/chpden-ak-partiye-sodali-gonderme-hukuki-surec-baslatiliyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261126-alanyada-chpden-soda-siseli-eylem-ak-parti-hukuki-surec-72482.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-11-26T17:41:53+03:00",
-   "baslik": "Alanya'da 65 yaş üstü vatandaşlar tarihi mekanları gezdi",
-   "kaynak": "Manşet Alanya",
-   "kaynak_url": "https://www.mansetalanya.com/alanyanin-cinarlari-kaleyi-fethetti-yaslar-65-ustu-enerjiler-18",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261126-alanyada-65-yas-ustu-vatandaslar-tarihi-mekanlari-gezdi-1cd99.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "970a67c991936e74",
-    "puan": 10,
-    "gerekce": "Haberin konusu olan 65 yaş üstü vatandaşların gezisini ve katılımcıları birebir gösteriyor.",
-    "gorunen": "Alanya Öğretmenevi önünde toplanan yaşlı vatandaşlar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-26T18:11:43+03:00",
-   "baslik": "Manavgat'ta engelli çalışanların iş yaşamındaki talepleri masaya yatırıldı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/manavgat/manavgatta-calisma-hayatindaki-engeller-icin-harekete-gecildi/390094",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261126-manavgatta-engelli-calisanlarin-is-yasamindaki-talepleri-2d67c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "02d0a36cf8b15445",
-    "puan": 7,
-    "gerekce": "Toplantı masası ve katılımcıları gösteriyor, ofis ortamını başarıyla yansıtıyor.",
-    "gorunen": "Masada toplantı yapan ve tokalaşan iş insanları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-26T18:12:43+03:00",
-   "baslik": "Chris Potter Trio, Akra Antalya'da müzikseverlerle buluşuyor",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/modern-cazin-efsanesi-chris-potter-akra-antalyada-sahne-aliyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261126-chris-potter-trio-akra-antalyada-muzikseverlerle-bulusuyor-c6c64.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "b354ad952f162be8",
-    "puan": 8,
-    "gerekce": "Caz konseri sahnesini ve enstrümanları başarılı şekilde gösteriyor.",
-    "gorunen": "Sahnede saksafon çalan müzisyen ve arkasında gitarist.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-11-26T18:41:14+03:00",
    "baslik": "Alanya'da mahalle maçında sopalı kavga: Tribünler karıştı",
@@ -8150,6 +8051,82 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-11-29T13:46:53+03:00",
+   "baslik": "Gazipaşa ve Alanya arasında ticari araç şarampole devrildi",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/gazipasa-alanya-yolunda-100-metre-yuvarlandi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin:   → ",
+     "metin:   → ",
+     "metin:   → "
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261129-gazipasa-ve-alanya-arasinda-ticari-arac-sarampole-devrildi-461c4.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "5885cd3d95c9b3bf",
+    "puan": 8,
+    "gerekce": "Şarampole yuvarlanan kaza sahnesini iyi yansıtıyor, okuru yanıltmıyor.",
+    "gorunen": "Çayırlık alana devrilmiş ve ağır hasar almış gümüş otomobil",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-11-29T13:47:41+03:00",
+   "baslik": "Ümit Uysal'dan destek mesajı gönderen vatandaşlara teşekkür",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/umit-uysaldan-dikkat-ceken-tesekkur-mesaji",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261129-umit-uysaldan-destek-mesaji-gonderen-vatandaslara-tesekkur-98176.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "52f7115052e82411",
+    "puan": 10,
+    "gerekce": "Haberin öznesi Ümit Uysal'ı kurumda çalışanlarla birlikte doğrudan gösteriyor.",
+    "gorunen": "Muratpaşa Belediye Başkanı Ümit Uysal, belediye çalışanlarıyla birlikte pasta kesiyor.",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-11-29T13:48:07+03:00",
+   "baslik": "Alanya'da öğrenciler sıfır atık bilinci için defile düzenledi",
+   "dosya": "20261129-alanyada-ogrenciler-sifir-atik-bilinci-icin-defile-duzenledi-39145.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:30)"
+  },
+  {
+   "tarih": "2026-11-29T13:48:07+03:00",
+   "baslik": "Galatasaray'da Beşiktaş derbisi öncesi hazırlıklar sürüyor",
+   "dosya": "20261129-galatasarayda-besiktas-derbisi-oncesi-hazirliklar-suruyor-0b842.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:17)"
+  },
+  {
+   "tarih": "2026-11-29T13:48:07+03:00",
+   "baslik": "Kesk Antalya'dan 2027 bütçesine tepki: Ülkenin bütçesi halkın geleceğidir",
+   "dosya": "20261129-kesk-antalyadan-2027-butcesine-tepki-ulkenin-butcesi-halkin-66d27.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:46)"
   }
  ]
 }
