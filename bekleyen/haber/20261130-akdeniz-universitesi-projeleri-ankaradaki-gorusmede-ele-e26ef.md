@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/ozlenen-ozkan-erdoganla-gorustu-akdeniz-universitesinin-projeleri-masada/390359
 bekleme:
   ilk: '2026-11-30T15:48:58+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T17:48:58+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T21:48:58+03:00'
   brief:
     ana_konu: Akdeniz Universitesinin saglik ve egitim projeleri
     olmasi_gereken:
