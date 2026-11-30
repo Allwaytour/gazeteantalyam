@@ -44,8 +44,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/gurhan-ve-topuz-ailelerinin-mutlu-gunu-elin-sude-ile-enes-evlilige-ilk-adimi-atti-1
 bekleme:
   ilk: '2026-11-30T20:51:17+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T22:51:17+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T02:51:17+03:00'
   brief:
     ana_konu: Elin Sude Gürhan ve Enes Topuz'un nişan töreni
     olmasi_gereken:
