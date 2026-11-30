@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/muhittin-bocekten-11-gunluk-transfer-sessizligi/390343
 bekleme:
   ilk: '2026-11-30T18:19:32+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T00:19:32+03:00'
+  deneme: 2
+  sonraki: '2026-12-01T06:19:32+03:00'
   brief:
     ana_konu: Antalya Büyükşehir Belediye Başkan Vekili Büşra Özdemir'in parti değişikliği ve siyasi gelişmeler
     olmasi_gereken:
