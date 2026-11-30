@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-muhtarlar-derneginde-koltuk-degisti-kabaagac-gorevi-devretti/390366
 bekleme:
   ilk: '2026-11-30T17:20:37+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T19:20:37+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T23:20:37+03:00'
   brief:
     ana_konu: Antalya Muhtarlar Derneğinde yeni başkanın seçilmesi.
     olmasi_gereken:
