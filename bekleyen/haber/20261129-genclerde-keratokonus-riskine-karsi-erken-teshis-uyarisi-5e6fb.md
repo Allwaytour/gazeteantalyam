@@ -42,8 +42,8 @@ kaynak: Alparslan Diyarı
 kaynak_url: https://www.alparslandiyari.com/haber/kemer-den-genclerde-keratokonus-uyarisi_83692/
 bekleme:
   ilk: '2026-11-29T21:49:34+03:00'
-  deneme: 1
-  sonraki: '2026-11-30T03:49:34+03:00'
+  deneme: 2
+  sonraki: '2026-11-30T09:49:34+03:00'
   brief:
     ana_konu: Gençlerde keratokonus hastalığı ve erken teşhisin önemi.
     olmasi_gereken:

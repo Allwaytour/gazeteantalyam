@@ -41,8 +41,8 @@ kaynak: Antalya Körfez Gazetesi
 kaynak_url: https://www.antalyakorfez.com/ataturk-kultur-parkinda-ibibikten-yesil-papagana-lavantadan-jakarandaya-dogal-zenginlik
 bekleme:
   ilk: '2026-11-29T21:50:46+03:00'
-  deneme: 1
-  sonraki: '2026-11-30T03:50:46+03:00'
+  deneme: 2
+  sonraki: '2026-11-30T09:50:46+03:00'
   brief:
     ana_konu: Atatürk Kültür Parkı'nın doğal bitki ve kuş çeşitliliğini yansıtan genel bir park görünümü.
     olmasi_gereken:
