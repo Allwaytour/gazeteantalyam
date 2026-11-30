@@ -43,8 +43,8 @@ kaynak: Antalya3T
 kaynak_url: https://www.antalyabihaber.com/ketav-baskani-yorulmaz-guven-tazeledi
 bekleme:
   ilk: '2026-11-30T14:20:02+03:00'
-  deneme: 1
-  sonraki: '2026-11-30T20:20:02+03:00'
+  deneme: 2
+  sonraki: '2026-12-01T02:20:02+03:00'
   brief:
     ana_konu: KETAV olağan genel kurulu ve başkanlık seçimi
     olmasi_gereken:

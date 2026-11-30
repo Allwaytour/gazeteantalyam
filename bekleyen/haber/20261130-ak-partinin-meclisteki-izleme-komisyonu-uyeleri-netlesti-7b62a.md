@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/antalyadan-da-bir-isim-var-ak-parti-izleme-komisyonu-uyelerini-belirledi
 bekleme:
   ilk: '2026-11-30T17:50:11+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T19:50:11+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T23:50:11+03:00'
   brief:
     ana_konu: AK Parti'nin TBMM'deki İzleme Komisyonu üyelerini belirlemesi
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - Türkiye Büyük Millet Meclisi
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 8 column 7 (char 108)'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796048760
 ---
 Adalet ve Kalkınma Partisi Türkiye Büyük Millet Meclisi Grubu tarafından yapılan açıklamaya göre, Meclis bünyesinde oluşturulması öngörülen İzleme Komisyonu için üye listesi tamamlandı.
