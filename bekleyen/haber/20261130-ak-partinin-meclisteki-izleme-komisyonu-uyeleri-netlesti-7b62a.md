@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/antalyadan-da-bir-isim-var-ak-parti-izleme-komisyonu-uyelerini-belirledi
 bekleme:
   ilk: '2026-11-30T17:50:11+03:00'
-  deneme: 1
-  sonraki: '2026-11-30T23:50:11+03:00'
+  deneme: 2
+  sonraki: '2026-12-01T05:50:11+03:00'
   brief:
     ana_konu: AK Parti'nin TBMM'deki İzleme Komisyonu üyelerini belirlemesi
     olmasi_gereken:

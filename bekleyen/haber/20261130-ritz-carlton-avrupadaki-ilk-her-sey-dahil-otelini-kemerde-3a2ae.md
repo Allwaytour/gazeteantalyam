@@ -43,8 +43,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/ritz-carlton-avrupanin-ilk-her-sey-dahil-otelini-kemerde-aciyor
 bekleme:
   ilk: '2026-11-30T21:51:12+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T23:51:12+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T03:51:12+03:00'
   brief:
     ana_konu: The Ritz-Carlton'ın Kemer'de açacağı yeni lüks otel projesi.
     olmasi_gereken:
