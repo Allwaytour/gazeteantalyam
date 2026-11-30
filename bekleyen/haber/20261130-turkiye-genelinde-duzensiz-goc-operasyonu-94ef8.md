@@ -42,8 +42,8 @@ kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/ulke-genelinde-duzensiz-goce-yonelik-operasyon/562252
 bekleme:
   ilk: '2026-11-30T19:49:16+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T01:49:16+03:00'
+  deneme: 2
+  sonraki: '2026-12-01T07:49:16+03:00'
   brief:
     ana_konu: Türkiye genelinde gerçekleştirilen düzensiz göç ve göçmen kaçakçılığı denetimleri
     olmasi_gereken:
