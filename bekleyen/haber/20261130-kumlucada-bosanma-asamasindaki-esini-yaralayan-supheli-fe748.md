@@ -42,8 +42,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/bosanma-asamasinda-oldugu-esini-bicakla-yaraladi-tutuklandi-119537313
 bekleme:
   ilk: '2026-11-30T21:19:34+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T23:19:34+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T03:19:34+03:00'
   brief:
     ana_konu: Boşanma aşamasındaki eşini yaralayan şüphelinin tutuklanması haberi.
     olmasi_gereken:

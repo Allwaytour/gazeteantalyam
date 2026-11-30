@@ -41,8 +41,8 @@ kaynak: Diyanet Haber
 kaynak_url: https://www.diyanethaber.com.tr/manavgatta-sabah-namazi-bulusmalari-suruyor
 bekleme:
   ilk: '2026-11-30T17:20:57+03:00'
-  deneme: 1
-  sonraki: '2026-11-30T23:20:57+03:00'
+  deneme: 2
+  sonraki: '2026-12-01T05:20:57+03:00'
   brief:
     ana_konu: Manavgat'ta camilerde düzenlenen sabah namazı buluşmaları
     olmasi_gereken:
