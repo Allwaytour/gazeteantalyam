@@ -42,8 +42,8 @@ kaynak: Son Dakika
 kaynak_url: https://www.sondakika.com/amp/haber-kayserisporlu-taulant-seferi-keciorengucu-ne-20475065/
 bekleme:
   ilk: '2026-11-30T20:22:47+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T22:22:47+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T02:22:47+03:00'
   brief:
     ana_konu: Taulant Seferi'nin gol başarısı
     olmasi_gereken:
