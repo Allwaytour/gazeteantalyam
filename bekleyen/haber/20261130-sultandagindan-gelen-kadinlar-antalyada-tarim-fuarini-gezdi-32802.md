@@ -42,8 +42,8 @@ kaynak: Odakgazetesi
 kaynak_url: https://www.odakgazetesi.com/sultandagindan-40-kadin-antalyada-hem-ogrendiler-hem-gezdiler
 bekleme:
   ilk: '2026-11-30T16:50:18+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T18:50:18+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T22:50:18+03:00'
   brief:
     ana_konu: Sultandağı'ndan gelen kadınların Antalya'daki tarım fuarı ziyareti
     olmasi_gereken:
