@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyanin-milletvekili-karnesi-401-onerge-veren-de-var-sifir-ceken-de/390355
 bekleme:
   ilk: '2026-11-30T14:50:18+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T16:50:18+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T20:50:18+03:00'
   brief:
     ana_konu: Antalya milletvekillerinin TBMM'deki çalışma performansları ve soru önergesi sayıları değerlendirildi.
     olmasi_gereken:
