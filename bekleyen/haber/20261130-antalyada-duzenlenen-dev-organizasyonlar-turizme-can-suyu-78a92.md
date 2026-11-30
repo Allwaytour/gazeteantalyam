@@ -44,8 +44,8 @@ kaynak: Turizm Gazetesi
 kaynak_url: https://www.turizmgazetesi.com/haber/uc-buyuk-organizasyon-antalya-turizmine-can-suyu-oldu/96008
 bekleme:
   ilk: '2026-11-30T17:19:54+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T19:19:54+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T23:19:54+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen uluslararası tarım ve tohumculuk kongresi
     olmasi_gereken:

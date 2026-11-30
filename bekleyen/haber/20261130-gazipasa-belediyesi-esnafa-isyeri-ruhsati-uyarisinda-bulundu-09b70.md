@@ -41,8 +41,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/gazipasa-belediyesinden-esnafa-ruhsat-uyarisi
 bekleme:
   ilk: '2026-11-30T13:19:54+03:00'
-  deneme: 1
-  sonraki: '2026-11-30T19:19:54+03:00'
+  deneme: 2
+  sonraki: '2026-12-01T01:19:54+03:00'
   brief:
     ana_konu: Gazipaşa Belediyesi'nin esnafa yönelik işyeri ruhsatı uyarısı
     olmasi_gereken:
