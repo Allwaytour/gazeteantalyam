@@ -565,12 +565,12 @@ mark.doldur{background:#FFF1B8;color:#5A4500;padding:0 3px;border-radius:2px}
 .hk-metin .hk-m{padding:16px 18px 18px;gap:8px}
 .hk-metin .hk-o{display:block;-webkit-line-clamp:none;overflow:visible}
 /* 3) Reklam alanı: görselin oranında sabit yer (içerik kaymaz) */
-.reklam-alan{display:block;max-width:728px;margin:var(--ara) auto 0;text-align:center}
-.reklam-alan .vitrin-not{text-align:center;margin:0 0 5px;line-height:12px;height:12px}
-.reklam-alan .vitrin{display:block;width:100%;background:#E9EAEC;overflow:hidden}
-.reklam-alan .vitrin img{width:100%;height:100%;object-fit:cover}
-.ust-reklam .reklam-alan{max-width:970px;margin:0 auto}
-.icerik .reklam-alan{margin:24px auto 26px}
+.vitrin-yatay{display:block;max-width:728px;margin:var(--ara) auto 0;text-align:center}
+.vitrin-yatay .vitrin-not{text-align:center;margin:0 0 5px;line-height:12px;height:12px}
+.vitrin-yatay .vitrin{display:block;width:100%;background:#E9EAEC;overflow:hidden}
+.vitrin-yatay .vitrin img{width:100%;height:100%;object-fit:cover}
+.ust-reklam .vitrin-yatay{max-width:970px;margin:0 auto}
+.icerik .vitrin-yatay{margin:24px auto 26px}
 /* 4) Etiketler yazının sonunda */
 .haber-etiketler-son{margin:24px 0 0;padding-top:16px;border-top:1px solid var(--cizgi);align-items:center}
 .haber-etiketler-son>span{font-size:13px;font-weight:900;text-transform:uppercase;letter-spacing:.04em;color:var(--soluk);margin-right:4px}
@@ -597,7 +597,7 @@ mark.doldur{background:#FFF1B8;color:#5A4500;padding:0 3px;border-radius:2px}
   .yn-foto img{position:static;flex:none;width:128px;height:auto;aspect-ratio:4/3;margin:12px 0 12px 12px}
   .yn-foto .yn-yazi{position:static;background:none;color:var(--metin);padding:11px 12px 12px}
   .yn-b{font-size:16px}
-  .reklam-alan{margin-top:12px}
+  .vitrin-yatay{margin-top:12px}
   /* 2) WhatsApp düğmesi: küçük; aşağı kaydırırken gizlenir, yukarı kaydırınca görünür; sayfa sonunda içeriğin üstüne binmez */
   .wa-yuzen{width:44px;height:44px;right:12px;bottom:12px;transition:transform .25s ease,opacity .25s ease}
   .wa-yuzen svg{width:22px;height:22px}
