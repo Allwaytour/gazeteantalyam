@@ -2,8 +2,6 @@
 title: Türk Devletleri Özel Sporcular Spor Oyunları Antalya'da başladı
 date: '2026-11-30T10:52:00+03:00'
 ozet: Antalya'da düzenlenen Türk Devletleri Özel Sporcular Spor Oyunları'nda ilk gün heyecanı yaşandı.
-gorsel: /images/kategori/spor.png
-gorsel_kredi: ''
 kategoriler:
 - Spor
 ilceler:
@@ -15,24 +13,31 @@ gorsel_sinif: kosu
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Boş bir atletizm pisti.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Haberin konusu olan atletizm pistini net bir şekilde gösteriyor, ancak sporcuların eksikliği nedeniyle puan kırdım.'
+  surum: b2
   konu_imza: d099d26cd1a4
-  gorsel_url: /images/kategori/spor.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/85a65a4ec096fcff.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Haberin konusu olan atletizm pistini net bir şekilde gösteriyor, ancak sporcuların eksikliği nedeniyle puan kırdım.
+    tarih: '2026-11-30T21:23:54+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,31 +45,9 @@ otomatik: true
 yz: true
 kaynak: TRT Haber
 kaynak_url: https://www.trthaber.com/foto-galeri/turk-devletleri-ozel-sporcular-spor-oyunlari-antalyada-basladi/79292.html
-bekleme:
-  ilk: '2026-11-30T19:03:29+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T21:03:29+03:00'
-  brief:
-    ana_konu: Antalya'da düzenlenen Türk Devletleri Özel Sporcular Spor Oyunları kapsamındaki atletizm yarışmaları.
-    olmasi_gereken:
-    - atletizm pisti
-    - koşu yapan sporcular
-    varliklar:
-    - ad: Zeytinköy Atletizm Tesisleri
-      tur: mekan
-    kacinilacaklar:
-    - futbol sahası
-    - kapalı salon sporları
-    sorgular_en:
-    - athletics running track
-    - paralympic track race
-    sorgular_tr:
-    - atletizm pisti koşu
-    - özel sporcular atletizm
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796025120
+gorsel: /images/haber-gorsel/85a65a4ec096fcff.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Türk Devletleri Özel Sporcular Spor Oyunları, dört ülkenin katılımıyla Antalya'da start aldı. Ev sahibi Türkiye ile birlikte Kazakistan, Kırgızistan ve Özbekistan'dan gelen sporcuların ter döktüğü organizasyon, çeşitli branşlarda çekişmeli mücadelelere ev sahipliği yapıyor.
 

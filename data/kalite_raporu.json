@@ -3023,185 +3023,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-11-30T21:18:43+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "kurum": 1,
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-28T13:14:58+03:00",
-   "baslik": "Antalya'da son bulan dev arazi vurgunu: Sahte vekaletle satıldı",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://www.haberturk.com/gundem/son-dakika-haberi-kocaeli-istanbul-antalya-ucgeninde-organize-dolandiricilik-56-bin-metrekarelik-14-tasinmaz-32-gunde-satildi-3930811",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261128-antalyada-son-bulan-dev-arazi-vurgunu-sahte-vekaletle-ae744.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-11-28T13:44:39+03:00",
-   "baslik": "Askeri helikopter kazalarının ardından ortak risk değerlendirmesi çağrısı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/gundem/tskde-pes-pese-kazalar-bagcioglu-ortak-risklere-dikkat-cekti/390216",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: YENİ → Yeni"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261128-askeri-helikopter-kazalarinin-ardindan-ortak-risk-8fd19.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "d37ff91fa4fdb8ab",
-    "puan": 7,
-    "gerekce": "Haberdeki askeri helikopter kazaları konusuna uygun genel bir askeri helikopter görselidir.",
-    "gorunen": "Bulutlu gökyüzünde havada uçan askeri tip helikopter",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-28T13:44:53+03:00",
-   "baslik": "Antalya'da Şampiyonlar Ligi maçı için ortak çağrı yapıldı",
-   "kaynak": "Güncel Antalya",
-   "kaynak_url": "https://guncelantalya.com/antalyaya-devler-ligi-cagrisi-iki-ardamiza-antalya-yakisir",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261128-antalyada-sampiyonlar-ligi-maci-icin-ortak-cagri-yapildi-32cbf.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "98d50901513bca50",
-    "puan": 8,
-    "gerekce": "Brief'te istenen çim saha ve stadyum ortamını net şekilde yansıtıyor, okuru yanıltmıyor.",
-    "gorunen": "Futbol sahasının yeşil çimleri ve üzerindeki beyaz çizgi",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-28T13:45:14+03:00",
-   "baslik": "Akseki'de düzenlenecek kan bağışı kampanyasında bağışçılara top hediye edilecek",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-hayat-kurtarana-top-hediye-edilecek",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261128-aksekide-duzenlenecek-kan-bagisi-kampanyasinda-bagiscilara-32ef6.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "a75f57c604f40cbe",
-    "puan": 8,
-    "gerekce": "Kan bağışı ve alma işlemini net bir şekilde gösterdiği için habere uygundur, yüz görünmemektedir.",
-    "gorunen": "Sağlık personeli hastadan kan alırken kan torbası ve tüpler tutuyor.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-28T13:45:29+03:00",
-   "baslik": "Korkuteli'nde kardeş kavgası cinayetle bitti",
-   "kaynak": "İhlas Haber Ajansı",
-   "kaynak_url": "https://www.iha.com.tr/antalya-haberleri/antalyada-olmeden-once-kendisini-bicaklayanin-abisi-oldugunu-soyledi-523110294",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261128-korkutelinde-kardes-kavgasi-cinayetle-bitti-7943d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-11-28T13:45:43+03:00",
-   "baslik": "Antalya'da üç mahalle için heyelan kararı: Tapulara şerh konuldu",
-   "kaynak": "Antalya Körfez Gazetesi",
-   "kaynak_url": "https://www.antalyakorfez.com/antalyada-3-mahalle-icin-heyelan-karari-tapulara-serh-konuldu-cavit-ari-meclise-tasidi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261128-antalyada-uc-mahalle-icin-heyelan-karari-tapulara-serh-cdfff.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "0224d4397c0f6494",
-    "puan": 8,
-    "gerekce": "Brief'teki dağlık kırsal yerleşim ve köy evleri kriterine doğrudan uyuyor, haberi iyi yansıtıyor.",
-    "gorunen": "Orman içinde eski köy evi",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-28T13:47:04+03:00",
-   "baslik": "Aliye Coşar'dan Çakırlar'daki TOKİ projesine taşkın uyarısı",
-   "dosya": "20261128-aliye-cosardan-cakirlardaki-toki-projesine-taskin-uyarisi-09da4.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:45)"
-  },
-  {
-   "tarih": "2026-11-28T13:47:04+03:00",
-   "baslik": "Manavgat'ta polisten kaçan motosikletçinin neden olduğu kazada polis yaralandı",
-   "dosya": "20261128-manavgatta-polisten-kacan-motosikletcinin-neden-oldugu-d1461.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:45)"
-  },
-  {
-   "tarih": "2026-11-28T14:14:30+03:00",
-   "baslik": "Kemer'deki beş yıldızlı otelin adı ve işletmecisi değişiyor",
-   "kaynak": "Turizm Güncel",
-   "kaynak_url": "https://www.turizmguncel.com/haber/antalyadaki-5-yildizli-tesisin-adi-2027de-degisiyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261128-kemerdeki-bes-yildizli-otelin-adi-ve-isletmecisi-degisiyor-2e167.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "33be8e68da3e3a32",
-    "puan": 7,
-    "gerekce": "Antalya'da bir sahil oteli veya tatil köyü atmosferini ve dış ortamını başarıyla yansıtıyor.",
-    "gorunen": "Antalya'da sahil kenarında gün batımı ve şezlonglar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-11-28T14:14:43+03:00",
    "baslik": "Alanya'daki otelleri ilgilendiren yeni yangın yönetmeliği yayımlandı",
@@ -9172,6 +9012,116 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:49)"
+  },
+  {
+   "tarih": "2026-11-30T21:19:07+03:00",
+   "baslik": "Kumluca'da boşanma aşamasındaki eşini yaralayan şüpheli tutuklandı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/bosanma-asamasinda-oldugu-esini-bicakla-yaraladi-tutuklandi-119537313",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261130-kumlucada-bosanma-asamasindaki-esini-yaralayan-supheli-fe748.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-11-30T21:20:24+03:00",
+   "baslik": "Alanya'nın açık hava sanat koleksiyonuna 10 yeni heykel eklendi",
+   "kaynak": "www.alanyagazetesi.com.tr",
+   "kaynak_url": "https://www.alanyagazetesi.com.tr/alanya-nin-acik-hava-sanat-galerisine-10-yeni-eser-4418",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261130-alanyanin-acik-hava-sanat-koleksiyonuna-10-yeni-heykel-d1b96.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "1ed09f6c9d318d65",
+    "puan": 10,
+    "gerekce": "Haberin konusunu ve etkinliği doğrudan yansıtan, güncel ve doğru bir görsel.",
+    "gorunen": "Alanya Taş Heykel Sempozyumu katılımcıları ve organizasyon ekibi toplu halde.",
+    "taninir_yuz": true,
+    "cekim_yili": "2024"
+   }
+  },
+  {
+   "tarih": "2026-11-30T21:22:28+03:00",
+   "baslik": "Antalya Barosu'ndan 677 sayılı kanunun yıl dönümü mesajı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/tekke-ve-zaviyelerin-101-yilinda-antalya-barosundan-mesaj/390375",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261130-antalya-barosundan-677-sayili-kanunun-yil-donumu-mesaji-95222.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-11-30T21:22:55+03:00",
+   "baslik": "Akdeniz Üniversitesi yönetimi Erdoğan'a projeleri anlattı",
+   "dosya": "20261130-akdeniz-universitesi-yonetimi-erdogana-projeleri-anlatti-fd26a.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:19)"
+  },
+  {
+   "tarih": "2026-11-30T21:22:55+03:00",
+   "baslik": "Alanya emlak sektöründen bakanlığa destek çağrısı",
+   "dosya": "20261130-alanya-emlak-sektorunden-bakanliga-destek-cagrisi-3f46d.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:20)"
+  },
+  {
+   "tarih": "2026-11-30T21:22:55+03:00",
+   "baslik": "Alanya'da Öğretmenler Günü dolayısıyla buluşma düzenlendi",
+   "dosya": "20261130-alanyada-ogretmenler-gunu-dolayisiyla-bulusma-duzenlendi-1f6fd.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:19)"
+  },
+  {
+   "tarih": "2026-11-30T21:22:55+03:00",
+   "baslik": "Finike Belediyesi mülkiyetindeki 44 taşınmazı ihaleyle kiraya verecek",
+   "dosya": "20261130-finike-belediyesi-mulkiyetindeki-44-tasinmazi-ihaleyle-36e12.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:20)"
+  },
+  {
+   "tarih": "2026-11-30T21:22:55+03:00",
+   "baslik": "Hıdırlık Kulesi seyir terasındaki görüntü eleştiri topladı",
+   "dosya": "20261130-hidirlik-kulesi-seyir-terasindaki-goruntu-elestiri-topladi-076af.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:04)"
+  },
+  {
+   "tarih": "2026-11-30T21:22:55+03:00",
+   "baslik": "Türk Devletleri Özel Sporcular Spor Oyunları Antalya'da başladı",
+   "dosya": "20261130-turk-devletleri-ozel-sporcular-spor-oyunlari-antalyada-b7208.md",
+   "deneme": 1,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }

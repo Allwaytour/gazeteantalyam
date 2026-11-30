@@ -41,8 +41,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanya-emlak-sektorunden-bakanliga-tesvik-cagrisi
 bekleme:
   ilk: '2026-11-30T19:20:18+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T21:20:18+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T01:20:18+03:00'
   brief:
     ana_konu: Alanya emlak sektörü temsilcilerinin devlet desteği çağrısı
     olmasi_gereken:

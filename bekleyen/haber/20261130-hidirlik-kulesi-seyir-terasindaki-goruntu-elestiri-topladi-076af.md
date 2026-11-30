@@ -41,8 +41,8 @@ kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/antalyanin-2-bin-yillik-mirasina-bu-goruntu-yakismadi/562235
 bekleme:
   ilk: '2026-11-30T19:04:54+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T21:04:54+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T01:04:54+03:00'
   brief:
     ana_konu: Antalya'daki tarihi Hıdırlık Kulesi seyir terası
     olmasi_gereken:
