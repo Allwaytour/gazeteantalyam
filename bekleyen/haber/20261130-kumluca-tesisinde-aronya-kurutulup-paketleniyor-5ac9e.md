@@ -43,8 +43,8 @@ kaynak: Alparslan Diyarı
 kaynak_url: https://www.alparslandiyari.com/haber/kumluca-tesisinde-aronya-kurutulup-paketleniyor_83787/
 bekleme:
   ilk: '2026-11-30T14:19:27+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T16:19:27+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T20:19:27+03:00'
   brief:
     ana_konu: Kumluca'daki tesiste aronya ve meyve kurutma faaliyetleri
     olmasi_gereken:
