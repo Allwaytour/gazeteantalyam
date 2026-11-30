@@ -2,8 +2,6 @@
 title: Rus motorini taşıyan tankerin varış noktası Alanya olarak güncellendi
 date: '2026-11-30T09:12:00+03:00'
 ozet: Rusya'dan yola çıkan ve binlerce ton motorin taşıyan Malta bayraklı bir tankerin, elektronik takip sistemindeki varış noktasını Alanya olarak değiştirdiği iddia edildi.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -13,24 +11,31 @@ gorsel_sinif: balikcihlari
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Denizde seyreden turuncu renkli bir akaryakıt tankeri.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Haberin konusu olan akaryakıt tankeri görseli ile birebir örtüşüyor. Görsel temiz ve haberin içeriğini net bir şekilde yansıtıyor.'
+  surum: b2
   konu_imza: 4b25b6e10ce7
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/a618d3628aa10653.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Haberin konusu olan akaryakıt tankeri görseli ile birebir örtüşüyor. Görsel temiz ve haberin içeriğini net bir şekilde yansıtıyor.
+    tarih: '2026-11-30T21:51:42+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -38,30 +43,9 @@ otomatik: true
 yz: true
 kaynak: Manşet Alanya
 kaynak_url: https://www.mansetalanya.com/new-yorka-gidecekti-rotasini-alanyaya-mi-cevirdi
-bekleme:
-  ilk: '2026-11-30T19:49:29+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T21:49:29+03:00'
-  brief:
-    ana_konu: Rus motorini taşıdığı öne sürülen bir tankerin varış noktasını Alanya olarak değiştirdiği iddi
-    olmasi_gereken:
-    - denizde seyreden büyük tanker gemisi
-    varliklar:
-    - ad: Alanya
-      tur: mekan
-    kacinilacaklar:
-    - askeri gemiler
-    - liman kalabalığı
-    sorgular_en:
-    - oil tanker ship at sea
-    - fuel carrier vessel
-    sorgular_tr:
-    - akaryakıt tankeri
-    - denizde gemi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: 'görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 12 column 7 (char 249)'
-  kaynak_ts: 1796019120
+gorsel: /images/haber-gorsel/a618d3628aa10653.jpg
+gorsel_kredi: ''
+gorsel_konum: 40% 60%
 ---
 Uluslararası deniz taşımacılığı gündeminde yer alan bir iddiaya göre, Rus motorini taşıyan Agioi Fanendes adlı tanker rotasını değiştirdi. ABD açıklarında bekleyişini sürdüren geminin varış noktası bilgisinin güncellendiği öne sürüldü.
 

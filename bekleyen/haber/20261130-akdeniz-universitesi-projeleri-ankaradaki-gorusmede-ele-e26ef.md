@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/ozlenen-ozkan-erdoganla-gorustu-akdeniz-universitesinin-projeleri-masada/390359
 bekleme:
   ilk: '2026-11-30T15:48:58+03:00'
-  deneme: 1
-  sonraki: '2026-11-30T21:48:58+03:00'
+  deneme: 2
+  sonraki: '2026-12-01T03:48:58+03:00'
   brief:
     ana_konu: Akdeniz Universitesinin saglik ve egitim projeleri
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - universite hastanesi
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1796041200
 ---
 Akdeniz Üniversitesi Rektörü Prof. Dr. Özlenen Özkan ile Prof. Dr. Ömer Özkan, gerçekleştirilen kabulde yeni yatırımlar hakkında bilgi aktarımında bulundu. Sağlık ve bilim alanındaki çalışmaların ele alındığı görüşmede, üniversite bünyesindeki başlıca projeler masaya yatırıldı.
