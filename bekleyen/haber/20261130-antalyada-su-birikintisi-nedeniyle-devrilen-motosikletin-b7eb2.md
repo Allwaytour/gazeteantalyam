@@ -40,8 +40,8 @@ kaynak: Hürgün Gazetesi
 kaynak_url: https://hurgun.com/haber/antalyada-su-birikintisi-nedeniyle-kontrolden-cikan-motosiklet-surucusu-yaralandi-174750
 bekleme:
   ilk: '2026-11-30T12:18:39+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T14:18:39+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T18:18:39+03:00'
   brief:
     ana_konu: Antalya'nın Serik ilçesinde su birikintisi yüzünden kayan motosikletin devrilmesiyle meydana gelen kaza
     olmasi_gereken:
