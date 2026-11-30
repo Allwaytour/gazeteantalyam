@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/kepez-operasyonunu-meclise-tasidi-ugur-poyrazdan-dikkat-ceken-cikis/390323
 bekleme:
   ilk: '2026-11-29T23:50:29+03:00'
-  deneme: 1
-  sonraki: '2026-11-30T05:50:29+03:00'
+  deneme: 2
+  sonraki: '2026-11-30T11:50:29+03:00'
   brief:
     ana_konu: Uğur Poyraz'ın TBMM'deki konuşması
     olmasi_gereken:
