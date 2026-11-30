@@ -41,8 +41,8 @@ kaynak: Bölge Gündemi
 kaynak_url: https://www.bolgegundemi.com/antalya/kemer-tahtali-daginda-kis-basladi-30-dakikada-denizden-kara-yolculuk-247858.html
 bekleme:
   ilk: '2026-11-30T12:48:33+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T14:48:33+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T18:48:33+03:00'
   brief:
     ana_konu: Kemer Tahtalı Dağı'na sezonun ilk karının yağması
     olmasi_gereken:

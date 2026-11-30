@@ -44,8 +44,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/kilic-antalya-milletvekilleri-cop31e-davet-edilmedi
 bekleme:
   ilk: '2026-11-30T12:50:31+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T14:50:31+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T18:50:31+03:00'
   brief:
     ana_konu: Saadet Partisi Antalya Milletvekili Şerafettin Kılıç'ın COP31 organizasyonuna yönelik basın açıklaması
     olmasi_gereken:
