@@ -5,6 +5,9 @@ date: 2026-11-30T17:43:00+03:00
 ozet: Günümüzde güzellik kavramı her geçen gün değişiyor. Daha genç görünmek, cildimizi korumak, formda kalmak ve zamana karşı koymak istiyoruz.
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261130-guzellik-aynada-degil-kendimize-iyi-bakmakta-sakli/
+aliases:
+- '/kose/20261130-guezellik-aynada-degil-kendimize-ıyi-bakmakta-sakli/'
 ---
 
 Güzellik Aynada Değil, Kendimize İyi Bakmakta Saklı
