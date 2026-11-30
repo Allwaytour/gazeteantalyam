@@ -42,8 +42,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalya-esnafi-calisa-calisa-batiyor
 bekleme:
   ilk: '2026-11-30T13:18:35+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T15:18:35+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T19:18:35+03:00'
   brief:
     ana_konu: Saadet Partisi yöneticilerinin Antalya'da düzenlediği basın toplantısı
     olmasi_gereken:

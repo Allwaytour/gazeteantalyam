@@ -40,8 +40,8 @@ kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/antalya-ya-mevsimin-ilk-kari-dustu/578717/
 bekleme:
   ilk: '2026-11-30T12:52:13+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T14:52:13+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T18:52:13+03:00'
   brief:
     ana_konu: Tahtalı Dağı'nın karlı zirvesi
     olmasi_gereken:
@@ -61,7 +61,7 @@ bekleme:
     - karlı dağ teleferik
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796031240
 ---
 Antalya'nın Kemer ilçesinde yer alan 2 bin 365 metre yükseklikteki Tahtalı Dağı, sabah saatlerinde başlayan kar yağışıyla birlikte yeni sezonun ilk karını aldı. Hava sıcaklığının zirve kesimlerinde eksi 8 dereceye kadar gerilemesiyle birlikte kar yağışı etkili oldu. Sabah saatlerinden itibaren zirveye teleferikle çıkan yerli ve yabancı tatilciler, sürpriz manzara karşısında keyifli anlar yaşayarak kar topu oynadı.
