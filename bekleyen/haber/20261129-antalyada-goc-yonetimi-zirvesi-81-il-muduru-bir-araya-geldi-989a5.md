@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/goc-idaresinden-antalyada-3-gunluk-zirve-81-il-muduru-toplandi/390321
 bekleme:
   ilk: '2026-11-29T22:48:07+03:00'
-  deneme: 1
-  sonraki: '2026-11-30T04:48:07+03:00'
+  deneme: 2
+  sonraki: '2026-11-30T10:48:07+03:00'
   brief:
     ana_konu: Göç İdaresi Başkanlığı'nın Antalya'daki koordinasyon toplantısı
     olmasi_gereken:
