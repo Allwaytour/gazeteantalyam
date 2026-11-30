@@ -41,8 +41,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/alanya-kestelde-coken-istinat-duvari-aylardir-onarim-bekliyor
 bekleme:
   ilk: '2026-11-30T18:50:56+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T00:50:56+03:00'
+  deneme: 2
+  sonraki: '2026-12-01T06:50:56+03:00'
   brief:
     ana_konu: Alanya Kestel Sahil Caddesi'nde çöken istinat duvarının onarılmaması ve oluşturduğu tehlike
     olmasi_gereken:
