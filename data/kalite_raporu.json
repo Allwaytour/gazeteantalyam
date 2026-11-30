@@ -2919,49 +2919,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-11-30T18:18:31+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-27T23:13:51+03:00",
-   "baslik": "Antalyaspor'un eski teknik direktörü Alex de Souza'nın yeni takımı belli oldu",
-   "dosya": "20261127-antalyasporun-eski-teknik-direktoru-alex-de-souzanin-yeni-02311.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:13)"
-  },
-  {
-   "tarih": "2026-11-27T23:13:51+03:00",
-   "baslik": "Korkuteli Organize Sanayi Bölgesi'nde yeni yönetim göreve geldi",
-   "dosya": "20261127-korkuteli-organize-sanayi-bolgesinde-yeni-yonetim-goreve-02360.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-11-27T23:43:34+03:00",
-   "baslik": "Alanya'da işletmeler maliyet baskısıyla devir yoluna gidiyor",
-   "dosya": "20261127-alanyada-isletmeler-maliyet-baskisiyla-devir-yoluna-gidiyor-8dbe1.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:15)"
-  },
-  {
-   "tarih": "2026-11-27T23:43:34+03:00",
-   "baslik": "Alanya'da öğrencilere iyilik bilinci aşılanıyor",
-   "dosya": "20261127-alanyada-ogrencilere-iyilik-bilinci-asilaniyor-62c78.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:14)"
-  },
-  {
-   "tarih": "2026-11-27T23:43:34+03:00",
-   "baslik": "Antalya'da Çiftçi Aileler Yarışıyor finalinin kazananı Elmalı'dan çıktı",
-   "dosya": "20261127-antalyada-ciftci-aileler-yarisiyor-finalinin-kazanani-e5514.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:14)"
-  },
   {
    "tarih": "2026-11-27T23:43:34+03:00",
    "baslik": "Korkuteli Organize Sanayi Bölgesi'nde yeni yönetim göreve geldi",
@@ -8918,6 +8893,105 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 21:48)"
+  },
+  {
+   "tarih": "2026-11-30T18:18:50+03:00",
+   "baslik": "Alanya'da Dim sulama hattı yenileniyor",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanyada-dim-sulamasi-icin-yenileme-seferberligi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261130-alanyada-dim-sulama-hatti-yenileniyor-ebab8.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a3b36ffb1772bffe",
+    "puan": 8,
+    "gerekce": "Haberin ana unsuru olan su borusu ve tesisat hatlarını net şekilde gösterdiği için uygundur.",
+    "gorunen": "Toprak üzerinde mavi bağlantı parçaları olan su borusu",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-11-30T18:19:08+03:00",
+   "baslik": "Alanya'daki İncekum Halk Plajı'nda yıkım tartışması",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyanin-o-sahiline-yikima-sert-tepki-halkin-plajini-peskes-cekemezsiniz",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261130-alanyadaki-incekum-halk-plajinda-yikim-tartismasi-34d11.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "bcb1e705ae702406",
+    "puan": 8,
+    "gerekce": "Alanya sahilini ve kalesini net şekilde gösterdiği için haberle doğrudan uyumludur.",
+    "gorunen": "Alanya Kalesi ve sahil kıyısı",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-11-30T18:19:24+03:00",
+   "baslik": "Antalya'da siyasi hareketlilik: Böcek'in sessizliği sürüyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/muhittin-bocekten-11-gunluk-transfer-sessizligi/390343",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261130-antalyada-siyasi-hareketlilik-bocekin-sessizligi-suruyor-7142e.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-11-30T18:19:55+03:00",
+   "baslik": "Alanya İncekum'da büfe yıkımı başladı: Belediye ekipleri sahada",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanya-incekumda-bufe-yikimi-basladi-belediye-ekipleri-sahada",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261130-alanya-incekumda-bufe-yikimi-basladi-belediye-ekipleri-08cbb.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a0abe12f91f533a7",
+    "puan": 8,
+    "gerekce": "Alanya'nın sahil yapısını ve coğrafi konumunu doğrudan gösteriyor, okuru yanıltmıyor ancak yıkım eylemini içermiyor.",
+    "gorunen": "Alanya Kalesi surları ve Akdeniz sahil şeridi",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-11-30T18:20:18+03:00",
+   "baslik": "Antalya'da su birikintisi nedeniyle devrilen motosikletin sürücüsü yaralandı",
+   "dosya": "20261130-antalyada-su-birikintisi-nedeniyle-devrilen-motosikletin-b7eb2.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:18)"
   }
  ]
 }
