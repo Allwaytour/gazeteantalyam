@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalya-takimlari-hafta-ici-kupa-mesaisinde
 bekleme:
   ilk: '2026-11-30T19:48:47+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T01:48:47+03:00'
+  deneme: 2
+  sonraki: '2026-12-01T07:48:47+03:00'
   brief:
     ana_konu: Antalya futbol takımlarının Ziraat Türkiye Kupası maçı hazırlıkları.
     olmasi_gereken:
@@ -67,7 +67,7 @@ bekleme:
     - stadyum
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796056200
 ---
 Ziraat Türkiye Kupası 4. Eleme Turu maçları hafta içinde oynanacak. Kupa yoluna devam eden Antalyaspor, Alanyaspor ve Serikspor, üst tur bileti için farklı liglerden rakipleriyle karşı karşıya gelecek.

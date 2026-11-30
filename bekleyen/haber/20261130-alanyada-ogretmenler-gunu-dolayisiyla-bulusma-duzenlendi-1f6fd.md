@@ -44,8 +44,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-ogretmenler-gunu-bulusmasi-1
 bekleme:
   ilk: '2026-11-30T19:19:45+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T01:19:45+03:00'
+  deneme: 2
+  sonraki: '2026-12-01T07:19:45+03:00'
   brief:
     ana_konu: Alanya Öğretmenevinde düzenlenen Öğretmenler Günü buluşması
     olmasi_gereken:

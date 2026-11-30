@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/finikede-buyuk-kiralama-ihalesi
 bekleme:
   ilk: '2026-11-30T19:20:00+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T01:20:00+03:00'
+  deneme: 2
+  sonraki: '2026-12-01T07:20:00+03:00'
   brief:
     ana_konu: Finike Belediyesi'nin mülklerini kiraya vereceği ihale süreci
     olmasi_gereken:
