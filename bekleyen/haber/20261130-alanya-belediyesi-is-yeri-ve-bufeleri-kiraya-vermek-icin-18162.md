@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/alanyada-kiralik-yer-arayanlara-mujde
 bekleme:
   ilk: '2026-11-30T11:18:33+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T13:18:33+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T17:18:33+03:00'
   brief:
     ana_konu: Alanya Belediyesi'nin mülkler için düzenleyeceği kiralama ihalesi.
     olmasi_gereken:
