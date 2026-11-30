@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/manavgat/manavgatta-engelsiz-yasam-merkezine-anlamli-ziyaret/390371
 bekleme:
   ilk: '2026-11-30T17:49:43+03:00'
-  deneme: 0
-  sonraki: '2026-11-30T19:49:43+03:00'
+  deneme: 1
+  sonraki: '2026-11-30T23:49:43+03:00'
   brief:
     ana_konu: Manavgat'taki Engelsiz Yaşam Merkezi'ne yapılan ziyaret ve öğrenci etkinlikleri
     olmasi_gereken:

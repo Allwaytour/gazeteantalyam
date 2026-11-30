@@ -3008,124 +3008,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-11-30T20:48:39+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-28T11:45:38+03:00",
-   "baslik": "Manavgat'ta polisten kaçan motosikletçinin neden olduğu kazada polis yaralandı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/manavgat/manavgatta-motosikletli-polisten-kacti-yunus-ekibi-kaza-yapti/390204",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik:   → '"
-    ],
-    "kurallar": [
-     "spot: Antalya nın→Antalya'nın",
-     "metin: Antalya nın→Antalya'nın"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261128-manavgatta-polisten-kacan-motosikletcinin-neden-oldugu-d1461.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-11-28T12:15:05+03:00",
-   "baslik": "Doğalgaz faturalarında kademeli tarife uyarısı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/dogalgazda-yuksek-faturaya-karsi-kritik-uyari",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261128-dogalgaz-faturalarinda-kademeli-tarife-uyarisi-95326.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "a3e35a9bea20b48b",
-    "puan": 10,
-    "gerekce": "Haberin konusu olan doğalgaz sayaçlarını ve tesisatını net ve doğrudan gösteriyor.",
-    "gorunen": "Yanyana sıralanmış mekanik doğalgaz sayaçları ve boru tesisatı",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-28T12:15:53+03:00",
-   "baslik": "Antalya'da Yargı Teşkilatı Toplantısı yapıldı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-adalet-zirvesi-bakan-gurlek-yargidaki-dosya-sayisini-acikladi/390209",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261128-antalyada-yargi-teskilati-toplantisi-yapildi-b6812.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-11-28T12:45:10+03:00",
-   "baslik": "Türkiye'den Karadağ vatandaşlarına vize kararı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/turkiyeden-vize-karari-iki-ulke-arasinda-yeni-donem",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261128-turkiyeden-karadag-vatandaslarina-vize-karari-06135.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "ee69acebea522b44",
-    "puan": 8,
-    "gerekce": "Pasaport, vize sayfaları ve seyahat belgelerini açıkça gösteriyor, haberi iyi destekliyor.",
-    "gorunen": "Dünya haritası üzerinde açık pasaport ve vize damgaları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-28T12:45:27+03:00",
-   "baslik": "Antalya Öğretmen Akademileri'nde inancın felsefi ve psikolojik boyutları ele alındı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-ogretmen-akademilerinde-inancin-felsefi-ve-psikolojik-boyutlari-ele-alindi/390213",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261128-antalya-ogretmen-akademilerinde-inancin-felsefi-ve-82e3d.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "59d0c6f80b14368d",
-    "puan": 8,
-    "gerekce": "Konferans salonu, sunum ekranı ve dinleyicileri bir arada göstererek habere en uygun adaylardan biridir.",
-    "gorunen": "Ön planda ikramlıklar ve arkada sunum ekranı ile katılımcıların yer aldığı seminer salonu.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-11-28T13:14:58+03:00",
    "baslik": "Antalya'da son bulan dev arazi vurgunu: Sahte vekaletle satıldı",
@@ -9202,6 +9102,76 @@
    "deneme": 1,
    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-11-30T20:49:02+03:00",
+   "baslik": "TMO'dan piyasa dengesi için 4 milyon tonluk hububat arzı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/ekonomi/antalyadaki-kritik-zirveden-duyuruldu-tmo-4-milyon-ton-hububati-kac-liradan-piyasaya-surecek/390381",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261130-tmodan-piyasa-dengesi-icin-4-milyon-tonluk-hububat-arzi-ec484.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "1bcbbeb8a8007556",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan hububat ürününü doğrudan ve estetik bir şekilde temsil ediyor.",
+    "gorunen": "Yakın çekim buğday başakları.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-11-30T20:50:38+03:00",
+   "baslik": "Gürhan ve Topuz ailelerinin mutlu günü",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/gurhan-ve-topuz-ailelerinin-mutlu-gunu-elin-sude-ile-enes-evlilige-ilk-adimi-atti-1",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Eski → eski",
+     "metin: Milletvekili → milletvekili"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261130-gurhan-ve-topuz-ailelerinin-mutlu-gunu-c14f1.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-11-30T20:51:30+03:00",
+   "baslik": "Alanya Kestel'de çöken istinat duvarı onarılmayı bekliyor",
+   "dosya": "20261130-alanya-kestelde-coken-istinat-duvari-onarilmayi-bekliyor-f148a.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:50)"
+  },
+  {
+   "tarih": "2026-11-30T20:51:30+03:00",
+   "baslik": "Antalya milletvekillerinin Meclis performansı incelendi",
+   "dosya": "20261130-antalya-milletvekillerinin-meclis-performansi-incelendi-0846f.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:50)"
+  },
+  {
+   "tarih": "2026-11-30T20:51:30+03:00",
+   "baslik": "Manavgat'taki Engelsiz Yaşam Merkezi'ne anlamlı ziyaret",
+   "dosya": "20261130-manavgattaki-engelsiz-yasam-merkezine-anlamli-ziyaret-465bf.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:49)"
   }
  ]
 }
