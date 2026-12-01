@@ -43,8 +43,8 @@ kaynak: Serik Postası Gazetesi
 kaynak_url: https://serikpostasi.com/haber/serikte-erguven-yilmaz-chpden-istifa-edecek-9437
 bekleme:
   ilk: '2026-12-01T21:21:44+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T23:21:44+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T03:21:44+03:00'
   brief:
     ana_konu: Belediye meclis üyesinin partisinden istifa etmesi.
     olmasi_gereken:

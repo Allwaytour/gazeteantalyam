@@ -41,8 +41,8 @@ kaynak: Hürgün Gazetesi
 kaynak_url: https://hurgun.com/haber/manavgat-halkindan-gazze-icin-buyuk-dayanisma-ve-3-milyon-liralik-yardim-175075
 bekleme:
   ilk: '2026-12-01T17:21:13+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T23:21:13+03:00'
+  deneme: 2
+  sonraki: '2026-12-02T05:21:13+03:00'
   brief:
     ana_konu: Manavgat'ta Gazze için düzenlenen yardım panayırı ve kermes etkinlikleri
     olmasi_gereken:

@@ -42,8 +42,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/ansiad-odulleri-sahiplerini-buluyor
 bekleme:
   ilk: '2026-12-01T21:21:24+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T23:21:24+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T03:21:24+03:00'
   brief:
     ana_konu: Antalya Sanayici ve İş İnsanları Derneği'nin girişimcilik ödül töreni
     olmasi_gereken:
