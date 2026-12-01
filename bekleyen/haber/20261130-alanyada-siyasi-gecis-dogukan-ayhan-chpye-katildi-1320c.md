@@ -43,8 +43,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/alanya-siyasetinde-sok-istifa-yeni-partiden-ayrildi-chpye-katildi
 bekleme:
   ilk: '2026-11-30T21:50:02+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T03:50:02+03:00'
+  deneme: 2
+  sonraki: '2026-12-01T09:50:02+03:00'
   brief:
     ana_konu: Doğukan Ayhan'ın CHP'ye katılımı
     olmasi_gereken:
