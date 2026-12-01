@@ -44,8 +44,8 @@ kaynak: Canlı Gaste
 kaynak_url: https://www.canligaste.com/bakan-ersoy-dan-bakan-kurum-a-tesekkur-ziyareti/961415/
 bekleme:
   ilk: '2026-12-01T17:50:56+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T23:50:56+03:00'
+  deneme: 2
+  sonraki: '2026-12-02T05:50:56+03:00'
   brief:
     ana_konu: Kültür ve Turizm Bakanı Mehmet Nuri Ersoy'un Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum'u ziyareti
     olmasi_gereken:

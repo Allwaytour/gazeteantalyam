@@ -3774,65 +3774,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-01T23:50:54+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-29T17:47:55+03:00",
-   "baslik": "Alanya'da öğrenciler sıfır atık bilinci için defile düzenledi",
-   "dosya": "20261129-alanyada-ogrenciler-sifir-atik-bilinci-icin-defile-duzenledi-39145.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:30)"
-  },
-  {
-   "tarih": "2026-11-29T17:47:55+03:00",
-   "baslik": "Antalya ile Erzurum arasındaki dev sıcaklık farkının nedenleri",
-   "dosya": "20261129-antalya-ile-erzurum-arasindaki-dev-sicaklik-farkinin-5c48e.md",
-   "deneme": 1,
-   "sonuc": "seçildi (10/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-11-29T17:47:55+03:00",
-   "baslik": "Kesk Antalya'dan 2027 bütçesine tepki: Ülkenin bütçesi halkın geleceğidir",
-   "dosya": "20261129-kesk-antalyadan-2027-butcesine-tepki-ulkenin-butcesi-halkin-66d27.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 8 column 7 (char 108)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-11-29T18:16:49+03:00",
-   "baslik": "Akseki'de kan bağışında bulunanlara futbol veya voleybol topu hediyesi",
-   "kaynak": "Kemer Gözcü Gazetesi",
-   "kaynak_url": "https://www.kemergozcu.com/haber/aksekide-kan-verene-futbol-topu-hediye-32947.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261129-aksekide-kan-bagisinda-bulunanlara-futbol-veya-voleybol-topu-2b7a7.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "64f63f4f8949b5e4",
-    "puan": 7,
-    "gerekce": "Kan bağışı konusunu doğrudan ve net bir şekilde yansıtıyor, okuru yanıltmıyor.",
-    "gorunen": "Masada duran etiketli kan torbası ve tıbbi malzemeler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-29T18:17:05+03:00",
-   "baslik": "Bakan Gürlek'ten Antalya'daki şiddet olayına ilişkin açıklama",
-   "dosya": "20261129-bakan-gurlekten-antalyadaki-siddet-olayina-iliskin-aciklama-df273.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:16)"
-  },
   {
    "tarih": "2026-11-29T18:17:05+03:00",
    "baslik": "Eski MHP Antalya İl Başkanı Akar'dan siyasete çözüm çağrısı",
@@ -9346,6 +9305,80 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 03:21)"
+  },
+  {
+   "tarih": "2026-12-01T23:51:48+03:00",
+   "baslik": "Kaş'ta mermer ocağı projesine karşı ÇED iptali çağrısı",
+   "kaynak": "Antalya Körfez Gazetesi",
+   "kaynak_url": "https://www.antalyakorfez.com/kas-camliovada-mermer-ocagina-karsi-ced-iptali-talebi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "spot: Milletvekili → milletvekili"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261201-kasta-mermer-ocagi-projesine-karsi-ced-iptali-cagrisi-9396f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "87e63c411ffb76ef",
+    "puan": 7,
+    "gerekce": "Akdeniz orman dokusunu ve kayalık yapıyı iyi yansıtıyor, haberin ekolojik vurgusuna uygun.",
+    "gorunen": "Kayalık zemin üzerinde eğri büyümüş çam ağaçları.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-01T23:52:27+03:00",
+   "baslik": "Antalya'da turizm verileri açıklandı: 10 ayda 15 milyonu aşkın ziyaretçi",
+   "kaynak": "Gezelim",
+   "kaynak_url": "https://www.gezelim.com/antalya-yilin-ilk-10-ayinda-15-milyondan-fazla-turist-agirladi-ilk-10-ulke-belli-oldu-175227.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261201-antalyada-turizm-verileri-aciklandi-10-ayda-15-milyonu-askin-aa5b8.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "32f9ff057f963f84",
+    "puan": 9,
+    "gerekce": "Antalya'nın turistik kimliğini ve deniz turizmini çok iyi yansıtıyor. Haberle doğrudan ilgili ve estetik bir kare.",
+    "gorunen": "Antalya Kaleiçi açıklarında tur teknesi ve kıyı silueti.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-01T23:53:12+03:00",
+   "baslik": "Alanya'da sağlık ocağı ve imar sorunlarının çözülmesi çağrısı",
+   "dosya": "20261201-alanyada-saglik-ocagi-ve-imar-sorunlarinin-cozulmesi-cagrisi-9ae4c.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 05:22)"
+  },
+  {
+   "tarih": "2026-12-01T23:53:12+03:00",
+   "baslik": "Antalya EXPO yerleşkesi uluslararası fuar ve kongre merkezine dönüşüyor",
+   "dosya": "20261201-antalya-expo-yerleskesi-uluslararasi-fuar-ve-kongre-787e7.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 05:22)"
+  },
+  {
+   "tarih": "2026-12-01T23:53:12+03:00",
+   "baslik": "Bakan Ersoy'dan Murat Kurum'a ziyaret",
+   "dosya": "20261201-bakan-ersoydan-murat-kuruma-ziyaret-36272.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 05:50)"
   }
  ]
 }
