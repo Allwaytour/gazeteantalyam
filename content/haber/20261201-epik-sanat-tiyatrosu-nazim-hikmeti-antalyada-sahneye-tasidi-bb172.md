@@ -2,8 +2,6 @@
 title: Epik Sanat Tiyatrosu, Nazım Hikmet'i Antalya'da sahneye taşıdı
 date: '2026-12-01T22:32:00+03:00'
 ozet: Hatay'dan gelen Epik Sanat Tiyatrosu, Nazım Hikmet'in yaşamını konu alan Yaşamak Şakaya Gelmez adlı oyunuyla Antalyalı tiyatroseverlerle buluştu.
-gorsel: /images/kategori/kultur-sanat.png
-gorsel_kredi: ''
 kategoriler:
 - Kültür-Sanat
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: tiyatro
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Kırmızı perdeyi aralayan, maskeli ve kostümlü bir oyuncu.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Tiyatro sahnesi ve oyuncu öğelerini içeriyor, haberin genel atmosferiyle uyumlu.'
+  surum: b2
   konu_imza: 12d2836956dc
-  gorsel_url: /images/kategori/kultur-sanat.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/0b0848db257c610e.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Tiyatro sahnesi ve oyuncu öğelerini içeriyor, haberin genel atmosferiyle uyumlu.
+    tarih: '2026-12-02T01:21:45+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,34 +46,9 @@ otomatik: true
 yz: true
 kaynak: Haberci TV
 kaynak_url: https://www.habercitv.com.tr/hataydan-antalyaya-sanat-koprusu-yasamak-sakaya-gelmez
-bekleme:
-  ilk: '2026-12-01T22:52:07+03:00'
-  deneme: 0
-  sonraki: '2026-12-02T00:52:07+03:00'
-  brief:
-    ana_konu: Epik Sanat Tiyatrosu'nun Nazım Hikmet oyununun sahnelenmesi
-    olmasi_gereken:
-    - tiyatro sahnesi
-    - oyuncular
-    varliklar:
-    - ad: Epik Sanat Tiyatrosu
-      tur: kurum
-    - ad: Konyaaltı Belediyesi Feslikan Salonu
-      tur: mekan
-    kacinilacaklar:
-    - seyirci
-    - siyasetçi
-    - protokol
-    sorgular_en:
-    - theatre stage performance
-    - theatre play actors
-    sorgular_tr:
-    - tiyatro sahnesi
-    - tiyatro oyunu
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: 'seçilen görsel indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gff78a31c591db014d7e584d9b91a4aac548ca93c717c7392ff45ca2b64b6c73f31aa0ca23b8d0c149f33764928d6563c51224'
-  kaynak_ts: 1796153520
+gorsel: /images/haber-gorsel/0b0848db257c610e.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 40%
 ---
 Hatay'da faaliyetlerini sürdüren Epik Sanat Tiyatrosu, Nazım Hikmet'in hayatını, mücadelesini ve şiirlerini konu alan Yaşamak Şakaya Gelmez adlı oyunu Antalya'da sahneledi. Konyaaltı Belediyesi Feslikan Salonu'nda gerçekleşen gösterim, izleyicilerden yoğun ilgi gördü. Yazarlığını ve yönetmenliğini Gökhan Altunöz'ün üstlendiği eserde, Gökhan Altunöz ve Diren Durgun sahne aldı.
 
