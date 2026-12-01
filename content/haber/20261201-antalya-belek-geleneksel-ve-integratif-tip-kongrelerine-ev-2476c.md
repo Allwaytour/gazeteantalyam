@@ -2,8 +2,6 @@
 title: Antalya Belek, geleneksel ve integratif tıp kongrelerine ev sahipliği yapacak
 date: '2026-12-01T16:28:17+03:00'
 ozet: Cumhurbaşkanlığı himayelerinde düzenlenecek uluslararası kongrelerde, binin üzerinde bilim insanı ve sağlık profesyoneli bir araya gelecek.
-gorsel: /images/kategori/saglik.png
-gorsel_kredi: ''
 kategoriler:
 - Sağlık
 ilceler:
@@ -18,24 +16,31 @@ gorsel_sinif: kongre
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Modern mimariye sahip devasa metalik panellerle kaplı bir konser ve etkinlik salonu dış cephesi.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Büyük bir etkinlik ve konser salonu dış cephesini gösterdiği için kongre haberiyle uyumlu.'
+  surum: b2
   konu_imza: a8b8c1731aff
-  gorsel_url: /images/kategori/saglik.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/b10751baaa3a4aea.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Büyük bir etkinlik ve konser salonu dış cephesini gösterdiği için kongre haberiyle uyumlu.
+    tarih: '2026-12-01T19:24:20+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -43,31 +48,9 @@ otomatik: true
 yz: true
 kaynak: Sağlık Aktüel
 kaynak_url: https://www.saglikaktuel.com/haber/geleneksel-ve-integratif-tip-kongreleri-antalya-belekte-duzenlenecek-109182.htm
-bekleme:
-  ilk: '2026-12-01T16:51:24+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T18:51:24+03:00'
-  brief:
-    ana_konu: Antalya Belek'te düzenlenecek geleneksel ve integratif tıp kongreleri
-    olmasi_gereken:
-    - konferans salonu
-    - bilimsel toplantı ortamı
-    varliklar:
-    - ad: Belek
-      tur: mekan
-    kacinilacaklar:
-    - spor salonu
-    - açık hava konser alanı
-    sorgular_en:
-    - medical congress hall
-    - scientific conference audience
-    sorgular_tr:
-    - tıp kongresi salonu
-    - bilimsel toplantı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796131697
+gorsel: /images/haber-gorsel/b10751baaa3a4aea.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Türkiye Geleneksel ve Tamamlayıcı Tıp Enstitüsü ile Avrupa İntegratif Tıp Derneği iş birliğinde gerçekleştirilecek olan kongreler, Serik ilçesine bağlı Belek turizm merkezinde yapılacak. Ulusal ve uluslararası düzeyde bilgi paylaşımını hedefleyen organizasyonlara 1200'ü aşkın katılımcının yanı sıra 700'e yakın bilimsel bildirinin yer alması bekleniyor.
 

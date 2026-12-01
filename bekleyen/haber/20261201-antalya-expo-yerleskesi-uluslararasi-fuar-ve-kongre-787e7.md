@@ -45,8 +45,8 @@ kaynak: Notbir
 kaynak_url: https://notbir.com.tr/gundem/cop31-sonrasi-antalya-da-yeni-donem-expo-uluslararasi-fuar-ve-kongre-merkezine-donusuyor
 bekleme:
   ilk: '2026-12-01T17:22:43+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T19:22:43+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T23:22:43+03:00'
   brief:
     ana_konu: Antalya EXPO yerleşkesinin uluslararası fuar ve kongre merkezine dönüştürülmesi
     olmasi_gereken:

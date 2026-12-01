@@ -43,8 +43,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanya-ak-parti-grup-sozcusu-alaaddin-isiktan-payallar-saglik-ocagi-ve-imar-cagrisi
 bekleme:
   ilk: '2026-12-01T17:22:27+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T19:22:27+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T23:22:27+03:00'
   brief:
     ana_konu: Alanya'da sağlık ocağının açılması ve imar sorunlarının çözülmesi talebi
     olmasi_gereken:
