@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/alacabel-beyaza-burundu-antalya-konya-yolunda-ekipler-seferber-oldu/390451
 bekleme:
   ilk: '2026-12-01T23:21:50+03:00'
-  deneme: 0
-  sonraki: '2026-12-02T01:21:50+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T05:21:50+03:00'
   brief:
     ana_konu: Alacabel geçidindeki kar yağışı ve karla mücadele çalışmaları
     olmasi_gereken:
