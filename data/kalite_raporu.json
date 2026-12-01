@@ -3409,41 +3409,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-01T11:20:02+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 0,
+   "kaynak": {
+    "kurum": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 10.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-28T21:18:38+03:00",
-   "baslik": "Alanya'da iki meslek odası temsilcisi tutuklandı",
-   "dosya": "20261128-alanyada-iki-meslek-odasi-temsilcisi-tutuklandi-3307c.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:17)"
-  },
-  {
-   "tarih": "2026-11-28T21:18:38+03:00",
-   "baslik": "Antalya'da Türk Kalp ve Damar Cerrahisi Kongresi başladı",
-   "dosya": "20261128-antalyada-turk-kalp-ve-damar-cerrahisi-kongresi-basladi-3971d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:15)"
-  },
-  {
-   "tarih": "2026-11-28T21:18:38+03:00",
-   "baslik": "CHP Sözcüsü Sarı'dan Antalya'da belediye başkanı açıklaması",
-   "dosya": "20261128-chp-sozcusu-saridan-antalyada-belediye-baskani-aciklamasi-db4f0.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:14)"
-  },
-  {
-   "tarih": "2026-11-28T21:18:38+03:00",
-   "baslik": "Milletvekili Köse'den Meclis'te COP31 değerlendirmesi",
-   "dosya": "20261128-milletvekili-koseden-mecliste-cop31-degerlendirmesi-4e837.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:15)"
-  },
   {
    "tarih": "2026-11-28T21:49:22+03:00",
    "baslik": "Antalya'da Holodomor kurbanları anıldı",
@@ -8874,6 +8857,89 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-01T11:20:15+03:00",
+   "baslik": "Antalya'da yaşayan Kazakistan vatandaşlarının sayısı 13 bine ulaştı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-ne-kadar-kazakistanli-yasiyor-baskonsolostan-dikkat-ceken-aciklamalar",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261201-antalyada-yasayan-kazakistan-vatandaslarinin-sayisi-13-bine-43107.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-01T11:20:30+03:00",
+   "baslik": "Alanya emlak sektöründe reel düşüş, yeni sistem ve kayıt dışı uyarıları",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanyada-gundem-reel-deger-kaybi-guvenli-odeme-sistemi-vergi-duzenlemesi-ve-kayit-disi-alarmi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261201-alanya-emlak-sektorunde-reel-dusus-yeni-sistem-ve-kayit-disi-b9a0a.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-01T11:20:54+03:00",
+   "baslik": "Antalya'da konuşan prof. dr. Güngör: Türkiye göz tedavisinde dünya merkezi",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/turkiye-goz-hastaliklarinin-tedavisi-ve-egitiminde-dunyada-one-cikiyor-119537640",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Antalya'da konuşan Prof. Dr. Güngör: Türkiye göz tedavisinde dünya merkezi → Antalya'da konuşan prof. dr. Güngör: Türkiye göz tedavisinde dünya merkezi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261201-antalyada-konusan-prof-dr-gungor-turkiye-goz-tedavisinde-98aa9.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-01T11:21:06+03:00",
+   "baslik": "Manavgat'ta tek ineği ölen Hapa Dönek yeni hayvanına kavuştu",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/manavgat/manavgatta-hapa-nineye-afyondan-6-aylik-gebe-inek-geldi-kizim-diyerek-sevdi/390403",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261201-manavgatta-tek-inegi-olen-hapa-donek-yeni-hayvanina-kavustu-e06c6.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "fc38c7822f2cd836",
+    "puan": 10,
+    "gerekce": "Haberin gerçek olayından ve ilgili kişiden çekilmiş orijinal ve birebir doğrulukta bir fotoğraf.",
+    "gorunen": "Kayalık bir alanda oturan yaşlı kadın Hapa Dönek ve iki kişi sohbet ediyor",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
   }
  ]
 }
