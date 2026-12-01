@@ -2,8 +2,6 @@
 title: Antalya turizminde yaklaşık 5 bin Kazakistan vatandaşı görev yapıyor
 date: '2026-12-01T11:45:00+03:00'
 ozet: Kazakistan'ın Antalya'daki diplomatik temsilcisi, turizm sektöründe çalışan ülke vatandaşlarının sayısını paylaştı ve karşılıklı ziyaretçi artışına dikkat çekti.
-gorsel: /images/kategori/turizm.png
-gorsel_kredi: ''
 kategoriler:
 - Turizm
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: ototel
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Boş bir basın toplantısı veya konferans salonu
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Brief''te istenen basın toplantısı salonunu net şekilde gösteriyor, haberin açıklamalı içeriğiyle uyumlu ve okuru yanıltmıyor.'
+  surum: b2
   konu_imza: 0cf6594c5448
-  gorsel_url: /images/kategori/turizm.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/bfbac9803ec6431f.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Brief'te istenen basın toplantısı salonunu net şekilde gösteriyor, haberin açıklamalı içeriğiyle uyumlu ve okuru yanıltmıyor.
+    tarih: '2026-12-01T13:51:25+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,31 +46,9 @@ otomatik: true
 yz: true
 kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/antalya-turizminde-5-bin-kazakistan-vatandasi-calisiyor
-bekleme:
-  ilk: '2026-12-01T11:50:42+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T13:50:42+03:00'
-  brief:
-    ana_konu: Kazakistan Başkonsolosu Kuat Kanafeev'in Antalya turizmi ve istihdam açıklaması
-    olmasi_gereken:
-    - basın toplantısı salonu
-    - otel veya turizm tesisi
-    varliklar:
-    - ad: Antalya Gazeteciler Cemiyeti
-      tur: kurum
-    kacinilacaklar:
-    - sokak gösterisi
-    - turist grubu
-    sorgular_en:
-    - press conference room Turkey
-    - Antalya hotel resort
-    sorgular_tr:
-    - Antalya otelleri
-    - basın toplantısı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796114700
+gorsel: /images/haber-gorsel/bfbac9803ec6431f.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 40%
 ---
 Kazakistan Başkonsolosu Kuat Kanafeev, Antalya'da turizm sektöründe yaklaşık 5 bin Kazakistan vatandaşının istihdam edildiğini açıkladı. Antalya Gazeteciler Cemiyeti lokalinde düzenlenen basın toplantısında konuşan Kanafeev, konaklama işletmelerinin yaz sezonundaki personel ihtiyacını karşılamak amacıyla Kazakistan ve Kırgızistan'da personel arayışında olduğunu belirtti. Bu kapsamda çalışanların özellikle Manavgat, Side, Belek ve Kemer bölgesindeki turizm tesislerinde görev yaptığı aktarıldı.
 
