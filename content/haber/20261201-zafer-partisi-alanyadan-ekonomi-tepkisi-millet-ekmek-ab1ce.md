@@ -2,8 +2,6 @@
 title: 'Zafer Partisi Alanya''dan ekonomi tepkisi: Millet ekmek derdinde'
 date: '2026-12-01T11:36:29+03:00'
 ozet: Zafer Partisi Alanya İlçe Başkanlığı, ekonomik sıkıntılara ve esnafın yaşadığı geçim sorunlarına dikkat çekerek yazılı bir basın açıklaması yaptı.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -14,24 +12,31 @@ gorsel_sinif: esnaf
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Stüdyo tipi siyah profesyonel mikrofon.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Brief''te istenen mikrofon unsurunu net şekilde gösteriyor ancak siyasi basın açıklaması ortamını yansıtmıyor.'
+  surum: b2
   konu_imza: 97d06e4ef2de
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/d65945d21dc9c6ba.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Brief'te istenen mikrofon unsurunu net şekilde gösteriyor ancak siyasi basın açıklaması ortamını yansıtmıyor.
+    tarih: '2026-12-01T18:25:01+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,33 +44,9 @@ otomatik: true
 yz: true
 kaynak: www.alanyagazetesi.com.tr
 kaynak_url: https://www.alanyagazetesi.com.tr/zafer-partisi-alanya-dan-ekonomi-tepkisi-millet-ekmek-derdinde-siyaset-kayikci-kavgasinda-4425
-bekleme:
-  ilk: '2026-12-01T11:51:36+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T17:51:36+03:00'
-  brief:
-    ana_konu: Zafer Partisi Alanya Ilce Baskanliginin ekonomi ve esnaf sorunlari hakkindaki basin aciklamasi
-    olmasi_gereken:
-    - basin aciklamasi
-    - mikrofonlar
-    varliklar:
-    - ad: Alanya
-      tur: mekan
-    - ad: Zafer Partisi Alanya Ilce Baskanligi
-      tur: kurum
-    kacinilacaklar:
-    - mahkeme salonu
-    - vergi dairesi
-    sorgular_en:
-    - political press conference Turkey
-    - press statement microphone
-    sorgular_tr:
-    - basin aciklamasi
-    - siyasi parti aciklamasi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796114189
+gorsel: /images/haber-gorsel/d65945d21dc9c6ba.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Zafer Partisi Alanya İlçe Başkanlığı, Türkiye'nin ekonomik gündemine ve vatandaşların karşı karşıya kaldığı geçim sıkıntısına ilişkin yazılı bir basın açıklaması yayımladı. İlçe Başkanı Fikret Türkoğlu imzasıyla paylaşılan açıklamada, esnafın artan borç yükü, vergi uygulamaları, mali müşavirlerin yaşadığı sorunlar ve emeklilerin geçim mücadelesi gündeme taşındı.
 

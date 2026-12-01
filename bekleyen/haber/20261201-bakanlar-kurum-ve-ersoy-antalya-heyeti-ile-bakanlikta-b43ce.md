@@ -42,8 +42,8 @@ kaynak: Afyon Star Haber
 kaynak_url: https://www.afyonstarhaber.com/bakan-kurum-bakan-ersoy-ve-antalya-heyeti-ile-bulustu/409392/
 bekleme:
   ilk: '2026-12-01T16:20:54+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T18:20:54+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T22:20:54+03:00'
   brief:
     ana_konu: Bakanlıkta gerçekleştirilen Antalya konulu protokol toplantısı
     olmasi_gereken:

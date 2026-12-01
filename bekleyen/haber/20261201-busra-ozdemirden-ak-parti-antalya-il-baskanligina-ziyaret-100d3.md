@@ -45,8 +45,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/busra-ozdemirden-ak-partiye-ilk-ziyaret
 bekleme:
   ilk: '2026-12-01T12:21:05+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T18:21:05+03:00'
+  deneme: 2
+  sonraki: '2026-12-02T00:21:05+03:00'
   brief:
     ana_konu: Antalya Büyükşehir Belediye Başkan Vekili Büşra Özdemir'in AK Parti Antalya İl Başkanlığı'nı ziyareti
     olmasi_gereken:
