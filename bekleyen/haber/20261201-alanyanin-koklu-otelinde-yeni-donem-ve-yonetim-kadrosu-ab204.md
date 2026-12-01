@@ -43,8 +43,8 @@ kaynak: Manşet Alanya
 kaynak_url: https://www.mansetalanya.com/alanyanin-en-koklu-oteline-yerli-taze-kan-ersin-sandal-gorevde
 bekleme:
   ilk: '2026-12-01T20:51:11+03:00'
-  deneme: 1
-  sonraki: '2026-12-02T02:51:11+03:00'
+  deneme: 2
+  sonraki: '2026-12-02T08:51:11+03:00'
   brief:
     ana_konu: Alanya'daki köklü otelde yeni yönetim ve işletme dönemi
     olmasi_gereken:
