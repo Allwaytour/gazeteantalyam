@@ -3515,41 +3515,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.67,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-01T14:50:21+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-29T00:45:17+03:00",
-   "baslik": "İstanbul'daki soruşturma kapsamında ünlü isimlerin test sonuçları açıklandı",
-   "dosya": "20261128-istanbuldaki-sorusturma-kapsaminda-unlu-isimlerin-test-ed04b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:16)"
-  },
-  {
-   "tarih": "2026-11-29T01:15:22+03:00",
-   "baslik": "Alanyaspor evinde Konyaspor'a mağlup oldu",
-   "dosya": "20261128-alanyaspor-evinde-konyaspora-maglup-oldu-50eff.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:45)"
-  },
-  {
-   "tarih": "2026-11-29T01:15:22+03:00",
-   "baslik": "Antalyaspor'un eski oyuncusu Nikola Storm'dan dikkat çeken açıklamalar",
-   "dosya": "20261128-antalyasporun-eski-oyuncusu-nikola-stormdan-dikkat-ceken-a6503.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:45)"
-  },
-  {
-   "tarih": "2026-11-29T01:45:29+03:00",
-   "baslik": "Antalya'da son bulan dev arazi vurgunu: Sahte vekaletle satıldı",
-   "dosya": "20261128-antalyada-son-bulan-dev-arazi-vurgunu-sahte-vekaletle-ae744.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-11-29T01:45:29+03:00",
    "baslik": "Antalya'da Türk Kalp ve Damar Cerrahisi Kongresi başladı",
@@ -9186,6 +9169,95 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 17:51)"
+  },
+  {
+   "tarih": "2026-12-01T14:50:35+03:00",
+   "baslik": "Alanya Kent Konseyi kadınların temsil gücü için toplandı",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanyada-5-aralik-etkinlikleri-icin-toplanti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261201-alanya-kent-konseyi-kadinlarin-temsil-gucu-icin-toplandi-9b73c.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-01T14:50:45+03:00",
+   "baslik": "Konyaaltı'ndaki otellere yönelik sıfır atık eğitimleri sürüyor",
+   "kaynak": "Antalya3T",
+   "kaynak_url": "https://www.antalyabihaber.com/konyaaltinda-otellere-sifir-atik-egitimi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261201-konyaaltindaki-otellere-yonelik-sifir-atik-egitimleri-d594a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "90de302764e5382e",
+    "puan": 7,
+    "gerekce": "Geri dönüşüm ve atık yönetimi konusunu doğrudan somut bir nesneyle destekliyor.",
+    "gorunen": "İplerle bağlanmış ve üst üste istiflenmiş eski gazeteler.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-01T14:50:59+03:00",
+   "baslik": "Rapçi Murda yarın akşam Antalya'da konser verecek",
+   "kaynak": "Antalya Hürses",
+   "kaynak_url": "https://www.antalyahurses.com/murda-sevilen-sarkilarini-antalyada-seslendirecek/562306",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: : → .",
+     "metin: kitlemesine → kitlesine"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261201-rapci-murda-yarin-aksam-antalyada-konser-verecek-5fd4d.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "6def6125d0afed5e",
+    "puan": 8,
+    "gerekce": "Brief'te istenen sahne ışıkları ve konser ortamını net bir şekilde yansıtıyor, okura doğru atmosferi veriyor.",
+    "gorunen": "Sahne ışıkları ve ellerini kaldıran kalabalık izleyicilerle dolu bir konser alanı.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-01T14:51:13+03:00",
+   "baslik": "Kemer Kültür Evi öğrencileri tarihle buluşturuyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/kemer/kemer-kultur-evi-ogrencilerin-ilgi-odagi-oldu/390424",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261201-kemer-kultur-evi-ogrencileri-tarihle-bulusturuyor-40098.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
