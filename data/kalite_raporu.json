@@ -3424,59 +3424,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 10.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-01T11:50:15+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-28T21:49:22+03:00",
-   "baslik": "Antalya'da Holodomor kurbanları anıldı",
-   "kaynak": "Kırım Haber Ajansı",
-   "kaynak_url": "https://www.qha.com.tr/gundem/antalya-da-holodomor-kurbanlari-anildi-tarihsel-hafiza-gelecek-kusaklara-aktarilmali-538832",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
-   },
-   "dosya": "karantina/haber/20261128-antalyada-holodomor-kurbanlari-anildi-efb0a.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-11-28T21:49:36+03:00",
-   "baslik": "Antalya'daki COP31 zirvesi sonrası Güney Afrika'dan farklı değerlendirmeler",
-   "kaynak": "TR724",
-   "kaynak_url": "https://www.tr724.com/guney-afrikali-basmuzakereci-kekana-antalya-cop31den-hayal-kirikligi-ve-endiseyle-donduk/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261128-antalyadaki-cop31-zirvesi-sonrasi-guney-afrikadan-farkli-ac4e6.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "1eb3ed09ea17537c",
-    "puan": 8,
-    "gerekce": "Zirve ortamını ve katılımcı yoğunluğunu yansıttığı için haberin içeriğine uygun bir görsel.",
-    "gorunen": "Kalabalık bir konferans salonu veya arena.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-28T21:52:15+03:00",
-   "baslik": "Antalyaspor'a Erol Bulut kararı: Yaklaşık 15 milyon lira ödeme",
-   "dosya": "20261128-antalyaspora-erol-bulut-karari-yaklasik-15-milyon-lira-odeme-24dc3.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:46)"
-  },
   {
    "tarih": "2026-11-28T21:52:15+03:00",
    "baslik": "Korkuteli'nde bıçaklı saldırıya uğrayan genç hastanede hayatını kaybetti",
@@ -8939,6 +8904,70 @@
     "gorunen": "Kayalık bir alanda oturan yaşlı kadın Hapa Dönek ve iki kişi sohbet ediyor",
     "taninir_yuz": true,
     "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-01T11:50:32+03:00",
+   "baslik": "Antalya turizminde yaklaşık 5 bin Kazakistan vatandaşı görev yapıyor",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/antalya-turizminde-5-bin-kazakistan-vatandasi-calisiyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261201-antalya-turizminde-yaklasik-5-bin-kazakistan-vatandasi-gorev-e33da.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-01T11:51:10+03:00",
+   "baslik": "Antalya'daki COP31 Zirvesi ürünleri ikinci el sitelerinde satışa çıkarıldı",
+   "kaynak": "NTV Haber",
+   "kaynak_url": "https://www.ntv.com.tr/turkiye/galeri-cop31de-ucretsiz-alip-ikinci-el-siteye-satisa-koydular-fiyatlar-45-bin-liraya-kadar-cikiyor-1753441",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261201-antalyadaki-cop31-zirvesi-urunleri-ikinci-el-sitelerinde-f786d.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "9775eb3310b7b64f",
+    "puan": 7,
+    "gerekce": "Zirvelerde dağıtılan logolu promosyon ürünlerini ve hatıra eşyalarını net biçimde temsil etmektedir.",
+    "gorunen": "Üzerinde logolu etiketler bulunan mavi matara ve termoslar.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-01T11:51:29+03:00",
+   "baslik": "Zafer Partisi Alanya'dan ekonomi tepkisi: Millet ekmek derdinde",
+   "kaynak": "www.alanyagazetesi.com.tr",
+   "kaynak_url": "https://www.alanyagazetesi.com.tr/zafer-partisi-alanya-dan-ekonomi-tepkisi-millet-ekmek-derdinde-siyaset-kayikci-kavgasinda-4425",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "etiket: Zafer Partisi Alanya Ilce Başkanlığı → Zafer Partisi Alanya İlçe Başkanlığı"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261201-zafer-partisi-alanyadan-ekonomi-tepkisi-millet-ekmek-ab1ce.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    }
   }
  ]
