@@ -41,8 +41,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-okuyorum-donusuyorum-projesi-suruyor
 bekleme:
   ilk: '2026-12-01T15:24:48+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T17:24:48+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T21:24:48+03:00'
   brief:
     ana_konu: Alanya'da yürütülen kişisel gelişim ve eğitim projesi
     olmasi_gereken:
