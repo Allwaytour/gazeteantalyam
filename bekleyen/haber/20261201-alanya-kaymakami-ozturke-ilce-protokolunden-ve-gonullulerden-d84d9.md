@@ -43,8 +43,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanya-kaymakami-ozturke-ust-uste-ziyaretler
 bekleme:
   ilk: '2026-12-01T15:51:41+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T21:51:41+03:00'
+  deneme: 2
+  sonraki: '2026-12-02T03:51:41+03:00'
   brief:
     ana_konu: Alanya Kaymakamı Şakir Öner Öztürk'e yapılan ziyaretler.
     olmasi_gereken:

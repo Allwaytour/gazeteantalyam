@@ -3717,142 +3717,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-01T21:50:53+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 1,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.33,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-29T15:18:22+03:00",
-   "baslik": "Yeni Parti, Alanya'daki Konaklı bölge temsilciliği'ni açtı",
-   "kaynak": "Alanya Gazetesi",
-   "kaynak_url": "https://www.alanyagazetesi.com.tr/yeni-parti-den-alanya-konakli-da-yeni-temsilcilik-acilisi-4412",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Yeni Parti, Alanya'daki Konaklı Bölge Temsilciliği'ni açtı → Yeni Parti, Alanya'daki Konaklı bölge temsilciliği'ni açtı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261128-yeni-parti-alanyadaki-konakli-bolge-temsilciligini-acti-ee198.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-11-29T15:46:38+03:00",
-   "baslik": "Antalya'da çıkan yangında kurtarılan kedi yaşamını yitirdi",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/antalyada-yangindan-kurtarilan-kedi-hayata-dondurulemedi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261129-antalyada-cikan-yanginda-kurtarilan-kedi-yasamini-yitirdi-b954e.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "7e75186a0f895edf",
-    "puan": 8,
-    "gerekce": "İş yeri/depo benzeri bir yapının yanması ve itfaiye müdahalesi haberi iyi destekliyor.",
-    "gorunen": "yapı yangınına müdahale eden itfaiye ekibi",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-29T15:48:28+03:00",
-   "baslik": "Eski MHP Antalya İl Başkanı Akar'dan siyasete çözüm çağrısı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/eski-mhp-il-baskani-akar-isyan-etti-artik-slogan-degil-cozum-istiyoruz/390298",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin:  \n\n → \n\n"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261129-eski-mhp-antalya-il-baskani-akardan-siyasete-cozum-cagrisi-e7c20.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-11-29T15:48:50+03:00",
-   "baslik": "Antalya'da müzisyen portrelerinin yer aldığı resim sergisi açıldı",
-   "kaynak": "Antalya İleri",
-   "kaynak_url": "https://www.ilerigazetem.com/antalyada-unlu-muzisyenler-sergisi/136314",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261129-antalyada-muzisyen-portrelerinin-yer-aldigi-resim-sergisi-3dc04.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "3381c4719b22b3a0",
-    "puan": 7,
-    "gerekce": "Sanat galerisi ve ziyaretçi unsurlarını gösterdiği için sergi haberiyle uyumludur.",
-    "gorunen": "Sanat galerisinde bankta oturup sergiyi izleyen ziyaretçiler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-29T15:49:09+03:00",
-   "baslik": "Alanya'da ikinci el araç alacaklar için dolandırıcılık uyarısı",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/alanyada-ikinci-el-arac-alacaklar-dikkat-bakanliktan-kapora-tuzagi-uyarisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261129-alanyada-ikinci-el-arac-alacaklar-icin-dolandiricilik-e78bc.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "4ee985f2bd100c68",
-    "puan": 8,
-    "gerekce": "Araç alım satımını ve anahtarı temsil ettiği için haberin içeriğiyle uyumlu ve açıklayıcı.",
-    "gorunen": "Çeşitli anahtarlıklar ve anahtarlar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-29T16:16:37+03:00",
-   "baslik": "Bakan Gürlek'ten Antalya'daki şiddet olayına ilişkin açıklama",
-   "kaynak": "EHA Medya",
-   "kaynak_url": "https://ehamedya.com.tr/haber/bakan-gurlekten-antalyada-kadina-yonelik-siddet-olayina-iliskin-aciklama",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261129-bakan-gurlekten-antalyadaki-siddet-olayina-iliskin-aciklama-df273.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-11-29T16:16:56+03:00",
    "baslik": "Ümit Uysal'dan yeni başlangıç ve dayanışma mesajı",
@@ -9384,6 +9266,96 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 03:20)"
+  },
+  {
+   "tarih": "2026-12-01T21:53:15+03:00",
+   "baslik": "Sağlık-Sen Antalya'dan temsilcisine yönelik açılan davada hukuk zaferi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/saglik-sen-antalya-112-temsilcisi-hasan-tepe-icin-acilan-davayi-kazandi/390448",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+   },
+   "dosya": "karantina/haber/20261201-saglik-sen-antalyadan-temsilcisine-yonelik-acilan-davada-a4650.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-01T21:53:24+03:00",
+   "baslik": "Alanyaspor PFDK'ya üç ayrı gerekçeyle sevk edildi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/alanya/alanyaspora-pfdk-soku-uc-ayri-gerekceyle-disipline-sevk-edildi/390446",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261201-alanyaspor-pfdkya-uc-ayri-gerekceyle-sevk-edildi-fa70a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a67ba138ba651ba3",
+    "puan": 7,
+    "gerekce": "Futbol maçı ve stadyum atmosferini yansıttığı için brief'e uygun, genel ve kullanışlı bir görsel.",
+    "gorunen": "Stadyum zemininde duran bir futbol topu ve arka planda bulanık stadyum tribünleri.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-01T21:54:25+03:00",
+   "baslik": "Alanya'da deri sanatını 20 yıldır el emeğiyle yaşatıyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/alanya/alanyada-20-yildir-deri-sanatini-el-emegiyle-yasatiyor/390411",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261201-alanyada-deri-sanatini-20-yildir-el-emegiyle-yasatiyor-a2302.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "e0d80ad64ed2beb9",
+    "puan": 8,
+    "gerekce": "Brief'teki deri işleme ve el aletleri unsurlarını başarıyla yansıtıyor, konuyla doğrudan ilgili.",
+    "gorunen": "Deri işleyen bir ustanın elleri ve çalışma masası üzerindeki deri parçaları ile aletler.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-01T21:54:43+03:00",
+   "baslik": "Alanya Kaymakamı Öztürk'e ilçe protokolünden ve gönüllülerden ziyaret",
+   "dosya": "20261201-alanya-kaymakami-ozturke-ilce-protokolunden-ve-gonullulerden-d84d9.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:51)"
+  },
+  {
+   "tarih": "2026-12-01T21:54:43+03:00",
+   "baslik": "Alanya'da okuyorum, dönüşüyorum projesi kapsamında yeni oturumlar yapıldı",
+   "dosya": "20261201-alanyada-okuyorum-donusuyorum-projesi-kapsaminda-yeni-41b98.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:24)"
+  },
+  {
+   "tarih": "2026-12-01T21:54:43+03:00",
+   "baslik": "Altıntaş'ın imar sorunları Adalet Bakanı Akın Gürlek'e aktarıldı",
+   "dosya": "20261201-altintasin-imar-sorunlari-adalet-bakani-akin-gurleke-c5c1c.md",
+   "deneme": 2,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }

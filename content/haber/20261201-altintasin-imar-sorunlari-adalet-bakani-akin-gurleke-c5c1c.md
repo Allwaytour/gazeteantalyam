@@ -2,8 +2,6 @@
 title: Altıntaş'ın imar sorunları Adalet Bakanı Akın Gürlek'e aktarıldı
 date: '2026-12-01T14:56:59+03:00'
 ozet: Antalya'nın Aksu ilçesindeki Altıntaş Mahallesi'nde yaşanan imar ve altyapı sorunlarının çözümü için bakanlık düzeyinde temas gerçekleştirildi.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler:
@@ -17,24 +15,31 @@ gorsel_sinif: insaat
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: İnşaat demirleri (donatı).
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: İnşaat faaliyetlerini temsil eden somut bir görsel. Haber konusu olan imar ve yapılaşma ile doğrudan ilgili.'
+  surum: b2
   konu_imza: 7f9d86923a76
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/7eea0e9134c81428.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: İnşaat faaliyetlerini temsil eden somut bir görsel. Haber konusu olan imar ve yapılaşma ile doğrudan ilgili.
+    tarih: '2026-12-01T21:56:22+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -42,30 +47,9 @@ otomatik: true
 yz: true
 kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyanin-altintas-imar-sorununa-bakan-gurlek/390428
-bekleme:
-  ilk: '2026-12-01T15:22:18+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T21:22:18+03:00'
-  brief:
-    ana_konu: Altıntaş mahallesindeki imar ve yapılaşma faaliyetleri.
-    olmasi_gereken:
-    - inşaat halindeki binalar
-    - mahalle görünümü
-    varliklar:
-    - ad: Altıntaş Mahallesi
-      tur: mekan
-    kacinilacaklar:
-    - siyasetçi portreleri
-    sorgular_en:
-    - construction site Antalya
-    - urban development Turkey
-    sorgular_tr:
-    - Altıntaş Antalya
-    - inşaat alanı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796126219
+gorsel: /images/haber-gorsel/7eea0e9134c81428.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya'nın Aksu ilçesinde yer alan Altıntaş Mahallesi'ndeki imar ve altyapı problemleri yeniden gündeme geldi. Bölgede yaklaşık 100 bin kişiyi etkilediği ifade edilen sorunların çözüme kavuşturulması amacıyla Adalet Bakanı Akın Gürlek ile bir görüşme gerçekleştirildi. Gerçekleştirilen temasta bölgedeki vatandaşların beklentileri, yaşanan mağduriyetler ve hukuki süreçler ele alındı.
 
