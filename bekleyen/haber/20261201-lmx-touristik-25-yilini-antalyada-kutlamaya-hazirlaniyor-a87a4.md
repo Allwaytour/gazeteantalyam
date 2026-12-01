@@ -43,8 +43,8 @@ kaynak: Tourism Today
 kaynak_url: https://www.tourismtoday.net/turizm-haberleri/acente/lmx-touristik-25-yilini-antalyada-sektor-temsilcileriyle-kutlayacak
 bekleme:
   ilk: '2026-12-01T14:21:10+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T20:21:10+03:00'
+  deneme: 2
+  sonraki: '2026-12-02T02:21:10+03:00'
   brief:
     ana_konu: LMX Touristik'in Antalya'daki 25. yıl turizm etkinlik buluşması
     olmasi_gereken:

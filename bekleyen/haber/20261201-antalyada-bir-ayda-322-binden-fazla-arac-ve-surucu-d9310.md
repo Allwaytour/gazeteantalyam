@@ -40,8 +40,8 @@ kaynak: Hürgün Gazetesi
 kaynak_url: https://hurgun.com/haber/antalyada-bir-ayda-322-binden-fazla-arac-ve-surucu-denetlendi-175088
 bekleme:
   ilk: '2026-12-01T18:21:04+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T20:21:04+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T00:21:04+03:00'
   brief:
     ana_konu: Antalya'da jandarma ekiplerinin gerçekleştirdiği kapsamlı trafik denetimleri
     olmasi_gereken:
