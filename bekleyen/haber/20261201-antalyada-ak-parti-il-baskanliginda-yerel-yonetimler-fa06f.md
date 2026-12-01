@@ -45,8 +45,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/ak-parti-antalya-il-baskanliginda-yerel-yonetimlerle-isbirligi-toplantisi-yapildi-119537993
 bekleme:
   ilk: '2026-12-01T15:20:49+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T17:20:49+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T21:20:49+03:00'
   brief:
     ana_konu: AK Parti Antalya İl Başkanlığı'nda yerel yönetimlerin katılımıyla işbirliği toplantısı yapıldı.
     olmasi_gereken:

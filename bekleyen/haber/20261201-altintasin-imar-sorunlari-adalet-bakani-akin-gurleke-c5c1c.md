@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyanin-altintas-imar-sorununa-bakan-gurlek/390428
 bekleme:
   ilk: '2026-12-01T15:22:18+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T17:22:18+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T21:22:18+03:00'
   brief:
     ana_konu: Altıntaş mahallesindeki imar ve yapılaşma faaliyetleri.
     olmasi_gereken:
