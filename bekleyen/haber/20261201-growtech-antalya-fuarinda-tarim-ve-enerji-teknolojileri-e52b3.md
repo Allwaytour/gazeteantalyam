@@ -43,8 +43,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/growtech-antalya-fuarinda-tarim-ve-enerji-bulusturuldu-119537778
 bekleme:
   ilk: '2026-12-01T20:53:03+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T22:53:03+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T02:53:03+03:00'
   brief:
     ana_konu: CW Enerji'nin Growtech Antalya Fuarı'nda tarım ve enerji çözümlerini sergilemesi
     olmasi_gereken:

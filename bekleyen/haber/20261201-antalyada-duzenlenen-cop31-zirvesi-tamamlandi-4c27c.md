@@ -41,8 +41,8 @@ kaynak: Independent Türkçe
 kaynak_url: https://www.indyturk.com/node/785921
 bekleme:
   ilk: '2026-12-01T16:51:39+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T22:51:39+03:00'
+  deneme: 2
+  sonraki: '2026-12-02T04:51:39+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen COP31 iklim zirvesi ve müzakereleri
     olmasi_gereken:
