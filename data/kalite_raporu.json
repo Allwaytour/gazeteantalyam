@@ -3560,33 +3560,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-01T16:20:31+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-29T03:45:39+03:00",
-   "baslik": "Manavgat halkı Gazze yararına düzenlenen kermese yoğun ilgi gösterdi",
-   "dosya": "20261128-manavgat-halki-gazze-yararina-duzenlenen-kermese-yogun-ilgi-0c669.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 09:17)"
-  },
-  {
-   "tarih": "2026-11-29T03:49:28+03:00",
-   "baslik": "Korkuteli'nde bıçaklı saldırıya uğrayan genç hastanede hayatını kaybetti",
-   "dosya": "20261128-korkutelinde-bicakli-saldiriya-ugrayan-genc-hastanede-56301.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-11-29T04:15:41+03:00",
-   "baslik": "Alanya-Konya yolunda taraftarlardan iletişim altyapısı tepkisi",
-   "dosya": "20261128-alanya-konya-yolunda-taraftarlardan-iletisim-altyapisi-bce20.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:06)"
-  },
   {
    "tarih": "2026-11-29T04:15:41+03:00",
    "baslik": "Antalya Öğrenci Veli Derneği'nde Tülin Koç güven tazeledi",
@@ -9368,6 +9357,55 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 19:50)"
+  },
+  {
+   "tarih": "2026-12-01T16:20:49+03:00",
+   "baslik": "Bakanlar Kurum ve Ersoy Antalya heyeti ile bakanlıkta görüştü",
+   "kaynak": "Afyon Star Haber",
+   "kaynak_url": "https://www.afyonstarhaber.com/bakan-kurum-bakan-ersoy-ve-antalya-heyeti-ile-bulustu/409392/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Bakanlıkta → bakanlıkta",
+     "metin: Bakanlıkta → bakanlıkta"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261201-bakanlar-kurum-ve-ersoy-antalya-heyeti-ile-bakanlikta-b43ce.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-01T16:21:11+03:00",
+   "baslik": "Kadın ressamların hayalleri tuvallerde hayat buldu",
+   "kaynak": "Antalya3T",
+   "kaynak_url": "https://www.antalyabihaber.com/kadin-gozuyle-hayaller-tuvale-tasindi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261201-kadin-ressamlarin-hayalleri-tuvallerde-hayat-buldu-86b3a.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-01T16:21:31+03:00",
+   "baslik": "LMX Touristik 25. yılını Antalya'da kutlamaya hazırlanıyor",
+   "dosya": "20261201-lmx-touristik-25-yilini-antalyada-kutlamaya-hazirlaniyor-a87a4.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:21)"
   }
  ]
 }
