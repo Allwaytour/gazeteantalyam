@@ -41,8 +41,8 @@ kaynak: www.alanyagazetesi.com.tr
 kaynak_url: https://www.alanyagazetesi.com.tr/zafer-partisi-alanya-dan-ekonomi-tepkisi-millet-ekmek-derdinde-siyaset-kayikci-kavgasinda-4425
 bekleme:
   ilk: '2026-12-01T11:51:36+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T13:51:36+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T17:51:36+03:00'
   brief:
     ana_konu: Zafer Partisi Alanya Ilce Baskanliginin ekonomi ve esnaf sorunlari hakkindaki basin aciklamasi
     olmasi_gereken:

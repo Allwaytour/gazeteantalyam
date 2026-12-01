@@ -42,8 +42,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/tarim-ve-orman-bakani-yumakli-uluslararasi-asya-tohumculuk-kongresinde-konustu-119537750
 bekleme:
   ilk: '2026-12-01T12:20:53+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T14:20:53+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T18:20:53+03:00'
   brief:
     ana_konu: Tarım ve Orman Bakanı İbrahim Yumaklı'nın tohumculuk kongresindeki konuşması
     olmasi_gereken:
