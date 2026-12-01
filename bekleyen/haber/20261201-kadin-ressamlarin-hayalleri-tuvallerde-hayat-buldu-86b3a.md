@@ -41,8 +41,8 @@ kaynak: Antalya3T
 kaynak_url: https://www.antalyabihaber.com/kadin-gozuyle-hayaller-tuvale-tasindi
 bekleme:
   ilk: '2026-12-01T16:21:18+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T22:21:18+03:00'
+  deneme: 2
+  sonraki: '2026-12-02T04:21:18+03:00'
   brief:
     ana_konu: Vatan Kahvesi Sanat Galerisi'nde düzenlenen Kadın Gözüyle Hayalden Tuvale resim sergisi.
     olmasi_gereken:

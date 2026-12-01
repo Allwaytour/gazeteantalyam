@@ -3732,108 +3732,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.33,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-01T22:20:58+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-29T16:16:56+03:00",
-   "baslik": "Ümit Uysal'dan yeni başlangıç ve dayanışma mesajı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/uysal-yeni-baslangiclara-ihtiyac-var",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261129-umit-uysaldan-yeni-baslangic-ve-dayanisma-mesaji-9947c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-11-29T16:17:41+03:00",
-   "baslik": "Antalya'da iklim krizinin etik boyutu ele alınacak",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/prof-dr-yusuf-ornek-antcevde-iklim-krizinin-etik-boyutunu-anlatacak/390293",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261129-antalyada-iklim-krizinin-etik-boyutu-ele-alinacak-093ac.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "75381e7f70501305",
-    "puan": 7,
-    "gerekce": "Brief'teki konferans salonu ortamını doğrudan yansıtıyor ancak konuşmacı eksik.",
-    "gorunen": "Boş bir konferans salonu ve kademeli oturma koltukları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-29T16:17:56+03:00",
-   "baslik": "BBP Muratpaşa teşkilatından yeni dönemde saha çalışmalarını artırma kararı",
-   "dosya": "20261129-bbp-muratpasa-teskilatindan-yeni-donemde-saha-calismalarini-d8cb9.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:17)"
-  },
-  {
-   "tarih": "2026-11-29T16:46:43+03:00",
-   "baslik": "Alanya 1221 FSK son dakikalarda bulduğu golle kazandı",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/alanya-1221-fsk-son-saniye-goluyle-galibiyete-ulasti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261129-alanya-1221-fsk-son-dakikalarda-buldugu-golle-kazandi-c5c82.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "5d953f29f727c963",
-    "puan": 8,
-    "gerekce": "Gol atma anını ve futbol maçını başarıyla yansıtıyor, okuru yanıltmıyor.",
-    "gorunen": "Futbolcunun kaleye şut çektiği an ve kaleci.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-29T16:47:23+03:00",
-   "baslik": "Deniz Öncü Moto2 sezonunun son yarışını 14. sırada tamamladı",
-   "kaynak": "Canlı Gaste",
-   "kaynak_url": "https://www.canligaste.com/deniz-oncu-moto2-de-sezonun-son-yarisini-14-sirada-bitirdi/959956/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261129-deniz-oncu-moto2-sezonunun-son-yarisini-14-sirada-tamamladi-32b65.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "f5fb273ba5603685",
-    "puan": 8,
-    "gerekce": "Asfalt pist ve yarış motosikleti unsurlarını net biçimde gösteriyor, Moto2 haberine çok uygun.",
-    "gorunen": "Asfalt pistte yarış motosikleti kullanan bir pilot viraj alırken görülüyor.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-11-29T16:48:48+03:00",
    "baslik": "Manavgat'ta ineğini kaybeden Hapa Dönek'e belediye desteği",
@@ -9356,6 +9270,79 @@
    "deneme": 2,
    "sonuc": "seçildi (7/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-01T22:22:20+03:00",
+   "baslik": "Jolly, İzmir'deki çağrı merkezi operasyonlarını yenilenen ofisine taşıdı",
+   "kaynak": "Tourism Today",
+   "kaynak_url": "https://www.tourismtoday.net/turizm-haberleri/acente/jolly-antalya-cagri-merkezinin-ardindan-izmirdeki-operasyonlarini-da-yenilenen-ofisine-tasidi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261201-jolly-izmirdeki-cagri-merkezi-operasyonlarini-yenilenen-84b32.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-01T22:23:23+03:00",
+   "baslik": "Antalya Havalimanı işletmeciliği Sivil Havacılık Zirvesi'nde anlatılacak",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-havalimani-isletmeciligi-9-sivil-havacilik-zirvesinde/390449",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261201-antalya-havalimani-isletmeciligi-sivil-havacilik-zirvesinde-7bbfe.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-01T22:23:42+03:00",
+   "baslik": "Saadet Partisi Alanya'dan fon vurgunu iddialarına tepki",
+   "kaynak": "Manşet Alanya",
+   "kaynak_url": "https://www.mansetalanya.com/alanyada-saadetten-800-milyarlik-pankart",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261201-saadet-partisi-alanyadan-fon-vurgunu-iddialarina-tepki-bf0c2.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-01T22:25:45+03:00",
+   "baslik": "Bakanlar Kurum ve Ersoy Antalya heyeti ile bakanlıkta görüştü",
+   "dosya": "20261201-bakanlar-kurum-ve-ersoy-antalya-heyeti-ile-bakanlikta-b43ce.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:20)"
+  },
+  {
+   "tarih": "2026-12-01T22:25:45+03:00",
+   "baslik": "Kadın ressamların hayalleri tuvallerde hayat buldu",
+   "dosya": "20261201-kadin-ressamlarin-hayalleri-tuvallerde-hayat-buldu-86b3a.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:21)"
   }
  ]
 }
