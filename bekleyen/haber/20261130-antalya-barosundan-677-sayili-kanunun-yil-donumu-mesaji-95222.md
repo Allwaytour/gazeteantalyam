@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/tekke-ve-zaviyelerin-101-yilinda-antalya-barosundan-mesaj/390375
 bekleme:
   ilk: '2026-11-30T21:22:37+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T03:22:37+03:00'
+  deneme: 2
+  sonraki: '2026-12-01T09:22:37+03:00'
   brief:
     ana_konu: Antalya Barosu'nun 677 sayılı kanun ile ilgili yaptığı basın açıklaması.
     olmasi_gereken:
