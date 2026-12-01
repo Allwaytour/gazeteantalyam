@@ -43,8 +43,8 @@ kaynak: Yeşil Afşin Gazetesi
 kaynak_url: https://www.yesilafsin.com/alanyada-tavi-islemi-koprucuk-kemigi-altindaki-damardan-uygulandi
 bekleme:
   ilk: '2026-12-01T14:24:00+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T16:24:00+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T20:24:00+03:00'
   brief:
     ana_konu: Alanya Eğitim ve Araştırma Hastanesi'nde gerçekleştirilen TAVI operasyonu.
     olmasi_gereken:

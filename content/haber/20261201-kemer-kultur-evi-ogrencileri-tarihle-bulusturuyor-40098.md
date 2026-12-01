@@ -2,8 +2,6 @@
 title: Kemer Kültür Evi öğrencileri tarihle buluşturuyor
 date: '2026-12-01T14:20:07+03:00'
 ozet: Kemer Belediyesi Kültür Evi, farklı okullardan gelen öğrencilerin ziyaretleriyle ilçenin tarihi ve kültürel mirasını genç nesillere aktarıyor.
-gorsel: /images/kategori/kultur-sanat.png
-gorsel_kredi: ''
 kategoriler:
 - Kültür-Sanat
 ilceler:
@@ -15,24 +13,31 @@ gorsel_sinif: muze
 onem: 2
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Müzede heykelleri inceleyen ziyaretçiler
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Öğrencilerin ve ziyaretçilerin müzeyi gezmesi, tarihi eserleri incelemesi temasına uygundur ancak Kemer''e özel değildir.'
+  surum: b2
   konu_imza: 7e01dc59d8b6
-  gorsel_url: /images/kategori/kultur-sanat.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/ff371496e52132cb.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Öğrencilerin ve ziyaretçilerin müzeyi gezmesi, tarihi eserleri incelemesi temasına uygundur ancak Kemer'e özel değildir.
+    tarih: '2026-12-01T16:52:02+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,32 +45,9 @@ otomatik: true
 yz: true
 kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/kemer/kemer-kultur-evi-ogrencilerin-ilgi-odagi-oldu/390424
-bekleme:
-  ilk: '2026-12-01T14:51:21+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T16:51:21+03:00'
-  brief:
-    ana_konu: Öğrencilerin Kemer Kültür Evi'ni ziyareti ve tarihi eserleri incelemesi
-    olmasi_gereken:
-    - tarihi objeler
-    - sergi vitrinleri
-    - öğrenciler
-    varliklar:
-    - ad: Kemer Kültür Evi
-      tur: mekan
-    kacinilacaklar:
-    - modern sanat sergisi
-    - açık hava parkı
-    sorgular_en:
-    - students visiting historical museum
-    - local museum exhibition Turkey
-    sorgular_tr:
-    - Kemer Kültür Evi
-    - tarihi müze sergisi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796124007
+gorsel: /images/haber-gorsel/ff371496e52132cb.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Kemer Belediyesi tarafından turizme kazandırılan Kültür Evi, öğrencileri ağırlamaya devam ediyor. Merkez, ilçenin köklü geçmişini ve kültürel değerlerini gelecek nesillere taşımak amacıyla çeşitli okullardan öğrenci gruplarını konuk ediyor.
 
