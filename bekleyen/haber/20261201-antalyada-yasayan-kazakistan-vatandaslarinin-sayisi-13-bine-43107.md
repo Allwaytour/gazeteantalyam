@@ -44,8 +44,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalyada-ne-kadar-kazakistanli-yasiyor-baskonsolostan-dikkat-ceken-aciklamalar
 bekleme:
   ilk: '2026-12-01T11:20:23+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T13:20:23+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T17:20:23+03:00'
   brief:
     ana_konu: Kazakistan'ın Antalya Başkonsolosu Kuat Kanafeev'in Antalya Gazeteciler Cemiyeti'ndeki toplantısı
     olmasi_gereken:

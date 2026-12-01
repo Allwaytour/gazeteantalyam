@@ -45,8 +45,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanyada-gundem-reel-deger-kaybi-guvenli-odeme-sistemi-vergi-duzenlemesi-ve-kayit-disi-alarmi
 bekleme:
   ilk: '2026-12-01T11:20:37+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T13:20:37+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T17:20:37+03:00'
   brief:
     ana_konu: Alanya'da emlak sektörü temsilcilerinin konut piyasası, güvenli ödeme ve kayıt dışı faaliyetlere yönelik toplantısı
     olmasi_gereken:

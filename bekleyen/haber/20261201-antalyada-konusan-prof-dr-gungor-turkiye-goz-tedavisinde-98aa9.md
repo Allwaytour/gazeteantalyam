@@ -43,8 +43,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/turkiye-goz-hastaliklarinin-tedavisi-ve-egitiminde-dunyada-one-cikiyor-119537640
 bekleme:
   ilk: '2026-12-01T11:21:01+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T13:21:01+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T17:21:01+03:00'
   brief:
     ana_konu: Türk Oftalmoloji Derneği Genel Başkanı Prof. Dr. Kıvanç Güngör'ün Antalya'daki sağlık kongresinde yaptığı açıklama
     olmasi_gereken:
