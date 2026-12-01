@@ -3804,115 +3804,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 10.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-02T00:51:01+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-29T18:47:23+03:00",
-   "baslik": "Alanya'da farenjit uyarısı: Her boğaz ağrısında antibiyotik kullanılmamalı",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/alanyada-kis-aylarinda-bu-hastaliga-dikkat-uzmanindan-antibiyotik-uyarisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261129-alanyada-farenjit-uyarisi-her-bogaz-agrisinda-antibiyotik-937fc.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "8331f3b2368558d0",
-    "puan": 8,
-    "gerekce": "Doktor-hasta iletişimini ve klinik ortamını başarılı şekilde temsil ediyor.",
-    "gorunen": "Doktorun hastanın elini tutarak muayene ettiği an",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-29T18:47:53+03:00",
-   "baslik": "Antalyaspor'un eski kalecisi Helton Leite Brezilya'da tarih yazdı",
-   "dosya": "20261129-antalyasporun-eski-kalecisi-helton-leite-brezilyada-tarih-408e3.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:17)"
-  },
-  {
-   "tarih": "2026-11-29T18:47:53+03:00",
-   "baslik": "Ümit Uysal'dan yeni başlangıç ve dayanışma mesajı",
-   "dosya": "20261129-umit-uysaldan-yeni-baslangic-ve-dayanisma-mesaji-9947c.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 14 column 7 (char 283)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-11-29T19:16:54+03:00",
-   "baslik": "Antalya'da sosyal depremler ve köklü çözüm konferansı düzenlendi",
-   "kaynak": "Köklü Değişim",
-   "kaynak_url": "https://kokludegisim.net/haberler/antalya-daki-konferansta-sosyal-depremler-ve-koeklue-coezuem-konusuldu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261129-antalyada-sosyal-depremler-ve-koklu-cozum-konferansi-2bdb6.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "414d5463a6c287b5",
-    "puan": 8,
-    "gerekce": "Konferans salonu, konuşmacılar ve dinleyiciler tam olarak brief'i karşılıyor.",
-    "gorunen": "Dolu bir konferans salonu ve sunum yapan konuşmacılar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-11-29T19:17:31+03:00",
-   "baslik": "Alanya'nın il olma talebi ve ekonomik sorunları meclis gündeminde",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/alanyanin-il-olma-talebi-ankarada-yeniden-gundeme-geldi-yrpden-kritik-temaslar",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Alanya'nın il olma talebi ve ekonomik sorunları Meclis gündeminde → Alanya'nın il olma talebi ve ekonomik sorunları meclis gündeminde"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261129-alanyanin-il-olma-talebi-ve-ekonomik-sorunlari-meclis-e5bb8.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-11-29T19:17:45+03:00",
-   "baslik": "Alanya siyasetinde haftanın öne çıkan gelişmeleri",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/alanya-siyasetinde-z-raporu-2",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "etiket: siyasi parti teşkilatları → Siyasi parti teşkilatları"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261129-alanya-siyasetinde-haftanin-one-cikan-gelismeleri-d2d31.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-11-29T19:18:04+03:00",
    "baslik": "Antalya Arkeoloji Müzesi'ndeki TIR hareketliliği yeni tartışma yarattı",
@@ -9383,6 +9292,54 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-02T00:51:15+03:00",
+   "baslik": "Antalya, Birleşmiş Milletler İklim Değişikliği Konferansı'na ev sahipliği yaptı",
+   "dosya": "20261201-antalya-birlesmis-milletler-iklim-degisikligi-konferansina-4cc0b.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 06:23)"
+  },
+  {
+   "tarih": "2026-12-02T00:51:15+03:00",
+   "baslik": "Antalya Havalimanı işletmeciliği Sivil Havacılık Zirvesi'nde anlatılacak",
+   "dosya": "20261201-antalya-havalimani-isletmeciligi-sivil-havacilik-zirvesinde-7bbfe.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:23)"
+  },
+  {
+   "tarih": "2026-12-02T00:51:15+03:00",
+   "baslik": "Jolly, İzmir'deki çağrı merkezi operasyonlarını yenilenen ofisine taşıdı",
+   "dosya": "20261201-jolly-izmirdeki-cagri-merkezi-operasyonlarini-yenilenen-84b32.md",
+   "deneme": 1,
+   "sonuc": "seçildi (9/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-02T00:51:15+03:00",
+   "baslik": "Manavgat Ticaret ve Sanayi Odası'ndan Side'deki üyelerine ziyaret",
+   "dosya": "20261201-manavgat-ticaret-ve-sanayi-odasindan-sidedeki-uyelerine-19040.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 06:23)"
+  },
+  {
+   "tarih": "2026-12-02T00:51:15+03:00",
+   "baslik": "Manavgat'ın sorunları için ilk temasa geçildi",
+   "dosya": "20261201-manavgatin-sorunlari-icin-ilk-temasa-gecildi-00bce.md",
+   "deneme": 2,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "bekliyor (sonraki deneme 06:51)"
+  },
+  {
+   "tarih": "2026-12-02T00:51:15+03:00",
+   "baslik": "Saadet Partisi Alanya'dan fon vurgunu iddialarına tepki",
+   "dosya": "20261201-saadet-partisi-alanyadan-fon-vurgunu-iddialarina-tepki-bf0c2.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:25)"
   }
  ]
 }

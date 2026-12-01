@@ -42,8 +42,8 @@ kaynak: www.antalyabihaber.com
 kaynak_url: https://www.antalyabihaber.com/matsodan-side-isletmelerine-cozum-odakli-ziyaret
 bekleme:
   ilk: '2026-12-01T18:23:14+03:00'
-  deneme: 1
-  sonraki: '2026-12-02T00:23:14+03:00'
+  deneme: 2
+  sonraki: '2026-12-02T06:23:14+03:00'
   brief:
     ana_konu: Manavgat Ticaret ve Sanayi Odası yönetiminin Side'deki üyeleri ve işletmeleri ziyaret etmesi.
     olmasi_gereken:

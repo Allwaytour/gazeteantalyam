@@ -42,8 +42,8 @@ kaynak: Manşet Alanya
 kaynak_url: https://www.mansetalanya.com/alanyada-saadetten-800-milyarlik-pankart
 bekleme:
   ilk: '2026-12-01T22:25:37+03:00'
-  deneme: 0
-  sonraki: '2026-12-02T00:25:37+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T04:25:37+03:00'
   brief:
     ana_konu: Saadet Partisi Alanya İlçe Başkanlığı'nın fon vurgunu iddialarına karşı astığı pankart.
     olmasi_gereken:
