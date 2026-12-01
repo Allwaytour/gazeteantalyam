@@ -44,8 +44,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/kasik-damarindan-yapilamadi-kalp-kapagi-koltuk-altindan-degistirildi-119537867
 bekleme:
   ilk: '2026-12-01T13:50:42+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T15:50:42+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T19:50:42+03:00'
   brief:
     ana_konu: Alanya Eğitim ve Araştırma Hastanesi'nde gerçekleştirilen özellikli kalp kapağı değişimi operasyonu
     olmasi_gereken:

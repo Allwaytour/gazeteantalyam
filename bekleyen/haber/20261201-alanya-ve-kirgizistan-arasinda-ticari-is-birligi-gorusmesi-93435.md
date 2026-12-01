@@ -44,8 +44,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanya-ile-kirgizistan-arasinda-ticaret-temasi
 bekleme:
   ilk: '2026-12-01T13:51:10+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T15:51:10+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T19:51:10+03:00'
   brief:
     ana_konu: Alanya Ticaret ve Sanayi Odası'nda gerçekleştirilen ticaret ve iş birliği toplantısı
     olmasi_gereken:
