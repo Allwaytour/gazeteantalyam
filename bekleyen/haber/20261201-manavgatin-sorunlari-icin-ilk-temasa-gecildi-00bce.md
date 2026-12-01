@@ -43,8 +43,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/manavgatin-sorunlari-icin-ilk-temasa-gecildi
 bekleme:
   ilk: '2026-12-01T18:51:05+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T20:51:05+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T00:51:05+03:00'
   brief:
     ana_konu: Manavgat Ticaret ve Sanayi Odası yönetiminin esnaf ve oda üyesi ziyareti
     olmasi_gereken:

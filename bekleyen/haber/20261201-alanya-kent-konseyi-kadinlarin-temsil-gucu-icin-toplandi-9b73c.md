@@ -44,8 +44,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanyada-5-aralik-etkinlikleri-icin-toplanti
 bekleme:
   ilk: '2026-12-01T14:50:40+03:00'
-  deneme: 1
-  sonraki: '2026-12-01T20:50:40+03:00'
+  deneme: 2
+  sonraki: '2026-12-02T02:50:40+03:00'
   brief:
     ana_konu: Alanya Kent Konseyi üyelerinin katıldığı hazırlık toplantısı
     olmasi_gereken:

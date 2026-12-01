@@ -42,8 +42,8 @@ kaynak: Sektörüm Dergisi
 kaynak_url: https://www.sektorumdergisi.com/cop31-antalyada-bi-ses-var/
 bekleme:
   ilk: '2026-12-01T18:23:01+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T20:23:01+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T00:23:01+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen Birleşmiş Milletler iklim zirvesi
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - iklim zirvesi toplantısı
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1796136425
 ---
 Birleşmiş Milletler öncülüğünde her yıl gerçekleştirilen Taraflar Konferansı'nın 31'incisi, bu yıl Antalya'da düzenlendi. 9 ile 20 Kasım tarihleri arasında yapılan COP31'e 200'e yakın ülkenin temsilcileri, devlet ve hükûmet başkanları, uluslararası kuruluşlar, bilim insanları ile iş dünyasından isimler katıldı. Zirve, dünyanın geleceğinin tartışıldığı önemli bir küresel platforma ev sahipliği yaptı.
