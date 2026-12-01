@@ -42,8 +42,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalya-barosundan-pankart-tartismasina-iliskin-aciklama
 bekleme:
   ilk: '2026-12-01T13:21:28+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T15:21:28+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T19:21:28+03:00'
   brief:
     ana_konu: Antalya Barosu'nun salon tahsisi ve pankart tartışmalarına ilişkin açıklaması
     olmasi_gereken:

@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-ciftcilere-500-cift-reflektor-destegi/390416
 bekleme:
   ilk: '2026-12-01T13:21:43+03:00'
-  deneme: 0
-  sonraki: '2026-12-01T15:21:43+03:00'
+  deneme: 1
+  sonraki: '2026-12-01T19:21:43+03:00'
   brief:
     ana_konu: Antalya'da çiftçilere trafik güvenliği için reflektör dağıtılması
     olmasi_gereken:
