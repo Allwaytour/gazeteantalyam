@@ -3966,54 +3966,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-02T06:51:34+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 3,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-29T23:17:09+03:00",
-   "baslik": "Manavgat'ta ineğini kaybeden Hapa Dönek'e belediye desteği",
-   "dosya": "20261129-manavgatta-inegini-kaybeden-hapa-doneke-belediye-destegi-ad6d4.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:50)"
-  },
-  {
-   "tarih": "2026-11-29T23:47:27+03:00",
-   "baslik": "Alanya'da gece asayiş denetimi: 2 hamam mühürlendi",
-   "kaynak": "Alanya Gazetesi",
-   "kaynak_url": "https://www.alanyagazetesi.com.tr/alanya-da-gece-operasyonu-2-hamam-muhurlendi-7-yabanci-sinir-disi-edildi-4416",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261129-alanyada-gece-asayis-denetimi-2-hamam-muhurlendi-c43d5.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-11-29T23:50:02+03:00",
-   "baslik": "Alanya'da konaklama vergisi indirimi uzatıldı ve tapuda yeni dönem",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyada-kapora-tuzagi-guvenli-tapu-ve-konaklama-vergisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
-   },
-   "dosya": "karantina/haber/20261129-alanyada-konaklama-vergisi-indirimi-uzatildi-ve-tapuda-yeni-c96b4.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-11-29T23:50:15+03:00",
    "baslik": "Uğur Poyraz'dan TBMM'de Kepez Belediyesi operasyonu ve fon krizi çıkışı",
@@ -9334,6 +9302,30 @@
    "dosya": "20261201-antalyada-bir-ayda-322-binden-fazla-arac-ve-surucu-d9310.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-02T06:51:50+03:00",
+   "baslik": "Antalya, Birleşmiş Milletler İklim Değişikliği Konferansı'na ev sahipliği yaptı",
+   "dosya": "20261201-antalya-birlesmis-milletler-iklim-degisikligi-konferansina-4cc0b.md",
+   "deneme": 3,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-02T06:51:50+03:00",
+   "baslik": "Manavgat Ticaret ve Sanayi Odası'ndan Side'deki üyelerine ziyaret",
+   "dosya": "20261201-manavgat-ticaret-ve-sanayi-odasindan-sidedeki-uyelerine-19040.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-02T06:51:50+03:00",
+   "baslik": "Manavgat'ın sorunları için ilk temasa geçildi",
+   "dosya": "20261201-manavgatin-sorunlari-icin-ilk-temasa-gecildi-00bce.md",
+   "deneme": 3,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
    "durum": "iptal"
   }
  ]
