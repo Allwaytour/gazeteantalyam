@@ -39,8 +39,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/antalya-ilcelerinde-saganak-uyarisi-3-aralik-persembe-antalyada-hava-nasil-olacak
 bekleme:
   ilk: '2026-12-02T13:23:58+03:00'
-  deneme: 1
-  sonraki: '2026-12-02T19:23:58+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T01:23:58+03:00'
   brief:
     ana_konu: Antalya'da beklenen sağanak ve soğuk hava
     olmasi_gereken:
