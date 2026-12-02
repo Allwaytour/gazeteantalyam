@@ -4338,49 +4338,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.5,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-02T19:22:55+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-30T14:21:27+03:00",
-   "baslik": "Antalya'da su birikintisi nedeniyle devrilen motosikletin sürücüsü yaralandı",
-   "dosya": "20261130-antalyada-su-birikintisi-nedeniyle-devrilen-motosikletin-b7eb2.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:18)"
-  },
-  {
-   "tarih": "2026-11-30T14:21:27+03:00",
-   "baslik": "Sigorta sektörünün buluşması Antalya'da gerçekleştirildi",
-   "dosya": "20261130-sigorta-sektorunun-bulusmasi-antalyada-gerceklestirildi-aa8b5.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-11-30T14:48:16+03:00",
-   "baslik": "Akdeniz Üniversitesinde medya ve iletişim söyleşisi",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/aa-antalya-bolge-muduru-mustafa-yildirimdan-gelecegin-iletisimcilerine-tavsiyeler/562260",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261130-akdeniz-universitesinde-medya-ve-iletisim-soylesisi-1d11e.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "3ede6f9ed202da8c",
-    "puan": 9,
-    "gerekce": "Üniversite konferans salonu, kürsüde konuşmacı ve dinleyici öğrencileri tam olarak yansıtarak habere çok uygun.",
-    "gorunen": "Üniversite amfisinde ders dinleyen öğrenciler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-11-30T14:48:30+03:00",
    "baslik": "Antalya'da zeytinyağı kalitesini artırmak için ikinci yarışma düzenleniyor",
@@ -9864,6 +9837,67 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 22:24)"
+  },
+  {
+   "tarih": "2026-12-02T19:23:12+03:00",
+   "baslik": "Alanya'nın ilk perdecisi Mehmet İlhan Koç yaşamını yitirdi",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/alanyanin-sevilen-ismi-aramizdan-ayrildi-aglatan-veda-mesaji",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261202-alanyanin-ilk-perdecisi-mehmet-ilhan-koc-yasamini-yitirdi-64d89.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-02T19:23:25+03:00",
+   "baslik": "Antalya'da atık çamurundan biyogaz ve milyonlarca liralık tasarruf",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-atik-camurunun-icinden-milyonlar-cikti/390488",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261202-antalyada-atik-camurundan-biyogaz-ve-milyonlarca-liralik-0adcd.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-02T19:23:38+03:00",
+   "baslik": "Antalya'da kurulan Forum X kendisini kent gönüllüleri ağı olarak tanımladı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/mehmet-haciarifoglu-forum-xi-tanimladi-antalyanin-gelecegini-veriyle-okuyacagiz",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: FORUM → Forum",
+     "spot: FORUM → Forum",
+     "metin: FORUM → Forum"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261202-antalyada-kurulan-forum-x-kendisini-kent-gonulluleri-agi-ee0e4.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
