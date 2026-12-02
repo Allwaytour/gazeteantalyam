@@ -44,8 +44,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/engelsiz-alanyada-uretim-ve-paylasim-bir-arada
 bekleme:
   ilk: '2026-12-02T16:24:12+03:00'
-  deneme: 0
-  sonraki: '2026-12-02T18:24:12+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T22:24:12+03:00'
   brief:
     ana_konu: Alanya Belediyesi Engelsiz Park ve Yaşam Merkezi'nde düzenlenen ortak etkinlikte öğrenciler keçe çalışmaları yaptı.
     olmasi_gereken:
