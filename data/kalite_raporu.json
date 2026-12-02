@@ -4111,25 +4111,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.5,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-02T11:52:15+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-30T01:47:16+03:00",
-   "baslik": "Alanya'nın il olma talebi ve ekonomik sorunları meclis gündeminde",
-   "dosya": "20261129-alanyanin-il-olma-talebi-ve-ekonomik-sorunlari-meclis-e5bb8.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:17)"
-  },
-  {
-   "tarih": "2026-11-30T02:17:10+03:00",
-   "baslik": "Alanya'da gece asayiş denetimi: 2 hamam mühürlendi",
-   "dosya": "20261129-alanyada-gece-asayis-denetimi-2-hamam-muhurlendi-c43d5.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:47)"
-  },
   {
    "tarih": "2026-11-30T02:17:10+03:00",
    "baslik": "Antalya'da kurye saldırısına federasyon ve dernekten tepki",
@@ -9506,6 +9505,54 @@
     "puan": 8,
     "gerekce": "Brief'teki kuyumcu dükkanı ve takı teşhir unsurlarını başarıyla yansıtıyor, okuru yanıltmıyor.",
     "gorunen": "Cam vitrinli ve takı teşhir stantlı kuyumcu dükkanı iç görünümü",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-02T11:52:27+03:00",
+   "baslik": "Alanya'da kuyumcuda silahlı soygun girişimi",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-kuyumcuya-silahli-soygun-girisimi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261202-alanyada-kuyumcuda-silahli-soygun-girisimi-e2fa4.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "af2a115a7a70d33a",
+    "puan": 7,
+    "gerekce": "Haberin konusu olan kuyumcu dükkanını ve vitrini net şekilde yansıtıyor, ancak olay anını içermiyor.",
+    "gorunen": "Kuyumcu dükkanında alışveriş yapan müşteriler ve tezgahtar",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-02T11:52:51+03:00",
+   "baslik": "Alanya'daki mahalleler arası futbol turnuvasına eleştiri",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/chp-alanya-ilce-baskani-yilmazdan-sert-turnuva-elestirisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261202-alanyadaki-mahalleler-arasi-futbol-turnuvasina-elestiri-893dd.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "5bc77044ce06ba60",
+    "puan": 8,
+    "gerekce": "Amatör futbol maçı ortamını ve sahasını net bir şekilde gösterdiği için habere uygundur.",
+    "gorunen": "Amatör bir futbol maçında mücadele eden futbolcular ve hakem.",
     "taninir_yuz": false,
     "cekim_yili": ""
    }
