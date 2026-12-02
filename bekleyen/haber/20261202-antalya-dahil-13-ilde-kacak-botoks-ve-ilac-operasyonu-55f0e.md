@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/antalya/kacak-botoks-ve-ilac-sebekesine-baskin-antalya-ve-12-ilde-50-gozalti/390470
 bekleme:
   ilk: '2026-12-02T22:29:34+03:00'
-  deneme: 0
-  sonraki: '2026-12-03T00:29:34+03:00'
+  deneme: 1
+  sonraki: '2026-12-03T04:29:34+03:00'
   brief:
     ana_konu: Kaçak ilaç ve botoks operasyonu
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - kaçakçılıkla mücadele
     tarihi_haber: false
     hassas: true
-  son_sonuc: 'görüntü puanlaması yapılamadı: HTTPSConnectionPool(host=''generativelanguage.googleapis.com'', port=443): Read timed out. (read timeout=120)'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796201305
 ---
 Antalya'da sağlık turizmi ve estetik uygulamaların yaygınlaşmasıyla birlikte halk sağlığını tehdit eden kaçak ürünlere yönelik denetimler sıklaştırıldı. İçişleri Bakanlığı tarafından yapılan açıklamaya göre, Emniyet Genel Müdürlüğü Kaçakçılık ve Organize Suçlarla Mücadele Başkanlığı ile Ankara Cumhuriyet Başsavcılığı koordinesinde geniş çaplı bir çalışma yürütüldü.

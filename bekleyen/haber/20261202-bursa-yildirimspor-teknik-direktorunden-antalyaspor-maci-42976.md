@@ -43,8 +43,8 @@ kaynak: Mersin Haber
 kaynak_url: https://www.mersinhaber.com/haber-bursa-yildirimspor-teknik-direktoru-ferhatoglu-antalyaspor-maci-sonrasi-aciklamalarda-bulundu/865712
 bekleme:
   ilk: '2026-12-02T18:25:16+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T00:25:16+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T06:25:16+03:00'
   brief:
     ana_konu: Bursa Yıldırımspor Teknik Direktörü Gürkan Ferhatoğlu basın toplantısında konuşuyor.
     olmasi_gereken:

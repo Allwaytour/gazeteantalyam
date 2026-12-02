@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/aksu/antalyada-meclisler-arasi-vicdan-polemigi-aksudan-buyuksehire-operasyon-gondermesi/390472
 bekleme:
   ilk: '2026-12-02T22:26:58+03:00'
-  deneme: 0
-  sonraki: '2026-12-03T00:26:58+03:00'
+  deneme: 1
+  sonraki: '2026-12-03T04:26:58+03:00'
   brief:
     ana_konu: Aksu Belediye Başkanı İsa Yıldırım'ın meclis konuşması
     olmasi_gereken:

@@ -43,8 +43,8 @@ kaynak: Haber Kenti
 kaynak_url: https://www.haberkenti.com/gurkan-ferhatoglu-antalyaspor-karsisinda-maci-kazanabilirdik
 bekleme:
   ilk: '2026-12-02T18:24:13+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T00:24:13+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T06:24:13+03:00'
   brief:
     ana_konu: Bursa Yıldırımspor Teknik Direktörü Gürkan Ferhatoğlu'nun maç sonrası değerlendirmesi
     olmasi_gereken:
