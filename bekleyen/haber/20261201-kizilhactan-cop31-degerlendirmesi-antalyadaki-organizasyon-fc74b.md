@@ -42,8 +42,8 @@ kaynak: Canlı Gaste
 kaynak_url: https://www.canligaste.com/kizilhac-antalya-daki-cop31-organizasyonu-basariliydi/961186/
 bekleme:
   ilk: '2026-12-01T20:52:46+03:00'
-  deneme: 1
-  sonraki: '2026-12-02T02:52:46+03:00'
+  deneme: 2
+  sonraki: '2026-12-02T08:52:46+03:00'
   brief:
     ana_konu: Uluslararası Kızılhaç ve Kızılay Dernekleri Federasyonu Genel Sekreteri Jagan Chapagain'in COP31 değerlendirmesi
     olmasi_gereken:
