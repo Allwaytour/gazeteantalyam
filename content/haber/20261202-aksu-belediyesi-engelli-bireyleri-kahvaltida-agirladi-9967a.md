@@ -2,8 +2,6 @@
 title: Aksu Belediyesi engelli bireyleri kahvaltıda ağırladı
 date: '2026-12-02T14:01:00+03:00'
 ozet: Aksu Belediyesi tarafından düzenlenen kahvaltı programında özel eğitim okulu öğrencileri ve aileleri aynı sofrada buluştu.
-gorsel: /images/kategori/yasam.png
-gorsel_kredi: ''
 kategoriler:
 - Yaşam
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: engelli
 onem: 2
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Bir grup çocuk ve bir yetişkinin ellerini birleştirerek oluşturduğu dayanışma görüntüsü.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Haberin içeriğindeki ''özel eğitim öğrencileri ve aileleri'' temasına uygun, kapsayıcı ve sıcak bir görsel.'
+  surum: b2
   konu_imza: 024b167fcf25
-  gorsel_url: /images/kategori/yasam.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/2049fdc556d02b7d.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Haberin içeriğindeki 'özel eğitim öğrencileri ve aileleri' temasına uygun, kapsayıcı ve sıcak bir görsel.
+    tarih: '2026-12-03T02:53:44+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,31 +46,9 @@ otomatik: true
 yz: true
 kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/aksuda-engelsiz-yarinlar-icin-ayni-sofrada-bulusuldu-119539001
-bekleme:
-  ilk: '2026-12-02T14:24:24+03:00'
-  deneme: 2
-  sonraki: '2026-12-03T02:24:24+03:00'
-  brief:
-    ana_konu: Aksu Belediyesinin düzenlediği engelliler günü buluşması
-    olmasi_gereken:
-    - öğrenciler
-    - aileler
-    - kahvaltı masası
-    varliklar:
-    - ad: Aksu Belediyesi
-      tur: kurum
-    kacinilacaklar:
-    - siyasi parti bayrakları
-    sorgular_en:
-    - disability awareness breakfast
-    - inclusive education students
-    sorgular_tr:
-    - Aksu Belediyesi engelliler günü
-    - özel eğitim öğrencileri kahvaltı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796209260
+gorsel: /images/haber-gorsel/2049fdc556d02b7d.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Aksu Belediyesi, 3 Aralık Dünya Engelliler Günü kapsamında özel bir kahvaltı programına ev sahipliği yaptı. Düzenlenen buluşmaya Aksu Belediye Başkanı İsa Yıldırım'ın eşi Emine Yıldırım, Belediye Başkan Yardımcısı Veli Çetin, Mustafa Kemal Özel Eğitim Meslek Okulu öğrencileri, öğretmenleri ve aileler katıldı.
 
