@@ -41,8 +41,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/mehmet-haciarifoglu-forum-xi-tanimladi-antalyanin-gelecegini-veriyle-okuyacagiz
 bekleme:
   ilk: '2026-12-02T19:23:41+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T01:23:41+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T07:23:41+03:00'
   brief:
     ana_konu: FORUM X başkanı basın açıklaması yapıyor
     olmasi_gereken:
