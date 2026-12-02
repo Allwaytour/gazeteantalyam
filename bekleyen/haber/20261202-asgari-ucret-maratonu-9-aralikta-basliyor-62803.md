@@ -43,8 +43,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/asgari-ucret-maratonu-9-aralikta-basliyor
 bekleme:
   ilk: '2026-12-02T11:22:23+03:00'
-  deneme: 0
-  sonraki: '2026-12-02T13:22:23+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T17:22:23+03:00'
   brief:
     ana_konu: Asgari Ücret Tespit Komisyonu toplantısı
     olmasi_gereken:

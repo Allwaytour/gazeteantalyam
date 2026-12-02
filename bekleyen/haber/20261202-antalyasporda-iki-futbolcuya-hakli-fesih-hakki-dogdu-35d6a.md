@@ -41,8 +41,8 @@ kaynak: Ajansspor
 kaynak_url: https://ajansspor.com/haber/antalyasporda-yaprak-dokumu-basliyor-2-futbolcuya-fesih-hakki-dogdu-739863
 bekleme:
   ilk: '2026-12-02T11:22:35+03:00'
-  deneme: 0
-  sonraki: '2026-12-02T13:22:35+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T17:22:35+03:00'
   brief:
     ana_konu: Antalyaspor'da mali kriz ve futbolcuların fesih durumu
     olmasi_gereken:
