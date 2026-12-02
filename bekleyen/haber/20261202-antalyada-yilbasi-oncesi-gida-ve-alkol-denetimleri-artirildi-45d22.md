@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalyada-yilbasi-oncesi-siki-denetim
 bekleme:
   ilk: '2026-12-02T12:24:46+03:00'
-  deneme: 1
-  sonraki: '2026-12-02T18:24:46+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T00:24:46+03:00'
   brief:
     ana_konu: Antalya'da yılbaşı öncesi gıda işletmelerinde yapılan denetimler
     olmasi_gereken:
