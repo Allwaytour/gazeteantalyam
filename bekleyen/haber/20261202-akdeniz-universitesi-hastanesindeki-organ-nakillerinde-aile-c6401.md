@@ -42,8 +42,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/akdeniz-universitesindeki-organ-nakillerinde-aile-fedakarligi-one-cikti-119538682
 bekleme:
   ilk: '2026-12-02T11:23:01+03:00'
-  deneme: 1
-  sonraki: '2026-12-02T17:23:01+03:00'
+  deneme: 2
+  sonraki: '2026-12-02T23:23:01+03:00'
   brief:
     ana_konu: Akdeniz Üniversitesi Hastanesi'nde gerçekleştirilen organ nakilleri ve aile bağışları
     olmasi_gereken:

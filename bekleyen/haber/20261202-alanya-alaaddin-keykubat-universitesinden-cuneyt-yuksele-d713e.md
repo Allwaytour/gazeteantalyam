@@ -44,8 +44,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/alku-rektoru-turkdogandan-cuneyt-yuksele-alanya-daveti
 bekleme:
   ilk: '2026-12-02T15:53:32+03:00'
-  deneme: 0
-  sonraki: '2026-12-02T17:53:32+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T21:53:32+03:00'
   brief:
     ana_konu: Alanya Alaaddin Keykubat Üniversitesi Rektörünün gerçekleştirdiği temaslar ve davet
     olmasi_gereken:
