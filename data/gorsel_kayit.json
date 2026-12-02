@@ -1,65 +1,5 @@
 [
  {
-  "tarih": "2026-11-28T21:52:15+03:00",
-  "haber": "20261128-antalyaspora-erol-bulut-karari-yaklasik-15-milyon-lira-odeme-24dc3.md",
-  "baslik": "Antalyaspor'a Erol Bulut kararı: Yaklaşık 15 milyon lira ödeme",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "41e80f9bd9253f4b",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261121-antalyasporda-mali-cozum-icin-a)"
-   },
-   {
-    "id": "57a651e2007239d5",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: logo"
-   },
-   {
-    "id": "29aab9ca8725316f",
-    "puan": 1,
-    "neden": "puan 1 < 7; kesin ret: logo; kesin ret: baska_sehir (munich, munih)"
-   },
-   {
-    "id": "6dffeac25c68afdc",
-    "puan": 5,
-    "neden": "puan 5 < 7; kesin ret: baska_sehir (berlin)"
-   },
-   {
-    "id": "830dd293f12a2aa5",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "d033bc991e588f59",
-    "puan": 0,
-    "neden": "puan 0 < 7; güncel haberde eski/arşiv fotoğrafı"
-   },
-   {
-    "id": "3bc848e42e8f7009",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "08d7922df9d85f5e",
-    "puan": 0,
-    "neden": "puan 0 < 7"
-   },
-   {
-    "id": "d932867730e61025",
-    "puan": 1,
-    "neden": "puan 1 < 7"
-   },
-   {
-    "id": "eba16475d16bff7a",
-    "puan": 0,
-    "neden": "puan 0 < 7"
-   }
-  ]
- },
- {
   "tarih": "2026-11-28T21:54:16+03:00",
   "haber": "20261128-korkutelinde-bicakli-saldiriya-ugrayan-genc-hastanede-56301.md",
   "baslik": "Korkuteli'nde bıçaklı saldırıya uğrayan genç hastanede hayatını kaybetti",
@@ -34287,6 +34227,68 @@
    },
    {
     "id": "3f506f059388b679",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-02T14:52:52+03:00",
+  "haber": "20261202-antalya-devlet-tiyatrosu-aralik-ayi-oyun-takvimini-acikladi-12562.md",
+  "baslik": "Antalya Devlet Tiyatrosu aralık ayı oyun takvimini açıkladı",
+  "sonuc": "seçildi (8/10, pixabay)",
+  "aday_sayisi": 10,
+  "secilen": {
+   "id": "8c57ebbb74a21e61",
+   "puan": 8,
+   "gerekce": "Tiyatro sahnesini ve salonunu başarılı şekilde yansıtıyor, habere uygun bir atmosfer sunuyor.",
+   "gorunen": "Boş bir tiyatro salonu ve sahne perdesi",
+   "taninir_yuz": false,
+   "cekim_yili": ""
+  },
+  "reddedilen": [
+   {
+    "id": "9ebbb4d59879fa2b",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g85dd485e44aae4132042703aab7e769e06e4"
+   },
+   {
+    "id": "28642d7bea18c31f",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gc0cc0689c8a54fd427e75b199173c623a75c"
+   },
+   {
+    "id": "4fc2de8ee5d8bafb",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g68a4ade5f81c36cd307196cc65d1f4f45c50"
+   },
+   {
+    "id": "0b754c57e4cc6311",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g360a146ac5fa05c496ddd5d9723ef80242e0"
+   },
+   {
+    "id": "8b4815b56dacd1d9",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gd36207e74053c8eccbf16152f5ece964e2e6"
+   },
+   {
+    "id": "d76ba8e35674551e",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g1585d3c2f259dfd3271652a09d9512b4b9d3"
+   },
+   {
+    "id": "3d8f8a9b2bd8b62b",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g73f58227032a4440b7663748e2b5c03928ff"
+   },
+   {
+    "id": "422494186e0edabd",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g314f1082a9061eb02391007b776ed133b866"
+   },
+   {
+    "id": "f42dca952798056b",
     "puan": 5,
     "neden": "puan 5 < 7"
    }
