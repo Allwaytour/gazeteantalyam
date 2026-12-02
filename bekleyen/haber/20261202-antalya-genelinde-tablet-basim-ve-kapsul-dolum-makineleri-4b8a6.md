@@ -43,8 +43,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/antalya-valiligi-duyurdu-makinelere-6-ayda-bir-denetlenecek
 bekleme:
   ilk: '2026-12-02T13:25:13+03:00'
-  deneme: 0
-  sonraki: '2026-12-02T15:25:13+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T19:25:13+03:00'
   brief:
     ana_konu: Antalya genelinde tablet basım ve kapsül dolum makinelerine yönelik denetimlerin başlatılması
     olmasi_gereken:

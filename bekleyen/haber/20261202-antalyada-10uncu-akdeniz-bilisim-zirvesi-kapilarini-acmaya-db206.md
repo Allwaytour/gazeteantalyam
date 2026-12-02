@@ -44,8 +44,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/teknoloji-dunyasi-bu-zirvede-bulusacak
 bekleme:
   ilk: '2026-12-02T13:52:49+03:00'
-  deneme: 0
-  sonraki: '2026-12-02T15:52:49+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T19:52:49+03:00'
   brief:
     ana_konu: Antalya'da gerçekleştirilecek olan 10'uncu Akdeniz Bilişim Zirvesi
     olmasi_gereken:
