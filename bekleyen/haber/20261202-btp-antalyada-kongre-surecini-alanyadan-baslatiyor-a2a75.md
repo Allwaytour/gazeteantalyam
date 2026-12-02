@@ -43,8 +43,8 @@ kaynak: Yeni Mesaj
 kaynak_url: https://www.yenimesaj.com.tr/btp-antalya-il-baskani-bilal-sahinden-6-aralik-alanya-kongresine-davet-H1623056.htm
 bekleme:
   ilk: '2026-12-02T14:24:58+03:00'
-  deneme: 0
-  sonraki: '2026-12-02T16:24:58+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T20:24:58+03:00'
   brief:
     ana_konu: Bağımsız Türkiye Partisi Antalya teşkilatının Alanya kongresi öncesi hazırlık toplantısı
     olmasi_gereken:

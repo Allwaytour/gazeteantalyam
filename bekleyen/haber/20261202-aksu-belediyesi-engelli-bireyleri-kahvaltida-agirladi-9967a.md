@@ -43,8 +43,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/aksuda-engelsiz-yarinlar-icin-ayni-sofrada-bulusuldu-119539001
 bekleme:
   ilk: '2026-12-02T14:24:24+03:00'
-  deneme: 0
-  sonraki: '2026-12-02T16:24:24+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T20:24:24+03:00'
   brief:
     ana_konu: Aksu Belediyesinin düzenlediği engelliler günü buluşması
     olmasi_gereken:
