@@ -41,8 +41,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/uluslararasi-antalya-piyano-festivalinde-bu-kez-genc-yetenekler-sahne-aldi
 bekleme:
   ilk: '2026-12-02T22:30:45+03:00'
-  deneme: 0
-  sonraki: '2026-12-03T00:30:45+03:00'
+  deneme: 1
+  sonraki: '2026-12-03T04:30:45+03:00'
   brief:
     ana_konu: Uluslararası Antalya Piyano Festivali kapsamında gerçekleşen genç piyanistlerin konseri.
     olmasi_gereken:

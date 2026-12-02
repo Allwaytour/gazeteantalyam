@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/kemer/kemer-ulupinarda-mahalle-sakinleri-belediyeden-destek-istedi/390501
 bekleme:
   ilk: '2026-12-02T18:25:32+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T00:25:32+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T06:25:32+03:00'
   brief:
     ana_konu: Kemer Ulupınar Mahallesi sakinlerinin belediye başkanı ziyareti
     olmasi_gereken:
