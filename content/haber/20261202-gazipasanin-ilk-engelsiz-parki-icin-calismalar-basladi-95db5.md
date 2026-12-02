@@ -2,8 +2,6 @@
 title: Gazipaşa'nın ilk engelsiz parkı için çalışmalar başladı
 date: '2026-12-02T19:45:05+03:00'
 ozet: Gazipaşa Belediyesi, özel gereksinimli bireylerin kullanımına uygun olarak tasarlanan ilçenin ilk engelsiz parkı için yapım çalışmalarına başladı.
-gorsel: /images/kategori/yasam.png
-gorsel_kredi: ''
 kategoriler:
 - Yaşam
 ilceler:
@@ -15,24 +13,31 @@ gorsel_sinif: park
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Modern bir çocuk oyun parkı ve oyun ekipmanları.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Haberin konusu olan çocuk oyun parkını ve yeşil alanı net bir şekilde temsil ediyor, brief ile uyumlu.'
+  surum: b2
   konu_imza: f3fbd7b93d90
-  gorsel_url: /images/kategori/yasam.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/a53e92804b615995.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Haberin konusu olan çocuk oyun parkını ve yeşil alanı net bir şekilde temsil ediyor, brief ile uyumlu.
+    tarih: '2026-12-03T02:23:51+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,34 +45,9 @@ otomatik: true
 yz: true
 kaynak: Afyon Star Haber
 kaynak_url: https://www.afyonstarhaber.com/gazipasa-nin-ilk-engelsiz-parki-yapiliyor/409890/
-bekleme:
-  ilk: '2026-12-02T19:54:10+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T01:54:10+03:00'
-  brief:
-    ana_konu: Gazipaşa Belediyesi tarafından ilçenin ilk engelsiz parkının yapımına başlanması
-    olmasi_gereken:
-    - çocuk oyun parkı
-    - engelsiz park alanı
-    - yeşil alan
-    varliklar:
-    - ad: Gazipaşa Belediyesi
-      tur: kurum
-    - ad: Pazarcı Mahallesi
-      tur: mekan
-    kacinilacaklar:
-    - kapalı bina
-    - trafik
-    sorgular_en:
-    - accessible playground
-    - inclusive park public
-    sorgular_tr:
-    - engelsiz park
-    - çocuk oyun parkı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796229905
+gorsel: /images/haber-gorsel/a53e92804b615995.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Gazipaşa Belediyesi, ilçede bir ilke imza atarak ilk engelsiz parkını Pazarcı Mahallesi'nde kurmak üzere harekete geçti. Ulu Hendek Deresi kenarında belirlenen alanda sürdürülen projede, altyapı çalışmaları hızla devam ediyor.
 

@@ -41,8 +41,8 @@ kaynak: Sabah
 kaynak_url: https://m.sabah.com.tr/antalya/2026/12/02/patronunu-bicaklayan-sofore-6-yil-hapis-cezasi-verildi/amp
 bekleme:
   ilk: '2026-12-02T19:56:18+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T01:56:18+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T07:56:18+03:00'
   brief:
     ana_konu: Alanya'da görülen mahkeme davası sonucunda verilen hapis cezası
     olmasi_gereken:
