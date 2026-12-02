@@ -2,8 +2,6 @@
 title: Alanya'da sağlık ocağı ve imar sorunlarının çözülmesi çağrısı
 date: '2026-12-01T17:00:00+03:00'
 ozet: Alanya'da meclis toplantısında konuşan Alaaddin Işık, iskan sorunu nedeniyle hizmete açılmayan Payallar Sağlık Ocağı'nın bir an önce açılmasını ve kırsal mahallelerin imar sorunlarının çözülmesini istedi.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: hastane
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Doktor masasında bilgisayar, stetoskop ve tıbbi belgeler.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Sağlık hizmeti ve idari süreçleri (imar/belge) temsil eden uygun bir stok görsel. Haberle dolaylı da olsa uyumlu.'
+  surum: b2
   konu_imza: 4b92355406fd
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/eec0af9a505e8fb1.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Sağlık hizmeti ve idari süreçleri (imar/belge) temsil eden uygun bir stok görsel. Haberle dolaylı da olsa uyumlu.
+    tarih: '2026-12-02T05:52:05+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,30 +46,9 @@ otomatik: true
 yz: true
 kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanya-ak-parti-grup-sozcusu-alaaddin-isiktan-payallar-saglik-ocagi-ve-imar-cagrisi
-bekleme:
-  ilk: '2026-12-01T17:22:27+03:00'
-  deneme: 2
-  sonraki: '2026-12-02T05:22:27+03:00'
-  brief:
-    ana_konu: Alanya'da sağlık ocağının açılması ve imar sorunlarının çözülmesi talebi
-    olmasi_gereken:
-    - sağlık ocağı binası veya yerel hizmet binası
-    varliklar:
-    - ad: Alanya
-      tur: mekan
-    kacinilacaklar:
-    - siyasi parti sembolleri
-    - kişi portreleri
-    sorgular_en:
-    - community health center building Turkey
-    - small clinic building
-    sorgular_tr:
-    - sağlık ocağı binası
-    - köy sağlığı merkezi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796133600
+gorsel: /images/haber-gorsel/eec0af9a505e8fb1.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Alanya'da gerçekleştirilen meclis toplantısında söz alan AK Parti Grup Sözcüsü Alaaddin Işık, ilçenin çeşitli mahallelerinde yaşanan güncel sorunlara dikkat çekti. Işık, Payallar Sağlık Ocağı'nın iskan engeli sebebiyle henüz faaliyete geçemediğini ve binanın atıl vaziyette beklediğini belirterek yerel yönetime çağrıda bulundu. İlgili bürokratik engellerin hızla ortadan kaldırılarak sağlık tesisinin ilçe sakinlerinin kullanımına açılması gerektiğini vurguladı.
 
