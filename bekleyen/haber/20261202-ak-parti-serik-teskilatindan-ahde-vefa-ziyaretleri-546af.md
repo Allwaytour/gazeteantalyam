@@ -42,8 +42,8 @@ kaynak: Serik Postası Gazetesi
 kaynak_url: https://serikpostasi.com/haber/ak-parti-serik-teskilatindan-ahde-vefa-ziyaretleri-9442
 bekleme:
   ilk: '2026-12-02T20:55:16+03:00'
-  deneme: 0
-  sonraki: '2026-12-02T22:55:16+03:00'
+  deneme: 1
+  sonraki: '2026-12-03T02:55:16+03:00'
   brief:
     ana_konu: Ak Parti Serik İlçe Teşkilatı'nın vefa ziyaretleri
     olmasi_gereken:
