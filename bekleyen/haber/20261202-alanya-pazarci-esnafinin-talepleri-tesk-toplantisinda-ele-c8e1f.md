@@ -42,8 +42,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-pazarci-esnafinin-talepleri-federasyon-toplantisinda-ele-alindi
 bekleme:
   ilk: '2026-12-02T17:55:01+03:00'
-  deneme: 1
-  sonraki: '2026-12-02T23:55:01+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T05:55:01+03:00'
   brief:
     ana_konu: Pazarcı esnafının taleplerinin ele alındığı federasyon toplantısı ve TESK ziyareti
     olmasi_gereken:
