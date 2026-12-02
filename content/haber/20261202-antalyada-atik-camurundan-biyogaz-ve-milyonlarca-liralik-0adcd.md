@@ -2,8 +2,6 @@
 title: Antalya'da atık çamurundan biyogaz ve milyonlarca liralık tasarruf
 date: '2026-12-02T14:59:38+03:00'
 ozet: Antalya Büyükşehir Belediyesi, atık su arıtma tesisinde çamurdan biyogaz ve alternatif yakıt elde ederek önemli bir ekonomik katkı sağladı.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -17,24 +15,31 @@ gorsel_sinif: aritma
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Biyogaz üretim tesisi ve büyük silindirik fermantasyon tankları.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Haberin konusu olan biyogaz üretim tesisini ve endüstriyel yapıyı net şekilde gösteriyor.'
+  surum: b2
   konu_imza: 4c07ba8e9c71
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/d00c49c2df5d0e08.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Haberin konusu olan biyogaz üretim tesisini ve endüstriyel yapıyı net şekilde gösteriyor.
+    tarih: '2026-12-02T21:26:53+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -42,33 +47,9 @@ otomatik: true
 yz: true
 kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-atik-camurunun-icinden-milyonlar-cikti/390488
-bekleme:
-  ilk: '2026-12-02T19:23:29+03:00'
-  deneme: 0
-  sonraki: '2026-12-02T21:23:29+03:00'
-  brief:
-    ana_konu: Antalya'da arıtma çamurunun biyogaz ve yakıta dönüştürülmesi tesisi
-    olmasi_gereken:
-    - arıtma tesisi
-    - endüstriyel tesis görünümü
-    varliklar:
-    - ad: Hurma Atık Su Arıtma Tesisi
-      tur: mekan
-    - ad: ASAT
-      tur: kurum
-    kacinilacaklar:
-    - kalabalık insan grupları
-    - siyasi toplantı ortamı
-    sorgular_en:
-    - wastewater treatment plant
-    - industrial biogas facility
-    sorgular_tr:
-    - arıtma tesisi
-    - biyogaz tesisi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
-  kaynak_ts: 1796212778
+gorsel: /images/haber-gorsel/d00c49c2df5d0e08.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya Büyükşehir Belediyesi ASAT Genel Müdürlüğü, Hurma Atık Su Arıtma Tesisi'nde yürüttüğü çalışmalarla arıtma çamurunu biyogaz ile sanayide kullanılan alternatif yakıta dönüştürüyor. Tesiste hayata geçirilen çamur çürütme ve termal kurutma sistemleri sayesinde yıl boyunca toplam 105,9 milyon liralık tasarruf ve ekonomik kazanım elde edildi.
 
