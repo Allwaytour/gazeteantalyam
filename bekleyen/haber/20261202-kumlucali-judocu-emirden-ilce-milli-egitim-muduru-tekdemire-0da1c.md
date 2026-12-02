@@ -44,8 +44,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/kumlucali-judocu-emirden-ilce-milli-egitim-muduru-tekdemire-ziyaret-119539160
 bekleme:
   ilk: '2026-12-02T15:53:11+03:00'
-  deneme: 1
-  sonraki: '2026-12-02T21:53:11+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T03:53:11+03:00'
   brief:
     ana_konu: Başarılı genç judocunun elde ettiği derecelerin ardından gerçekleştirdiği kurum ziyareti.
     olmasi_gereken:

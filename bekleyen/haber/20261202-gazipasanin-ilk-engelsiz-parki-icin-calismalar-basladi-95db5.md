@@ -42,8 +42,8 @@ kaynak: Afyon Star Haber
 kaynak_url: https://www.afyonstarhaber.com/gazipasa-nin-ilk-engelsiz-parki-yapiliyor/409890/
 bekleme:
   ilk: '2026-12-02T19:54:10+03:00'
-  deneme: 0
-  sonraki: '2026-12-02T21:54:10+03:00'
+  deneme: 1
+  sonraki: '2026-12-03T01:54:10+03:00'
   brief:
     ana_konu: Gazipaşa Belediyesi tarafından ilçenin ilk engelsiz parkının yapımına başlanması
     olmasi_gereken:
