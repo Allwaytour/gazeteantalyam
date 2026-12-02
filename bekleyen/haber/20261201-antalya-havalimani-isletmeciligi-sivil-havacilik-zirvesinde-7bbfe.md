@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-havalimani-isletmeciligi-9-sivil-havacilik-zirvesinde/390449
 bekleme:
   ilk: '2026-12-01T22:23:28+03:00'
-  deneme: 1
-  sonraki: '2026-12-02T04:23:28+03:00'
+  deneme: 2
+  sonraki: '2026-12-02T10:23:28+03:00'
   brief:
     ana_konu: Deniz Varol'un havacılık zirvesindeki konuşması
     olmasi_gereken:
