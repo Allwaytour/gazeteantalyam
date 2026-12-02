@@ -4083,35 +4083,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-02T10:52:01+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 2,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-30T00:18:35+03:00",
-   "baslik": "Konyaaltı Belediyesi Çandır fasulyesinin geleceği için hasat yaptı",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/konyaalti-belediyesi-candir-fasulyesini-gelecege-tasiyor/562135",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
-   },
-   "dosya": "karantina/haber/20261130-konyaalti-belediyesi-candir-fasulyesinin-gelecegi-icin-hasat-d169d.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-11-30T00:18:56+03:00",
-   "baslik": "Antalya protokolü Gürhan ve Topuz ailelerinin nişan töreninde buluştu",
-   "dosya": "20261129-antalya-protokolu-gurhan-ve-topuz-ailelerinin-nisan-2c48e.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:17)"
-  },
   {
    "tarih": "2026-11-30T00:18:56+03:00",
    "baslik": "Antalyaspor'un eski kalecisi Helton Leite Brezilya'da tarih yazdı",
@@ -9417,6 +9404,22 @@
    "tarih": "2026-12-02T09:22:17+03:00",
    "baslik": "Serik Belediye Meclis Üyesi Ergüven Yılmaz CHP'den istifa etmeye hazırlanıyor",
    "dosya": "20261201-serik-belediye-meclis-uyesi-erguven-yilmaz-chpden-istifa-10eba.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-02T10:52:21+03:00",
+   "baslik": "Antalya Havalimanı işletmeciliği Sivil Havacılık Zirvesi'nde anlatılacak",
+   "dosya": "20261201-antalya-havalimani-isletmeciligi-sivil-havacilik-zirvesinde-7bbfe.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-02T10:52:21+03:00",
+   "baslik": "Saadet Partisi Alanya'dan fon vurgunu iddialarına tepki",
+   "dosya": "20261201-saadet-partisi-alanyadan-fon-vurgunu-iddialarina-tepki-bf0c2.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
