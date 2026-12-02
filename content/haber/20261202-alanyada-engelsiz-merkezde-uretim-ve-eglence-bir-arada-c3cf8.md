@@ -2,8 +2,6 @@
 title: Alanya'da engelsiz merkezde üretim ve eğlence bir arada
 date: '2026-12-02T16:08:00+03:00'
 ozet: Alanya Belediyesi Engelsiz Park ve Yaşam Merkezi ile Çocuk Akademileri iş birliğinde düzenlenen etkinlikte, öğrenciler ve merkez danışanları bir araya geldi.
-gorsel: /images/kategori/yasam.png
-gorsel_kredi: ''
 kategoriler:
 - Yaşam
 ilceler:
@@ -17,24 +15,31 @@ gorsel_sinif: cocuk
 onem: 2
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Bir çocuğun elinde kalemle kağıt üzerinde çizim yapması.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Atölye ortamını ve el işi faaliyetini temsil ediyor, haberin içeriğiyle uyumlu bir görsel.'
+  surum: b2
   konu_imza: 27016f83a6e8
-  gorsel_url: /images/kategori/yasam.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/b89ac44a10ef926e.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Atölye ortamını ve el işi faaliyetini temsil ediyor, haberin içeriğiyle uyumlu bir görsel.
+    tarih: '2026-12-02T22:31:16+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -42,34 +47,9 @@ otomatik: true
 yz: true
 kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/engelsiz-alanyada-uretim-ve-paylasim-bir-arada
-bekleme:
-  ilk: '2026-12-02T16:24:12+03:00'
-  deneme: 1
-  sonraki: '2026-12-02T22:24:12+03:00'
-  brief:
-    ana_konu: Alanya Belediyesi Engelsiz Park ve Yaşam Merkezi'nde düzenlenen ortak etkinlikte öğrenciler keçe çalışmaları yaptı.
-    olmasi_gereken:
-    - çocuklar
-    - el işi malzemeleri
-    - atölye ortamı
-    varliklar:
-    - ad: Alanya Belediyesi Engelsiz Park ve Yaşam Merkezi
-      tur: mekan
-    - ad: Hidayet Görgün Ortaokulu
-      tur: kurum
-    kacinilacaklar:
-    - yetişkin spor faaliyetleri
-    - resmi protokol masaları
-    sorgular_en:
-    - children handicraft workshop Turkey
-    - special education students activities
-    sorgular_tr:
-    - Alanya Belediyesi Engelsiz Park ve Yaşam Merkezi
-    - özel eğitim öğrencileri atölye
-    tarihi_haber: false
-    hassas: true
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796216880
+gorsel: /images/haber-gorsel/b89ac44a10ef926e.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Alanya Belediyesi Engelsiz Park ve Yaşam Merkezi ile Alanya Belediyesi Çocuk Akademileri ortaklığıyla anlamlı bir buluşma gerçekleştirildi. Etkinlik çerçevesinde bir araya gelen öğrenciler ve merkez danışanları, öğretmenlerin rehberliğinde keçe kullanarak çeşitli tasarımlara imza attı. Ortaya çıkan el emeği ürünler, öğretmenler tarafından kolye ve bilekliğe dönüştürülerek engelli bireylere armağan edildi. Program boyunca renkli anlar yaşanırken, hikâye anlatımlı oyunlarla katılımcılar keyifli vakit geçirdi.
 

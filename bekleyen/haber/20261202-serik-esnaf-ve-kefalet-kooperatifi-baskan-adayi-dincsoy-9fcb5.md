@@ -42,8 +42,8 @@ kaynak: Serik Postası Gazetesi
 kaynak_url: https://serikpostasi.com/haber/ramazan-dincsoydan-serik-esnafina-ziyaret-turu-9443
 bekleme:
   ilk: '2026-12-02T20:23:49+03:00'
-  deneme: 0
-  sonraki: '2026-12-02T22:23:49+03:00'
+  deneme: 1
+  sonraki: '2026-12-03T02:23:49+03:00'
   brief:
     ana_konu: Serik ve Çevresi Esnaf Kredi ve Kefalet Kooperatifi Başkan Adayı Ramazan Dinçsoy'un esnafı iş yerinde ziyaret etmesi.
     olmasi_gereken:
