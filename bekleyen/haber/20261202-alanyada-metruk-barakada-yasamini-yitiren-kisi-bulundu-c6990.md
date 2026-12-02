@@ -41,8 +41,8 @@ kaynak: Yeşil Afşin Gazetesi
 kaynak_url: https://www.yesilafsin.com/alanyada-metruk-barakada-yasayan-61-yasindaki-kisi-olu-bulundu
 bekleme:
   ilk: '2026-12-02T12:22:40+03:00'
-  deneme: 0
-  sonraki: '2026-12-02T14:22:40+03:00'
+  deneme: 1
+  sonraki: '2026-12-02T18:22:40+03:00'
   brief:
     ana_konu: Alanya'da metruk bir barakada kişinin ölü bulunması
     olmasi_gereken:
