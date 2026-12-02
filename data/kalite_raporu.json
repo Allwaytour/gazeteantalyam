@@ -4366,25 +4366,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-02T20:22:52+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-11-30T15:20:19+03:00",
-   "baslik": "Antalya'da ekonomik kriz ve tarım sorunları masaya yatırıldı",
-   "dosya": "20261130-antalyada-ekonomik-kriz-ve-tarim-sorunlari-masaya-yatirildi-d7f77.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:18)"
-  },
-  {
-   "tarih": "2026-11-30T15:20:19+03:00",
-   "baslik": "Antalya'nın yüksek kesimlerine mevsimin ilk karı düştü",
-   "dosya": "20261130-antalyanin-yuksek-kesimlerine-mevsimin-ilk-kari-dustu-2e2f0.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:52)"
-  },
   {
    "tarih": "2026-11-30T15:20:19+03:00",
    "baslik": "Gazipaşa Belediyesi esnafa işyeri ruhsatı uyarısında bulundu",
@@ -9886,6 +9885,53 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 01:52)"
+  },
+  {
+   "tarih": "2026-12-02T20:23:05+03:00",
+   "baslik": "Antalya'da hentbol heyecanı: Kadın A Milli Takımı Avrupa Şampiyonası'na hazırlanıyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/avrupa-sampiyonasi-heyecani-antalyada-milliler-sahaya-cikiyor/390511",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261202-antalyada-hentbol-heyecani-kadin-a-milli-takimi-avrupa-9e630.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "513042c29623e01e",
+    "puan": 8,
+    "gerekce": "Kapalı salon, kadın sporcular ve hentbol maçı unsurlarını tam olarak karşılıyor, habere uygun.",
+    "gorunen": "Kapalı salonda mücadele eden kadın hentbol oyuncuları.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-02T20:23:37+03:00",
+   "baslik": "Serik Esnaf ve Kefalet Kooperatifi başkan adayı Dinçsoy esnafı ziyaret etti",
+   "kaynak": "Serik Postası Gazetesi",
+   "kaynak_url": "https://serikpostasi.com/haber/ramazan-dincsoydan-serik-esnafina-ziyaret-turu-9443",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: esnaf → Esnaf",
+     "baslik: kefalet → Kefalet",
+     "baslik: kooperatifi → Kooperatifi"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261202-serik-esnaf-ve-kefalet-kooperatifi-baskan-adayi-dincsoy-9fcb5.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
