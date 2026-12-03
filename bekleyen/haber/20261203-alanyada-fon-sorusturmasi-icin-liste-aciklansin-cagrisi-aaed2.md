@@ -42,8 +42,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/alanyadan-fon-sorusturmasi-icin-liste-aciklansin-cagrisi
 bekleme:
   ilk: '2026-12-03T15:58:10+03:00'
-  deneme: 0
-  sonraki: '2026-12-03T17:58:10+03:00'
+  deneme: 1
+  sonraki: '2026-12-03T21:58:10+03:00'
   brief:
     ana_konu: Alanya'da siyasi parti temsilcilerinin fon soruşturması için düzenlediği basın açıklaması ve imza kampanyası
     olmasi_gereken:

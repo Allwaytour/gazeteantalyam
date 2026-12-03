@@ -42,8 +42,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/vali-sahin-el-bombali-saldirinin-suphelisi-yakalandi
 bekleme:
   ilk: '2026-12-03T11:55:24+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T17:55:24+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T23:55:24+03:00'
   brief:
     ana_konu: Antalya'da kasım ayı asayiş ve güvenlik verilerinin açıklanması.
     olmasi_gereken:

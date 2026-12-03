@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/kemer/kemerde-engelleri-sahneye-tasidilar-gosterileri-buyuk-begeni-topladi/390542
 bekleme:
   ilk: '2026-12-03T11:57:53+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T17:57:53+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T23:57:53+03:00'
   brief:
     ana_konu: Kemer'de 3 Aralık Dünya Engelliler Günü kapsamında okul öğrencileri tarafından düzenlenen etkinlik ve gösteriler.
     olmasi_gereken:
