@@ -45,8 +45,8 @@ kaynak: Haber Antalya
 kaynak_url: https://www.haberantalya.com/amp/bbp-heyetinden-elmali-belediye-baskani-halil-ozturke-ziyaret/534482
 bekleme:
   ilk: '2026-12-02T22:26:28+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T04:26:28+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T10:26:28+03:00'
   brief:
     ana_konu: BBP heyetinin Elmalı Belediye Başkanı'nı ziyareti
     olmasi_gereken:

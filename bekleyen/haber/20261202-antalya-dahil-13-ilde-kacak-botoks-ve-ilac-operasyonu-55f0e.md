@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/antalya/kacak-botoks-ve-ilac-sebekesine-baskin-antalya-ve-12-ilde-50-gozalti/390470
 bekleme:
   ilk: '2026-12-02T22:29:34+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T04:29:34+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T10:29:34+03:00'
   brief:
     ana_konu: Kaçak ilaç ve botoks operasyonu
     olmasi_gereken:
