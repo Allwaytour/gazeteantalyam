@@ -2,8 +2,6 @@
 title: Gazipaşa'da ciple çarpışan motosikletin sürücüsü ağır yaralandı
 date: '2026-12-03T12:39:03+03:00'
 ozet: Antalya'nın Gazipaşa ilçesinde cip ile motosikletin çarpışması sonucu meydana gelen kazada bir kişi ağır yaralandı, cip sürücüsü gözaltına alındı.
-gorsel: /images/kategori/asayis.png
-gorsel_kredi: ''
 kategoriler:
 - Asayiş
 ilceler:
@@ -14,24 +12,31 @@ gorsel_sinif: kaza
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Önden ve arkadan çarpışmış hasarlı iki otomobil.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Trafik kazası konusunu somut şekilde yansıtıyor ancak motosiklet eksik ve yerel değil.'
+  surum: b2
   konu_imza: d4637cc01dc1
-  gorsel_url: /images/kategori/asayis.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/51e798193a7813ca.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Trafik kazası konusunu somut şekilde yansıtıyor ancak motosiklet eksik ve yerel değil.
+    tarih: '2026-12-03T14:57:48+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,34 +44,9 @@ otomatik: true
 yz: true
 kaynak: Son Dakika
 kaynak_url: https://www.sondakika.com/3-sayfa/haber-antalya-gazipasa-da-motosiklet-surucusu-agir-20486907/
-bekleme:
-  ilk: '2026-12-03T12:57:14+03:00'
-  deneme: 0
-  sonraki: '2026-12-03T14:57:14+03:00'
-  brief:
-    ana_konu: Gazipaşa'da cip ve motosikletin karıştığı trafik kazası
-    olmasi_gereken:
-    - kaza yeri
-    - yol
-    - jandarma ekipleri
-    varliklar:
-    - ad: Gazipaşa Devlet Hastanesi
-      tur: kurum
-    kacinilacaklar:
-    - yaralı insan
-    - kan
-    - ceset
-    - yakın plan plaka
-    sorgular_en:
-    - traffic accident scene Turkey
-    - car crash road
-    sorgular_tr:
-    - trafik kazası yeri
-    - kaza inceleme
-    tarihi_haber: false
-    hassas: true
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796290743
+gorsel: /images/haber-gorsel/51e798193a7813ca.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Gazipaşa ilçesine bağlı Kahyalar Mahallesi'nde saat 16.30 sıralarında trafik kazası meydana geldi. Alınan bilgilere göre, Karalar Mahallesi istikametine doğru ilerleyen Mustafa B.T. yönetimindeki 07 COY 635 plakalı motosiklet, grup yoluna çıkan Sabri T. idaresindeki 07 CPU 805 plakalı ciple çarpıştı. Şiddetli çarpışmanın etkisiyle devrilen motosiklet yolda sürüklenirken, sürücü Mustafa B.T. ağır yaralandı.
 
