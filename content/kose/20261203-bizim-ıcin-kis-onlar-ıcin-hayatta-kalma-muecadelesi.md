@@ -5,6 +5,9 @@ date: 2026-12-03T15:47:00+03:00
 ozet: Kış geldiğinde evlerimize çekiliyor, sıcak odalarımızda oturuyor ve soğuktan korunmanın yollarını arıyoruz. Peki, sokaklarda yaşayan binlerce canlının ne yaptığını hiç düşünüyor muyuz?
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261203-bizim-icin-kis-onlar-icin-hayatta-kalma-mucadelesi/
+aliases:
+- '/kose/20261203-bizim-ıcin-kis-onlar-ıcin-hayatta-kalma-muecadelesi/'
 ---
 
 Kış geldiğinde evlerimize çekiliyor, sıcak odalarımızda oturuyor ve soğuktan korunmanın yollarını arıyoruz. Peki, sokaklarda yaşayan binlerce canlının ne yaptığını hiç düşünüyor muyuz?
