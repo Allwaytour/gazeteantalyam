@@ -43,8 +43,8 @@ kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/antalyada-binalarin-yonu-arastirildi-sonuclar-dikkat-cekti/562366
 bekleme:
   ilk: '2026-12-02T23:53:42+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T05:53:42+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T11:53:42+03:00'
   brief:
     ana_konu: Antalya'da binaların güneş açısına göre konumlandırılması üzerine yapılan araştırma.
     olmasi_gereken:
