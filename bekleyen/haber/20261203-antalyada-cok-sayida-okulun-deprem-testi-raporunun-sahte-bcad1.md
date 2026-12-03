@@ -42,8 +42,8 @@ kaynak: 10Haber
 kaynak_url: https://10haber.net/gundem/yuh-turkiye-bunu-da-gordu-antalyada-103-okulun-deprem-testi-sahte-cikti-760815/
 bekleme:
   ilk: '2026-12-03T16:56:01+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T22:56:01+03:00'
+  deneme: 2
+  sonraki: '2026-12-04T04:56:01+03:00'
   brief:
     ana_konu: Antalya'da okullar için düzenlenen sahte deprem raporları soruşturması
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - adliye binası
     tarihi_haber: false
     hassas: true
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1796305153
 ---
 Antalya'da bir özel okulun açılış sürecinde hazırlanan deprem performans raporunun gerçeği yansıtmadığına yönelik yapılan ihbar üzerine adli süreç başlatıldı. Cumhurbaşkanlığı İletişim Merkezi üzerinden Antalya Emniyet Müdürlüğü'ne iletilen başvuruda, inşaat mühendisi T.Y. tarafından düzenlenen belgelerin mevzuata aykırı olduğu ve zorunlu teknik incelemelere dayanmadığı öne sürüldü. 
