@@ -4813,33 +4813,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-03T12:24:27+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-01T02:19:36+03:00",
-   "baslik": "Kumluca tesisinde aronya kurutulup paketleniyor",
-   "dosya": "20261130-kumluca-tesisinde-aronya-kurutulup-paketleniyor-5ac9e.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-01T02:19:36+03:00",
-   "baslik": "Türkiye genelinde düzensiz göç operasyonu",
-   "dosya": "20261130-turkiye-genelinde-duzensiz-goc-operasyonu-94ef8.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:49)"
-  },
-  {
-   "tarih": "2026-12-01T02:49:32+03:00",
-   "baslik": "Ketav başkanlığına Volkan Yorulmaz yeniden seçildi",
-   "dosya": "20261130-ketav-baskanligina-volkan-yorulmaz-yeniden-secildi-5a4eb.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-01T02:49:32+03:00",
    "baslik": "Taulant Seferi gol sayısını 12'ye çıkardı",
@@ -9988,6 +9979,68 @@
    "deneme": 3,
    "sonuc": "seçildi (8/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-03T12:25:04+03:00",
+   "baslik": "Antalya'da kamyonetin çarptığı kadın hayatını kaybetti, davası sürüyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-ekmek-almaya-cikmisti-71-yasindaki-inci-akmanin-olumunde-adalet-arayisi/390550",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261203-antalyada-kamyonetin-carptigi-kadin-hayatini-kaybetti-davasi-0ddb1.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-03T12:25:27+03:00",
+   "baslik": "Kavuncu Demirtaş'tan Antalya'da parti değişikliği eleştirisi",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/kavuncu-demirtastan-parti-degisikligi-elestirisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261203-kavuncu-demirtastan-antalyada-parti-degisikligi-elestirisi-ce8d4.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-03T12:25:43+03:00",
+   "baslik": "1207 Antalyaspor transfer yasağını kaldırdı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/1207-antalyasporda-transfer-yasagi-kaldirildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261203-1207-antalyaspor-transfer-yasagini-kaldirdi-3d2f5.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "99999f972406d259",
+    "puan": 8,
+    "gerekce": "Kadın futbol takımı ve antrenman ortamını net şekilde yansıtıyor.",
+    "gorunen": "Antrenman sahasında teknik direktör ve kadın futbolcular.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
