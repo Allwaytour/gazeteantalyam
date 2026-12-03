@@ -42,8 +42,8 @@ kaynak: www.afyonses.com
 kaynak_url: https://www.afyonses.com/1923-afyonkarahisar-sk-ile-gazipasa-belediyespor-maci-oncesi-bilgiler,h24643
 bekleme:
   ilk: '2026-12-02T21:23:43+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T03:23:43+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T09:23:43+03:00'
   brief:
     ana_konu: Gazipaşa Belediyespor ile 1923 Afyonkarahisar Sk arasındaki futbol maçı.
     olmasi_gereken:

@@ -41,8 +41,8 @@ kaynak: Aile ve Sosyal Hizmetler Bakanlığı
 kaynak_url: https://www.aile.gov.tr/antalya/haberler/genc-ciftlere-evlilik-oencesi-egitim-verildi-2/
 bekleme:
   ilk: '2026-12-02T21:25:47+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T03:25:47+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T09:25:47+03:00'
   brief:
     ana_konu: Evlenecek genç çiftlere yönelik düzenlenen evlilik öncesi eğitim toplantısı
     olmasi_gereken:

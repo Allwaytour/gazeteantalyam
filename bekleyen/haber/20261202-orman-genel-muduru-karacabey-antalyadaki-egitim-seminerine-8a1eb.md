@@ -42,8 +42,8 @@ kaynak: Avrupa Gazete
 kaynak_url: https://www.avrupagazete.co.uk/orman-genel-muduru-bekir-karacabey-antalyada-izin-ve-irtifak-sureclerine-iliskin-egitim-seminerine-katildi
 bekleme:
   ilk: '2026-12-02T21:25:31+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T03:25:31+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T09:25:31+03:00'
   brief:
     ana_konu: Orman Genel Müdürü Bekir Karacabey'in Antalya'daki eğitim seminerine katılması
     olmasi_gereken:

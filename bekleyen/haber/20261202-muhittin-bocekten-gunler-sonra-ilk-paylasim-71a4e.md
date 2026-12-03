@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/ozdemirin-ak-parti-transferinden-13-gun-sonra-bocekten-ilk-paylasim/390514
 bekleme:
   ilk: '2026-12-02T21:25:11+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T03:25:11+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T09:25:11+03:00'
   brief:
     ana_konu: Muhittin Böcek'in sosyal medya paylaşımı ve Antalya siyaseti
     olmasi_gereken:
