@@ -42,8 +42,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/anahtar-partiden-antalya-cikarmasi-vatandas-cok-ofkeli
 bekleme:
   ilk: '2026-12-03T16:26:36+03:00'
-  deneme: 0
-  sonraki: '2026-12-03T18:26:36+03:00'
+  deneme: 1
+  sonraki: '2026-12-03T22:26:36+03:00'
   brief:
     ana_konu: Anahtar Parti yöneticilerinin Antalya'daki parti binası ziyareti ve açıklamaları.
     olmasi_gereken:

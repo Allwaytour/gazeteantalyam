@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-ekmek-almaya-cikmisti-71-yasindaki-inci-akmanin-olumunde-adalet-arayisi/390550
 bekleme:
   ilk: '2026-12-03T12:25:14+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T18:25:14+03:00'
+  deneme: 2
+  sonraki: '2026-12-04T00:25:14+03:00'
   brief:
     ana_konu: Antalya'da bir yayanın hayatını kaybettiği kazaya ilişkin davanın adliye sürecinin haberleştirilmesi
     olmasi_gereken:

@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/kemer/kemerin-turizm-hedefinde-ukrayna-var-baskonsolosla-kritik-gorusme/390562
 bekleme:
   ilk: '2026-12-03T15:58:36+03:00'
-  deneme: 0
-  sonraki: '2026-12-03T17:58:36+03:00'
+  deneme: 1
+  sonraki: '2026-12-03T21:58:36+03:00'
   brief:
     ana_konu: Kemer Belediye Baskani Necati Topaloglu, Ukrayna Antalya Baskonsolosu Bogdan Konopliastyi'yi ziyaret etti.
     olmasi_gereken:
