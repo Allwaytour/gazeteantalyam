@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/spor/alanya-belediyesporlu-milliler-turkiyeyi-a-klasmanina-tasidi/390584
 bekleme:
   ilk: '2026-12-03T17:25:52+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T23:25:52+03:00'
+  deneme: 2
+  sonraki: '2026-12-04T05:25:52+03:00'
   brief:
     ana_konu: Futnet Dünya Şampiyonası'nda mücadele eden milli sporcuların müsabakası.
     olmasi_gereken:
