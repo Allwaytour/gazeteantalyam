@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-saglikli-yas-alma-zirvesi-uzmanlardan-onemli-uyarilar/390474
 bekleme:
   ilk: '2026-12-02T21:54:26+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T03:54:26+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T09:54:26+03:00'
   brief:
     ana_konu: Antalya'da gerçekleştirilen sağlıklı yaş alma konulu sağlık paneli
     olmasi_gereken:
