@@ -44,8 +44,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/kavuncu-demirtastan-parti-degisikligi-elestirisi
 bekleme:
   ilk: '2026-12-03T12:25:37+03:00'
-  deneme: 0
-  sonraki: '2026-12-03T14:25:37+03:00'
+  deneme: 1
+  sonraki: '2026-12-03T18:25:37+03:00'
   brief:
     ana_konu: Hilal Güntülü Kavuncu Demirtaş'ın Antalya'daki parti binasında yaptığı açıklama.
     olmasi_gereken:

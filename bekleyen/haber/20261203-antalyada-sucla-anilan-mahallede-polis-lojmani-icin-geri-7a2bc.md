@@ -43,8 +43,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/uyusturucunun-ve-sucun-merkezi-olarak-biliniyordu-1-yilda-her-sey-degisti-uyusturucunun-119539903
 bekleme:
   ilk: '2026-12-03T11:55:05+03:00'
-  deneme: 0
-  sonraki: '2026-12-03T13:55:05+03:00'
+  deneme: 1
+  sonraki: '2026-12-03T17:55:05+03:00'
   brief:
     ana_konu: Antalya'da suçla anılan mahalleye yapılacak polis karakolu ve lojman projesi
     olmasi_gereken:
