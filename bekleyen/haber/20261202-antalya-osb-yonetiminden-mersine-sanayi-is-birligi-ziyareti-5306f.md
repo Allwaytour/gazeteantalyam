@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-organize-sanayi-bolgesinden-mersine-is-birligi-ziyareti/390521
 bekleme:
   ilk: '2026-12-02T22:54:40+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T04:54:40+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T10:54:40+03:00'
   brief:
     ana_konu: Antalya ve Mersin OSB yönetimlerinin iş birliği ziyareti
     olmasi_gereken:

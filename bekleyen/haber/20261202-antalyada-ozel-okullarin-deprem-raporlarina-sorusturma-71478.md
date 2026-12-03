@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-ozel-okullara-usulsuz-rapor-sorusturmasinda-tutuklama/390523
 bekleme:
   ilk: '2026-12-02T23:23:33+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T05:23:33+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T11:23:33+03:00'
   brief:
     ana_konu: Özel okulların deprem raporlarında usulsüzlük yapıldığı iddiasıyla başlatılan soruşturma.
     olmasi_gereken:

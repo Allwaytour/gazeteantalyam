@@ -42,8 +42,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/horantada-fatma-bolat-asli-can-taner-buyuker-bulusmasi
 bekleme:
   ilk: '2026-12-02T22:54:14+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T04:54:14+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T10:54:14+03:00'
   brief:
     ana_konu: Sanatçı Taner Büyüker'in sahne performansı
     olmasi_gereken:
