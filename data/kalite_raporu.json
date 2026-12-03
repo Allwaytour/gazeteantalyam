@@ -5045,71 +5045,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-03T19:25:13+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-01T14:51:13+03:00",
-   "baslik": "Kemer Kültür Evi öğrencileri tarihle buluşturuyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/kemer/kemer-kultur-evi-ogrencilerin-ilgi-odagi-oldu/390424",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261201-kemer-kultur-evi-ogrencileri-tarihle-bulusturuyor-40098.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-01T15:20:44+03:00",
-   "baslik": "Antalya'da AK Parti İl Başkanlığı'nda yerel yönetimler toplantısı yapıldı",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/ak-parti-antalya-il-baskanliginda-yerel-yonetimlerle-isbirligi-toplantisi-yapildi-119537993",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261201-antalyada-ak-parti-il-baskanliginda-yerel-yonetimler-fa06f.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-01T15:21:56+03:00",
-   "baslik": "Antalya'da düzenlenen çalıştayda limanların enerji dönüşümü ele alındı",
-   "kaynak": "Neta Haber",
-   "kaynak_url": "https://www.netahaber.com/haber/turk-limanlarinin-enerji-donusumu-antalya-da-masaya-yatirildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261201-antalyada-duzenlenen-calistayda-limanlarin-enerji-donusumu-538c5.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "10fdc0079ca24d28",
-    "puan": 10,
-    "gerekce": "Liman ve konteyner unsurlarını birebir gösterdiği için mükemmel uyum.",
-    "gorunen": "Liman sahasında üst üste istiflenmiş renkli konteynerler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-01T15:22:11+03:00",
    "baslik": "Altıntaş'ın imar sorunları Adalet Bakanı Akın Gürlek'e aktarıldı",
@@ -10454,6 +10407,48 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 22:56)"
+  },
+  {
+   "tarih": "2026-12-03T19:26:08+03:00",
+   "baslik": "Southwind Airlines st. petersburg ile İstanbul arasında seferlere başladı",
+   "kaynak": "Gazetem Rusyanin Acilis Sayfasi",
+   "kaynak_url": "https://www.gazetemru.com/yerel/st-petersburgdan-antalyaya-ucan-southwind-airlines-istanbula-da-sefer-baslatti/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Southwind Airlines St. Petersburg ile İstanbul arasında seferlere başladı → Southwind Airlines st. petersburg ile İstanbul arasında seferlere başladı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261203-southwind-airlines-st-petersburg-ile-istanbul-arasinda-ef8fd.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "598f16c409fa8c88",
+    "puan": 7,
+    "gerekce": "Yolcu uçağı ve havalimanı ortamını açıkça gösteriyor, uçuş haberleriyle uyumlu.",
+    "gorunen": "Pistte ilerleyen bir yolcu uçağının önden görünümü",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-03T19:27:55+03:00",
+   "baslik": "Alanya Belediyesporlu millilerden Futnet Dünya Şampiyonası'nda büyük başarı",
+   "dosya": "20261203-alanya-belediyesporlu-millilerden-futnet-dunya-473b6.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:25)"
+  },
+  {
+   "tarih": "2026-12-03T19:27:55+03:00",
+   "baslik": "Kepez'deki okulda geç saatte çıkış tepkisi",
+   "dosya": "20261203-kepezdeki-okulda-gec-saatte-cikis-tepkisi-78eb9.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: Expecting ':' delimiter: line 1 column 219 (char 218)",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }
