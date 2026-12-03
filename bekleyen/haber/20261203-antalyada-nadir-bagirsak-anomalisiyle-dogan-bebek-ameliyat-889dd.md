@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-nadir-bagirsak-anomalisiyle-dogan-bebek-ameliyat-edildi/390567
 bekleme:
   ilk: '2026-12-03T14:55:27+03:00'
-  deneme: 0
-  sonraki: '2026-12-03T16:55:27+03:00'
+  deneme: 1
+  sonraki: '2026-12-03T20:55:27+03:00'
   brief:
     ana_konu: Antalya Eğitim ve Araştırma Hastanesi'nde gerçekleştirilen başarılı bebek ameliyatı
     olmasi_gereken:

@@ -44,8 +44,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alesodan-alanya-smmm-odasina-ortak-akil-ziyareti
 bekleme:
   ilk: '2026-12-03T14:57:06+03:00'
-  deneme: 0
-  sonraki: '2026-12-03T16:57:06+03:00'
+  deneme: 1
+  sonraki: '2026-12-03T20:57:06+03:00'
   brief:
     ana_konu: Alanya'da meslek odaları arasında gerçekleştirilen ortak akıl ve iş birliği ziyareti
     olmasi_gereken:
