@@ -41,8 +41,8 @@ kaynak: www.mansetalanya.com
 kaynak_url: https://www.mansetalanya.com/alanyada-chopstick-mesaisi-ogrenciler-sushi-ve-wokun-sirrini-ogrendi
 bekleme:
   ilk: '2026-12-03T18:27:02+03:00'
-  deneme: 0
-  sonraki: '2026-12-03T20:27:02+03:00'
+  deneme: 1
+  sonraki: '2026-12-04T00:27:02+03:00'
   brief:
     ana_konu: Alanya Üniversitesi gastronomi öğrencilerinin mutfak eğitimi
     olmasi_gereken:
