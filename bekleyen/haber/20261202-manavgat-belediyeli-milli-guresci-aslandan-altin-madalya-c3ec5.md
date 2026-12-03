@@ -42,8 +42,8 @@ kaynak: Avrupa Gazete
 kaynak_url: https://www.avrupagazete.co.uk/manavgat-belediyesi-avrupa-sampiyonu-milli-guresci-muslum-berat-aslani-odullendirdi
 bekleme:
   ilk: '2026-12-02T20:54:25+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T02:54:25+03:00'
+  deneme: 2
+  sonraki: '2026-12-03T08:54:25+03:00'
   brief:
     ana_konu: Avrupa şampiyonu olan milli güreşçi Müslüm Berat Aslan'ın belediye ziyareti ve ödüllendirilmesi
     olmasi_gereken:
