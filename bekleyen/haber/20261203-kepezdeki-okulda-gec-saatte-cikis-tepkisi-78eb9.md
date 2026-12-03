@@ -42,8 +42,8 @@ kaynak: Hürriyet
 kaynak_url: https://www.hurriyet.com.tr/gundem/antalyada-velilerden-ders-saati-tepkisi-okul-cikisi-19-10-eve-varis-20-00-43399837
 bekleme:
   ilk: '2026-12-03T13:27:15+03:00'
-  deneme: 0
-  sonraki: '2026-12-03T15:27:15+03:00'
+  deneme: 1
+  sonraki: '2026-12-03T19:27:15+03:00'
   brief:
     ana_konu: Kepez'deki bir ortaokulda öğrencilerin geç saatte çıkmasına velilerin gösterdiği tepki
     olmasi_gereken:
