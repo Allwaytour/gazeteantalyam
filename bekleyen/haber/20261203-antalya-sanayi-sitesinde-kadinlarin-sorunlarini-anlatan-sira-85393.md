@@ -41,8 +41,8 @@ kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/kadinlarin-sorunlarini-sanayi-sitesinde-actigi-sergiyle-anlatti/562390
 bekleme:
   ilk: '2026-12-03T13:27:57+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T19:27:57+03:00'
+  deneme: 2
+  sonraki: '2026-12-04T01:27:57+03:00'
   brief:
     ana_konu: Antalya Akdeniz Sanayi Sitesi'nde açılan kadın temalı sanat sergisi
     olmasi_gereken:
