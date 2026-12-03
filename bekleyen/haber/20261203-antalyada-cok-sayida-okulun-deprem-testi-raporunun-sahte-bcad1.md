@@ -42,8 +42,8 @@ kaynak: 10Haber
 kaynak_url: https://10haber.net/gundem/yuh-turkiye-bunu-da-gordu-antalyada-103-okulun-deprem-testi-sahte-cikti-760815/
 bekleme:
   ilk: '2026-12-03T16:56:01+03:00'
-  deneme: 0
-  sonraki: '2026-12-03T18:56:01+03:00'
+  deneme: 1
+  sonraki: '2026-12-03T22:56:01+03:00'
   brief:
     ana_konu: Antalya'da okullar için düzenlenen sahte deprem raporları soruşturması
     olmasi_gereken:
