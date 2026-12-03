@@ -43,8 +43,8 @@ kaynak: BirGün Gazetesi
 kaynak_url: https://www.birgun.net/haber/antalyada-imar-plani-degisikligine-yargidan-iptal-kagit-uzerinde-205-konut-denildi-projede-824-bagimsiz-birim-cikti-749957
 bekleme:
   ilk: '2026-12-03T17:56:34+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T23:56:34+03:00'
+  deneme: 2
+  sonraki: '2026-12-04T05:56:34+03:00'
   brief:
     ana_konu: Antalya Kepez'deki eski AVM arazisinin imar planı değişikliğinin yargı tarafından iptal edilmesi
     olmasi_gereken:

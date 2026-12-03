@@ -41,8 +41,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/cop31-sonrasi-bmden-5-maddelik-yeni-yol-haritasi-119540210
 bekleme:
   ilk: '2026-12-03T14:57:26+03:00'
-  deneme: 1
-  sonraki: '2026-12-03T20:57:26+03:00'
+  deneme: 2
+  sonraki: '2026-12-04T02:57:26+03:00'
   brief:
     ana_konu: Birleşmiş Milletler İklim Değişikliği İcra Sekreteri Simon Stiell'in Antalya'daki COP31 sonrası iklim yol haritasını açıklaması.
     olmasi_gereken:
