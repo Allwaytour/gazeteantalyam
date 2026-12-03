@@ -8,6 +8,9 @@ ozet: |-
   Bazen bir rakam, binlerce cümleden daha fazla şey anlatır.
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261203-bir-ulkenin-en-buyuk-kaybi-okula-gidemeyen-cocuklaridir/
+aliases:
+- '/kose/20261203-bir-uelkenin-en-bueyuek-kaybi-okula-gidemeyen-cocuklaridir/'
 ---
 
 Bir Ülkenin En Büyük Kaybı, Okula Gidemeyen Çocuklarıdır
