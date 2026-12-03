@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/antayderden-genel-kurul-cagrisi
 bekleme:
   ilk: '2026-12-03T11:55:52+03:00'
-  deneme: 0
-  sonraki: '2026-12-03T13:55:52+03:00'
+  deneme: 1
+  sonraki: '2026-12-03T17:55:52+03:00'
   brief:
     ana_konu: Karaman Ayracılılar Kültür, Yardımlaşma ve Dayanışma Derneği genel kurul açıklaması
     olmasi_gereken:
