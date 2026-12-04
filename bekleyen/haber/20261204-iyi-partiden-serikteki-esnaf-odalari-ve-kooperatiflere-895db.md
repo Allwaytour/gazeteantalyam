@@ -44,8 +44,8 @@ kaynak: Serik Postası Gazetesi
 kaynak_url: https://serikpostasi.com/amp/haber/iyi-partiden-serikte-esnaf-odalari-ve-kooperatiflere-ziyaret-9452
 bekleme:
   ilk: '2026-12-04T21:57:49+03:00'
-  deneme: 0
-  sonraki: '2026-12-04T23:57:49+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T03:57:49+03:00'
   brief:
     ana_konu: İYİ Parti heyetinin Serik'te esnaf odalarını ziyareti
     olmasi_gereken:

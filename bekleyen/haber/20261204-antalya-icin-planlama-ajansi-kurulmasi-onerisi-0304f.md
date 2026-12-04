@@ -43,8 +43,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalya-icin-planlama-ajansi-onerisi
 bekleme:
   ilk: '2026-12-04T17:30:33+03:00'
-  deneme: 1
-  sonraki: '2026-12-04T23:30:33+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T05:30:33+03:00'
   brief:
     ana_konu: Antalya'da iklim riskleri ve planlama ajansı önerisinin ele alındığı toplantı.
     olmasi_gereken:
