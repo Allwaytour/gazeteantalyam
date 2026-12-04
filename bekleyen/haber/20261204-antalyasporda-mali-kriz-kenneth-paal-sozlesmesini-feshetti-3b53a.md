@@ -41,8 +41,8 @@ kaynak: Ajansspor
 kaynak_url: https://ajansspor.com/haber/antalyasporda-buyuk-tehlike-1-futbolcu-feshetti-4-isim-ihtar-gonderdi-739997
 bekleme:
   ilk: '2026-12-04T13:57:46+03:00'
-  deneme: 1
-  sonraki: '2026-12-04T19:57:46+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T01:57:46+03:00'
   brief:
     ana_konu: Antalyaspor'da yaşanan mali sorunlar ve futbolcuların sözleşme feshi süreci.
     olmasi_gereken:

@@ -42,8 +42,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/mhp-alanyada-iki-mahalleye-yeni-baskan-atandi
 bekleme:
   ilk: '2026-12-04T17:59:19+03:00'
-  deneme: 0
-  sonraki: '2026-12-04T19:59:19+03:00'
+  deneme: 1
+  sonraki: '2026-12-04T23:59:19+03:00'
   brief:
     ana_konu: MHP Alanya İlçe Başkanlığı'nda gerçekleştirilen mahalle başkanı atamaları
     olmasi_gereken:
@@ -67,7 +67,7 @@ bekleme:
     - siyasetçi toplantı
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796394900
 ---
 Milliyetçi Hareket Partisi Alanya İlçe Başkanlığı, teşkilat çalışmalarını güçlendirmek amacıyla yeni atamalar gerçekleştirdi. Alanya İlçe Başkanı Mustafa Türkdoğan'ın yaptığı görevlendirmeler doğrultusunda, Şekerhane Mahallesi Başkanlığına İsmail Demir atandı. Saray Mahallesi Başkanlığı görevine ise Erdoğan Yılmaz getirildi.
