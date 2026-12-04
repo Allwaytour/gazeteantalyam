@@ -42,8 +42,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-hukumlulere-motivasyon-semineri
 bekleme:
   ilk: '2026-12-04T17:28:47+03:00'
-  deneme: 0
-  sonraki: '2026-12-04T19:28:47+03:00'
+  deneme: 1
+  sonraki: '2026-12-04T23:28:47+03:00'
   brief:
     ana_konu: Alanya Denetimli Serbestlik Müdürlüğünde düzenlenen motivasyon semineri.
     olmasi_gereken:
