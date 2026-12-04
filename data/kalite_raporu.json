@@ -5539,63 +5539,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.5,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-04T13:26:41+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-01T22:25:45+03:00",
-   "baslik": "Kadın ressamların hayalleri tuvallerde hayat buldu",
-   "dosya": "20261201-kadin-ressamlarin-hayalleri-tuvallerde-hayat-buldu-86b3a.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:21)"
-  },
-  {
-   "tarih": "2026-12-01T22:51:50+03:00",
-   "baslik": "Epik Sanat Tiyatrosu, Nazım Hikmet'i Antalya'da sahneye taşıdı",
-   "kaynak": "Haberci TV",
-   "kaynak_url": "https://www.habercitv.com.tr/hataydan-antalyaya-sanat-koprusu-yasamak-sakaya-gelmez",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261201-epik-sanat-tiyatrosu-nazim-hikmeti-antalyada-sahneye-tasidi-bb172.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "seçilen görsel indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gff78a31c591db014d7e584d9b91a4aac548ca93c717c7392ff45ca2b64b6c73f31aa0ca23b8d0c149f33764928d6563c51224"
-   }
-  },
-  {
-   "tarih": "2026-12-01T22:52:20+03:00",
-   "baslik": "Alanya Belediyesi'nin borcu 383 milyon liraya geriledi",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/osman-tarik-ozcelik-alanya-belediyesinin-guncel-borc-tablosunu-acikladi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Kasım → kasım",
-     "metin: Mart → mart"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261201-alanya-belediyesinin-borcu-383-milyon-liraya-geriledi-6335c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "02dbed4960027c89",
-    "puan": 10,
-    "gerekce": "Haberin ana konusunu, mekânını ve belediye başkanını doğrudan ve net bir şekilde yansıtan en uygun görseldir.",
-    "gorunen": "Alanya Belediye Başkanı Osman Tarık Özçelik ve meclis üyeleri toplantı masasında.",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-01T22:53:47+03:00",
    "baslik": "Antalya'nın en büyük 10 turizm pazarından 9'unda ziyaretçi kaybı yaşandı",
@@ -10701,6 +10662,62 @@
     "taninir_yuz": true,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-04T13:27:56+03:00",
+   "baslik": "Alanya'da Sır Restoran'dan müzikli ve lezzetli eğlence gecesi",
+   "kaynak": "Bölge Gündemi",
+   "kaynak_url": "https://www.bolgegundemi.com/antalya/sir-restoran-alanyada-eglence-dolu-bir-geceye-imza-atti-250911.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261204-alanyada-sir-restorandan-muzikli-ve-lezzetli-eglence-gecesi-6c451.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "e30b2bb65c9ae037",
+    "puan": 8,
+    "gerekce": "Canlı müzik sunulan bir restoran ortamını ve sahne performansını çok iyi yansıtıyor.",
+    "gorunen": "Sahneye sahip restoranda gitar çalan müzisyen",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-04T13:29:53+03:00",
+   "baslik": "Antalyaspor maçı öncesi Muğlaspor'dan taraftara destek çağrısı",
+   "kaynak": "Haber Kenti",
+   "kaynak_url": "https://www.haberkenti.com/kosukavaktan-antalyaspor-maci-oncesi-muglaspor-taraftarina-destek-cagrisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261204-antalyaspor-maci-oncesi-muglaspordan-taraftara-destek-367a0.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "28ad4b5c24c16f45",
+    "puan": 7,
+    "gerekce": "Futbol antrenman sahası ve spor ortamını başarılı şekilde yansıtır, habere uygundur.",
+    "gorunen": "Açık havada spor sahasında antrenman yapan erkek.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-04T13:31:12+03:00",
+   "baslik": "Antalyaspor'un eski teknik direktörü Emre Belözoğlu 200. maçına çıkıyor",
+   "dosya": "20261204-antalyasporun-eski-teknik-direktoru-emre-belozoglu-200-091e5.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:27)"
   }
  ]
 }
