@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/1800u-askin-veteriner-hekim-antalyada-bulustu-8-tuvecca-kongresi-basladi/390654
 bekleme:
   ilk: '2026-12-04T18:59:42+03:00'
-  deneme: 0
-  sonraki: '2026-12-04T20:59:42+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T00:59:42+03:00'
   brief:
     ana_konu: Veteriner hekimlerin katıldığı TuVECCA kongresinin açılışı.
     olmasi_gereken:

@@ -2,8 +2,6 @@
 title: Antalya'da tıp dünyası geleneksel ve modern yöntemleri buluşturdu
 date: '2026-12-04T18:57:11+03:00'
 ozet: Antalya'da düzenlenen uluslararası tıp kongrelerinde konuşan Emine Erdoğan, Türkiye'yi geleneksel ve tamamlayıcı tıp alanında dünya çapında bir referans merkezi haline getirmeyi hedeflediklerini belirtti.
-gorsel: /images/kategori/saglik.png
-gorsel_kredi: ''
 kategoriler:
 - Sağlık
 ilceler: []
@@ -14,24 +12,31 @@ gorsel_sinif: saglik
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: gercek
 gorsel_secim:
-  tur: kategori
+  tur: gercek
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Antalya'da düzenlenen tıp kongresinde protokolde oturan Emine Erdoğan ve katılımcılar.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 10/10: Haberin konusunu, mekânını ve Emine Erdoğan''ı doğrudan yansıtan, kongre atmosferini başarıyla gösteren en uygun görseldir.'
+  surum: b2
   konu_imza: 74fac04e9642
-  gorsel_url: /images/kategori/saglik.png
-  kontrol: {}
+  gorsel_url: /images/kurum/8d37cdae42ff98d6.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 10
+    esik: 7
+    gerekce: Haberin konusunu, mekânını ve Emine Erdoğan'ı doğrudan yansıtan, kongre atmosferini başarıyla gösteren en uygun görseldir.
+    tarih: '2026-12-04T21:31:21+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,31 +44,9 @@ otomatik: true
 yz: true
 kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/emine-erdogan-antalyada-4-uluslararasi-tip-kongresi-ile-18-avrupa-integratif-tip-119541779
-bekleme:
-  ilk: '2026-12-04T19:28:28+03:00'
-  deneme: 0
-  sonraki: '2026-12-04T21:28:28+03:00'
-  brief:
-    ana_konu: Antalya'da düzenlenen uluslararası tıp kongresinin açılışı
-    olmasi_gereken:
-    - kongre salonu
-    - konuşmacı kürsüsü
-    varliklar:
-    - ad: Emine Erdoğan
-      tur: kisi
-    kacinilacaklar:
-    - hastane ortamı
-    - cerrahi aletler
-    sorgular_en:
-    - medical congress opening
-    - scientific conference
-    sorgular_tr:
-    - tıp kongresi
-    - bilimsel toplantı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796399831
+gorsel: /images/kurum/8d37cdae42ff98d6.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya, 4. Uluslararası Geleneksel ve Tamamlayıcı Tıp Kongresi ile 18. Avrupa İntegratif Tıp Kongresi'ne ev sahipliği yapıyor. Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan'ın katılımıyla gerçekleşen açılış töreninde, 5 kıtadan ve 49 ülkeden 320 bilim insanı bir araya geldi. "Geçmişin İzinde, Sağlığın Geleceğine" temasıyla düzenlenen etkinlikte, Anadolu'nun köklü şifa geleneğinin modern bilimsel imkanlarla bütünleştirilmesi hedefleniyor.
 
