@@ -5510,28 +5510,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-04T12:26:29+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-01T22:23:23+03:00",
-   "baslik": "Antalya Havalimanı işletmeciliği Sivil Havacılık Zirvesi'nde anlatılacak",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-havalimani-isletmeciligi-9-sivil-havacilik-zirvesinde/390449",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261201-antalya-havalimani-isletmeciligi-sivil-havacilik-zirvesinde-7bbfe.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-01T22:23:42+03:00",
    "baslik": "Saadet Partisi Alanya'dan fon vurgunu iddialarına tepki",
@@ -10648,6 +10642,24 @@
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
    }
+  },
+  {
+   "tarih": "2026-12-04T12:28:53+03:00",
+   "baslik": "Antalya'da Aktif Yaşlı Merkezi 1.600 üyeyi buluşturuyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-aktif-yasli-merkezi-ilgi-goruyor-11-kurs-1600-uye/390626",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261204-antalyada-aktif-yasli-merkezi-1-600-uyeyi-bulusturuyor-5e465.md",
+   "durum": "karantina"
   }
  ]
 }
