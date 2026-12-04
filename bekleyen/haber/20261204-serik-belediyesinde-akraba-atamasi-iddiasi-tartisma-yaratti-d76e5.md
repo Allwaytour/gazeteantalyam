@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/serik/emrah-akbabadan-serik-belediyesinde-akraba-atamasi-iddiasi-liyakat-elestirisi/390623
 bekleme:
   ilk: '2026-12-04T11:59:12+03:00'
-  deneme: 0
-  sonraki: '2026-12-04T13:59:12+03:00'
+  deneme: 1
+  sonraki: '2026-12-04T17:59:12+03:00'
   brief:
     ana_konu: Serik Belediyesi'nde yaşanan atama tartışması ve liyakat eleştirisi.
     olmasi_gereken:
