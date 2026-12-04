@@ -43,8 +43,8 @@ kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/antalya-bayindirda-vakif-arazisine-ihale-sonrasi-emsal-artisi-itiraz-icin-son-gun-sali/562451
 bekleme:
   ilk: '2026-12-04T15:58:26+03:00'
-  deneme: 1
-  sonraki: '2026-12-04T21:58:26+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T03:58:26+03:00'
   brief:
     ana_konu: Muratpaşa Bayındır Mahallesi'ndeki vakıf arazisi imar planı askı süreci
     olmasi_gereken:

@@ -5805,41 +5805,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 10.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-04T21:57:13+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-02T13:25:37+03:00",
-   "baslik": "Antalya'da geçim tablosu: Yoksulluk sınırı 128 bin lirayı aştı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-sadik-acardan-carpici-gecim-tablosu-4-asgari-ucret-bile-yetmiyor/390475",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261202-antalyada-gecim-tablosu-yoksulluk-siniri-128-bin-lirayi-asti-7b642.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "acd19ee9db53f29f",
-    "puan": 8,
-    "gerekce": "Brief'te istenen Türk lirası banknotları görselini net ve doğrudan yansıtıyor, ekonomi haberine uygun.",
-    "gorunen": "Dağınık şekilde duran Türk lirası banknotları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-02T13:25:52+03:00",
-   "baslik": "Akdeniz Üniversitesi Hastanesi'ndeki organ nakillerinde aile bağışı öne çıktı",
-   "dosya": "20261202-akdeniz-universitesi-hastanesindeki-organ-nakillerinde-aile-c6401.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:23)"
-  },
   {
    "tarih": "2026-12-02T13:25:52+03:00",
    "baslik": "Antalyaspor'da iki futbolcuya haklı fesih hakkı doğdu",
@@ -11317,6 +11298,39 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 03:28)"
+  },
+  {
+   "tarih": "2026-12-04T21:57:31+03:00",
+   "baslik": "İyi Parti'den Serik'teki esnaf odaları ve kooperatiflere ziyaret",
+   "kaynak": "Serik Postası Gazetesi",
+   "kaynak_url": "https://serikpostasi.com/amp/haber/iyi-partiden-serikte-esnaf-odalari-ve-kooperatiflere-ziyaret-9452",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: İYİ → İyi",
+     "spot: İYİ → İyi",
+     "metin: İYİ → İyi",
+     "metin: İYİ → İyi",
+     "etiket: İYİ Parti → İyi Parti"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261204-iyi-partiden-serikteki-esnaf-odalari-ve-kooperatiflere-895db.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-04T21:58:32+03:00",
+   "baslik": "Bayındır Mahallesi'ndeki vakıf arazisi imar planı askıda",
+   "dosya": "20261204-bayindir-mahallesindeki-vakif-arazisi-imar-plani-askida-70126.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:58)"
   }
  ]
 }
