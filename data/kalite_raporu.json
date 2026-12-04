@@ -5674,25 +5674,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 10.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-04T17:39:26+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-02T03:21:30+03:00",
-   "baslik": "Growtech Antalya Fuarı'nda tarım ve enerji teknolojileri buluştu",
-   "dosya": "20261201-growtech-antalya-fuarinda-tarim-ve-enerji-teknolojileri-e52b3.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 08:53)"
-  },
-  {
-   "tarih": "2026-12-02T03:21:30+03:00",
-   "baslik": "Kızılhaç'tan COP31 değerlendirmesi: Antalya'daki organizasyon başarılıydı",
-   "dosya": "20261201-kizilhactan-cop31-degerlendirmesi-antalyadaki-organizasyon-fc74b.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 08:52)"
-  },
   {
    "tarih": "2026-12-02T03:51:41+03:00",
    "baslik": "Alanya Kaymakamı Öztürk'e ilçe protokolünden ve gönüllülerden ziyaret",
@@ -11151,6 +11150,54 @@
    "deneme": 1,
    "sonuc": "seçildi (10/10, kurum)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-04T17:40:56+03:00",
+   "baslik": "Madenlerde çalışma koşulları ve kamulaştırma çağrısı",
+   "kaynak": "Evrensel",
+   "kaynak_url": "https://www.evrensel.net/haber/6012496/esm-antalya-sube-baskani-ermis-madencilerin-yasami-patronlarin-insafina-birakilmamali",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261204-madenlerde-calisma-kosullari-ve-kamulastirma-cagrisi-58449.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "b868980ca2f1f1d2",
+    "puan": 9,
+    "gerekce": "Madencilerin çalışma koşullarını ve maden ocağını birebir yansıttığı için haberle mükemmel uyum sağlar.",
+    "gorunen": "Yeraltı maden ocağında baretli ve yüzleri kömür karası madenciler.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-04T17:41:44+03:00",
+   "baslik": "Gazipaşa'da Filistin yararına dayanışma kermesi düzenlendi",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/gazipasadan-gazzeye-dayanisma-eli",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261204-gazipasada-filistin-yararina-dayanisma-kermesi-duzenlendi-dd58d.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "743555536d599085",
+    "puan": 8,
+    "gerekce": "Kermes stantları ve alışveriş yapan insan unsurlarını açıkça gösteriyor, haberi iyi destekliyor.",
+    "gorunen": "Pazarda tezgah başındaki domatesler ve alışveriş yapan bir kişi.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
