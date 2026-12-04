@@ -5523,36 +5523,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-04T12:56:41+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1,
+    "kurum": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-01T22:23:42+03:00",
-   "baslik": "Saadet Partisi Alanya'dan fon vurgunu iddialarına tepki",
-   "kaynak": "Manşet Alanya",
-   "kaynak_url": "https://www.mansetalanya.com/alanyada-saadetten-800-milyarlik-pankart",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261201-saadet-partisi-alanyadan-fon-vurgunu-iddialarina-tepki-bf0c2.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-01T22:25:45+03:00",
-   "baslik": "Bakanlar Kurum ve Ersoy Antalya heyeti ile bakanlıkta görüştü",
-   "dosya": "20261201-bakanlar-kurum-ve-ersoy-antalya-heyeti-ile-bakanlikta-b43ce.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:20)"
-  },
   {
    "tarih": "2026-12-01T22:25:45+03:00",
    "baslik": "Kadın ressamların hayalleri tuvallerde hayat buldu",
@@ -10660,6 +10649,58 @@
    },
    "dosya": "karantina/haber/20261204-antalyada-aktif-yasli-merkezi-1-600-uyeyi-bulusturuyor-5e465.md",
    "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-04T12:58:48+03:00",
+   "baslik": "Bakan Tekin Serik'te eğitim sempozyumunda konuştu",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/milli-egitim-bakani-tekin-5-antalya-egitim-sempozyumunda-konustu-119541283",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Milli → Millî",
+     "metin: milli → millî",
+     "etiket: Milli Eğitim Bakanlığı → Millî Eğitim Bakanlığı"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261204-bakan-tekin-serikte-egitim-sempozyumunda-konustu-b9623.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "45bcd8acc52d78e6",
+    "puan": 7,
+    "gerekce": "Brief'teki kürsü ve mikrofon şartını karşılıyor, konuşma haberleri için uygun bir detay görseli.",
+    "gorunen": "Kürsüye monte edilmiş profesyonel bir konferans mikrofonu",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-04T13:00:41+03:00",
+   "baslik": "Başkan Uysal, özel bireylerle birlikte sabun üretimine katıldı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/baskan-uysal-ozel-bireylerle-uretime-katildi-119541278",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261204-baskan-uysal-ozel-bireylerle-birlikte-sabun-uretimine-a6da6.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "2716db63c514b79a",
+    "puan": 10,
+    "gerekce": "Haberin konusu, etkinliği ve kişileri birebir ve eksiksiz yansıtıyor, kurumsal kaynaklı resmi haber fotoğrafı.",
+    "gorunen": "Muratpaşa Belediye Başkanı Ümit Uysal ve özel bireyler sabun atölyesinde toplu halde poz veriyor.",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
   }
  ]
 }
