@@ -42,8 +42,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/mhp-alanyada-iki-mahalleye-yeni-baskan-atandi
 bekleme:
   ilk: '2026-12-04T17:59:19+03:00'
-  deneme: 1
-  sonraki: '2026-12-04T23:59:19+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T05:59:19+03:00'
   brief:
     ana_konu: MHP Alanya İlçe Başkanlığı'nda gerçekleştirilen mahalle başkanı atamaları
     olmasi_gereken:
