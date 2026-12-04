@@ -5599,41 +5599,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.5,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-04T15:26:50+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-01T23:53:12+03:00",
-   "baslik": "Alanya'da sağlık ocağı ve imar sorunlarının çözülmesi çağrısı",
-   "dosya": "20261201-alanyada-saglik-ocagi-ve-imar-sorunlarinin-cozulmesi-cagrisi-9ae4c.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:22)"
-  },
-  {
-   "tarih": "2026-12-01T23:53:12+03:00",
-   "baslik": "Antalya EXPO yerleşkesi uluslararası fuar ve kongre merkezine dönüşüyor",
-   "dosya": "20261201-antalya-expo-yerleskesi-uluslararasi-fuar-ve-kongre-787e7.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:22)"
-  },
-  {
-   "tarih": "2026-12-01T23:53:12+03:00",
-   "baslik": "Bakan Ersoy'dan Murat Kurum'a ziyaret",
-   "dosya": "20261201-bakan-ersoydan-murat-kuruma-ziyaret-36272.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:50)"
-  },
-  {
-   "tarih": "2026-12-02T00:22:07+03:00",
-   "baslik": "Antalya'da bir ayda 322 binden fazla araç ve sürücü denetlendi",
-   "dosya": "20261201-antalyada-bir-ayda-322-binden-fazla-arac-ve-surucu-d9310.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 06:21)"
-  },
   {
    "tarih": "2026-12-02T00:22:07+03:00",
    "baslik": "Bakan Yumaklı Antalya'da Uluslararası Asya Tohumculuk Kongresi'nde konuştu",
@@ -10845,6 +10828,98 @@
     "puan": 8,
     "gerekce": "Geleneksel Türk hamur işlerini çok net gösteriyor, haberin lezzet temasına uygun.",
     "gorunen": "Tepsiler içinde düzenlenmiş fıstıklı ve cevizli baklavalar",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-04T15:27:07+03:00",
+   "baslik": "Mesut Kocagöz'den Kepez Belediyesi operasyonu açıklaması",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/kepez-belediyesi-operasyonundan-sona-mesut-kocagozden-ilk-aciklama",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: \\ → ",
+     "spot: \\ → ",
+     "metin: \\ → ",
+     "metin: \\ → ",
+     "metin: \\ → "
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261204-mesut-kocagozden-kepez-belediyesi-operasyonu-aciklamasi-68cc9.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-04T15:28:18+03:00",
+   "baslik": "CHP heyeti Alanya hal esnafını ziyaret etti",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/chpden-alanya-hal-esnafina-ziyaret",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261204-chp-heyeti-alanya-hal-esnafini-ziyaret-etti-edcf7.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-04T15:28:48+03:00",
+   "baslik": "Antalya'da İsrail'in idam kararına ve Filistin politikalarına tepki",
+   "kaynak": "Antalya Hürses",
+   "kaynak_url": "https://www.antalyahurses.com/antalyada-filistinli-esir-kadri-samara-icin-idam-kararina-tepki/562449",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261204-antalyada-israilin-idam-kararina-ve-filistin-politikalarina-e06fa.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "77e4447f42c2356c",
+    "puan": 8,
+    "gerekce": "Protesto yürüyüşünü ve pankartları açıkça gösteriyor ancak Türkiye dışındaki bir eyleme ait olduğu anlaşılıyor.",
+    "gorunen": "Ağaçlık alanda ellerinde dövizler taşıyan yürüyüş halindeki kalabalık.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-04T15:30:49+03:00",
+   "baslik": "TÜİK verileri açıklandı: Antalya nüfusu ve araç sayısıyla dikkat çekiyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/tuik-antalya-raporunu-acikladi-nufustan-trafige-carpici-tablo/390643",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261204-tuik-verileri-aciklandi-antalya-nufusu-ve-arac-sayisiyla-973f6.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "593e4371552b1b05",
+    "puan": 8,
+    "gerekce": "TÜİK veri ve istatistik haberinin konusuna uygun grafikler içeriyor, okuru yanıltmıyor.",
+    "gorunen": "Ahşap masa üzerinde veri grafikleri ve istatistikler içeren tablet ile rapor kağıtları.",
     "taninir_yuz": false,
     "cekim_yili": ""
    }
