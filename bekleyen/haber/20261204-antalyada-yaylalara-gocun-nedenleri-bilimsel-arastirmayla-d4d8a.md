@@ -40,8 +40,8 @@ kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/antalyada-insanlar-neden-yaylara-tasiniyor-bilim-insanlari-arastirdi/562464
 bekleme:
   ilk: '2026-12-04T23:57:49+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T01:57:49+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T05:57:49+03:00'
   brief:
     ana_konu: Antalya'daki yaylalarda artan yapılaşma ve yerleşim.
     olmasi_gereken:

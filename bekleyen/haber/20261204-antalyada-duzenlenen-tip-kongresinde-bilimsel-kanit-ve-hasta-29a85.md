@@ -45,8 +45,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyadaki-dev-tip-kongresinde-dsoden-kritik-uyari-hastalar-faydasi-kanitlanmamis-urunlerle-yaniltilmamaliv/390656
 bekleme:
   ilk: '2026-12-04T19:59:01+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T01:59:01+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T07:59:01+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen uluslararası tıp kongresi
     olmasi_gereken:

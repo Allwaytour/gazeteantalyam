@@ -44,8 +44,8 @@ kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/turkiyede-dso-getat-is-birligi-merkezi-icin-calismalar-suruyor/562463
 bekleme:
   ilk: '2026-12-04T19:59:24+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T01:59:24+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T07:59:24+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen uluslararası geleneksel ve tamamlayıcı tıp kongresi açılışı.
     olmasi_gereken:
