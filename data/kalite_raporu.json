@@ -5717,33 +5717,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-04T18:57:07+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-02T05:51:43+03:00",
-   "baslik": "Antalya EXPO yerleşkesi uluslararası fuar ve kongre merkezine dönüşüyor",
-   "dosya": "20261201-antalya-expo-yerleskesi-uluslararasi-fuar-ve-kongre-787e7.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-02T05:51:43+03:00",
-   "baslik": "Bakan Ersoy'dan Murat Kurum'a ziyaret",
-   "dosya": "20261201-bakan-ersoydan-murat-kuruma-ziyaret-36272.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-02T06:21:41+03:00",
-   "baslik": "Antalya'da bir ayda 322 binden fazla araç ve sürücü denetlendi",
-   "dosya": "20261201-antalyada-bir-ayda-322-binden-fazla-arac-ve-surucu-d9310.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-02T06:51:50+03:00",
    "baslik": "Antalya, Birleşmiş Milletler İklim Değişikliği Konferansı'na ev sahipliği yaptı",
@@ -11259,6 +11248,58 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:59)"
+  },
+  {
+   "tarih": "2026-12-04T18:59:11+03:00",
+   "baslik": "Antalya'da veteriner hekimler Tuvecca Kongresi'nde bir araya geldi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/1800u-askin-veteriner-hekim-antalyada-bulustu-8-tuvecca-kongresi-basladi/390654",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Antalya'da veteriner hekimler TuVECCA Kongresi'nde bir araya geldi → Antalya'da veteriner hekimler Tuvecca Kongresi'nde bir araya geldi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261204-antalyada-veteriner-hekimler-tuvecca-kongresinde-bir-araya-165b3.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-04T18:59:51+03:00",
+   "baslik": "Kadem Özbay'dan okul binalarının deprem güvenliği için denetim çağrısı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/yeni-partili-kadem-ozbaydan-yusuf-tekine-sahte-rapor-tepkisi-turkiyedeki-okul-denetimlerinin-sonuclarini-derhal-aciklayin/390634",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "spot: YENİ → Yeni",
+     "metin: YENİ → Yeni",
+     "etiket: YENİ Parti → Yeni Parti"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261204-kadem-ozbaydan-okul-binalarinin-deprem-guvenligi-icin-7de02.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-04T19:02:22+03:00",
+   "baslik": "Kemer Belediyesi aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261204-kemer-belediyesi-aralik-ayi-meclis-toplantisini-b4f1f.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:01)"
   }
  ]
 }
