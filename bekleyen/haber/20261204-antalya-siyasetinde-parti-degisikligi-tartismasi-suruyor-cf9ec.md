@@ -45,8 +45,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-gulen-ercandan-isa-yildirima-zor-soru-aynisini-busra-ozdemire-de-sorabilir-misiniz/390653
 bekleme:
   ilk: '2026-12-04T18:28:33+03:00'
-  deneme: 0
-  sonraki: '2026-12-04T20:28:33+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T00:28:33+03:00'
   brief:
     ana_konu: Antalya yerel siyasetindeki meclis tartışması ve açıklamalar.
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - siyasetçi basın açıklaması
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796396341
 ---
 Antalya yerel siyasetinde belediye başkanlarının parti değişikliklerinin ardından meclis salonlarına taşınan tartışmalar devam ediyor. Aksu Belediye Başkanı İsa Yıldırım'ın aralık ayındaki meclis toplantısında Antalya Büyükşehir Belediyesi'ne yönelik iddiaları gündeme getirerek kendisine yönelttiği eleştirilere, YENİ Parti Grup Sözcüsü Gülen Ercan'dan yanıt geldi.

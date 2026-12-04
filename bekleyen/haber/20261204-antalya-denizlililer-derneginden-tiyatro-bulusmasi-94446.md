@@ -45,8 +45,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/hemserilerine-alkis-yagdirdilar
 bekleme:
   ilk: '2026-12-04T14:30:15+03:00'
-  deneme: 1
-  sonraki: '2026-12-04T20:30:15+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T02:30:15+03:00'
   brief:
     ana_konu: Antalya Şehir Tiyatrosu'nda sahnelenen oyun ve izleyiciler
     olmasi_gereken:
