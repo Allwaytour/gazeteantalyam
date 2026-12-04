@@ -43,8 +43,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/chpden-alanya-hal-esnafina-ziyaret
 bekleme:
   ilk: '2026-12-04T15:28:26+03:00'
-  deneme: 0
-  sonraki: '2026-12-04T17:28:26+03:00'
+  deneme: 1
+  sonraki: '2026-12-04T21:28:26+03:00'
   brief:
     ana_konu: CHP heyetinin Alanya hal esnafını ziyareti ve sektörel istişare
     olmasi_gereken:

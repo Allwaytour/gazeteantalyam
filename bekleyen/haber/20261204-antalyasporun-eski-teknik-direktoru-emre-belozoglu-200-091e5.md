@@ -44,8 +44,8 @@ kaynak: www.ensondakika.com.tr
 kaynak_url: https://www.ensondakika.com.tr/emre-belozoglu-200-macina-cikacak/754683/
 bekleme:
   ilk: '2026-12-04T11:27:38+03:00'
-  deneme: 1
-  sonraki: '2026-12-04T17:27:38+03:00'
+  deneme: 2
+  sonraki: '2026-12-04T23:27:38+03:00'
   brief:
     ana_konu: Teknik direktör Emre Belözoğlu'nun maç öncesi veya sırasındaki görünümü.
     olmasi_gereken:
