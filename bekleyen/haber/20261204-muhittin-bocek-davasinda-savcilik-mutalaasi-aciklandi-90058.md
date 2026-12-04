@@ -42,8 +42,8 @@ kaynak: DHA | Demirören Haber Ajansı
 kaynak_url: https://www.dha.com.tr/yerel-haberler/antalya/muhittin-bocek-hakkinda-4-suctan-hapis-ve-siyas-2994521
 bekleme:
   ilk: '2026-12-04T22:57:41+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T00:57:41+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T04:57:41+03:00'
   brief:
     ana_konu: Muhittin Böcek davasında savcılığın mütalaasını sunması
     olmasi_gereken:
