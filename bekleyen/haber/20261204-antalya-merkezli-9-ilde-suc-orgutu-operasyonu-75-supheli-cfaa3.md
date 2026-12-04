@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/antalya/antalyada-cansevgililer-cetesine-operasyon-9-ilde-75-yakalama-8-kirmizi-bulten/390646
 bekleme:
   ilk: '2026-12-04T16:29:57+03:00'
-  deneme: 0
-  sonraki: '2026-12-04T18:29:57+03:00'
+  deneme: 1
+  sonraki: '2026-12-04T22:29:57+03:00'
   brief:
     ana_konu: Antalya merkezli 9 ilde gerçekleştirilen organize suç örgütü operasyonu
     olmasi_gereken:

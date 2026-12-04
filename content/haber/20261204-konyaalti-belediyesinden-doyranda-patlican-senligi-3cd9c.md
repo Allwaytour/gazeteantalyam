@@ -2,8 +2,6 @@
 title: Konyaaltı Belediyesi'nden Doyran'da patlıcan şenliği
 date: '2026-12-04T11:52:00+03:00'
 ozet: Konyaaltı Belediyesi tarafından bu yıl ikincisi düzenlenecek Doyran Patlıcan Şenliği, bölgenin tarımsal değerini ve yerel kültürünü yaşatmayı amaçlıyor.
-gorsel: /images/kategori/kultur-sanat.png
-gorsel_kredi: ''
 kategoriler:
 - Kültür-Sanat
 ilceler:
@@ -15,24 +13,31 @@ gorsel_sinif: cilek
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: İki adet taze patlıcan ve yaprakları
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Haberin ana konusu olan patlıcanı net bir şekilde gösteriyor. Şenlik atmosferi yok ancak konuyla doğrudan ilgili.'
+  surum: b2
   konu_imza: 96fa8d1575c6
-  gorsel_url: /images/kategori/kultur-sanat.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/58c475ece6b9c04e.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Haberin ana konusu olan patlıcanı net bir şekilde gösteriyor. Şenlik atmosferi yok ancak konuyla doğrudan ilgili.
+    tarih: '2026-12-04T18:33:11+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,33 +45,9 @@ otomatik: true
 yz: true
 kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/doyranda-patlican-senligi
-bekleme:
-  ilk: '2026-12-04T11:57:22+03:00'
-  deneme: 1
-  sonraki: '2026-12-04T17:57:22+03:00'
-  brief:
-    ana_konu: Konyaaltı'nda düzenlenen Doyran Patlıcan Şenliği
-    olmasi_gereken:
-    - patlıcan
-    - pazar yeri
-    varliklar:
-    - ad: Konyaaltı Belediyesi
-      tur: kurum
-    - ad: Doyran Mahallesi Pazar Yeri
-      tur: mekan
-    kacinilacaklar:
-    - kapalı stüdyo
-    - kar
-    sorgular_en:
-    - eggplant festival
-    - local market Turkey
-    sorgular_tr:
-    - patlıcan şenliği
-    - Doyran Mahallesi Konyaaltı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796374320
+gorsel: /images/haber-gorsel/58c475ece6b9c04e.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Konyaaltı Belediyesi, yerel kültürü yaşatmak ve ilçeye özgü Doyran karası patlıcanını geleceğe taşımak amacıyla yeni bir etkinlik düzenliyor. İkincisi gerçekleştirilecek olan organizasyon, belediye ile mahalle muhtarlıklarının iş birliğinde hayata geçiriliyor.
 

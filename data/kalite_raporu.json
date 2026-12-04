@@ -5702,57 +5702,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-04T18:27:03+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-02T04:51:33+03:00",
-   "baslik": "Antalya Havalimanı işletmeciliği Sivil Havacılık Zirvesi'nde anlatılacak",
-   "dosya": "20261201-antalya-havalimani-isletmeciligi-sivil-havacilik-zirvesinde-7bbfe.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:23)"
-  },
-  {
-   "tarih": "2026-12-02T04:51:33+03:00",
-   "baslik": "Saadet Partisi Alanya'dan fon vurgunu iddialarına tepki",
-   "dosya": "20261201-saadet-partisi-alanyadan-fon-vurgunu-iddialarina-tepki-bf0c2.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:25)"
-  },
-  {
-   "tarih": "2026-12-02T05:21:47+03:00",
-   "baslik": "Antalya'da düzenlenen COP31 zirvesi tamamlandı",
-   "dosya": "20261201-antalyada-duzenlenen-cop31-zirvesi-tamamlandi-4c27c.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-02T05:21:47+03:00",
-   "baslik": "Manavgat'tan Gazze için 3 milyon liralık yardım",
-   "dosya": "20261201-manavgattan-gazze-icin-3-milyon-liralik-yardim-431b6.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-02T05:51:43+03:00",
-   "baslik": "Akseki-Seydişehir kara yolunda kar yağışı etkili oluyor",
-   "dosya": "20261201-akseki-seydisehir-kara-yolunda-kar-yagisi-etkili-oluyor-f88e3.md",
-   "deneme": 2,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-02T05:51:43+03:00",
-   "baslik": "Alanya'da sağlık ocağı ve imar sorunlarının çözülmesi çağrısı",
-   "dosya": "20261201-alanyada-saglik-ocagi-ve-imar-sorunlarinin-cozulmesi-cagrisi-9ae4c.md",
-   "deneme": 3,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
   {
    "tarih": "2026-12-02T05:51:43+03:00",
    "baslik": "Antalya EXPO yerleşkesi uluslararası fuar ve kongre merkezine dönüşüyor",
@@ -11222,6 +11189,76 @@
    "deneme": 2,
    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-04T18:27:33+03:00",
+   "baslik": "Antalya siyasetinde parti değişikliği tartışması sürüyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-gulen-ercandan-isa-yildirima-zor-soru-aynisini-busra-ozdemire-de-sorabilir-misiniz/390653",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261204-antalya-siyasetinde-parti-degisikligi-tartismasi-suruyor-cf9ec.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-04T18:28:56+03:00",
+   "baslik": "Alanya Muhtarlar Derneği'nde erken seçim tartışması",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-muhtarlar-secime-mi-gidiyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261204-alanya-muhtarlar-derneginde-erken-secim-tartismasi-a8a4b.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-04T18:30:10+03:00",
+   "baslik": "Akseki'de milli parklar görevlilerine saldırı şüphelisi tutuklandı",
+   "dosya": "20261204-aksekide-milli-parklar-gorevlilerine-saldiri-suphelisi-616b2.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:27)"
+  },
+  {
+   "tarih": "2026-12-04T18:30:10+03:00",
+   "baslik": "Antalya merkezli 9 ilde suç örgütü operasyonu: 75 şüpheli yakalandı",
+   "dosya": "20261204-antalya-merkezli-9-ilde-suc-orgutu-operasyonu-75-supheli-cfaa3.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:29)"
+  },
+  {
+   "tarih": "2026-12-04T18:30:10+03:00",
+   "baslik": "Konyaaltı Belediyesi'nden Doyran'da patlıcan şenliği",
+   "dosya": "20261204-konyaalti-belediyesinden-doyranda-patlican-senligi-3cd9c.md",
+   "deneme": 2,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-04T18:30:10+03:00",
+   "baslik": "Serik Belediyesi'nde akraba ataması iddiası tartışma yarattı",
+   "dosya": "20261204-serik-belediyesinde-akraba-atamasi-iddiasi-tartisma-yaratti-d76e5.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:59)"
   }
  ]
 }
