@@ -43,8 +43,8 @@ kaynak: MEB
 kaynak_url: https://www.meb.gov.tr/bakan-tekinden-antalyada-ogrenci-ve-ogretmenlere-surpriz-ziyaret/haber/42761/tr
 bekleme:
   ilk: '2026-12-04T12:00:59+03:00'
-  deneme: 0
-  sonraki: '2026-12-04T14:00:59+03:00'
+  deneme: 1
+  sonraki: '2026-12-04T18:00:59+03:00'
   brief:
     ana_konu: Millî Eğitim Bakanı Yusuf Tekin'in okul ziyareti
     olmasi_gereken:

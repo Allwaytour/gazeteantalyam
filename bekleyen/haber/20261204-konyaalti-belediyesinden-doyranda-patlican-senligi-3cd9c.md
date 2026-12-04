@@ -42,8 +42,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/doyranda-patlican-senligi
 bekleme:
   ilk: '2026-12-04T11:57:22+03:00'
-  deneme: 0
-  sonraki: '2026-12-04T13:57:22+03:00'
+  deneme: 1
+  sonraki: '2026-12-04T17:57:22+03:00'
   brief:
     ana_konu: Konyaaltı'nda düzenlenen Doyran Patlıcan Şenliği
     olmasi_gereken:
