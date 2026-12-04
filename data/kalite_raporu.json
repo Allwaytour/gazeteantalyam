@@ -5480,59 +5480,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-04T11:26:27+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-01T21:21:51+03:00",
-   "baslik": "Antalya'da AK Parti İl Başkanlığı'nda yerel yönetimler toplantısı yapıldı",
-   "dosya": "20261201-antalyada-ak-parti-il-baskanliginda-yerel-yonetimler-fa06f.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:20)"
-  },
-  {
-   "tarih": "2026-12-01T21:53:15+03:00",
-   "baslik": "Sağlık-Sen Antalya'dan temsilcisine yönelik açılan davada hukuk zaferi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/saglik-sen-antalya-112-temsilcisi-hasan-tepe-icin-acilan-davayi-kazandi/390448",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
-   },
-   "dosya": "karantina/haber/20261201-saglik-sen-antalyadan-temsilcisine-yonelik-acilan-davada-a4650.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-01T21:53:24+03:00",
-   "baslik": "Alanyaspor PFDK'ya üç ayrı gerekçeyle sevk edildi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/alanya/alanyaspora-pfdk-soku-uc-ayri-gerekceyle-disipline-sevk-edildi/390446",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261201-alanyaspor-pfdkya-uc-ayri-gerekceyle-sevk-edildi-fa70a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "a67ba138ba651ba3",
-    "puan": 7,
-    "gerekce": "Futbol maçı ve stadyum atmosferini yansıttığı için brief'e uygun, genel ve kullanışlı bir görsel.",
-    "gorunen": "Stadyum zemininde duran bir futbol topu ve arka planda bulanık stadyum tribünleri.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-01T21:54:25+03:00",
    "baslik": "Alanya'da deri sanatını 20 yıldır el emeğiyle yaşatıyor",
@@ -10567,6 +10532,69 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-04T11:26:52+03:00",
+   "baslik": "Batı Akdeniz'den 11 ayda 2,7 milyar dolarlık dış satım yapıldı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/bati-akdenizden-11-ayda-yaklasik-2-7-milyar-dolarlik-ihracat-119541108",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261204-bati-akdenizden-11-ayda-2-7-milyar-dolarlik-dis-satim-9697b.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "64e643c64c95bf5d",
+    "puan": 8,
+    "gerekce": "Brief'te istenen konteynır limanı ve yükleme sahasını gece çekimiyle başarılı şekilde yansıtıyor, okuru yanıltmıyor.",
+    "gorunen": "Gece vakti konteynır gemileri ve yükleme vinçlerinin bulunduğu bir liman görünümü.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-04T11:27:28+03:00",
+   "baslik": "Antalyaspor'un eski teknik direktörü Emre Belözoğlu 200. maçına çıkıyor",
+   "kaynak": "www.ensondakika.com.tr",
+   "kaynak_url": "https://www.ensondakika.com.tr/emre-belozoglu-200-macina-cikacak/754683/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261204-antalyasporun-eski-teknik-direktoru-emre-belozoglu-200-091e5.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-04T11:28:18+03:00",
+   "baslik": "Antalya temsilcilerine Profesyonel Futbol Disiplin Kurulu'ndan ceza",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalya-ekiplerine-pfdkdan-ceza-yagdi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "baslik: metin Türkçe karaktersiz"
+    ],
+    "degisiklikler": [
+     "baslik: Kurulundan → Kurulu'ndan"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261204-antalya-temsilcilerine-profesyonel-futbol-disiplin-f4d2b.md",
+   "durum": "karantina"
   }
  ]
 }
