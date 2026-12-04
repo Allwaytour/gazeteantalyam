@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/manavgatin-il-olma-surecinde-yeni-gelisme-gozler-atilacak-adimlarda
 bekleme:
   ilk: '2026-12-04T22:29:23+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T00:29:23+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T04:29:23+03:00'
   brief:
     ana_konu: Manavgat'ın il olma çalışmaları için yürütme kurulunun kurulması
     olmasi_gereken:

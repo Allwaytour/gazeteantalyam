@@ -43,8 +43,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-muhtarlar-secime-mi-gidiyor
 bekleme:
   ilk: '2026-12-04T18:29:30+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T00:29:30+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T06:29:30+03:00'
   brief:
     ana_konu: Alanya Muhtarlar Derneği'nde erken seçim tartışması
     olmasi_gereken:

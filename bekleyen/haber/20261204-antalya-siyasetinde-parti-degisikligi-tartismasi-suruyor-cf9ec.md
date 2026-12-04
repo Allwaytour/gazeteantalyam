@@ -45,8 +45,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-gulen-ercandan-isa-yildirima-zor-soru-aynisini-busra-ozdemire-de-sorabilir-misiniz/390653
 bekleme:
   ilk: '2026-12-04T18:28:33+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T00:28:33+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T06:28:33+03:00'
   brief:
     ana_konu: Antalya yerel siyasetindeki meclis tartışması ve açıklamalar.
     olmasi_gereken:

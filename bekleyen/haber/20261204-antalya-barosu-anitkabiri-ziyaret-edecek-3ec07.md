@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalya-barosu-anitkabire-gidiyor
 bekleme:
   ilk: '2026-12-04T22:29:39+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T00:29:39+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T04:29:39+03:00'
   brief:
     ana_konu: Antalya Barosu'nun Anıtkabir ziyareti
     olmasi_gereken:
