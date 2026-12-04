@@ -43,8 +43,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/aksekide-milli-parklar-ekiplerine-saldirida-1-kisi-tutuklandi-119541573
 bekleme:
   ilk: '2026-12-04T16:27:57+03:00'
-  deneme: 1
-  sonraki: '2026-12-04T22:27:57+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T04:27:57+03:00'
   brief:
     ana_konu: Akseki'de milli parklar görevlilerine saldırı olayının ardından yaşanan adli süreç ve jandarma denetimi.
     olmasi_gereken:
