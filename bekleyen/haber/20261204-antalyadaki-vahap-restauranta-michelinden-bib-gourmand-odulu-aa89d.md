@@ -42,8 +42,8 @@ kaynak: DHA | Demirören Haber Ajansı
 kaynak_url: https://www.dha.com.tr/yerel-haberler/antalya/vahap-restauranta-michelinden-bib-gourmand-od-2994109
 bekleme:
   ilk: '2026-12-04T20:59:27+03:00'
-  deneme: 0
-  sonraki: '2026-12-04T22:59:27+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T02:59:27+03:00'
   brief:
     ana_konu: Vahap Restaurant'ın Michelin Bib Gourmand ödülü alması
     olmasi_gereken:

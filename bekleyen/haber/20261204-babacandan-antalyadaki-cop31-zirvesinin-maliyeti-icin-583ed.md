@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/700-milyon-dolarlik-cop31-babacandan-iktidara-antalya-sorusu/390615
 bekleme:
   ilk: '2026-12-04T21:02:43+03:00'
-  deneme: 0
-  sonraki: '2026-12-04T23:02:43+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T03:02:43+03:00'
   brief:
     ana_konu: Ali Babacan'ın TBMM'de yaptığı konuşma
     olmasi_gereken:

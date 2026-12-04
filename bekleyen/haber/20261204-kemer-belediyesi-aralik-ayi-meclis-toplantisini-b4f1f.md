@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/kemer/kemer-belediyesinde-yilin-son-meclis-toplantisi-yapildi/390648
 bekleme:
   ilk: '2026-12-04T17:01:25+03:00'
-  deneme: 1
-  sonraki: '2026-12-04T23:01:25+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T05:01:25+03:00'
   brief:
     ana_konu: Kemer Belediyesi meclis toplantısı düzenlendi.
     olmasi_gereken:
