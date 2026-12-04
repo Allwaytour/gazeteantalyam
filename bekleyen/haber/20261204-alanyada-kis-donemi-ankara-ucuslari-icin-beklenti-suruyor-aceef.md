@@ -44,8 +44,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/ankara-ucuslari-isteniyor-alanya-bodrumun-gerisinde-kalmasin
 bekleme:
   ilk: '2026-12-04T19:30:10+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T01:30:10+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T07:30:10+03:00'
   brief:
     ana_konu: Alanya'da kış dönemi Ankara uçuşlarının başlatılması talebi
     olmasi_gereken:
