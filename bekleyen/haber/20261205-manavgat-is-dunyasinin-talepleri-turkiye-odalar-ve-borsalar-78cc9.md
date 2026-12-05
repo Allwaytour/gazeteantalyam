@@ -44,8 +44,8 @@ kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/matso-is-dunyasinin-taleplerini-hisarcikliogluna-aktardi/562490
 bekleme:
   ilk: '2026-12-05T13:59:54+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T15:59:54+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T19:59:54+03:00'
   brief:
     ana_konu: Manavgat Ticaret ve Sanayi Odası yönetiminin TOBB ziyareti
     olmasi_gereken:
