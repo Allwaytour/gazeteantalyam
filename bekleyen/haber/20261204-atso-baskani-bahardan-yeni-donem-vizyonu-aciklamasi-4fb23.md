@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/atso-baskani-bahar-akdeniz-gerceki-agirladi/390664
 bekleme:
   ilk: '2026-12-04T23:27:39+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T05:27:39+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T11:27:39+03:00'
   brief:
     ana_konu: ATSO Başkanı Berkay Bahar'ın basın temsilcileriyle yaptığı görüşme
     olmasi_gereken:

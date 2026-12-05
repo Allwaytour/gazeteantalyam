@@ -6021,114 +6021,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-05T05:27:45+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-02T19:56:25+03:00",
-   "baslik": "Antalya'da 10'uncu Akdeniz Bilişim Zirvesi kapılarını açmaya hazırlanıyor",
-   "dosya": "20261202-antalyada-10uncu-akdeniz-bilisim-zirvesi-kapilarini-acmaya-db206.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:52)"
-  },
-  {
-   "tarih": "2026-12-02T20:23:05+03:00",
-   "baslik": "Antalya'da hentbol heyecanı: Kadın A Milli Takımı Avrupa Şampiyonası'na hazırlanıyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/avrupa-sampiyonasi-heyecani-antalyada-milliler-sahaya-cikiyor/390511",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261202-antalyada-hentbol-heyecani-kadin-a-milli-takimi-avrupa-9e630.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "513042c29623e01e",
-    "puan": 8,
-    "gerekce": "Kapalı salon, kadın sporcular ve hentbol maçı unsurlarını tam olarak karşılıyor, habere uygun.",
-    "gorunen": "Kapalı salonda mücadele eden kadın hentbol oyuncuları.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-02T20:23:37+03:00",
-   "baslik": "Serik Esnaf ve Kefalet Kooperatifi başkan adayı Dinçsoy esnafı ziyaret etti",
-   "kaynak": "Serik Postası Gazetesi",
-   "kaynak_url": "https://serikpostasi.com/haber/ramazan-dincsoydan-serik-esnafina-ziyaret-turu-9443",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: esnaf → Esnaf",
-     "baslik: kefalet → Kefalet",
-     "baslik: kooperatifi → Kooperatifi"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261202-serik-esnaf-ve-kefalet-kooperatifi-baskan-adayi-dincsoy-9fcb5.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-02T20:53:17+03:00",
-   "baslik": "Manavgat belediyeli millî güreşçi Aslan'dan altın madalya",
-   "kaynak": "Avrupa Gazete",
-   "kaynak_url": "https://www.avrupagazete.co.uk/manavgat-belediyesi-avrupa-sampiyonu-milli-guresci-muslum-berat-aslani-odullendirdi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Belediyeli → belediyeli",
-     "baslik: milli → millî",
-     "spot: milli → millî",
-     "metin: milli → millî",
-     "metin: milli → millî",
-     "metin: milli → millî"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261202-manavgat-belediyeli-milli-guresci-aslandan-altin-madalya-c3ec5.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-02T20:54:43+03:00",
-   "baslik": "Alanya'dan İç Anadolu'ya gidecek sürücülere kış uyarısı",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/5-santimi-asti-alanyadan-konyaya-gitmeden-okuyun",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261202-alanyadan-ic-anadoluya-gidecek-suruculere-kis-uyarisi-4c08b.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "9c21be4ef95e06fa",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan karlı dağ yolu ve kış koşullarını başarılı şekilde yansıtıyor.",
-    "gorunen": "Karlı dağlar arasında uzanan karlı yol manzarası",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-02T20:54:57+03:00",
    "baslik": "AK Parti Serik teşkilatından ahde vefa ziyaretleri",
@@ -11208,6 +11118,62 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 10:29)"
+  },
+  {
+   "tarih": "2026-12-05T05:28:03+03:00",
+   "baslik": "Antalya'da nüfus kaybı yaşayan mahalleler belli oldu",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-18-yillik-aci-tablo-antalyanin-nufusu-eriyen-mahalleler-belli-oldu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261205-antalyada-nufus-kaybi-yasayan-mahalleler-belli-oldu-4a0d9.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "4b6697d89089a5c0",
+    "puan": 8,
+    "gerekce": "Kırsal yerleşim ve köy manzarası brief'ine oldukça uygun, haberin içeriğini destekleyen genel bir kırsal görüntü.",
+    "gorunen": "Dağ yamacında kurulu kırsal evler ve yeşil alan.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-05T05:28:25+03:00",
+   "baslik": "Atso Başkanı Bahar'dan yeni dönem vizyonu açıklaması",
+   "dosya": "20261204-atso-baskani-bahardan-yeni-donem-vizyonu-aciklamasi-4fb23.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 11:27)"
+  },
+  {
+   "tarih": "2026-12-05T05:28:25+03:00",
+   "baslik": "Kemer Belediyesi aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261204-kemer-belediyesi-aralik-ayi-meclis-toplantisini-b4f1f.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-05T05:28:25+03:00",
+   "baslik": "Muhittin Böcek davasında savcılık mütalaası açıklandı",
+   "dosya": "20261204-muhittin-bocek-davasinda-savcilik-mutalaasi-aciklandi-90058.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:57)"
+  },
+  {
+   "tarih": "2026-12-05T05:28:25+03:00",
+   "baslik": "Serik tarım sektörünün geleceği çalıştayda masaya yatırıldı",
+   "dosya": "20261204-serik-tarim-sektorunun-gelecegi-calistayda-masaya-yatirildi-766cc.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 09:28)"
   }
  ]
 }
