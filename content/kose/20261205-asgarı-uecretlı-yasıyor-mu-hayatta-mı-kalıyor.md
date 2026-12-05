@@ -8,6 +8,9 @@ ozet: |-
   Herkes rakamları konuşuyor ama bana göre asıl konuşmamız gereken başka bir şey var:
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261205-asgari-ucretli-yasiyor-mu-hayatta-mi-kaliyor/
+aliases:
+- '/kose/20261205-asgarı-uecretlı-yasıyor-mu-hayatta-mı-kalıyor/'
 ---
 
 Her yıl aralık ayında aynı tartışma başlıyor. Asgari ücret ne kadar olacak? Yüzde kaç zam yapılacak? İşçi ne istiyor, işveren ne verecek, hükümet hangi rakamı açıklayacak?
