@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/alanya-1221-fskdan-bucaspor-karsisinda-21-dakikada-4-gollu-geri-donus
 bekleme:
   ilk: '2026-12-05T18:29:40+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T00:29:40+03:00'
+  deneme: 2
+  sonraki: '2026-12-06T06:29:40+03:00'
   brief:
     ana_konu: Alanya 1221 FSK futbol takımının maçı
     olmasi_gereken:
