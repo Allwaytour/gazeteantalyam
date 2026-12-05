@@ -6179,76 +6179,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-05T10:58:16+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-02T22:26:49+03:00",
-   "baslik": "Aksu Belediye Başkanı İsa Yıldırım'dan Büyükşehir Belediyesi'ne yönelik sert eleştiriler",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/aksu/antalyada-meclisler-arasi-vicdan-polemigi-aksudan-buyuksehire-operasyon-gondermesi/390472",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: YENİ → Yeni"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261202-aksu-belediye-baskani-isa-yildirimdan-buyuksehir-06e7f.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-02T22:27:09+03:00",
-   "baslik": "Antalya dahil 13 ilde kaçak botoks ve ilaç operasyonu",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/video/antalya/kacak-botoks-ve-ilac-sebekesine-baskin-antalya-ve-12-ilde-50-gozalti/390470",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261202-antalya-dahil-13-ilde-kacak-botoks-ve-ilac-operasyonu-55f0e.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-   }
-  },
-  {
-   "tarih": "2026-12-02T22:29:52+03:00",
-   "baslik": "Genç piyanistler Antalya'da sanatseverlerle buluştu",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/uluslararasi-antalya-piyano-festivalinde-bu-kez-genc-yetenekler-sahne-aldi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261202-genc-piyanistler-antalyada-sanatseverlerle-bulustu-52c8f.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-02T22:31:05+03:00",
-   "baslik": "Alanya'da engelsiz merkezde üretim ve eğlence bir arada",
-   "dosya": "20261202-alanyada-engelsiz-merkezde-uretim-ve-eglence-bir-arada-c3cf8.md",
-   "deneme": 2,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
   {
    "tarih": "2026-12-02T22:31:05+03:00",
    "baslik": "Alanya'da patronunu bıçaklayan sanığa hapis cezası",
@@ -11232,6 +11178,38 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-05T10:58:34+03:00",
+   "baslik": "Antalya Barosu Anıtkabir'i ziyaret edecek",
+   "dosya": "20261204-antalya-barosu-anitkabiri-ziyaret-edecek-3ec07.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-05T10:58:34+03:00",
+   "baslik": "Manavgat Belediyesi'nden katı atık ücreti açıklaması",
+   "dosya": "20261204-manavgat-belediyesinden-kati-atik-ucreti-aciklamasi-0eac7.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-05T10:58:34+03:00",
+   "baslik": "Manavgat'ın il olma hedefinde yürütme kurulu belirlendi",
+   "dosya": "20261204-manavgatin-il-olma-hedefinde-yurutme-kurulu-belirlendi-afb41.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-05T10:58:34+03:00",
+   "baslik": "Muhittin Böcek davasında savcılık mütalaası açıklandı",
+   "dosya": "20261204-muhittin-bocek-davasinda-savcilik-mutalaasi-aciklandi-90058.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }
