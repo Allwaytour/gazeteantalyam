@@ -42,8 +42,8 @@ kaynak: Canlı Gaste
 kaynak_url: https://www.canligaste.com/antalya-da-icra-takibi-olmayan-cifte-mesaj-atan-avukata-ceza/964425/
 bekleme:
   ilk: '2026-12-05T11:31:06+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T13:31:06+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T17:31:06+03:00'
   brief:
     ana_konu: Yargıtay'ın avukata verdiği cezayı onaması kararı.
     olmasi_gereken:

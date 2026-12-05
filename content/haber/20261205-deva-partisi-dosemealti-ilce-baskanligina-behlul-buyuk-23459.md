@@ -2,8 +2,6 @@
 title: DEVA Partisi Döşemealtı İlçe Başkanlığına Behlül Büyük atandı
 date: '2026-12-05T11:16:58+03:00'
 ozet: DEVA Partisi Döşemealtı İlçe Başkanlığı görevine çevre mühendisi Behlül Büyük getirildi. Partinin ilçe teşkilatındaki yeni yapılanma çalışmaları kapsamında bu atama gerçekleştirildi.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler:
@@ -14,24 +12,31 @@ gorsel_sinif: protokol
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Balkonda duran ve şehir manzarasını izleyen takım elbiseli iş insanı
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Haberdeki atama metnine uygun genel bir iş insanı/siyasetçi portresi sunuyor.'
+  surum: b2
   konu_imza: 90315c94bca5
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/db449bfefcfe08be.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Haberdeki atama metnine uygun genel bir iş insanı/siyasetçi portresi sunuyor.
+    tarih: '2026-12-05T13:32:12+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,31 +44,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/deva-partisi-dosemealti-ilce-baskanligina-behlul-buyuk-atandi/562472
-bekleme:
-  ilk: '2026-12-05T11:28:47+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T13:28:47+03:00'
-  brief:
-    ana_konu: Behlül Büyük'ün DEVA Partisi Döşemealtı İlçe Başkanlığına atanması
-    olmasi_gereken:
-    - portre
-    varliklar:
-    - ad: Behlül Büyük
-      tur: kisi
-    - ad: DEVA Partisi
-      tur: kurum
-    kacinilacaklar:
-    - parti binaları dış görselleri
-    sorgular_en:
-    - turkish politician portrait
-    - businessman portrait
-    sorgular_tr:
-    - siyasetçi portresi
-    - iş insanı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796458618
+gorsel: /images/haber-gorsel/db449bfefcfe08be.jpg
+gorsel_kredi: ''
+gorsel_konum: 35% 30%
 ---
 Demokrasi ve Atılım Partisi Antalya teşkilatında ilçe yapılanmasına yönelik çalışmalar devam ediyor. Bu kapsamda Döşemealtı İlçe Başkanlığı görevine çevre mühendisi Behlül Büyük atandı.
 
