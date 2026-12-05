@@ -43,8 +43,8 @@ kaynak: Güncel Antalya
 kaynak_url: https://guncelantalya.com/antalyasporun-dayanisma-gecesinde-deniz-seki-sahne-alacak-iste-programin-detaylari
 bekleme:
   ilk: '2026-12-05T14:59:14+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T16:59:14+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T20:59:14+03:00'
   brief:
     ana_konu: Antalyaspor'un 60. kuruluş yıl dönümü dayanışma gecesi
     olmasi_gereken:
