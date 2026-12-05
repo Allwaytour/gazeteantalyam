@@ -43,8 +43,8 @@ kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/egitim-sen-antalya-subesinde-yonetim-yarisi-324-delege-oy-kullanacak/562479
 bekleme:
   ilk: '2026-12-05T12:29:37+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T14:29:37+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T18:29:37+03:00'
   brief:
     ana_konu: Eğitim Sen Antalya Şubesi'nin genel kurul toplantısı ve seçimi
     olmasi_gereken:
