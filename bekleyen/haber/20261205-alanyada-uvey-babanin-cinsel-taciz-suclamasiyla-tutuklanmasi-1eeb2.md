@@ -42,8 +42,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanyada-14-yasindaki-cocuga-taciz-iddiasi
 bekleme:
   ilk: '2026-12-05T11:58:39+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T13:58:39+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T17:58:39+03:00'
   brief:
     ana_konu: Alanya'da bir çocuğa yönelik cinsel taciz iddiasıyla ilgili şüphelinin tutuklanması.
     olmasi_gereken:

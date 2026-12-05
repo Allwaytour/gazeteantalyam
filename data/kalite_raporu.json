@@ -6267,41 +6267,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-05T13:58:28+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "kurum": 1,
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-03T00:53:38+03:00",
-   "baslik": "Antalya dahil 13 ilde kaçak botoks ve ilaç operasyonu",
-   "dosya": "20261202-antalya-dahil-13-ilde-kacak-botoks-ve-ilac-operasyonu-55f0e.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:29)"
-  },
-  {
-   "tarih": "2026-12-03T00:53:38+03:00",
-   "baslik": "Antalya'da yılbaşı öncesi gıda ve alkol denetimleri artırıldı",
-   "dosya": "20261202-antalyada-yilbasi-oncesi-gida-ve-alkol-denetimleri-artirildi-45d22.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-03T00:53:38+03:00",
-   "baslik": "Antalyaspor maçı sonrası Gürkan Ferhatoğlu'ndan değerlendirme",
-   "dosya": "20261202-antalyaspor-maci-sonrasi-gurkan-ferhatoglundan-degerlendirme-84550.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 06:24)"
-  },
-  {
-   "tarih": "2026-12-03T00:53:38+03:00",
-   "baslik": "BBP heyetinden Elmalı Belediye Başkanı Öztürk'e ziyaret",
-   "dosya": "20261202-bbp-heyetinden-elmali-belediye-baskani-ozturke-ziyaret-0fd6b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:26)"
-  },
   {
    "tarih": "2026-12-03T00:53:38+03:00",
    "baslik": "Bursa Yıldırımspor teknik direktöründen Antalyaspor maçı değerlendirmesi",
@@ -11393,6 +11377,84 @@
    "deneme": 1,
    "sonuc": "seçildi (7/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-05T13:58:59+03:00",
+   "baslik": "Konyaaltı Belediyesi iki büfeyi kiraya vermek üzere ihale düzenliyor",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/konyaaltinda-2-bufe-kiraya-verilecek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261205-konyaalti-belediyesi-iki-bufeyi-kiraya-vermek-uzere-ihale-91a3e.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a3c7c6b78469bc13",
+    "puan": 8,
+    "gerekce": "Haberin geçtiği Konyaaltı ilçesini ve sahil şeridini açıkça göstermektedir.",
+    "gorunen": "Konyaaltı sahili ve dağ manzarası",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-05T13:59:44+03:00",
+   "baslik": "Manavgat iş dünyasının talepleri Türkiye Odalar ve Borsalar Birliği'ne iletildi",
+   "kaynak": "Antalya Hürses",
+   "kaynak_url": "https://www.antalyahurses.com/matso-is-dunyasinin-taleplerini-hisarcikliogluna-aktardi/562490",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261205-manavgat-is-dunyasinin-talepleri-turkiye-odalar-ve-borsalar-78cc9.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-05T14:00:18+03:00",
+   "baslik": "Antalya Havalimanı Avrupa'nın en yoğun havalimanları arasında",
+   "kaynak": "TRT Haber",
+   "kaynak_url": "https://www.trthaber.com/haber/ekonomi/avrupanin-en-yogun-10-havalimanindan-3u-turkiyede-965542.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "spot: Bölgesinin → Bölgesi'nin",
+     "metin: Bölgesinin → Bölgesi'nin"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261205-antalya-havalimani-avrupanin-en-yogun-havalimanlari-arasinda-dce96.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "6ca873888cac5e63",
+    "puan": 9,
+    "gerekce": "Antalya Havalimanı kulesini net ve doğru bir şekilde gösteriyor.",
+    "gorunen": "Antalya Havalimanı kulesi, uzaktaki yerleşim ve dağlar.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-05T14:00:53+03:00",
+   "baslik": "Alanya'da üvey babanın cinsel taciz suçlamasıyla tutuklanması",
+   "dosya": "20261205-alanyada-uvey-babanin-cinsel-taciz-suclamasiyla-tutuklanmasi-1eeb2.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:58)"
   }
  ]
 }
