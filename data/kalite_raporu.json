@@ -6358,41 +6358,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-05T16:28:36+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1,
+    "kurum": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-03T03:53:41+03:00",
-   "baslik": "Gazipaşa Belediyespor Afyonkarahisar deplasmanına çıkıyor",
-   "dosya": "20261202-gazipasa-belediyespor-afyonkarahisar-deplasmanina-cikiyor-04030.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 09:23)"
-  },
-  {
-   "tarih": "2026-12-03T03:53:41+03:00",
-   "baslik": "Kepez'de evlenecek çiftlere evlilik öncesi eğitim verildi",
-   "dosya": "20261202-kepezde-evlenecek-ciftlere-evlilik-oncesi-egitim-verildi-cc881.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 09:25)"
-  },
-  {
-   "tarih": "2026-12-03T03:53:41+03:00",
-   "baslik": "Kumlucalı judocu Emir'den İlçe Milli Eğitim Müdürü Tekdemir'e ziyaret",
-   "dosya": "20261202-kumlucali-judocu-emirden-ilce-milli-egitim-muduru-tekdemire-0da1c.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-03T03:53:41+03:00",
-   "baslik": "Muhittin Böcek'ten günler sonra ilk paylaşım",
-   "dosya": "20261202-muhittin-bocekten-gunler-sonra-ilk-paylasim-71a4e.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 09:25)"
-  },
   {
    "tarih": "2026-12-03T03:53:41+03:00",
    "baslik": "Orman Genel Müdürü Karacabey Antalya'daki eğitim seminerine katıldı",
@@ -11757,6 +11741,95 @@
     "puan": 8,
     "gerekce": "Akaryakıt tüketimini doğrudan ve başarıyla yansıtan güncel bir detay.",
     "gorunen": "Gece vakti araca akaryakıt dolumu yapılan tabanca.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-05T16:28:50+03:00",
+   "baslik": "Alanya'da mühürlenen okul eğitim vermeye devam ediyor",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/endise-hakim-alanyada-goruntu-bu-egitim-suruyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261205-alanyada-muhurlenen-okul-egitim-vermeye-devam-ediyor-9f826.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-05T16:29:06+03:00",
+   "baslik": "Avrupa hava trafiğinde İstanbul ve Antalya öne çıktı",
+   "kaynak": "Turizm Ekonomi",
+   "kaynak_url": "https://www.turizmekonomi.com/avrupa-hava-trafigine-istanbul-ve-antalya-damgasi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261205-avrupa-hava-trafiginde-istanbul-ve-antalya-one-cikti-8c005.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "5e7085a9e61c4c66",
+    "puan": 8,
+    "gerekce": "Uçak ve havacılık temasını başarıyla yansıtıyor, haberin içeriğiyle uyumlu.",
+    "gorunen": "Bulutlu gökyüzü altında uçuş yapan bir yolcu uçağı",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-05T16:29:19+03:00",
+   "baslik": "Mevlüt Çavuşoğlu Serik'teki projeler hakkında bilgi verdi",
+   "kaynak": "Yeşil Afşin Gazetesi",
+   "kaynak_url": "https://www.yesilafsin.com/serik-otobaninin-2028in-ucuncu-ceyreginde-tamamlanmasi-hedefleniyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261205-mevlut-cavusoglu-serikteki-projeler-hakkinda-bilgi-verdi-a80c8.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-05T16:29:39+03:00",
+   "baslik": "Muratpaşa'da iki caddede asfalt yenileme çalışması başlatıldı",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/antalya-fevzi-cakmak-ta-asfalt-yenileme/578990/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: güzergahları → güzergâhları",
+     "metin: güzergahlarda → güzergâhlarda"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261205-muratpasada-iki-caddede-asfalt-yenileme-calismasi-baslatildi-e70e1.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "800e2259fbae312a",
+    "puan": 10,
+    "gerekce": "Haberin birebir olay yerinden ve Muratpaşa Belediyesi'nin kendi çalışmasını gösteren resmi ve kusursuz bir görseli.",
+    "gorunen": "Muratpaşa Belediyesi yazılı asfalt kazıma makinesi ve kamyon sokakta çalışıyor",
     "taninir_yuz": false,
     "cekim_yili": ""
    }
