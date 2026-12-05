@@ -42,8 +42,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/antalya-buyuksehirde-baskanlik-devri-iddialarina-bayraktardan-aciklama
 bekleme:
   ilk: '2026-12-04T22:28:10+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T04:28:10+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T10:28:10+03:00'
   brief:
     ana_konu: Bahattin Bayraktar'ın vekalet görevi hakkındaki açıklaması
     olmasi_gereken:

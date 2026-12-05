@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/manavgat-belediyesinden-kati-atik-ucreti-aciklamasi-yeni-bir-vergi-degil/390662
 bekleme:
   ilk: '2026-12-04T22:28:32+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T04:28:32+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T10:28:32+03:00'
   brief:
     ana_konu: Manavgat Belediyesi'nin katı atık ücreti açıklaması
     olmasi_gereken:
