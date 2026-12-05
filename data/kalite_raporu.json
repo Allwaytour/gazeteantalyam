@@ -6512,17 +6512,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-05T21:28:56+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-03T13:56:11+03:00",
-   "baslik": "Antayder genel kurula gidiyor",
-   "dosya": "20261203-antayder-genel-kurula-gidiyor-770f5.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:55)"
-  },
   {
    "tarih": "2026-12-03T14:25:05+03:00",
    "baslik": "Döşemealtı'nda yeni park açıldı",
@@ -12078,6 +12083,25 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 00:31)"
+  },
+  {
+   "tarih": "2026-12-05T21:29:24+03:00",
+   "baslik": "Gazetecilik eğitimi için iş birliği protokolü imzalandı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/gazeteci-adaylarina-ozel-protokol-imzalandi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261205-gazetecilik-egitimi-icin-is-birligi-protokolu-imzalandi-32b89.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
