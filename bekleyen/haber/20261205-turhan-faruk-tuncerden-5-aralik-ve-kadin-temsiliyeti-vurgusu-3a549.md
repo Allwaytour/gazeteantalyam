@@ -42,8 +42,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/faruk-tuncerden-5-aralik-vurgusu
 bekleme:
   ilk: '2026-12-05T17:30:31+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T23:30:31+03:00'
+  deneme: 2
+  sonraki: '2026-12-06T05:30:31+03:00'
   brief:
     ana_konu: Anahtar Parti Antalya İl Başkanlığında gerçekleştirilen kadın kolları buluşması ve basın açıklaması.
     olmasi_gereken:

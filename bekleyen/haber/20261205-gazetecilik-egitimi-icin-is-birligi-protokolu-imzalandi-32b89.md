@@ -45,8 +45,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/gazeteci-adaylarina-ozel-protokol-imzalandi
 bekleme:
   ilk: '2026-12-05T21:29:54+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T23:29:54+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T03:29:54+03:00'
   brief:
     ana_konu: İletişim fakültesi ile gazeteciler cemiyeti arasında staj ve iş birliği protokolü imzalanması.
     olmasi_gereken:

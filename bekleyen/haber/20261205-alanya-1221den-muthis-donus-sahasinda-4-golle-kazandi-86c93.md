@@ -42,8 +42,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanya-1221den-muthis-donus-son-21-dakikada-4-gol
 bekleme:
   ilk: '2026-12-05T17:30:51+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T23:30:51+03:00'
+  deneme: 2
+  sonraki: '2026-12-06T05:30:51+03:00'
   brief:
     ana_konu: Alanya 1221 Futbol Spor Kulübü ile Buca 1928 arasında oynanan futbol maçı
     olmasi_gereken:

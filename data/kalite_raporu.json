@@ -6583,144 +6583,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-05T23:59:09+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 2,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-03T14:57:36+03:00",
-   "baslik": "Gazipaşa'da ciple çarpışan motosikletin sürücüsü ağır yaralandı",
-   "dosya": "20261203-gazipasada-ciple-carpisan-motosikletin-surucusu-agir-18a0f.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-03T15:26:02+03:00",
-   "baslik": "Konyaaltı'nda ilkokul öğrencilerine millî çalgılar tanıtıldı",
-   "kaynak": "DHA | Demirören Haber Ajansı",
-   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/ilkokul-ogrencilerine-milli-calgilar-tanitildi-2993475",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: milli → millî",
-     "metin: milli → millî",
-     "metin: milli → millî",
-     "metin: Milli → Millî",
-     "metin: milli → millî",
-     "etiket: Konyaaltı İlçe Milli Eğitim Müdürlüğü → Konyaaltı İlçe Millî Eğitim Müdürlüğü"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261203-konyaaltinda-ilkokul-ogrencilerine-milli-calgilar-tanitildi-68d94.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "4b7eaaf2f8532d38",
-    "puan": 8,
-    "gerekce": "Yerel çalgı ve çalgı tanıtımı temasını yansıtıyor, okul ortamı olmasa da konuya oldukça yakın.",
-    "gorunen": "Geleneksel kıyafetli bir müzisyen yerel telli çalgı çalıyor",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-03T15:26:20+03:00",
-   "baslik": "Antalya Ticaret ve Sanayi Odası'ndan hal yasası için öneri dosyası",
-   "kaynak": "DHA | Demirören Haber Ajansı",
-   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/atsodan-hal-yasasi-icin-bakan-yumakliya-oneri-2993476",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261203-antalya-ticaret-ve-sanayi-odasindan-hal-yasasi-icin-oneri-b8e8c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "ff8c2c5f073eaa40",
-    "puan": 8,
-    "gerekce": "Toptancı hali veya sebze ticaretini andıran sepetli sebze sunumu, haberin ekonomisiyle uyumlu.",
-    "gorunen": "Sepetler içinde sergilenen taze sebzeler ve fiyat etiketleri",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-03T15:27:52+03:00",
-   "baslik": "Alanya esnafına borçlar için yeni taksitlendirme fırsatı",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyada-vergi-ve-mtv-borclarina-nakit-nefesi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261203-alanya-esnafina-borclar-icin-yeni-taksitlendirme-firsati-cb6ff.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "0aadf5ab9172f00c",
-    "puan": 7,
-    "gerekce": "Borç yapılandırma ve başvuru sürecini ve resmi evrak imzalama eylemini net bir şekilde temsil ediyor.",
-    "gorunen": "Ahşap masada resmi evrakı imzalayan bir kişinin eli ve kalem",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-03T15:28:07+03:00",
-   "baslik": "Rixos, 2027 yılı için hazırladığı yeni iletişim kampanyasını duyurdu",
-   "kaynak": "Antalya3T",
-   "kaynak_url": "https://www.antalyabihaber.com/rixos-yeni-kampanyasiyla-marka-yolculugunu-yeniliyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261203-rixos-2027-yili-icin-hazirladigi-yeni-iletisim-kampanyasini-85361.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "555f24e20f18d302",
-    "puan": 7,
-    "gerekce": "Lüks tesis mimarisini gösteriyor ancak coğrafi olarak farklı bir bölgeye ait olabilir.",
-    "gorunen": "Tarihi saray tarzı lüks otel ve havuz",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-03T15:28:45+03:00",
-   "baslik": "Megasaray Westbeach Antalya'da yeni Executive Chef Aykut Akagündüz oldu",
-   "kaynak": "Tourism Today",
-   "kaynak_url": "https://www.tourismtoday.net/turizm-haberleri/gastronomi/aykut-akagunduz-megasaray-westbeach-antalyanin-executive-chefi-oldu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261203-megasaray-westbeach-antalyada-yeni-executive-chef-aykut-41aa2.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "f33ed5bcfcb887c7",
-    "puan": 8,
-    "gerekce": "Aşçı kıyafetli şef ve mutfak ortamı haberi doğrudan destekliyor, yüzü görünmüyor.",
-    "gorunen": "Profesyönel bir mutfakta tezgah başında tabak hazırlayan şefin elleri.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-03T15:29:08+03:00",
    "baslik": "Antalya sanayi sitesinde kadınların sorunlarını anlatan sıra dışı sergi",
@@ -12151,6 +12029,65 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 05:02)"
+  },
+  {
+   "tarih": "2026-12-05T23:59:23+03:00",
+   "baslik": "Antalya'da konut fiyatlarında zirve Akseki'nin oldu",
+   "kaynak": "Antalya Hürses",
+   "kaynak_url": "https://www.antalyahurses.com/antalyanin-konut-fiyatlariyla-sasirtan-ilcesi-yuzde-92-artis-yasandi/562509",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261205-antalyada-konut-fiyatlarinda-zirve-aksekinin-oldu-9a070.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-05T23:59:43+03:00",
+   "baslik": "Alanya 1221'den müthiş dönüş: Sahasında 4 golle kazandı",
+   "dosya": "20261205-alanya-1221den-muthis-donus-sahasinda-4-golle-kazandi-86c93.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 05:30)"
+  },
+  {
+   "tarih": "2026-12-05T23:59:43+03:00",
+   "baslik": "Alanya'da üvey babanın cinsel taciz suçlamasıyla tutuklanması",
+   "dosya": "20261205-alanyada-uvey-babanin-cinsel-taciz-suclamasiyla-tutuklanmasi-1eeb2.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-05T23:59:43+03:00",
+   "baslik": "Antalya'da icra takibi olmayan çifte mesaj atan avukata verilen ceza onandı",
+   "dosya": "20261205-antalyada-icra-takibi-olmayan-cifte-mesaj-atan-avukata-6a7a8.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-05T23:59:43+03:00",
+   "baslik": "Gazetecilik eğitimi için iş birliği protokolü imzalandı",
+   "dosya": "20261205-gazetecilik-egitimi-icin-is-birligi-protokolu-imzalandi-32b89.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:29)"
+  },
+  {
+   "tarih": "2026-12-05T23:59:43+03:00",
+   "baslik": "Turhan Faruk Tuncer'den 5 Aralık ve kadın temsiliyeti vurgusu",
+   "dosya": "20261205-turhan-faruk-tuncerden-5-aralik-ve-kadin-temsiliyeti-vurgusu-3a549.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 05:30)"
   }
  ]
 }
