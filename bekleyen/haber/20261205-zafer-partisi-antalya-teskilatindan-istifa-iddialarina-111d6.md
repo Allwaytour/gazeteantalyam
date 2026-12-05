@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/siyaset/zafer-partisinden-antalyadaki-istifa-iddialarina-yanit/390704
 bekleme:
   ilk: '2026-12-05T18:00:57+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T00:00:57+03:00'
+  deneme: 2
+  sonraki: '2026-12-06T06:00:57+03:00'
   brief:
     ana_konu: Zafer Partisi Antalya teşkilatındaki istifa iddialarına yönelik açıklama yapılması.
     olmasi_gereken:

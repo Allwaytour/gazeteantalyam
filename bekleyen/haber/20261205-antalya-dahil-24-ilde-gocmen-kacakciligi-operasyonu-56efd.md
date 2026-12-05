@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/antalya/24-ilde-gocmen-kacakciligi-operasyonu-121-organizator-yakalandi-antalya-da-listede/390706
 bekleme:
   ilk: '2026-12-05T18:00:17+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T00:00:17+03:00'
+  deneme: 2
+  sonraki: '2026-12-06T06:00:17+03:00'
   brief:
     ana_konu: Antalya dahil 24 ilde gerçekleştirilen göçmen kaçakçılığı operasyonu.
     olmasi_gereken:
