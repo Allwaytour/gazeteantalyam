@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/elmalida-7-belediye-meclis-uyesi-yeni-partiye-katildi/390660
 bekleme:
   ilk: '2026-12-04T21:30:12+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T03:30:12+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T09:30:12+03:00'
   brief:
     ana_konu: YENİ Parti'ye yeni katılan meclis üyeleri için düzenlenen rozet takdim töreni.
     olmasi_gereken:
