@@ -2,8 +2,6 @@
 title: Antalya'da yaylalara göçün nedenleri bilimsel araştırmayla ortaya kondu
 date: '2026-12-04T23:25:10+03:00'
 ozet: Antalya'da artan yaz sıcaklıkları nedeniyle yaylalar artık sadece mevsimlik değil, kalıcı yaşam alanlarına dönüşüyor. Bilim insanları, yaylalardaki yapılaşma ve nüfus artışını mercek altına aldı.
-gorsel: /images/kategori/yasam.png
-gorsel_kredi: ''
 kategoriler:
 - Yaşam
 ilceler:
@@ -13,24 +11,31 @@ gorsel_sinif: yayla
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Dağ kenarında göl kıyısında yer alan evler.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Dağ evi ve doğa uyumlu ancak deniz/göl kenarı detayları var.'
+  surum: b2
   konu_imza: cfd5c1f98e0a
-  gorsel_url: /images/kategori/yasam.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/a2d1ee90a20d5cd0.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Dağ evi ve doğa uyumlu ancak deniz/göl kenarı detayları var.
+    tarih: '2026-12-05T11:59:47+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -38,31 +43,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/antalyada-insanlar-neden-yaylara-tasiniyor-bilim-insanlari-arastirdi/562464
-bekleme:
-  ilk: '2026-12-04T23:57:49+03:00'
-  deneme: 2
-  sonraki: '2026-12-05T11:57:49+03:00'
-  brief:
-    ana_konu: Antalya'daki yaylalarda artan yapılaşma ve yerleşim.
-    olmasi_gereken:
-    - yayla manzarası
-    - dağ evi
-    varliklar:
-    - ad: Feslikan Yaylası
-      tur: mekan
-    kacinilacaklar:
-    - şehir merkezi
-    - plaj
-    sorgular_en:
-    - highland landscape Turkey
-    - mountain village houses
-    sorgular_tr:
-    - yayla manzarası
-    - yayla evi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796415910
+gorsel: /images/haber-gorsel/a2d1ee90a20d5cd0.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya'da yaz aylarında etkisini gösteren aşırı sıcaklar, vatandaşların yaşam tercihlerini köklü bir şekilde değiştirdi. Beyza Ustaoğlu, Ulaş Sunata, Muhammet Kaçmaz ve Mehmet Cüneyt Birkök tarafından yürütülen bilimsel çalışma, geleneksel yaylacılık kültürünün yerini daha uzun süreli ve kalıcı yerleşimlere bıraktığını gözler önüne serdi. Araştırmada Geyikbayırı, Üçoluk ve Feslikan yaylaları; iklim verileri, nüfus hareketliliği ve yapılaşma oranları açısından detaylıca incelendi.
 
