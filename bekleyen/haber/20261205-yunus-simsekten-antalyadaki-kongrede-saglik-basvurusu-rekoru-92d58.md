@@ -44,8 +44,8 @@ kaynak: DHA | Demirören Haber Ajansı
 kaynak_url: https://www.dha.com.tr/yerel-haberler/antalya/hep-sen-genel-baskani-simsek-bu-dunyada-bir-re-2994911
 bekleme:
   ilk: '2026-12-05T17:02:12+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T19:02:12+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T23:02:12+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen yoğun bakım hemşireliği kongresi ve sağlık çalışanlarının iş yükü açıklaması
     olmasi_gereken:

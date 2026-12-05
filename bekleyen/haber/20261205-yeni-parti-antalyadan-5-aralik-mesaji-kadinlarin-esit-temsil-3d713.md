@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/yeni-parti-antalyadan-5-aralik-mesaji-kadinlarin-esit-temsil-mucadelesi-suruyor/390700
 bekleme:
   ilk: '2026-12-05T17:01:13+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T19:01:13+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T23:01:13+03:00'
   brief:
     ana_konu: Yeni Parti Antalya Kadın Kolları İl Başkanı Füsun Çevik Karaman'ın basın açıklaması
     olmasi_gereken:
