@@ -2,8 +2,6 @@
 title: Alanya'da bisiklet antrenörlük kursları için geri sayım başladı
 date: '2026-12-05T00:47:01+03:00'
 ozet: Türkiye Bisiklet Federasyonu tarafından düzenlenen 3. ve 4. kademe antrenörlük kursları, 21 adayın katılımıyla Alanya'da yapılacak.
-gorsel: /images/kategori/spor.png
-gorsel_kredi: ''
 kategoriler:
 - Spor
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: bisiklet
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Spor salonunda egzersiz bisikleti kullanan bir kişiye antrenör eşlik ediyor.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Eğitim ve antrenörlük temasına uygun bir iç mekan görseli, kurs haberini destekliyor.'
+  surum: b2
   konu_imza: 03691b38bf36
-  gorsel_url: /images/kategori/spor.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/6cb0d14c3f918afd.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Eğitim ve antrenörlük temasına uygun bir iç mekan görseli, kurs haberini destekliyor.
+    tarih: '2026-12-05T13:00:08+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,31 +46,9 @@ otomatik: true
 yz: true
 kaynak: Bölge Gündemi
 kaynak_url: https://www.bolgegundemi.com/antalya/alanyadaki-bisiklet-antrenorluk-kurslarina-21-aday-katilacak-251555.html
-bekleme:
-  ilk: '2026-12-05T00:57:46+03:00'
-  deneme: 2
-  sonraki: '2026-12-05T12:57:46+03:00'
-  brief:
-    ana_konu: Alanya'da düzenlenecek bisiklet antrenörlük kursu
-    olmasi_gereken:
-    - bisiklet
-    - eğitim ortamı
-    varliklar:
-    - ad: Alanya Gençlik Merkezi
-      tur: mekan
-    kacinilacaklar:
-    - bisiklet yarışı
-    - kaza görüntüleri
-    sorgular_en:
-    - cycling coaching training
-    - cycling instructor
-    sorgular_tr:
-    - bisiklet antrenörü
-    - bisiklet eğitimi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796420821
+gorsel: /images/haber-gorsel/6cb0d14c3f918afd.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 40%
 ---
 Türkiye Bisiklet Federasyonu'nun 2026 yılı faaliyet takvimi doğrultusunda planlanan 3. ve 4. kademe bisiklet antrenörlük kursları, Alanya'da düzenlenecek. 7-12 Aralık 2026 tarihleri arasında gerçekleştirilecek olan eğitim programı, antrenör adaylarının mesleki yetkinliklerini artırmayı hedefliyor.
 
