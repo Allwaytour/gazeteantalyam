@@ -44,8 +44,8 @@ kaynak: Serik Postası Gazetesi
 kaynak_url: https://serikpostasi.com/haber/serik-tarim-sektoru-nun-konusuldugu-calistay-9454
 bekleme:
   ilk: '2026-12-05T03:28:16+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T09:28:16+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T15:28:16+03:00'
   brief:
     ana_konu: Serik tarım sektörünün geleceğinin tartışıldığı akademik çalıştay
     olmasi_gereken:
