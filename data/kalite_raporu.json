@@ -6088,31 +6088,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-05T07:27:46+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-02T21:23:29+03:00",
-   "baslik": "Gazipaşa Belediyespor Afyonkarahisar deplasmanına çıkıyor",
-   "kaynak": "www.afyonses.com",
-   "kaynak_url": "https://www.afyonses.com/1923-afyonkarahisar-sk-ile-gazipasa-belediyespor-maci-oncesi-bilgiler,h24643",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: Sk → SK",
-     "etiket: 1923 Afyonkarahisar Sk → 1923 Afyonkarahisar SK"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261202-gazipasa-belediyespor-afyonkarahisar-deplasmanina-cikiyor-04030.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-02T21:23:50+03:00",
    "baslik": "Muhittin Böcek'ten günler sonra ilk paylaşım",
@@ -11210,6 +11201,14 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 12:57)"
+  },
+  {
+   "tarih": "2026-12-05T07:27:56+03:00",
+   "baslik": "Antalya'da veteriner hekimler Tuvecca Kongresi'nde bir araya geldi",
+   "dosya": "20261204-antalyada-veteriner-hekimler-tuvecca-kongresinde-bir-araya-165b3.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
