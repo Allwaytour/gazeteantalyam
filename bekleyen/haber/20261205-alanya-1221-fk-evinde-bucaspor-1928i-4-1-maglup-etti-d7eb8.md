@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/spor/alanyada-kritik-mucadele-1221-fk-bucaspor-1928i-konuk-ediyor/390677
 bekleme:
   ilk: '2026-12-05T14:59:49+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T20:59:49+03:00'
+  deneme: 2
+  sonraki: '2026-12-06T02:59:49+03:00'
   brief:
     ana_konu: Alanya 1221 FK ile Bucaspor 1928 arasındaki futbol maçı
     olmasi_gereken:

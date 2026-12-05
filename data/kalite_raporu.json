@@ -6497,136 +6497,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-05T20:58:52+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-03T12:57:02+03:00",
-   "baslik": "Gazipaşa'da ciple çarpışan motosikletin sürücüsü ağır yaralandı",
-   "kaynak": "Son Dakika",
-   "kaynak_url": "https://www.sondakika.com/3-sayfa/haber-antalya-gazipasa-da-motosiklet-surucusu-agir-20486907/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261203-gazipasada-ciple-carpisan-motosikletin-surucusu-agir-18a0f.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-03T13:25:15+03:00",
-   "baslik": "Alanya için engelsiz savunma sanayii ve teknopark önerisi",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/aksav-baskani-unsaldan-alanyaya-engelsiz-savunma-sanayii-onerisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261203-alanya-icin-engelsiz-savunma-sanayii-ve-teknopark-onerisi-90057.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "5dfa990f7b47b49a",
-    "puan": 8,
-    "gerekce": "Brief'teki yazılım geliştirme ortamı ve bilgisayar unsurlarını doğrudan ve net şekilde karşılıyor.",
-    "gorunen": "Çalışma masasında açık dizüstü bilgisayar ve kod ekranı",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-03T13:26:39+03:00",
-   "baslik": "Kepez'deki okulda geç saatte çıkış tepkisi",
-   "kaynak": "Hürriyet",
-   "kaynak_url": "https://www.hurriyet.com.tr/gundem/antalyada-velilerden-ders-saati-tepkisi-okul-cikisi-19-10-eve-varis-20-00-43399837",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Milli → Millî",
-     "metin: imkan → imkân",
-     "etiket: Milli Eğitim Bakanlığı → Millî Eğitim Bakanlığı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261203-kepezdeki-okulda-gec-saatte-cikis-tepkisi-78eb9.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-03T13:27:24+03:00",
-   "baslik": "Antalya sanayi sitesinde kadınların sorunlarını anlatan sıra dışı sergi",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/kadinlarin-sorunlarini-sanayi-sitesinde-actigi-sergiyle-anlatti/562390",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261203-antalya-sanayi-sitesinde-kadinlarin-sorunlarini-anlatan-sira-85393.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-03T13:55:46+03:00",
-   "baslik": "Add alanya yeni yılda yeni hizmet binasına taşınıyor",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/add-alanya-yeni-yilda-yeni-adresinde",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Alanya → alanya"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261203-add-alanya-yeni-yilda-yeni-hizmet-binasina-tasiniyor-92801.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "876215ad97862e17",
-    "puan": 7,
-    "gerekce": "Yeni hizmet binası ve ofis ortamı brief'ini yansıtan modern bir bina görseli.",
-    "gorunen": "Renkli camlı modern bir ofis binasının dış cephesi.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-03T13:56:11+03:00",
-   "baslik": "Antalya'da kasım ayı asayiş verileri açıklandı: 5 bin 330 kişi yakalandı",
-   "dosya": "20261203-antalyada-kasim-ayi-asayis-verileri-aciklandi-5-bin-330-kisi-91f03.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:55)"
-  },
-  {
-   "tarih": "2026-12-03T13:56:11+03:00",
-   "baslik": "Antalya'da suçla anılan mahallede polis lojmanı için geri sayım",
-   "dosya": "20261203-antalyada-sucla-anilan-mahallede-polis-lojmani-icin-geri-7a2bc.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: Expecting ',' delimiter: line 1 column 1191 (char 1190)",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-03T13:56:11+03:00",
    "baslik": "Antayder genel kurula gidiyor",
@@ -12118,6 +12006,78 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 00:00)"
+  },
+  {
+   "tarih": "2026-12-05T20:59:26+03:00",
+   "baslik": "Kepez'de pastanede yangın çıktı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-kepezde-pastanede-yangin-esnafin-mudahalesi-dikkat-cekti/390670",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261205-kepezde-pastanede-yangin-cikti-3ebac.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "ab48590305229259",
+    "puan": 7,
+    "gerekce": "İtfaiyenin yangına müdahalesini gösteriyor ancak geçmişten stok bir görsel.",
+    "gorunen": "itfaiye eri binadaki yangına merdivenle müdahale ediyor",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-05T21:01:08+03:00",
+   "baslik": "Alanya 1221 FK evinde Bucaspor 1928'i 4-1 mağlup etti",
+   "dosya": "20261205-alanya-1221-fk-evinde-bucaspor-1928i-4-1-maglup-etti-d7eb8.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:59)"
+  },
+  {
+   "tarih": "2026-12-05T21:01:08+03:00",
+   "baslik": "Alanya'da kadınlara seçme ve seçilme hakkı tanınmasının 92. yılı kutlandı",
+   "dosya": "20261205-alanyada-kadinlara-secme-ve-secilme-hakki-taninmasinin-92-0a681.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:00)"
+  },
+  {
+   "tarih": "2026-12-05T21:01:08+03:00",
+   "baslik": "Alanyaspor teknik sorumlusu Sivrikaya'dan Amedspor maçı değerlendirmesi",
+   "dosya": "20261205-alanyaspor-teknik-sorumlusu-sivrikayadan-amedspor-maci-34e0d.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:00)"
+  },
+  {
+   "tarih": "2026-12-05T21:01:08+03:00",
+   "baslik": "Antalyaspor'un 60. kuruluş yıl dönümü gecesinde Deniz Seki sahne alacak",
+   "dosya": "20261205-antalyasporun-60-kurulus-yil-donumu-gecesinde-deniz-seki-3c4fa.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:59)"
+  },
+  {
+   "tarih": "2026-12-05T21:01:08+03:00",
+   "baslik": "Antalyaspor'un rakibi Manisa FK golsüz berabere kaldı",
+   "dosya": "20261205-antalyasporun-rakibi-manisa-fk-golsuz-berabere-kaldi-31e87.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:29)"
+  },
+  {
+   "tarih": "2026-12-05T21:01:08+03:00",
+   "baslik": "Manavgat'tan il olma yolunda kurumsal adım",
+   "dosya": "20261205-manavgattan-il-olma-yolunda-kurumsal-adim-7081b.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:31)"
   }
  ]
 }

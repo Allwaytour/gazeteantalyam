@@ -43,8 +43,8 @@ kaynak: Amida Haber
 kaynak_url: https://amidahaber.com/amedspor/alanya-hocasindan-amedspor-maci-yorumu-241232h
 bekleme:
   ilk: '2026-12-05T19:00:01+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T21:00:01+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T01:00:01+03:00'
   brief:
     ana_konu: Amedspor ile Alanyaspor arasında oynanan Süper Lig maçı.
     olmasi_gereken:

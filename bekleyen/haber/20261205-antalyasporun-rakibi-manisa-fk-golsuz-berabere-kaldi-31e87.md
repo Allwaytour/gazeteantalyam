@@ -43,8 +43,8 @@ kaynak: 724ege.com
 kaynak_url: https://724ege.com/manisa-fk-deplasmanda-topladigi-puanlari-evinde-dagitiyor-435eb3a/
 bekleme:
   ilk: '2026-12-05T18:29:55+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T20:29:55+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T00:29:55+03:00'
   brief:
     ana_konu: Manisa Futbol Kulübü ile Bandırmaspor arasında oynanan futbol maçı
     olmasi_gereken:

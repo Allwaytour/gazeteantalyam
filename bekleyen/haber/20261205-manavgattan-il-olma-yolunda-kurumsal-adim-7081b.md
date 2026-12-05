@@ -43,8 +43,8 @@ kaynak: Kozan Haberleri
 kaynak_url: https://kozanekspres.com/haber/manavgat-il-olma-kurulu-kozan-ne-yapiyor-8719
 bekleme:
   ilk: '2026-12-05T18:31:01+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T20:31:01+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T00:31:01+03:00'
   brief:
     ana_konu: Manavgat'ta il olma çalışmaları için kurulan yürütme kurulunun toplantısı
     olmasi_gereken:
