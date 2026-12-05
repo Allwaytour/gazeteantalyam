@@ -5956,41 +5956,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-05T02:57:35+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-02T18:26:00+03:00",
-   "baslik": "Antalya'da site sakinlerinden karot işlemi tepkisi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/kepez/antalya-kepezde-menzil-sitesinde-karot-gerilimi-sakinlerden-usulsuzluk-iddiasi/390500",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261202-antalyada-site-sakinlerinden-karot-islemi-tepkisi-d82f6.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "4f5c4831bcb844fe",
-    "puan": 8,
-    "gerekce": "Brief'te istenen çok katlı apartman blokları ve site yerleşimini net biçimde yansıtıyor.",
-    "gorunen": "Modern çok katlı apartman blokları ve site yerleşimi",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-02T18:26:25+03:00",
-   "baslik": "Alanya'da engelsiz merkezde üretim ve eğlence bir arada",
-   "dosya": "20261202-alanyada-engelsiz-merkezde-uretim-ve-eglence-bir-arada-c3cf8.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-02T18:26:25+03:00",
    "baslik": "Alanya'da metruk barakada yaşamını yitiren kişi bulundu",
@@ -11274,6 +11255,22 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-05T02:57:44+03:00",
+   "baslik": "Antalya Denizlililer Derneğinden tiyatro buluşması",
+   "dosya": "20261204-antalya-denizlililer-derneginden-tiyatro-bulusmasi-94446.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-05T02:57:44+03:00",
+   "baslik": "Southwind Airlines Antalya'da görevlendirmek üzere kabin memuru alacak",
+   "dosya": "20261204-southwind-airlines-antalyada-gorevlendirmek-uzere-kabin-bba1e.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:57)"
   }
  ]
 }

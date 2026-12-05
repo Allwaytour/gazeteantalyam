@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-havalimanina-tecrubeli-ve-tecrubesiz-kabin-memuru-alinacak-basvurular-basladi-iste-yas-siniri-ve-tum-detaylar/390658
 bekleme:
   ilk: '2026-12-04T20:57:33+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T02:57:33+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T08:57:33+03:00'
   brief:
     ana_konu: Southwind Airlines kabin memuru alımı
     olmasi_gereken:
