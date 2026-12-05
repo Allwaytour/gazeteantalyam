@@ -6525,52 +6525,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-05T21:59:04+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-03T14:25:05+03:00",
-   "baslik": "Döşemealtı'nda yeni park açıldı",
-   "kaynak": "Yeşil Afşin Gazetesi",
-   "kaynak_url": "https://www.yesilafsin.com/antalyada-14-bin-metrekarelik-sakin-yasam-parki-acildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261203-dosemealtinda-yeni-park-acildi-00fe3.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 8 column 7 (char 109)"
-   }
-  },
-  {
-   "tarih": "2026-12-03T14:26:24+03:00",
-   "baslik": "Rixos yenilenen kurumsal kimliği ile yeni döneme hazırlanıyor",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/rixostan-yenilenen-kurumsal-kimlik-ile-yeni-doneme-merhaba/562401",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261203-rixos-yenilenen-kurumsal-kimligi-ile-yeni-doneme-36c62.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "0c7c382a5bfaec7c",
-    "puan": 9,
-    "gerekce": "Tatil köyü ve lüks dış görünüm beklentisini eksiksiz karşılıyor, tursitlik kampanyalara çok uygun.",
-    "gorunen": "Geniş havuzlu tatil köyü tesisi, şezlonglar ve palmiye ağaçları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-03T14:27:25+03:00",
    "baslik": "Antalya Devlet Opera ve Balesi Nefes konseriyle sahne alacak",
@@ -12101,6 +12073,54 @@
    "durum": "gorsel_bekliyor",
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-05T21:59:25+03:00",
+   "baslik": "Eğitim Sen Antalya Şubesi'nde Kadir Öztürk güven tazeledi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/egitim-sen-antalyada-kadir-ozturk-yeniden-baskan/390717",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261205-egitim-sen-antalya-subesinde-kadir-ozturk-guven-tazeledi-cdcd9.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "0130e64bf0689476",
+    "puan": 7,
+    "gerekce": "Haberin konusu olan seçim ve oy sandığı kavramını doğrudan temsil ediyor. Genel kurul haberleri için uygun bir görsel.",
+    "gorunen": "Ahşap bir oy sandığı.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-05T21:59:43+03:00",
+   "baslik": "Antalya'da hentbol heyecanı: İspanya ile Yunanistan karşılaştı",
+   "kaynak": "Canlı Gaste",
+   "kaynak_url": "https://www.canligaste.com/ispanya-yunanistan-maci-antalya-da-oynandi/964941/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261205-antalyada-hentbol-heyecani-ispanya-ile-yunanistan-karsilasti-0075f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "cc163bdea826c95c",
+    "puan": 9,
+    "gerekce": "Haberin konusu olan profesyonel hentbol müsabakasını ve aksiyonu birebir yansıtıyor. Teknik olarak uygun ve kaliteli bir spor fotoğrafı.",
+    "gorunen": "Profesyonel hentbol maçında havada atış yapan oyuncu ve savunma yapan rakipler",
+    "taninir_yuz": false,
+    "cekim_yili": ""
    }
   }
  ]
