@@ -6298,33 +6298,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-05T14:58:26+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-03T01:23:34+03:00",
-   "baslik": "Horanta Meyhane'de müzik dolu gece",
-   "dosya": "20261202-horanta-meyhanede-muzik-dolu-gece-94875.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:54)"
-  },
-  {
-   "tarih": "2026-12-03T01:23:34+03:00",
-   "baslik": "Kemer Ulupınar sakinlerinden başkana ziyaret",
-   "dosya": "20261202-kemer-ulupinar-sakinlerinden-baskana-ziyaret-cb9d1.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 06:25)"
-  },
-  {
-   "tarih": "2026-12-03T01:53:26+03:00",
-   "baslik": "Antalya genelinde sağanak ve soğuk hava dalgası bekleniyor",
-   "dosya": "20261202-antalya-genelinde-saganak-ve-soguk-hava-dalgasi-bekleniyor-83007.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-03T01:53:26+03:00",
    "baslik": "Antalya genelinde tablet basım ve kapsül dolum makineleri sıkı denetime alındı",
@@ -11522,6 +11513,70 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 18:28)"
+  },
+  {
+   "tarih": "2026-12-05T14:59:06+03:00",
+   "baslik": "Antalyaspor'un 60. kuruluş yıl dönümü gecesinde Deniz Seki sahne alacak",
+   "kaynak": "Güncel Antalya",
+   "kaynak_url": "https://guncelantalya.com/antalyasporun-dayanisma-gecesinde-deniz-seki-sahne-alacak-iste-programin-detaylari",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261205-antalyasporun-60-kurulus-yil-donumu-gecesinde-deniz-seki-3c4fa.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-05T14:59:26+03:00",
+   "baslik": "Alanya 1221 FK evinde Bucaspor 1928'i 4-1 mağlup etti",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/spor/alanyada-kritik-mucadele-1221-fk-bucaspor-1928i-konuk-ediyor/390677",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Milli → Millî"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261205-alanya-1221-fk-evinde-bucaspor-1928i-4-1-maglup-etti-d7eb8.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-05T14:59:57+03:00",
+   "baslik": "Muğlaspor, yarın sahasında Antalyaspor'u konuk ediyor",
+   "kaynak": "Haberler",
+   "kaynak_url": "https://www.haberler.com/amp/muglaspor-yarin-ic-sahada-antalyaspor-u-yenerek-20493399-haberi/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261205-muglaspor-yarin-sahasinda-antalyasporu-konuk-ediyor-e3cf6.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "94c193169626f552",
+    "puan": 7,
+    "gerekce": "Futbolcular ve yeşil saha unsurlarını içeriyor, maç haberine uygun ancak stadyum ortamı net değil.",
+    "gorunen": "Yeşil sahada mücadele eden iki futbolcu ve top",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
