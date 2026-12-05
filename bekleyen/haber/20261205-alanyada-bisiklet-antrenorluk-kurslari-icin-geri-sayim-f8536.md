@@ -43,8 +43,8 @@ kaynak: Bölge Gündemi
 kaynak_url: https://www.bolgegundemi.com/antalya/alanyadaki-bisiklet-antrenorluk-kurslarina-21-aday-katilacak-251555.html
 bekleme:
   ilk: '2026-12-05T00:57:46+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T02:57:46+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T06:57:46+03:00'
   brief:
     ana_konu: Alanya'da düzenlenecek bisiklet antrenörlük kursu
     olmasi_gereken:

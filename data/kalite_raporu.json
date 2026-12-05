@@ -5969,81 +5969,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-05T03:27:32+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-02T18:26:25+03:00",
-   "baslik": "Alanya'da metruk barakada yaşamını yitiren kişi bulundu",
-   "dosya": "20261202-alanyada-metruk-barakada-yasamini-yitiren-kisi-bulundu-c6990.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:22)"
-  },
-  {
-   "tarih": "2026-12-02T18:26:25+03:00",
-   "baslik": "Antalya'da yılbaşı öncesi gıda ve alkol denetimleri artırıldı",
-   "dosya": "20261202-antalyada-yilbasi-oncesi-gida-ve-alkol-denetimleri-artirildi-45d22.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:24)"
-  },
-  {
-   "tarih": "2026-12-02T18:53:10+03:00",
-   "baslik": "Alanya'da sağanak sonrası gökyüzünde çift gökkuşağı belirdi",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-gokyuzunde-cifte-mucize",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261202-alanyada-saganak-sonrasi-gokyuzunde-cift-gokkusagi-belirdi-6f979.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "9957e93c70e03579",
-    "puan": 9,
-    "gerekce": "Haberin olayını ve brief'teki çift gökkuşağı unsurunu son derece net gösteriyor.",
-    "gorunen": "Nehir ve yeşil ağaçlar arasında gökyüzünde net bir çift gökkuşağı",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-02T18:53:32+03:00",
-   "baslik": "Antalya Havalimanı otopark ücretleri 2027 yılı için açıklandı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-havaalaninda-otopark-ucretleri-belli-oldu-iste-yeni-tarife/390504",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261202-antalya-havalimani-otopark-ucretleri-2027-yili-icin-b4910.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "375e520200bba5b7",
-    "puan": 8,
-    "gerekce": "Havalimanı ve otopark konseptini eksiksiz ve doğru şekilde yansıtıyor.",
-    "gorunen": "Havalimanı terminal binası önündeki açık otopark ve dağ manzarası",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-02T18:53:55+03:00",
-   "baslik": "Alanya'da engelsiz merkezde üretim ve eğlence bir arada",
-   "dosya": "20261202-alanyada-engelsiz-merkezde-uretim-ve-eglence-bir-arada-c3cf8.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:24)"
-  },
   {
    "tarih": "2026-12-02T19:23:12+03:00",
    "baslik": "Alanya'nın ilk perdecisi Mehmet İlhan Koç yaşamını yitirdi",
@@ -11271,6 +11212,59 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 08:57)"
+  },
+  {
+   "tarih": "2026-12-05T03:27:51+03:00",
+   "baslik": "Serik tarım sektörünün geleceği çalıştayda masaya yatırıldı",
+   "kaynak": "Serik Postası Gazetesi",
+   "kaynak_url": "https://serikpostasi.com/haber/serik-tarim-sektoru-nun-konusuldugu-calistay-9454",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Yüksek Öğrenim → Yükseköğretim"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261204-serik-tarim-sektorunun-gelecegi-calistayda-masaya-yatirildi-766cc.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-05T03:28:22+03:00",
+   "baslik": "Alanya'da arkadaşının evinden saat çaldığı iddia edilen şüpheli tutuklandı",
+   "dosya": "20261204-alanyada-arkadasinin-evinden-saat-caldigi-iddia-edilen-35b59.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:58)"
+  },
+  {
+   "tarih": "2026-12-05T03:28:22+03:00",
+   "baslik": "Antalya'daki Vahap Restaurant'a Michelin'den Bib Gourmand ödülü",
+   "dosya": "20261204-antalyadaki-vahap-restauranta-michelinden-bib-gourmand-odulu-aa89d.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:59)"
+  },
+  {
+   "tarih": "2026-12-05T03:28:22+03:00",
+   "baslik": "Babacan'dan Antalya'daki COP31 zirvesinin maliyeti için açıklama çağrısı",
+   "dosya": "20261204-babacandan-antalyadaki-cop31-zirvesinin-maliyeti-icin-583ed.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 09:02)"
+  },
+  {
+   "tarih": "2026-12-05T03:28:22+03:00",
+   "baslik": "Alanya'da bisiklet antrenörlük kursları için geri sayım başladı",
+   "dosya": "20261205-alanyada-bisiklet-antrenorluk-kurslari-icin-geri-sayim-f8536.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 06:57)"
   }
  ]
 }

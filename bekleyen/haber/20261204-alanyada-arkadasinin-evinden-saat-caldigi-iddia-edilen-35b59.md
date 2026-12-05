@@ -42,8 +42,8 @@ kaynak: Alanya Gazetesi
 kaynak_url: https://www.alanyagazetesi.com.tr/alanya-da-misafirlige-gittigi-arkadasinin-saatini-calan-supheli-tutuklandi-4448
 bekleme:
   ilk: '2026-12-04T20:58:58+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T02:58:58+03:00'
+  deneme: 2
+  sonraki: '2026-12-05T08:58:58+03:00'
   brief:
     ana_konu: Alanya'da gerçekleşen hırsızlık olayı sonrası şüphelinin tutuklanması.
     olmasi_gereken:
