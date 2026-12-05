@@ -41,8 +41,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanya-tunellerinde-asfalt-mesaisi-trafik-tek-guzergahta
 bekleme:
   ilk: '2026-12-05T13:30:36+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T19:30:36+03:00'
+  deneme: 2
+  sonraki: '2026-12-06T01:30:36+03:00'
   brief:
     ana_konu: Alanya Tünelleri'nde yürütülen asfalt yenileme ve trafik düzenlemesi
     olmasi_gereken:
