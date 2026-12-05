@@ -41,8 +41,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/bakan-fidan-bolgemizde-yeni-bir-catisma-yeni-bir-savas-istemiyoruz
 bekleme:
   ilk: '2026-12-05T16:02:41+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T18:02:41+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T22:02:41+03:00'
   brief:
     ana_konu: Dışişleri Bakanı Hakan Fidan'ın Doha Forumu'ndaki konuşması
     olmasi_gereken:

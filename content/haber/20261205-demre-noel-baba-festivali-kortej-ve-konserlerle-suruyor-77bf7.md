@@ -2,8 +2,6 @@
 title: Demre Noel Baba Festivali kortej ve konserlerle sürüyor
 date: '2026-12-05T15:24:12+03:00'
 ozet: Antalya'nın Demre ilçesinde bu yıl üçüncüsü gerçekleştirilen Noel Baba Festivali, renkli etkinlikler ve konserlerle devam ediyor.
-gorsel: /images/kategori/kultur-sanat.png
-gorsel_kredi: ''
 kategoriler:
 - Kültür-Sanat
 ilceler:
@@ -17,24 +15,31 @@ gorsel_sinif: halkoyunlari
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Geleneksel kıyafetli kalabalık halk oyunları ve festival ekibi
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Brief''teki halk oyunları ve kalabalık etkinlik alanı kriterine uyuyor.'
+  surum: b2
   konu_imza: d58b54dd34db
-  gorsel_url: /images/kategori/kultur-sanat.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/14e9c82facc096ec.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Brief'teki halk oyunları ve kalabalık etkinlik alanı kriterine uyuyor.
+    tarih: '2026-12-05T18:31:27+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -42,34 +47,9 @@ otomatik: true
 yz: true
 kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/3-demre-noel-baba-festivali-devam-ediyor-119542477
-bekleme:
-  ilk: '2026-12-05T16:02:21+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T18:02:21+03:00'
-  brief:
-    ana_konu: Demre'de düzenlenen Noel Baba Festivali kapsamındaki etkinlikler ve halk oyunları gösterileri.
-    olmasi_gereken:
-    - festival korteji
-    - halk oyunları ekibi
-    - kalabalık etkinlik alanı
-    varliklar:
-    - ad: Demre
-      tur: mekan
-    - ad: Fahri Duran
-      tur: kisi
-    kacinilacaklar:
-    - kapalı salon toplantısı
-    - siyasi miting
-    sorgular_en:
-    - festival parade Turkey
-    - cultural folk dance show
-    sorgular_tr:
-    - Demre Noel Baba Festivali
-    - halk oyunları gösterisi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796473452
+gorsel: /images/haber-gorsel/14e9c82facc096ec.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya'nın Demre ilçesinde düzenlenen 3. Demre Noel Baba Festivali, çeşitli etkinliklerle sürüyor. İlçenin turizm değerleri ile kültürel mirasını tanıtmayı amaçlayan festival, renkli görüntülere sahne oluyor.
 

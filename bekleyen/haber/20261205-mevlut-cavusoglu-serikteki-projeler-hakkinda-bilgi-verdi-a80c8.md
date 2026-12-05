@@ -42,8 +42,8 @@ kaynak: Yeşil Afşin Gazetesi
 kaynak_url: https://www.yesilafsin.com/serik-otobaninin-2028in-ucuncu-ceyreginde-tamamlanmasi-hedefleniyor
 bekleme:
   ilk: '2026-12-05T16:29:32+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T18:29:32+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T22:29:32+03:00'
   brief:
     ana_konu: Serik'teki AK Parti danışma meclisi toplantısı ve milletvekili konuşması
     olmasi_gereken:

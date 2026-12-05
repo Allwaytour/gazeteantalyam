@@ -43,8 +43,8 @@ kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/yeni-parti-den-390-sayfalik-itiraz/579001/
 bekleme:
   ilk: '2026-12-05T12:28:56+03:00'
-  deneme: 1
-  sonraki: '2026-12-05T18:28:56+03:00'
+  deneme: 2
+  sonraki: '2026-12-06T00:28:56+03:00'
   brief:
     ana_konu: YENİ Parti'nin bütçe teklifine karşı hazırladığı raporun mecliste veya parti binasında açıklanması
     olmasi_gereken:

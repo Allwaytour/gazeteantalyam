@@ -41,8 +41,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/endise-hakim-alanyada-goruntu-bu-egitim-suruyor
 bekleme:
   ilk: '2026-12-05T16:28:57+03:00'
-  deneme: 0
-  sonraki: '2026-12-05T18:28:57+03:00'
+  deneme: 1
+  sonraki: '2026-12-05T22:28:57+03:00'
   brief:
     ana_konu: Kestel Ortaokulu'nun yeniden eğitime açılması
     olmasi_gereken:
