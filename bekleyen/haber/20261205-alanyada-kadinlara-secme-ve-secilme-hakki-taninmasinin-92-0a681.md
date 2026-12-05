@@ -43,8 +43,8 @@ kaynak: Yeşil Afşin Gazetesi
 kaynak_url: https://www.yesilafsin.com/alanyada-kadinlara-secme-ve-secilme-hakki-taninmasinin-92-yili-anildi
 bekleme:
   ilk: '2026-12-05T19:00:52+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T01:00:52+03:00'
+  deneme: 2
+  sonraki: '2026-12-06T07:00:52+03:00'
   brief:
     ana_konu: Alanya'da kadınlara seçme ve seçilme hakkı verilmesinin yıl dönümü etkinlikleri
     olmasi_gereken:
