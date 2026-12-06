@@ -41,8 +41,8 @@ kaynak: A Haber
 kaynak_url: https://www.ahaber.com.tr/yasam/2026/12/06/antalya-gazipasada-ogretmen-mehmet-saritas-motosiklet-kazasinda-oldu
 bekleme:
   ilk: '2026-12-06T17:01:06+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T19:01:06+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T23:01:06+03:00'
   brief:
     ana_konu: Antalya'nın Gazipaşa ilçesinde meydana gelen ölümlü motosiklet kazası
     olmasi_gereken:

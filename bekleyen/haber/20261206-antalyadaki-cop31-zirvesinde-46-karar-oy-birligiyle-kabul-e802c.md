@@ -43,8 +43,8 @@ kaynak: Bölge Gündemi
 kaynak_url: https://www.bolgegundemi.com/dunya/antalyadaki-cop31-zirvesinde-46-karar-oy-birligiyle-kabul-edildi-252469.html
 bekleme:
   ilk: '2026-12-06T13:02:06+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T19:02:06+03:00'
+  deneme: 2
+  sonraki: '2026-12-07T01:02:06+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen COP31 İklim Değişikliği Konferansı ve zirve oturumları.
     olmasi_gereken:

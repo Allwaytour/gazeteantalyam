@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyanin-iyilik-elcileri-genclik-merkezleri-gonulluleri-odullendirildi/390746
 bekleme:
   ilk: '2026-12-06T12:32:41+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T18:32:41+03:00'
+  deneme: 2
+  sonraki: '2026-12-07T00:32:41+03:00'
   brief:
     ana_konu: Antalya'da gençlik merkezi gönüllülerine ödül verilmesi
     olmasi_gereken:
