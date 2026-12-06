@@ -41,8 +41,8 @@ kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/antalyanin-konut-fiyatlariyla-sasirtan-ilcesi-yuzde-92-artis-yasandi/562509
 bekleme:
   ilk: '2026-12-05T23:59:32+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T05:59:32+03:00'
+  deneme: 2
+  sonraki: '2026-12-06T11:59:32+03:00'
   brief:
     ana_konu: Antalya'da konut fiyatlarının artışı
     olmasi_gereken:
