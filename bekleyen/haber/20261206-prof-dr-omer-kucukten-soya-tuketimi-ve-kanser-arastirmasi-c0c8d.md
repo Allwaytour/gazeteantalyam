@@ -43,8 +43,8 @@ kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/kanser-uzerine-arastirmalar-yuruten-turk-profesorden-soya-tuketimi-tavsiyesi/562537
 bekleme:
   ilk: '2026-12-06T13:32:13+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T19:32:13+03:00'
+  deneme: 2
+  sonraki: '2026-12-07T01:32:13+03:00'
   brief:
     ana_konu: Prof. Dr. Ömer Küçük'ün tıbbi kongredeki kanser ve beslenme açıklamaları
     olmasi_gereken:

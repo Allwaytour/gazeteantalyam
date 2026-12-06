@@ -45,8 +45,8 @@ kaynak: Yeşil Afşin Gazetesi
 kaynak_url: https://www.yesilafsin.com/manavgatin-yatirim-ve-hizmet-talepleri-tbmmde-milletvekillerine-iletildi
 bekleme:
   ilk: '2026-12-06T17:01:58+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T19:01:58+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T23:01:58+03:00'
   brief:
     ana_konu: Manavgat heyeti TBMM'de milletvekilleriyle görüştü.
     olmasi_gereken:

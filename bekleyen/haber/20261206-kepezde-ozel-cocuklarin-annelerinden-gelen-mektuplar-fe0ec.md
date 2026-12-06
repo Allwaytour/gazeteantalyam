@@ -44,8 +44,8 @@ kaynak: Milliyet
 kaynak_url: https://www.milliyet.com.tr/yerel-haberler/antalya/kepezde-umudun-adi-anne-oldu-iki-mektup-iki-7715365
 bekleme:
   ilk: '2026-12-06T13:04:19+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T19:04:19+03:00'
+  deneme: 2
+  sonraki: '2026-12-07T01:04:19+03:00'
   brief:
     ana_konu: Kepez Belediyesi'nin özel gereksinimli bireyler ve aileleri için yürüttüğü çalışmalar
     olmasi_gereken:
