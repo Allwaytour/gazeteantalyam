@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-26T16:40:44+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-11-26T17:10:52+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7045,49 +7030,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-06T15:00:19+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-04T00:25:49+03:00",
-   "baslik": "Antalya'da kamyonetin çarptığı kadın hayatını kaybetti, davası sürüyor",
-   "dosya": "20261203-antalyada-kamyonetin-carptigi-kadin-hayatini-kaybetti-davasi-0ddb1.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-04T00:25:49+03:00",
-   "baslik": "Antayder genel kurula gidiyor",
-   "dosya": "20261203-antayder-genel-kurula-gidiyor-770f5.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-04T00:25:49+03:00",
-   "baslik": "Kavuncu Demirtaş'tan Antalya'da parti değişikliği eleştirisi",
-   "dosya": "20261203-kavuncu-demirtastan-antalyada-parti-degisikligi-elestirisi-ce8d4.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-04T00:25:49+03:00",
-   "baslik": "Kemer'de düzenlenen engelliler günü programı büyük beğeni topladı",
-   "dosya": "20261203-kemerde-duzenlenen-engelliler-gunu-programi-buyuk-begeni-9132c.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-04T00:25:49+03:00",
-   "baslik": "Kemer'in turizm hedefleri için Ukrayna Başkonsolosuyla görüşme yapıldı",
-   "dosya": "20261203-kemerin-turizm-hedefleri-icin-ukrayna-baskonsolosuyla-b731c.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:58)"
-  },
   {
    "tarih": "2026-12-04T00:55:38+03:00",
    "baslik": "Alanya Üniversitesi'nde Uzak Doğu mutfağı eğitimi",
@@ -12603,6 +12563,103 @@
    "deneme": 1,
    "sonuc": "seçildi (8/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-06T15:00:36+03:00",
+   "baslik": "Konya-Antalya kara yolunda kar ve buzlanma ulaşımı aksatıyor",
+   "kaynak": "Konhaber",
+   "kaynak_url": "https://www.konhaber.com/guncel/konya_antalya_kara_yolunda_kar_engeli_bu_araclarin_gecisine_izin_verilmiyor-2015152h",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261206-konya-antalya-kara-yolunda-kar-ve-buzlanma-ulasimi-aksatiyor-759d2.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "2d0bde705f29843e",
+    "puan": 8,
+    "gerekce": "Karlı dağ yolu ve karla kaplı asfalt detayını iyi yansıtıyor, haberin atmosferine uygun.",
+    "gorunen": "Karlı dağlar arasında uzanan dağ yolu ve karla kaplı virajlı asfalt.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-06T15:00:54+03:00",
+   "baslik": "Belediye-İş'ten asgari ücret komisyonu yapısına eleştiri",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/patlak-belediye-isten-asgari-ucret-komisyonuna-tepki-iscinin-iradesi-yok-sayiliyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261206-belediye-isten-asgari-ucret-komisyonu-yapisina-elestiri-ae6d0.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-06T15:01:23+03:00",
+   "baslik": "SGK prim borçları için tecil faizi indirildi ve taksit imkânı geldi",
+   "kaynak": "Antalya Hürses",
+   "kaynak_url": "https://www.antalyahurses.com/tecil-faizinde-indirim-mevcut-borclari-da-kapsiyor/562526",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: imkanı → imkânı",
+     "metin: halen → hâlen"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261206-sgk-prim-borclari-icin-tecil-faizi-indirildi-ve-taksit-97c08.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-06T15:01:53+03:00",
+   "baslik": "Makina Mühendisleri Odası Antalya Şubesi 72. yılını kutladı",
+   "kaynak": "Antalya Hürses",
+   "kaynak_url": "https://www.antalyahurses.com/mmo-antalya-subesi-72-kurulus-yilini-kutladi/562525",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261206-makina-muhendisleri-odasi-antalya-subesi-72-yilini-kutladi-edecb.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "f01b0dbc4f603d5c",
+    "puan": 7,
+    "gerekce": "Gala gecesi konseptine uygun masa düzenini gösteriyor.",
+    "gorunen": "Uzun yemek masası ve şık sandalyeler",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-06T15:02:28+03:00",
+   "baslik": "Antalya'daki COP31 zirvesi'nde 46 karar oy birliğiyle kabul edildi",
+   "dosya": "20261206-antalyadaki-cop31-zirvesinde-46-karar-oy-birligiyle-kabul-e802c.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 19:02)"
   }
  ]
 }
