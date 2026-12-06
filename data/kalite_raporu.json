@@ -6903,41 +6903,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-06T11:00:12+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-03T20:59:44+03:00",
-   "baslik": "Alanya Esnaf Odası'ndan mali müşavirlere ortak akıl ziyareti",
-   "dosya": "20261203-alanya-esnaf-odasindan-mali-musavirlere-ortak-akil-ziyareti-152b0.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-03T20:59:44+03:00",
-   "baslik": "Alanya Üniversitesi'nde Uzak Doğu mutfağı eğitimi",
-   "dosya": "20261203-alanya-universitesinde-uzak-dogu-mutfagi-egitimi-2e104.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-03T20:59:44+03:00",
-   "baslik": "Antalya'da nadir bağırsak anomalisiyle doğan bebek ameliyat edildi",
-   "dosya": "20261203-antalyada-nadir-bagirsak-anomalisiyle-dogan-bebek-ameliyat-889dd.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-03T20:59:44+03:00",
-   "baslik": "Antalya'daki COP31 sonrasında BM'den 5 maddelik yeni iklim yol haritası",
-   "dosya": "20261203-antalyadaki-cop31-sonrasinda-bmden-5-maddelik-yeni-iklim-yol-1aa56.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-03T21:29:59+03:00",
    "baslik": "Alanya Esnaf Odası'ndan mali müşavirlere ortak akıl ziyareti",
@@ -12130,6 +12113,78 @@
    "tarih": "2026-12-06T10:30:21+03:00",
    "baslik": "Kepez'deki Hurdacılar Sitesi'nde atık yangını paniği",
    "dosya": "20261205-kepezdeki-hurdacilar-sitesinde-atik-yangini-panigi-d7b81.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-06T11:00:27+03:00",
+   "baslik": "SGK ve Bağ-Kur borçlarına yüzde 18 faizle 72 ay taksit imkanı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/atb-uyelerine-duyurdu-sgk-ve-bag-kur-borclarina-yuzde-18-faizle-72-ay-taksit/390736",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: kur → Kur"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261206-sgk-ve-bag-kur-borclarina-yuzde-18-faizle-72-ay-taksit-9d502.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-06T11:00:44+03:00",
+   "baslik": "Antalya Sanatçılar Derneği'nde yeni yıl temalı sergi açıldı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/ansanda-yeni-yil-temali-karma-sergi-acildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261206-antalya-sanatcilar-derneginde-yeni-yil-temali-sergi-acildi-11143.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-06T11:01:11+03:00",
+   "baslik": "Manavgat'ta kurt saldırısı: 6 kuzu telef oldu",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-kurtlarin-saldirisina-ugrayan-6-kuzu-telef-oldu-119542878",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261206-manavgatta-kurt-saldirisi-6-kuzu-telef-oldu-85764.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "9bd2e52e97b7a156",
+    "puan": 8,
+    "gerekce": "Haberin konusuna uygun olarak ahır ortamını ve kuzuları net bir şekilde göstermektedir.",
+    "gorunen": "Ahır girişinde duran koyunlar ve sevimli kuzular.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-06T11:01:37+03:00",
+   "baslik": "Karayolları'nın arama kurtarma ekipleri AFAD akreditasyonunu tamamladı",
+   "dosya": "20261205-karayollarinin-arama-kurtarma-ekipleri-afad-akreditasyonunu-c904d.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
