@@ -2,8 +2,6 @@
 title: Antalya'da düzenlenen COP31 zirvesine uluslararası kuruluşlardan teşekkür
 date: '2026-12-06T11:22:06+03:00'
 ozet: Türkiye'nin ev sahipliğinde Antalya'da gerçekleştirilen COP31 zirvesi, Birleşmiş Milletler ve uluslararası kuruluşlardan tam not aldı.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler: []
@@ -14,24 +12,31 @@ gorsel_sinif: iklim
 onem: 5
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: gercek
 gorsel_secim:
-  tur: kategori
+  tur: gercek
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Antalya Büyükşehir Belediyesi meclis salonunda düzenlenen toplantı ve katılımcılar.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 10/10: Haberin konusu olan Antalya''daki zirveyi, mekânı ve katılımcıları doğrudan göstermektedir.'
+  surum: b2
   konu_imza: 715bebc66877
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/kurum/7c8648cbbc9ce17e.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 10
+    esik: 7
+    gerekce: Haberin konusu olan Antalya'daki zirveyi, mekânı ve katılımcıları doğrudan göstermektedir.
+    tarih: '2026-12-06T13:34:45+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,31 +44,9 @@ otomatik: true
 yz: true
 kaynak: Uzmanpara
 kaynak_url: https://uzmanpara.milliyet.com.tr/uzmanpara/bm-ve-uluslararasi-kuruluslardan-turkiyeye-cop31-tesekkuru-7715291
-bekleme:
-  ilk: '2026-12-06T11:30:51+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T13:30:51+03:00'
-  brief:
-    ana_konu: Antalya'da gerçekleştirilen COP31 iklim zirvesi
-    olmasi_gereken:
-    - konferans salonu
-    - uluslararası bayraklar
-    varliklar:
-    - ad: Antalya
-      tur: mekan
-    kacinilacaklar:
-    - sokak gösterisi
-    - protesto
-    sorgular_en:
-    - UN climate summit conference hall
-    - international climate conference
-    sorgular_tr:
-    - iklim zirvesi konferans salonu
-    - Antalya zirve
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796545326
+gorsel: /images/kurum/7c8648cbbc9ce17e.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 60%
 ---
 İklim değişikliğiyle mücadele alanındaki en kapsamlı küresel etkinlik olan COP31, Türkiye'nin ev sahipliğinde ve başkanlığında Antalya'da tamamlandı. Ülke tarihindeki en büyük uluslararası toplantı olma özelliğini taşıyan zirveye çok sayıda ülkeden delege ve ziyaretçi katılım sağladı.
 

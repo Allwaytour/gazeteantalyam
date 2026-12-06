@@ -42,8 +42,8 @@ kaynak: Haberci TV
 kaynak_url: https://www.habercitv.com.tr/manavgatta-il-olma-seferberligi-siyaset-ve-sivil-toplum-bir-araya-geldi
 bekleme:
   ilk: '2026-12-06T11:31:47+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T13:31:47+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T17:31:47+03:00'
   brief:
     ana_konu: Manavgat'ın il olması için düzenlenen istişare toplantısı
     olmasi_gereken:

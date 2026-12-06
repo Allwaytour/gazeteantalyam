@@ -44,8 +44,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalya-tarimi-latin-amerikaya-aciliyor-4-firma-meksikadaki-fuara-katildi
 bekleme:
   ilk: '2026-12-06T07:00:09+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T13:00:09+03:00'
+  deneme: 2
+  sonraki: '2026-12-06T19:00:09+03:00'
   brief:
     ana_konu: Antalyalı firmaların Meksika'daki tarım fuarına katılımı
     olmasi_gereken:

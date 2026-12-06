@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/atb-uyelerine-duyurdu-sgk-ve-bag-kur-borclarina-yuzde-18-faizle-72-ay-taksit/390736
 bekleme:
   ilk: '2026-12-06T11:00:38+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T13:00:38+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T17:00:38+03:00'
   brief:
     ana_konu: SGK ve Bağ-Kur borçları için yeni taksitlendirme düzenlemesi
     olmasi_gereken:
