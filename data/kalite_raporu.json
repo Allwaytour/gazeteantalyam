@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T03:11:24+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-11-27T03:41:30+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7048,95 +7035,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-07T01:31:17+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 3,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-04T20:58:03+03:00",
-   "baslik": "Kemer'de Kuzdere Mahallesi'ne yeni park kazandırıldı",
-   "kaynak": "Aksaray Haberleri",
-   "kaynak_url": "https://www.aksarayhaberleri.gen.tr/kuzdere-mahallesine-yeni-park-cocuklarin-mutlulugu-gorulmeye-deger/27387",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261204-kemerde-kuzdere-mahallesine-yeni-park-kazandirildi-eb278.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "ea9354ad05bcdf54",
-    "puan": 9,
-    "gerekce": "Haberin konusu olan çocuk parkı ve oyun grubunu net bir şekilde yansıtıyor.",
-    "gorunen": "Çocuk parkında yaylı araba oyuncağı.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-04T20:58:51+03:00",
-   "baslik": "Alanya'da arkadaşının evinden saat çaldığı iddia edilen şüpheli tutuklandı",
-   "kaynak": "Alanya Gazetesi",
-   "kaynak_url": "https://www.alanyagazetesi.com.tr/alanya-da-misafirlige-gittigi-arkadasinin-saatini-calan-supheli-tutuklandi-4448",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-alanyada-arkadasinin-evinden-saat-caldigi-iddia-edilen-35b59.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-04T20:59:05+03:00",
-   "baslik": "Antalya'daki Vahap Restaurant'a Michelin'den Bib Gourmand ödülü",
-   "kaynak": "DHA | Demirören Haber Ajansı",
-   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/vahap-restauranta-michelinden-bib-gourmand-od-2994109",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-antalyadaki-vahap-restauranta-michelinden-bib-gourmand-odulu-aa89d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-04T20:59:47+03:00",
-   "baslik": "Alanya'daki turistik tesiste 1,5 milyar liralık dönüşüm projesi",
-   "kaynak": "Turizm Ajansı",
-   "kaynak_url": "https://www.turizmajansi.com/haber/alanya-nin-luks-otelinde-milyarlik-degisim-basliyor-h74977",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261204-alanyadaki-turistik-tesiste-1-5-milyar-liralik-donusum-fa47c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "ee45c28c5cd7bfc0",
-    "puan": 7,
-    "gerekce": "Turistik tesis ve tatil atmosferini başarıyla yansıtıyor, haberin içeriğiyle uyumlu.",
-    "gorunen": "Bir otel balkonundan görünen plaj ve içecekler.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-04T21:01:26+03:00",
    "baslik": "Babacan'dan Antalya'daki COP31 zirvesinin maliyeti için açıklama çağrısı",
@@ -12407,6 +12321,49 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 04:32)"
+  },
+  {
+   "tarih": "2026-12-07T01:31:32+03:00",
+   "baslik": "Alanya'da inşaat başvurularında büyük düşüş",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/insaat-yatirimlari-dibe-vurdu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-alanyada-insaat-basvurularinda-buyuk-dusus-8bae8.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-07T01:31:46+03:00",
+   "baslik": "Antalya'daki COP31 zirvesi'nde 46 karar oy birliğiyle kabul edildi",
+   "dosya": "20261206-antalyadaki-cop31-zirvesinde-46-karar-oy-birligiyle-kabul-e802c.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T01:31:46+03:00",
+   "baslik": "Kepez'de özel çocukların annelerinden gelen mektuplar duygulandırdı",
+   "dosya": "20261206-kepezde-ozel-cocuklarin-annelerinden-gelen-mektuplar-fe0ec.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T01:31:46+03:00",
+   "baslik": "Kepez'de silahlı saldırı: Boşanma aşamasındaki eşini yaraladı",
+   "dosya": "20261206-kepezde-silahli-saldiri-bosanma-asamasindaki-esini-yaraladi-befee.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
