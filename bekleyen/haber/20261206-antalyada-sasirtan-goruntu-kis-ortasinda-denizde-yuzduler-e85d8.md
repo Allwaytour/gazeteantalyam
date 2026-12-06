@@ -41,8 +41,8 @@ kaynak: Milliyet
 kaynak_url: https://www.milliyet.com.tr/gundem/turkiye-kara-teslim-oldu-antalyada-sasirtan-goruntu-kisin-ortasinda-denize-girdiler-7715414
 bekleme:
   ilk: '2026-12-06T14:38:05+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T20:38:05+03:00'
+  deneme: 2
+  sonraki: '2026-12-07T02:38:05+03:00'
   brief:
     ana_konu: Antalya'da kış gününde sahile gidenler ve denize girenler
     olmasi_gereken:

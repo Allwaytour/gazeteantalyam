@@ -42,8 +42,8 @@ kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/tecil-faizinde-indirim-mevcut-borclari-da-kapsiyor/562526
 bekleme:
   ilk: '2026-12-06T15:01:30+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T21:01:30+03:00'
+  deneme: 2
+  sonraki: '2026-12-07T03:01:30+03:00'
   brief:
     ana_konu: Sosyal Güvenlik Kurumu'nun prim borçları tecil faizi indirimi ve taksitlendirme düzenlemesi
     olmasi_gereken:

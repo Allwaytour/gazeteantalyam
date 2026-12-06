@@ -42,8 +42,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanyada-ozel-cocuklardan-unutulmaz-gun
 bekleme:
   ilk: '2026-12-06T14:38:55+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T20:38:55+03:00'
+  deneme: 2
+  sonraki: '2026-12-07T02:38:55+03:00'
   brief:
     ana_konu: Alanya'da özel eğitim öğrencilerinin katıldığı eğlence programı.
     olmasi_gereken:
