@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T04:11:30+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-11-27T04:41:34+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7048,61 +7035,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-07T02:31:19+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 2,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-04T21:02:48+03:00",
-   "baslik": "Antalya'da veteriner hekimler Tuvecca Kongresi'nde bir araya geldi",
-   "dosya": "20261204-antalyada-veteriner-hekimler-tuvecca-kongresinde-bir-araya-165b3.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-04T21:02:48+03:00",
-   "baslik": "Kadem Özbay'dan okul binalarının deprem güvenliği için denetim çağrısı",
-   "dosya": "20261204-kadem-ozbaydan-okul-binalarinin-deprem-guvenligi-icin-7de02.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-04T21:29:13+03:00",
-   "baslik": "Elmalı belediye meclis üyeleri Yeni Parti'ye katıldı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/elmalida-7-belediye-meclis-uyesi-yeni-partiye-katildi/390660",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: YENİ → Yeni",
-     "spot: YENİ → Yeni",
-     "metin: YENİ → Yeni",
-     "metin: YENİ → Yeni",
-     "metin: YENİ → Yeni",
-     "etiket: YENİ Parti → Yeni Parti"
-    ],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Elmalı Belediye Meclis üyeleri Yeni Parti'ye katıldı → Elmalı belediye meclis üyeleri Yeni Parti'ye katıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-elmali-belediye-meclis-uyeleri-yeni-partiye-katildi-902ed.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-04T21:30:51+03:00",
-   "baslik": "Alanya'da kış dönemi Ankara uçuşları için beklenti sürüyor",
-   "dosya": "20261204-alanyada-kis-donemi-ankara-ucuslari-icin-beklenti-suruyor-aceef.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:30)"
-  },
   {
    "tarih": "2026-12-04T21:30:51+03:00",
    "baslik": "Antalya'da tıp dünyası geleneksel ve modern yöntemleri buluşturdu",
@@ -12350,6 +12298,38 @@
    "tarih": "2026-12-07T02:01:28+03:00",
    "baslik": "Prof. dr. Ömer Küçük'ten soya tüketimi ve kanser araştırması açıklaması",
    "dosya": "20261206-prof-dr-omer-kucukten-soya-tuketimi-ve-kanser-arastirmasi-c0c8d.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T02:31:34+03:00",
+   "baslik": "Alara Çayı'ndaki HES projesi için iptal kararı",
+   "dosya": "20261206-alara-cayindaki-hes-projesi-icin-iptal-karari-2fc09.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:31)"
+  },
+  {
+   "tarih": "2026-12-07T02:31:34+03:00",
+   "baslik": "Osman Özköylü'den Antalyaspor'a destek çağrısı",
+   "dosya": "20261206-osman-ozkoyluden-antalyaspora-destek-cagrisi-2aeb4.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:02)"
+  },
+  {
+   "tarih": "2026-12-07T02:31:34+03:00",
+   "baslik": "Sağlık Bakanı Memişoğlu Antalya'da geleneksel tıp kongresinde konuştu",
+   "dosya": "20261206-saglik-bakani-memisoglu-antalyada-geleneksel-tip-kongresinde-2b0c7.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T02:31:34+03:00",
+   "baslik": "Serik'te Ülkü Ocakları yeni hizmet binasının açılışı yapıldı",
+   "dosya": "20261206-serikte-ulku-ocaklari-yeni-hizmet-binasinin-acilisi-yapildi-64763.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
