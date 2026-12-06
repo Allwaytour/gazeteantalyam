@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-sebze-ve-meyve-fiyatlari-belli-oldu/390710
 bekleme:
   ilk: '2026-12-06T06:30:12+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T08:30:12+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T12:30:12+03:00'
   brief:
     ana_konu: Antalya Toptancı Hali'ndeki sebze ve meyve fiyatlarının açıklanması
     olmasi_gereken:
