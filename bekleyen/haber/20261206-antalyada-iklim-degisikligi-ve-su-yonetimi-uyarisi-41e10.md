@@ -43,8 +43,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalyada-kuraklik-ve-sel-ayni-tablonun-iki-yuzu
 bekleme:
   ilk: '2026-12-06T14:37:52+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T16:37:52+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T20:37:52+03:00'
   brief:
     ana_konu: Akdeniz Üniversitesi öğretim üyesinin iklim değişikliği ve su yönetimi üzerine yaptığı değerlendirmeler.
     olmasi_gereken:

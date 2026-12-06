@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-26T18:40:57+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-11-26T19:10:57+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7051,189 +7036,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-06T17:00:31+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-04T11:57:45+03:00",
-   "baslik": "Serik Belediyesi'nde akraba ataması iddiası tartışma yarattı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/serik/emrah-akbabadan-serik-belediyesinde-akraba-atamasi-iddiasi-liyakat-elestirisi/390623",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-serik-belediyesinde-akraba-atamasi-iddiasi-tartisma-yaratti-d76e5.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-04T11:59:35+03:00",
-   "baslik": "Antalya Havalimanı'nda yiyecek içecek otomatları için ihale düzenlenecek",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-havalimaninda-yiyecek-icecek-otomatlari-ihaleye-cikiyor/390622",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261204-antalya-havalimaninda-yiyecek-icecek-otomatlari-icin-ihale-a5862.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "d13d6538f455cdf0",
-    "puan": 7,
-    "gerekce": "Haberin konusu olan otomatları açıkça gösteriyor fakat havalimanı terminali olduğu net anlaşılmıyor.",
-    "gorunen": "Kapalı alanda sıralanmış içecek ve yiyecek otomatları.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-04T11:59:54+03:00",
-   "baslik": "Manavgat turizm sektörüyle 18 yılda 140 bin göç aldı",
-   "kaynak": "Türkiye Turizm",
-   "kaynak_url": "https://www.turkiyeturizm.com/manavgat-turizm-ile-18-yilda-140-bin-goc-aldi-82222h.htm",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261204-manavgat-turizm-sektoruyle-18-yilda-140-bin-goc-aldi-0aef6.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "113ceac03e38da75",
-    "puan": 8,
-    "gerekce": "Brief'teki Manavgat manzarası şartına uygun, yöreyi doğrudan tanıtan kaliteli bir görsel.",
-    "gorunen": "Manavgat Irmağı ve üzerindeki sarı köprü akşam manzarası.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-04T12:00:51+03:00",
-   "baslik": "Bakan Tekin'den Antalya'da okul ziyareti",
-   "kaynak": "MEB",
-   "kaynak_url": "https://www.meb.gov.tr/bakan-tekinden-antalyada-ogrenci-ve-ogretmenlere-surpriz-ziyaret/haber/42761/tr",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-bakan-tekinden-antalyada-okul-ziyareti-aaed6.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-04T12:28:53+03:00",
-   "baslik": "Antalya'da Aktif Yaşlı Merkezi 1.600 üyeyi buluşturuyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-aktif-yasli-merkezi-ilgi-goruyor-11-kurs-1600-uye/390626",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
-   },
-   "dosya": "karantina/haber/20261204-antalyada-aktif-yasli-merkezi-1-600-uyeyi-bulusturuyor-5e465.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-04T12:58:48+03:00",
-   "baslik": "Bakan Tekin Serik'te eğitim sempozyumunda konuştu",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/milli-egitim-bakani-tekin-5-antalya-egitim-sempozyumunda-konustu-119541283",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Milli → Millî",
-     "metin: milli → millî",
-     "etiket: Milli Eğitim Bakanlığı → Millî Eğitim Bakanlığı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261204-bakan-tekin-serikte-egitim-sempozyumunda-konustu-b9623.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "45bcd8acc52d78e6",
-    "puan": 7,
-    "gerekce": "Brief'teki kürsü ve mikrofon şartını karşılıyor, konuşma haberleri için uygun bir detay görseli.",
-    "gorunen": "Kürsüye monte edilmiş profesyonel bir konferans mikrofonu",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-04T13:00:41+03:00",
-   "baslik": "Başkan Uysal, özel bireylerle birlikte sabun üretimine katıldı",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/baskan-uysal-ozel-bireylerle-uretime-katildi-119541278",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261204-baskan-uysal-ozel-bireylerle-birlikte-sabun-uretimine-a6da6.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "2716db63c514b79a",
-    "puan": 10,
-    "gerekce": "Haberin konusu, etkinliği ve kişileri birebir ve eksiksiz yansıtıyor, kurumsal kaynaklı resmi haber fotoğrafı.",
-    "gorunen": "Muratpaşa Belediye Başkanı Ümit Uysal ve özel bireyler sabun atölyesinde toplu halde poz veriyor.",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-04T13:27:56+03:00",
-   "baslik": "Alanya'da Sır Restoran'dan müzikli ve lezzetli eğlence gecesi",
-   "kaynak": "Bölge Gündemi",
-   "kaynak_url": "https://www.bolgegundemi.com/antalya/sir-restoran-alanyada-eglence-dolu-bir-geceye-imza-atti-250911.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261204-alanyada-sir-restorandan-muzikli-ve-lezzetli-eglence-gecesi-6c451.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "e30b2bb65c9ae037",
-    "puan": 8,
-    "gerekce": "Canlı müzik sunulan bir restoran ortamını ve sahne performansını çok iyi yansıtıyor.",
-    "gorunen": "Sahneye sahip restoranda gitar çalan müzisyen",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-04T13:29:53+03:00",
    "baslik": "Antalyaspor maçı öncesi Muğlaspor'dan taraftara destek çağrısı",
@@ -12751,6 +12569,94 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 20:02)"
+  },
+  {
+   "tarih": "2026-12-06T17:00:56+03:00",
+   "baslik": "Antalya'da feci kaza: Öğrencisini andığı yerde can verdi",
+   "kaynak": "A Haber",
+   "kaynak_url": "https://www.ahaber.com.tr/yasam/2026/12/06/antalya-gazipasada-ogretmen-mehmet-saritas-motosiklet-kazasinda-oldu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: hakimiyetini → hâkimiyetini"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261206-antalyada-feci-kaza-ogrencisini-andigi-yerde-can-verdi-e7a33.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-06T17:01:49+03:00",
+   "baslik": "Manavgat'ın yatırım ve hizmet talepleri TBMM'de milletvekillerine iletildi",
+   "kaynak": "Yeşil Afşin Gazetesi",
+   "kaynak_url": "https://www.yesilafsin.com/manavgatin-yatirim-ve-hizmet-talepleri-tbmmde-milletvekillerine-iletildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261206-manavgatin-yatirim-ve-hizmet-talepleri-tbmmde-32145.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-06T17:02:03+03:00",
+   "baslik": "Alanya'da özel çocuklardan unutulmaz gün",
+   "dosya": "20261206-alanyada-ozel-cocuklardan-unutulmaz-gun-4c64c.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:38)"
+  },
+  {
+   "tarih": "2026-12-06T17:02:03+03:00",
+   "baslik": "Antalya'da iklim değişikliği ve su yönetimi uyarısı",
+   "dosya": "20261206-antalyada-iklim-degisikligi-ve-su-yonetimi-uyarisi-41e10.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:37)"
+  },
+  {
+   "tarih": "2026-12-06T17:02:03+03:00",
+   "baslik": "Antalya'da şaşırtan görüntü: Kış ortasında denizde yüzdüler",
+   "dosya": "20261206-antalyada-sasirtan-goruntu-kis-ortasinda-denizde-yuzduler-e85d8.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:38)"
+  },
+  {
+   "tarih": "2026-12-06T17:02:03+03:00",
+   "baslik": "Belediye-İş'ten asgari ücret komisyonu yapısına eleştiri",
+   "dosya": "20261206-belediye-isten-asgari-ucret-komisyonu-yapisina-elestiri-ae6d0.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 14 column 7 (char 282)",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-06T17:02:03+03:00",
+   "baslik": "SGK prim borçları için tecil faizi indirildi ve taksit imkânı geldi",
+   "dosya": "20261206-sgk-prim-borclari-icin-tecil-faizi-indirildi-ve-taksit-97c08.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 22 column 7 (char 514)",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-06T17:02:03+03:00",
+   "baslik": "SGK ve Bağ-Kur borçlarına yüzde 18 faizle 72 ay taksit imkanı",
+   "dosya": "20261206-sgk-ve-bag-kur-borclarina-yuzde-18-faizle-72-ay-taksit-9d502.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:00)"
   }
  ]
 }
