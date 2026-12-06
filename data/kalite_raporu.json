@@ -7015,25 +7015,24 @@
    ],
    "ort_gorsel_puani": 9.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-06T14:30:20+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-03T23:56:44+03:00",
-   "baslik": "Alanya Belediyesporlu millilerden Futnet Dünya Şampiyonası'nda büyük başarı",
-   "dosya": "20261203-alanya-belediyesporlu-millilerden-futnet-dunya-473b6.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-03T23:56:44+03:00",
-   "baslik": "Antalya'da eski Kipa AVM arazisinin imar planı değişikliğine yargıdan iptal",
-   "dosya": "20261203-antalyada-eski-kipa-avm-arazisinin-imar-plani-degisikligine-a1fb9.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:56)"
-  },
   {
    "tarih": "2026-12-03T23:56:44+03:00",
    "baslik": "Antalya'da kasım ayı asayiş verileri açıklandı: 5 bin 330 kişi yakalandı",
@@ -12507,6 +12506,54 @@
    "durum": "gorsel_bekliyor",
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-06T14:30:47+03:00",
+   "baslik": "Antalya'da güneşli hafta sonu sahilde renkli görüntüler oluşturdu",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-kimi-montla-oturdu-kimi-denize-girdi/390757",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261206-antalyada-gunesli-hafta-sonu-sahilde-renkli-goruntuler-7b644.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "bfa909bb6e5af66c",
+    "puan": 9,
+    "gerekce": "Antalya'nın ikonik sahil ve dağ silüetini tam olarak gösteriyor, haberle birebir uyumlu.",
+    "gorunen": "Antalya Konyaaltı Sahili ve arkasındaki dağların genel manzarası",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-06T14:31:02+03:00",
+   "baslik": "Akseki-Seydişehir karayolunda kar yağışı ve buzlanma uyarısı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/foto-galeri/akseki/antalya-konya-yolunda-yarpuzdan-seydisehire-kar-yagisi-alacabel-ekipleri-sahada/390755",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261206-akseki-seydisehir-karayolunda-kar-yagisi-ve-buzlanma-uyarisi-2028a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "36d79a132bfc681a",
+    "puan": 8,
+    "gerekce": "Brief'teki karla kaplı yol ve kar küreme aracı unsurlarını net bir şekilde gösteriyor, habere çok uygun.",
+    "gorunen": "Karlı yolda ilerleyen kar küreme ve tuzlama aracı ile bir otomobil",
+    "taninir_yuz": false,
+    "cekim_yili": ""
    }
   }
  ]
