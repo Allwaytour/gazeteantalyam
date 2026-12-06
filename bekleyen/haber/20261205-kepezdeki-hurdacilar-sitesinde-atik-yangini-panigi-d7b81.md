@@ -41,8 +41,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/antalyadaki-bos-arazide-cikan-yangin-kokuya-neden-oldu
 bekleme:
   ilk: '2026-12-05T22:29:30+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T04:29:30+03:00'
+  deneme: 2
+  sonraki: '2026-12-06T10:29:30+03:00'
   brief:
     ana_konu: Hurdacılar Sitesi'ndeki boş arazide çıkan atık yangını
     olmasi_gereken:
