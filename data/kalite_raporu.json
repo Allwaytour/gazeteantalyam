@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T03:41:30+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-11-27T04:11:30+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7048,52 +7035,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-07T02:01:16+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 4,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-04T21:01:26+03:00",
-   "baslik": "Babacan'dan Antalya'daki COP31 zirvesinin maliyeti için açıklama çağrısı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/700-milyon-dolarlik-cop31-babacandan-iktidara-antalya-sorusu/390615",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-babacandan-antalyadaki-cop31-zirvesinin-maliyeti-icin-583ed.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-04T21:02:48+03:00",
-   "baslik": "Alanya Muhtarlar Derneği'nde erken seçim tartışması",
-   "dosya": "20261204-alanya-muhtarlar-derneginde-erken-secim-tartismasi-a8a4b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:29)"
-  },
-  {
-   "tarih": "2026-12-04T21:02:48+03:00",
-   "baslik": "Antalya Denizlililer Derneğinden tiyatro buluşması",
-   "dosya": "20261204-antalya-denizlililer-derneginden-tiyatro-bulusmasi-94446.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:30)"
-  },
-  {
-   "tarih": "2026-12-04T21:02:48+03:00",
-   "baslik": "Antalya siyasetinde parti değişikliği tartışması sürüyor",
-   "dosya": "20261204-antalya-siyasetinde-parti-degisikligi-tartismasi-suruyor-cf9ec.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:28)"
-  },
   {
    "tarih": "2026-12-04T21:02:48+03:00",
    "baslik": "Antalya'da veteriner hekimler Tuvecca Kongresi'nde bir araya geldi",
@@ -12361,6 +12318,38 @@
    "tarih": "2026-12-07T01:31:46+03:00",
    "baslik": "Kepez'de silahlı saldırı: Boşanma aşamasındaki eşini yaraladı",
    "dosya": "20261206-kepezde-silahli-saldiri-bosanma-asamasindaki-esini-yaraladi-befee.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T02:01:28+03:00",
+   "baslik": "Antalya'da eşini vuran kişinin cenazesi İstanbul'a gönderildi",
+   "dosya": "20261206-antalyada-esini-vuran-kisinin-cenazesi-istanbula-gonderildi-f880a.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T02:01:28+03:00",
+   "baslik": "Antalya'da Hasan Kıyafet ve Çetin Uygur için anma mesajı",
+   "dosya": "20261206-antalyada-hasan-kiyafet-ve-cetin-uygur-icin-anma-mesaji-6b527.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T02:01:28+03:00",
+   "baslik": "Antalya'da işçilerden vergi adaleti için imza kampanyası",
+   "dosya": "20261206-antalyada-iscilerden-vergi-adaleti-icin-imza-kampanyasi-bb344.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T02:01:28+03:00",
+   "baslik": "Prof. dr. Ömer Küçük'ten soya tüketimi ve kanser araştırması açıklaması",
+   "dosya": "20261206-prof-dr-omer-kucukten-soya-tuketimi-ve-kanser-arastirmasi-c0c8d.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
