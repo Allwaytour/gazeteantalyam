@@ -43,8 +43,8 @@ kaynak: Haber Kenti
 kaynak_url: https://www.haberkenti.com/ozkoyluden-antalyaya-destek-cagrisi-antalyasporun-dagilmasina-izin-vermeyecegiz
 bekleme:
   ilk: '2026-12-06T20:02:07+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T22:02:07+03:00'
+  deneme: 1
+  sonraki: '2026-12-07T02:02:07+03:00'
   brief:
     ana_konu: Antalyaspor Teknik Direktörü Osman Özköylü'nün maç sonu basın açıklaması.
     olmasi_gereken:
