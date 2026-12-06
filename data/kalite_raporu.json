@@ -6890,17 +6890,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-06T10:30:05+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-03T20:30:21+03:00",
-   "baslik": "Alanya Üniversitesi'nde Uzak Doğu mutfağı eğitimi",
-   "dosya": "20261203-alanya-universitesinde-uzak-dogu-mutfagi-egitimi-2e104.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-03T20:59:44+03:00",
    "baslik": "Alanya Esnaf Odası'ndan mali müşavirlere ortak akıl ziyareti",
@@ -12120,6 +12125,14 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 13:00)"
+  },
+  {
+   "tarih": "2026-12-06T10:30:21+03:00",
+   "baslik": "Kepez'deki Hurdacılar Sitesi'nde atık yangını paniği",
+   "dosya": "20261205-kepezdeki-hurdacilar-sitesinde-atik-yangini-panigi-d7b81.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
