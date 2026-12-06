@@ -42,8 +42,8 @@ kaynak: Afyon Star Haber
 kaynak_url: https://www.afyonstarhaber.com/1923-afyonspor-bugun-gazipasa-belediyespor-u-konuk-ediyor-iste-mac-saati-ve-hakemler/410956/
 bekleme:
   ilk: '2026-12-06T16:02:05+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T18:02:05+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T22:02:05+03:00'
   brief:
     ana_konu: 1923 Afyonspor ile Gazipaşa Belediyespor arasındaki futbol maçı.
     olmasi_gereken:

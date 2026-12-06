@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-26T19:41:03+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-11-26T20:10:54+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7049,148 +7036,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-06T18:00:43+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.67,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-04T13:58:14+03:00",
-   "baslik": "Antalya'da eğitim sempozyumu başladı: Bakan Tekin'den Maarif Modeli vurgusu",
-   "kaynak": "Aksu TV Haber",
-   "kaynak_url": "https://www.aksutvhaber.net/5-antalya-egitim-sempozyumu-basladi-bakan-tekin-pisa-basarisini-ve-maarif-modelini-anlatti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: Milli → Millî",
-     "metin: Milli → Millî",
-     "metin: milli → millî",
-     "etiket: Milli Eğitim Bakanlığı → Millî Eğitim Bakanlığı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261204-antalyada-egitim-sempozyumu-basladi-bakan-tekinden-maarif-55be8.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "cc0cc2fa89bc766b",
-    "puan": 7,
-    "gerekce": "Sempozyum için uygun bir salon ortamını net şekilde yansıtıyor.",
-    "gorunen": "Düzenli koltukları olan büyük bir konferans veya seminer salonu.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-04T13:59:45+03:00",
-   "baslik": "Asgari ücret komisyonu yapısı değişmezse masaya oturmayacağız",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/iscinin-yer-almadigi-masaya-oturmayacagiz",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-asgari-ucret-komisyonu-yapisi-degismezse-masaya-814c9.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-04T13:59:58+03:00",
-   "baslik": "Havalimanında bagaj arabası depozitosunu alamayan yolculara uyarı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/ucretsiz-hizmet-ucretli-magduriyet",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261204-havalimaninda-bagaj-arabasi-depozitosunu-alamayan-yolculara-9c306.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "ce01fc574c8fedb9",
-    "puan": 9,
-    "gerekce": "Havalimanı terminalini ve bagaj arabalarını tam olarak göstererek habere mükemmel uyum sağlıyor.",
-    "gorunen": "Havalimanı terminalinde düzenli dizilmiş bagaj arabaları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-04T14:00:21+03:00",
-   "baslik": "Konyaaltı Belediyesi'nden Doyran'da patlıcan şenliği",
-   "dosya": "20261204-konyaalti-belediyesinden-doyranda-patlican-senligi-3cd9c.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-04T14:00:21+03:00",
-   "baslik": "Serik Belediyesi'nde akraba ataması iddiası tartışma yarattı",
-   "dosya": "20261204-serik-belediyesinde-akraba-atamasi-iddiasi-tartisma-yaratti-d76e5.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:59)"
-  },
-  {
-   "tarih": "2026-12-04T14:27:09+03:00",
-   "baslik": "Antalya Kültür Sanat'ta yemek ve sanat buluşması",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/sanat-tarihinde-sofra-ve-lezzet",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261204-antalya-kultur-sanatta-yemek-ve-sanat-bulusmasi-787cc.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "8c48afe4b2e3983f",
-    "puan": 9,
-    "gerekce": "Sergi salonu ve tabloları birebir gösteren, haberin atmosferine en uygun görsellerden biri.",
-    "gorunen": "Sanat galerisinde tabloları inceleyen bir ziyaretçi.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-04T14:28:33+03:00",
-   "baslik": "Antalya Denizlililer Derneğinden tiyatro buluşması",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/hemserilerine-alkis-yagdirdilar",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-antalya-denizlililer-derneginden-tiyatro-bulusmasi-94446.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-04T14:30:46+03:00",
-   "baslik": "Bakan Tekin'den Antalya'da okul ziyareti",
-   "dosya": "20261204-bakan-tekinden-antalyada-okul-ziyareti-aaed6.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:00)"
-  },
   {
    "tarih": "2026-12-04T14:30:46+03:00",
    "baslik": "Konyaaltı Belediyesi'nden Doyran'da patlıcan şenliği",
@@ -12644,6 +12507,122 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 21:01)"
+  },
+  {
+   "tarih": "2026-12-06T18:01:05+03:00",
+   "baslik": "Kaş Doğantaş Göleti projesi için hammadde ocağı ÇED süreci başladı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/kas/kas-dogantas-goleti-icin-patlatmali-tas-ocagina-ced-sureci-basladi-orman-vasifli-parselde-405-hektarlik-proje/390767",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261206-kas-dogantas-goleti-projesi-icin-hammadde-ocagi-ced-sureci-e30dd.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a45442ea41098656",
+    "puan": 7,
+    "gerekce": "Brief'teki baraj sahası ile uyumlu ancak karlı dağlar Kaş coğrafyasına pek uymuyor.",
+    "gorunen": "Karlı dağlar arasında bir baraj gölü manzarası.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-06T18:02:09+03:00",
+   "baslik": "Alanya dahil Antalya'nın 12 ilçesi için kuvvetli rüzgâr uyarısı",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyaya-sari-kodlu-uyari",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: rüzgar → rüzgâr",
+     "metin: rüzgar → rüzgâr",
+     "metin: rüzgar → rüzgâr"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261206-alanya-dahil-antalyanin-12-ilcesi-icin-kuvvetli-ruzgar-dd63d.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "9ff4a08106ca4516",
+    "puan": 9,
+    "gerekce": "Alanya'nın iklimine uygun palmiye ağacının şiddetli rüzgarda savrulması haberi kusursuz yansıtıyor.",
+    "gorunen": "Şiddetli rüzgârda sağa sola savrulan palmiye ağacı",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-06T18:02:24+03:00",
+   "baslik": "Antalya genelinde kış dönemi larva ve haşere mücadelesi sürüyor",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/antalyada-1600-personel-sahada",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261206-antalya-genelinde-kis-donemi-larva-ve-hasere-mucadelesi-2c8a6.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "6f0740691f175073",
+    "puan": 7,
+    "gerekce": "Haberin konusu olan ilaçlama faaliyetini ve ekipmanını açıkça gösteriyor, okuru yanıltmıyor.",
+    "gorunen": "Çimenlik alanda sırt pompasıyla ilaçlama yapan bir görevli.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-06T18:03:48+03:00",
+   "baslik": "Antalyaspor'un gündemindeki Mbaye Diagne transferinde son durum",
+   "dosya": "20261206-antalyasporun-gundemindeki-mbaye-diagne-transferinde-son-022d0.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:32)"
+  },
+  {
+   "tarih": "2026-12-06T18:03:48+03:00",
+   "baslik": "Gazipaşa Belediyespor bugün 1923 Afyonspor'a konuk oluyor",
+   "dosya": "20261206-gazipasa-belediyespor-bugun-1923-afyonspora-konuk-oluyor-c7ad2.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:02)"
+  },
+  {
+   "tarih": "2026-12-06T18:03:48+03:00",
+   "baslik": "Manavgat heyetinden Ankara'da kritik yatırım ve proje temasları",
+   "dosya": "20261206-manavgat-heyetinden-ankarada-kritik-yatirim-ve-proje-9dd59.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:00)"
+  },
+  {
+   "tarih": "2026-12-06T18:03:48+03:00",
+   "baslik": "Manavgat'ın il olması için ikinci istişare toplantısı yapıldı",
+   "dosya": "20261206-manavgatin-il-olmasi-icin-ikinci-istisare-toplantisi-yapildi-097e7.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:31)"
+  },
+  {
+   "tarih": "2026-12-06T18:03:48+03:00",
+   "baslik": "MHP Alanya ilçe teşkilatına ziyaret gerçekleştirildi",
+   "dosya": "20261206-mhp-alanya-ilce-teskilatina-ziyaret-gerceklestirildi-6bea2.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:01)"
   }
  ]
 }

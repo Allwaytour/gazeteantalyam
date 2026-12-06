@@ -43,8 +43,8 @@ kaynak: Van Bölge Gazetesi
 kaynak_url: https://www.bolgegazetesivan.com/mbaye-diagne-vanspora-mi-geliyordiagne-neden-amedspordan-ayrildi-ne-kadar-maas-istiyor
 bekleme:
   ilk: '2026-12-06T11:32:08+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T17:32:08+03:00'
+  deneme: 2
+  sonraki: '2026-12-06T23:32:08+03:00'
   brief:
     ana_konu: Mbaye Diagne transfer gündemi
     olmasi_gereken:
