@@ -43,8 +43,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanya-zamanoglu-genclik-merkezinde-ogrenci-bulusmasi
 bekleme:
   ilk: '2026-12-06T16:31:04+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T18:31:04+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T22:31:04+03:00'
   brief:
     ana_konu: Alanya Zamanoğlu Gençlik Merkezi'ni ziyaret eden öğrenciler
     olmasi_gereken:
