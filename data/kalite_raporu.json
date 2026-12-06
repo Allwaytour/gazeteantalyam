@@ -6797,93 +6797,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-06T06:59:44+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 3,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-03T19:26:08+03:00",
-   "baslik": "Southwind Airlines st. petersburg ile İstanbul arasında seferlere başladı",
-   "kaynak": "Gazetem Rusyanin Acilis Sayfasi",
-   "kaynak_url": "https://www.gazetemru.com/yerel/st-petersburgdan-antalyaya-ucan-southwind-airlines-istanbula-da-sefer-baslatti/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Southwind Airlines St. Petersburg ile İstanbul arasında seferlere başladı → Southwind Airlines st. petersburg ile İstanbul arasında seferlere başladı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261203-southwind-airlines-st-petersburg-ile-istanbul-arasinda-ef8fd.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "598f16c409fa8c88",
-    "puan": 7,
-    "gerekce": "Yolcu uçağı ve havalimanı ortamını açıkça gösteriyor, uçuş haberleriyle uyumlu.",
-    "gorunen": "Pistte ilerleyen bir yolcu uçağının önden görünümü",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-03T19:27:55+03:00",
-   "baslik": "Alanya Belediyesporlu millilerden Futnet Dünya Şampiyonası'nda büyük başarı",
-   "dosya": "20261203-alanya-belediyesporlu-millilerden-futnet-dunya-473b6.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:25)"
-  },
-  {
-   "tarih": "2026-12-03T19:27:55+03:00",
-   "baslik": "Kepez'deki okulda geç saatte çıkış tepkisi",
-   "dosya": "20261203-kepezdeki-okulda-gec-saatte-cikis-tepkisi-78eb9.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: Expecting ':' delimiter: line 1 column 219 (char 218)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-03T19:56:53+03:00",
-   "baslik": "Aksu'daki Lumera Hotel projesi için ÇED Olumlu kararı verildi",
-   "kaynak": "Turizm Proje Dergisi",
-   "kaynak_url": "https://www.turizmprojedergisi.com/haber-detay/isyap-ltd-sti-nden-antalya-aksu-ya-lumeral-hotel-projesi/7865",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
-   },
-   "dosya": "karantina/haber/20261203-aksudaki-lumera-hotel-projesi-icin-ced-olumlu-karari-verildi-85bb2.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-03T19:57:12+03:00",
-   "baslik": "Antalya Ispartalılar Derneğinden hastalara destek projesi",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/hastalara-yardim-eli",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261203-antalya-ispartalilar-derneginden-hastalara-destek-projesi-a52cf.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "16961990079c933c",
-    "puan": 8,
-    "gerekce": "Haberin ana unsuru olan tekerlekli sandalyeyi net şekilde gösteriyor, hastane veya doktor ortamı içermiyor.",
-    "gorunen": "Tekerlekli sandalyedeki bir kişinin eli ve sandalyenin tekerleği.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-03T19:58:01+03:00",
    "baslik": "Antalya sanayi sitesinde kadınların sorunlarını anlatan sıra dışı sergi",
@@ -12062,6 +11991,68 @@
    "tarih": "2026-12-06T06:30:21+03:00",
    "baslik": "Zafer Partisi Antalya teşkilatından istifa iddialarına açıklama",
    "dosya": "20261205-zafer-partisi-antalya-teskilatindan-istifa-iddialarina-111d6.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-06T07:00:04+03:00",
+   "baslik": "Antalyalı tarım firmaları Meksika'daki fuarda yeni pazarlar arıyor",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalya-tarimi-latin-amerikaya-aciliyor-4-firma-meksikadaki-fuara-katildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261206-antalyali-tarim-firmalari-meksikadaki-fuarda-yeni-pazarlar-cdcfa.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-06T07:00:17+03:00",
+   "baslik": "Antalya tarımında artan maliyetler üreticiyi topraktan uzaklaştırıyor",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalya-tariminda-alarm-uretici-topragini-terk-ediyor-gida-tehlikede",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261206-antalya-tariminda-artan-maliyetler-ureticiyi-topraktan-a84fc.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-06T07:01:12+03:00",
+   "baslik": "Alanya'da kadınlara seçme ve seçilme hakkı tanınmasının 92. yılı kutlandı",
+   "dosya": "20261205-alanyada-kadinlara-secme-ve-secilme-hakki-taninmasinin-92-0a681.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-06T07:01:12+03:00",
+   "baslik": "Alanyaspor teknik sorumlusu Sivrikaya'dan Amedspor maçı değerlendirmesi",
+   "dosya": "20261205-alanyaspor-teknik-sorumlusu-sivrikayadan-amedspor-maci-34e0d.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-06T07:01:12+03:00",
+   "baslik": "Manavgat'tan il olma yolunda kurumsal adım",
+   "dosya": "20261205-manavgattan-il-olma-yolunda-kurumsal-adim-7081b.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
