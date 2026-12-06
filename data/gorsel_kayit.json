@@ -1,192 +1,5 @@
 [
  {
-  "tarih": "2026-12-02T18:26:25+03:00",
-  "haber": "20261202-alanyada-engelsiz-merkezde-uretim-ve-eglence-bir-arada-c3cf8.md",
-  "baslik": "Alanya'da engelsiz merkezde üretim ve eğlence bir arada",
-  "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "dab455596872e8e9",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261127-kepezde-ozel-bireylere-yonelik-)"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-02T18:28:27+03:00",
-  "haber": "20261202-alanyada-metruk-barakada-yasamini-yitiren-kisi-bulundu-c6990.md",
-  "baslik": "Alanya'da metruk barakada yaşamını yitiren kişi bulundu",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "954db3c412f41a91",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261118-sarayda-yapilan-asayis-uygulama)"
-   },
-   {
-    "id": "b899c97d3f9bf376",
-    "puan": 0,
-    "neden": "puan 0 < 7"
-   },
-   {
-    "id": "0151bdc13bbd6030",
-    "puan": 0,
-    "neden": "puan 0 < 7"
-   },
-   {
-    "id": "2df87508462abb78",
-    "puan": 5,
-    "neden": "puan 5 < 7; kesin ret: kacinilacak"
-   },
-   {
-    "id": "43c7638338e067ef",
-    "puan": 1,
-    "neden": "puan 1 < 7"
-   },
-   {
-    "id": "eed779c1d45e3ad4",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: kacinilacak"
-   },
-   {
-    "id": "d85ba4cdd9a67eb3",
-    "puan": 1,
-    "neden": "puan 1 < 7"
-   },
-   {
-    "id": "2391543d3ff21851",
-    "puan": 0,
-    "neden": "puan 0 < 7"
-   },
-   {
-    "id": "576b71da3ec188e0",
-    "puan": 1,
-    "neden": "puan 1 < 7; kesin ret: baska_sehir, dini_yapi; kesin ret: baska_sehir (istanbul)"
-   },
-   {
-    "id": "fabb12bdbf834324",
-    "puan": 3,
-    "neden": "puan 3 < 7; kesin ret: kacinilacak"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-02T18:28:42+03:00",
-  "haber": "20261202-antalyada-yilbasi-oncesi-gida-ve-alkol-denetimleri-artirildi-45d22.md",
-  "baslik": "Antalya'da yılbaşı öncesi gıda ve alkol denetimleri artırıldı",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "aday_sayisi": 8,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "c1197e0f2ac3c673",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261120-serikte-sekiz-mahalleye-yeni-mu)"
-   },
-   {
-    "id": "c6b455f751088bb1",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261125-kamu-is-il-baskani-acardan-gida)"
-   },
-   {
-    "id": "c8bb635c9693ac16",
-    "puan": 6,
-    "neden": "puan 6 < 7"
-   },
-   {
-    "id": "7d8008ee9d86a56f",
-    "puan": 0,
-    "neden": "puan 0 < 7"
-   },
-   {
-    "id": "c286c09491644bfa",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "98ad187adbbdc99d",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "b44fe07d5097ae02",
-    "puan": 6,
-    "neden": "puan 6 < 7"
-   },
-   {
-    "id": "3f506f059388b679",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-02T18:53:10+03:00",
-  "haber": "20261202-alanyada-saganak-sonrasi-gokyuzunde-cift-gokkusagi-belirdi-6f979.md",
-  "baslik": "Alanya'da sağanak sonrası gökyüzünde çift gökkuşağı belirdi",
-  "sonuc": "seçildi (9/10, pixabay)",
-  "aday_sayisi": 10,
-  "secilen": {
-   "id": "9957e93c70e03579",
-   "puan": 9,
-   "gerekce": "Haberin olayını ve brief'teki çift gökkuşağı unsurunu son derece net gösteriyor.",
-   "gorunen": "Nehir ve yeşil ağaçlar arasında gökyüzünde net bir çift gökkuşağı",
-   "taninir_yuz": false,
-   "cekim_yili": ""
-  },
-  "reddedilen": [
-   {
-    "id": "8024e671515b0f59",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "56bd841f6504637f",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "32aceaabcb0e74e4",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "48b808fbc8083c69",
-    "puan": 8,
-    "neden": "daha yüksek puanlı aday seçildi"
-   },
-   {
-    "id": "67705183f0507b03",
-    "puan": 8,
-    "neden": "daha yüksek puanlı aday seçildi"
-   },
-   {
-    "id": "f48915301e535eba",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "8dd29bfdf1ee4232",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "487728238aad1ea9",
-    "puan": 8,
-    "neden": "daha yüksek puanlı aday seçildi"
-   },
-   {
-    "id": "561eab5da3467cd3",
-    "puan": 8,
-    "neden": "daha yüksek puanlı aday seçildi"
-   }
-  ]
- },
- {
   "tarih": "2026-12-02T18:53:32+03:00",
   "haber": "20261202-antalya-havalimani-otopark-ucretleri-2027-yili-icin-b4910.md",
   "baslik": "Antalya Havalimanı otopark ücretleri 2027 yılı için açıklandı",
@@ -33353,6 +33166,223 @@
     "id": "1c1a9a4e03e4d4c8",
     "puan": 2,
     "neden": "puan 2 < 7; güncel haberde eski/arşiv fotoğrafı"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-06T11:30:17+03:00",
+  "haber": "20261206-antalyada-duzenlenen-cop31-zirvesine-uluslararasi-5cc24.md",
+  "baslik": "Antalya'da düzenlenen COP31 zirvesine uluslararası kuruluşlardan teşekkür",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 9,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "be8c5062081591eb",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261124-antalya-uluslararasi-secim-foru)"
+   },
+   {
+    "id": "ef3c0d4ccf2a6851",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261118-antalyadan-dunyaya-uygulama-oda)"
+   },
+   {
+    "id": "9c3945029aa86bfa",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-cop31in-antalyanin-2027-turizm-)"
+   },
+   {
+    "id": "8419d4437caf67fe",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
+   },
+   {
+    "id": "02d0a36cf8b15445",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
+   },
+   {
+    "id": "373b16c27e43fb9d",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
+   },
+   {
+    "id": "3ff2b14f496eecb0",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-cihat-yayci-antalyada-konustu-t)"
+   },
+   {
+    "id": "5a7f5aa43d8c4c60",
+    "puan": 4,
+    "neden": "puan 4 < 7; kesin ret: logo"
+   },
+   {
+    "id": "979524fc7f1e5955",
+    "puan": 3,
+    "neden": "puan 3 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-06T11:31:02+03:00",
+  "haber": "20261206-antalyadaki-kongrede-tanitildi-bal-arisi-zehrinden-kremler-d29b3.md",
+  "baslik": "Antalya'daki kongrede tanıtıldı: Bal arısı zehrinden kremler 36 ülkede",
+  "sonuc": "seçildi (8/10, pixabay)",
+  "aday_sayisi": 10,
+  "secilen": {
+   "id": "c251ea49004684e2",
+   "puan": 8,
+   "gerekce": "Brief'teki arılar ve arıcılık bağlamını açıkça gösteriyor, haberle doğrudan ilgili.",
+   "gorunen": "Petek üzerinde yoğun şekilde hareket eden bal arıları.",
+   "taninir_yuz": false,
+   "cekim_yili": ""
+  },
+  "reddedilen": [
+   {
+    "id": "fc8cc0e79b4fda55",
+    "puan": 6,
+    "neden": "puan 6 < 7"
+   },
+   {
+    "id": "b271ee3293b0aef9",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "fd9b65d7c36e70e4",
+    "puan": 8,
+    "neden": "daha yüksek puanlı aday seçildi"
+   },
+   {
+    "id": "97776671839f7f5f",
+    "puan": 8,
+    "neden": "daha yüksek puanlı aday seçildi"
+   },
+   {
+    "id": "a832c279bc831a7f",
+    "puan": 7,
+    "neden": "daha yüksek puanlı aday seçildi"
+   },
+   {
+    "id": "545b57c81cf6197b",
+    "puan": 8,
+    "neden": "daha yüksek puanlı aday seçildi"
+   },
+   {
+    "id": "eedc44c7be4a9509",
+    "puan": 7,
+    "neden": "daha yüksek puanlı aday seçildi"
+   },
+   {
+    "id": "aab90c5695d80d0a",
+    "puan": 8,
+    "neden": "daha yüksek puanlı aday seçildi"
+   },
+   {
+    "id": "590593255767ced7",
+    "puan": 8,
+    "neden": "daha yüksek puanlı aday seçildi"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-06T11:31:21+03:00",
+  "haber": "20261206-manavgatin-il-olmasi-icin-ikinci-istisare-toplantisi-yapildi-097e7.md",
+  "baslik": "Manavgat'ın il olması için ikinci istişare toplantısı yapıldı",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 7,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "8419d4437caf67fe",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
+   },
+   {
+    "id": "373b16c27e43fb9d",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
+   },
+   {
+    "id": "02d0a36cf8b15445",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
+   },
+   {
+    "id": "7a2758a938494870",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: baska_sehir"
+   },
+   {
+    "id": "6bfa56a51341331e",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: baska_sehir"
+   },
+   {
+    "id": "3501a93ff123e29c",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: yabanci_kurum"
+   },
+   {
+    "id": "4e83bf16c68c0f57",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-06T11:31:54+03:00",
+  "haber": "20261206-antalyasporun-gundemindeki-mbaye-diagne-transferinde-son-022d0.md",
+  "baslik": "Antalyaspor'un gündemindeki Mbaye Diagne transferinde son durum",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 9,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "a1019a08867dd2a2",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyasporda-juergen-elitim-an)"
+   },
+   {
+    "id": "02c35b97c42dfe7e",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyaspor-maci-oncesi-fethiye)"
+   },
+   {
+    "id": "ce847c6ab5c158e0",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanyaspor-isparta-32-maci-hazi)"
+   },
+   {
+    "id": "4f6113750b60c0d6",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-manavgat-belediyespor-deplasman)"
+   },
+   {
+    "id": "efdd02dc8e336198",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: celiski"
+   },
+   {
+    "id": "106628fdbdc307f6",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: celiski"
+   },
+   {
+    "id": "ae8e61ff48f956b1",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "2ce842ad2df2a37a",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "52673bc3250d5ce9",
+    "puan": 4,
+    "neden": "puan 4 < 7"
    }
   ]
  }
