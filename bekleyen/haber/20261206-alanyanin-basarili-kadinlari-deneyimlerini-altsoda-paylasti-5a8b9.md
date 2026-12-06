@@ -42,8 +42,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyanin-guclu-kadinlari-altsoda-bulustu
 bekleme:
   ilk: '2026-12-06T16:32:11+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T22:32:11+03:00'
+  deneme: 2
+  sonraki: '2026-12-07T04:32:11+03:00'
   brief:
     ana_konu: Alanya'da kadınların iş dünyasındaki başarılarını paylaştığı toplantı
     olmasi_gereken:

@@ -42,8 +42,8 @@ kaynak: Nehir Haber
 kaynak_url: https://www.nehir.net/manavgat-son-dakika-haberleri/manavgat-agd-temsilcisi-gok-ten-acil-eylem-cagrisi-27248750
 bekleme:
   ilk: '2026-12-06T16:32:52+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T22:32:52+03:00'
+  deneme: 2
+  sonraki: '2026-12-07T04:32:52+03:00'
   brief:
     ana_konu: Manavgat'ta düzenlenen basın açıklaması
     olmasi_gereken:

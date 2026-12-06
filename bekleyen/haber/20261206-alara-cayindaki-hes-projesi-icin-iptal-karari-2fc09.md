@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/alara-cayinda-hese-gecit-yok-bakanlik-3-kademeli-projeyi-iptal-etti/390774
 bekleme:
   ilk: '2026-12-06T20:31:17+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T22:31:17+03:00'
+  deneme: 1
+  sonraki: '2026-12-07T02:31:17+03:00'
   brief:
     ana_konu: Alara Çayı üzerinde planlanan HES projesinin iptal edilmesi
     olmasi_gereken:

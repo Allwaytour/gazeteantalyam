@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-26T23:41:16+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-11-27T00:11:16+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7048,116 +7035,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-06T22:31:08+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-04T18:02:19+03:00",
-   "baslik": "Konyaaltı Belediyesi'nden Doyran'da patlıcan şenliği",
-   "dosya": "20261204-konyaalti-belediyesinden-doyranda-patlican-senligi-3cd9c.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-04T18:02:19+03:00",
-   "baslik": "Serik Belediyesi'nde akraba ataması iddiası tartışma yarattı",
-   "dosya": "20261204-serik-belediyesinde-akraba-atamasi-iddiasi-tartisma-yaratti-d76e5.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-04T18:27:33+03:00",
-   "baslik": "Antalya siyasetinde parti değişikliği tartışması sürüyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-gulen-ercandan-isa-yildirima-zor-soru-aynisini-busra-ozdemire-de-sorabilir-misiniz/390653",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-antalya-siyasetinde-parti-degisikligi-tartismasi-suruyor-cf9ec.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-12-04T18:28:56+03:00",
-   "baslik": "Alanya Muhtarlar Derneği'nde erken seçim tartışması",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-muhtarlar-secime-mi-gidiyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-alanya-muhtarlar-derneginde-erken-secim-tartismasi-a8a4b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-04T18:30:10+03:00",
-   "baslik": "Akseki'de milli parklar görevlilerine saldırı şüphelisi tutuklandı",
-   "dosya": "20261204-aksekide-milli-parklar-gorevlilerine-saldiri-suphelisi-616b2.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:27)"
-  },
-  {
-   "tarih": "2026-12-04T18:30:10+03:00",
-   "baslik": "Antalya merkezli 9 ilde suç örgütü operasyonu: 75 şüpheli yakalandı",
-   "dosya": "20261204-antalya-merkezli-9-ilde-suc-orgutu-operasyonu-75-supheli-cfaa3.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:29)"
-  },
-  {
-   "tarih": "2026-12-04T18:30:10+03:00",
-   "baslik": "Konyaaltı Belediyesi'nden Doyran'da patlıcan şenliği",
-   "dosya": "20261204-konyaalti-belediyesinden-doyranda-patlican-senligi-3cd9c.md",
-   "deneme": 2,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-04T18:30:10+03:00",
-   "baslik": "Serik Belediyesi'nde akraba ataması iddiası tartışma yarattı",
-   "dosya": "20261204-serik-belediyesinde-akraba-atamasi-iddiasi-tartisma-yaratti-d76e5.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:59)"
-  },
-  {
-   "tarih": "2026-12-04T18:59:11+03:00",
-   "baslik": "Antalya'da veteriner hekimler Tuvecca Kongresi'nde bir araya geldi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/1800u-askin-veteriner-hekim-antalyada-bulustu-8-tuvecca-kongresi-basladi/390654",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Antalya'da veteriner hekimler TuVECCA Kongresi'nde bir araya geldi → Antalya'da veteriner hekimler Tuvecca Kongresi'nde bir araya geldi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-antalyada-veteriner-hekimler-tuvecca-kongresinde-bir-araya-165b3.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-04T18:59:51+03:00",
    "baslik": "Kadem Özbay'dan okul binalarının deprem güvenliği için denetim çağrısı",
@@ -12456,6 +12351,116 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 04:01)"
+  },
+  {
+   "tarih": "2026-12-06T22:31:26+03:00",
+   "baslik": "Zeytinyağı fabrikalarının çalışma saatleri üreticiyi endişelendirdi",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-zeytin-hasadi-tartismasi-yeni-partili-turhat-tan-uretici-icin-cagri",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261206-zeytinyagi-fabrikalarinin-calisma-saatleri-ureticiyi-c7022.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "0a87678f5f564732",
+    "puan": 8,
+    "gerekce": "Hasat dönemini ve üretim sürecini doğrudan yansıtan güçlü bir görsel.",
+    "gorunen": "Zeytin hasadında kullanılan mekanik bir hasat makinesi ve toplanmış zeytinler.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-06T22:31:41+03:00",
+   "baslik": "İklim Adaleti Forumu'ndan COP31 sonrası yeni yol haritası",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/cop31in-ardindan-iklim-mucadelesinin-yol-haritasi-aciklandi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261206-iklim-adaleti-forumundan-cop31-sonrasi-yeni-yol-haritasi-b2146.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-06T22:32:43+03:00",
+   "baslik": "Gülen depresyon belirtilerine karşı uzman uyarısı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyadan-gorulmeyen-depresyon-uyarisi-her-gulumseme-mutluluk-degil",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261206-gulen-depresyon-belirtilerine-karsi-uzman-uyarisi-5d9d9.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-06T22:33:14+03:00",
+   "baslik": "Alanya'daki gençlik merkezinde öğrenci buluşması düzenlendi",
+   "dosya": "20261206-alanyadaki-genclik-merkezinde-ogrenci-bulusmasi-duzenlendi-0e238.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:31)"
+  },
+  {
+   "tarih": "2026-12-06T22:33:14+03:00",
+   "baslik": "Alanya'nın başarılı kadınları deneyimlerini ALTSO'da paylaştı",
+   "dosya": "20261206-alanyanin-basarili-kadinlari-deneyimlerini-altsoda-paylasti-5a8b9.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:32)"
+  },
+  {
+   "tarih": "2026-12-06T22:33:14+03:00",
+   "baslik": "Alara Çayı'ndaki HES projesi için iptal kararı",
+   "dosya": "20261206-alara-cayindaki-hes-projesi-icin-iptal-karari-2fc09.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:31)"
+  },
+  {
+   "tarih": "2026-12-06T22:33:14+03:00",
+   "baslik": "Antalya'da eşine saldıran şahsın çok sayıda suç kaydı olduğu ortaya çıktı",
+   "dosya": "20261206-antalyada-esine-saldiran-sahsin-cok-sayida-suc-kaydi-oldugu-c6563.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:31)"
+  },
+  {
+   "tarih": "2026-12-06T22:33:14+03:00",
+   "baslik": "Gazipaşa Belediyespor bugün 1923 Afyonspor'a konuk oluyor",
+   "dosya": "20261206-gazipasa-belediyespor-bugun-1923-afyonspora-konuk-oluyor-c7ad2.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:02)"
+  },
+  {
+   "tarih": "2026-12-06T22:33:14+03:00",
+   "baslik": "Manavgat AGD'den Filistin ve Gazze için acil eylem çağrısı",
+   "dosya": "20261206-manavgat-agdden-filistin-ve-gazze-icin-acil-eylem-cagrisi-60250.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:32)"
   }
  ]
 }
