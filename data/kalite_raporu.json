@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-26T19:10:57+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-11-26T19:41:03+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7049,86 +7034,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-06T17:30:37+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-04T13:29:53+03:00",
-   "baslik": "Antalyaspor maçı öncesi Muğlaspor'dan taraftara destek çağrısı",
-   "kaynak": "Haber Kenti",
-   "kaynak_url": "https://www.haberkenti.com/kosukavaktan-antalyaspor-maci-oncesi-muglaspor-taraftarina-destek-cagrisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261204-antalyaspor-maci-oncesi-muglaspordan-taraftara-destek-367a0.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "28ad4b5c24c16f45",
-    "puan": 7,
-    "gerekce": "Futbol antrenman sahası ve spor ortamını başarılı şekilde yansıtır, habere uygundur.",
-    "gorunen": "Açık havada spor sahasında antrenman yapan erkek.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-04T13:31:12+03:00",
-   "baslik": "Antalyaspor'un eski teknik direktörü Emre Belözoğlu 200. maçına çıkıyor",
-   "dosya": "20261204-antalyasporun-eski-teknik-direktoru-emre-belozoglu-200-091e5.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:27)"
-  },
-  {
-   "tarih": "2026-12-04T13:57:41+03:00",
-   "baslik": "Antalyaspor'da mali kriz: Kenneth Paal sözleşmesini feshetti",
-   "kaynak": "Ajansspor",
-   "kaynak_url": "https://ajansspor.com/haber/antalyasporda-buyuk-tehlike-1-futbolcu-feshetti-4-isim-ihtar-gonderdi-739997",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-antalyasporda-mali-kriz-kenneth-paal-sozlesmesini-feshetti-3b53a.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-04T13:57:57+03:00",
-   "baslik": "1. Lig kulüplerinden yayın geliri isyanı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/1-lig-kuluplerinden-isyan",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261204-1-lig-kuluplerinden-yayin-geliri-isyani-16f72.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "04c3ad8c718ec226",
-    "puan": 8,
-    "gerekce": "Brief'te istenen futbol maçı ve stadyum ortamını açıkça yansıtıyor, okuru yanıltmıyor.",
-    "gorunen": "Stadyumda çim saha üzerinde duran futbol topu",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-04T13:58:14+03:00",
    "baslik": "Antalya'da eğitim sempozyumu başladı: Bakan Tekin'den Maarif Modeli vurgusu",
@@ -12657,6 +12580,70 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:00)"
+  },
+  {
+   "tarih": "2026-12-06T17:30:53+03:00",
+   "baslik": "Türkiye karla mücadele ederken Antalya sahillerinde aralık ayında deniz keyfi",
+   "kaynak": "Haberton",
+   "kaynak_url": "https://haberton.com/turkiye-karla-mucadele-ederken-antalyada-deniz-keyfi-aralik-ayinda-denize-girdiler/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261206-turkiye-karla-mucadele-ederken-antalya-sahillerinde-aralik-43aab.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "bea73c87deddbd47",
+    "puan": 7,
+    "gerekce": "Brief'teki sahil, deniz ve insanlar kriterini karşılıyor ancak Antalya'ya özgü bir detay taşımıyor.",
+    "gorunen": "Sahilde yürüyen bir çift",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-06T17:31:12+03:00",
+   "baslik": "Manavgat'ta bahçe temizliği sırasında çıkan yangın itfaiye ekiplerince söndürüldü",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/bahcesindeki-otlari-yakarken-odunlugun-yanmasina-neden-oldu-119542845",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261206-manavgatta-bahce-temizligi-sirasinda-cikan-yangin-itfaiye-89889.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "7ce090c657a1f4b0",
+    "puan": 9,
+    "gerekce": "Kuru ot ve arazi üzerinde itfaiye müdahalesini birebir gösterdiği için habere çok uygun.",
+    "gorunen": "Kuru otlar üzerinde hortumla su sıkan itfaiyeci ve arka planda itfaiye aracı",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-06T17:31:33+03:00",
+   "baslik": "Belediye-İş'ten asgari ücret komisyonu yapısına eleştiri",
+   "dosya": "20261206-belediye-isten-asgari-ucret-komisyonu-yapisina-elestiri-ae6d0.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 21:01)"
+  },
+  {
+   "tarih": "2026-12-06T17:31:33+03:00",
+   "baslik": "SGK prim borçları için tecil faizi indirildi ve taksit imkânı geldi",
+   "dosya": "20261206-sgk-prim-borclari-icin-tecil-faizi-indirildi-ve-taksit-97c08.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 21:01)"
   }
  ]
 }

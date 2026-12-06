@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/patlak-belediye-isten-asgari-ucret-komisyonuna-tepki-iscinin-iradesi-yok-sayiliyor
 bekleme:
   ilk: '2026-12-06T15:01:00+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T17:01:00+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T21:01:00+03:00'
   brief:
     ana_konu: Belediye-İş Sendikası Antalya Şube Başkanı Ali Kuş'un asgari ücret komisyonu hakkındaki basın açıklaması
     olmasi_gereken:
