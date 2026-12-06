@@ -41,8 +41,8 @@ kaynak: Bilim ve Sağlık Haber Ajansı
 kaynak_url: https://www.bsha.com.tr/bakan-memisoglu-antalyada-uluslararasi-getat-kongresinde-konustu/
 bekleme:
   ilk: '2026-12-06T14:02:53+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T16:02:53+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T20:02:53+03:00'
   brief:
     ana_konu: Sağlık Bakanı Kemal Memişoğlu'nun Antalya'daki uluslararası tıp kongresinde yaptığı konuşma
     olmasi_gereken:
