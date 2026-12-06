@@ -42,8 +42,8 @@ kaynak: Saray Medya
 kaynak_url: https://www.saraymedya.com/haber/antalya-da-esini-vuran-kocanin-cenazesi-istanbul-a-goturuldu_331638/
 bekleme:
   ilk: '2026-12-06T13:33:45+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T19:33:45+03:00'
+  deneme: 2
+  sonraki: '2026-12-07T01:33:45+03:00'
   brief:
     ana_konu: Antalya'da gerçekleşen adli olay ve hastane süreci
     olmasi_gereken:
