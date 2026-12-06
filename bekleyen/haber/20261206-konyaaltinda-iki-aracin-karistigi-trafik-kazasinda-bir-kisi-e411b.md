@@ -40,8 +40,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/konyaaltida-kaza
 bekleme:
   ilk: '2026-12-06T21:31:21+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T23:31:21+03:00'
+  deneme: 1
+  sonraki: '2026-12-07T03:31:21+03:00'
   brief:
     ana_konu: Konyaaltı'nda meydana gelen trafik kazası
     olmasi_gereken:

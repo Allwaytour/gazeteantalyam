@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T01:41:26+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-11-27T02:11:22+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7048,63 +7035,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-07T00:01:07+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 2,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-04T19:30:34+03:00",
-   "baslik": "Alanya'da yükümlülere yönelik motivasyon semineri düzenlendi",
-   "dosya": "20261204-alanyada-yukumlulere-yonelik-motivasyon-semineri-duzenlendi-7b10b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:28)"
-  },
-  {
-   "tarih": "2026-12-04T19:30:34+03:00",
-   "baslik": "Antalya için 'Planlama Ajansı' kurulması önerisi",
-   "dosya": "20261204-antalya-icin-planlama-ajansi-kurulmasi-onerisi-0304f.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:30)"
-  },
-  {
-   "tarih": "2026-12-04T19:58:43+03:00",
-   "baslik": "Antalya'da düzenlenen tıp kongresinde bilimsel kanıt ve hasta güvenliği vurgusu",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyadaki-dev-tip-kongresinde-dsoden-kritik-uyari-hastalar-faydasi-kanitlanmamis-urunlerle-yaniltilmamaliv/390656",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-antalyada-duzenlenen-tip-kongresinde-bilimsel-kanit-ve-hasta-29a85.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-04T19:59:14+03:00",
-   "baslik": "Antalya'da düzenlenen kongrede Dünya Sağlık Örgütü iş birliği merkezi hedefi",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/turkiyede-dso-getat-is-birligi-merkezi-icin-calismalar-suruyor/562463",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-antalyada-duzenlenen-kongrede-dunya-saglik-orgutu-is-birligi-11afe.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-04T20:00:09+03:00",
    "baslik": "Antalyaspor'da mali kriz: Kenneth Paal sözleşmesini feshetti",
@@ -12422,6 +12370,56 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 05:01)"
+  },
+  {
+   "tarih": "2026-12-07T00:01:23+03:00",
+   "baslik": "Esila bebek için zaman daralıyor: Tedavi kampanyasında hedef yüzde 62",
+   "kaynak": "Alanya Gazetesi",
+   "kaynak_url": "https://www.alanyagazetesi.com.tr/alanya-da-esila-bebek-icin-zaman-daraliyor-kampanya-yuzde-62-de-kaldi-4462",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: ulaşabildi → ulaşıldı"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261206-esila-bebek-icin-zaman-daraliyor-tedavi-kampanyasinda-hedef-96d7b.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "e871ff0e5f93717b",
+    "puan": 7,
+    "gerekce": "Zamanın daralması ve aciliyet temasını sembolik olarak iyi yansıtıyor, haberin içeriğiyle uyumlu.",
+    "gorunen": "Gazete kağıdı üzerinde duran kum saati.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-07T00:02:35+03:00",
+   "baslik": "Antalyaspor'un gündemindeki Mbaye Diagne transferinde son durum",
+   "dosya": "20261206-antalyasporun-gundemindeki-mbaye-diagne-transferinde-son-022d0.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T00:02:35+03:00",
+   "baslik": "Konyaaltı'nda iki aracın karıştığı trafik kazasında bir kişi yaralandı",
+   "dosya": "20261206-konyaaltinda-iki-aracin-karistigi-trafik-kazasinda-bir-kisi-e411b.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:31)"
+  },
+  {
+   "tarih": "2026-12-07T00:02:35+03:00",
+   "baslik": "Manavgat'ın il olması için ikinci istişare toplantısı yapıldı",
+   "dosya": "20261206-manavgatin-il-olmasi-icin-ikinci-istisare-toplantisi-yapildi-097e7.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
