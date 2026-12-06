@@ -45,8 +45,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/isciler-adalet-istiyor-imzalar-toplaniyor
 bekleme:
   ilk: '2026-12-06T14:01:27+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T16:01:27+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T20:01:27+03:00'
   brief:
     ana_konu: TÜRK-İŞ'in Antalya'da başlattığı vergi adaleti imza kampanyası
     olmasi_gereken:

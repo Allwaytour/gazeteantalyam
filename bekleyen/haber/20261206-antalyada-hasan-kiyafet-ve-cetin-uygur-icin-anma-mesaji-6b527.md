@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/egitim-sen-antalyadan-iki-devrimciye-veda-hasan-kiyafet-ve-cetin-uygur-unutulmayacak/390750
 bekleme:
   ilk: '2026-12-06T13:33:14+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T15:33:14+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T19:33:14+03:00'
   brief:
     ana_konu: Eğitim Sen Antalya Şubesi'nin Hasan Kıyafet ve Çetin Uygur için yaptığı açıklama
     olmasi_gereken:

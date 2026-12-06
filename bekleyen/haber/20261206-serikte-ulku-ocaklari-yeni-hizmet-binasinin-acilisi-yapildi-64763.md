@@ -43,8 +43,8 @@ kaynak: Serik Postası Gazetesi
 kaynak_url: https://serikpostasi.com/amp/haber/serikte-ulku-ocaklari-yeni-hizmet-binasini-acti-9457
 bekleme:
   ilk: '2026-12-06T14:02:00+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T16:02:00+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T20:02:00+03:00'
   brief:
     ana_konu: Serik'te Ülkü Ocakları yeni hizmet binasının açılış töreni.
     olmasi_gereken:
