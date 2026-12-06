@@ -41,8 +41,8 @@ kaynak: Sabah
 kaynak_url: https://www.sabah.com.tr/yasam/antalyada-konusma-bahanesiyle-dehseti-yasatti-bosanma-asamasindaydilar-7716523
 bekleme:
   ilk: '2026-12-06T13:05:29+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T15:05:29+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T19:05:29+03:00'
   brief:
     ana_konu: Kepez'de gerçekleşen silahlı saldırı olayının ardından polis incelemesi
     olmasi_gereken:
