@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyanin-iyilik-elcileri-genclik-merkezleri-gonulluleri-odullendirildi/390746
 bekleme:
   ilk: '2026-12-06T12:32:41+03:00'
-  deneme: 0
-  sonraki: '2026-12-06T14:32:41+03:00'
+  deneme: 1
+  sonraki: '2026-12-06T18:32:41+03:00'
   brief:
     ana_konu: Antalya'da gençlik merkezi gönüllülerine ödül verilmesi
     olmasi_gereken:
@@ -67,7 +67,7 @@ bekleme:
     - gönüllülük ödülleri
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796548430
 ---
 Antalya'da toplumsal dayanışma kültürünü pekiştirmek ve gençlerin sosyal sorumluluk çalışmalarına katılımını artırmak amacıyla Antalya Gençlik Merkezleri Gönüllülük Ödülleri programı hayata geçirildi. Kent genelindeki gençlik merkezlerinde yıl boyunca özveriyle görev yapan gönüllülerin emeklerinin taçlandırıldığı etkinlik, geniş bir katılımla gerçekleştirildi.
