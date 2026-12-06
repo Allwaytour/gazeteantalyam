@@ -42,8 +42,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/mhp-alanyaya-alanyanin-il-olmasi-icin-onemli-ziyaret
 bekleme:
   ilk: '2026-12-06T16:01:10+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T22:01:10+03:00'
+  deneme: 2
+  sonraki: '2026-12-07T04:01:10+03:00'
   brief:
     ana_konu: Sivil toplum kuruluşlarının MHP Alanya İlçe Başkanlığına gerçekleştirdiği ziyaret
     olmasi_gereken:

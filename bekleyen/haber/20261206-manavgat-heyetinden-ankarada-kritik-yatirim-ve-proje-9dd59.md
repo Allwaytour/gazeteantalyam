@@ -43,8 +43,8 @@ kaynak: Başak Gazetesi
 kaynak_url: https://basakgazetesi.com/haber/ak-parti-manavgat-heyetinden-ankarada-kritik-yatirim-gorusmeleri-898815
 bekleme:
   ilk: '2026-12-06T16:00:54+03:00'
-  deneme: 1
-  sonraki: '2026-12-06T22:00:54+03:00'
+  deneme: 2
+  sonraki: '2026-12-07T04:00:54+03:00'
   brief:
     ana_konu: AK Parti Manavgat heyetinin Ankara'da milletvekilleriyle yaptığı yatırım görüşmeleri
     olmasi_gereken:
