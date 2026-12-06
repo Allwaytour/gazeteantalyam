@@ -6948,33 +6948,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.5,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-06T12:30:12+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-03T22:00:14+03:00",
-   "baslik": "Antalya'da nadir bağırsak anomalisiyle doğan bebek ameliyat edildi",
-   "dosya": "20261203-antalyada-nadir-bagirsak-anomalisiyle-dogan-bebek-ameliyat-889dd.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-03T22:00:14+03:00",
-   "baslik": "Antalya'daki COP31 sonrasında BM'den 5 maddelik yeni iklim yol haritası",
-   "dosya": "20261203-antalyadaki-cop31-sonrasinda-bmden-5-maddelik-yeni-iklim-yol-1aa56.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-03T22:00:14+03:00",
-   "baslik": "Kemer'in turizm hedefleri için Ukrayna Başkonsolosuyla görüşme yapıldı",
-   "dosya": "20261203-kemerin-turizm-hedefleri-icin-ukrayna-baskonsolosuyla-b731c.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-03T22:28:55+03:00",
    "baslik": "Akseki'de yasa dışı avcılık denetiminde görevli personele saldırı",
@@ -12304,6 +12295,56 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-06T12:31:26+03:00",
+   "baslik": "Antalya gençlik merkezleri gönüllüleri ödüllerini aldı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyanin-iyilik-elcileri-genclik-merkezleri-gonulluleri-odullendirildi/390746",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261206-antalya-genclik-merkezleri-gonulluleri-odullerini-aldi-a11da.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-06T12:33:19+03:00",
+   "baslik": "Antalya Trabzon Günleri Cam Piramit'te ziyaretçilerini ağırladı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/karadeniz-ballari-cam-piramitte",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik:   → '",
+     "metin: Festivalse → Festivale",
+     "metin: yaylasının → Yaylası'nın"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261206-antalya-trabzon-gunleri-cam-piramitte-ziyaretcilerini-2aa92.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-06T12:35:45+03:00",
+   "baslik": "Antalya Toptancı hali'nde 5 Aralık sebze ve meyve fiyatları açıklandı",
+   "dosya": "20261206-antalya-toptanci-halinde-5-aralik-sebze-ve-meyve-fiyatlari-0c474.md",
+   "deneme": 2,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }
