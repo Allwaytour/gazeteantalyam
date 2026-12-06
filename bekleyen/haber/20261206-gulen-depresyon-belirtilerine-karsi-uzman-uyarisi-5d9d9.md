@@ -40,8 +40,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyadan-gorulmeyen-depresyon-uyarisi-her-gulumseme-mutluluk-degil
 bekleme:
   ilk: '2026-12-06T22:32:59+03:00'
-  deneme: 0
-  sonraki: '2026-12-07T00:32:59+03:00'
+  deneme: 1
+  sonraki: '2026-12-07T04:32:59+03:00'
   brief:
     ana_konu: Dr. Fatma Arkaz'ın gülen depresyon üzerine yaptığı açıklamalar
     olmasi_gereken:

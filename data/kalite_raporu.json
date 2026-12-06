@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T02:41:25+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-11-27T03:11:24+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7050,44 +7035,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-07T01:01:04+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-04T20:00:09+03:00",
-   "baslik": "Antalyaspor'da mali kriz: Kenneth Paal sözleşmesini feshetti",
-   "dosya": "20261204-antalyasporda-mali-kriz-kenneth-paal-sozlesmesini-feshetti-3b53a.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:57)"
-  },
-  {
-   "tarih": "2026-12-04T20:00:09+03:00",
-   "baslik": "MHP Alanya'da iki mahalleye yeni başkan atandı",
-   "dosya": "20261204-mhp-alanyada-iki-mahalleye-yeni-baskan-atandi-80c18.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:59)"
-  },
-  {
-   "tarih": "2026-12-04T20:57:19+03:00",
-   "baslik": "Southwind Airlines Antalya'da görevlendirmek üzere kabin memuru alacak",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-havalimanina-tecrubeli-ve-tecrubesiz-kabin-memuru-alinacak-basvurular-basladi-iste-yas-siniri-ve-tum-detaylar/390658",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-southwind-airlines-antalyada-gorevlendirmek-uzere-kabin-bba1e.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-04T20:58:03+03:00",
    "baslik": "Kemer'de Kuzdere Mahallesi'ne yeni park kazandırıldı",
@@ -12420,6 +12383,30 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T01:01:09+03:00",
+   "baslik": "Antalya gençlik merkezleri gönüllüleri ödüllerini aldı",
+   "dosya": "20261206-antalya-genclik-merkezleri-gonulluleri-odullerini-aldi-a11da.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T01:01:09+03:00",
+   "baslik": "Gülen depresyon belirtilerine karşı uzman uyarısı",
+   "dosya": "20261206-gulen-depresyon-belirtilerine-karsi-uzman-uyarisi-5d9d9.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:32)"
+  },
+  {
+   "tarih": "2026-12-07T01:01:09+03:00",
+   "baslik": "İklim Adaleti Forumu'ndan COP31 sonrası yeni yol haritası",
+   "dosya": "20261206-iklim-adaleti-forumundan-cop31-sonrasi-yeni-yol-haritasi-b2146.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:32)"
   }
  ]
 }

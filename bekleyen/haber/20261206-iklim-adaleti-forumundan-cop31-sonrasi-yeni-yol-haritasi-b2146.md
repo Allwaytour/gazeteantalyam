@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/cop31in-ardindan-iklim-mucadelesinin-yol-haritasi-aciklandi
 bekleme:
   ilk: '2026-12-06T22:32:30+03:00'
-  deneme: 0
-  sonraki: '2026-12-07T00:32:30+03:00'
+  deneme: 1
+  sonraki: '2026-12-07T04:32:30+03:00'
   brief:
     ana_konu: İklim Adaleti Forumu'nun sonuç bildirgesinin açıklanması
     olmasi_gereken:
