@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T23:13:13+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-11-27T23:43:16+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7044,157 +7031,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-07T23:03:16+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 2,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T17:30:40+03:00",
-   "baslik": "Alanya 1221'den müthiş dönüş: Sahasında 4 golle kazandı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanya-1221den-muthis-donus-son-21-dakikada-4-gol",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261205-alanya-1221den-muthis-donus-sahasinda-4-golle-kazandi-86c93.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-05T17:31:04+03:00",
-   "baslik": "Finike portakalında üretici maliyet karşısında zorlanıyor",
-   "kaynak": "Haber Antalya",
-   "kaynak_url": "https://www.haberantalya.com/amp/finike-portakalinda-uretici-cikmazi-maliyet-10-tl-8-tlye-alici-yok/534631",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: nin → nın",
-     "metin: alim → alım",
-     "metin: alici → alıcı",
-     "metin: Ayrica → Ayrıca",
-     "metin: gerektigini → gerektiğini",
-     "metin: diger → diğer"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-finike-portakalinda-uretici-maliyet-karsisinda-zorlaniyor-f6940.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "eeb26612ce2586e5",
-    "puan": 9,
-    "gerekce": "Brief'e tam uyuyor; portakal bahçesini ve meyveyi net biçimde gösteriyor.",
-    "gorunen": "Portakal ağacında olgun ve ham meyveler.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T17:32:54+03:00",
-   "baslik": "Aralık ayı yaşlı ve engelli aylıkları hesaplara yatırılmaya başlandı",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/aralik-ayi-yasli-ve-engelli-ayliklari-hesaplara-yatirilmaya-baslandi/579002/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-aralik-ayi-yasli-ve-engelli-ayliklari-hesaplara-yatirilmaya-8427a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "0b8d2ee8d4a615e8",
-    "puan": 8,
-    "gerekce": "Haberin konusunu ve ATM beklentisini net şekilde karşılıyor, yüz görünmüyor.",
-    "gorunen": "Bir kişinin ATM klavyesini kullandığı an",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T17:33:18+03:00",
-   "baslik": "Antalya'da icra takibi olmayan çifte mesaj atan avukata verilen ceza onandı",
-   "dosya": "20261205-antalyada-icra-takibi-olmayan-cifte-mesaj-atan-avukata-6a7a8.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 21 column 7 (char 543)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-05T17:33:18+03:00",
-   "baslik": "Antalyaspor'un 60. kuruluş yıl dönümü gecesinde Deniz Seki sahne alacak",
-   "dosya": "20261205-antalyasporun-60-kurulus-yil-donumu-gecesinde-deniz-seki-3c4fa.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:59)"
-  },
-  {
-   "tarih": "2026-12-05T17:59:09+03:00",
-   "baslik": "Antalya dahil 24 ilde göçmen kaçakçılığı operasyonu",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/video/antalya/24-ilde-gocmen-kacakciligi-operasyonu-121-organizator-yakalandi-antalya-da-listede/390706",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261205-antalya-dahil-24-ilde-gocmen-kacakciligi-operasyonu-56efd.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-05T18:00:47+03:00",
-   "baslik": "Zafer Partisi Antalya teşkilatından istifa iddialarına açıklama",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/siyaset/zafer-partisinden-antalyadaki-istifa-iddialarina-yanit/390704",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261205-zafer-partisi-antalya-teskilatindan-istifa-iddialarina-111d6.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-05T18:01:13+03:00",
-   "baslik": "Alanya'da üvey babanın cinsel taciz suçlamasıyla tutuklanması",
-   "dosya": "20261205-alanyada-uvey-babanin-cinsel-taciz-suclamasiyla-tutuklanmasi-1eeb2.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:58)"
-  },
-  {
-   "tarih": "2026-12-05T18:01:13+03:00",
-   "baslik": "Antalya'da icra takibi olmayan çifte mesaj atan avukata verilen ceza onandı",
-   "dosya": "20261205-antalyada-icra-takibi-olmayan-cifte-mesaj-atan-avukata-6a7a8.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:31)"
-  },
   {
    "tarih": "2026-12-05T18:29:10+03:00",
    "baslik": "Demre'de sokak hayvanları için yeni bakım ve rehabilitasyon merkezi açıldı",
@@ -12181,6 +12033,110 @@
    "deneme": 2,
    "sonuc": "seçildi (8/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-07T23:05:42+03:00",
+   "baslik": "Danimarka, Antalya'daki hentbol şölenini kayıpsız tamamladı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/danimarka-antalyada-rakip-tanimadi-yunanistani-da-farkli-gecti-26-41",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-danimarka-antalyadaki-hentbol-solenini-kayipsiz-tamamladi-ca6d4.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-07T23:07:38+03:00",
+   "baslik": "Aksulu sporcu Rümeysa Altay muay thai şampiyonasında altın madalya kazandı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/aksulu-rumeysa-ringde-sampiyon-oldu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-aksulu-sporcu-rumeysa-altay-muay-thai-sampiyonasinda-altin-bace7.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-07T23:08:57+03:00",
+   "baslik": "Balıkesir İl Sağlık Müdürü Çavdar'dan Antalya'ya ziyaret",
+   "kaynak": "Balıkesir Birlik Gazetesi",
+   "kaynak_url": "https://balikesirbirlikgazetesi.com/gundem/cavdar-dan-antalya-ya-ziyaret.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+   },
+   "dosya": "karantina/haber/20261207-balikesir-il-saglik-muduru-cavdardan-antalyaya-ziyaret-a2615.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-07T23:09:07+03:00",
+   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
+   "dosya": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:37)"
+  },
+  {
+   "tarih": "2026-12-07T23:09:07+03:00",
+   "baslik": "Antalya'da kadına yönelik şiddet olaylarının ardından barodan gerçek adalet çağrısı",
+   "dosya": "20261207-antalyada-kadina-yonelik-siddet-olaylarinin-ardindan-barodan-73718.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 05:03)"
+  },
+  {
+   "tarih": "2026-12-07T23:09:07+03:00",
+   "baslik": "Muğla Valisi Seddar Yavuz'un geçmişteki Kemer görevi ve kariyeri",
+   "dosya": "20261207-mugla-valisi-seddar-yavuzun-gecmisteki-kemer-gorevi-ve-ad398.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T23:09:07+03:00",
+   "baslik": "Muratpaşa'da Doğu Türkistan'ın tarihi ve kültürü anlatıldı",
+   "dosya": "20261207-muratpasada-dogu-turkistanin-tarihi-ve-kulturu-anlatildi-67242.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:35)"
+  },
+  {
+   "tarih": "2026-12-07T23:09:07+03:00",
+   "baslik": "Sillyon Antik Kenti'nin 950 metrelik caddesi konferansta ele alınacak",
+   "dosya": "20261207-sillyon-antik-kentinin-950-metrelik-caddesi-konferansta-ele-a0f27.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:04)"
+  },
+  {
+   "tarih": "2026-12-07T23:09:07+03:00",
+   "baslik": "Süper Kupa finaline Antalya ev sahipliği yapacak",
+   "dosya": "20261207-super-kupa-finaline-antalya-ev-sahipligi-yapacak-32002.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:32)"
   }
  ]
 }

@@ -42,8 +42,8 @@ kaynak: BirGün Gazetesi
 kaynak_url: https://www.birgun.net/haber/super-kupada-yari-finaller-adana-ve-izmirde-final-antalyada-750612
 bekleme:
   ilk: '2026-12-07T14:32:57+03:00'
-  deneme: 1
-  sonraki: '2026-12-07T20:32:57+03:00'
+  deneme: 2
+  sonraki: '2026-12-08T02:32:57+03:00'
   brief:
     ana_konu: Süper Kupa finalinin Antalya'da oynanacak olması
     olmasi_gereken:
