@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T21:12:57+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 4,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-11-27T21:42:59+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7042,139 +7029,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-07T20:33:07+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T13:58:59+03:00",
-   "baslik": "Konyaaltı Belediyesi iki büfeyi kiraya vermek üzere ihale düzenliyor",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/konyaaltinda-2-bufe-kiraya-verilecek",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-konyaalti-belediyesi-iki-bufeyi-kiraya-vermek-uzere-ihale-91a3e.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "a3c7c6b78469bc13",
-    "puan": 8,
-    "gerekce": "Haberin geçtiği Konyaaltı ilçesini ve sahil şeridini açıkça göstermektedir.",
-    "gorunen": "Konyaaltı sahili ve dağ manzarası",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T13:59:44+03:00",
-   "baslik": "Manavgat iş dünyasının talepleri Türkiye Odalar ve Borsalar Birliği'ne iletildi",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/matso-is-dunyasinin-taleplerini-hisarcikliogluna-aktardi/562490",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261205-manavgat-is-dunyasinin-talepleri-turkiye-odalar-ve-borsalar-78cc9.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-05T14:00:18+03:00",
-   "baslik": "Antalya Havalimanı Avrupa'nın en yoğun havalimanları arasında",
-   "kaynak": "TRT Haber",
-   "kaynak_url": "https://www.trthaber.com/haber/ekonomi/avrupanin-en-yogun-10-havalimanindan-3u-turkiyede-965542.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: Bölgesinin → Bölgesi'nin",
-     "metin: Bölgesinin → Bölgesi'nin"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-antalya-havalimani-avrupanin-en-yogun-havalimanlari-arasinda-dce96.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "6ca873888cac5e63",
-    "puan": 9,
-    "gerekce": "Antalya Havalimanı kulesini net ve doğru bir şekilde gösteriyor.",
-    "gorunen": "Antalya Havalimanı kulesi, uzaktaki yerleşim ve dağlar.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T14:00:53+03:00",
-   "baslik": "Alanya'da üvey babanın cinsel taciz suçlamasıyla tutuklanması",
-   "dosya": "20261205-alanyada-uvey-babanin-cinsel-taciz-suclamasiyla-tutuklanmasi-1eeb2.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:58)"
-  },
-  {
-   "tarih": "2026-12-05T14:28:44+03:00",
-   "baslik": "Alanya'daki yaya geçidi tehlikesine sosyal medyada tepki",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyada-yasayan-isvecli-nicole-korkumdan-ben-de-yol-vermiyorum",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-alanyadaki-yaya-gecidi-tehlikesine-sosyal-medyada-tepki-c4c48.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "9defba63d706ac9e",
-    "puan": 7,
-    "gerekce": "Yaya geçidini ve insan hareketliliğini net bir şekilde gösteriyor ancak Alanya ile doğrudan bir bağı yok.",
-    "gorunen": "Yaya geçidinden karşıya geçen kalabalık insan grubu",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T14:30:16+03:00",
-   "baslik": "Batı Akdeniz için kuvvetli fırtına uyarısı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/meteorolojiden-bati-akdeniz-icin-firtina-uyarisi-75-kilometre-hiza-ulasacak/390692",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: rüzgarın → rüzgârın",
-     "metin: rüzgarın → rüzgârın",
-     "metin: rüzgar → rüzgâr"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-bati-akdeniz-icin-kuvvetli-firtina-uyarisi-644a4.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "1dd849e4c0033983",
-    "puan": 9,
-    "gerekce": "Brief'teki dalgalı deniz ve fırtınalı gökyüzü unsurlarını birebir karşılıyor.",
-    "gorunen": "Karanlık fırtına bulutları altında dalgalı deniz",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-05T14:31:43+03:00",
    "baslik": "Akra Hotels'in iyi yaşam markası Sarnıç Antalya'da hizmet vermeye başladı",
@@ -12513,6 +12385,54 @@
    "deneme": 1,
    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T20:38:41+03:00",
+   "baslik": "Akseki'nin yüksek kesimlerinde kapanan mahalle yolları açıldı",
+   "dosya": "20261207-aksekinin-yuksek-kesimlerinde-kapanan-mahalle-yollari-acildi-0f138.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T20:38:41+03:00",
+   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
+   "dosya": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T20:38:41+03:00",
+   "baslik": "Alanya hayvan nakliyesi esnafına ek süre tanındı",
+   "dosya": "20261207-alanya-hayvan-nakliyesi-esnafina-ek-sure-tanindi-59112.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T20:38:41+03:00",
+   "baslik": "Alanya'da apartman yangını paniği",
+   "dosya": "20261207-alanyada-apartman-yangini-panigi-5ef13.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T20:38:41+03:00",
+   "baslik": "Alanya'daki asayiş operasyonlarında bir kişi tutuklandı, iki sanığa hapis",
+   "dosya": "20261207-alanyadaki-asayis-operasyonlarinda-bir-kisi-tutuklandi-iki-a393f.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T20:38:41+03:00",
+   "baslik": "Antalya'da 7 güzergah kış tedbirleri kapsamında ulaşıma kapatılıyor",
+   "dosya": "20261207-antalyada-7-guzergah-kis-tedbirleri-kapsaminda-ulasima-c61d8.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }

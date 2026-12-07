@@ -2,8 +2,6 @@
 title: Antalya'da 7 güzergah kış tedbirleri kapsamında ulaşıma kapatılıyor
 date: '2026-12-07T14:51:00+03:00'
 ozet: Antalya'da kış şartları nedeniyle Alanya ile Hadim arasındaki bazı yollar geçici olarak araç trafiğine kapatılacak.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler:
@@ -13,24 +11,31 @@ gorsel_sinif: yol
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Karlı dağ geçidi ve yol.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Haberin konusu olan kış tedbirleri ve dağ yolu görselini tam olarak karşılıyor.'
+  surum: b2
   konu_imza: 18ac8b0fcbf5
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/3f7c39250b114f59.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Haberin konusu olan kış tedbirleri ve dağ yolu görselini tam olarak karşılıyor.
+    tarih: '2026-12-07T20:48:32+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -38,31 +43,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyada-7-guzergah-kis-nedeniyle-trafige-kapatiliyor-tarihler-aciklandi
-bekleme:
-  ilk: '2026-12-07T15:09:43+03:00'
-  deneme: 0
-  sonraki: '2026-12-07T17:09:43+03:00'
-  brief:
-    ana_konu: Kış tedbirleri kapsamında trafiğe kapatılacak dağ yolları
-    olmasi_gereken:
-    - dağ yolu
-    - kış manzarası
-    varliklar:
-    - ad: Alanya
-      tur: mekan
-    kacinilacaklar:
-    - şehir merkezi
-    - kalabalık trafik
-    sorgular_en:
-    - mountain road winter snow
-    - closed winter pass
-    sorgular_tr:
-    - dağ yolu kış
-    - karlı yol
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-  kaynak_ts: 1796644260
+gorsel: /images/haber-gorsel/3f7c39250b114f59.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya genelinde kış mevsiminde yaşanabilecek olumsuz hava ve yol koşullarına karşı hazırlıklar sürerken, güvenliği sağlamak amacıyla bazı güzergahlarda geçici kısıtlamaya gidileceği açıklandı. Yerel yönetimin sorumluluk alanında bulunan ve Alanya ile Hadim arasındaki bağlantıyı sağlayan yollarda, olası olumsuzlukların önüne geçilmesi amaçlanıyor.
 
