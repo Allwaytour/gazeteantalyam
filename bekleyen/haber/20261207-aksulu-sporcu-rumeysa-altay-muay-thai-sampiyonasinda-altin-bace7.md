@@ -45,8 +45,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/aksulu-rumeysa-ringde-sampiyon-oldu
 bekleme:
   ilk: '2026-12-07T23:07:50+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T01:07:50+03:00'
+  deneme: 1
+  sonraki: '2026-12-08T05:07:50+03:00'
   brief:
     ana_konu: Rümeysa Altay'ın muay thai şampiyonluğunun kutlanması
     olmasi_gereken:

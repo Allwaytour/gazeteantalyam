@@ -42,8 +42,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/danimarka-antalyada-rakip-tanimadi-yunanistani-da-farkli-gecti-26-41
 bekleme:
   ilk: '2026-12-07T23:05:53+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T01:05:53+03:00'
+  deneme: 1
+  sonraki: '2026-12-08T05:05:53+03:00'
   brief:
     ana_konu: Danimarka ve Yunanistan arasındaki hentbol maçı
     olmasi_gereken:
