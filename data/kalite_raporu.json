@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T22:43:08+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-11-27T22:51:51+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7042,150 +7029,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-07T22:03:17+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "kurum": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 10.0,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T16:02:09+03:00",
-   "baslik": "Demre Noel Baba Festivali kortej ve konserlerle sürüyor",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/3-demre-noel-baba-festivali-devam-ediyor-119542477",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261205-demre-noel-baba-festivali-kortej-ve-konserlerle-suruyor-77bf7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-05T16:02:30+03:00",
-   "baslik": "Dışişleri Bakanı Fidan'dan Doha Forumu'nda bölgesel barış vurgusu",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/bakan-fidan-bolgemizde-yeni-bir-catisma-yeni-bir-savas-istemiyoruz",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261205-disisleri-bakani-fidandan-doha-forumunda-bolgesel-baris-18449.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-05T16:02:50+03:00",
-   "baslik": "Manavgat iş dünyasının talepleri Türkiye Odalar ve Borsalar Birliği'ne iletildi",
-   "dosya": "20261205-manavgat-is-dunyasinin-talepleri-turkiye-odalar-ve-borsalar-78cc9.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:59)"
-  },
-  {
-   "tarih": "2026-12-05T16:08:45+03:00",
-   "baslik": "Milletvekili kaya'dan Finike portakalı üreticileri için destek çağrısı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/milletvekili-aykut-kayadan-finikenin-portakal-ureticilerine-destek-cagrisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: taşındı → taşındi"
-    ],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Milletvekili Kaya'dan Finike portakalı üreticileri için destek çağrısı → Milletvekili kaya'dan Finike portakalı üreticileri için destek çağrısı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-milletvekili-kayadan-finike-portakali-ureticileri-icin-b3113.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "4cf50e05adde4cae",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan portakal bahçesini ve dalındaki portakalları net bir şekilde gösteriyor, okuru yanıltmıyor.",
-    "gorunen": "Mavi gökyüzü altında dallarında olgunlaşmış portakallar bulunan portakal ağacı.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T16:09:06+03:00",
-   "baslik": "Kumluca Belediyesi'nin aylık akaryakıt gideri 7,5 milyon liraya ulaştı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-belediyenin-mazot-faturasi-dudak-ucuklatti-mazot-gideri-6-ayda-75-milyon-tlye-cikti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-kumluca-belediyesinin-aylik-akaryakit-gideri-7-5-milyon-d1560.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "74104d75f7f6b7c1",
-    "puan": 8,
-    "gerekce": "Akaryakıt tüketimini doğrudan ve başarıyla yansıtan güncel bir detay.",
-    "gorunen": "Gece vakti araca akaryakıt dolumu yapılan tabanca.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T16:28:50+03:00",
-   "baslik": "Alanya'da mühürlenen okul eğitim vermeye devam ediyor",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/endise-hakim-alanyada-goruntu-bu-egitim-suruyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261205-alanyada-muhurlenen-okul-egitim-vermeye-devam-ediyor-9f826.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-05T16:29:06+03:00",
-   "baslik": "Avrupa hava trafiğinde İstanbul ve Antalya öne çıktı",
-   "kaynak": "Turizm Ekonomi",
-   "kaynak_url": "https://www.turizmekonomi.com/avrupa-hava-trafigine-istanbul-ve-antalya-damgasi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-avrupa-hava-trafiginde-istanbul-ve-antalya-one-cikti-8c005.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "5e7085a9e61c4c66",
-    "puan": 8,
-    "gerekce": "Uçak ve havacılık temasını başarıyla yansıtıyor, haberin içeriğiyle uyumlu.",
-    "gorunen": "Bulutlu gökyüzü altında uçuş yapan bir yolcu uçağı",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-05T16:29:19+03:00",
    "baslik": "Mevlüt Çavuşoğlu Serik'teki projeler hakkında bilgi verdi",
@@ -12305,6 +12166,78 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 00:32)"
+  },
+  {
+   "tarih": "2026-12-07T22:09:29+03:00",
+   "baslik": "Melih Dipova Türsid başkanlığına yeniden seçildi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-ulasima-buyuk-guven-melih-dipova-yeniden-tursid-baskani/390860",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "spot: oybirliğiyle → oy birliğiyle",
+     "metin: oybirliğiyle → oy birliğiyle"
+    ],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Melih Dipova TÜRSİD başkanlığına yeniden seçildi → Melih Dipova Türsid başkanlığına yeniden seçildi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-melih-dipova-tursid-baskanligina-yeniden-secildi-89da1.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-07T22:11:43+03:00",
+   "baslik": "Akseki'nin yüksek kesimlerinde kapanan mahalle yolları açıldı",
+   "dosya": "20261207-aksekinin-yuksek-kesimlerinde-kapanan-mahalle-yollari-acildi-0f138.md",
+   "deneme": 1,
+   "sonuc": "seçildi (10/10, kurum)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-07T22:11:43+03:00",
+   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
+   "dosya": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:37)"
+  },
+  {
+   "tarih": "2026-12-07T22:11:43+03:00",
+   "baslik": "Alanya'da apartman yangını paniği",
+   "dosya": "20261207-alanyada-apartman-yangini-panigi-5ef13.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:33)"
+  },
+  {
+   "tarih": "2026-12-07T22:11:43+03:00",
+   "baslik": "Alanya'daki asayiş operasyonlarında bir kişi tutuklandı, iki sanığa hapis",
+   "dosya": "20261207-alanyadaki-asayis-operasyonlarinda-bir-kisi-tutuklandi-iki-a393f.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:33)"
+  },
+  {
+   "tarih": "2026-12-07T22:11:43+03:00",
+   "baslik": "Antalya'da kadına yönelik şiddet olaylarının ardından barodan gerçek adalet çağrısı",
+   "dosya": "20261207-antalyada-kadina-yonelik-siddet-olaylarinin-ardindan-barodan-73718.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:03)"
+  },
+  {
+   "tarih": "2026-12-07T22:11:43+03:00",
+   "baslik": "Antalya'da orman yangını: Mangal ateşinden sıçrayan alevler söndürüldü",
+   "dosya": "20261207-antalyada-orman-yangini-mangal-atesinden-sicrayan-alevler-9cf48.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:36)"
   }
  ]
 }

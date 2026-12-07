@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/kadinlari-olduren-bahaneler-failleri-koruyan-indirimler-av-altunludan-gercek-adalet-cagrisi/390841
 bekleme:
   ilk: '2026-12-07T17:03:25+03:00'
-  deneme: 0
-  sonraki: '2026-12-07T19:03:25+03:00'
+  deneme: 1
+  sonraki: '2026-12-07T23:03:25+03:00'
   brief:
     ana_konu: Antalya Barosu'ndan kadına yönelik şiddet olaylarına karşı yapılan basın açıklaması
     olmasi_gereken:

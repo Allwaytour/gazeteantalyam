@@ -44,8 +44,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanya-esnafinin-sorunlari-sgkya-iletildi
 bekleme:
   ilk: '2026-12-07T16:37:23+03:00'
-  deneme: 0
-  sonraki: '2026-12-07T18:37:23+03:00'
+  deneme: 1
+  sonraki: '2026-12-07T22:37:23+03:00'
   brief:
     ana_konu: Alanya Esnaf ve Sanatkarlar Odasi Baskani Ali Ihsan Ozdemir, SGK Antalya Il Muduru Ali Karacalli'yi ziyaret etti.
     olmasi_gereken:

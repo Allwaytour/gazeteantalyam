@@ -40,8 +40,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-yangin-panigi-alevler-ucuncu-kati-sardi
 bekleme:
   ilk: '2026-12-07T12:33:07+03:00'
-  deneme: 1
-  sonraki: '2026-12-07T18:33:07+03:00'
+  deneme: 2
+  sonraki: '2026-12-08T00:33:07+03:00'
   brief:
     ana_konu: Alanya'da bir apartmanda çıkan yangına itfaiye ekiplerinin müdahale etmesi
     olmasi_gereken:

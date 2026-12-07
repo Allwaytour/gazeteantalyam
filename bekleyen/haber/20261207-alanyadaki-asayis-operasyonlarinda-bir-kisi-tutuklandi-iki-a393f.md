@@ -42,8 +42,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanyada-gbtye-takilan-cezaevinde-tacirlere-ise-16sar-yil-hapis
 bekleme:
   ilk: '2026-12-07T12:33:22+03:00'
-  deneme: 1
-  sonraki: '2026-12-07T18:33:22+03:00'
+  deneme: 2
+  sonraki: '2026-12-08T00:33:22+03:00'
   brief:
     ana_konu: Alanya'da gerçekleşen adli ve asayiş olayları.
     olmasi_gereken:

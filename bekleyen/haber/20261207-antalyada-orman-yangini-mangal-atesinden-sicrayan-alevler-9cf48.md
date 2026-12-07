@@ -42,8 +42,8 @@ kaynak: Sözcü Gazetesi
 kaynak_url: https://www.sozcu.com.tr/antalya-da-mangal-atesi-ormana-sicradi-1-donum-alan-zarar-gordu-p387568
 bekleme:
   ilk: '2026-12-07T17:36:08+03:00'
-  deneme: 0
-  sonraki: '2026-12-07T19:36:08+03:00'
+  deneme: 1
+  sonraki: '2026-12-07T23:36:08+03:00'
   brief:
     ana_konu: Antalya'nın Muratpaşa ilçesinde mangal ateşinden çıkan orman yangını söndürüldü.
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - itfaiye orman yangını söndürme
     tarihi_haber: false
     hassas: true
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796653444
 ---
 Antalya'nın Muratpaşa ilçesinde ormanlık alanda çıkan yangın, ekiplerin zamanında müdahalesi sayesinde çevreye yayılmadan söndürüldü. İlk belirlemelere göre yangının, orman içerisinde yakılan mangaldan kaynaklandığı tespit edildi.
