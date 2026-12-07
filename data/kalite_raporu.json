@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T04:53:29+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-11-27T05:11:34+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7048,55 +7035,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-07T03:31:30+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-04T22:28:24+03:00",
-   "baslik": "Manavgat Belediyesi'nden katı atık ücreti açıklaması",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/manavgat-belediyesinden-kati-atik-ucreti-aciklamasi-yeni-bir-vergi-degil/390662",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-manavgat-belediyesinden-kati-atik-ucreti-aciklamasi-0eac7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-04T22:28:40+03:00",
-   "baslik": "Manavgat'ın il olma hedefinde yürütme kurulu belirlendi",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/manavgatin-il-olma-surecinde-yeni-gelisme-gozler-atilacak-adimlarda",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: İl → il",
-     "metin: Olma → olma",
-     "metin: Çalışmaları → çalışmaları",
-     "metin: Yürütme → yürütme",
-     "metin: Kurulu → kurulu",
-     "metin: Komite → komite",
-     "metin: Başkanı → başkanı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-manavgatin-il-olma-hedefinde-yurutme-kurulu-belirlendi-afb41.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-04T22:29:29+03:00",
    "baslik": "Antalya Barosu Anıtkabir'i ziyaret edecek",
@@ -12305,6 +12259,22 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T03:31:43+03:00",
+   "baslik": "Konyaaltı'nda iki aracın karıştığı trafik kazasında bir kişi yaralandı",
+   "dosya": "20261206-konyaaltinda-iki-aracin-karistigi-trafik-kazasinda-bir-kisi-e411b.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 09:31)"
+  },
+  {
+   "tarih": "2026-12-07T03:31:43+03:00",
+   "baslik": "Alanya'da inşaat başvurularında büyük düşüş",
+   "dosya": "20261207-alanyada-insaat-basvurularinda-buyuk-dusus-8bae8.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 07:31)"
   }
  ]
 }

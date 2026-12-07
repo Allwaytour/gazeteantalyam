@@ -42,8 +42,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/insaat-yatirimlari-dibe-vurdu
 bekleme:
   ilk: '2026-12-07T01:31:37+03:00'
-  deneme: 0
-  sonraki: '2026-12-07T03:31:37+03:00'
+  deneme: 1
+  sonraki: '2026-12-07T07:31:37+03:00'
   brief:
     ana_konu: Alanya'da inşaat sektöründeki durgunluk ve başvuru düşüşü
     olmasi_gereken:
