@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T06:11:53+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-11-27T06:41:50+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7048,66 +7035,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-07T05:00:47+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 2,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-04T22:57:31+03:00",
-   "baslik": "Muhittin Böcek davasında savcılık mütalaası açıklandı",
-   "kaynak": "DHA | Demirören Haber Ajansı",
-   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/muhittin-bocek-hakkinda-4-suctan-hapis-ve-siyas-2994521",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-muhittin-bocek-davasinda-savcilik-mutalaasi-aciklandi-90058.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-04T22:57:57+03:00",
-   "baslik": "Antalya merkezli 9 ilde suç örgütü operasyonu: 75 şüpheli yakalandı",
-   "dosya": "20261204-antalya-merkezli-9-ilde-suc-orgutu-operasyonu-75-supheli-cfaa3.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:29)"
-  },
-  {
-   "tarih": "2026-12-04T22:57:57+03:00",
-   "baslik": "Southwind Airlines Antalya'da görevlendirmek üzere kabin memuru alacak",
-   "dosya": "20261204-southwind-airlines-antalyada-gorevlendirmek-uzere-kabin-bba1e.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:57)"
-  },
-  {
-   "tarih": "2026-12-04T23:27:31+03:00",
-   "baslik": "Atso Başkanı Bahar'dan yeni dönem vizyonu açıklaması",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/atso-baskani-bahar-akdeniz-gerceki-agirladi/390664",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: ATSO → Atso",
-     "metin:  \n\n → \n\n"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-atso-baskani-bahardan-yeni-donem-vizyonu-aciklamasi-4fb23.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-04T23:27:48+03:00",
    "baslik": "Alanya'da arkadaşının evinden saat çaldığı iddia edilen şüpheli tutuklandı",
@@ -12258,6 +12201,38 @@
    "tarih": "2026-12-07T04:31:47+03:00",
    "baslik": "Gazipaşa Belediyespor bugün 1923 Afyonspor'a konuk oluyor",
    "dosya": "20261206-gazipasa-belediyespor-bugun-1923-afyonspora-konuk-oluyor-c7ad2.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T05:00:56+03:00",
+   "baslik": "Alanya'nın başarılı kadınları deneyimlerini ALTSO'da paylaştı",
+   "dosya": "20261206-alanyanin-basarili-kadinlari-deneyimlerini-altsoda-paylasti-5a8b9.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T05:00:56+03:00",
+   "baslik": "Gülen depresyon belirtilerine karşı uzman uyarısı",
+   "dosya": "20261206-gulen-depresyon-belirtilerine-karsi-uzman-uyarisi-5d9d9.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:32)"
+  },
+  {
+   "tarih": "2026-12-07T05:00:56+03:00",
+   "baslik": "İklim Adaleti Forumu'ndan COP31 sonrası yeni yol haritası",
+   "dosya": "20261206-iklim-adaleti-forumundan-cop31-sonrasi-yeni-yol-haritasi-b2146.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:32)"
+  },
+  {
+   "tarih": "2026-12-07T05:00:56+03:00",
+   "baslik": "Manavgat AGD'den Filistin ve Gazze için acil eylem çağrısı",
+   "dosya": "20261206-manavgat-agdden-filistin-ve-gazze-icin-acil-eylem-cagrisi-60250.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
