@@ -2,8 +2,6 @@
 title: Alanya hayvan nakliyesi esnafına ek süre tanındı
 date: '2026-12-07T17:22:00+03:00'
 ozet: Hayvanların Nakilleri Sırasında Refahı ve Korunması Yönetmeliği'nde yapılan değişiklikle, nakliyecilerin yerine getirmesi gereken bazı zorunluluklar ertelendi.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -15,24 +13,31 @@ gorsel_sinif: hayvancilik
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Otoyolda seyir halindeki canlı hayvan taşıma kamyonu.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 9/10: Haberin ana konusu olan canlı hayvan taşıma aracını net bir şekilde gösteriyor.'
+  surum: b2
   konu_imza: 3414b7efe32a
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/be852c11a0bc4d9d.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 9
+    esik: 7
+    gerekce: Haberin ana konusu olan canlı hayvan taşıma aracını net bir şekilde gösteriyor.
+    tarih: '2026-12-07T21:42:20+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,29 +45,9 @@ otomatik: true
 yz: true
 kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanya-tasimacisina-nefes-aldiran-karar
-bekleme:
-  ilk: '2026-12-07T17:38:18+03:00'
-  deneme: 0
-  sonraki: '2026-12-07T19:38:18+03:00'
-  brief:
-    ana_konu: Hayvan nakliyesi yönetmeliği yükümlülüklerinin ertelenmesi.
-    olmasi_gereken:
-    - canlı hayvan taşıma aracı
-    varliklar:
-    - ad: Alanya
-      tur: mekan
-    kacinilacaklar:
-    - binek araç
-    sorgular_en:
-    - livestock transport truck
-    - animal transport vehicle
-    sorgular_tr:
-    - canlı hayvan taşıma kamyonu
-    - hayvan nakil aracı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-  kaynak_ts: 1796653320
+gorsel: /images/haber-gorsel/be852c11a0bc4d9d.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Tarım ve Orman Bakanlığı tarafından hazırlanan Hayvanların Nakilleri Sırasında Refahı ve Korunması Yönetmeliği'nde yapılan kritik değişiklik yürürlüğe girdi. Düzenleme ile birlikte hayvan nakli yapan esnafı yakından ilgilendiren birçok ağır yükümlülük 31 Aralık 2028 tarihine kadar ertelendi. Alanya'daki nakliyeci esnafı ve şoförlerini de yakından ilgilendiren karar, sektörde memnuniyet yarattı.
 

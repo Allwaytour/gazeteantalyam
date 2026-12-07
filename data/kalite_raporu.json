@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T22:12:59+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 10.0,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-11-27T22:43:08+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7042,145 +7027,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-07T21:33:18+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T15:28:54+03:00",
-   "baslik": "Alanya müteahhitleri Afyon'daki inşaat çalıştayına katıldı",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanya-muteahhitleri-afyonda-sektorun-nabzini-tuttu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-alanya-muteahhitleri-afyondaki-insaat-calistayina-katildi-bc2bb.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "ecfc5ffa1bdf2878",
-    "puan": 7,
-    "gerekce": "Sektörel toplantı, planlama ve katılımcı konseptini yansıtması açısından uygundur ancak Alanya veya Afyon odaklı değildir.",
-    "gorunen": "Masa başında teknik planlar üzerinden inceleme yapan mühendisler",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T15:29:26+03:00",
-   "baslik": "Antalya'da solunum yolu enfeksiyonları ve grip vakaları artıyor",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/koronavirus-geri-mi-dondu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-antalyada-solunum-yolu-enfeksiyonlari-ve-grip-vakalari-d6223.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "8552ce07e6a3ccd8",
-    "puan": 8,
-    "gerekce": "Brief'teki doktor, hasta ve muayenehane kriterlerini başarıyla karşılıyor.",
-    "gorunen": "Doktor ve hastanın klinik ortamındaki görüşmesi",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T15:30:10+03:00",
-   "baslik": "Bakanlık Antalya'daki iki firmayı ifşa etti: Tereyağı ve nar ekşisinde tağşiş",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/bakanlik-antalyadaki-iki-firmayi-ifsa-etti-tereyagi-ve-nar-eksisinde-tagsis/390678",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-bakanlik-antalyadaki-iki-firmayi-ifsa-etti-tereyagi-ve-nar-1b2b5.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "5366865e8035a809",
-    "puan": 7,
-    "gerekce": "Gıda tağşiş analizlerini temsil eden laboratuvar temalı uygun bir görsel.",
-    "gorunen": "Mavi arka planda laboratuvar ortamında detaylı mikroskop lensi",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T15:30:51+03:00",
-   "baslik": "Serik tarım sektörünün geleceği çalıştayda masaya yatırıldı",
-   "dosya": "20261204-serik-tarim-sektorunun-gelecegi-calistayda-masaya-yatirildi-766cc.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-05T15:30:51+03:00",
-   "baslik": "Alanya tünelleri'ndeki asfalt çalışmalarında trafik kontrollü ilerliyor",
-   "dosya": "20261205-alanya-tunellerindeki-asfalt-calismalarinda-trafik-kontrollu-54719.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:30)"
-  },
-  {
-   "tarih": "2026-12-05T15:59:02+03:00",
-   "baslik": "Antalya'nın nüfusu 2 milyon 778 bine ulaştı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyaya-goc-suruyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-antalyanin-nufusu-2-milyon-778-bine-ulasti-861d4.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "34342587e79a7bd4",
-    "puan": 9,
-    "gerekce": "Antalya'nın merkezini ve limanını doğrudan gösterdiği için haberle tam uyumlu.",
-    "gorunen": "Antalya Kaleiçi ve yat limanının akşam üzeri genel görünümü.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T16:01:33+03:00",
-   "baslik": "Alanya'da kız çocuklarının eğitimi için düzenlenen yeni yıl etkinliği sona erdi",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyada-kadinlar-kiz-cocuklari-okusun-diye-seferber-oldu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-alanyada-kiz-cocuklarinin-egitimi-icin-duzenlenen-yeni-yil-c3e55.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "8fb65f5a6b5b9f2d",
-    "puan": 8,
-    "gerekce": "Kermes stantları, hediyelik eşyalar ve alışveriş yapan ziyaretçileri başarıyla yansıtıyor, habere uygun.",
-    "gorunen": "Hediyelik eşyalar, çantalar ve el işlerinin satıldığı sokak kermesi veya çarşı.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-05T16:02:09+03:00",
    "baslik": "Demre Noel Baba Festivali kortej ve konserlerle sürüyor",
@@ -12375,6 +12239,72 @@
    "deneme": 2,
    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T21:38:59+03:00",
+   "baslik": "Antalya'da hava sıcaklıkları yükselişe geçiyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/turkiyede-soguk-hava-ne-zaman-kiriliyor-yeni-haftada-antalyada-termometre-kaci-gosterecek/390856",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261207-antalyada-hava-sicakliklari-yukselise-geciyor-1b64c.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-07T21:39:06+03:00",
+   "baslik": "Akseki'nin yüksek kesimlerinde kapanan mahalle yolları açıldı",
+   "dosya": "20261207-aksekinin-yuksek-kesimlerinde-kapanan-mahalle-yollari-acildi-0f138.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T21:39:06+03:00",
+   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
+   "dosya": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T21:39:06+03:00",
+   "baslik": "Alanya hayvan nakliyesi esnafına ek süre tanındı",
+   "dosya": "20261207-alanya-hayvan-nakliyesi-esnafina-ek-sure-tanindi-59112.md",
+   "deneme": 1,
+   "sonuc": "seçildi (9/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-07T21:39:06+03:00",
+   "baslik": "Alanya'da apartman yangını paniği",
+   "dosya": "20261207-alanyada-apartman-yangini-panigi-5ef13.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T21:39:06+03:00",
+   "baslik": "Alanya'daki asayiş operasyonlarında bir kişi tutuklandı, iki sanığa hapis",
+   "dosya": "20261207-alanyadaki-asayis-operasyonlarinda-bir-kisi-tutuklandi-iki-a393f.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T21:39:06+03:00",
+   "baslik": "Antalya'da düzenlenen etkinlikte gönüllülük bilincine dikkat çekildi",
+   "dosya": "20261207-antalyada-duzenlenen-etkinlikte-gonulluluk-bilincine-dikkat-9a407.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:32)"
   }
  ]
 }
