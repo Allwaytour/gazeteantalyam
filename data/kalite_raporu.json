@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T18:42:52+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-11-27T19:12:58+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7050,41 +7035,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.67,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-07T17:02:41+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T09:28:25+03:00",
-   "baslik": "Alanya'da arkadaşının evinden saat çaldığı iddia edilen şüpheli tutuklandı",
-   "dosya": "20261204-alanyada-arkadasinin-evinden-saat-caldigi-iddia-edilen-35b59.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-05T09:28:25+03:00",
-   "baslik": "Antalya'daki Vahap Restaurant'a Michelin'den Bib Gourmand ödülü",
-   "dosya": "20261204-antalyadaki-vahap-restauranta-michelinden-bib-gourmand-odulu-aa89d.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-05T09:28:25+03:00",
-   "baslik": "Babacan'dan Antalya'daki COP31 zirvesinin maliyeti için açıklama çağrısı",
-   "dosya": "20261204-babacandan-antalyadaki-cop31-zirvesinin-maliyeti-icin-583ed.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-05T09:28:25+03:00",
-   "baslik": "Serik tarım sektörünün geleceği çalıştayda masaya yatırıldı",
-   "dosya": "20261204-serik-tarim-sektorunun-gelecegi-calistayda-masaya-yatirildi-766cc.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 15:28)"
-  },
   {
    "tarih": "2026-12-05T09:58:16+03:00",
    "baslik": "Elmalı belediye meclis üyeleri Yeni Parti'ye katıldı",
@@ -12612,6 +12580,78 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 20:32)"
+  },
+  {
+   "tarih": "2026-12-07T17:03:16+03:00",
+   "baslik": "Antalya'da kadına yönelik şiddet olaylarının ardından barodan gerçek adalet çağrısı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/kadinlari-olduren-bahaneler-failleri-koruyan-indirimler-av-altunludan-gercek-adalet-cagrisi/390841",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-antalyada-kadina-yonelik-siddet-olaylarinin-ardindan-barodan-73718.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-07T17:03:51+03:00",
+   "baslik": "TOKİ'den turizm imarlı araziler satışa çıkarıldı",
+   "kaynak": "Turizm Güncel",
+   "kaynak_url": "https://www.turizmguncel.com/haber/toki-antalya-istanbul-ve-aydin-dahil-9-ilde-turizm-imarli-araziyi-satisa-cikardi1-iste-il-il-fiyat-listesi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Toki → TOKİ"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261207-tokiden-turizm-imarli-araziler-satisa-cikarildi-638bd.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "eb9d1482dd13b34a",
+    "puan": 8,
+    "gerekce": "Satışa çıkarılan turizm imarlı arazileri temsil etmek için uygun ve net bir boş arsa görselidir.",
+    "gorunen": "Havadan çekilmiş geometrik tarım arazileri ve boş tarlalar.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-07T17:04:31+03:00",
+   "baslik": "Sillyon Antik Kenti'nin 950 metrelik caddesi konferansta ele alınacak",
+   "kaynak": "Antalya Hürses",
+   "kaynak_url": "https://www.antalyahurses.com/antalyanin-950-metrelik-tarihi-caddesi-ele-alinacak/562580",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-sillyon-antik-kentinin-950-metrelik-caddesi-konferansta-ele-a0f27.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-07T17:05:17+03:00",
+   "baslik": "Muğla Valisi Seddar Yavuz'un geçmişteki Kemer görevi ve kariyeri",
+   "dosya": "20261207-mugla-valisi-seddar-yavuzun-gecmisteki-kemer-gorevi-ve-ad398.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:02)"
   }
  ]
 }

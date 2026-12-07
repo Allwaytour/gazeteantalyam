@@ -41,8 +41,8 @@ kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/turkiye-nin-konustugu-vali-kemer-den-tanidik-cikti/579026/
 bekleme:
   ilk: '2026-12-07T11:02:37+03:00'
-  deneme: 1
-  sonraki: '2026-12-07T17:02:37+03:00'
+  deneme: 2
+  sonraki: '2026-12-07T23:02:37+03:00'
   brief:
     ana_konu: Muğla Valisi Seddar Yavuz'un kariyeri
     olmasi_gereken:
