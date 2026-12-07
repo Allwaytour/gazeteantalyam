@@ -5,6 +5,9 @@ date: 2026-12-07T12:55:00+03:00
 ozet: Antalya’da sabah saatlerinde güne başlarken şehrin sunduğu ilk armağan, çoğu zaman pahalı bakım rutinlerinin ya da karmaşık programların ötesinde durur...
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261207-akdenizin-ritminde-kendine-donmek-antalyada-saglik-ve-guzelligin-dogal-sirri/
+aliases:
+- '/kose/20261207-akdeniz-in-ritminde-kendine-doenmek-antalya-da-saglik-ve-guezelligin-dogal-sirri/'
 ---
 
 Akdeniz’in Ritminde Kendine Dönmek: Antalya’da Sağlık ve Güzelliğin Doğal Sırrı
