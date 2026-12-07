@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/dehset-sacan-kocanin-13-suc-kaydi-cikti
 bekleme:
   ilk: '2026-12-06T20:31:36+03:00'
-  deneme: 1
-  sonraki: '2026-12-07T02:31:36+03:00'
+  deneme: 2
+  sonraki: '2026-12-07T08:31:36+03:00'
   brief:
     ana_konu: Boşanma aşamasındaki eşini yaralayan şahsın suç geçmişi
     olmasi_gereken:
