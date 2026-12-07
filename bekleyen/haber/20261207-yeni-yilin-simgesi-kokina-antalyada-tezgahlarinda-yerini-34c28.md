@@ -39,8 +39,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/yeni-yilin-simgesi-tezgahlarda-yerini-aldi
 bekleme:
   ilk: '2026-12-07T12:03:48+03:00'
-  deneme: 1
-  sonraki: '2026-12-07T18:03:48+03:00'
+  deneme: 2
+  sonraki: '2026-12-08T00:03:48+03:00'
   brief:
     ana_konu: Yılbaşı dönemi simgesi kokina çiçeğinin çiçekçi tezgahlarında sergilenmesi.
     olmasi_gereken:

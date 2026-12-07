@@ -42,8 +42,8 @@ kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/antalyanin-950-metrelik-tarihi-caddesi-ele-alinacak/562580
 bekleme:
   ilk: '2026-12-07T17:04:39+03:00'
-  deneme: 1
-  sonraki: '2026-12-07T23:04:39+03:00'
+  deneme: 2
+  sonraki: '2026-12-08T05:04:39+03:00'
   brief:
     ana_konu: Sillyon Antik Kenti ve ana caddesinin ele alınacağı akademik konferans
     olmasi_gereken:
