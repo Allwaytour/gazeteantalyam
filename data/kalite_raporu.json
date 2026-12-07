@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T20:42:57+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.67,
-   "islenen": 8
-  },
-  {
    "tarih": "2026-11-27T21:12:57+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7044,127 +7029,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-07T20:09:03+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T12:30:32+03:00",
-   "baslik": "Serik'te kontrolden çıkan otomobil şarampole devrildi",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/ters-donen-otomobilden-burnu-bile-kanamadan-cikti-119542110",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-serikte-kontrolden-cikan-otomobil-sarampole-devrildi-8221c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "5762db3c0131a32a",
-    "puan": 7,
-    "gerekce": "Ters dönmüş araç öğesini içerir ancak stüdyo ortamında kesilmiş bir görseldir, gerçeği yansıtmaz.",
-    "gorunen": "Çekici üzerindeki otomobil ve yanında ters dönmüş başka bir araç",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T12:58:45+03:00",
-   "baslik": "Dedublüman bu akşam Antalya'da konser verecek",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/dedubluman-antalyada-muzikseverlere-unutulmaz-bir-aksam-yasatmaya-hazirlaniyor/562486",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-dedubluman-bu-aksam-antalyada-konser-verecek-64946.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "e002867076cb4239",
-    "puan": 8,
-    "gerekce": "Konser atmosferini ve kalabalığı başarıyla yansıtıyor, habere uygun bir stok görsel.",
-    "gorunen": "Kalabalık bir izleyici kitlesi ve sahne ışıkları altında gerçekleşen canlı konser.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T12:59:54+03:00",
-   "baslik": "Alanya'da bisiklet antrenörlük kursları için geri sayım başladı",
-   "dosya": "20261205-alanyada-bisiklet-antrenorluk-kurslari-icin-geri-sayim-f8536.md",
-   "deneme": 3,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-05T13:28:50+03:00",
-   "baslik": "Antalya'da üreticiler zor durumda: Tarımda ödeme zinciri koptu",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/gercekleri-gozler-onune-serdi-odeme-zincirleri-koptu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-antalyada-ureticiler-zor-durumda-tarimda-odeme-zinciri-koptu-a28ce.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "188ccb1b70eb6988",
-    "puan": 9,
-    "gerekce": "Brief'te istenen seracılık ve tarım ürünü kriterlerini birebir ve net bir şekilde karşılıyor, okuru yanıltmıyor.",
-    "gorunen": "Modern topraksız tarım veya sera içi yeşillikler.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T13:30:03+03:00",
-   "baslik": "Alanya tünelleri'ndeki asfalt çalışmalarında trafik kontrollü ilerliyor",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanya-tunellerinde-asfalt-mesaisi-trafik-tek-guzergahta",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Tünelleri → tünelleri",
-     "spot: Tünelleri → tünelleri"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261205-alanya-tunellerindeki-asfalt-calismalarinda-trafik-kontrollu-54719.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-05T13:31:12+03:00",
-   "baslik": "Antalya'da icra takibi olmayan çifte mesaj atan avukata verilen ceza onandı",
-   "dosya": "20261205-antalyada-icra-takibi-olmayan-cifte-mesaj-atan-avukata-6a7a8.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:31)"
-  },
-  {
-   "tarih": "2026-12-05T13:31:12+03:00",
-   "baslik": "DEVA Partisi Döşemealtı İlçe Başkanlığına Behlül Büyük atandı",
-   "dosya": "20261205-deva-partisi-dosemealti-ilce-baskanligina-behlul-buyuk-23459.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
   {
    "tarih": "2026-12-05T13:58:59+03:00",
    "baslik": "Konyaaltı Belediyesi iki büfeyi kiraya vermek üzere ihale düzenliyor",
@@ -12562,6 +12442,72 @@
   },
   {
    "tarih": "2026-12-07T19:57:55+03:00",
+   "baslik": "Antalya'da 7 güzergah kış tedbirleri kapsamında ulaşıma kapatılıyor",
+   "dosya": "20261207-antalyada-7-guzergah-kis-tedbirleri-kapsaminda-ulasima-c61d8.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T20:15:13+03:00",
+   "baslik": "Antalya'da yüksek kesimlerde karla mücadele mesaisi",
+   "kaynak": "hibya.com",
+   "kaynak_url": "https://hibya.com/antalya-buyuksehir-ekipleri-alanya-ve-aksekide-karla-mucadele-calismalarini-surduruyor-1118080",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261207-antalyada-yuksek-kesimlerde-karla-mucadele-mesaisi-3eff3.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-07T20:15:22+03:00",
+   "baslik": "Akseki'nin yüksek kesimlerinde kapanan mahalle yolları açıldı",
+   "dosya": "20261207-aksekinin-yuksek-kesimlerinde-kapanan-mahalle-yollari-acildi-0f138.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T20:15:22+03:00",
+   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
+   "dosya": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T20:15:22+03:00",
+   "baslik": "Alanya hayvan nakliyesi esnafına ek süre tanındı",
+   "dosya": "20261207-alanya-hayvan-nakliyesi-esnafina-ek-sure-tanindi-59112.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T20:15:22+03:00",
+   "baslik": "Alanya'da apartman yangını paniği",
+   "dosya": "20261207-alanyada-apartman-yangini-panigi-5ef13.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T20:15:22+03:00",
+   "baslik": "Alanya'daki asayiş operasyonlarında bir kişi tutuklandı, iki sanığa hapis",
+   "dosya": "20261207-alanyadaki-asayis-operasyonlarinda-bir-kisi-tutuklandi-iki-a393f.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T20:15:22+03:00",
    "baslik": "Antalya'da 7 güzergah kış tedbirleri kapsamında ulaşıma kapatılıyor",
    "dosya": "20261207-antalyada-7-guzergah-kis-tedbirleri-kapsaminda-ulasima-c61d8.md",
    "deneme": 1,
