@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T13:41:06+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-11-27T13:47:09+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7045,57 +7030,36 @@
    ],
    "ort_gorsel_puani": 7.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-07T12:02:16+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1,
+    "kurum": 1
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Kepez Kent Market ekonomik alışveriş imkânı sunuyor",
+     "kaynak": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/yerel-haberler/antalya/kepez-kent-market-ile-vatandasin-butcesi-korunu-2995785"
+    },
+    {
+     "baslik": "Antgiad genç iş insanları kongresi'ne katıldı",
+     "kaynak": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/yerel-haberler/antalya/antgiad-genc-is-insanlari-kongresinde-2995786"
+    }
+   ],
+   "ort_gorsel_puani": 10.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T00:57:54+03:00",
-   "baslik": "Alanya'da özel eğitim verileri açıklandı ve yeni plaj projesi duyuruldu",
-   "kaynak": "Bölge Gündemi",
-   "kaynak_url": "https://www.bolgegundemi.com/antalya/alanyada-ozel-egitim-verileri-ve-2027-engelsiz-plaj-plani-251540.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-alanyada-ozel-egitim-verileri-aciklandi-ve-yeni-plaj-projesi-7a2b1.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "365fab25d99e1ea0",
-    "puan": 9,
-    "gerekce": "Haberin ana konusu olan engelsiz plaj projesini ve ekipmanını doğrudan ve net bir şekilde temsil ediyor.",
-    "gorunen": "Kumsalda duran, engelli bireylerin denize girmesini sağlayan özel tekerlekli sandalye.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T00:59:16+03:00",
-   "baslik": "Alanya Muhtarlar Derneği'nde erken seçim tartışması",
-   "dosya": "20261204-alanya-muhtarlar-derneginde-erken-secim-tartismasi-a8a4b.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 06:29)"
-  },
-  {
-   "tarih": "2026-12-05T00:59:16+03:00",
-   "baslik": "Antalya Barosu Anıtkabir'i ziyaret edecek",
-   "dosya": "20261204-antalya-barosu-anitkabiri-ziyaret-edecek-3ec07.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:29)"
-  },
-  {
-   "tarih": "2026-12-05T00:59:16+03:00",
-   "baslik": "Antalya siyasetinde parti değişikliği tartışması sürüyor",
-   "dosya": "20261204-antalya-siyasetinde-parti-degisikligi-tartismasi-suruyor-cf9ec.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 06:28)"
-  },
   {
    "tarih": "2026-12-05T00:59:16+03:00",
    "baslik": "Bahattin Bayraktar'dan vekalet görevi açıklaması",
@@ -12260,6 +12224,92 @@
     "editor": "yapıldı"
    },
    "dosya": "bekleyen/haber/20261207-antalya-mermerciler-odasindan-esnaf-icin-yapilandirma-76f68.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-07T12:03:00+03:00",
+   "baslik": "Antalyalı judocular Kütahya'dan madalyalarla döndü",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyali-judocular-kutahyadan-madalyalarla-dondu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261207-antalyali-judocular-kutahyadan-madalyalarla-dondu-42a4f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "431e927b830fc6c8",
+    "puan": 10,
+    "gerekce": "Haberin konusu olan judo müsabakasını ve tatamideki sporcuları doğrudan ve kusursuz şekilde gösteriyor.",
+    "gorunen": "Tatamide judo kıyafeti giyen ve mücadele eden sporcular",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-07T12:03:39+03:00",
+   "baslik": "Yeni yılın simgesi kokina Antalya'da tezgahlarında yerini aldı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/yeni-yilin-simgesi-tezgahlarda-yerini-aldi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-yeni-yilin-simgesi-kokina-antalyada-tezgahlarinda-yerini-34c28.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-07T12:04:10+03:00",
+   "baslik": "Kepez Kent Market ekonomik alışveriş imkânı sunuyor",
+   "kaynak": "DHA | Demirören Haber Ajansı",
+   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/kepez-kent-market-ile-vatandasin-butcesi-korunu-2995785",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261207-kepez-kent-market-ekonomik-alisveris-imkani-sunuyor-874c2.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "ea38956a18a90e2b",
+    "puan": 10,
+    "gerekce": "Haberde adı geçen Kepez Belediyesi'ne ait Kent Market'in dışarıdan görünümü doğrudan gösterilmektedir.",
+    "gorunen": "T.C. Kepez Belediyesi Kent Market dış cephesi ve girişi",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-07T12:05:10+03:00",
+   "baslik": "Antgiad genç iş insanları kongresi'ne katıldı",
+   "kaynak": "DHA | Demirören Haber Ajansı",
+   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/antgiad-genc-is-insanlari-kongresinde-2995786",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-antgiad-genc-is-insanlari-kongresine-katildi-7cc4d.md",
    "durum": "gorsel_bekliyor",
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
