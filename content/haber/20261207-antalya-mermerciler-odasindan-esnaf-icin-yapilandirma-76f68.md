@@ -2,8 +2,6 @@
 title: Antalya Mermerciler Odası'ndan esnaf için yapılandırma çağrısı
 date: '2026-12-07T11:23:00+03:00'
 ozet: Antalya Mermerciler Karocular ve Alçıcılar Esnaf ve Sanatkârlar Odası Başkanı Mehmet Çetin, borç yapılandırmalarının tek başına yeterli olmadığını belirterek düzenli ödeme yapan esnafın ödüllendirilmesi gerektiğini söyledi.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -14,24 +12,31 @@ gorsel_sinif: esnaf
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Dükkanında tezgah arkasında duran yaşlı kadın esnaf.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Esnaf ve iş yeri ortamını başarıyla yansıtıyor, habere uygun bir stok görsel.'
+  surum: b2
   konu_imza: 3eecdbd9cfe6
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/25c2d640169baf37.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Esnaf ve iş yeri ortamını başarıyla yansıtıyor, habere uygun bir stok görsel.
+    tarih: '2026-12-07T13:39:06+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,31 +44,9 @@ otomatik: true
 yz: true
 kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/kayitli-esnaf-korunmali
-bekleme:
-  ilk: '2026-12-07T11:33:40+03:00'
-  deneme: 0
-  sonraki: '2026-12-07T13:33:40+03:00'
-  brief:
-    ana_konu: Antalya Mermerciler Karocular ve Alçıcılar Esnaf ve Sanatkârlar Odası Başkanı Mehmet Çetin'in esnafın desteklenmesi yönündeki açıklamaları.
-    olmasi_gereken:
-    - esnaf
-    - iş yeri ortamı
-    varliklar:
-    - ad: Antalya Mermerciler Karocular ve Alçıcılar Esnaf ve Sanatkârlar Odası
-      tur: kurum
-    kacinilacaklar:
-    - siyasi miting
-    - kalabalık toplantılar
-    sorgular_en:
-    - Turkish tradesman
-    - small business shopkeeper
-    sorgular_tr:
-    - esnaf
-    - dükkan
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796631780
+gorsel: /images/haber-gorsel/25c2d640169baf37.jpg
+gorsel_kredi: ''
+gorsel_konum: 60% 50%
 ---
 Antalya Mermerciler Karocular ve Alçıcılar Esnaf ve Sanatkârlar Odası Başkanı Mehmet Çetin, esnafın vergi, kira ve diğer temel giderlerini ödemekte zorlandığını belirterek ekonomik duruma ilişkin değerlendirmelerde bulundu. Mevcut ekonomik şartların yalnızca halihazırdaki esnafı değil, yeni iş kurmayı planlayan girişimcileri de kaygılandırdığını ifade eden Çetin, güvensizlik ortamının kayıt dışı çalışmaya yönelme riskini artırdığını vurguladı.
 

@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T14:42:29+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 4,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-11-27T15:12:33+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7055,49 +7040,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-07T13:32:19+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T02:27:39+03:00",
-   "baslik": "Antalya'da düzenlenen tıp kongresinde bilimsel kanıt ve hasta güvenliği vurgusu",
-   "dosya": "20261204-antalyada-duzenlenen-tip-kongresinde-bilimsel-kanit-ve-hasta-29a85.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:59)"
-  },
-  {
-   "tarih": "2026-12-05T02:27:39+03:00",
-   "baslik": "Antalya'da yaylalara göçün nedenleri bilimsel araştırmayla ortaya kondu",
-   "dosya": "20261204-antalyada-yaylalara-gocun-nedenleri-bilimsel-arastirmayla-d4d8a.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:57)"
-  },
-  {
-   "tarih": "2026-12-05T02:27:39+03:00",
-   "baslik": "Antalyaspor'da mali kriz: Kenneth Paal sözleşmesini feshetti",
-   "dosya": "20261204-antalyasporda-mali-kriz-kenneth-paal-sozlesmesini-feshetti-3b53a.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-05T02:57:44+03:00",
-   "baslik": "Antalya Denizlililer Derneğinden tiyatro buluşması",
-   "dosya": "20261204-antalya-denizlililer-derneginden-tiyatro-bulusmasi-94446.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-05T02:57:44+03:00",
-   "baslik": "Southwind Airlines Antalya'da görevlendirmek üzere kabin memuru alacak",
-   "dosya": "20261204-southwind-airlines-antalyada-gorevlendirmek-uzere-kabin-bba1e.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 08:57)"
-  },
   {
    "tarih": "2026-12-05T03:27:51+03:00",
    "baslik": "Serik tarım sektörünün geleceği çalıştayda masaya yatırıldı",
@@ -12395,6 +12355,57 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 17:02)"
+  },
+  {
+   "tarih": "2026-12-07T13:35:12+03:00",
+   "baslik": "Alanya Belediyesi emekli personeli Hasan Gürses yaşamını yitirdi",
+   "kaynak": "Bölge Gündemi",
+   "kaynak_url": "https://www.bolgegundemi.com/antalya/alanya-belediyesi-emekli-personeli-hasan-gurses-hayatini-kaybetti-253251.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-alanya-belediyesi-emekli-personeli-hasan-gurses-yasamini-07914.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-07T13:38:05+03:00",
+   "baslik": "Alanya'da inşaat başvurularında büyük düşüş",
+   "dosya": "20261207-alanyada-insaat-basvurularinda-buyuk-dusus-8bae8.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T13:38:05+03:00",
+   "baslik": "Antalya Mermerciler Odası'ndan esnaf için yapılandırma çağrısı",
+   "dosya": "20261207-antalya-mermerciler-odasindan-esnaf-icin-yapilandirma-76f68.md",
+   "deneme": 1,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-07T13:38:05+03:00",
+   "baslik": "Dünyaca ünlü hentbolcü Katrine Lunde Kepez'de genç sporcularla buluştu",
+   "dosya": "20261207-dunyaca-unlu-hentbolcu-katrine-lunde-kepezde-genc-d0487.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:33)"
+  },
+  {
+   "tarih": "2026-12-07T13:38:05+03:00",
+   "baslik": "Manavgat'ta küçük kızdan güvenlik kamerasına gizli yardım işareti",
+   "dosya": "20261207-manavgatta-kucuk-kizdan-guvenlik-kamerasina-gizli-yardim-0d536.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }
