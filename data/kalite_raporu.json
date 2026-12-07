@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T13:47:09+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-11-27T14:12:26+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7057,41 +7042,22 @@
    ],
    "ort_gorsel_puani": 10.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-07T12:32:12+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 4,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T00:59:16+03:00",
-   "baslik": "Bahattin Bayraktar'dan vekalet görevi açıklaması",
-   "dosya": "20261204-bahattin-bayraktardan-vekalet-gorevi-aciklamasi-34e49.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:28)"
-  },
-  {
-   "tarih": "2026-12-05T00:59:16+03:00",
-   "baslik": "Manavgat Belediyesi'nden katı atık ücreti açıklaması",
-   "dosya": "20261204-manavgat-belediyesinden-kati-atik-ucreti-aciklamasi-0eac7.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:28)"
-  },
-  {
-   "tarih": "2026-12-05T00:59:16+03:00",
-   "baslik": "Manavgat'ın il olma hedefinde yürütme kurulu belirlendi",
-   "dosya": "20261204-manavgatin-il-olma-hedefinde-yurutme-kurulu-belirlendi-afb41.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:29)"
-  },
-  {
-   "tarih": "2026-12-05T01:24:46+03:00",
-   "baslik": "Antalya'da veteriner hekimler Tuvecca Kongresi'nde bir araya geldi",
-   "dosya": "20261204-antalyada-veteriner-hekimler-tuvecca-kongresinde-bir-araya-165b3.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 06:59)"
-  },
   {
    "tarih": "2026-12-05T01:24:46+03:00",
    "baslik": "Muhittin Böcek davasında savcılık mütalaası açıklandı",
@@ -12310,6 +12276,82 @@
     "editor": "yapıldı"
    },
    "dosya": "bekleyen/haber/20261207-antgiad-genc-is-insanlari-kongresine-katildi-7cc4d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-07T12:32:36+03:00",
+   "baslik": "Antalya'da düzenlenen etkinlikte gönüllülük bilincine dikkat çekildi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/losevin-gonulluluk-cagrisi-antalyada-yanki-buldu-sen-varsan-biz-variz/390816",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-antalyada-duzenlenen-etkinlikte-gonulluluk-bilincine-dikkat-9a407.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-07T12:32:49+03:00",
+   "baslik": "Antalya'da otobüs hattının güzergahı değişti",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-otobus-hattinin-guzergahi-degisti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-antalyada-otobus-hattinin-guzergahi-degisti-0f15a.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-07T12:33:00+03:00",
+   "baslik": "Alanya'da apartman yangını paniği",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-yangin-panigi-alevler-ucuncu-kati-sardi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-alanyada-apartman-yangini-panigi-5ef13.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-07T12:33:13+03:00",
+   "baslik": "Alanya'daki asayiş operasyonlarında bir kişi tutuklandı, iki sanığa hapis",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanyada-gbtye-takilan-cezaevinde-tacirlere-ise-16sar-yil-hapis",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-alanyadaki-asayis-operasyonlarinda-bir-kisi-tutuklandi-iki-a393f.md",
    "durum": "gorsel_bekliyor",
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
