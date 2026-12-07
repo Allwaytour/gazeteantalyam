@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T15:12:33+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 10.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-11-27T15:42:27+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7055,46 +7040,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-07T14:02:41+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T03:27:51+03:00",
-   "baslik": "Serik tarım sektörünün geleceği çalıştayda masaya yatırıldı",
-   "kaynak": "Serik Postası Gazetesi",
-   "kaynak_url": "https://serikpostasi.com/haber/serik-tarim-sektoru-nun-konusuldugu-calistay-9454",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Yüksek Öğrenim → Yükseköğretim"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261204-serik-tarim-sektorunun-gelecegi-calistayda-masaya-yatirildi-766cc.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-05T03:28:22+03:00",
-   "baslik": "Alanya'da arkadaşının evinden saat çaldığı iddia edilen şüpheli tutuklandı",
-   "dosya": "20261204-alanyada-arkadasinin-evinden-saat-caldigi-iddia-edilen-35b59.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 08:58)"
-  },
-  {
-   "tarih": "2026-12-05T03:28:22+03:00",
-   "baslik": "Antalya'daki Vahap Restaurant'a Michelin'den Bib Gourmand ödülü",
-   "dosya": "20261204-antalyadaki-vahap-restauranta-michelinden-bib-gourmand-odulu-aa89d.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 08:59)"
-  },
   {
    "tarih": "2026-12-05T03:28:22+03:00",
    "baslik": "Babacan'dan Antalya'daki COP31 zirvesinin maliyeti için açıklama çağrısı",
@@ -12406,6 +12367,41 @@
    "deneme": 1,
    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T14:04:03+03:00",
+   "baslik": "Gazipaşa Belediyesi personeline sağlık hizmetlerinde indirim sağlandı",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/gazipasa-belediyesinden-personele-yuzde-25-saglik-indirimi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-gazipasa-belediyesi-personeline-saglik-hizmetlerinde-indirim-d957d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-07T14:04:42+03:00",
+   "baslik": "Manavgat'ta küçük kızdan güvenlik kamerasına gizli yardım işareti",
+   "dosya": "20261207-manavgatta-kucuk-kizdan-guvenlik-kamerasina-gizli-yardim-0d536.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:32)"
+  },
+  {
+   "tarih": "2026-12-07T14:04:42+03:00",
+   "baslik": "Yeni yılın simgesi kokina Antalya'da tezgahlarında yerini aldı",
+   "dosya": "20261207-yeni-yilin-simgesi-kokina-antalyada-tezgahlarinda-yerini-34c28.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 18:03)"
   }
  ]
 }

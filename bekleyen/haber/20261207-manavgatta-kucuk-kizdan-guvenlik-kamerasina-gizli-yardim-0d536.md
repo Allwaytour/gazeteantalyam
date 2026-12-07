@@ -40,8 +40,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/manavgat/manavgatta-kucuk-kizdan-kameraya-gizli-yardim-cagrisi/390809
 bekleme:
   ilk: '2026-12-07T11:32:37+03:00'
-  deneme: 0
-  sonraki: '2026-12-07T13:32:37+03:00'
+  deneme: 1
+  sonraki: '2026-12-07T17:32:37+03:00'
   brief:
     ana_konu: Manavgat'ta bir apartmanda güvenlik kamerasına yansıyan yardım çağrısı
     olmasi_gereken:
