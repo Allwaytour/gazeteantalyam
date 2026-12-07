@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T11:12:11+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 4,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 4
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.75,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-11-27T11:42:15+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7048,17 +7033,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-07T09:32:01+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-04T23:58:05+03:00",
-   "baslik": "Alanya'da yükümlülere yönelik motivasyon semineri düzenlendi",
-   "dosya": "20261204-alanyada-yukumlulere-yonelik-motivasyon-semineri-duzenlendi-7b10b.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:28)"
-  },
   {
    "tarih": "2026-12-04T23:58:05+03:00",
    "baslik": "Antalya için 'Planlama Ajansı' kurulması önerisi",
@@ -12222,6 +12212,14 @@
    "tarih": "2026-12-07T08:32:14+03:00",
    "baslik": "Osman Özköylü'den Antalyaspor'a destek çağrısı",
    "dosya": "20261206-osman-ozkoyluden-antalyaspora-destek-cagrisi-2aeb4.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-07T09:32:22+03:00",
+   "baslik": "Konyaaltı'nda iki aracın karıştığı trafik kazasında bir kişi yaralandı",
+   "dosya": "20261206-konyaaltinda-iki-aracin-karistigi-trafik-kazasinda-bir-kisi-e411b.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
