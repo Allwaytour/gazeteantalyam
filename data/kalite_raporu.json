@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T00:13:19+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-11-28T00:43:14+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7044,17 +7031,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-08T00:03:16+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T18:31:11+03:00",
-   "baslik": "Alanya'da mühürlenen okul eğitim vermeye devam ediyor",
-   "dosya": "20261205-alanyada-muhurlenen-okul-egitim-vermeye-devam-ediyor-9f826.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:28)"
-  },
   {
    "tarih": "2026-12-05T18:31:11+03:00",
    "baslik": "Demre Noel Baba Festivali kortej ve konserlerle sürüyor",
@@ -12101,6 +12095,14 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 00:03)"
+  },
+  {
+   "tarih": "2026-12-08T00:03:33+03:00",
+   "baslik": "Antalya'da orman yangını: Mangal ateşinden sıçrayan alevler söndürüldü",
+   "dosya": "20261207-antalyada-orman-yangini-mangal-atesinden-sicrayan-alevler-9cf48.md",
+   "deneme": 2,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }
