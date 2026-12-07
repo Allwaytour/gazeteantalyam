@@ -5,6 +5,9 @@ date: 2026-12-07T23:10:00+03:00
 ozet: A Millî Kadın Hentbol Takımımıza destek veren herkese teşekkürler…
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261207-sonuc-ne-olursa-olsun-tesekkurler-antalya/
+aliases:
+- '/kose/20261207-sonuc-ne-olursa-olsun-tesekkuerler-antalya/'
 ---
 
 Antalya, 2026 Kadınlar Avrupa Hentbol Şampiyonası'na ev sahipliği yaparak önemli bir spor organizasyonuna imza attı. Türkiye'nin tarihinde ilk kez ev sahipliği yaptığı bu şampiyonada millî takımımızın Antalya'da mücadele etmesi kentimiz adına ayrı bir gurur kaynağı oldu.
