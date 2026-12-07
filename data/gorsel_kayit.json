@@ -1,85 +1,5 @@
 [
  {
-  "tarih": "2026-12-03T21:31:42+03:00",
-  "haber": "20261203-antalyada-nadir-bagirsak-anomalisiyle-dogan-bebek-ameliyat-889dd.md",
-  "baslik": "Antalya'da nadir bağırsak anomalisiyle doğan bebek ameliyat edildi",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "abeaf4bebc8b9475",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalya-turizmini-ilgilendiren-)"
-   },
-   {
-    "id": "4499c16acdff3b9c",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-cop31-sureci-surerken)"
-   },
-   {
-    "id": "060bd51eaaa2f18b",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-cop31-sureci-surerken)"
-   },
-   {
-    "id": "33be8e68da3e3a32",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-kemerdeki-bes-yildizli-otelin-a)"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-03T21:32:39+03:00",
-  "haber": "20261203-antalyadaki-cop31-sonrasinda-bmden-5-maddelik-yeni-iklim-yol-1aa56.md",
-  "baslik": "Antalya'daki COP31 sonrasında BM'den 5 maddelik yeni iklim yol haritası",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "8419d4437caf67fe",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
-   },
-   {
-    "id": "ef3c0d4ccf2a6851",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261118-antalyadan-dunyaya-uygulama-oda)"
-   },
-   {
-    "id": "02d0a36cf8b15445",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
-   },
-   {
-    "id": "beb200bff1e73739",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261113-alanyada-taha-mirac-icin-yardim)"
-   },
-   {
-    "id": "373b16c27e43fb9d",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
-   },
-   {
-    "id": "be8c5062081591eb",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261124-antalya-uluslararasi-secim-foru)"
-   },
-   {
-    "id": "5b372a109abdf63c",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261122-antalya-asya-tohumculuk-kongres)"
-   },
-   {
-    "id": "de1b59ad4afbaf36",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-goz-hekimleri-60-ulusal-kongre-)"
-   }
-  ]
- },
- {
   "tarih": "2026-12-03T22:00:14+03:00",
   "haber": "20261203-alanya-esnaf-odasindan-mali-musavirlere-ortak-akil-ziyareti-152b0.md",
   "baslik": "Alanya Esnaf Odası'ndan mali müşavirlere ortak akıl ziyareti",
@@ -33301,6 +33221,83 @@
     "id": "5f359763c7356071",
     "puan": 1,
     "neden": "puan 1 < 7; kesin ret: celiski"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-07T15:36:58+03:00",
+  "haber": "20261207-alanyada-kestel-akdeniz-okullarinda-kan-bagisi-etkinligi-f08d2.md",
+  "baslik": "Alanya'da Kestel Akdeniz okullarında kan bağışı etkinliği düzenlenecek",
+  "sonuc": "seçildi (8/10, pixabay)",
+  "aday_sayisi": 6,
+  "secilen": {
+   "id": "affe3ac79c65bfb6",
+   "puan": 8,
+   "gerekce": "Kan bağışı ve sağlık personeli ortamını net şekilde gösteriyor, haberi doğrudan destekliyor.",
+   "gorunen": "Sağlık personeli hastadan kan örneği veya bağış alıyor",
+   "taninir_yuz": false,
+   "cekim_yili": ""
+  },
+  "reddedilen": [
+   {
+    "id": "88cd435e6a1dd495",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-duzenlenen-kan-bagisi-)"
+   },
+   {
+    "id": "64f63f4f8949b5e4",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261129-aksekide-kan-bagisinda-bulunanl)"
+   },
+   {
+    "id": "a75f57c604f40cbe",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-aksekide-duzenlenecek-kan-bagis)"
+   },
+   {
+    "id": "8d6bfaabae1cb219",
+    "puan": 3,
+    "neden": "puan 3 < 7"
+   },
+   {
+    "id": "6c0c593181572991",
+    "puan": 7,
+    "neden": "daha yüksek puanlı aday seçildi"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-07T15:37:11+03:00",
+  "haber": "20261207-alanya-belediyesi-emekli-personeli-hasan-gurses-yasamini-07914.md",
+  "baslik": "Alanya Belediyesi emekli personeli Hasan Gürses yaşamını yitirdi",
+  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+  "aday_sayisi": 9,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "a9cf6d9c7d22ba1c",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261120-alanyanin-il-olmasi-icin-tum-si)"
+   },
+   {
+    "id": "232a1f67f003ec39",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-dertour-2027-yaz-sezonunda-alan)"
+   },
+   {
+    "id": "f9319d7332c9a707",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261121-alanya-iskelesinde-50-milyon-li)"
+   },
+   {
+    "id": "562451afb0292f21",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-kirmizi-isik-ihlali-k)"
+   },
+   {
+    "id": "a752b7e67f230451",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261119-alanyanin-il-olma-tartismalarin)"
    }
   ]
  }

@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T17:12:45+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-11-27T17:42:45+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7051,33 +7036,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-07T15:32:39+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T05:28:25+03:00",
-   "baslik": "Muhittin Böcek davasında savcılık mütalaası açıklandı",
-   "dosya": "20261204-muhittin-bocek-davasinda-savcilik-mutalaasi-aciklandi-90058.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:57)"
-  },
-  {
-   "tarih": "2026-12-05T05:28:25+03:00",
-   "baslik": "Serik tarım sektörünün geleceği çalıştayda masaya yatırıldı",
-   "dosya": "20261204-serik-tarim-sektorunun-gelecegi-calistayda-masaya-yatirildi-766cc.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 09:28)"
-  },
-  {
-   "tarih": "2026-12-05T05:58:32+03:00",
-   "baslik": "Alanya'da yükümlülere yönelik motivasyon semineri düzenlendi",
-   "dosya": "20261204-alanyada-yukumlulere-yonelik-motivasyon-semineri-duzenlendi-7b10b.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-05T05:58:32+03:00",
    "baslik": "Antalya için 'Planlama Ajansı' kurulması önerisi",
@@ -12485,6 +12461,58 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 19:05)"
+  },
+  {
+   "tarih": "2026-12-07T15:35:25+03:00",
+   "baslik": "Alanya'da kış tedbiri: 6 güzergah üç ay trafiğe kapatılacak",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/alanya/alanyada-kis-onlemi-6-yol-3-ay-boyunca-trafige-kapanacak/390833",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261207-alanyada-kis-tedbiri-6-guzergah-uc-ay-trafige-kapatilacak-b917e.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-07T15:36:58+03:00",
+   "baslik": "Alanya'da Kestel Akdeniz okullarında kan bağışı etkinliği düzenlenecek",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/yusuf-yilmazdan-alanyaya-kan-bagisi-cagrisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Etkinlik → Etkinlık"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261207-alanyada-kestel-akdeniz-okullarinda-kan-bagisi-etkinligi-f08d2.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "affe3ac79c65bfb6",
+    "puan": 8,
+    "gerekce": "Kan bağışı ve sağlık personeli ortamını net şekilde gösteriyor, haberi doğrudan destekliyor.",
+    "gorunen": "Sağlık personeli hastadan kan örneği veya bağış alıyor",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-07T15:37:11+03:00",
+   "baslik": "Alanya Belediyesi emekli personeli Hasan Gürses yaşamını yitirdi",
+   "dosya": "20261207-alanya-belediyesi-emekli-personeli-hasan-gurses-yasamini-07914.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }
