@@ -41,8 +41,8 @@ kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/turkiye-nin-konustugu-vali-kemer-den-tanidik-cikti/579026/
 bekleme:
   ilk: '2026-12-07T11:02:37+03:00'
-  deneme: 0
-  sonraki: '2026-12-07T13:02:37+03:00'
+  deneme: 1
+  sonraki: '2026-12-07T17:02:37+03:00'
   brief:
     ana_konu: Muğla Valisi Seddar Yavuz'un kariyeri
     olmasi_gereken:
@@ -58,7 +58,7 @@ bekleme:
     - valilik
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 14 column 7 (char 286)'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796620980
 ---
 Son dönemde adı kamuoyunda sıkça anılan ve çeşitli gelişmelerle gündeme gelen Seddar Yavuz'un kariyer geçmişi merak konusu oldu. Yıllar önce Antalya'nın Kemer ilçesinde kaymakamlık yaptığı bilinen deneyimli idarecinin geçmişteki görev yerleri ve kariyer basamakları yeniden hatırlatıldı.

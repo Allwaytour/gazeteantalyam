@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T14:12:26+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.33,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-11-27T14:42:29+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7055,41 +7040,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-07T13:02:17+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T01:24:46+03:00",
-   "baslik": "Muhittin Böcek davasında savcılık mütalaası açıklandı",
-   "dosya": "20261204-muhittin-bocek-davasinda-savcilik-mutalaasi-aciklandi-90058.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:57)"
-  },
-  {
-   "tarih": "2026-12-05T01:28:58+03:00",
-   "baslik": "Atso Başkanı Bahar'dan yeni dönem vizyonu açıklaması",
-   "dosya": "20261204-atso-baskani-bahardan-yeni-donem-vizyonu-aciklamasi-4fb23.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:27)"
-  },
-  {
-   "tarih": "2026-12-05T01:57:43+03:00",
-   "baslik": "Alanya'da kış dönemi Ankara uçuşları için beklenti sürüyor",
-   "dosya": "20261204-alanyada-kis-donemi-ankara-ucuslari-icin-beklenti-suruyor-aceef.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:30)"
-  },
-  {
-   "tarih": "2026-12-05T02:27:39+03:00",
-   "baslik": "Antalya'da düzenlenen kongrede Dünya Sağlık Örgütü iş birliği merkezi hedefi",
-   "dosya": "20261204-antalyada-duzenlenen-kongrede-dunya-saglik-orgutu-is-birligi-11afe.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:59)"
-  },
   {
    "tarih": "2026-12-05T02:27:39+03:00",
    "baslik": "Antalya'da düzenlenen tıp kongresinde bilimsel kanıt ve hasta güvenliği vurgusu",
@@ -12356,6 +12324,77 @@
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
    }
+  },
+  {
+   "tarih": "2026-12-07T13:03:34+03:00",
+   "baslik": "Alanya TOKİ projesinde konut belirleme kura çekilişi tamamlandı",
+   "kaynak": "Bölge Gündemi",
+   "kaynak_url": "https://www.bolgegundemi.com/antalya/alanya-toki-projesinde-konut-belirleme-kura-cekilisi-tamamlandi-253134.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261207-alanya-toki-projesinde-konut-belirleme-kura-cekilisi-41a0e.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "cb3c26057f66f815",
+    "puan": 8,
+    "gerekce": "Alanya'daki TOKİ konut projesi haberinin içeriğini ve estetiğini başarılı şekilde destekliyor.",
+    "gorunen": "Düzenli peyzaja sahip modern toplu konut ve apartman blokları",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-07T13:04:42+03:00",
+   "baslik": "Alanya'da drone destekli trafik denetimlerinde çok sayıda sürücüye ceza verildi",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-dron-destekli-denetimlerde-agir-bilanco",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261207-alanyada-drone-destekli-trafik-denetimlerinde-cok-sayida-54879.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-07T13:05:10+03:00",
+   "baslik": "Antalyaspor'da Ömer Faruk Beyaz'ın performansı eleştiriliyor",
+   "kaynak": "Antalya Körfez Gazetesi",
+   "kaynak_url": "https://www.antalyakorfez.com/fenerbahcenin-en-genc-kaptaniydi-antalyasporda-11-macta-sifir-cekti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin:  →  "
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-antalyasporda-omer-faruk-beyazin-performansi-elestiriliyor-d7af5.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-07T13:05:28+03:00",
+   "baslik": "Muğla Valisi Seddar Yavuz'un geçmişteki Kemer görevi ve kariyeri",
+   "dosya": "20261207-mugla-valisi-seddar-yavuzun-gecmisteki-kemer-gorevi-ve-ad398.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:02)"
   }
  ]
 }
