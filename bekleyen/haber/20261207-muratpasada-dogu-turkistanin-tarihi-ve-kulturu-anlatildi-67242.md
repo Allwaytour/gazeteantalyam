@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/bir-milletin-uyanisi-dogu-turkistan
 bekleme:
   ilk: '2026-12-07T14:35:41+03:00'
-  deneme: 0
-  sonraki: '2026-12-07T16:35:41+03:00'
+  deneme: 1
+  sonraki: '2026-12-07T20:35:41+03:00'
   brief:
     ana_konu: Muratpaşa'da Doğu Türkistan'ın kültürel ve tarihi mücadelesinin anlatıldığı etkinlik
     olmasi_gereken:

@@ -41,8 +41,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/gazipasada-ogrencilere-su-tasarrufu-egitimi-verildi
 bekleme:
   ilk: '2026-12-07T14:33:55+03:00'
-  deneme: 0
-  sonraki: '2026-12-07T16:33:55+03:00'
+  deneme: 1
+  sonraki: '2026-12-07T20:33:55+03:00'
   brief:
     ana_konu: Öğrencilere yönelik su tasarrufu ve verimliliği eğitimi
     olmasi_gereken:
