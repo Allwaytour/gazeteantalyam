@@ -44,8 +44,8 @@ kaynak: DHA | Demirören Haber Ajansı
 kaynak_url: https://www.dha.com.tr/yerel-haberler/antalya/dunya-hentbolunun-yildiz-ismi-kepezde-agirland-2995803
 bekleme:
   ilk: '2026-12-07T11:33:19+03:00'
-  deneme: 1
-  sonraki: '2026-12-07T17:33:19+03:00'
+  deneme: 2
+  sonraki: '2026-12-07T23:33:19+03:00'
   brief:
     ana_konu: Norveçli hentbol kalecisi Katrine Lunde'nin Kepez'de genç sporcularla antrenman yapması
     olmasi_gereken:

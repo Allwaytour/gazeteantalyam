@@ -44,8 +44,8 @@ kaynak: Antalya Körfez Gazetesi
 kaynak_url: https://www.antalyakorfez.com/antalyasporda-maaslar-odendi-gozler-12-aralik-gecesinde
 bekleme:
   ilk: '2026-12-07T15:12:25+03:00'
-  deneme: 0
-  sonraki: '2026-12-07T17:12:25+03:00'
+  deneme: 1
+  sonraki: '2026-12-07T21:12:25+03:00'
   brief:
     ana_konu: Antalyaspor'un ekonomik durumu ve dayanışma gecesi hazırlıkları
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - futbol takımı
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796642040
 ---
 Geçen sezon küme düşmenin ardından ekonomik sıkıntılarla mücadele eden Antalyaspor'da yönetim, tüm zorluklara rağmen futbolcuların primlerini ve kulüp çalışanlarının maaşlarını yatırdı. Kulüp Başkanı Mustafa Ergün, daha önce Antalya Ticaret ve Sanayi Odası Meclisi'ndeki konuşmasında toplam borcun 40-41 milyon Euro seviyesinde, yaklaşık 2,2 milyar TL olduğunu duyurmuştu. Çalışanların önceki dönemlerden kalan alacaklarının bulunduğu ve yönetimin bu borçları kapatmak için kaynak arayışını sürdürdüğü ifade edildi.
