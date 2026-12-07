@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T02:43:27+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-11-28T03:13:25+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7046,25 +7033,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-08T02:33:28+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T20:00:51+03:00",
-   "baslik": "Alanya tünelleri'ndeki asfalt çalışmalarında trafik kontrollü ilerliyor",
-   "dosya": "20261205-alanya-tunellerindeki-asfalt-calismalarinda-trafik-kontrollu-54719.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:30)"
-  },
-  {
-   "tarih": "2026-12-05T20:00:51+03:00",
-   "baslik": "Antalya dahil 24 ilde göçmen kaçakçılığı operasyonu",
-   "dosya": "20261205-antalya-dahil-24-ilde-gocmen-kacakciligi-operasyonu-56efd.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:00)"
-  },
   {
    "tarih": "2026-12-05T20:00:51+03:00",
    "baslik": "Manavgat iş dünyasının talepleri Türkiye Odalar ve Borsalar Birliği'ne iletildi",
@@ -12049,6 +12033,22 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 05:34)"
+  },
+  {
+   "tarih": "2026-12-08T02:33:45+03:00",
+   "baslik": "Gazipaşa Belediyesi personeline sağlık hizmetlerinde indirim sağlandı",
+   "dosya": "20261207-gazipasa-belediyesi-personeline-saglik-hizmetlerinde-indirim-d957d.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T02:33:45+03:00",
+   "baslik": "Süper Kupa finaline Antalya ev sahipliği yapacak",
+   "dosya": "20261207-super-kupa-finaline-antalya-ev-sahipligi-yapacak-32002.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }
