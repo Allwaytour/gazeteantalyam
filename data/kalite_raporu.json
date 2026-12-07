@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T22:51:51+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 3,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.33,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-11-27T23:13:13+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7044,176 +7029,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 10.0,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-07T22:35:07+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T16:29:19+03:00",
-   "baslik": "Mevlüt Çavuşoğlu Serik'teki projeler hakkında bilgi verdi",
-   "kaynak": "Yeşil Afşin Gazetesi",
-   "kaynak_url": "https://www.yesilafsin.com/serik-otobaninin-2028in-ucuncu-ceyreginde-tamamlanmasi-hedefleniyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261205-mevlut-cavusoglu-serikteki-projeler-hakkinda-bilgi-verdi-a80c8.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-05T16:29:39+03:00",
-   "baslik": "Muratpaşa'da iki caddede asfalt yenileme çalışması başlatıldı",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/antalya-fevzi-cakmak-ta-asfalt-yenileme/578990/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: güzergahları → güzergâhları",
-     "metin: güzergahlarda → güzergâhlarda"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-muratpasada-iki-caddede-asfalt-yenileme-calismasi-baslatildi-e70e1.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "800e2259fbae312a",
-    "puan": 10,
-    "gerekce": "Haberin birebir olay yerinden ve Muratpaşa Belediyesi'nin kendi çalışmasını gösteren resmi ve kusursuz bir görseli.",
-    "gorunen": "Muratpaşa Belediyesi yazılı asfalt kazıma makinesi ve kamyon sokakta çalışıyor",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T16:58:55+03:00",
-   "baslik": "Yeni Parti Antalya'dan 5 Aralık mesajı: Kadınların eşit temsil mücadelesi sürüyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/yeni-parti-antalyadan-5-aralik-mesaji-kadinlarin-esit-temsil-mucadelesi-suruyor/390700",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261205-yeni-parti-antalyadan-5-aralik-mesaji-kadinlarin-esit-temsil-3d713.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-05T17:01:24+03:00",
-   "baslik": "Bodrum ve Kaş arasında fırtına uyarısı yapıldı",
-   "kaynak": "Bodrum\\'da Bir Gün",
-   "kaynak_url": "https://www.bodrumdabirgun.com/bodrum-kas-arasinda-firtinaya-uyarisi.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-bodrum-ve-kas-arasinda-firtina-uyarisi-yapildi-67082.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "cc87e031307196e4",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan fırtınalı ve dalgalı denizi başarıyla temsil ediyor, kapalı hava ve dalga unsurlarını net yansıtıyor.",
-    "gorunen": "Mavi ve köpüklü dalgalı deniz",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T17:02:05+03:00",
-   "baslik": "Yunus Şimşek'ten Antalya'daki kongrede sağlık başvurusu rekoru vurgusu",
-   "kaynak": "DHA | Demirören Haber Ajansı",
-   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/hep-sen-genel-baskani-simsek-bu-dunyada-bir-re-2994911",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261205-yunus-simsekten-antalyadaki-kongrede-saglik-basvurusu-rekoru-92d58.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-05T17:02:20+03:00",
-   "baslik": "Alanya 1221 FK evinde Bucaspor 1928'i 4-1 mağlup etti",
-   "dosya": "20261205-alanya-1221-fk-evinde-bucaspor-1928i-4-1-maglup-etti-d7eb8.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:59)"
-  },
-  {
-   "tarih": "2026-12-05T17:02:20+03:00",
-   "baslik": "Antalyaspor'un 60. kuruluş yıl dönümü gecesinde Deniz Seki sahne alacak",
-   "dosya": "20261205-antalyasporun-60-kurulus-yil-donumu-gecesinde-deniz-seki-3c4fa.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 32 column 7 (char 824)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-05T17:29:05+03:00",
-   "baslik": "Alanya'da kadınlar başarı hikâyelerini anlattı",
-   "kaynak": "Alanya Belediyesi",
-   "kaynak_url": "https://www.alanya.bel.tr/haberler/alanya-da-kadinlar-basari-hik-yelerini-anlatti/126684",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-alanyada-kadinlar-basari-hikayelerini-anlatti-59de8.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "cdc34d5335cbe689",
-    "puan": 9,
-    "gerekce": "Haberde geçen Alanya'daki töreni doğrudan göstermektedir, anıt önündeki toplu kutlama ve pankart net bir şekilde yer almaktadır.",
-    "gorunen": "Alanya Atatürk Anıtı önünde toplanan kadın katılımcılar ve pankart",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T17:30:23+03:00",
-   "baslik": "Turhan Faruk Tuncer'den 5 Aralık ve kadın temsiliyeti vurgusu",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/faruk-tuncerden-5-aralik-vurgusu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261205-turhan-faruk-tuncerden-5-aralik-ve-kadin-temsiliyeti-vurgusu-3a549.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-05T17:30:40+03:00",
    "baslik": "Alanya 1221'den müthiş dönüş: Sahasında 4 golle kazandı",
@@ -12238,6 +12071,116 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:36)"
+  },
+  {
+   "tarih": "2026-12-07T22:35:46+03:00",
+   "baslik": "Antalya'da EDS uygulaması tartışmaları beraberinde getirdi",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-eds-bilmecesi-chpli-baskan-busra-ozdemiri-hedef-aldi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261207-antalyada-eds-uygulamasi-tartismalari-beraberinde-getirdi-e103b.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a91bbbf99b84c84c",
+    "puan": 8,
+    "gerekce": "Haberin ana konusu olan EDS sistemini ve trafik denetleme kamerasını doğrudan temsil etmektedir.",
+    "gorunen": "Yol kenarında bulunan bir trafik denetleme kamerası.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-07T22:36:06+03:00",
+   "baslik": "Manavgat'ta yardım işareti yapan çocuk Karaman'da bulundu",
+   "kaynak": "Yeni Şafak",
+   "kaynak_url": "https://www.yenisafak.com/gundem/manavgatta-yardim-isareti-yapan-kiz-cocugu-karamanda-bulundu-ifadesi-ortaya-cikti-4880945",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-manavgatta-yardim-isareti-yapan-cocuk-karamanda-bulundu-8a160.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-07T22:36:26+03:00",
+   "baslik": "Antalya'daki derneklerden otizmli Umut'un ölümüyle ilgili tepki",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-engelsiz-yasam-derneginden-16-yasindaki-otizmli-umutun-olumu-sonrasi-tepki-yasam-hakki-ihmal-edilemez/390862",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261207-antalyadaki-derneklerden-otizmli-umutun-olumuyle-ilgili-d664f.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-07T22:37:02+03:00",
+   "baslik": "Antalyaspor'da maaşlar ödendi, gözler 12 Aralık gecesinde",
+   "dosya": "20261207-antalyasporda-maaslar-odendi-gozler-12-aralik-gecesinde-c13cc.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:12)"
+  },
+  {
+   "tarih": "2026-12-07T22:37:02+03:00",
+   "baslik": "Antalyaspor'da Ömer Faruk Beyaz'ın performansı eleştiriliyor",
+   "dosya": "20261207-antalyasporda-omer-faruk-beyazin-performansi-elestiriliyor-d7af5.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:05)"
+  },
+  {
+   "tarih": "2026-12-07T22:37:02+03:00",
+   "baslik": "Antgiad genç iş insanları kongresi'ne katıldı",
+   "dosya": "20261207-antgiad-genc-is-insanlari-kongresine-katildi-7cc4d.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:05)"
+  },
+  {
+   "tarih": "2026-12-07T22:37:02+03:00",
+   "baslik": "Gazipaşa Belediyesi personeline sağlık hizmetlerinde indirim sağlandı",
+   "dosya": "20261207-gazipasa-belediyesi-personeline-saglik-hizmetlerinde-indirim-d957d.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:04)"
+  },
+  {
+   "tarih": "2026-12-07T22:37:02+03:00",
+   "baslik": "Gazipaşa ve Konyaaltı'nda öğrencilere su tasarrufu anlatıldı",
+   "dosya": "20261207-gazipasa-ve-konyaaltinda-ogrencilere-su-tasarrufu-anlatildi-8e124.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:33)"
+  },
+  {
+   "tarih": "2026-12-07T22:37:02+03:00",
+   "baslik": "Manavgat'ta küçük kızdan güvenlik kamerasına gizli yardım işareti",
+   "dosya": "20261207-manavgatta-kucuk-kizdan-guvenlik-kamerasina-gizli-yardim-0d536.md",
+   "deneme": 2,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }

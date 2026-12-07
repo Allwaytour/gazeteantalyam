@@ -2,8 +2,6 @@
 title: Manavgat'ta küçük kızdan güvenlik kamerasına gizli yardım işareti
 date: '2026-12-07T11:28:20+03:00'
 ozet: Antalya'nın Manavgat ilçesinde bir apartmanda zilleri çalan küçük bir kızın güvenlik kamerasına gizli yardım işareti yapması üzerine ev sahibi harekete geçti.
-gorsel: /images/kategori/asayis.png
-gorsel_kredi: ''
 kategoriler:
 - Asayiş
 ilceler:
@@ -13,24 +11,31 @@ gorsel_sinif: guvenlikkamerasi
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Bir binanın dış cephesine monte edilmiş iki adet güvenlik kamerası.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Haberin ana unsurlarından olan güvenlik kamerasını net bir şekilde gösteriyor, konuyla doğrudan ilgili.'
+  surum: b2
   konu_imza: ba1c6087c8f3
-  gorsel_url: /images/kategori/asayis.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/61b84c59b28b3892.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Haberin ana unsurlarından olan güvenlik kamerasını net bir şekilde gösteriyor, konuyla doğrudan ilgili.
+    tarih: '2026-12-07T22:38:34+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -38,32 +43,9 @@ otomatik: true
 yz: true
 kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/manavgat/manavgatta-kucuk-kizdan-kameraya-gizli-yardim-cagrisi/390809
-bekleme:
-  ilk: '2026-12-07T11:32:37+03:00'
-  deneme: 1
-  sonraki: '2026-12-07T17:32:37+03:00'
-  brief:
-    ana_konu: Manavgat'ta bir apartmanda güvenlik kamerasına yansıyan yardım çağrısı
-    olmasi_gereken:
-    - apartman koridoru
-    - daire kapısı
-    - güvenlik kamerası
-    varliklar:
-    - ad: Manavgat
-      tur: mekan
-    kacinilacaklar:
-    - çocuk yüzü
-    - sansürsüz kişiler
-    sorgular_en:
-    - security camera apartment door hallway
-    - cctv camera on wall
-    sorgular_tr:
-    - güvenlik kamerası
-    - apartman kapısı
-    tarihi_haber: false
-    hassas: true
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796632100
+gorsel: /images/haber-gorsel/61b84c59b28b3892.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya'nın Manavgat ilçesinde yaşanan olay, güvenlik kamerası kayıtlarının incelenmesiyle ortaya çıktı. Millî Egemenlik Mahallesi Güneylioğlu Caddesi'nde bulunan bir apartmanda meydana gelen olayda, yanındaki bir kadınla birlikte binalara giren 7-8 yaşlarındaki kız çocuğu dairelerin kapı zilini çaldı. Geçtiğimiz cuma günü yaşanan olay sırasında, küçük kız kapının üzerindeki güvenlik kamerasını fark etti ve yanındaki kadının görmeyeceği bir açıya geçerek dikkat çeken bir harekette bulundu.
 

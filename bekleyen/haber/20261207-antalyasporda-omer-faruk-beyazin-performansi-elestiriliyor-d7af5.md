@@ -43,8 +43,8 @@ kaynak: Antalya Körfez Gazetesi
 kaynak_url: https://www.antalyakorfez.com/fenerbahcenin-en-genc-kaptaniydi-antalyasporda-11-macta-sifir-cekti
 bekleme:
   ilk: '2026-12-07T13:05:19+03:00'
-  deneme: 1
-  sonraki: '2026-12-07T19:05:19+03:00'
+  deneme: 2
+  sonraki: '2026-12-08T01:05:19+03:00'
   brief:
     ana_konu: Antalyasporlu futbolcu Ömer Faruk Beyaz'ın sezon performansının değerlendirilmesi
     olmasi_gereken:

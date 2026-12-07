@@ -43,8 +43,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/gazipasa-belediyesinden-personele-yuzde-25-saglik-indirimi
 bekleme:
   ilk: '2026-12-07T14:04:34+03:00'
-  deneme: 1
-  sonraki: '2026-12-07T20:04:34+03:00'
+  deneme: 2
+  sonraki: '2026-12-08T02:04:34+03:00'
   brief:
     ana_konu: Gazipaşa Belediyesi ile tıp merkezi arasında sağlık indirimi protokolü imzalandı.
     olmasi_gereken:

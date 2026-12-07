@@ -44,8 +44,8 @@ kaynak: Antalya Körfez Gazetesi
 kaynak_url: https://www.antalyakorfez.com/antalyasporda-maaslar-odendi-gozler-12-aralik-gecesinde
 bekleme:
   ilk: '2026-12-07T15:12:25+03:00'
-  deneme: 1
-  sonraki: '2026-12-07T21:12:25+03:00'
+  deneme: 2
+  sonraki: '2026-12-08T03:12:25+03:00'
   brief:
     ana_konu: Antalyaspor'un ekonomik durumu ve dayanışma gecesi hazırlıkları
     olmasi_gereken:

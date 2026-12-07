@@ -44,8 +44,8 @@ kaynak: DHA | Demirören Haber Ajansı
 kaynak_url: https://www.dha.com.tr/yerel-haberler/antalya/antgiad-genc-is-insanlari-kongresinde-2995786
 bekleme:
   ilk: '2026-12-07T12:05:57+03:00'
-  deneme: 1
-  sonraki: '2026-12-07T18:05:57+03:00'
+  deneme: 2
+  sonraki: '2026-12-08T00:05:57+03:00'
   brief:
     ana_konu: ANTGİAD heyetinin Genç İş İnsanları Kongresi'ne katılması
     olmasi_gereken:
