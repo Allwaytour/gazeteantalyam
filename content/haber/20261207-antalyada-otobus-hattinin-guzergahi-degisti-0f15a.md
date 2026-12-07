@@ -2,8 +2,6 @@
 title: Antalya'da otobüs hattının güzergahı değişti
 date: '2026-12-07T12:21:00+03:00'
 ozet: Antalya Büyükşehir Belediyesi, KC06 numaralı otobüs hattının dönüş güzergahında değişikliğe gitti. Yeni düzenleme kapsamında otobüsler Yalı Caddesi yerine Bülent Ecevit Bulvarı üzerinden hizmet vermeye başladı.
-gorsel: /images/kategori/yasam.png
-gorsel_kredi: ''
 kategoriler:
 - Yaşam
 ilceler:
@@ -14,24 +12,31 @@ gorsel_sinif: otobus
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Toplu taşıma aracının içi ve ayakta seyahat eden yolcular.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Şehir içi toplu taşıma temasını yansıtıyor ancak dışarıdan veya hat otobüsü olarak net görünmüyor.'
+  surum: b2
   konu_imza: 863018caa8be
-  gorsel_url: /images/kategori/yasam.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/1555d5cb4b562c89.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Şehir içi toplu taşıma temasını yansıtıyor ancak dışarıdan veya hat otobüsü olarak net görünmüyor.
+    tarih: '2026-12-07T14:38:57+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,30 +44,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalyada-otobus-hattinin-guzergahi-degisti
-bekleme:
-  ilk: '2026-12-07T12:32:55+03:00'
-  deneme: 0
-  sonraki: '2026-12-07T14:32:55+03:00'
-  brief:
-    ana_konu: Antalya'da bir otobüs hattının güzergahının değiştirilmesi
-    olmasi_gereken:
-    - şehir içi toplu taşıma otobüsü
-    varliklar:
-    - ad: Antalya Büyükşehir Belediyesi
-      tur: kurum
-    kacinilacaklar:
-    - taksi
-    - metro
-    sorgular_en:
-    - city bus Turkey
-    - public transport bus
-    sorgular_tr:
-    - Antalya otobüs
-    - belediye otobüsü
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796635260
+gorsel: /images/haber-gorsel/1555d5cb4b562c89.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya Büyükşehir Belediyesi, toplu ulaşım hizmetlerinde yeni bir düzenleme hayata geçirdi. Yapılan açıklamaya göre, Sarısu ile Güzeloba Pazar Yeri arasında sefer yapan KC06 numaralı otobüs hattının dönüş güzergahı güncellendi. Düzenleme, 6 Aralık 2026 Pazar günü itibarıyla uygulamaya konuldu.
 

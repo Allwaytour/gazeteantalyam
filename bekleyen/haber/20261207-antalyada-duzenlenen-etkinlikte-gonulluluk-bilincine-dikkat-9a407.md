@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/losevin-gonulluluk-cagrisi-antalyada-yanki-buldu-sen-varsan-biz-variz/390816
 bekleme:
   ilk: '2026-12-07T12:32:43+03:00'
-  deneme: 0
-  sonraki: '2026-12-07T14:32:43+03:00'
+  deneme: 1
+  sonraki: '2026-12-07T18:32:43+03:00'
   brief:
     ana_konu: LÖSEV tarafından Antalya'da düzenlenen Dünya Gönüllüler Günü etkinliği.
     olmasi_gereken:
