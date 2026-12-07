@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T21:42:59+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-11-27T22:12:59+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7044,113 +7029,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-07T21:03:12+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T14:31:43+03:00",
-   "baslik": "Akra Hotels'in iyi yaşam markası Sarnıç Antalya'da hizmet vermeye başladı",
-   "kaynak": "Turizm Ajansı",
-   "kaynak_url": "https://www.turizmajansi.com/amp/akra-didim-in-dikkat-ceken-markasi-simdi-antalya-da-h74986",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-akra-hotelsin-iyi-yasam-markasi-sarnic-antalyada-hizmet-0e89b.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "b1f6b7647a63f351",
-    "puan": 8,
-    "gerekce": "Modern spa ve bakım merkezini net bir şekilde yansıtıyor.",
-    "gorunen": "Mor ve beyaz tonlarında lüks masaj ve bakım odası",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T14:32:00+03:00",
-   "baslik": "Eğitim Sen Antalya Şubesi'nde genel kurul heyecanı başladı",
-   "dosya": "20261205-egitim-sen-antalya-subesinde-genel-kurul-heyecani-basladi-f8a63.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:29)"
-  },
-  {
-   "tarih": "2026-12-05T14:32:00+03:00",
-   "baslik": "Yeni Parti'den bütçe teklifine 390 sayfalık karşı oy yazısı",
-   "dosya": "20261205-yeni-partiden-butce-teklifine-390-sayfalik-karsi-oy-yazisi-5217d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:28)"
-  },
-  {
-   "tarih": "2026-12-05T14:59:06+03:00",
-   "baslik": "Antalyaspor'un 60. kuruluş yıl dönümü gecesinde Deniz Seki sahne alacak",
-   "kaynak": "Güncel Antalya",
-   "kaynak_url": "https://guncelantalya.com/antalyasporun-dayanisma-gecesinde-deniz-seki-sahne-alacak-iste-programin-detaylari",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261205-antalyasporun-60-kurulus-yil-donumu-gecesinde-deniz-seki-3c4fa.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-05T14:59:26+03:00",
-   "baslik": "Alanya 1221 FK evinde Bucaspor 1928'i 4-1 mağlup etti",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/spor/alanyada-kritik-mucadele-1221-fk-bucaspor-1928i-konuk-ediyor/390677",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Milli → Millî"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261205-alanya-1221-fk-evinde-bucaspor-1928i-4-1-maglup-etti-d7eb8.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-05T14:59:57+03:00",
-   "baslik": "Muğlaspor, yarın sahasında Antalyaspor'u konuk ediyor",
-   "kaynak": "Haberler",
-   "kaynak_url": "https://www.haberler.com/amp/muglaspor-yarin-ic-sahada-antalyaspor-u-yenerek-20493399-haberi/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-muglaspor-yarin-sahasinda-antalyasporu-konuk-ediyor-e3cf6.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "94c193169626f552",
-    "puan": 7,
-    "gerekce": "Futbolcular ve yeşil saha unsurlarını içeriyor, maç haberine uygun ancak stadyum ortamı net değil.",
-    "gorunen": "Yeşil sahada mücadele eden iki futbolcu ve top",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-05T15:28:54+03:00",
    "baslik": "Alanya müteahhitleri Afyon'daki inşaat çalıştayına katıldı",
@@ -12433,6 +12327,54 @@
    "deneme": 1,
    "sonuc": "seçildi (8/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-07T21:11:19+03:00",
+   "baslik": "Akseki'nin yüksek kesimlerinde kapanan mahalle yolları açıldı",
+   "dosya": "20261207-aksekinin-yuksek-kesimlerinde-kapanan-mahalle-yollari-acildi-0f138.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T21:11:19+03:00",
+   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
+   "dosya": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T21:11:19+03:00",
+   "baslik": "Alanya hayvan nakliyesi esnafına ek süre tanındı",
+   "dosya": "20261207-alanya-hayvan-nakliyesi-esnafina-ek-sure-tanindi-59112.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T21:11:19+03:00",
+   "baslik": "Alanya'da apartman yangını paniği",
+   "dosya": "20261207-alanyada-apartman-yangini-panigi-5ef13.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T21:11:19+03:00",
+   "baslik": "Alanya'daki asayiş operasyonlarında bir kişi tutuklandı, iki sanığa hapis",
+   "dosya": "20261207-alanyadaki-asayis-operasyonlarinda-bir-kisi-tutuklandi-iki-a393f.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T21:11:19+03:00",
+   "baslik": "Antalya'da düzenlenen etkinlikte gönüllülük bilincine dikkat çekildi",
+   "dosya": "20261207-antalyada-duzenlenen-etkinlikte-gonulluluk-bilincine-dikkat-9a407.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }
