@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-27T19:42:52+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-11-27T20:12:55+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7048,84 +7033,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-07T19:32:49+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-05T11:28:56+03:00",
-   "baslik": "Antalya'da İbradı ve Gündoğmuş'a milyonluk altyapı yatırımı",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/asattan-toroslarin-eteginde-198-milyon-liralik-altyapi-119542181",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261205-antalyada-ibradi-ve-gundogmusa-milyonluk-altyapi-yatirimi-383ba.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "ec6536b2aeab51e1",
-    "puan": 10,
-    "gerekce": "Haberin gerçek olay yerinden, ASAT'ın altyapı çalışmalarını ve iş makinelerini birebir gösteren kusursuz haber fotoğrafı.",
-    "gorunen": "ASAT personeli kırsal alanda iş makinesiyle altyapı ve su hattı kazı çalışması yapıyor.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-05T11:30:42+03:00",
-   "baslik": "Antalya'da icra takibi olmayan çifte mesaj atan avukata verilen ceza onandı",
-   "kaynak": "Canlı Gaste",
-   "kaynak_url": "https://www.canligaste.com/antalya-da-icra-takibi-olmayan-cifte-mesaj-atan-avukata-ceza/964425/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261205-antalyada-icra-takibi-olmayan-cifte-mesaj-atan-avukata-6a7a8.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-05T11:31:14+03:00",
-   "baslik": "Atso Başkanı Bahar'dan yeni dönem vizyonu açıklaması",
-   "dosya": "20261204-atso-baskani-bahardan-yeni-donem-vizyonu-aciklamasi-4fb23.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-05T11:31:14+03:00",
-   "baslik": "Manavgat Belediyesi'nden katı atık ücreti açıklaması",
-   "dosya": "20261204-manavgat-belediyesinden-kati-atik-ucreti-aciklamasi-0eac7.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-05T11:31:14+03:00",
-   "baslik": "Manavgat'ın il olma hedefinde yürütme kurulu belirlendi",
-   "dosya": "20261204-manavgatin-il-olma-hedefinde-yurutme-kurulu-belirlendi-afb41.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-05T11:31:14+03:00",
-   "baslik": "Muhittin Böcek davasında savcılık mütalaası açıklandı",
-   "dosya": "20261204-muhittin-bocek-davasinda-savcilik-mutalaasi-aciklandi-90058.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-05T11:58:28+03:00",
    "baslik": "Alanya'da üvey babanın cinsel taciz suçlamasıyla tutuklanması",
@@ -12667,6 +12590,54 @@
    "baslik": "Manavgat'ta küçük kızdan güvenlik kamerasına gizli yardım işareti",
    "dosya": "20261207-manavgatta-kucuk-kizdan-guvenlik-kamerasina-gizli-yardim-0d536.md",
    "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T19:38:32+03:00",
+   "baslik": "Akseki'nin yüksek kesimlerinde kapanan mahalle yolları açıldı",
+   "dosya": "20261207-aksekinin-yuksek-kesimlerinde-kapanan-mahalle-yollari-acildi-0f138.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T19:38:32+03:00",
+   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
+   "dosya": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T19:38:32+03:00",
+   "baslik": "Alanya hayvan nakliyesi esnafına ek süre tanındı",
+   "dosya": "20261207-alanya-hayvan-nakliyesi-esnafina-ek-sure-tanindi-59112.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T19:38:32+03:00",
+   "baslik": "Alanya'da apartman yangını paniği",
+   "dosya": "20261207-alanyada-apartman-yangini-panigi-5ef13.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T19:38:32+03:00",
+   "baslik": "Alanya'daki asayiş operasyonlarında bir kişi tutuklandı, iki sanığa hapis",
+   "dosya": "20261207-alanyadaki-asayis-operasyonlarinda-bir-kisi-tutuklandi-iki-a393f.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-07T19:38:32+03:00",
+   "baslik": "Antalya'da 7 güzergah kış tedbirleri kapsamında ulaşıma kapatılıyor",
+   "dosya": "20261207-antalyada-7-guzergah-kis-tedbirleri-kapsaminda-ulasima-c61d8.md",
+   "deneme": 1,
    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "durum": "hata; sonraki turda yeniden"
   }
