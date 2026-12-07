@@ -1,25 +1,5 @@
 [
  {
-  "tarih": "2026-12-03T21:00:42+03:00",
-  "haber": "20261203-alanya-universitesinde-uzak-dogu-mutfagi-egitimi-2e104.md",
-  "baslik": "Alanya Üniversitesi'nde Uzak Doğu mutfağı eğitimi",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "50a425298a29abad",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-sosyalfest-calistayi-)"
-   },
-   {
-    "id": "2d28790b9c9ca5a5",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261121-antalyada-havalarin-serinlemesi)"
-   }
-  ]
- },
- {
   "tarih": "2026-12-03T21:01:43+03:00",
   "haber": "20261203-antalyada-nadir-bagirsak-anomalisiyle-dogan-bebek-ameliyat-889dd.md",
   "baslik": "Antalya'da nadir bağırsak anomalisiyle doğan bebek ameliyat edildi",
@@ -33317,6 +33297,66 @@
     "id": "d215724bc22c9568",
     "puan": 5,
     "neden": "puan 5 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-07T15:02:05+03:00",
+  "haber": "20261207-alanyada-apartman-yangini-panigi-5ef13.md",
+  "baslik": "Alanya'da apartman yangını paniği",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "c97571c4179f2e98",
+    "puan": 6,
+    "neden": "puan 6 < 7; kesin ret: baska_sehir (manhattan, new york)"
+   },
+   {
+    "id": "1ad991f59ec325bc",
+    "puan": 5,
+    "neden": "puan 5 < 7; kesin ret: yabanci_polis"
+   },
+   {
+    "id": "33b8becbd262bc3f",
+    "puan": 6,
+    "neden": "puan 6 < 7"
+   },
+   {
+    "id": "d6288897a79edf07",
+    "puan": 5,
+    "neden": "puan 5 < 7; kesin ret: yabanci_bayrak"
+   },
+   {
+    "id": "518f44e95f9a0a05",
+    "puan": 0,
+    "neden": "puan 0 < 7"
+   },
+   {
+    "id": "f7f48200870f5512",
+    "puan": 6,
+    "neden": "puan 6 < 7; kesin ret: yabanci_polis"
+   },
+   {
+    "id": "49f3e565bd5d0fa3",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "feced78ccea3ef74",
+    "puan": 5,
+    "neden": "puan 5 < 7; kesin ret: yabanci_polis"
+   },
+   {
+    "id": "404ee3bbae724636",
+    "puan": 4,
+    "neden": "puan 4 < 7; kesin ret: baska_sehir (manhattan, new york)"
+   },
+   {
+    "id": "17bdd9912fede9e8",
+    "puan": 5,
+    "neden": "puan 5 < 7; kesin ret: yabanci_polis"
    }
   ]
  }
