@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/romayi-antalyaya-yansitti
 bekleme:
   ilk: '2026-12-08T16:00:43+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T18:00:43+03:00'
+  deneme: 1
+  sonraki: '2026-12-08T22:00:43+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen bir fotoğraf sunumu ve sergisi etkinliği.
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - fotoğraf sergisi
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796734440
 ---
 Antalya Fotoğraf ve Sinema Amatörleri Derneği'nde gerçekleştirilen etkinlikte, gezgin fotoğrafçı Sultan Çiçekgil'in objektifine takılan Roma kareleri dijital gösterimle perdeye aktarıldı. Her Karede Bir İz, Her Yansıma da Bir Hikâye adlı sunumda sanatseverler bir araya geldi.
