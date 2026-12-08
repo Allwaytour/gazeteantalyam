@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T17:14:32+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-11-28T17:44:37+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7039,67 +7024,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-08T17:04:48+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "kurum": 1,
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.5,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-06T18:03:48+03:00",
-   "baslik": "Manavgat heyetinden Ankara'da kritik yatırım ve proje temasları",
-   "dosya": "20261206-manavgat-heyetinden-ankarada-kritik-yatirim-ve-proje-9dd59.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:00)"
-  },
-  {
-   "tarih": "2026-12-06T18:03:48+03:00",
-   "baslik": "Manavgat'ın il olması için ikinci istişare toplantısı yapıldı",
-   "dosya": "20261206-manavgatin-il-olmasi-icin-ikinci-istisare-toplantisi-yapildi-097e7.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:31)"
-  },
-  {
-   "tarih": "2026-12-06T18:03:48+03:00",
-   "baslik": "MHP Alanya ilçe teşkilatına ziyaret gerçekleştirildi",
-   "dosya": "20261206-mhp-alanya-ilce-teskilatina-ziyaret-gerceklestirildi-6bea2.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:01)"
-  },
-  {
-   "tarih": "2026-12-06T18:31:18+03:00",
-   "baslik": "Alanya'daki gençlik merkezinde öğrenci buluşması düzenlendi",
-   "dosya": "20261206-alanyadaki-genclik-merkezinde-ogrenci-bulusmasi-duzenlendi-0e238.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:31)"
-  },
-  {
-   "tarih": "2026-12-06T19:00:56+03:00",
-   "baslik": "Demre'de düzenlenen uluslararası yarı maratonda sporcular kıyasıya yarıştı",
-   "kaynak": "Manşet Haber",
-   "kaynak_url": "https://mansethaber.com/diger/antalya-da-6-ulkeden-430-sporcu-ayni-parkurda-bulustu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Belediyesinin → Belediyesi'nin"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-demrede-duzenlenen-uluslararasi-yari-maratonda-sporcular-b525c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "e7317ee8252f7a42",
-    "puan": 9,
-    "gerekce": "Uluslararası yarı maraton haberinin konusunu ve kalabalık sporcu grubunu mükemmel yansıtıyor.",
-    "gorunen": "Toplu halde açık alanda koşan göğüs numaralı maratoncular.",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-06T19:01:34+03:00",
    "baslik": "Antalya'da sahte deprem raporu iddiası: 100'ü aşkın okul inceleniyor",
@@ -11649,6 +11592,89 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 20:36)"
+  },
+  {
+   "tarih": "2026-12-08T17:05:10+03:00",
+   "baslik": "Alanya'da Kızılkule'nin dijital ikizi oluşturuldu",
+   "kaynak": "Alanya Belediyesi",
+   "kaynak_url": "https://www.alanya.bel.tr/haberler/alanya-belediyesi-8-asirlik-kizilkule-nin-dijital-ikizini-olusturdu/126686",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-alanyada-kizilkulenin-dijital-ikizi-olusturuldu-79f08.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "d43456f253f4408c",
+    "puan": 10,
+    "gerekce": "Haberin konusu olan Kızılkule'nin dijital ikiz çalışmasını ve üç boyutlu modellemesini doğrudan göstermektedir.",
+    "gorunen": "Alanya Kızılkule'nin sayısal tarama ile oluşturulmuş dijital üç boyutlu kesit modeli",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T17:06:10+03:00",
+   "baslik": "Perge Antik Kenti'nde 1800 yıllık mermer kadın heykeli bulundu",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://www.haberturk.com/bilgi/antalya-da-topragin-3-metre-altindan-cikti-1800-yillik-gizemli-kadin-heykeli-3933311",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-perge-antik-kentinde-1800-yillik-mermer-kadin-heykeli-58b71.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a5b343792905dc93",
+    "puan": 9,
+    "gerekce": "Haberin konusu olan mermer kadın heykeline birebir uyuyor, antik sanat eserini net biçimde gösteriyor.",
+    "gorunen": "Müzede sergilenen antik mermer kadın heykeli detayı",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T17:06:46+03:00",
+   "baslik": "Alanya'da kamu kurumlarına ŞÖNİM hizmetleri tanıtıldı",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-sonim-hizmetleri-tanitildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-alanyada-kamu-kurumlarina-sonim-hizmetleri-tanitildi-b5a8f.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-08T17:07:20+03:00",
+   "baslik": "Manavgat'ta yeşil Sanayi destek programı anlatıldı",
+   "dosya": "20261208-manavgatta-yesil-sanayi-destek-programi-anlatildi-4c2e2.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 21:05)"
+  },
+  {
+   "tarih": "2026-12-08T17:07:20+03:00",
+   "baslik": "Muratpaşa'da yeni yıl çarşısı kapılarını açmaya hazırlanıyor",
+   "dosya": "20261208-muratpasada-yeni-yil-carsisi-kapilarini-acmaya-hazirlaniyor-86130.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:05)"
   }
  ]
 }

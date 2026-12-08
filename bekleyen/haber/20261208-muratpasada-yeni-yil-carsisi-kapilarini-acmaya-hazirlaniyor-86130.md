@@ -42,8 +42,8 @@ kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/muratpasada-yeni-yil-carsisi-aciliyor/562599
 bekleme:
   ilk: '2026-12-08T11:05:17+03:00'
-  deneme: 1
-  sonraki: '2026-12-08T17:05:17+03:00'
+  deneme: 2
+  sonraki: '2026-12-08T23:05:17+03:00'
   brief:
     ana_konu: Muratpaşa'da yeni yıl çarşısının açılması
     olmasi_gereken:
