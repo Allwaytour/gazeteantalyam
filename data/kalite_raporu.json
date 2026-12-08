@@ -1,27 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T13:44:24+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 4,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 4
-   },
-   "ajans_kaynakli": [
-    {
-     "baslik": "Korkuteli'nde kardeş kavgası cinayetle bitti",
-     "kaynak": "İhlas Haber Ajansı",
-     "url": "https://www.iha.com.tr/antalya-haberleri/antalyada-olmeden-once-kendisini-bicaklayanin-abisi-oldugunu-soyledi-523110294"
-    }
-   ],
-   "ort_gorsel_puani": 7.75,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-11-28T14:14:17+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7049,66 +7028,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-08T13:34:37+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-06T16:00:44+03:00",
-   "baslik": "Manavgat heyetinden Ankara'da kritik yatırım ve proje temasları",
-   "kaynak": "Başak Gazetesi",
-   "kaynak_url": "https://basakgazetesi.com/haber/ak-parti-manavgat-heyetinden-ankarada-kritik-yatirim-gorusmeleri-898815",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-manavgat-heyetinden-ankarada-kritik-yatirim-ve-proje-9dd59.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-06T16:01:01+03:00",
-   "baslik": "MHP Alanya ilçe teşkilatına ziyaret gerçekleştirildi",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/mhp-alanyaya-alanyanin-il-olmasi-icin-onemli-ziyaret",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-mhp-alanya-ilce-teskilatina-ziyaret-gerceklestirildi-6bea2.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-06T16:01:34+03:00",
-   "baslik": "Gazipaşa Belediyespor bugün 1923 Afyonspor'a konuk oluyor",
-   "kaynak": "Afyon Star Haber",
-   "kaynak_url": "https://www.afyonstarhaber.com/1923-afyonspor-bugun-gazipasa-belediyespor-u-konuk-ediyor-iste-mac-saati-ve-hakemler/410956/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-gazipasa-belediyespor-bugun-1923-afyonspora-konuk-oluyor-c7ad2.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-06T16:02:10+03:00",
    "baslik": "Antalya'da eşini vuran kişinin cenazesi İstanbul'a gönderildi",
@@ -11490,6 +11427,68 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 17:05)"
+  },
+  {
+   "tarih": "2026-12-08T13:35:41+03:00",
+   "baslik": "Serik ilçesinde zeytin sıkım tesisleri önünde uzun kuyruklar oluştu",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/antalya-da-yag-sikim-tesisleri-onunde-kuyruk-olustu/579113/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-serik-ilcesinde-zeytin-sikim-tesisleri-onunde-uzun-kuyruklar-a5410.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "429ed2fb3e0a5d53",
+    "puan": 7,
+    "gerekce": "Zeytin hasadı ve ağacını gösterdiği için ilgili ancak kuyruk yoğunluğunu yansıtmıyor.",
+    "gorunen": "Zeytin ağacı dalları ve arkasında tahta merdiven.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T13:37:46+03:00",
+   "baslik": "Alanya'da soğuk hava ve rüzgar etkili oluyor",
+   "kaynak": "Bölge Gündemi",
+   "kaynak_url": "https://www.bolgegundemi.com/antalya/alanyada-sicakliklar-sifira-dustu-zirai-don-ve-ruzgar-uyarisi-254139.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-alanyada-soguk-hava-ve-ruzgar-etkili-oluyor-a6240.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-08T13:40:49+03:00",
+   "baslik": "Antalya'daki derneklerden bakım merkezleri için denetim çağrısı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/umutun-olumu-antalyayi-harekete-gecirdi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-antalyadaki-derneklerden-bakim-merkezleri-icin-denetim-12f9f.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
