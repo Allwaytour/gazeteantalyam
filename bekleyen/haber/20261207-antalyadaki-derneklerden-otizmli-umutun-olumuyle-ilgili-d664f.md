@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-engelsiz-yasam-derneginden-16-yasindaki-otizmli-umutun-olumu-sonrasi-tepki-yasam-hakki-ihmal-edilemez/390862
 bekleme:
   ilk: '2026-12-07T22:36:34+03:00'
-  deneme: 1
-  sonraki: '2026-12-08T04:36:34+03:00'
+  deneme: 2
+  sonraki: '2026-12-08T10:36:34+03:00'
   brief:
     ana_konu: Antalya'daki derneklerin bakım merkezlerindeki ihmallere karşı yaptığı basın açıklaması.
     olmasi_gereken:

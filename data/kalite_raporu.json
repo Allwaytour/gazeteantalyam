@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T11:14:18+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-11-28T11:44:08+03:00",
    "surum": "k1/b2",
    "yayinlanan": 4,
@@ -7046,142 +7033,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-08T11:04:13+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 3,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.67,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-06T13:31:12+03:00",
-   "baslik": "Antalya'da iş yerinde silahlı saldırı: Bir ölü, bir yaralı",
-   "kaynak": "Sözcü Gazetesi",
-   "kaynak_url": "https://www.sozcu.com.tr/antalya-da-dehset-bosanma-asamasindaki-esini-is-yerinde-vurdu-ayni-silahla-intihar-etti-p387188",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "intihar yöntemi başlık/spotta: silahlı, silahla"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261206-antalyada-is-yerinde-silahli-saldiri-bir-olu-bir-yarali-9ab98.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-06T13:32:02+03:00",
-   "baslik": "Prof. dr. Ömer Küçük'ten soya tüketimi ve kanser araştırması açıklaması",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/kanser-uzerine-arastirmalar-yuruten-turk-profesorden-soya-tuketimi-tavsiyesi/562537",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Prof. Dr. Ömer Küçük'ten soya tüketimi ve kanser araştırması açıklaması → Prof. dr. Ömer Küçük'ten soya tüketimi ve kanser araştırması açıklaması"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-prof-dr-omer-kucukten-soya-tuketimi-ve-kanser-arastirmasi-c0c8d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-06T13:33:08+03:00",
-   "baslik": "Antalya'da Hasan Kıyafet ve Çetin Uygur için anma mesajı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/egitim-sen-antalyadan-iki-devrimciye-veda-hasan-kiyafet-ve-cetin-uygur-unutulmayacak/390750",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-antalyada-hasan-kiyafet-ve-cetin-uygur-icin-anma-mesaji-6b527.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-06T13:33:36+03:00",
-   "baslik": "Antalya'da eşini vuran kişinin cenazesi İstanbul'a gönderildi",
-   "kaynak": "Saray Medya",
-   "kaynak_url": "https://www.saraymedya.com/haber/antalya-da-esini-vuran-kocanin-cenazesi-istanbul-a-goturuldu_331638/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-antalyada-esini-vuran-kisinin-cenazesi-istanbula-gonderildi-f880a.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-06T13:33:50+03:00",
-   "baslik": "Alanya Belediyesi açık havada ücretsiz spor alanı açtı",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanya-belediyesinden-modern-acik-hava-spor-alani",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-alanya-belediyesi-acik-havada-ucretsiz-spor-alani-acti-e3451.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "1d242ace7d0211b1",
-    "puan": 8,
-    "gerekce": "Açık hava spor aletlerini ve park ortamını açıkça gösteriyor, haberi doğrudan yansıtıyor.",
-    "gorunen": "Açık hava fitness aletinde spor yapan kadın",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-06T13:34:10+03:00",
-   "baslik": "Antalya'da düzenlenen COP31 zirvesine uluslararası kuruluşlardan teşekkür",
-   "dosya": "20261206-antalyada-duzenlenen-cop31-zirvesine-uluslararasi-5cc24.md",
-   "deneme": 1,
-   "sonuc": "seçildi (10/10, kurum)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-06T13:34:10+03:00",
-   "baslik": "Antalyalı tarım firmaları Meksika'daki fuarda yeni pazarlar arıyor",
-   "dosya": "20261206-antalyali-tarim-firmalari-meksikadaki-fuarda-yeni-pazarlar-cdcfa.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:00)"
-  },
-  {
-   "tarih": "2026-12-06T13:34:10+03:00",
-   "baslik": "Antalyaspor'un gündemindeki Mbaye Diagne transferinde son durum",
-   "dosya": "20261206-antalyasporun-gundemindeki-mbaye-diagne-transferinde-son-022d0.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:32)"
-  },
-  {
-   "tarih": "2026-12-06T13:34:10+03:00",
-   "baslik": "Manavgat'ın il olması için ikinci istişare toplantısı yapıldı",
-   "dosya": "20261206-manavgatin-il-olmasi-icin-ikinci-istisare-toplantisi-yapildi-097e7.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:31)"
-  },
   {
    "tarih": "2026-12-06T13:34:10+03:00",
    "baslik": "SGK ve Bağ-Kur borçlarına yüzde 18 faizle 72 ay taksit imkanı",
@@ -11587,6 +11456,121 @@
    "deneme": 3,
    "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
    "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T11:04:29+03:00",
+   "baslik": "Antalyaspor ile Manisa FK maçının biletleri satışa sunuldu",
+   "kaynak": "SadeceAntalyaspor.com",
+   "kaynak_url": "https://sadeceantalyaspor.com/haber/1lig/manisa-fk-macinin-biletleri-satisa-sunuldu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-antalyaspor-ile-manisa-fk-macinin-biletleri-satisa-sunuldu-0e7ab.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "d817b0f285740105",
+    "puan": 7,
+    "gerekce": "Maç biletleri haberine uygun olarak stadyum tribünlerini gösteriyor ancak yeşil saha görünmüyor.",
+    "gorunen": "Stadyumda boş tribünler ve koltuklar",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T11:05:10+03:00",
+   "baslik": "Muratpaşa'da yeni yıl çarşısı kapılarını açmaya hazırlanıyor",
+   "kaynak": "Antalya Hürses",
+   "kaynak_url": "https://www.antalyahurses.com/muratpasada-yeni-yil-carsisi-aciliyor/562599",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-muratpasada-yeni-yil-carsisi-kapilarini-acmaya-hazirlaniyor-86130.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-08T11:05:28+03:00",
+   "baslik": "Antalya ve Burdur'dan Avrupa'ya 13 milyon dolarlık yılbaşı ihracatı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-ve-burdurdan-avrupaya-13-milyon-dolarlik-noel-ihracati/390878",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-antalya-ve-burdurdan-avrupaya-13-milyon-dolarlik-yilbasi-22f10.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "dc2454c0d919aa6e",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan serada çiçek hasadı ve kadın işçilerin çalışmasını somut ve net şekilde gösteriyor, okuru yanıltmıyor.",
+    "gorunen": "Sera içinde çiçek demetleri hazırlayan işçi kadın",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T11:06:05+03:00",
+   "baslik": "Aksulu sporcu Rümeysa Altay muay thai şampiyonasında altın madalya kazandı",
+   "dosya": "20261207-aksulu-sporcu-rumeysa-altay-muay-thai-sampiyonasinda-altin-bace7.md",
+   "deneme": 2,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-08T11:06:05+03:00",
+   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
+   "dosya": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-08T11:06:05+03:00",
+   "baslik": "Antalya'da kadına yönelik şiddet olaylarının ardından barodan gerçek adalet çağrısı",
+   "dosya": "20261207-antalyada-kadina-yonelik-siddet-olaylarinin-ardindan-barodan-73718.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-08T11:06:05+03:00",
+   "baslik": "Antalya'daki derneklerden otizmli Umut'un ölümüyle ilgili tepki",
+   "dosya": "20261207-antalyadaki-derneklerden-otizmli-umutun-olumuyle-ilgili-d664f.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:36)"
+  },
+  {
+   "tarih": "2026-12-08T11:06:05+03:00",
+   "baslik": "Antalyaspor'da Kenneth Paal sözleşmesini feshederek Hollanda'ya gitti",
+   "dosya": "20261207-antalyasporda-kenneth-paal-sozlesmesini-feshederek-dc68e.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 11:34)"
+  },
+  {
+   "tarih": "2026-12-08T11:06:05+03:00",
+   "baslik": "Antalyaspor'da maaşlar ödendi, gözler 12 Aralık gecesinde",
+   "dosya": "20261207-antalyasporda-maaslar-odendi-gozler-12-aralik-gecesinde-c13cc.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }

@@ -43,8 +43,8 @@ kaynak: Antalyam.com
 kaynak_url: https://antalyam.com/detay/paal-hollandaya-gitti
 bekleme:
   ilk: '2026-12-07T23:34:27+03:00'
-  deneme: 1
-  sonraki: '2026-12-08T05:34:27+03:00'
+  deneme: 2
+  sonraki: '2026-12-08T11:34:27+03:00'
   brief:
     ana_konu: Kenneth Paal'ın Antalyaspor'dan ayrılması
     olmasi_gereken:
