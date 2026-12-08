@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T12:14:20+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 10.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-11-28T12:44:08+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7048,165 +7033,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.75,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-08T12:04:43+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 4,
+   "kaynak": {
+    "kurum": 1,
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-06T14:38:12+03:00",
-   "baslik": "Alanya'da özel çocuklardan unutulmaz gün",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyada-ozel-cocuklardan-unutulmaz-gun",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-alanyada-ozel-cocuklardan-unutulmaz-gun-4c64c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-06T14:39:08+03:00",
-   "baslik": "Antalya gençlik merkezleri gönüllüleri ödüllerini aldı",
-   "dosya": "20261206-antalya-genclik-merkezleri-gonulluleri-odullerini-aldi-a11da.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:32)"
-  },
-  {
-   "tarih": "2026-12-06T14:39:08+03:00",
-   "baslik": "Antalya Trabzon Günleri Cam Piramit'te ziyaretçilerini ağırladı",
-   "dosya": "20261206-antalya-trabzon-gunleri-cam-piramitte-ziyaretcilerini-2aa92.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-06T15:00:36+03:00",
-   "baslik": "Konya-Antalya kara yolunda kar ve buzlanma ulaşımı aksatıyor",
-   "kaynak": "Konhaber",
-   "kaynak_url": "https://www.konhaber.com/guncel/konya_antalya_kara_yolunda_kar_engeli_bu_araclarin_gecisine_izin_verilmiyor-2015152h",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-konya-antalya-kara-yolunda-kar-ve-buzlanma-ulasimi-aksatiyor-759d2.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "2d0bde705f29843e",
-    "puan": 8,
-    "gerekce": "Karlı dağ yolu ve karla kaplı asfalt detayını iyi yansıtıyor, haberin atmosferine uygun.",
-    "gorunen": "Karlı dağlar arasında uzanan dağ yolu ve karla kaplı virajlı asfalt.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-06T15:00:54+03:00",
-   "baslik": "Belediye-İş'ten asgari ücret komisyonu yapısına eleştiri",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/patlak-belediye-isten-asgari-ucret-komisyonuna-tepki-iscinin-iradesi-yok-sayiliyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-belediye-isten-asgari-ucret-komisyonu-yapisina-elestiri-ae6d0.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-06T15:01:23+03:00",
-   "baslik": "SGK prim borçları için tecil faizi indirildi ve taksit imkânı geldi",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/tecil-faizinde-indirim-mevcut-borclari-da-kapsiyor/562526",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: imkanı → imkânı",
-     "metin: halen → hâlen"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-sgk-prim-borclari-icin-tecil-faizi-indirildi-ve-taksit-97c08.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-06T15:01:53+03:00",
-   "baslik": "Makina Mühendisleri Odası Antalya Şubesi 72. yılını kutladı",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/mmo-antalya-subesi-72-kurulus-yilini-kutladi/562525",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-makina-muhendisleri-odasi-antalya-subesi-72-yilini-kutladi-edecb.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "f01b0dbc4f603d5c",
-    "puan": 7,
-    "gerekce": "Gala gecesi konseptine uygun masa düzenini gösteriyor.",
-    "gorunen": "Uzun yemek masası ve şık sandalyeler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-06T15:02:28+03:00",
-   "baslik": "Antalya'daki COP31 zirvesi'nde 46 karar oy birliğiyle kabul edildi",
-   "dosya": "20261206-antalyadaki-cop31-zirvesinde-46-karar-oy-birligiyle-kabul-e802c.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:02)"
-  },
-  {
-   "tarih": "2026-12-06T15:30:52+03:00",
-   "baslik": "Özel bireyler Nefes konserinde bir araya geldi",
-   "kaynak": "DHA | Demirören Haber Ajansı",
-   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/ozel-bireyler-nefeste-bulustu-2995301",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-ozel-bireyler-nefes-konserinde-bir-araya-geldi-24995.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "1be17fbfe6fff302",
-    "puan": 9,
-    "gerekce": "Haberin konusuna tam uygun, sahne ve sanatçıları doğrudan gösteriyor.",
-    "gorunen": "Sahnede şarkı söyleyen opera sanatçıları ve orkestra",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-06T15:31:11+03:00",
    "baslik": "E-okul sisteminde not silme yetkisi okul idarelerine verildi",
@@ -11516,6 +11361,140 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 10:36)"
+  },
+  {
+   "tarih": "2026-12-08T12:05:09+03:00",
+   "baslik": "Özel çocuklar ASSİM bahçesinde fidan dikti",
+   "kaynak": "www.antalyabihaber.com",
+   "kaynak_url": "https://www.antalyabihaber.com/ozel-cocuklarin-fidanlari-assim-bahcesinde-buyuyecek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "spot: Belediyesinin → Belediyesi'nin",
+     "metin: Belediyesinin → Belediyesi'nin"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-ozel-cocuklar-assim-bahcesinde-fidan-dikti-180ed.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "7394c2986a03ceda",
+    "puan": 10,
+    "gerekce": "Haberin gerçek etkinlik fotoğraflarıdır, konuyu ve kişileri eksiksiz yansıtmaktadır.",
+    "gorunen": "Özel çocuklar ve gençler çimenlik alanda fidan dikim etkinliğinde bir arada",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T12:05:52+03:00",
+   "baslik": "Alanya'da fırtına ağaçları devirdi ve suları dondurdu",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-firtina-agaclari-yerle-bir-etti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-alanyada-firtina-agaclari-devirdi-ve-sulari-dondurdu-2badd.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a327e5c3e0867957",
+    "puan": 7,
+    "gerekce": "Fırtınanın devirdiği ağaç konusunu başarıyla yansıtıyor, ancak ortam biraz yeşil ve yaz hissi verebiliyor.",
+    "gorunen": "Yolu kapatacak şekilde devrilmiş ağaçlar",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T12:06:11+03:00",
+   "baslik": "Alanya'da gece saatlerinde hava sıcaklığı sıfırın altına düşecek",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-soguk-gece-hissedilen-sicaklik-3",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-alanyada-gece-saatlerinde-hava-sicakligi-sifirin-altina-f7310.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-08T12:06:35+03:00",
+   "baslik": "Zeynep Dağıstanlı'nın kozmik sergisi Antalya'da sanatseverlerle buluşuyor",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/nev-i-sahsina-kozmik-sergisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-zeynep-dagistanlinin-kozmik-sergisi-antalyada-81c1a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "ccee5f9edf2fc2f5",
+    "puan": 7,
+    "gerekce": "Sergi mekanını ve tabloları başarıyla yansıtıyor ancak insan figürü bulunmuyor.",
+    "gorunen": "Modern sanat galerisinde sergilenen tablolar ve heykeller",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T12:08:03+03:00",
+   "baslik": "Manavgat'ta yardım işareti yapan çocuk Karaman'da bulundu",
+   "dosya": "20261207-manavgatta-yardim-isareti-yapan-cocuk-karamanda-bulundu-8a160.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-08T12:08:03+03:00",
+   "baslik": "Melih Dipova Türsid başkanlığına yeniden seçildi",
+   "dosya": "20261207-melih-dipova-tursid-baskanligina-yeniden-secildi-89da1.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:11)"
+  },
+  {
+   "tarih": "2026-12-08T12:08:03+03:00",
+   "baslik": "Muratpaşa'da Doğu Türkistan'ın tarihi ve kültürü anlatıldı",
+   "dosya": "20261207-muratpasada-dogu-turkistanin-tarihi-ve-kulturu-anlatildi-67242.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-08T12:08:03+03:00",
+   "baslik": "Sillyon Antik Kenti'nin 950 metrelik caddesi konferansta ele alınacak",
+   "dosya": "20261207-sillyon-antik-kentinin-950-metrelik-caddesi-konferansta-ele-a0f27.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-08T12:08:03+03:00",
+   "baslik": "Süper Kupa finaline Antalya ev sahipliği yapacak",
+   "dosya": "20261207-super-kupa-finaline-antalya-ev-sahipligi-yapacak-32002.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
