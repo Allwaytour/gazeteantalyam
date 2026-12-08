@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T12:44:08+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-11-28T13:14:31+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7049,70 +7034,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-08T12:34:32+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-06T15:31:11+03:00",
-   "baslik": "E-okul sisteminde not silme yetkisi okul idarelerine verildi",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/e-okulda-not-silme-yetkisi-okul-idaresinde",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: e → E"
-    ],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi",
-     "başlık cümle düzenine getirildi: E-Okul sisteminde not silme yetkisi okul idarelerine verildi → E-okul sisteminde not silme yetkisi okul idarelerine verildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-e-okul-sisteminde-not-silme-yetkisi-okul-idarelerine-verildi-80365.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "31e0f87fc7eed4b7",
-    "puan": 7,
-    "gerekce": "Bilgisayar ekranı ve çalışma ortamını gösterdiği için habere uygun.",
-    "gorunen": "Dizüstü bilgisayar ekranında açık kodlar ve arayüz",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-06T15:31:24+03:00",
-   "baslik": "Alanya Kaymakamı Öztürk'ten ev ziyaretleri",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanya-kaymakami-ozturkten-gonul-ziyaretleri",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-alanya-kaymakami-ozturkten-ev-ziyaretleri-3f294.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "105b1ed7ed5a2f96",
-    "puan": 8,
-    "gerekce": "Ev ziyareti haberinin atmosferini ve somut nesnelerini başarılı şekilde yansıtıyor.",
-    "gorunen": "Ev içinde oturan yaşlı erkek portresi",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-06T15:31:45+03:00",
-   "baslik": "Kepez'de özel çocukların annelerinden gelen mektuplar duygulandırdı",
-   "dosya": "20261206-kepezde-ozel-cocuklarin-annelerinden-gelen-mektuplar-fe0ec.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:04)"
-  },
   {
    "tarih": "2026-12-06T15:31:45+03:00",
    "baslik": "Kepez'de silahlı saldırı: Boşanma aşamasındaki eşini yaraladı",
@@ -11492,6 +11431,62 @@
    "tarih": "2026-12-08T12:08:03+03:00",
    "baslik": "Süper Kupa finaline Antalya ev sahipliği yapacak",
    "dosya": "20261207-super-kupa-finaline-antalya-ev-sahipligi-yapacak-32002.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-08T12:34:53+03:00",
+   "baslik": "Almanya pazarındaki daralmada Antalya'nın yolcu sayısı geriledi",
+   "kaynak": "Turizm Gazetesi",
+   "kaynak_url": "https://www.turizmgazetesi.com/haber/almanya-pazarinda-daralma-turkiye-payini-korurken-antalya-kan-kaybetti-turizm-databank-analizi/96140",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-almanya-pazarindaki-daralmada-antalyanin-yolcu-sayisi-90439.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "7b780ee76b6a2cbf",
+    "puan": 7,
+    "gerekce": "Haberin uçak ve seyahat temasını destekliyor ancak doğrudan Antalya veya yolcu sayısına odaklanmıyor.",
+    "gorunen": "Uçak kokpitinden piste yaklaşma anı.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T12:35:48+03:00",
+   "baslik": "Serik'te don nöbeti: Üreticiler seralarda sabaha kadar soba yakıyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/video/serik/serikte-sicaklik-2-derece-ureticiler-sabaha-kadar-soba-basinda-nobette/390890",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-serikte-don-nobeti-ureticiler-seralarda-sabaha-kadar-soba-8a3ec.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "335c1076f1b8e223",
+    "puan": 9,
+    "gerekce": "Sera içi ve ısıtma sobası net şekilde görülüyor, haberi doğrudan yansıtıyor.",
+    "gorunen": "Büyük bir seranın içinde ısıtma sobası",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T12:36:45+03:00",
+   "baslik": "Melih Dipova Türsid başkanlığına yeniden seçildi",
+   "dosya": "20261207-melih-dipova-tursid-baskanligina-yeniden-secildi-89da1.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
