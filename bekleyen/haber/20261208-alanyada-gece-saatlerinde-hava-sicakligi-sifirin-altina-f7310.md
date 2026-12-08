@@ -40,8 +40,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-soguk-gece-hissedilen-sicaklik-3
 bekleme:
   ilk: '2026-12-08T12:06:26+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T14:06:26+03:00'
+  deneme: 1
+  sonraki: '2026-12-08T18:06:26+03:00'
   brief:
     ana_konu: Alanya'da gece saatlerinde yaşanacak düşük hava sıcaklığı
     olmasi_gereken:

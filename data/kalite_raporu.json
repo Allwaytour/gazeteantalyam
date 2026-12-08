@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T14:29:55+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-11-28T14:44:24+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7043,63 +7028,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-08T14:34:50+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-06T16:02:10+03:00",
-   "baslik": "Prof. dr. Ömer Küçük'ten soya tüketimi ve kanser araştırması açıklaması",
-   "dosya": "20261206-prof-dr-omer-kucukten-soya-tuketimi-ve-kanser-arastirmasi-c0c8d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:32)"
-  },
-  {
-   "tarih": "2026-12-06T16:02:10+03:00",
-   "baslik": "Serik'te Ülkü Ocakları yeni hizmet binasının açılışı yapıldı",
-   "dosya": "20261206-serikte-ulku-ocaklari-yeni-hizmet-binasinin-acilisi-yapildi-64763.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:02)"
-  },
-  {
-   "tarih": "2026-12-06T16:30:52+03:00",
-   "baslik": "Alanya'daki gençlik merkezinde öğrenci buluşması düzenlendi",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanya-zamanoglu-genclik-merkezinde-ogrenci-bulusmasi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-alanyadaki-genclik-merkezinde-ogrenci-bulusmasi-duzenlendi-0e238.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-06T16:31:38+03:00",
-   "baslik": "Alanya'nın başarılı kadınları deneyimlerini ALTSO'da paylaştı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyanin-guclu-kadinlari-altsoda-bulustu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-alanyanin-basarili-kadinlari-deneyimlerini-altsoda-paylasti-5a8b9.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-06T16:32:20+03:00",
    "baslik": "Manavgat AGD'den Filistin ve Gazze için acil eylem çağrısı",
@@ -11529,6 +11475,83 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-08T14:36:03+03:00",
+   "baslik": "Manavgat Belediyesi davasında istinaf kararı onandı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/manavgat/manavgat-belediyesi-davasinda-itirazlar-sonuclandi-niyazi-nefi-karayi-simdi-ne-bekliyor/390904",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-manavgat-belediyesi-davasinda-istinaf-karari-onandi-9f6ee.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-08T14:36:38+03:00",
+   "baslik": "Tff'den Riva tesislerindeki saldırıya kınama açıklaması",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/tff-den-riva-daki-saldiri-ile-ilgili-kinama-aciklamasi/579117/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: TFF → Tff"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-tffden-riva-tesislerindeki-saldiriya-kinama-aciklamasi-52999.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "44684be759cdaccb",
+    "puan": 7,
+    "gerekce": "Brief'teki spor tesisi ve futbol sahası kriterini karşılıyor, genel bir futbol sahası görüntüsü sunuyor.",
+    "gorunen": "Futbol sahası ve etrafını çeviren teller.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T14:39:00+03:00",
+   "baslik": "Manavgat yaylalarında eksi 13 derecede buzlu göle girdi",
+   "kaynak": "NTV Haber",
+   "kaynak_url": "https://www.ntv.com.tr/yasam/antalyada-rusyayi-aratmayan-goruntuler-eksi-13-derecede-buz-gibi-gole-girdi-1754527",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-manavgat-yaylalarinda-eksi-13-derecede-buzlu-gole-girdi-37d31.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "713a2101a3612414",
+    "puan": 8,
+    "gerekce": "Brief'teki kış mevsimi, karlı arazi ve göl unsurlarını başarıyla karşılıyor, habere uygun bir atmosfer sunuyor.",
+    "gorunen": "Karlı orman içinde kısmen donmuş dağ gölü ve yansımalar.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T14:40:14+03:00",
+   "baslik": "Alanya'da gece saatlerinde hava sıcaklığı sıfırın altına düşecek",
+   "dosya": "20261208-alanyada-gece-saatlerinde-hava-sicakligi-sifirin-altina-f7310.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 18:06)"
   }
  ]
 }
