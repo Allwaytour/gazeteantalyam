@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T14:44:24+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-11-28T15:14:21+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7043,60 +7030,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-08T15:04:45+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-06T16:32:20+03:00",
-   "baslik": "Manavgat AGD'den Filistin ve Gazze için acil eylem çağrısı",
-   "kaynak": "Nehir Haber",
-   "kaynak_url": "https://www.nehir.net/manavgat-son-dakika-haberleri/manavgat-agd-temsilcisi-gok-ten-acil-eylem-cagrisi-27248750",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-manavgat-agdden-filistin-ve-gazze-icin-acil-eylem-cagrisi-60250.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-06T16:33:05+03:00",
-   "baslik": "Anadolu'dan yurt dışına kaçırılan binlerce tarihi eser Türkiye'ye getirildi",
-   "kaynak": "Milliyet",
-   "kaynak_url": "https://www.milliyet.com.tr/yerel-haberler/antalya/kacirilan-tarihin-pesinde-turkiyenin-uluslara-7715271",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-anadoludan-yurt-disina-kacirilan-binlerce-tarihi-eser-967b9.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "052aa06ac27c7572",
-    "puan": 7,
-    "gerekce": "Müze ve heykel sergileme ortamını yansıtıyor ancak önde ziyaretçi var.",
-    "gorunen": "Müzede heykelleri inceleyen ziyaretçiler.",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-06T16:33:29+03:00",
-   "baslik": "Sağlık Bakanı Memişoğlu Antalya'da geleneksel tıp kongresinde konuştu",
-   "dosya": "20261206-saglik-bakani-memisoglu-antalyada-geleneksel-tip-kongresinde-2b0c7.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:02)"
-  },
   {
    "tarih": "2026-12-06T17:00:56+03:00",
    "baslik": "Antalya'da feci kaza: Öğrencisini andığı yerde can verdi",
@@ -11552,6 +11503,84 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 18:06)"
+  },
+  {
+   "tarih": "2026-12-08T15:05:32+03:00",
+   "baslik": "Manavgat'ta yeşil Sanayi destek programı anlatıldı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/manavgat-ticaret-ve-sanayi-odasinda-yesil-sanayi-destek-programi-anlatildi-119545768",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Manavgat'ta Yeşil Sanayi Destek Programı anlatıldı → Manavgat'ta yeşil Sanayi destek programı anlatıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-manavgatta-yesil-sanayi-destek-programi-anlatildi-4c2e2.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-08T15:08:01+03:00",
+   "baslik": "Kemerli Zekiye teyze bahçesindeki mandalinaları öğrencilerle paylaştı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/ogrencilere-mandalinalari-zekiye-teyzeden-119545756",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: yasta → yaşta",
+     "metin: ögrencilere → öğrencilere",
+     "metin: Isler → İşler",
+     "metin: ögrencilere → öğrencilere",
+     "metin: Ögrencilerin → Öğrencilerin",
+     "metin: Baskanı → Başkanı"
+    ],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Kemerli Zekiye Teyze bahçesindeki mandalinaları öğrencilerle paylaştı → Kemerli Zekiye teyze bahçesindeki mandalinaları öğrencilerle paylaştı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-kemerli-zekiye-teyze-bahcesindeki-mandalinalari-ogrencilerle-b1a20.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "fc5e93fe637a6f80",
+    "puan": 7,
+    "gerekce": "Haberin konusu olan taze mandalinaları net bir şekilde gösteriyor, okuru yanıltmıyor.",
+    "gorunen": "Soyulmuş taze mandalina dilimleri ve bütün mandalina",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T15:13:24+03:00",
+   "baslik": "Soğuk havalarda araç kaputuna vurma uyarısı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/kontagi-cevirmeden-once-kontrol-edin",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-soguk-havalarda-arac-kaputuna-vurma-uyarisi-d1400.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "3bf77b137f24a8a4",
+    "puan": 9,
+    "gerekce": "Haberin konusunu ve gerekli tüm unsurları (otomobil ve kedi) mükemmel şekilde yansıtıyor.",
+    "gorunen": "Bir otomobilin kaputunun arkasından bakan tekir kedi",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
