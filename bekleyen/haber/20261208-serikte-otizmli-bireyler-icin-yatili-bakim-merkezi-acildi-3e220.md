@@ -43,8 +43,8 @@ kaynak: Aile ve Sosyal Hizmetler Bakanlığı
 kaynak_url: https://www.aile.gov.tr/antalya/haberler/oezel-antalya-otizm-yatili-bakim-merkezi-hizmete-acildi/
 bekleme:
   ilk: '2026-12-08T22:06:29+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T00:06:29+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T04:06:29+03:00'
   brief:
     ana_konu: Özel Antalya Otizm Yatılı Bakım Merkezi'nin açılışı
     olmasi_gereken:
