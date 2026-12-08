@@ -41,8 +41,8 @@ kaynak: Ajansspor
 kaynak_url: https://ajansspor.com/haber/antalyasporun-genc-stoperi-gozaltinda-bahis-740288
 bekleme:
   ilk: '2026-12-08T16:38:12+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T18:38:12+03:00'
+  deneme: 1
+  sonraki: '2026-12-08T22:38:12+03:00'
   brief:
     ana_konu: Antalyasporlu futbolcu Arif Kocaman'ın bahis soruşturmasında gözaltına alınması.
     olmasi_gereken:

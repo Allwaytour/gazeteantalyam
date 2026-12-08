@@ -43,8 +43,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-sofor-esnafina-takograf-aciklamasi
 bekleme:
   ilk: '2026-12-08T16:24:00+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T18:24:00+03:00'
+  deneme: 1
+  sonraki: '2026-12-08T22:24:00+03:00'
   brief:
     ana_konu: Alanya'da toplu taşıma esnafını ilgilendiren takograf düzenlemesi
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - minibüs
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796733840
 ---
 Alanya Minibüsçüler, Otobüsçüler ve Servis Araçları İşletmecileri Esnaf Odası Başkanı Paşa Özkan, takograf zorunluluğuna getirilen yeni düzenlemeler hususunda oda üyelerini bilgilendiren bir açıklama gerçekleştirdi. Yapılan açıklamada, 27 Şubat 2026 tarihli ve 7574 sayılı Kanun ile 2918 sayılı Karayolları Trafik Kanunu'nun ilgili maddelerinde değişikliğe gidildiği hatırlatıldı.
