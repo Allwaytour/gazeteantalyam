@@ -1,27 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T21:45:04+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [
-    {
-     "baslik": "Antalya'da Holodomor kurbanları anıldı",
-     "kaynak": "Kırım Haber Ajansı",
-     "url": "https://www.qha.com.tr/gundem/antalya-da-holodomor-kurbanlari-anildi-tarihsel-hafiza-gelecek-kusaklara-aktarilmali-538832"
-    }
-   ],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-11-28T22:05:58+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7028,75 +7007,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-08T21:35:15+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 5,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-06T23:01:38+03:00",
-   "baslik": "Osman Özköylü'den Antalyaspor'a destek çağrısı",
-   "dosya": "20261206-osman-ozkoyluden-antalyaspora-destek-cagrisi-2aeb4.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:02)"
-  },
-  {
-   "tarih": "2026-12-06T23:01:38+03:00",
-   "baslik": "SGK ve Bağ-Kur borçlarına yüzde 18 faizle 72 ay taksit imkanı",
-   "dosya": "20261206-sgk-ve-bag-kur-borclarina-yuzde-18-faizle-72-ay-taksit-9d502.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-06T23:09:04+03:00",
-   "baslik": "Manavgat'ın yatırım ve hizmet talepleri TBMM'de milletvekillerine iletildi",
-   "dosya": "20261206-manavgatin-yatirim-ve-hizmet-talepleri-tbmmde-32145.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:01)"
-  },
-  {
-   "tarih": "2026-12-07T00:01:23+03:00",
-   "baslik": "Esila bebek için zaman daralıyor: Tedavi kampanyasında hedef yüzde 62",
-   "kaynak": "Alanya Gazetesi",
-   "kaynak_url": "https://www.alanyagazetesi.com.tr/alanya-da-esila-bebek-icin-zaman-daraliyor-kampanya-yuzde-62-de-kaldi-4462",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: ulaşabildi → ulaşıldı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-esila-bebek-icin-zaman-daraliyor-tedavi-kampanyasinda-hedef-96d7b.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "e871ff0e5f93717b",
-    "puan": 7,
-    "gerekce": "Zamanın daralması ve aciliyet temasını sembolik olarak iyi yansıtıyor, haberin içeriğiyle uyumlu.",
-    "gorunen": "Gazete kağıdı üzerinde duran kum saati.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-07T00:02:35+03:00",
-   "baslik": "Antalyaspor'un gündemindeki Mbaye Diagne transferinde son durum",
-   "dosya": "20261206-antalyasporun-gundemindeki-mbaye-diagne-transferinde-son-022d0.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-07T00:02:35+03:00",
-   "baslik": "Konyaaltı'nda iki aracın karıştığı trafik kazasında bir kişi yaralandı",
-   "dosya": "20261206-konyaaltinda-iki-aracin-karistigi-trafik-kazasinda-bir-kisi-e411b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:31)"
-  },
   {
    "tarih": "2026-12-07T00:02:35+03:00",
    "baslik": "Manavgat'ın il olması için ikinci istişare toplantısı yapıldı",
@@ -11569,6 +11495,123 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 03:05)"
+  },
+  {
+   "tarih": "2026-12-08T21:35:30+03:00",
+   "baslik": "Kemer'de 67 ülkenin dostluğu limon fidanlarıyla ölümsüzleşti",
+   "kaynak": "MİA Haber",
+   "kaynak_url": "https://www.miahaber.com.tr/haberler/kemerde-67-ulkenin-dostlugu-67-limon-fidaniyla-yeserecek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-kemerde-67-ulkenin-dostlugu-limon-fidanlariyla-olumsuzlesti-03ebd.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-08T21:35:47+03:00",
+   "baslik": "Antalya OSB'de üretim gücü ve sanayicilerin talepleri değerlendirildi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-sanayisinde-uretim-gucu-masada-osb-heyeti-toplandi/390931",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Hasanali → Hasan Ali",
+     "metin: Hasanali → Hasan Ali",
+     "etiket: Hasanali Gönen → Hasan Ali Gönen"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-antalya-osbde-uretim-gucu-ve-sanayicilerin-talepleri-720f8.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-08T21:35:59+03:00",
+   "baslik": "MÜSİAD Antalya'dan finansman modelleri için pilot şehir önerisi",
+   "kaynak": "Saray Medya",
+   "kaynak_url": "https://www.saraymedya.com/haber/musiad-antalya-baskani-tahsilat-sureleri-isletmeleri-zorluyor_332406/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-musiad-antalyadan-finansman-modelleri-icin-pilot-sehir-22975.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-08T21:36:14+03:00",
+   "baslik": "Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/iste-antalyada-2026nin-girisimcileri-ansiad-yilin-girisimcilerini-odullendirdi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "spot: İşinsanları → İş İnsanları",
+     "metin: İşinsanları → İş İnsanları"
+    ],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: ANSİAD 24. Girişimcilik Günleri ödül töreniyle sona erdi → Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-ansiad-24-girisimcilik-gunleri-odul-toreniyle-sona-erdi-ef1d8.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-08T21:36:34+03:00",
+   "baslik": "Antalya'da anne ve baba adaylarına yönelik eğitim programı düzenlendi",
+   "kaynak": "Aile ve Sosyal Hizmetler Bakanlığı",
+   "kaynak_url": "https://www.aile.gov.tr/antalya/haberler/antalya-da-doguma-ve-bebege-hazirlik-egitimi-programi-duezenlendi/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: İŞLEK → İşlek",
+     "metin: ERTUĞRUL → Ertuğrul",
+     "metin: YILDIRIM → Yıldırım",
+     "metin: DOĞAN → Doğan"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-antalyada-anne-ve-baba-adaylarina-yonelik-egitim-programi-5888d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-08T21:36:48+03:00",
+   "baslik": "Antalya'daki derneklerden bakım merkezleri için denetim çağrısı",
+   "dosya": "20261208-antalyadaki-derneklerden-bakim-merkezleri-icin-denetim-12f9f.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:40)"
   }
  ]
 }

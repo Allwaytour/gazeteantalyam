@@ -42,8 +42,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/umutun-olumu-antalyayi-harekete-gecirdi
 bekleme:
   ilk: '2026-12-08T13:40:56+03:00'
-  deneme: 1
-  sonraki: '2026-12-08T19:40:56+03:00'
+  deneme: 2
+  sonraki: '2026-12-09T01:40:56+03:00'
   brief:
     ana_konu: Antalya'da sivil toplum kuruluşlarının bakım merkezleri denetim çağrısı
     olmasi_gereken:
