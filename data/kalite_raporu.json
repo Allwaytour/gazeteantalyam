@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T07:43:49+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-11-28T08:13:48+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7046,73 +7033,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-08T07:34:00+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-06T05:29:45+03:00",
-   "baslik": "Yeni Parti Antalya'dan 5 Aralık mesajı: Kadınların eşit temsil mücadelesi sürüyor",
-   "dosya": "20261205-yeni-parti-antalyadan-5-aralik-mesaji-kadinlarin-esit-temsil-3d713.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-06T05:29:45+03:00",
-   "baslik": "Yunus Şimşek'ten Antalya'daki kongrede sağlık başvurusu rekoru vurgusu",
-   "dosya": "20261205-yunus-simsekten-antalyadaki-kongrede-saglik-basvurusu-rekoru-92d58.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-06T05:40:12+03:00",
-   "baslik": "Antalya'da hava bugün çok bulutlu ve serin geçecek",
-   "kaynak": "Canlı Gaste",
-   "kaynak_url": "https://www.canligaste.com/antalya-hava-durumu-bugun-hava-kac-derece-olacak-06-12-2026/965058/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-antalyada-hava-bugun-cok-bulutlu-ve-serin-gececek-7e73e.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "e453bdd9ff2d7d55",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan bulutlu hava durumunu ve Antalya sahilini başarıyla yansıtıyor. Görsel, hava durumu haberi için oldukça uygun.",
-    "gorunen": "Antalya sahilinde bulutlu bir havada denize karşı duran iki kişi.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-06T05:42:13+03:00",
-   "baslik": "Alanya 1221'den müthiş dönüş: Sahasında 4 golle kazandı",
-   "dosya": "20261205-alanya-1221den-muthis-donus-sahasinda-4-golle-kazandi-86c93.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-06T05:42:13+03:00",
-   "baslik": "Turhan Faruk Tuncer'den 5 Aralık ve kadın temsiliyeti vurgusu",
-   "dosya": "20261205-turhan-faruk-tuncerden-5-aralik-ve-kadin-temsiliyeti-vurgusu-3a549.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-06T05:59:48+03:00",
-   "baslik": "Antalya'da konut fiyatlarında zirve Akseki'nin oldu",
-   "dosya": "20261205-antalyada-konut-fiyatlarinda-zirve-aksekinin-oldu-9a070.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 11:59)"
-  },
   {
    "tarih": "2026-12-06T06:30:05+03:00",
    "baslik": "Antalya Toptancı hali'nde 5 Aralık sebze ve meyve fiyatları açıklandı",
@@ -11836,6 +11772,54 @@
   },
   {
    "tarih": "2026-12-08T07:04:19+03:00",
+   "baslik": "Antalyaspor'da maaşlar ödendi, gözler 12 Aralık gecesinde",
+   "dosya": "20261207-antalyasporda-maaslar-odendi-gozler-12-aralik-gecesinde-c13cc.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T07:34:19+03:00",
+   "baslik": "Aksulu sporcu Rümeysa Altay muay thai şampiyonasında altın madalya kazandı",
+   "dosya": "20261207-aksulu-sporcu-rumeysa-altay-muay-thai-sampiyonasinda-altin-bace7.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T07:34:19+03:00",
+   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
+   "dosya": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T07:34:19+03:00",
+   "baslik": "Antalya'da kadına yönelik şiddet olaylarının ardından barodan gerçek adalet çağrısı",
+   "dosya": "20261207-antalyada-kadina-yonelik-siddet-olaylarinin-ardindan-barodan-73718.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T07:34:19+03:00",
+   "baslik": "Antalya'daki derneklerden otizmli Umut'un ölümüyle ilgili tepki",
+   "dosya": "20261207-antalyadaki-derneklerden-otizmli-umutun-olumuyle-ilgili-d664f.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T07:34:19+03:00",
+   "baslik": "Antalyaspor'da Kenneth Paal sözleşmesini feshederek Hollanda'ya gitti",
+   "dosya": "20261207-antalyasporda-kenneth-paal-sozlesmesini-feshederek-dc68e.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T07:34:19+03:00",
    "baslik": "Antalyaspor'da maaşlar ödendi, gözler 12 Aralık gecesinde",
    "dosya": "20261207-antalyasporda-maaslar-odendi-gozler-12-aralik-gecesinde-c13cc.md",
    "deneme": 3,
