@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T06:13:45+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-11-28T06:43:46+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7046,91 +7033,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-08T06:03:54+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-06T00:33:33+03:00",
-   "baslik": "Yeni Parti'den bütçe teklifine 390 sayfalık karşı oy yazısı",
-   "dosya": "20261205-yeni-partiden-butce-teklifine-390-sayfalik-karsi-oy-yazisi-5217d.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-06T00:59:37+03:00",
-   "baslik": "İnşaat sektöründe durgunluk sürüyor: 2027 için belirsizlik hakim",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/insaat-sektorunde-durgunluk-suruyor-akdogan-cozum-bekleyen-sorunlari-anlatti/562456",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-insaat-sektorunde-durgunluk-suruyor-2027-icin-belirsizlik-3ae6f.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "216454db5a6d9706",
-    "puan": 9,
-    "gerekce": "Haberin konusu olan inşaat sektörü ve konut projelerini doğrudan yansıtan, brief'e uygun ve temiz bir görsel.",
-    "gorunen": "İnşaat halindeki bir konutun ahşap iskelet yapısı.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-06T01:00:03+03:00",
-   "baslik": "Kepez'de atık yangını çevre sakinlerini isyan ettirdi",
-   "kaynak": "Kemer Gözcü",
-   "kaynak_url": "https://www.kemergozcu.com/haber/kepezde-atik-yanginina-vatandaslardan-koku-tepkisi-33109.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "etiket: itfaiye → İtfaiye"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-kepezde-atik-yangini-cevre-sakinlerini-isyan-ettirdi-312bc.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "7c3fc837a838a2da",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan atık yangınını doğrudan yansıtmaktadır. Brief'teki unsurlara uygundur.",
-    "gorunen": "Karlı bir arazide yanan çöp ve atık yığını.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-06T01:00:38+03:00",
-   "baslik": "Alanyaspor teknik sorumlusu Sivrikaya'dan Amedspor maçı değerlendirmesi",
-   "dosya": "20261205-alanyaspor-teknik-sorumlusu-sivrikayadan-amedspor-maci-34e0d.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:00)"
-  },
-  {
-   "tarih": "2026-12-06T01:00:38+03:00",
-   "baslik": "Karayolları'nın arama kurtarma ekipleri AFAD akreditasyonunu tamamladı",
-   "dosya": "20261205-karayollarinin-arama-kurtarma-ekipleri-afad-akreditasyonunu-c904d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:59)"
-  },
-  {
-   "tarih": "2026-12-06T01:29:24+03:00",
-   "baslik": "Alanya'da kadınlara seçme ve seçilme hakkı tanınmasının 92. yılı kutlandı",
-   "dosya": "20261205-alanyada-kadinlara-secme-ve-secilme-hakki-taninmasinin-92-0a681.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:00)"
-  },
   {
    "tarih": "2026-12-06T01:59:30+03:00",
    "baslik": "Alanya tünelleri'ndeki asfalt çalışmalarında trafik kontrollü ilerliyor",
@@ -11889,6 +11807,54 @@
    "baslik": "Danimarka, Antalya'daki hentbol şölenini kayıpsız tamamladı",
    "dosya": "20261207-danimarka-antalyadaki-hentbol-solenini-kayipsiz-tamamladi-ca6d4.md",
    "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T06:04:16+03:00",
+   "baslik": "Aksulu sporcu Rümeysa Altay muay thai şampiyonasında altın madalya kazandı",
+   "dosya": "20261207-aksulu-sporcu-rumeysa-altay-muay-thai-sampiyonasinda-altin-bace7.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T06:04:16+03:00",
+   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
+   "dosya": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T06:04:16+03:00",
+   "baslik": "Antalya'da kadına yönelik şiddet olaylarının ardından barodan gerçek adalet çağrısı",
+   "dosya": "20261207-antalyada-kadina-yonelik-siddet-olaylarinin-ardindan-barodan-73718.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T06:04:16+03:00",
+   "baslik": "Antalya'daki derneklerden otizmli Umut'un ölümüyle ilgili tepki",
+   "dosya": "20261207-antalyadaki-derneklerden-otizmli-umutun-olumuyle-ilgili-d664f.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T06:04:16+03:00",
+   "baslik": "Antalyaspor'da Kenneth Paal sözleşmesini feshederek Hollanda'ya gitti",
+   "dosya": "20261207-antalyasporda-kenneth-paal-sozlesmesini-feshederek-dc68e.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T06:04:16+03:00",
+   "baslik": "Antalyaspor'da maaşlar ödendi, gözler 12 Aralık gecesinde",
+   "dosya": "20261207-antalyasporda-maaslar-odendi-gozler-12-aralik-gecesinde-c13cc.md",
+   "deneme": 3,
    "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
    "durum": "hata; sonraki turda yeniden"
   }
