@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T16:44:37+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.67,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-11-28T17:14:32+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7039,109 +7024,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-08T16:34:47+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-06T17:31:33+03:00",
-   "baslik": "SGK prim borçları için tecil faizi indirildi ve taksit imkânı geldi",
-   "dosya": "20261206-sgk-prim-borclari-icin-tecil-faizi-indirildi-ve-taksit-97c08.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:01)"
-  },
-  {
-   "tarih": "2026-12-06T18:01:05+03:00",
-   "baslik": "Kaş Doğantaş Göleti projesi için hammadde ocağı ÇED süreci başladı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/kas/kas-dogantas-goleti-icin-patlatmali-tas-ocagina-ced-sureci-basladi-orman-vasifli-parselde-405-hektarlik-proje/390767",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-kas-dogantas-goleti-projesi-icin-hammadde-ocagi-ced-sureci-e30dd.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "a45442ea41098656",
-    "puan": 7,
-    "gerekce": "Brief'teki baraj sahası ile uyumlu ancak karlı dağlar Kaş coğrafyasına pek uymuyor.",
-    "gorunen": "Karlı dağlar arasında bir baraj gölü manzarası.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-06T18:02:09+03:00",
-   "baslik": "Alanya dahil Antalya'nın 12 ilçesi için kuvvetli rüzgâr uyarısı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyaya-sari-kodlu-uyari",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: rüzgar → rüzgâr",
-     "metin: rüzgar → rüzgâr",
-     "metin: rüzgar → rüzgâr"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-alanya-dahil-antalyanin-12-ilcesi-icin-kuvvetli-ruzgar-dd63d.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "9ff4a08106ca4516",
-    "puan": 9,
-    "gerekce": "Alanya'nın iklimine uygun palmiye ağacının şiddetli rüzgarda savrulması haberi kusursuz yansıtıyor.",
-    "gorunen": "Şiddetli rüzgârda sağa sola savrulan palmiye ağacı",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-06T18:02:24+03:00",
-   "baslik": "Antalya genelinde kış dönemi larva ve haşere mücadelesi sürüyor",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/antalyada-1600-personel-sahada",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-antalya-genelinde-kis-donemi-larva-ve-hasere-mucadelesi-2c8a6.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "6f0740691f175073",
-    "puan": 7,
-    "gerekce": "Haberin konusu olan ilaçlama faaliyetini ve ekipmanını açıkça gösteriyor, okuru yanıltmıyor.",
-    "gorunen": "Çimenlik alanda sırt pompasıyla ilaçlama yapan bir görevli.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-06T18:03:48+03:00",
-   "baslik": "Antalyaspor'un gündemindeki Mbaye Diagne transferinde son durum",
-   "dosya": "20261206-antalyasporun-gundemindeki-mbaye-diagne-transferinde-son-022d0.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:32)"
-  },
-  {
-   "tarih": "2026-12-06T18:03:48+03:00",
-   "baslik": "Gazipaşa Belediyespor bugün 1923 Afyonspor'a konuk oluyor",
-   "dosya": "20261206-gazipasa-belediyespor-bugun-1923-afyonspora-konuk-oluyor-c7ad2.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:02)"
-  },
   {
    "tarih": "2026-12-06T18:03:48+03:00",
    "baslik": "Manavgat heyetinden Ankara'da kritik yatırım ve proje temasları",
@@ -11636,6 +11536,119 @@
    "gorsel": {
     "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
    }
+  },
+  {
+   "tarih": "2026-12-08T16:35:28+03:00",
+   "baslik": "Alanya'da altyapı çalışmalarına geçen yıla göre daha fazla destek veriliyor",
+   "kaynak": "Manşet Alanya",
+   "kaynak_url": "https://www.mansetalanya.com/gecen-yil-elestiri-bu-yil-guven-ozcelik-ve-ekibi-alanyanin-gelecegini-insa-ediyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-alanyada-altyapi-calismalarina-gecen-yila-gore-daha-fazla-342b3.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "309b4669d0233210",
+    "puan": 8,
+    "gerekce": "Altyapı ve yol yapım çalışmalarını net bir şekilde yansıtan uygun bir görsele sahiptir.",
+    "gorunen": "Sokakta kazı yapan iş makinesi ve işçiler",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T16:37:19+03:00",
+   "baslik": "Alanya'da tehlike saçan elektrik direği endişe yaratıyor",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-bu-direk-tehlike-saciyor-acil-mudahale-cagrisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-alanyada-tehlike-sacan-elektrik-diregi-endise-yaratiyor-7640b.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "1fd49fa4b694f78c",
+    "puan": 7,
+    "gerekce": "Yol kenarı ve elektrik direği unsurlarını birlikte göstererek habere uygun bir atmosfer sunuyor.",
+    "gorunen": "Yol kenarından uzanan elektrik direkleri ve asfalt yol.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T16:37:58+03:00",
+   "baslik": "Antalyasporlu futbolcu Arif Kocaman bahis soruşturmasında gözaltında",
+   "kaynak": "Ajansspor",
+   "kaynak_url": "https://ajansspor.com/haber/antalyasporun-genc-stoperi-gozaltinda-bahis-740288",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-antalyasporlu-futbolcu-arif-kocaman-bahis-sorusturmasinda-8194d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-08T16:39:11+03:00",
+   "baslik": "Saadet Partisi'nden ücretli öğretmenlerin hakları için çağrı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/saadet-partisinden-ucretli-ogretmenlerin-haklari-icin-cagri/390917",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-saadet-partisinden-ucretli-ogretmenlerin-haklari-icin-cagri-8d26b.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-08T16:39:40+03:00",
+   "baslik": "Antalya'da palyatif bakım sempozyumu aralık ayında düzenlenecek",
+   "kaynak": "Avrupa Gazete",
+   "kaynak_url": "https://www.avrupagazete.co.uk/antalyada-palyatif-bakim-sempozyumu-10-11-aralikta-duzenlenecek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-antalyada-palyatif-bakim-sempozyumu-aralik-ayinda-7dafb.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-08T16:40:01+03:00",
+   "baslik": "Manavgat Belediyesi davasında istinaf kararı onandı",
+   "dosya": "20261208-manavgat-belediyesi-davasinda-istinaf-karari-onandi-9f6ee.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:36)"
   }
  ]
 }

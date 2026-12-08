@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/manavgat/manavgat-belediyesi-davasinda-itirazlar-sonuclandi-niyazi-nefi-karayi-simdi-ne-bekliyor/390904
 bekleme:
   ilk: '2026-12-08T14:36:17+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T16:36:17+03:00'
+  deneme: 1
+  sonraki: '2026-12-08T20:36:17+03:00'
   brief:
     ana_konu: Manavgat Belediyesi rüşvet davası istinaf sürecinin Yargıtay'a taşınması
     olmasi_gereken:
