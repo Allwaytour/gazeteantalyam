@@ -6413,7 +6413,7 @@
   },
   "20261126-antalya-muratpasada-yeni-otel-yatirimi-icin-ced-sureci-17819.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:24:39+03:00",
+   "tarih": "2026-12-08T21:13:26+03:00",
    "baslik": "Antalya Muratpaşa'da yeni otel yatırımı için ÇED süreci başladı",
    "durum": "bekliyor",
    "metin": {},
@@ -6429,10 +6429,16 @@
      "tur": "stok",
      "kredi": "Temsilî fotoğraf",
      "kaynak": "pixabay",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 2,
+     "gerekce": "Haber Antalya'da bir otel yatırımı ile ilgili, ancak görsel bir illüstrasyon ve üzerinde 'Casino' yazıyor. Türkiye'de casino yasal değil, yanıltıcı.",
+     "gorunen": "Casino yazılı bir otel binası illüstrasyonu.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 2 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -6526,15 +6532,13 @@
   },
   "20261126-alanyada-mahalle-macinda-sopali-kavga-tribunler-karisti-95acd.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:25:27+03:00",
+   "tarih": "2026-12-08T21:13:39+03:00",
    "baslik": "Alanya'da mahalle maçında sopalı kavga: Tribünler karıştı",
    "durum": "bekliyor",
    "metin": {},
    "metin_mekanik": true,
    "metin_degisiklikleri": [],
-   "engeller": [
-    "editör denetimi yapılamadı"
-   ],
+   "engeller": [],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
    "hassas": false,
@@ -6544,15 +6548,19 @@
      "tur": "stok",
      "kredi": "Temsilî fotoğraf",
      "kaynak": "pixabay",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 3,
+     "gerekce": "Haber bir mahalle maçıyla ilgiliyken, profesyonel bir stadyum ve taraftar grubu görseli kullanılmış. Ölçek ve bağlam açısından çok uzak.",
+     "gorunen": "Stadyumda meşale yakan taraftarlar.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 3 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
-   "grup_nedeni": [
-    "karantina önerisi"
-   ]
+   "grup_nedeni": []
   },
   "20261126-alanyada-kayit-disi-emlakcilikla-mucadele-icin-ortak-adim-c37e8.md": {
    "surum": "t2",
@@ -19005,7 +19013,7 @@
   },
   "20261126-konyaaltinda-bir-sitenin-guvenlik-kulubesi-yandi-4b0b1.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:24:39+03:00",
+   "tarih": "2026-12-08T21:13:26+03:00",
    "baslik": "Konyaaltı'nda bir sitenin güvenlik kulübesi yandı",
    "durum": "bekliyor",
    "metin": {},
@@ -19021,10 +19029,16 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 2,
+     "gerekce": "Haberde bir güvenlik kulübesi yangınından bahsediliyor, ancak görselde büyük bir evin tamamen yıkılmış hali var. Gerçekçi değil ve yanıltıcı.",
+     "gorunen": "Yıkılmış ve yanmış bir müstakil ev.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 2 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -25581,7 +25595,7 @@
   },
   "20261127-akdeniz-universitesi-ogrencisi-sumeyra-eylul-ayyildiz-vefat-22e6c.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:24:39+03:00",
+   "tarih": "2026-12-08T21:13:26+03:00",
    "baslik": "Akdeniz Üniversitesi öğrencisi Sümeyra Eylül Ayyıldız vefat etti",
    "durum": "bekliyor",
    "metin": {},
@@ -25597,13 +25611,115 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 1,
+     "gerekce": "Haberle hiçbir ilgisi olmayan, muhtemelen stok bir mimari fotoğraf kullanılmış. Haberdeki kişi veya kurumla alakası yok.",
+     "gorunen": "Modern bir mimari yapı.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 1 < 7"
+    },
+    "brief": {
+     "ana_konu": "Akdeniz Üniversitesi öğrencisi Sümeyra Eylül Ayyıldız'ın vefatı.",
+     "olmasi_gereken": [
+      "üniversite binası",
+      "kampüs girişi"
+     ],
+     "varliklar": [
+      {
+       "ad": "Akdeniz Üniversitesi",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "cenaze töreni",
+      "tabut",
+      "yas tutan insanlar"
+     ],
+     "sorgular_en": [
+      "Akdeniz University campus",
+      "university building"
+     ],
+     "sorgular_tr": [
+      "Akdeniz Üniversitesi",
+      "Akdeniz Üniversitesi yerleşkesi"
+     ],
+     "tarihi_haber": false,
+     "hassas": true
+    },
+    "reddedilen": [
+     {
+      "id": "50a425298a29abad",
+      "url": "https://pixabay.com/get/gae8849b97eb6d2bbe6a0255d908c867dad38e14096e115f062dfbc2e3509068fe956dd4402b9f61a7ac568f674c24ed71ec3b734f5cdf2f05aacf589f9c0e43b_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-sosyalfest-calistayi-)"
+     },
+     {
+      "id": "4fc2de8ee5d8bafb",
+      "url": "https://pixabay.com/get/gff4fc45a6ee8ea5b1162f3a0a1835127207f24263a14589c95ee43c7a393c8ffd461908ec46c64329214e027aad65f9a_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261206-antalyada-hafta-sonu-kultur-ve-)"
+     },
+     {
+      "id": "b3a51c1f52dfd902",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Akdeniz_%C3%9Cniversitesi_E%C4%9Fitim_Fak%C3%BCltesi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "kaynak": "commons",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-sosyalfest-calistayi-)"
+     },
+     {
+      "id": "eaa95d0776159b97",
+      "url": "https://pixabay.com/get/g284c36b0de978a68ebfc2e0a7ed0b0373a7db671d97f1427d5a8dacab41c5773c7e0fdabcb2591aac648e14d907d7ae5e1cec827b572d9d0a5e9bbe437d6f531_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Akdeniz Üniversitesi ile ilgisi olmayan, İngiltere'deki bir üniversite binasını gösteriyor. Okuru yanıltıcıdır.",
+      "neden": "puan 2 < 7; kesin ret: baska_sehir"
+     },
+     {
+      "id": "73ccbccec451b39b",
+      "url": "https://pixabay.com/get/g48738f119b4d87183cd56b0123c4731771c388abb7a328ff0b0477aec319c8404515039a7ab5505b2402c7e695180b64f8ecfc199507058f0ab7bab228811bd7_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Akdeniz Üniversitesi'nin mimari dokusuyla uyuşmayan, genel bir üniversite binası görselidir.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "ffd7b744d09282e0",
+      "url": "https://pixabay.com/get/g13a285905e6627c97153182c04cda736063709f73be4b3497610e02b249bf2bc296626b14397ceb32a3d24561306b51fd49a6def1046f66cdad8bf71f39b0b38_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "ABD'deki bir üniversiteyi gösteriyor, Akdeniz Üniversitesi ile ilgisi yoktur.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "55d0a810b7a2d507",
+      "url": "https://pixabay.com/get/g6865d712a808d1e0118cb2703fd26b8c58b1ea3bb8621ac4b91986395cb3119de222175ad80af8024506665af6a941bee6729c6c2db3142b02a0377340f5092e_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Avusturya'daki bir üniversite binasıdır, haberin konusu olan Akdeniz Üniversitesi ile ilgisi yoktur.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "d6c4fde081a4797b",
+      "url": "https://pixabay.com/get/g173bc0879bc4d7570bd69d8fc6878745eb18263010de33bc13d0ffb2c1138c8fd0103c0073cef112073f5592f28013e635db0b97c13049bddb9f8f4ec9f8e406_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "ABD'deki MIT üniversitesine ait bir binadır, Akdeniz Üniversitesi ile ilgisi yoktur.",
+      "neden": "puan 2 < 7"
+     }
+    ],
+    "notlar": [
+     "Manavgat Belediyesi sayfası aynı haber değil (benzerlik %29)",
+     "Commons 'Akdeniz Üniversitesi': 11 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'Akdeniz Üniversitesi': 11 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
+   ]
   },
   "20261127-kemerde-gastronomi-dunyasinin-seckin-isimleri-bir-araya-f5766.md": {
    "surum": "t2",
@@ -38704,7 +38820,7 @@
   },
   "20261128-btp-antalya-teskilatindan-gaziler-ve-egitimcilere-anlamli-e7d72.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:24:39+03:00",
+   "tarih": "2026-12-08T21:13:26+03:00",
    "baslik": "BTP Antalya teşkilatından gaziler ve eğitimcilere anlamlı ziyaret",
    "durum": "bekliyor",
    "metin": {},
@@ -38720,10 +38836,16 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Siyasi bir ziyaret haberini temsil etmek için kullanılan çok genel ve dolaylı bir toplantı odası görselidir.",
+     "gorunen": "Boş bir toplantı masası ve sandalyeler.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -109667,7 +109789,7 @@
   },
   "20261204-kadem-ozbaydan-okul-binalarinin-deprem-guvenligi-icin-7de02.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:24:39+03:00",
+   "tarih": "2026-12-08T21:13:26+03:00",
    "baslik": "Kadem Özbay'dan okul binalarının deprem güvenliği için denetim çağrısı",
    "durum": "bekliyor",
    "metin": {},
@@ -109683,10 +109805,18 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 2,
+     "gerekce": "Haber Türkiye'deki okul binaları ile ilgiliyken, yabancı bir kurumu veya binayı göstermesi yanıltıcıdır ve konuyla ilgisizdir.",
+     "gorunen": "Yabancı bir mimariye sahip büyük bir kamu binası ve önündeki yeşil alan.",
+     "ihlaller": [
+      "yabanci_kurum"
+     ],
+     "taninir_yuz": false,
+     "neden": "puan 2 < 7; kesin ret: yabanci_kurum"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -114641,15 +114771,13 @@
   },
   "20261205-antalyada-nufus-kaybi-yasayan-mahalleler-belli-oldu-4a0d9.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:22:04+03:00",
+   "tarih": "2026-12-08T21:12:33+03:00",
    "baslik": "Antalya'da nüfus kaybı yaşayan mahalleler belli oldu",
    "durum": "bekliyor",
    "metin": {},
    "metin_mekanik": true,
    "metin_degisiklikleri": [],
-   "engeller": [
-    "editör denetimi yapılamadı"
-   ],
+   "engeller": [],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
    "hassas": false,
@@ -114659,15 +114787,19 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Kırsal yaşamı temsil ediyor ancak Antalya'daki mahallelerle bir bağı yok, genel bir kırsal görsel.",
+     "gorunen": "Yeşil bir vadideki köy evleri.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
-   "grup_nedeni": [
-    "karantina önerisi"
-   ]
+   "grup_nedeni": []
   },
   "20261110-uraloglu-45-havalimanimiz-karbon-akreditasyonu-sertifikasi-a-4fef0.md": {
    "surum": "t2",
@@ -123630,7 +123762,7 @@
   },
   "20261205-antalyada-hentbol-heyecani-ispanya-ile-yunanistan-karsilasti-0075f.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:22:04+03:00",
+   "tarih": "2026-12-08T21:12:33+03:00",
    "baslik": "Antalya'da hentbol heyecanı: İspanya ile Yunanistan karşılaştı",
    "durum": "bekliyor",
    "metin": {},
@@ -123646,12 +123778,18 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 9,
+     "gerekce": "Haberin içeriği olan hentbol müsabakasını ve sporcuların eylemini doğrudan ve net bir şekilde yansıtmaktadır.",
+     "gorunen": "Hentbol maçı sırasında havada topa vuran bir oyuncu ve savunma yapan rakipler.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Hentbol maçı sırasında havada topa vuran bir oyuncu ve savunma yapan rakipler."
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "toplu",
    "grup_nedeni": []
   },
   "20261205-antalyada-balik-tezgahlarinda-fiyat-hareketliligi-b945e.md": {
@@ -123714,15 +123852,13 @@
   },
   "20261205-alanyadaki-yaya-gecidi-tehlikesine-sosyal-medyada-tepki-c4c48.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:23:23+03:00",
+   "tarih": "2026-12-08T21:12:35+03:00",
    "baslik": "Alanya'daki yaya geçidi tehlikesine sosyal medyada tepki",
    "durum": "bekliyor",
    "metin": {},
    "metin_mekanik": true,
    "metin_degisiklikleri": [],
-   "engeller": [
-    "editör denetimi yapılamadı"
-   ],
+   "engeller": [],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
    "hassas": false,
@@ -123732,19 +123868,23 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Yaya geçidi temasını genel olarak yansıtsa da, haberin öznesi olan Alanya'daki spesifik durumu veya kişiyi göstermeyen stok bir görseldir.",
+     "gorunen": "Yaya geçidinden geçen kalabalık bir insan grubunun hareket halindeki bulanık görüntüsü.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
-   "grup_nedeni": [
-    "karantina önerisi"
-   ]
+   "grup_nedeni": []
   },
   "20261205-alanyada-kiz-cocuklarinin-egitimi-icin-duzenlenen-yeni-yil-c3e55.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:24:39+03:00",
+   "tarih": "2026-12-08T21:13:26+03:00",
    "baslik": "Alanya'da kız çocuklarının eğitimi için düzenlenen yeni yıl etkinliği sona erdi",
    "durum": "bekliyor",
    "metin": {},
@@ -123762,10 +123902,16 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 3,
+     "gerekce": "Haberdeki yeni yıl etkinliği veya kız çocuklarının eğitimi ile hiçbir görsel bağı bulunmayan, ilgisiz bir çarşı fotoğrafıdır.",
+     "gorunen": "Çanta ve hediyelik eşyaların satıldığı turistik bir çarşı görünümü.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 3 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": [
@@ -123922,7 +124068,7 @@
   },
   "20261204-antalyada-yaylalara-gocun-nedenleri-bilimsel-arastirmayla-d4d8a.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:24:39+03:00",
+   "tarih": "2026-12-08T21:13:26+03:00",
    "baslik": "Antalya'da yaylalara göçün nedenleri bilimsel araştırmayla ortaya kondu",
    "durum": "bekliyor",
    "metin": {},
@@ -123938,10 +124084,18 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 3,
+     "gerekce": "Antalya yaylaları yerine İskandinav coğrafyasını yansıtan bir görsel kullanılmıştır, haberin içeriğiyle coğrafi olarak çelişmektedir.",
+     "gorunen": "Fiyort manzaralı, İskandinav tarzı ahşap evler.",
+     "ihlaller": [
+      "baska_sehir"
+     ],
+     "taninir_yuz": false,
+     "neden": "puan 3 < 7; kesin ret: baska_sehir"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -146712,13 +146866,15 @@
   },
   "20261207-alanya-toki-konutlarinda-hak-sahiplerinin-daireleri-belli-41922.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:19:09+03:00",
+   "tarih": "2026-12-08T21:10:15+03:00",
    "baslik": "Alanya TOKİ konutlarında hak sahiplerinin daireleri belli oldu",
    "durum": "bekliyor",
    "metin": {},
    "metin_mekanik": true,
    "metin_degisiklikleri": [],
-   "engeller": [],
+   "engeller": [
+    "editör denetimi yapılamadı"
+   ],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
    "hassas": false,
@@ -146728,17 +146884,25 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "TOKİ konutlarını temsil eden genel bir görsel, ancak Alanya'daki projeye ait olduğu belirsiz.",
+     "gorunen": "Toplu konut binaları.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
-   "grup_nedeni": []
+   "grup_nedeni": [
+    "karantina önerisi"
+   ]
   },
   "20261207-alanya-belediyesi-emekli-personeli-hasan-gurses-yasamini-07914.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:19:51+03:00",
+   "tarih": "2026-12-08T21:11:48+03:00",
    "baslik": "Alanya Belediyesi emekli personeli Hasan Gürses yaşamını yitirdi",
    "durum": "bekliyor",
    "metin": {},
@@ -146754,10 +146918,16 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 2,
+     "gerekce": "Haberin içeriğiyle (vefat) hiçbir ilgisi olmayan, alakasız bir manzara fotoğrafı.",
+     "gorunen": "Gece vakti denizde duran bir yat.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 2 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": [
@@ -147150,13 +147320,15 @@
   },
   "20261207-alanya-hayvan-nakliyesi-esnafina-ek-sure-tanindi-59112.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:19:51+03:00",
+   "tarih": "2026-12-08T21:11:48+03:00",
    "baslik": "Alanya hayvan nakliyesi esnafına ek süre tanındı",
    "durum": "bekliyor",
    "metin": {},
    "metin_mekanik": true,
    "metin_degisiklikleri": [],
-   "engeller": [],
+   "engeller": [
+    "editör denetimi yapılamadı"
+   ],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
    "hassas": false,
@@ -147166,13 +147338,21 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Hayvan nakliyesini temsil ediyor ancak Türkiye'deki bir esnafı veya yerel durumu yansıtmıyor, stok görsel niteliğinde.",
+     "gorunen": "Otoyolda ilerleyen bir hayvan taşıma tırı.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
-   "grup_nedeni": []
+   "grup_nedeni": [
+    "karantina önerisi"
+   ]
   },
   "20261207-aksekinin-yuksek-kesimlerinde-kapanan-mahalle-yollari-acildi-0f138.md": {
    "surum": "t2",
@@ -147669,15 +147849,13 @@
   },
   "20261208-zeynep-dagistanlinin-kozmik-sergisi-antalyada-81c1a.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:05:17+03:00",
+   "tarih": "2026-12-08T21:05:14+03:00",
    "baslik": "Zeynep Dağıstanlı'nın kozmik sergisi Antalya'da sanatseverlerle buluşuyor",
    "durum": "bekliyor",
    "metin": {},
    "metin_mekanik": true,
    "metin_degisiklikleri": [],
-   "engeller": [
-    "editör denetimi yapılamadı"
-   ],
+   "engeller": [],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
    "hassas": false,
@@ -147693,13 +147871,11 @@
    "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
    "degisiklik_var": false,
    "grup": "bekliyor",
-   "grup_nedeni": [
-    "karantina önerisi"
-   ]
+   "grup_nedeni": []
   },
   "20261208-ulastirmada-yesil-donusum-ve-sifir-emisyon-adimlari-22c85.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:05:17+03:00",
+   "tarih": "2026-12-08T21:05:14+03:00",
    "baslik": "Ulaştırmada yeşil dönüşüm ve sıfır emisyon adımları",
    "durum": "bekliyor",
    "metin": {},
@@ -147725,7 +147901,7 @@
   },
   "20261208-serikte-don-nobeti-ureticiler-seralarda-sabaha-kadar-soba-8a3ec.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:06:16+03:00",
+   "tarih": "2026-12-08T21:05:43+03:00",
    "baslik": "Serik'te don nöbeti: Üreticiler seralarda sabaha kadar soba yakıyor",
    "durum": "bekliyor",
    "metin": {},
@@ -147751,15 +147927,13 @@
   },
   "20261208-serik-ilcesinde-zeytin-sikim-tesisleri-onunde-uzun-kuyruklar-a5410.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:07:40+03:00",
+   "tarih": "2026-12-08T21:05:51+03:00",
    "baslik": "Serik ilçesinde zeytin sıkım tesisleri önünde uzun kuyruklar oluştu",
    "durum": "bekliyor",
    "metin": {},
    "metin_mekanik": true,
    "metin_degisiklikleri": [],
-   "engeller": [
-    "editör denetimi yapılamadı"
-   ],
+   "engeller": [],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
    "hassas": false,
@@ -147775,13 +147949,11 @@
    "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
    "degisiklik_var": false,
    "grup": "bekliyor",
-   "grup_nedeni": [
-    "karantina önerisi"
-   ]
+   "grup_nedeni": []
   },
   "20261208-ozel-cocuklar-assim-bahcesinde-fidan-dikti-180ed.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:07:40+03:00",
+   "tarih": "2026-12-08T21:05:51+03:00",
    "baslik": "Özel çocuklar ASSİM bahçesinde fidan dikti",
    "durum": "bekliyor",
    "metin": {},
@@ -147797,19 +147969,166 @@
      "tur": "gercek",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Haberdeki etkinliği ve katılımcıları açıkça göstermektedir, okuru yanıltmamaktadır.",
+     "gorunen": "ASSİM bahçesinde fidan dikme etkinliğine katılan grup.",
+     "ihlaller": [],
+     "taninir_yuz": true,
+     "neden": "hassas haberde tanınabilir kişi"
+    },
+    "brief": {
+     "ana_konu": "Özel gereksinimli çocuklar ve üniversite öğrencileri ASSİM bahçesinde fidan dikti.",
+     "olmasi_gereken": [
+      "fidan",
+      "toprak",
+      "çocuklar",
+      "bahçe"
+     ],
+     "varliklar": [
+      {
+       "ad": "Muratpaşa Belediyesi",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Engelsiz Yaşam Derneği",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Akdeniz Üniversitesi",
+       "tur": "kurum"
+      },
+      {
+       "ad": "ASSİM",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "inşaat alanı",
+      "kurumuş ağaç"
+     ],
+     "sorgular_en": [
+      "children planting trees",
+      "volunteers planting saplings",
+      "community garden activity"
+     ],
+     "sorgular_tr": [
+      "fidan dikimi",
+      "çocuklar fidan dikiyor",
+      "Muratpaşa Belediyesi"
+     ],
+     "tarihi_haber": false,
+     "hassas": true
+    },
+    "reddedilen": [
+     {
+      "id": "98542f366adee24b",
+      "url": "https://pixabay.com/get/g55ba8479dd54f742b487c28cf7db8c4301d1ae615750b38f6f3f88b280da59d2e6cb0bf8d6923f559c8d66fb476ac50bfe22d4808de2cd5a6de6c242e9d59a2a_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-kumlucada-ogretmenler-adina-fid)"
+     },
+     {
+      "id": "54d71a0b836c4d2c",
+      "url": "https://pixabay.com/get/g56640d437025fab5ad73487a9e4bafe837e7ffbbc37bda5ea29dbd385daba111d27c51770e02377c3cc9c1847b84829f5776dc94abd4734474b25837328b6eef_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-kumluca-ciftcisinin-sulama-ve-v)"
+     },
+     {
+      "id": "133bd211648b17a2",
+      "url": "https://pixabay.com/get/g92bd8b504f7cc7314bf75ca817c74c7ca41553f6afd9e52aa43de619af922cdd84d02f7dac3b48c1b616d943c348457e27225fd1a96cacbd8f3d34ea126b1dd5_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261114-mezarlik-alani-fidan-dikimiyle-)"
+     },
+     {
+      "id": "bc22b9aa7140d893",
+      "url": "/images/kurum/fe5601d171e68ea3.jpg",
+      "kaynak": "kurum",
+      "puan": 1,
+      "gerekce": "Haber fidan dikimi ile ilgiliyken, görselde halk oyunları gösterisi yapılıyor. Konuyla tamamen alakasız ve çelişkili bir görsel.",
+      "neden": "puan 1 < 7; kesin ret: celiski"
+     },
+     {
+      "id": "8092bb83ac136ddb",
+      "url": "https://pixabay.com/get/g0ca7d70ee7135d9e0ae269b2355e76219b966e39fe1bea9d92ff2230fc8c2d24bdbce70c1598a1ba33632c8edf6907bb5167fbc64be7a6256c2ae2e033f31d4c_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Fidan dikimi temasını yansıtıyor ancak haberin öznesi olan çocuklar ve ASSİM bahçesi gibi detaylar eksik, çok genel bir stok görsel.",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "f5a470214e53f100",
+      "url": "https://pixabay.com/get/g27180a3b42555be4f0a7d0dcc519c18c065ff9400ce543ae34574c05f7076f5015eb9621eab910dafccc4d2ebe8c98940c4733b968784eaa8df747f1415fb6b4_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberin konusuyla hiçbir ilgisi olmayan, tamamen farklı bir etkinlikten alınmış bir görsel.",
+      "neden": "puan 0 < 7"
+     },
+     {
+      "id": "aee11ad179bed1c1",
+      "url": "https://pixabay.com/get/g350e402890b84147eb66a2f9430a230ae39d3752c54d95e2e43d21d6c4dbfdda1605c479fb28b07a6f7c998c8219b1eacb2ac47fcf989b1d2cadb89f1ad9f4a3_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberin konusuyla hiçbir ilgisi olmayan, tamamen farklı bir etkinlikten alınmış bir görsel.",
+      "neden": "puan 0 < 7"
+     },
+     {
+      "id": "86bf68abdee7f516",
+      "url": "https://pixabay.com/get/g75bf7d42f4e60494acce1b092202744d8c5a7f1538b4558b348b0bee1c94f048e8069814273fe2fd08074d82c7e3870761c1c4fc0e925a149bb0a89ee1b7af24_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Çocuklar ve tarım teması olsa da, ortam ve eylem haberdeki fidan dikimi etkinliğiyle uyuşmuyor, bağlam dışı.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "6f6ca3afb7ce59f7",
+      "url": "https://pixabay.com/get/g90d3f8d01318c4a33731a5ca3dfe3372ff53d03336eb9889575caa6709135814d0a76c9943ab7533a58d886e02c67e3afe6e02090ba7fc3b44fb047d5299ed85_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Fidan dikimi eylemini gösteriyor ancak haberin öznesi olan çocuklar ve kurumlar yok. Çok genel bir stok görsel.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "508c2f9645f360b0",
+      "url": "https://pixabay.com/get/g8a5535c565912423c4be5ce3c0af1f1633b15a131a4eae199a763a7e7d0f5496867e8b144327e6348c73beeab78ceeba2d1e897563880c089028733e2108bbdf_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberin konusuyla hiçbir ilgisi olmayan, protesto gösterisinden alınmış bir görsel.",
+      "neden": "puan 0 < 7"
+     },
+     {
+      "id": "415e17abae861825",
+      "url": "https://pixabay.com/get/g9fa97b560d9b707cdc9c200efd98811c72aa98f5f55803869fd2e4126a0eb0022347305fe1cbf0f12d76d70c5dfe5ffd1e0ea271ea9810372c11a071ea046dff_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Bahçecilik ve fidan teması var ancak haberin öznesi olan çocuklar ve etkinlik ortamı eksik.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "90632845b390d277",
+      "url": "https://pixabay.com/get/g64cb77cdbeab0c833d07b361171d88ddf9d506273c37cc610fa2a8c42d8798a51c5ee64b42e54f2f1cd46fe0aca6e2c2da2fc7ffa839f5ce58746d2977d71064_640.png",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Yapay zeka üretimi olduğu çok belli, haberin gerçekliğini zedeliyor. Konuyla ilgili olsa da görselin yapaylığı kabul edilemez.",
+      "neden": "puan 4 < 7"
+     }
+    ],
+    "notlar": [
+     "Commons 'Muratpaşa Belediyesi': 4 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'fidan dikimi': 1 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "tek",
    "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)",
     "ölüm/suç/intihar/çocuk haberi"
    ]
   },
   "20261208-antalyaspor-ile-manisa-fk-macinin-biletleri-satisa-sunuldu-0e7ab.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:11:24+03:00",
+   "tarih": "2026-12-08T21:06:17+03:00",
    "baslik": "Antalyaspor ile Manisa FK maçının biletleri satışa sunuldu",
    "durum": "bekliyor",
    "metin": {},
@@ -147825,25 +148144,166 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Maç biletleri haberini temsil eden genel bir stadyum görseli, ancak doğrudan Antalyaspor veya Manisa FK ile ilgili değil.",
+     "gorunen": "Stadyumdaki boş koltuklar arasında tek bir mavi koltuk.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 6 < 7"
+    },
+    "brief": {
+     "ana_konu": "Antalyaspor ile Manisa FK arasındaki maçın biletleri satışa çıktı.",
+     "olmasi_gereken": [
+      "futbol stadyumu",
+      "futbol topu",
+      "taraftar görseli"
+     ],
+     "varliklar": [
+      {
+       "ad": "Antalyaspor",
+       "tur": "takim"
+      },
+      {
+       "ad": "Manisa Futbol Kulübü",
+       "tur": "takim"
+      },
+      {
+       "ad": "ADO Antalya Stadyumu",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "basketbol sahası",
+      "tenis kortu"
+     ],
+     "sorgular_en": [
+      "football stadium",
+      "soccer match",
+      "football tickets"
+     ],
+     "sorgular_tr": [
+      "Antalyaspor",
+      "futbol stadyumu",
+      "futbol maçı"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "b738edef7afac053",
+      "url": "https://pixabay.com/get/g77fe13fe5c023726992da64ef8c861e6b983de04f0965d6625d48137b34cca9f1ef353a3bc2e0cdc85324929fec4131620569a8f562702801ca9d922c9bbf897_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanyaspor-ile-konyaspor-alanya)"
+     },
+     {
+      "id": "f457459fc5fadd2f",
+      "url": "https://pixabay.com/get/g15ecf640bd41ec0715d050855fcf61fcba085ac50a443ecab18f84c01545b1657824f4d34fd3f70c2946f68efdab18c90cb324a068904a3c5b2b0e1a0620aa14_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyaspor-kotu-gidise-konyaspo)"
+     },
+     {
+      "id": "2087ef8f96192e3b",
+      "url": "https://pixabay.com/get/g20edc62292f8202635b099d2812cc628106766364e45bfa7880dab47c709404bb9a05c63cd2101776f9035f6d2359cedb362e8d5e0f498aa81f72bca0d652d2e_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyaspor-ve-alanyaspordan-be)"
+     },
+     {
+      "id": "a67ba138ba651ba3",
+      "url": "https://pixabay.com/get/gf8d163a7158a348ee8cbb93913c8a6405065833c1ac9829f01077d711eedb8e60ba14b2b74d9ca9db10f385b8034abe3c8afd4620e0831895849959b1caa22d3_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261201-alanyaspor-pfdkya-uc-ayri-gerek)"
+     },
+     {
+      "id": "6dffeac25c68afdc",
+      "url": "https://pixabay.com/get/g7e2e6990338705fb243090b7ce9faca5df614229ebdf269c91f2e1b1cb3f05ae3443af6fd2c0ce245733b5a9c99b5f4ce9d4d0959af338bf0f76b60e3a41130b_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Genel bir stadyum görseli, haberle dolaylı ilgili ancak Antalyaspor veya Manisa FK ile bir bağı yok.",
+      "neden": "puan 5 < 7; kesin ret: baska_sehir (berlin)"
+     },
+     {
+      "id": "3bc848e42e8f7009",
+      "url": "https://pixabay.com/get/g335d89e5396edffda9c7460f518b9ed901bd56c576d94b4ffd4c2513ed392a899784cb0c993048a51497052efd5856814450af9273607fd4699fddd05486ee24_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Haberle ilgisi olmayan, Alman milli takımını çağrıştıran bir top görseli. İçerikle doğrudan bir bağı bulunmuyor.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "b09019f19dad93c9",
+      "url": "https://pixabay.com/get/gbdf8c0d49853cd76e65137ada595c8c949400fd5341b5b47c9c635927ceab16f81bcb8bd7eedc4d0ed70adbb9dd32b62602e4e1ba364a6e471d8c7ec044cebf3_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Almanya'daki bir stadyumun girişi. Türkiye'deki maçla hiçbir ilgisi yok, okuru yanıltabilir.",
+      "neden": "puan 3 < 7; kesin ret: baska_sehir (munich)"
+     },
+     {
+      "id": "e388500e808122bf",
+      "url": "https://pixabay.com/get/g6e52b4b5be856566ce46c03d2e2b1ac1d84c168e2b95ff9d2172c288aabda8b7e855ea5cd81360eb012edc096cf44f052fe84224ef563406906c048b88120155_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haber bilet satışı ile ilgili olsa da, görseldeki bahis kuponları konuyla alakasız ve yabancı dilde.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "92a59ea0efd69d85",
+      "url": "https://pixabay.com/get/g0e3f60eae1a00c7ac32dcaa2755d1d2b17f313306a7a09cb65e8d680fddf205f79cf42f2dc371038df5bafe011299cc5d1017e70b491a67cfe8a6301bc037152_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Bilet satışı haberini sembolize etmeye çalışsa da, modern futbol maçlarıyla ilgisi olmayan nostaljik bir görsel.",
+      "neden": "puan 3 < 7"
+     },
+     {
+      "id": "3e4075b32c690b02",
+      "url": "https://pixabay.com/get/g5978a9cca842df2e4d5831258762158e7bd44a54f01d7be4a8700344acf4a3814092a64dd543bb722f0c78c7adc9675a9262755a8f8049f37afda4c03c6847ad_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Futbolla ilgili ancak eski bir turnuvaya ait top görseli. Haberle doğrudan bir bağı yok.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "2b7119c336807faa",
+      "url": "https://pixabay.com/get/gc1c1349f90e6c44a3922493b696e63b4efc048eb5fd583c0dc8f614dbd46a5fb56cfed4ae6f6428ebf8356b8c405872bf41ae214b7ebbf4f9b6dda1b6e31c984_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Maç bileti ile uçak biletini karıştıran, haberle ilgisi olmayan bir görsel.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "6f6b37019f82dd12",
+      "url": "https://pixabay.com/get/g7e293c5513f2b80258a8081606c83fed06da77b9bebf0ac47f6d7b8bbf44bc30424a21f0d20ed8c3bfe7c55c899d1e52_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haber futbol (soccer) ile ilgiliyken Amerikan futbolu görseli kullanılması tamamen hatalı ve yanıltıcı.",
+      "neden": "puan 2 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Antalyaspor': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'Manisa Futbol Kulübü': 13 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'Antalyaspor': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
+   ]
   },
   "20261208-antalya-ve-burdurdan-avrupaya-13-milyon-dolarlik-yilbasi-22f10.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:12:14+03:00",
+   "tarih": "2026-12-08T21:06:23+03:00",
    "baslik": "Antalya ve Burdur'dan Avrupa'ya 13 milyon dolarlık yılbaşı ihracatı",
    "durum": "bekliyor",
    "metin": {},
    "metin_mekanik": true,
    "metin_degisiklikleri": [],
-   "engeller": [
-    "editör denetimi yapılamadı"
-   ],
+   "engeller": [],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
    "hassas": false,
@@ -147853,15 +148313,21 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 2,
+     "gerekce": "Haber Antalya ve Burdur'daki yerel üretimi konu alıyor ancak görseldeki kişi ve ortam Türkiye'ye ait değil, yanıltıcı.",
+     "gorunen": "Çiçek paketleme tesisinde çalışan bir kadın işçi.",
+     "ihlaller": [
+      "yanlis_kisi"
+     ],
+     "taninir_yuz": true,
+     "neden": "puan 2 < 7; kesin ret: yanlis_kisi"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
-   "grup_nedeni": [
-    "karantina önerisi"
-   ]
+   "grup_nedeni": []
   },
   "20261208-antalya-havalimaninda-kasim-ayinda-dis-hat-yolcu-sayisi-ba933.md": {
    "surum": "t2",
@@ -147894,15 +148360,13 @@
   },
   "20261208-almanya-pazarindaki-daralmada-antalyanin-yolcu-sayisi-90439.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:13:08+03:00",
+   "tarih": "2026-12-08T21:06:29+03:00",
    "baslik": "Almanya pazarındaki daralmada Antalya'nın yolcu sayısı geriledi",
    "durum": "bekliyor",
    "metin": {},
    "metin_mekanik": true,
    "metin_degisiklikleri": [],
-   "engeller": [
-    "editör denetimi yapılamadı"
-   ],
+   "engeller": [],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
    "hassas": false,
@@ -147912,15 +148376,19 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Havacılıkla ilgili genel bir görsel, ancak Antalya veya Almanya ile doğrudan bir bağı yok.",
+     "gorunen": "Kokpit içinden görünen bir uçak pisti.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
-   "grup_nedeni": [
-    "karantina önerisi"
-   ]
+   "grup_nedeni": []
   },
   "20261208-alanyadaki-yaya-gecidi-kazasinda-para-cezasi-kaldirildi-ed421.md": {
    "surum": "t2",
@@ -147955,7 +148423,7 @@
   },
   "20261208-alanyada-yasayan-rus-blog-yazari-paylasimlari-nedeniyle-2a477.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:14:36+03:00",
+   "tarih": "2026-12-08T21:07:01+03:00",
    "baslik": "Alanya'da yaşayan Rus blog yazarı paylaşımları nedeniyle sınır dışı edildi",
    "durum": "bekliyor",
    "metin": {},
@@ -147973,10 +148441,16 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Sınır dışı edilme haberini dolaylı olarak temsil eden genel bir havalimanı görseli.",
+     "gorunen": "Havalimanında pasaport kontrol noktasından geçen bir yolcu.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 6 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": [
@@ -148014,7 +148488,7 @@
   },
   "20261207-danimarka-antalyadaki-hentbol-solenini-kayipsiz-tamamladi-ca6d4.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:17:11+03:00",
+   "tarih": "2026-12-08T21:09:00+03:00",
    "baslik": "Danimarka, Antalya'daki hentbol şölenini kayıpsız tamamladı",
    "durum": "bekliyor",
    "metin": {},
@@ -148030,17 +148504,23 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Hentbol maçını temsil eden uygun bir görsel, ancak Antalya'daki özel turnuvayı doğrudan kanıtlamıyor.",
+     "gorunen": "Hentbol kalesine giren bir hentbol topu.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Hentbol kalesine giren bir hentbol topu."
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "toplu",
    "grup_nedeni": []
   },
   "20261207-aksulu-sporcu-rumeysa-altay-muay-thai-sampiyonasinda-altin-bace7.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:20:48+03:00",
+   "tarih": "2026-12-08T21:12:13+03:00",
    "baslik": "Aksulu sporcu Rümeysa Altay muay thai şampiyonasında altın madalya kazandı",
    "durum": "bekliyor",
    "metin": {},
@@ -148056,25 +148536,36 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Spor dalını temsil ediyor ancak haberde adı geçen sporcunun Rümeysa Altay olup olmadığı görselden anlaşılamıyor.",
+     "gorunen": "Muay thai yapan iki sporcu.",
+     "ihlaller": [],
+     "taninir_yuz": true,
+     "neden": "puan 6 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
   },
   "20261208-tffden-riva-tesislerindeki-saldiriya-kinama-aciklamasi-52999.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:06:16+03:00",
+   "tarih": "2026-12-08T21:05:43+03:00",
    "baslik": "Tff'den Riva tesislerindeki saldırıya kınama açıklaması",
    "durum": "bekliyor",
-   "metin": {},
+   "metin": {
+    "title": {
+     "once": "Tff'den Riva tesislerindeki saldırıya kınama açıklaması",
+     "sonra": "TFF'den Riva tesislerindeki saldırıya kınama açıklaması"
+    }
+   },
    "metin_mekanik": true,
-   "metin_degisiklikleri": [],
-   "engeller": [
-    "editör denetimi yapılamadı"
+   "metin_degisiklikleri": [
+    "baslik: Tff → TFF"
    ],
+   "engeller": [],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
    "hassas": false,
@@ -148088,15 +148579,13 @@
     }
    },
    "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
+   "degisiklik_var": true,
    "grup": "bekliyor",
-   "grup_nedeni": [
-    "karantina önerisi"
-   ]
+   "grup_nedeni": []
   },
   "20261208-soguk-havalarda-arac-kaputuna-vurma-uyarisi-d1400.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:06:16+03:00",
+   "tarih": "2026-12-08T21:05:43+03:00",
    "baslik": "Soğuk havalarda araç kaputuna vurma uyarısı",
    "durum": "bekliyor",
    "metin": {},
@@ -148124,7 +148613,7 @@
   },
   "20261208-perge-antik-kentinde-1800-yillik-mermer-kadin-heykeli-58b71.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:07:40+03:00",
+   "tarih": "2026-12-08T21:05:51+03:00",
    "baslik": "Perge Antik Kenti'nde 1800 yıllık mermer kadın heykeli bulundu",
    "durum": "bekliyor",
    "metin": {},
@@ -148140,25 +148629,29 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 9,
+     "gerekce": "Haberde bahsedilen tarihi eseri doğrudan ve net bir şekilde göstermektedir.",
+     "gorunen": "Perge'de bulunan mermer kadın heykeli.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Perge'de bulunan mermer kadın heykeli."
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "toplu",
    "grup_nedeni": []
   },
   "20261208-manavgattaki-kobilere-yesil-donusum-icin-7-milyon-liraya-df647.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:08:42+03:00",
+   "tarih": "2026-12-08T21:05:57+03:00",
    "baslik": "Manavgat'taki KOBİ'lere yeşil dönüşüm için 7 milyon liraya kadar destek",
    "durum": "bekliyor",
    "metin": {},
    "metin_mekanik": true,
    "metin_degisiklikleri": [],
-   "engeller": [
-    "editör denetimi yapılamadı"
-   ],
+   "engeller": [],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
    "hassas": false,
@@ -148168,19 +148661,142 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Haberdeki toplantı konusunu dolaylı olarak temsil eden genel bir toplantı salonu görselidir.",
+     "gorunen": "Boş bir toplantı salonu.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Manavgat'ta KOBİ'lere yönelik yeşil sanayi ve çevre dostu üretim bilgilendirme toplantısı yapıldı.",
+     "olmasi_gereken": [
+      "toplantı salonu",
+      "sunum yapan kişi",
+      "dinleyiciler"
+     ],
+     "varliklar": [
+      {
+       "ad": "Manavgat Ticaret ve Sanayi Odası",
+       "tur": "kurum"
+      },
+      {
+       "ad": "KOSGEB",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "fabrika bacası",
+      "çöp yığını"
+     ],
+     "sorgular_en": [
+      "business meeting presentation",
+      "green industry seminar",
+      "professional conference"
+     ],
+     "sorgular_tr": [
+      "iş toplantısı",
+      "seminer salonu",
+      "Manavgat Ticaret ve Sanayi Odası"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "8419d4437caf67fe",
+      "url": "https://pixabay.com/get/g33d7cb26bd24ebb602cd37bbba39ab3606cf42f4266a832a1bae8d465ead5cb83c028468c60350cc96232a07578dd0dd34cf87e8313f02bd9d309776aba6b680_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
+     },
+     {
+      "id": "de1b59ad4afbaf36",
+      "url": "https://pixabay.com/get/g938c0e69a7968ee15cd7459dfc360dd97a02188f8e530564de33388dc75c1498ea11bc721e1c35082a81ec0bf9bf951cf9d362a5684a9219134e437cdb14076d_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-goz-hekimleri-60-ulusal-kongre-)"
+     },
+     {
+      "id": "c9c577b46a8fd6c4",
+      "url": "https://pixabay.com/get/gfa6e554056e5b8eebee8e9da0da100da9fe2f1e6847ae1c29de86b0a135f7ccd795ad68e0c882847a8c86bb04a0b53f4038b43f4afffbc4b87fa4ea5690338a1_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261130-sigorta-sektorunun-bulusmasi-an)"
+     },
+     {
+      "id": "31f40cdb27f0c25f",
+      "url": "https://pixabay.com/get/g58af9509e8bc7bd552f7c27a681f0fd3cd53225595c371ff6fa1d4cb6da0a717b5848d484fb0831c0774e71c1b2c61e57c16b6868548e157abd9650fd7064911_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanyada-309-egitimciye-bilimse)"
+     },
+     {
+      "id": "02d0a36cf8b15445",
+      "url": "https://pixabay.com/get/g14118b1e26e73daf167c5977f57b152c71155564115be73e3678973f6b04d4e4ec08c5dc23eaabc8d6178c83263e9369c8a2b5f689ba8c7f632a31ea16a78a85_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
+     },
+     {
+      "id": "698d5ef7be1938fe",
+      "url": "https://pixabay.com/get/g868a734d4dacfd220f3e4c2dacb74980d1f0d4af83a7f4c121dbb3cca833a0782ca2ab4cbd6a2cee16286eff60fc34cd87e006d1eeab5dbfa028d845b7bcf2fd_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261110-antalyada-duzenlenen-cop31de-ma)"
+     },
+     {
+      "id": "0003a6d8a5f2198f",
+      "url": "https://pixabay.com/get/g8aa1b5b66affcafb7061280d033bef68d5bb21fdd6e87729d196ac778277df20cacfc6d87f77280cbb839ec91bf5150c8dffe682c317324f207f9a357816628b_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261204-antalya-halkla-iliskiler-derneg)"
+     },
+     {
+      "id": "053e2ff62b44485a",
+      "url": "https://pixabay.com/get/gf83cc3c0f8e0fb753b0ce4c317763485646f8e1d87b11acf1d28bc51e5901eb97b938b061c6bbf89cf86de9003c96825e42a0a8136e28b445ae7d7c65d5e36d7_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261112-yorsiad-uyeleri-saglik-bulusmas)"
+     },
+     {
+      "id": "62b41d8ea27aad0d",
+      "url": "https://pixabay.com/get/g3cb32872a20c3985b774643b1064159d25bd108a0e37faf180797d60fbc065ee080e827488ed52803fc1536f37baa5ae7ec05507ab234c174e491a5792c3826d_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-alanya-kadin-danisma-merkezinde)"
+     },
+     {
+      "id": "8990c88589a957ea",
+      "url": "https://pixabay.com/get/gf709881c943810c1fdf21618c17e7bb6b7282a90b02db3c25de3f335a42ff832245b0e24cd7577a5f64eefb75b94f611b4ed450cd1a45d037efce00993626228_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261119-turist-rehberleri-antalya-zirve)"
+     },
+     {
+      "id": "12fc2ea0808ba8e0",
+      "url": "https://pixabay.com/get/g9d27712a9942634be81a11641c40d83d820604ca59ae780c924ba69cee75b7fda6573e3f14f3485e02d4e0056f44e0e8697b513021480e8f95bfd1a233476f5d_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Toplantı ortamını yansıtıyor ancak haberin öznesi olan KOBİ'ler veya kurum temsilcileri yok, çok genel bir görsel.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "2d55adf327dd715c",
+      "url": "https://pixabay.com/get/g44968ebbe8509bd223c5bee067f63d2acd82f231caef1f6760e92ceddce8630b3dae69a35ffe1e68c10da39a10f470d62f6618b056bce236062b0afa7b3a6b4b_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haberdeki modern sanayi ve KOBİ toplantısı ile ilgisi yok, daha çok geleneksel el sanatlarını çağrıştırıyor.",
+      "neden": "puan 2 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'KOSGEB': 1 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "tek",
    "grup_nedeni": [
-    "karantina önerisi"
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
    ]
   },
   "20261208-manavgata-yeni-otel-projesi-icin-ced-olumlu-karari-verildi-b3d6e.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:08:42+03:00",
+   "tarih": "2026-12-08T21:05:57+03:00",
    "baslik": "Manavgat'a yeni otel projesi için ÇED olumlu kararı verildi",
    "durum": "bekliyor",
    "metin": {},
@@ -148196,17 +148812,180 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Haberdeki otel projesini temsil eden genel bir mimari görseldir.",
+     "gorunen": "Modern bir otel binasının dış cephe mimarisi.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Manavgat'ta yapılması planlanan yeni otel projesi için ÇED olumlu kararı verildi.",
+     "olmasi_gereken": [
+      "otel binası görseli veya inşaat alanı",
+      "turistik tesis"
+     ],
+     "varliklar": [
+      {
+       "ad": "Manavgat",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "yıkım alanı",
+      "doğa tahribatı"
+     ],
+     "sorgular_en": [
+      "modern hotel building",
+      "resort architecture",
+      "construction site"
+     ],
+     "sorgular_tr": [
+      "otel binası",
+      "turistik tesis",
+      "Manavgat otel"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "d48eaadeb3794ae1",
+      "url": "https://pixabay.com/get/g702c5661d6e2a3afa40629593f0f86aec7d26ecf11f00f07b7aa0b6fdec6a73dc654e27020634ab3c133ffc1d1cc5bb10f7ac683b9b55c7e1d50ff4ab021804c_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261121-ibradidaki-hastane-projesinde-z)"
+     },
+     {
+      "id": "063f6407f1d8ab11",
+      "url": "https://pixabay.com/get/g061bf4571a0d858347d640925e0032739e75aadd0cce138f8a87f125cbef636f289995818373efded88462587167a0a3c5a98281b3d03a0e4ce68f4e49c7775d_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-aliye-cosardan-cakirlardaki-tok)"
+     },
+     {
+      "id": "8a3e1bc56f565eb2",
+      "url": "https://pixabay.com/get/g14ed5490d191c161abe1f1d9656ed58cb50cab5423c61426872793eecc0da27b51dd6eb69a6f3b4c867b7d4184d644b498f84b6aed3146286910bb38f13a1cd3_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261201-alanyadaki-dort-yildizli-otelin)"
+     },
+     {
+      "id": "07264e4620f1ecf7",
+      "url": "https://pixabay.com/get/ge8a726f8bf884c20c1ebbf2d9b4a2856fa4fef5a7986c2cf2c9cd0e412a0139327a2e626deef837e7733a34fafddfdd0c49c8462703c64c28bb496ef69626cb3_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261120-antalya-vakiflar-bolge-mudurlug)"
+     },
+     {
+      "id": "c1197e0f2ac3c673",
+      "url": "https://pixabay.com/get/g9229272f360da0e8992b5992e89cb3c38dc443de196b6b83c8e617a586640275d7f33807d0c8a6e5cba94094f294cb0f1833398596edbf4a381066b35927cdf2_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261120-serikte-sekiz-mahalleye-yeni-mu)"
+     },
+     {
+      "id": "8d4dc0cb95b5682a",
+      "url": "https://pixabay.com/get/g328db76963bdde10eae25e90698df79a70e88cd24f44d48edc20c5ec80268d003f770920776dcc274c3fc5fd06434188bb6f81ffc85820f4d4013088a41ae882_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-turizminde-2027-tasarru)"
+     },
+     {
+      "id": "2cb827c7d7d1b456",
+      "url": "https://pixabay.com/get/gf4fe910f96bc689d751223bcb9a17016ec2f7499b8dbdaa0342269932d83ff74372b2da347bfa8a29e9ebfc421fa9e4aaede12606b03d5bdba6adcbb0a637aa5_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261114-alanyaya-modern-tapu-ve-kadastr)"
+     },
+     {
+      "id": "809b64283c7fdcbc",
+      "url": "https://pixabay.com/get/gc6b12c0880fa8d0fefdc4973fe380f02d15e22ebc2ffdfd2b415a4876bd77667cda5e9c8157e13e4cc55aa7bb8b39228d397f2808334110dce880493f4c2e616_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Otel projesi haberini destekleyecek mimari bir yapı ancak otel atmosferinden ziyade konut binasını andırıyor.",
+      "neden": "puan 4 < 7; kesin ret: baska_sehir (tokyo)"
+     },
+     {
+      "id": "763fe5b30a6c0137",
+      "url": "https://pixabay.com/get/gddaddb3af900ad7a43930aba23779f043d64f1cbb55d063eddda300e05c3e688f7833b5f07467d460cec86995d18c429289f0403a16d11edb0dc81919b8b6652_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Turistik bir bölgeyi andırsa da otel projesinden ziyade genel bir şehir silueti görüntüsü.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "ccda38def9e66c1f",
+      "url": "https://pixabay.com/get/gdb654f4bc37dbab3776997bfaebb72ff0aff8d3512aa9a404c76df79f79ad40b86758ef446ebc4f961be7d140923f8c653696d73e5bee3698c7c22b7d7156b0e_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Turistik tesis görseli olarak uygun ancak Manavgat ile ilgisi olmayan çok spesifik bir coğrafi kimlik taşıyor.",
+      "neden": "puan 5 < 7; kesin ret: baska_sehir (santorini)"
+     },
+     {
+      "id": "d8fd844003fd6074",
+      "url": "https://pixabay.com/get/g9b7f26bacdec450a4d7f43bfe71c0e50ef4019a742b44308b32f93393d59d4b68b6b628a178435a1622e3b2316400b15264ea1f2127e5ce3e37d81787224f4f5_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Turistik tesis ve otel konseptine uygun, haberin içeriğini destekleyen bir görsel.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "2153bd4c97a8a2dd",
+      "url": "https://pixabay.com/get/gdbad34b65266cc8bbcfad185b4a36d3eef0c635271c2a275b5b0187e3bc583d9f3ea06d950928046c724193e619bb11da45152f125a6255754ba9fef215ebd12_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Otel mimarisini temsil eden soyut bir görsel, haberin konusuyla dolaylı olarak ilgili.",
+      "neden": "puan 6 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Manavgat': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'otel binası': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'turistik tesis': 14 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "83af9f6ac75b27e8",
+     "yerel_url": "/images/haber-gorsel/83af9f6ac75b27e8.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Turistik tesis ve otel binası görseli olarak uygun, haberin konusunu doğrudan yansıtıyor.",
+     "gorunen": "Kış mevsiminde, ışıklandırılmış bir otel binası ve girişi.",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "onizleme": "https://pixabay.com/get/gb08864c22f3aaf8950a734a908ff0781bb844d1d12b3f2a825ce734932da63a2a4a27c0ea1a554908201661710a919aff2ae7d4a51b17d749380622f0c2455df_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/83af9f6ac75b27e8.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Kış mevsiminde, ışıklandırılmış bir otel binası ve girişi.",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Turistik tesis ve otel binası görseli olarak uygun, haberin konusunu doğrudan yansıtıyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "konu_imza": "f85dcd85b54c",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Turistik tesis ve otel binası görseli olarak uygun, haberin konusunu doğrudan yansıtıyor.",
+      "tarih": "2026-12-08T21:19:57+03:00"
+     },
+     "kimlik": "83af9f6ac75b27e8",
+     "phash": "c7302fe38ae7700b",
+     "konum": "50% 60%"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   },
   "20261208-manavgat-yaylalarinda-eksi-13-derecede-buzlu-gole-girdi-37d31.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:08:42+03:00",
+   "tarih": "2026-12-08T21:05:57+03:00",
    "baslik": "Manavgat yaylalarında eksi 13 derecede buzlu göle girdi",
    "durum": "bekliyor",
    "metin": {},
@@ -148222,25 +149001,32 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Haberdeki soğuk hava ve göl ortamını yansıtan genel bir doğa fotoğrafıdır, haberdeki eylemi (yüzme) içermemektedir.",
+     "gorunen": "Karlı ve buzlu bir göl manzarası.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
   },
   "20261208-kemerli-zekiye-teyze-bahcesindeki-mandalinalari-ogrencilerle-b1a20.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:09:37+03:00",
+   "tarih": "2026-12-08T21:06:06+03:00",
    "baslik": "Kemerli Zekiye teyze bahçesindeki mandalinaları öğrencilerle paylaştı",
    "durum": "bekliyor",
    "metin": {},
    "metin_mekanik": true,
-   "metin_degisiklikleri": [],
-   "engeller": [
-    "editör denetimi yapılamadı"
+   "metin_degisiklikleri": [
+    "baslik: teyze → Teyze",
+    "başlık cümle düzenine getirildi: Kemerli Zekiye Teyze bahçesindeki mandalinaları öğrencilerle paylaştı → Kemerli Zekiye teyze bahçesindeki mandalinaları öğrencilerle paylaştı"
    ],
+   "engeller": [],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
    "hassas": false,
@@ -148250,27 +149036,157 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Haberin konusunu oluşturan mandalinayı göstermektedir ancak haberin öznesi olan kişiyi veya paylaşım anını içermemektedir.",
+     "gorunen": "Yakın plan mandalina görseli.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
+    },
+    "brief": {
+     "ana_konu": "Zekiye Nacar, bahçesindeki mandalinaları öğrencilerle paylaştı.",
+     "olmasi_gereken": [
+      "mandalina ağacı",
+      "mandalina kasası",
+      "yaşlı kadın",
+      "öğrenciler"
+     ],
+     "varliklar": [
+      {
+       "ad": "Kemer Belediyesi",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Çıralı",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "market rafı",
+      "fabrika üretimi"
+     ],
+     "sorgular_en": [
+      "harvesting tangerines",
+      "woman picking fruit",
+      "sharing fruit with children"
+     ],
+     "sorgular_tr": [
+      "mandalina bahçesi",
+      "mandalina hasadı",
+      "Kemer Belediyesi"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "4a9cd03939518c22",
+      "url": "https://pixabay.com/get/gbb99d191930e2c68229dc869d1d6886a96cf28caaf9183c2f37e841db287eaa81b19fce881fa33aee3062c5466cf8f22680266a6b729e02cb3a6b1a27d1cb4b0_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Haberin konusu olan mandalinayı gösteriyor ancak olayla (paylaşım, kişi, mekan) doğrudan bir bağı yok, çok genel bir görsel.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "0c01bad990ead629",
+      "url": "https://pixabay.com/get/g97e11bc60b6bf1f2cc609b1a1a02dd7f71f2dfdbede6ee92ba86cd09bcd48f7217291ce27f7b078e8b2a27daa176e7f2f66f34cc440f11318f7d163721c5c46d_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Hasat temasını yansıtıyor ancak haberdeki Zekiye teyze ile ilgisi yok, stok fotoğraf olduğu çok belli.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "fde31d7bcf125044",
+      "url": "https://pixabay.com/get/gea837fd8dc727126594a466cc2b58ea3e710eacd51bb94e394bb6c518223562f3982119648a4650af217d320659e1567a9d0d2c2bb251a13521ae35c626a9cab_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Paylaşma eylemini simgesel olarak anlatmaya çalışsa da haberin içeriğiyle (mandalina, bahçe, Kemer) ilgisi zayıf ve çok genel.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "8b3330cd2d118b77",
+      "url": "https://pixabay.com/get/gbcabdcbfabfe291807ef41d4fb6cdb43cc0d0a086e54f54e64dc8ad4e06e7cb1cf3864ccb2e915448463d94750432a6f6e7a53f14951f4e715abbf3487add086_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Mandalina hasadı ve paylaşım temasını iyi yansıtıyor ancak kişilerin haberle ilgisi yok, yine de bağlam olarak uygun.",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "5e73462c511f2604",
+      "url": "https://pixabay.com/get/g51ea730be8481f5c3fd2fe3c0229a79bbc7057349d9c23d956f122c7763e73daaf1dde3606c5068c02bcb1fd77691e1528ac117b12ca3569b3dd4b949647ed0c_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Hasat görüntüsü ancak toplanan meyveler mandalina değil (liçi), bu yüzden haberle çelişiyor.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "f75e3296bd8ec434",
+      "url": "https://pixabay.com/get/g0958c65256e61daa566527414f2f7f71f2f8c33f383ee127e66d6fea819c7748b0a8b2d0354f8bd07ffdff75dc9b70a33c0e0dcb0b3c560760fb2b48aac874c8_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberle hiçbir ilgisi olmayan, tamamen alakasız bir görsel.",
+      "neden": "puan 1 < 7"
+     },
+     {
+      "id": "ec03699bebb25108",
+      "url": "https://pixabay.com/get/g14309b61e324ce9669d21af53a9947344d6c9f046f3060d4df5d0b9750333e041665465bee535d27c651f7c4e450248d75e332225c22dae5eb61826fabb41063_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Mandalina hasadını temsil ediyor ancak haberin öznesi olan kişi veya paylaşım eylemi yok.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "7620cbafe6ba93c0",
+      "url": "https://pixabay.com/get/gf3c4b3ae36fe438071a0170f8c9de6e8863bf1a33271899730e614f62909f1df8d5771667ab77c0e00b50d2334a7fada55759c7094a96b041f0888185b5641a0_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haberdeki Zekiye teyze ile ilgisi olmayan, moda çekimi tarzında bir görsel.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "1ef5a870b2997563",
+      "url": "https://pixabay.com/get/gbf9ed37dbf296900ce05337c412a8135049ad27ae6d41964f3a113546cbb72cdcacdcf24328602ece49f73fa925c52423c06c242e30233f6f6a7755cda6594ec_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haberin ciddiyetiyle bağdaşmayan, stok görsel olduğu çok belli olan yapay bir fotoğraf.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "bea207e39445883e",
+      "url": "https://pixabay.com/get/gf201d07025324074202c025dd2e32f5aaafee99e549fb4c9bfbf62ee30ed1956b4d48e072338d9eca86bce2dcbff3fc52de9f04a2e2344148a60ff95484c2008_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Mandalina bahçesi temasını veriyor ancak haberin hikayesini (paylaşım, kişi) anlatmaktan uzak.",
+      "neden": "puan 4 < 7"
+     }
+    ],
+    "notlar": [
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %20)",
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %6)",
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %13)",
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %6)",
+     "Commons 'Kemer Belediyesi': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'Çıralı': 14 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "tek",
    "grup_nedeni": [
-    "karantina önerisi"
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
    ]
   },
   "20261208-kemer-kultur-evi-ogrencileri-agirliyor-fd3c6.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:10:30+03:00",
+   "tarih": "2026-12-08T21:06:12+03:00",
    "baslik": "Kemer Kültür Evi öğrencileri ağırlıyor",
    "durum": "bekliyor",
    "metin": {},
    "metin_mekanik": true,
    "metin_degisiklikleri": [],
-   "engeller": [
-    "editör denetimi yapılamadı"
-   ],
+   "engeller": [],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
    "hassas": false,
@@ -148280,27 +149196,155 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Haber Kemer Kültür Evi ile ilgili ancak görsel genel bir saat müzesini yansıtıyor, yerel bağlamı kanıtlamıyor.",
+     "gorunen": "Bir müzede sergilenen antika sarkaçlı duvar saatleri.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Kemer Belediyesi Kültür Evi, öğrencileri ağırlayarak yerel tarih eğitimi veriyor.",
+     "olmasi_gereken": [
+      "tarihi objeler",
+      "müze vitrini",
+      "öğrenciler",
+      "rehber"
+     ],
+     "varliklar": [
+      {
+       "ad": "Kemer Belediyesi Kültür Evi",
+       "tur": "mekan"
+      },
+      {
+       "ad": "İsmet İnönü Mesleki ve Teknik Anadolu Lisesi",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "modern teknoloji mağazası",
+      "oyun parkı"
+     ],
+     "sorgular_en": [
+      "students in museum",
+      "historical artifacts exhibition",
+      "cultural center tour"
+     ],
+     "sorgular_tr": [
+      "Kemer Kültür Evi",
+      "müze gezisi",
+      "tarihi eserler"
+     ],
+     "tarihi_haber": true,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "a75177a424064909",
+      "url": "https://pixabay.com/get/gd0291abf39f272d49247f1a6b85e1cee7519cdc56df4547f2a2e48bdf5e2bfd5e843e756e88688532a5647320d8b92856addcd376cfddfd491574db9a9ff4052_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haberle ilgisi olmayan, yurt dışındaki bir müzeye ait mimari detay. Kemer Kültür Evi ile alakası yok.",
+      "neden": "puan 2 < 7; kesin ret: baska_sehir (roma, rome)"
+     },
+     {
+      "id": "02107ad6f3a0589b",
+      "url": "https://pixabay.com/get/g6ad7d24ba7dadcbea15a6b08dced82f2593417118716108d2b01100b57a09cc8916860e5f413314db67b5351309add07bb000b20c5bdaf347283d3bb189c24a2_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Tarihi objeler içeriyor ancak Kemer Kültür Evi'ni yansıtmıyor, daha çok bir depo veya müze deposu havasında.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "09f2579e3277d095",
+      "url": "https://pixabay.com/get/g64855fec04b0bb890fdddc2a4f3420092dc837144fb2550255c091e89e68e7c4a9a16b38c8820f414a96f15626f1022e02473ce45c24984f1d46e351a0b75c62_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haberle ilgisi olmayan, yurt dışından bir şehir manzarası.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "c9e9f86d99a142ea",
+      "url": "https://pixabay.com/get/g9ece9d8339b24103956c8f294f1b5dc1595e4394f4288c476ff3e9dc013395bc2a1cd3114da9addf67d2160d4fd378d625912e39595095204439b64b6175d9d5_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haberle ilgisi olmayan, dünyaca ünlü bir yabancı müze binası.",
+      "neden": "puan 2 < 7; kesin ret: baska_sehir (paris)"
+     },
+     {
+      "id": "3b379186cf214d09",
+      "url": "https://pixabay.com/get/g67b83a15d60e27e7c161f3618a187359985fe07c78baa362c73529403f077f247ff7680eb1bc09e664c3176c2cccab23b4b26d6ae16a376cce17813dc0836838_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Tarihi objeler kategorisine girse de Kemer Kültür Evi'ni temsil etmiyor, genel bir saat müzesi görüntüsü.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "01b796e5b5b41c62",
+      "url": "https://pixabay.com/get/g7b3bcdea49a4fdbe51499825523b4e1770a06a81415fd5356299e4f06994fd5a88ce367d4458e66358074733410bf54e6a07824392563c8de31995a5db4fff90_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haberle ilgisi olmayan, yurt dışı turistik bir sahne.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "7326a4efda14b3a0",
+      "url": "https://pixabay.com/get/ga9d5d663e4cdb2f2eb8571b0ff9007724ecf6161b80c4cc356d8463639d0bf5cd99b4b551098107480451fef8842d15b4b27e3cbf33e6d22a859de2eeb9a5305_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haberle ilgisi olmayan, yurt dışındaki bir müze binası.",
+      "neden": "puan 2 < 7; kesin ret: baska_sehir (londra, london)"
+     },
+     {
+      "id": "92671248833dde9a",
+      "url": "https://pixabay.com/get/g57fded819be1ddd8c2a3143509c864ac8b6736cf52820f8b31e1a64fdd75d3d4b40ebd6fde325f03252b84245d1933e6f7cf3278585cba871b5b76a51024058f_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Tarihi eser/obje temasına uygun, müze atmosferini yansıtıyor ancak Kemer Kültür Evi'ne dair bir kanıt yok.",
+      "neden": "puan 6 < 7; kesin ret: baska_sehir (hatay)"
+     },
+     {
+      "id": "7a68ffb598f1865a",
+      "url": "https://pixabay.com/get/gc0b65dc3143d5ebee683d723a9b1a92c6aa36cf45bae269f13e8571e3f44e96cfa17e07bf24fba7bee45d73f782a1b8e8fae595678784c66bbd24fc5ab7b0944_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberle tamamen ilgisiz, kutup bölgesine ait bir görüntü.",
+      "neden": "puan 0 < 7"
+     },
+     {
+      "id": "a7dee21e214f0302",
+      "url": "https://pixabay.com/get/g45edd9d8f412c6aabdd886e980f63f710661043b59472d14106bd6ff8bc17ce267c49772068ad3574f9d95371183109834330e4890955d2545b258ca22a6fb48_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Tarihi eser/müze temasına uygun ancak Kemer Kültür Evi ile doğrudan bir bağı yok.",
+      "neden": "puan 5 < 7; kesin ret: baska_sehir (berlin)"
+     }
+    ],
+    "notlar": [
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %46)",
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %40)",
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %33)",
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %13)"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "tek",
    "grup_nedeni": [
-    "karantina önerisi"
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
    ]
   },
   "20261208-demrede-8-kilometrelik-yol-yenileniyor-83ed3.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:11:24+03:00",
+   "tarih": "2026-12-08T21:06:17+03:00",
    "baslik": "Demre'de 8 kilometrelik yol yenileniyor",
    "durum": "bekliyor",
    "metin": {},
    "metin_mekanik": true,
    "metin_degisiklikleri": [],
-   "engeller": [
-    "editör denetimi yapılamadı"
-   ],
+   "engeller": [],
    "reddedilen_duzeltmeler": [],
    "notlar": [],
    "hassas": false,
@@ -148310,19 +149354,23 @@
      "tur": "gercek",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 9,
+     "gerekce": "Haberdeki yol çalışması ve bölge atmosferi ile birebir örtüşen, güncel ve açıklayıcı bir görsel.",
+     "gorunen": "Demre'de asfalt serim çalışması yapan işçiler ve iş makinesi.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Demre'de asfalt serim çalışması yapan işçiler ve iş makinesi."
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": [
-    "karantina önerisi"
-   ]
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
   },
   "20261208-antalyada-uzmanindan-kis-aylarinda-cilt-sagligi-ve-bakim-3c165.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:11:24+03:00",
+   "tarih": "2026-12-08T21:06:17+03:00",
    "baslik": "Antalya'da uzmanından kış aylarında cilt sağlığı ve bakım uyarısı",
    "durum": "bekliyor",
    "metin": {},
@@ -148338,17 +149386,25 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Cilt bakımı ve nem dengesi konusunu somut bir şekilde gösteriyor, okuru yanıltmıyor.",
+     "gorunen": "Yüzüne krem süren bir kadın.",
+     "ihlaller": [],
+     "taninir_yuz": true
+    },
+    "karar": "korundu",
+    "alt_sonra": "Yüzüne krem süren bir kadın."
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "kişi fotoğrafı"
+   ]
   },
   "20261208-antalyada-is-teftisi-ve-farkindalik-bilgilendirme-toplantisi-0bd88.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:11:24+03:00",
+   "tarih": "2026-12-08T21:06:17+03:00",
    "baslik": "Antalya'da iş teftişi ve farkındalık bilgilendirme toplantısı düzenlendi",
    "durum": "bekliyor",
    "metin": {},
@@ -148364,17 +149420,181 @@
      "tur": "gercek",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 9,
+     "gerekce": "Haberde adı geçen kişi ve kurum etkinliği net bir şekilde gösteriliyor. ATS logosu kural gereği ihlal sayıldı.",
+     "gorunen": "Antalya Valisi Hulusi Şahin kürsüde konuşma yapıyor.",
+     "ihlaller": [
+      "logo"
+     ],
+     "taninir_yuz": true,
+     "neden": "kesin ret: logo"
+    },
+    "brief": {
+     "ana_konu": "Antalya'da iş teftişi ve iş güvenliği bilgilendirme toplantısı düzenlendi.",
+     "olmasi_gereken": [
+      "toplantı masası",
+      "konuşmacı kürsüsü",
+      "resmi yetkililer"
+     ],
+     "varliklar": [
+      {
+       "ad": "Hulusi Şahin",
+       "tur": "kisi"
+      },
+      {
+       "ad": "Antalya Valiliği",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "iş kazası görüntüsü",
+      "yaralı insan"
+     ],
+     "sorgular_en": [
+      "official meeting",
+      "conference room",
+      "business safety seminar"
+     ],
+     "sorgular_tr": [
+      "Antalya Valiliği",
+      "toplantı salonu",
+      "iş güvenliği toplantısı"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "916e01d2c0f74f45",
+      "url": "https://pixabay.com/get/g578a0cfc0d1a26d779eae4e12a694f46b746516f4a9486872707ec05fc04b2b9ea04e21e9a37f28178381e3ca5bc73130369edb4978110e17050e6a76ed3718c_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261117-antalyada-duzenlenen-cop31de-ik)"
+     },
+     {
+      "id": "5b372a109abdf63c",
+      "url": "https://pixabay.com/get/gf9a74d0336e8ee92eb6f408723be4a9de4274c74f6f56bd94cbea1b879143a401389f975857e2166d8881d987460d164566dc7e15f9781800a6b73fb0a3317f5_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261122-antalya-asya-tohumculuk-kongres)"
+     },
+     {
+      "id": "ed45d5c5a1847fbf",
+      "url": "https://pixabay.com/get/gb4008f257697323f4c51b4c8b735d4b36d6676eef64aca8825047ab50f2687cf0463f15a83dc259281d8447c53eb06bc3acc91f7a17d9f4e70435d75d32bc0e7_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-goc-yonetimi-zirvesi-)"
+     },
+     {
+      "id": "31f40cdb27f0c25f",
+      "url": "https://pixabay.com/get/gf759717b8ba2f9035bc6563eab9b432075473b1e13eb369d498cc8dc6778e1514016afcc61c830ea39bd75a6119ab6f30b4bde837aff3d00b3de533b6a6791e3_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanyada-309-egitimciye-bilimse)"
+     },
+     {
+      "id": "6ed862684bfd9a4e",
+      "url": "https://pixabay.com/get/ga203d60422ca4ed1bac823e4d05fbf6d23005ee10ef44dd5df7d945f3dc6be80d54f976f4512e0730a705d04a7ff0bf6d8e7a1faec871ff080a799dd67ce24c5_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-btp-antalya-teskilatindan-gazil)"
+     },
+     {
+      "id": "de1b59ad4afbaf36",
+      "url": "https://pixabay.com/get/g7db441f3c57bfea156ad57297864eb5926e9641d5de0d8ce5b5eaf09f2f0985d53491242b5f91bcc8a9a6f336b6a9f9c5aed5b5e189b1c21bbdaf84e17ab81b7_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-goz-hekimleri-60-ulusal-kongre-)"
+     },
+     {
+      "id": "bfbac9803ec6431f",
+      "url": "https://pixabay.com/get/g5b2ebff5724162afc60ed587d15af77b4c9debcf1283e39ded3a63441b0b472ab137955014facbf52167aaf1694df597d4fdce0ae027916044087a40c741b216_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261201-antalya-turizminde-yaklasik-5-b)"
+     },
+     {
+      "id": "0003a6d8a5f2198f",
+      "url": "https://pixabay.com/get/g5cfc2c094a9fd14830ee608a1fe68b3412ee38b3c21158703fd2e793fb0c27b8c370a8032a0f76c4a64978dc735fa6b1fb254440e37c12c7fcc44e361d93467b_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261204-antalya-halkla-iliskiler-derneg)"
+     },
+     {
+      "id": "fe4de881a654777f",
+      "url": "https://pixabay.com/get/g6036f05bd6400b7d6e072577dd4444d00e842c7d891dd8e134b507947ecfaf51920ca2cc21dc23ab4762699a117aa73c9e75de2ae4b20efd0e730c88aa611277_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261121-antalyada-esnaf-zirvesi-finansm)"
+     },
+     {
+      "id": "d7927dbfede9f552",
+      "url": "https://pixabay.com/get/ga3e8322229e754b48745d3f85bacbfb94e76cde418894ea6268d84a9dd9c1727e7bf4aea5fda7893a1bc04cfd4db97e5a99986c2b3cde670af421c9bbb6b422e_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Toplantı ortamını genel olarak temsil etse de, haberin öznesi olan kişi veya kuruma dair hiçbir detay içermeyen stok bir görsel.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "11e878460b711855",
+      "url": "https://pixabay.com/get/g433c046cb498d66cacef13c18be3d48491ac6afa3e31cd8df061bcecff69a6b04170dd6089e2ed1737c9775d1dc18ed6388f262a7618b9934cb16ed34d265e63_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberle tamamen ilgisiz, yabancı siyasi figürlerin yer aldığı bir görsel. Haberle hiçbir bağı yok.",
+      "neden": "puan 1 < 7; kesin ret: yabanci_kurum; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+     },
+     {
+      "id": "86c96035169f85b5",
+      "url": "https://pixabay.com/get/g70612b693e48a6cc624f65de814b56918ef35a637daef40b83f50dfdf8c679bbb4819ab6d419181e25c298fd77fa0a5f_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberle ilgisiz, yabancı bir devlet başkanının yer aldığı, bağlam dışı bir görsel.",
+      "neden": "puan 1 < 7; kesin ret: yabanci_kurum; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+     }
+    ],
+    "notlar": [
+     "Commons 'toplantı salonu': 14 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "e460060b5ea5c460",
+     "yerel_url": "/images/kurum/037903c2caaa777e.jpg",
+     "kaynak": "kurum",
+     "puan": 10,
+     "gerekce": "Haberin ana öznesi olan Vali Hulusi Şahin'i ve toplantı ortamını birebir yansıtan, haberle tam uyumlu bir görsel.",
+     "gorunen": "Antalya Valisi Hulusi Şahin kürsüde konuşma yapıyor.",
+     "taninir_yuz": true,
+     "cekim_yili": "",
+     "onizleme": "/images/kurum/037903c2caaa777e.jpg"
+    },
+    "secim": {
+     "tur": "gercek",
+     "gorsel": "/images/kurum/037903c2caaa777e.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Antalya Valisi Hulusi Şahin kürsüde konuşma yapıyor.",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 10/10: Haberin ana öznesi olan Vali Hulusi Şahin'i ve toplantı ortamını birebir yansıtan, haberle tam uyumlu bir görsel.",
+     "hat": "b2",
+     "surum": "b2",
+     "konu_imza": "baa11b1e49b5",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 10,
+      "esik": 7,
+      "gerekce": "Haberin ana öznesi olan Vali Hulusi Şahin'i ve toplantı ortamını birebir yansıtan, haberle tam uyumlu bir görsel.",
+      "tarih": "2026-12-08T21:26:14+03:00"
+     },
+     "kimlik": "e460060b5ea5c460",
+     "phash": "ce73d8cf621833c4",
+     "konum": "50% 50%"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor",
+    "kişi fotoğrafı"
+   ]
   },
   "20261208-alanyada-tehlike-sacan-elektrik-diregi-endise-yaratiyor-7640b.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:14:36+03:00",
+   "tarih": "2026-12-08T21:07:01+03:00",
    "baslik": "Alanya'da tehlike saçan elektrik direği endişe yaratıyor",
    "durum": "bekliyor",
    "metin": {},
@@ -148390,17 +149610,23 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Haberdeki spesifik direği göstermeyen, stok fotoğraf niteliğinde genel bir görsel.",
+     "gorunen": "Yol kenarında uzanan elektrik direkleri.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
   },
   "20261208-alanyada-soguk-hava-ve-ruzgar-etkili-oluyor-a6240.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:14:36+03:00",
+   "tarih": "2026-12-08T21:07:01+03:00",
    "baslik": "Alanya'da soğuk hava ve rüzgar etkili oluyor",
    "durum": "bekliyor",
    "metin": {},
@@ -148416,26 +149642,39 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Zirai don uyarısı ile ilgili genel bir sera görseli, ancak haberin yerel bağlamını yansıtmıyor.",
+     "gorunen": "Boş bir sera içi.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
   },
   "20261208-alanyada-kizilkulenin-dijital-ikizi-olusturuldu-79f08.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:16:09+03:00",
+   "tarih": "2026-12-08T21:07:04+03:00",
    "baslik": "Alanya'da Kızılkule'nin dijital ikizi oluşturuldu",
    "durum": "bekliyor",
-   "metin": {},
+   "metin": {
+    "govde": {
+     "sonra": "Alanya Belediyesi, tarihi Kızılkule'nin inşa edilişinin 800. yılı kapsamında hayata geçirdiği Alanya Dijital Kültür Mirası Projesi ile kentin simge yapısını üç boyutlu olarak belgeleyerek gelecekteki nesillere aktarıyor. Kültürel mirasın bilimsel yöntemlerle korunmasını ve dünyanın her yerinden erişilebilir kılınmasını amaçlayan çalışma kapsamında yapının mimari dokusu ve geometrik özellikleri lazer tarama ve fotogrametri yöntemleriyle kayıt altına alındı.\n\nSaha ve analiz sürecinde binlerce drone fotoğrafı kullanılarak milyonlarca nokta verisi elde edildi. Gerçekleştirilen yüzlerce ölçüm ve saatler süren veri işleme mesaisi sonucunda Kızılkule'nin birebir üç boyutlu dijital ikizi ile rölöve altlığı oluşturuldu. Hazırlanan projenin, gelecekte yürütülecek koruma, onarım ve restorasyon çalışmalarına doğrudan teknik kaynak sağlaması hedefleniyor. Yapının milimetrik düzeyde belgelenmesi, olası doğal afetler ve fiziksel tahribat durumlarında gerçekleştirilecek müdahaleler için de kalıcı bir bilimsel referans niteliği taşıyor.\n\nHerkes İçin Kültür yaklaşımıyla geliştirilen platform, fiziksel erişim kısıtlılıkları nedeniyle yapıyı ziyaret edemeyen engelli bireyler, yaşlılar ve hareket kabiliyeti kısıtlı ziyaretçiler için tarihi anıtı dijital ortamda deneyimleme imkanı sunuyor. Proje, yerinde ziyareti destekleyen tamamlayıcı bir araç olarak kurgulandı.\n\nAyrıca artırılmış gerçeklik teknolojisi kullanılarak Selçuklu Sultanı I. Alâeddin Keykubat'ın dijital canlandırması hazırlandı. Kızılkule Meydanı'ndaki Soğuk Kapı'nın üzerinde bulunan karekodu okutan ziyaretçiler, Sultan I. Alâeddin Keykubat'ı etkileşimli olarak deneyimleyebiliyor. Türkçe ve İngilizce olarak hazırlanan platform, Alanya Belediyesi'nin internet sitesi üzerinden ziyaretçilere açık tutuluyor."
+    }
+   },
    "metin_mekanik": true,
-   "metin_degisiklikleri": [],
-   "engeller": [
-    "editör denetimi yapılamadı"
+   "metin_degisiklikleri": [
+    "metin:  \n\n → \n\n",
+    "metin:  \n\n → \n\n"
    ],
-   "reddedilen_duzeltmeler": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [
+    "metin: gelecekteki→gelecek (büyük değişiklik (4 harf))"
+   ],
    "notlar": [],
    "hassas": false,
    "gorsel": {
@@ -148444,19 +149683,23 @@
      "tur": "gercek",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 10,
+     "gerekce": "Haberin konusu olan Kızılkule'nin dijital ikizini doğrudan ve net bir şekilde gösteriyor.",
+     "gorunen": "Kızılkule'nin üç boyutlu dijital modellemesi.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Kızılkule'nin üç boyutlu dijital modellemesi."
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": [
-    "karantina önerisi"
-   ]
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
   },
   "20261208-alanyada-altyapi-calismalarina-gecen-yila-gore-daha-fazla-342b3.md": {
    "surum": "t2",
-   "tarih": "2026-12-08T18:17:10+03:00",
+   "tarih": "2026-12-08T21:08:55+03:00",
    "baslik": "Alanya'da altyapı çalışmalarına geçen yıla göre daha fazla destek veriliyor",
    "durum": "bekliyor",
    "metin": {},
@@ -148472,27 +149715,33 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Altyapı çalışmasını temsil eden genel bir görsel, ancak Alanya'daki ilgili caddeyle bir bağı yok.",
+     "gorunen": "Yol çalışması yapan bir iş makinesi ve işçiler.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-08T18:31:10+03:00",
+  "guncelleme": "2026-12-08T21:26:36+03:00",
   "islenen": 1250,
-  "toplu_grup": 179,
-  "tek_tek_grup": 1010,
-  "degisiklik_yok": 48,
-  "gorsel_yenilenen": 436,
-  "yayindan_kaldirilacak": 551,
-  "gorsel_korunan": 202,
-  "karantina_onerisi": 33,
+  "toplu_grup": 184,
+  "tek_tek_grup": 1019,
+  "degisiklik_yok": 33,
+  "gorsel_yenilenen": 438,
+  "yayindan_kaldirilacak": 557,
+  "gorsel_korunan": 208,
+  "karantina_onerisi": 22,
   "adres_degisen": 237,
-  "bekleyen": 61,
+  "bekleyen": 47,
   "uygulanan": 1
  }
 }
