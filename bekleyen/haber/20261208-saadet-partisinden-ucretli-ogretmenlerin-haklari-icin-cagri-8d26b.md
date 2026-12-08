@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/saadet-partisinden-ucretli-ogretmenlerin-haklari-icin-cagri/390917
 bekleme:
   ilk: '2026-12-08T16:39:21+03:00'
-  deneme: 1
-  sonraki: '2026-12-08T22:39:21+03:00'
+  deneme: 2
+  sonraki: '2026-12-09T04:39:21+03:00'
   brief:
     ana_konu: Saadet Partisi Antalya İl Başkanı Mehmet Fatih Tekin'in ücretli öğretmenlerin haklarıyla ilgili basın açıklaması
     olmasi_gereken:

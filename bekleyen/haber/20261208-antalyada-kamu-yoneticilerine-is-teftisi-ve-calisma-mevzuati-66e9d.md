@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-calisma-kosullari-ve-is-teftisi-masaya-yatirildi/390925
 bekleme:
   ilk: '2026-12-08T20:40:21+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T22:40:21+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T02:40:21+03:00'
   brief:
     ana_konu: Kamu yöneticilerinin katıldığı iş teftişi bilgilendirme toplantısı.
     olmasi_gereken:
