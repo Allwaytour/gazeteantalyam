@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T19:14:44+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-11-28T19:44:43+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7036,76 +7021,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-08T19:05:11+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-06T19:32:56+03:00",
-   "baslik": "Kepez'de silahlı saldırı: Boşanma aşamasındaki eşini yaraladı",
-   "dosya": "20261206-kepezde-silahli-saldiri-bosanma-asamasindaki-esini-yaraladi-befee.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:05)"
-  },
-  {
-   "tarih": "2026-12-06T19:32:56+03:00",
-   "baslik": "Manavgat'ın yatırım ve hizmet talepleri TBMM'de milletvekillerine iletildi",
-   "dosya": "20261206-manavgatin-yatirim-ve-hizmet-talepleri-tbmmde-32145.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:01)"
-  },
-  {
-   "tarih": "2026-12-06T19:32:56+03:00",
-   "baslik": "Prof. dr. Ömer Küçük'ten soya tüketimi ve kanser araştırması açıklaması",
-   "dosya": "20261206-prof-dr-omer-kucukten-soya-tuketimi-ve-kanser-arastirmasi-c0c8d.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:32)"
-  },
-  {
-   "tarih": "2026-12-06T20:01:30+03:00",
-   "baslik": "Osman Özköylü'den Antalyaspor'a destek çağrısı",
-   "kaynak": "Haber Kenti",
-   "kaynak_url": "https://www.haberkenti.com/ozkoyluden-antalyaya-destek-cagrisi-antalyasporun-dagilmasina-izin-vermeyecegiz",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-osman-ozkoyluden-antalyaspora-destek-cagrisi-2aeb4.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-06T20:02:14+03:00",
-   "baslik": "Antalya'da eşini vuran kişinin cenazesi İstanbul'a gönderildi",
-   "dosya": "20261206-antalyada-esini-vuran-kisinin-cenazesi-istanbula-gonderildi-f880a.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:33)"
-  },
-  {
-   "tarih": "2026-12-06T20:02:14+03:00",
-   "baslik": "Antalya'da Hasan Kıyafet ve Çetin Uygur için anma mesajı",
-   "dosya": "20261206-antalyada-hasan-kiyafet-ve-cetin-uygur-icin-anma-mesaji-6b527.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:33)"
-  },
-  {
-   "tarih": "2026-12-06T20:02:14+03:00",
-   "baslik": "Antalya'da işçilerden vergi adaleti için imza kampanyası",
-   "dosya": "20261206-antalyada-iscilerden-vergi-adaleti-icin-imza-kampanyasi-bb344.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:01)"
-  },
   {
    "tarih": "2026-12-06T20:02:14+03:00",
    "baslik": "Serik'te Ülkü Ocakları yeni hizmet binasının açılışı yapıldı",
@@ -11642,6 +11573,72 @@
    "tarih": "2026-12-08T18:40:19+03:00",
    "baslik": "Kemer'de yönetim söyleşisi ve imza günü düzenlendi",
    "dosya": "20261208-kemerde-yonetim-soylesisi-ve-imza-gunu-duzenlendi-5cfaa.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T19:11:19+03:00",
+   "baslik": "Antalya'da çevre sorunları ve yapılaşma tartışmaları büyüyor",
+   "kaynak": "Bianet",
+   "kaynak_url": "https://bianet.org/haber/cop31de-fiyasko-antalyada-yagma-326171",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261208-antalyada-cevre-sorunlari-ve-yapilasma-tartismalari-buyuyor-fbb8f.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-08T19:12:27+03:00",
+   "baslik": "Alanya'da gece saatlerinde hava sıcaklığı sıfırın altına düşecek",
+   "dosya": "20261208-alanyada-gece-saatlerinde-hava-sicakligi-sifirin-altina-f7310.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T19:12:27+03:00",
+   "baslik": "Alanya'da kamu kurumlarına ŞÖNİM hizmetleri tanıtıldı",
+   "dosya": "20261208-alanyada-kamu-kurumlarina-sonim-hizmetleri-tanitildi-b5a8f.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:07)"
+  },
+  {
+   "tarih": "2026-12-08T19:12:27+03:00",
+   "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
+   "dosya": "20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T19:12:27+03:00",
+   "baslik": "Anfad'da Roma fotoğrafları sergilendi",
+   "dosya": "20261208-anfadda-roma-fotograflari-sergilendi-3d23d.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-08T19:12:27+03:00",
+   "baslik": "Antalya'da palyatif bakım sempozyumu aralık ayında düzenlenecek",
+   "dosya": "20261208-antalyada-palyatif-bakim-sempozyumu-aralik-ayinda-7dafb.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:39)"
+  },
+  {
+   "tarih": "2026-12-08T19:12:27+03:00",
+   "baslik": "Antalyasporlu futbolcu Arif Kocaman bahis soruşturmasında gözaltında",
+   "dosya": "20261208-antalyasporlu-futbolcu-arif-kocaman-bahis-sorusturmasinda-8194d.md",
    "deneme": 1,
    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "durum": "hata; sonraki turda yeniden"

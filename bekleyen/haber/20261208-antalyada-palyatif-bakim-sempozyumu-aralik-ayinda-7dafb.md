@@ -42,8 +42,8 @@ kaynak: Avrupa Gazete
 kaynak_url: https://www.avrupagazete.co.uk/antalyada-palyatif-bakim-sempozyumu-10-11-aralikta-duzenlenecek
 bekleme:
   ilk: '2026-12-08T16:39:51+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T18:39:51+03:00'
+  deneme: 1
+  sonraki: '2026-12-08T22:39:51+03:00'
   brief:
     ana_konu: Antalya Eğitim ve Araştırma Hastanesi'nde palyatif bakım sempozyumu gerçekleştirilecek.
     olmasi_gereken: []

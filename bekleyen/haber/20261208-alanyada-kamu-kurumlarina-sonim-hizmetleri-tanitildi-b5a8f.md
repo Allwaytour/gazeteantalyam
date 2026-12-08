@@ -44,8 +44,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-sonim-hizmetleri-tanitildi
 bekleme:
   ilk: '2026-12-08T17:07:13+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T19:07:13+03:00'
+  deneme: 1
+  sonraki: '2026-12-08T23:07:13+03:00'
   brief:
     ana_konu: Alanya'da kamu kurumlarında ŞÖNİM hizmetlerinin tanıtılması.
     olmasi_gereken:
