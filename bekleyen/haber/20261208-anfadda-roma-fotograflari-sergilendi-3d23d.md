@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/romayi-antalyaya-yansitti
 bekleme:
   ilk: '2026-12-08T16:00:43+03:00'
-  deneme: 1
-  sonraki: '2026-12-08T22:00:43+03:00'
+  deneme: 2
+  sonraki: '2026-12-09T04:00:43+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen bir fotoğraf sunumu ve sergisi etkinliği.
     olmasi_gereken:
