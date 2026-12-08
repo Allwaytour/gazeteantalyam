@@ -42,8 +42,8 @@ kaynak: Foreks.com
 kaynak_url: https://www.foreks.com/haber/detay/6b18118d02cc4f6e7349ee1e/PICNEWS/tr/abd-den-iran-a-yeni-yaptirim-dalgasi-listede-antalya-baglantili-bir-kisi-de-var-08-12-26/
 bekleme:
   ilk: '2026-12-08T17:39:31+03:00'
-  deneme: 1
-  sonraki: '2026-12-08T23:39:31+03:00'
+  deneme: 2
+  sonraki: '2026-12-09T05:39:31+03:00'
   brief:
     ana_konu: ABD Hazine Bakanlığı'nın İran yaptırımları kapsamında Antalya bağlantılı bir kişiyi listeye alması
     olmasi_gereken:

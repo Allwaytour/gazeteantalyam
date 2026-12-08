@@ -43,8 +43,8 @@ kaynak: Saray Medya
 kaynak_url: https://www.saraymedya.com/haber/musiad-antalya-baskani-tahsilat-sureleri-isletmeleri-zorluyor_332406/
 bekleme:
   ilk: '2026-12-08T21:36:07+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T23:36:07+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T03:36:07+03:00'
   brief:
     ana_konu: MÜSİAD Antalya Şube Başkanı Yusuf Akgül'ün finansman modelleri üzerine açıklaması
     olmasi_gereken:

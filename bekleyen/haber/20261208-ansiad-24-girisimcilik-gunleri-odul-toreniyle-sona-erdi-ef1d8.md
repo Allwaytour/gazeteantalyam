@@ -45,8 +45,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/iste-antalyada-2026nin-girisimcileri-ansiad-yilin-girisimcilerini-odullendirdi
 bekleme:
   ilk: '2026-12-08T21:36:20+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T23:36:20+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T03:36:20+03:00'
   brief:
     ana_konu: ANSİAD 24. Girişimcilik Günleri ödül töreni
     olmasi_gereken:

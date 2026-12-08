@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-sanayisinde-uretim-gucu-masada-osb-heyeti-toplandi/390931
 bekleme:
   ilk: '2026-12-08T21:35:52+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T23:35:52+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T03:35:52+03:00'
   brief:
     ana_konu: Antalya OSB Müteşebbis Heyet Toplantısı
     olmasi_gereken:
