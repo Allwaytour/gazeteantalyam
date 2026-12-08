@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/altintas-imari-ve-hal-yasasi-masada-antalyanin-talepleri-bakan-ersoyda/390927
 bekleme:
   ilk: '2026-12-08T20:09:09+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T22:09:09+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T02:09:09+03:00'
   brief:
     ana_konu: Antalya iş dünyası temsilcilerinin Kültür ve Turizm Bakanı Mehmet Nuri Ersoy ile gerçekleştirdiği görüşme.
     olmasi_gereken:
@@ -68,7 +68,7 @@ bekleme:
     - bakanlık toplantısı
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796745300
 ---
 Antalya iş dünyasını temsil eden heyet, Yönetim Kurulu Başkanı Berkay Bahar ve Meclis Başkanı Boğaçhan Göksu öncülüğünde Kültür ve Turizm Bakanı Mehmet Nuri Ersoy'u ziyaret etti. Bakan Yardımcısı Nadir Alpaslan'ın da yer aldığı toplantıda, Antalya'nın turizm, fuarcılık ve kentleşme alanındaki stratejik öncelikleri masaya yatırıldı.

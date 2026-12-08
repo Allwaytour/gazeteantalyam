@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/kemerde-yonetim-soylesileri-ve-imza-gunu
 bekleme:
   ilk: '2026-12-08T16:18:37+03:00'
-  deneme: 1
-  sonraki: '2026-12-08T22:18:37+03:00'
+  deneme: 2
+  sonraki: '2026-12-09T04:18:37+03:00'
   brief:
     ana_konu: Kemer'de düzenlenen kitap imza günü ve söyleşi etkinliği.
     olmasi_gereken:

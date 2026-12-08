@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T22:14:55+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-11-28T22:45:03+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7021,49 +7006,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.5,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-08T22:35:14+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-07T01:31:46+03:00",
-   "baslik": "Antalya'daki COP31 zirvesi'nde 46 karar oy birliğiyle kabul edildi",
-   "dosya": "20261206-antalyadaki-cop31-zirvesinde-46-karar-oy-birligiyle-kabul-e802c.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-07T01:31:46+03:00",
-   "baslik": "Kepez'de özel çocukların annelerinden gelen mektuplar duygulandırdı",
-   "dosya": "20261206-kepezde-ozel-cocuklarin-annelerinden-gelen-mektuplar-fe0ec.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-07T01:31:46+03:00",
-   "baslik": "Kepez'de silahlı saldırı: Boşanma aşamasındaki eşini yaraladı",
-   "dosya": "20261206-kepezde-silahli-saldiri-bosanma-asamasindaki-esini-yaraladi-befee.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-07T02:01:28+03:00",
-   "baslik": "Antalya'da eşini vuran kişinin cenazesi İstanbul'a gönderildi",
-   "dosya": "20261206-antalyada-esini-vuran-kisinin-cenazesi-istanbula-gonderildi-f880a.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-07T02:01:28+03:00",
-   "baslik": "Antalya'da Hasan Kıyafet ve Çetin Uygur için anma mesajı",
-   "dosya": "20261206-antalyada-hasan-kiyafet-ve-cetin-uygur-icin-anma-mesaji-6b527.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-07T02:01:28+03:00",
    "baslik": "Antalya'da işçilerden vergi adaleti için imza kampanyası",
@@ -11662,6 +11620,67 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 04:00)"
+  },
+  {
+   "tarih": "2026-12-08T22:36:27+03:00",
+   "baslik": "Antalya'da Zeytinpark'ta hasat dönemi başladı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/kendi-zeytinini-kendin-topla",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+   },
+   "dosya": "karantina/haber/20261208-antalyada-zeytinparkta-hasat-donemi-basladi-0fcb7.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-08T22:36:35+03:00",
+   "baslik": "Manavgat Belediyesi'nde meclis aritmetiği ve yargı süreci gündemde",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/manavgat-belediyesinde-6-uye-hesabi-karanin-cezasi-sonrasi-gozler-mecliste",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-manavgat-belediyesinde-meclis-aritmetigi-ve-yargi-sureci-f07a9.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-08T22:36:56+03:00",
+   "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
+   "dosya": "20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:24)"
+  },
+  {
+   "tarih": "2026-12-08T22:36:56+03:00",
+   "baslik": "Antalya iş dünyasından Bakan Ersoy'a ziyaret",
+   "dosya": "20261208-antalya-is-dunyasindan-bakan-ersoya-ziyaret-7b78d.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:09)"
+  },
+  {
+   "tarih": "2026-12-08T22:36:56+03:00",
+   "baslik": "Kemer'de yönetim söyleşisi ve imza günü düzenlendi",
+   "dosya": "20261208-kemerde-yonetim-soylesisi-ve-imza-gunu-duzenlendi-5cfaa.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:18)"
   }
  ]
 }

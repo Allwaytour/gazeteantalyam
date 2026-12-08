@@ -43,8 +43,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-sofor-esnafina-takograf-aciklamasi
 bekleme:
   ilk: '2026-12-08T16:24:00+03:00'
-  deneme: 1
-  sonraki: '2026-12-08T22:24:00+03:00'
+  deneme: 2
+  sonraki: '2026-12-09T04:24:00+03:00'
   brief:
     ana_konu: Alanya'da toplu taşıma esnafını ilgilendiren takograf düzenlemesi
     olmasi_gereken:
