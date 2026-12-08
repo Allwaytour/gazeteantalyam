@@ -41,8 +41,8 @@ kaynak: Yeni Şafak
 kaynak_url: https://www.yenisafak.com/gundem/manavgatta-yardim-isareti-yapan-kiz-cocugu-karamanda-bulundu-ifadesi-ortaya-cikti-4880945
 bekleme:
   ilk: '2026-12-07T22:36:16+03:00'
-  deneme: 1
-  sonraki: '2026-12-08T04:36:16+03:00'
+  deneme: 2
+  sonraki: '2026-12-08T10:36:16+03:00'
   brief:
     ana_konu: Manavgat'ta yardım işareti yapan çocuğun bulunması olayı
     olmasi_gereken:

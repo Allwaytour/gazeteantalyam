@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T11:44:08+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 4,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 4
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.75,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-11-28T12:14:20+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7048,184 +7033,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.67,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-08T11:34:19+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 4,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 4,
+   "kaynak": {
+    "pixabay": 4
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.75,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-06T13:34:10+03:00",
-   "baslik": "SGK ve Bağ-Kur borçlarına yüzde 18 faizle 72 ay taksit imkanı",
-   "dosya": "20261206-sgk-ve-bag-kur-borclarina-yuzde-18-faizle-72-ay-taksit-9d502.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:00)"
-  },
-  {
-   "tarih": "2026-12-06T14:01:01+03:00",
-   "baslik": "Antalya'da işçilerden vergi adaleti için imza kampanyası",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/isciler-adalet-istiyor-imzalar-toplaniyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-antalyada-iscilerden-vergi-adaleti-icin-imza-kampanyasi-bb344.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-06T14:01:50+03:00",
-   "baslik": "Serik'te Ülkü Ocakları yeni hizmet binasının açılışı yapıldı",
-   "kaynak": "Serik Postası Gazetesi",
-   "kaynak_url": "https://serikpostasi.com/amp/haber/serikte-ulku-ocaklari-yeni-hizmet-binasini-acti-9457",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-serikte-ulku-ocaklari-yeni-hizmet-binasinin-acilisi-yapildi-64763.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-06T14:02:06+03:00",
-   "baslik": "Mutfak gereçlerinde doğru ağaç seçimi sağlığı koruyor",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/mutfakta-dogru-agaci-kullanin",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-mutfak-gereclerinde-dogru-agac-secimi-sagligi-koruyor-0e495.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "b012ab4570c71d39",
-    "puan": 9,
-    "gerekce": "Haberin ana konusu olan ahşap mutfak gereçlerini ve doğru ağaç seçimini mükemmel şekilde yansıtıyor.",
-    "gorunen": "Çeşitli el yapımı ahşap kaşıklar, spatula ve mutfak gereçleri",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-06T14:02:30+03:00",
-   "baslik": "Sağlık Bakanı Memişoğlu Antalya'da geleneksel tıp kongresinde konuştu",
-   "kaynak": "Bilim ve Sağlık Haber Ajansı",
-   "kaynak_url": "https://www.bsha.com.tr/bakan-memisoglu-antalyada-uluslararasi-getat-kongresinde-konustu/",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-saglik-bakani-memisoglu-antalyada-geleneksel-tip-kongresinde-2b0c7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-06T14:30:47+03:00",
-   "baslik": "Antalya'da güneşli hafta sonu sahilde renkli görüntüler oluşturdu",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-kimi-montla-oturdu-kimi-denize-girdi/390757",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-antalyada-gunesli-hafta-sonu-sahilde-renkli-goruntuler-7b644.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "bfa909bb6e5af66c",
-    "puan": 9,
-    "gerekce": "Antalya'nın ikonik sahil ve dağ silüetini tam olarak gösteriyor, haberle birebir uyumlu.",
-    "gorunen": "Antalya Konyaaltı Sahili ve arkasındaki dağların genel manzarası",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-06T14:31:02+03:00",
-   "baslik": "Akseki-Seydişehir karayolunda kar yağışı ve buzlanma uyarısı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/foto-galeri/akseki/antalya-konya-yolunda-yarpuzdan-seydisehire-kar-yagisi-alacabel-ekipleri-sahada/390755",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261206-akseki-seydisehir-karayolunda-kar-yagisi-ve-buzlanma-uyarisi-2028a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "36d79a132bfc681a",
-    "puan": 8,
-    "gerekce": "Brief'teki karla kaplı yol ve kar küreme aracı unsurlarını net bir şekilde gösteriyor, habere çok uygun.",
-    "gorunen": "Karlı yolda ilerleyen kar küreme ve tuzlama aracı ile bir otomobil",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-06T14:37:19+03:00",
-   "baslik": "Antalya'da iklim değişikliği ve su yönetimi uyarısı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-kuraklik-ve-sel-ayni-tablonun-iki-yuzu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-antalyada-iklim-degisikligi-ve-su-yonetimi-uyarisi-41e10.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-06T14:37:59+03:00",
-   "baslik": "Antalya'da şaşırtan görüntü: Kış ortasında denizde yüzdüler",
-   "kaynak": "Milliyet",
-   "kaynak_url": "https://www.milliyet.com.tr/gundem/turkiye-kara-teslim-oldu-antalyada-sasirtan-goruntu-kisin-ortasinda-denize-girdiler-7715414",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261206-antalyada-sasirtan-goruntu-kis-ortasinda-denizde-yuzduler-e85d8.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-06T14:38:12+03:00",
    "baslik": "Alanya'da özel çocuklardan unutulmaz gün",
@@ -11571,6 +11396,126 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-08T11:34:34+03:00",
+   "baslik": "Alanya'daki yaya geçidi kazasında para cezası kaldırıldı, hapis verildi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/alanya/alanyadaki-yaya-gecidi-kazasinda-emsal-karar-para-cezasi-kaldirildi-5-yil-hapis-verildi/390885",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-alanyadaki-yaya-gecidi-kazasinda-para-cezasi-kaldirildi-ed421.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "db1e553d85c531c8",
+    "puan": 8,
+    "gerekce": "Yaya geçidi ve asfalt yolu net şekilde gösteriyor, haberin temasına oldukça uygun.",
+    "gorunen": "Havadan çekilmiş bir kavşak ve yaya geçidinden geçen yayalar.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T11:35:39+03:00",
+   "baslik": "Alanya'da yaşayan Rus blog yazarı paylaşımları nedeniyle sınır dışı edildi",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-yasayan-rus-blog-yazari-sinir-disi-edildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-alanyada-yasayan-rus-blog-yazari-paylasimlari-nedeniyle-2a477.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "5c5f1a852009cbad",
+    "puan": 8,
+    "gerekce": "Pasaport kontrol noktası görsel olarak doğrudan haberi destekliyor.",
+    "gorunen": "Havalimanında pasaport kontrol noktasında bekleyen bir yolcu.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T11:35:57+03:00",
+   "baslik": "Ulaştırmada yeşil dönüşüm ve sıfır emisyon adımları",
+   "kaynak": "Canlı Gaste",
+   "kaynak_url": "https://www.canligaste.com/antalya-icin-ulastirmada-yesil-donusum-yol-haritasi/966732/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-ulastirmada-yesil-donusum-ve-sifir-emisyon-adimlari-22c85.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "3d5e4312ea9a906c",
+    "puan": 8,
+    "gerekce": "Haberin ana teması olan elektrikli araç ve şarj altyapısını başarıyla yansıtıyor.",
+    "gorunen": "Şarj istasyonuna bağlı beyaz renkli elektrikli bir otomobil",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-08T11:36:23+03:00",
+   "baslik": "Antalya'daki derneklerden otizmli Umut'un ölümüyle ilgili tepki",
+   "dosya": "20261207-antalyadaki-derneklerden-otizmli-umutun-olumuyle-ilgili-d664f.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-08T11:36:23+03:00",
+   "baslik": "Antalyaspor'da Kenneth Paal sözleşmesini feshederek Hollanda'ya gitti",
+   "dosya": "20261207-antalyasporda-kenneth-paal-sozlesmesini-feshederek-dc68e.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-08T11:36:23+03:00",
+   "baslik": "Danimarka, Antalya'daki hentbol şölenini kayıpsız tamamladı",
+   "dosya": "20261207-danimarka-antalyadaki-hentbol-solenini-kayipsiz-tamamladi-ca6d4.md",
+   "deneme": 2,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-08T11:36:23+03:00",
+   "baslik": "Gazipaşa Belediyesi personeline sağlık hizmetlerinde indirim sağlandı",
+   "dosya": "20261207-gazipasa-belediyesi-personeline-saglik-hizmetlerinde-indirim-d957d.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-08T11:36:23+03:00",
+   "baslik": "Gazipaşa ve Konyaaltı'nda öğrencilere su tasarrufu anlatıldı",
+   "dosya": "20261207-gazipasa-ve-konyaaltinda-ogrencilere-su-tasarrufu-anlatildi-8e124.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-08T11:36:23+03:00",
+   "baslik": "Manavgat'ta yardım işareti yapan çocuk Karaman'da bulundu",
+   "dosya": "20261207-manavgatta-yardim-isareti-yapan-cocuk-karamanda-bulundu-8a160.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:36)"
   }
  ]
 }

@@ -2,8 +2,6 @@
 title: Danimarka, Antalya'daki hentbol şölenini kayıpsız tamamladı
 date: '2026-12-07T22:44:00+03:00'
 ozet: Antalya Spor Salonu'nda düzenlenen 17'nci Kadınlar Avrupa Hentbol Şampiyonası grup aşaması, Danimarka'nın Yunanistan galibiyetiyle sona erdi.
-gorsel: /images/kategori/spor.png
-gorsel_kredi: ''
 kategoriler:
 - Spor
 ilceler:
@@ -15,24 +13,31 @@ gorsel_sinif: hentbol
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Hentbol kalesinin ağlarında asılı duran renkli hentbol topu
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Hentbol sahası ve kalesini net gösteriyor ancak oyuncu içermediği için genel bir detay fotoğrafı.'
+  surum: b2
   konu_imza: 52a96e3a0cd6
-  gorsel_url: /images/kategori/spor.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/aa8f7b391f4c1f55.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Hentbol sahası ve kalesini net gösteriyor ancak oyuncu içermediği için genel bir detay fotoğrafı.
+    tarih: '2026-12-08T11:36:53+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,31 +45,9 @@ otomatik: true
 yz: true
 kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/danimarka-antalyada-rakip-tanimadi-yunanistani-da-farkli-gecti-26-41
-bekleme:
-  ilk: '2026-12-07T23:05:53+03:00'
-  deneme: 1
-  sonraki: '2026-12-08T05:05:53+03:00'
-  brief:
-    ana_konu: Danimarka ve Yunanistan arasındaki hentbol maçı
-    olmasi_gereken:
-    - hentbol sahası
-    - hentbol oyuncuları
-    varliklar:
-    - ad: Antalya Spor Salonu
-      tur: mekan
-    kacinilacaklar:
-    - futbol sahası
-    - basketbol potası
-    sorgular_en:
-    - women's handball match
-    - handball action
-    sorgular_tr:
-    - hentbol maçı
-    - hentbol müsabakası
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796672640
+gorsel: /images/haber-gorsel/aa8f7b391f4c1f55.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Türkiye, Polonya, Romanya, Çekya ve Slovakya'nın ortaklaşa ev sahipliği yaptığı 17'nci Kadınlar Avrupa Hentbol Şampiyonası'nın Antalya ayağı, heyecan dolu karşılaşmalarla tamamlandı. Antalya Spor Salonu'nda oynanan grup aşamasının son mücadelesinde Danimarka, Avrupa Şampiyonası'na tarihinde ilk kez katılan Yunanistan ile karşı karşıya geldi. Rakibi karşısında üstün bir oyun sergileyen Danimarka, sahadan 41-26 galip ayrılarak grup aşamasını kayıpsız geçti.
 
