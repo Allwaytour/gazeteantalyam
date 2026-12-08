@@ -42,8 +42,8 @@ kaynak: MİA Haber
 kaynak_url: https://www.miahaber.com.tr/haberler/kemerde-67-ulkenin-dostlugu-67-limon-fidaniyla-yeserecek
 bekleme:
   ilk: '2026-12-08T21:35:39+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T23:35:39+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T03:35:39+03:00'
   brief:
     ana_konu: Kemer'de düzenlenen fidan dikim etkinliği
     olmasi_gereken:
