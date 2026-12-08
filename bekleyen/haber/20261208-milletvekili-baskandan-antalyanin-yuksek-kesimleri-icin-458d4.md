@@ -43,8 +43,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/mhp-antalya-milletvekili-baskan-hedefimize-kararlilikla-yurumeliyiz
 bekleme:
   ilk: '2026-12-08T17:38:01+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T19:38:01+03:00'
+  deneme: 1
+  sonraki: '2026-12-08T23:38:01+03:00'
   brief:
     ana_konu: MHP Antalya Milletvekili Abdurrahman Başkan'ın TBMM'deki bütçe konuşması
     olmasi_gereken:
