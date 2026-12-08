@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-28T14:14:17+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.33,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-11-28T14:29:55+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7043,33 +7028,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-08T14:04:37+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-06T16:02:10+03:00",
-   "baslik": "Antalya'da eşini vuran kişinin cenazesi İstanbul'a gönderildi",
-   "dosya": "20261206-antalyada-esini-vuran-kisinin-cenazesi-istanbula-gonderildi-f880a.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:33)"
-  },
-  {
-   "tarih": "2026-12-06T16:02:10+03:00",
-   "baslik": "Antalya'da Hasan Kıyafet ve Çetin Uygur için anma mesajı",
-   "dosya": "20261206-antalyada-hasan-kiyafet-ve-cetin-uygur-icin-anma-mesaji-6b527.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:33)"
-  },
-  {
-   "tarih": "2026-12-06T16:02:10+03:00",
-   "baslik": "Antalya'da işçilerden vergi adaleti için imza kampanyası",
-   "dosya": "20261206-antalyada-iscilerden-vergi-adaleti-icin-imza-kampanyasi-bb344.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:01)"
-  },
   {
    "tarih": "2026-12-06T16:02:10+03:00",
    "baslik": "Prof. dr. Ömer Küçük'ten soya tüketimi ve kanser araştırması açıklaması",
@@ -11488,6 +11464,70 @@
    "durum": "gorsel_bekliyor",
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-08T14:04:51+03:00",
+   "baslik": "Manavgat'a yeni otel projesi için ÇED olumlu kararı verildi",
+   "kaynak": "Turizm Proje Dergisi",
+   "kaynak_url": "https://www.turizmprojedergisi.com/haber-detay/uchan-grup-tarafindan-manavgat-a-3-yildizli-maranda-otel-geliyor/7880",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261208-manavgata-yeni-otel-projesi-icin-ced-olumlu-karari-verildi-b3d6e.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-08T14:05:12+03:00",
+   "baslik": "Yeniden kapılarını açan Divan Talya basına tanıtıldı",
+   "kaynak": "Tourism Today",
+   "kaynak_url": "https://www.tourismtoday.net/turizm-haberleri/otel/divan-talya-antalya-ve-turizme-katki-saglayacak-misafirlerini-sehir-merkezi-ile-bulusturacak",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "baslik: Türkçe karakteri eksik kelimeler: basına",
+     "metin: Türkçe karakteri eksik kelimeler: basına, Suite"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261208-yeniden-kapilarini-acan-divan-talya-basina-tanitildi-0cddd.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-08T14:05:31+03:00",
+   "baslik": "Antalya Havalimanı'nda kasım ayında dış hat yolcu sayısı düştü",
+   "kaynak": "Foreks.com",
+   "kaynak_url": "https://www.foreks.com/haber/detay/6b17e0e002cc4f6e7349ebf8/PICNEWS/tr/tav-havalimanlari-11-ayda-108-milyon-yolcuya-hizmet-verdi-antalya-da-yolcu-sayisi-geriledi-08-12-26/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: 14lük → 14'lük"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261208-antalya-havalimaninda-kasim-ayinda-dis-hat-yolcu-sayisi-ba933.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "30e27450414b8e1d",
+    "puan": 8,
+    "gerekce": "Brief'e uygun olarak havalimanı apronu ve uçakları net şekilde yansıtıyor, yolcu trafiği haberi için oldukça uygun.",
+    "gorunen": "Gün batımında Antalya Havalimanı apronunda bekleyen yolcu uçakları ve dağlar.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
    }
   }
  ]
