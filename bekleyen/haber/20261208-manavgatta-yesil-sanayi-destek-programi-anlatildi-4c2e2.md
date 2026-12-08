@@ -44,8 +44,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/manavgat-ticaret-ve-sanayi-odasinda-yesil-sanayi-destek-programi-anlatildi-119545768
 bekleme:
   ilk: '2026-12-08T15:05:51+03:00'
-  deneme: 1
-  sonraki: '2026-12-08T21:05:51+03:00'
+  deneme: 2
+  sonraki: '2026-12-09T03:05:51+03:00'
   brief:
     ana_konu: Manavgat Ticaret ve Sanayi Odası'nda düzenlenen Yeşil Sanayi Destek Programı toplantısı
     olmasi_gereken:

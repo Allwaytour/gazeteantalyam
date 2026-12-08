@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/kemerde-yonetim-soylesileri-ve-imza-gunu
 bekleme:
   ilk: '2026-12-08T16:18:37+03:00'
-  deneme: 0
-  sonraki: '2026-12-08T18:18:37+03:00'
+  deneme: 1
+  sonraki: '2026-12-08T22:18:37+03:00'
   brief:
     ana_konu: Kemer'de düzenlenen kitap imza günü ve söyleşi etkinliği.
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - yazar imza etkinliği
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796735280
 ---
 Kemer'de gerçekleştirilen özel bir etkinlikte iş dünyası temsilcileri ve okurlar bir araya geldi. Bir otelde düzenlenen programa Kemer Belediye Başkanı Necati Topaloğlu, belediye meclis üyeleri, ilçe milli eğitim müdürü, sivil toplum kuruluşu temsilcileri, muhtarlar ve çok sayıda davetli katılım gösterdi.
