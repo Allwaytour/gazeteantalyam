@@ -2,8 +2,6 @@
 title: Alanya'da hükümlülere yönelik sağlık semineri düzenlendi
 date: '2026-12-09T11:03:00+03:00'
 ozet: Alanya Denetimli Serbestlik Müdürlüğü tarafından düzenlenen etkinlikte hükümlülere sağlıklı yaşam ve kişisel farkındalık konularında bilgi verildi.
-gorsel: /images/kategori/saglik.png
-gorsel_kredi: ''
 kategoriler:
 - Sağlık
 ilceler:
@@ -15,24 +13,31 @@ gorsel_sinif: hastane
 onem: 2
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Boş bir konferans veya seminer salonu
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Brief''te istenen konferans salonu ortamını doğrudan gösteriyor, okuru yanıltmıyor.'
+  surum: b2
   konu_imza: debdc1de8b1e
-  gorsel_url: /images/kategori/saglik.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/d7055439ceac82e6.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Brief'te istenen konferans salonu ortamını doğrudan gösteriyor, okuru yanıltmıyor.
+    tarih: '2026-12-09T13:12:10+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,31 +45,9 @@ otomatik: true
 yz: true
 kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-hukumlulere-saglik-ve-farkindalik-semineri
-bekleme:
-  ilk: '2026-12-09T11:07:47+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T13:07:47+03:00'
-  brief:
-    ana_konu: Alanya Denetimli Serbestlik Müdürlüğü'nde hükümlülere sağlık semineri verildi.
-    olmasi_gereken:
-    - konferans salonu
-    - sunum yapan uzmanlar
-    varliklar:
-    - ad: Alanya Denetimli Serbestlik Müdürlüğü
-      tur: kurum
-    kacinilacaklar:
-    - hapishane parmaklıkları
-    - kelepçe
-    sorgular_en:
-    - health seminar room
-    - public health presentation
-    sorgular_tr:
-    - sağlık semineri
-    - konferans salonu sunum
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796803380
+gorsel: /images/haber-gorsel/d7055439ceac82e6.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Alanya'da yürütülen çalışmalar kapsamında, denetimli serbestlik altında bulunan hükümlülere yönelik bilgilendirme semineri gerçekleştirildi. Etkinlik, kurumun konferans salonunda yapıldı.
 

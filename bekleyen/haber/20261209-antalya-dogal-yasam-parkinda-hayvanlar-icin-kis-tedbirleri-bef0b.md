@@ -41,8 +41,8 @@ kaynak: Anka Haber
 kaynak_url: https://ankahaber.net/haber/antalya-buyuksehir-belediyesi-dogal-yasam-parki-nda-soguk-havaya-karsi-ozel-onlem-74f4100c
 bekleme:
   ilk: '2026-12-09T11:09:18+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T13:09:18+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T17:09:18+03:00'
   brief:
     ana_konu: Antalya'daki Doğal Yaşam Parkı'nda hayvanlar için alınan kış tedbirleri
     olmasi_gereken:
