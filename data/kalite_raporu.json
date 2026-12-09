@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T08:45:50+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-11-29T09:15:48+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7015,119 +7002,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-09T09:06:12+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-07T17:03:16+03:00",
-   "baslik": "Antalya'da kadına yönelik şiddet olaylarının ardından barodan gerçek adalet çağrısı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/kadinlari-olduren-bahaneler-failleri-koruyan-indirimler-av-altunludan-gercek-adalet-cagrisi/390841",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261207-antalyada-kadina-yonelik-siddet-olaylarinin-ardindan-barodan-73718.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-07T17:03:51+03:00",
-   "baslik": "TOKİ'den turizm imarlı araziler satışa çıkarıldı",
-   "kaynak": "Turizm Güncel",
-   "kaynak_url": "https://www.turizmguncel.com/haber/toki-antalya-istanbul-ve-aydin-dahil-9-ilde-turizm-imarli-araziyi-satisa-cikardi1-iste-il-il-fiyat-listesi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Toki → TOKİ"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261207-tokiden-turizm-imarli-araziler-satisa-cikarildi-638bd.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "eb9d1482dd13b34a",
-    "puan": 8,
-    "gerekce": "Satışa çıkarılan turizm imarlı arazileri temsil etmek için uygun ve net bir boş arsa görselidir.",
-    "gorunen": "Havadan çekilmiş geometrik tarım arazileri ve boş tarlalar.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-07T17:04:31+03:00",
-   "baslik": "Sillyon Antik Kenti'nin 950 metrelik caddesi konferansta ele alınacak",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/antalyanin-950-metrelik-tarihi-caddesi-ele-alinacak/562580",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261207-sillyon-antik-kentinin-950-metrelik-caddesi-konferansta-ele-a0f27.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-07T17:05:17+03:00",
-   "baslik": "Muğla Valisi Seddar Yavuz'un geçmişteki Kemer görevi ve kariyeri",
-   "dosya": "20261207-mugla-valisi-seddar-yavuzun-gecmisteki-kemer-gorevi-ve-ad398.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:02)"
-  },
-  {
-   "tarih": "2026-12-07T17:34:10+03:00",
-   "baslik": "Antalya'da orman yangını: Mangal ateşinden sıçrayan alevler söndürüldü",
-   "kaynak": "Sözcü Gazetesi",
-   "kaynak_url": "https://www.sozcu.com.tr/antalya-da-mangal-atesi-ormana-sicradi-1-donum-alan-zarar-gordu-p387568",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261207-antalyada-orman-yangini-mangal-atesinden-sicrayan-alevler-9cf48.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-12-07T17:37:18+03:00",
-   "baslik": "Alanya hayvan nakliyesi esnafına ek süre tanındı",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanya-tasimacisina-nefes-aldiran-karar",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261207-alanya-hayvan-nakliyesi-esnafina-ek-sure-tanindi-59112.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
   {
    "tarih": "2026-12-07T17:39:13+03:00",
    "baslik": "Alanya'da zehirli ot tehlikesi: Maydanoz sanılan bitki hastanelik etti",
@@ -11219,6 +11109,54 @@
   },
   {
    "tarih": "2026-12-09T08:36:26+03:00",
+   "baslik": "Antalya iş dünyasından Bakan Ersoy'a ziyaret",
+   "dosya": "20261208-antalya-is-dunyasindan-bakan-ersoya-ziyaret-7b78d.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T09:06:34+03:00",
+   "baslik": "ABD'den İran yaptırımları: Antalya bağlantılı rus vatandaşı listede",
+   "dosya": "20261208-abdden-iran-yaptirimlari-antalya-baglantili-rus-vatandasi-06dac.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T09:06:34+03:00",
+   "baslik": "Alanya'da kamu kurumlarına ŞÖNİM hizmetleri tanıtıldı",
+   "dosya": "20261208-alanyada-kamu-kurumlarina-sonim-hizmetleri-tanitildi-b5a8f.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T09:06:34+03:00",
+   "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
+   "dosya": "20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T09:06:34+03:00",
+   "baslik": "Anfad'da Roma fotoğrafları sergilendi",
+   "dosya": "20261208-anfadda-roma-fotograflari-sergilendi-3d23d.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T09:06:34+03:00",
+   "baslik": "Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi",
+   "dosya": "20261208-ansiad-24-girisimcilik-gunleri-odul-toreniyle-sona-erdi-ef1d8.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T09:06:34+03:00",
    "baslik": "Antalya iş dünyasından Bakan Ersoy'a ziyaret",
    "dosya": "20261208-antalya-is-dunyasindan-bakan-ersoya-ziyaret-7b78d.md",
    "deneme": 3,
