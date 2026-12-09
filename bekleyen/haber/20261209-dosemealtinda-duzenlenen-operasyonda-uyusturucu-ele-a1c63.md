@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/dosemealtida-7-kilo-646-gram-esrar-ele-gecirildi
 bekleme:
   ilk: '2026-12-09T15:09:19+03:00'
-  deneme: 1
-  sonraki: '2026-12-09T21:09:19+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T03:09:19+03:00'
   brief:
     ana_konu: Döşemealtı'da gerçekleştirilen uyuşturucu operasyonu
     olmasi_gereken:

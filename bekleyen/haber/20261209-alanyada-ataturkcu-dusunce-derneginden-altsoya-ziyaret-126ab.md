@@ -44,8 +44,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/add-alanya-yonetiminden-altsoya-anlamli-ziyaret
 bekleme:
   ilk: '2026-12-09T15:07:11+03:00'
-  deneme: 1
-  sonraki: '2026-12-09T21:07:11+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T03:07:11+03:00'
   brief:
     ana_konu: Alanya Ticaret ve Sanayi Odası'na gerçekleştirilen nezaket ziyareti
     olmasi_gereken:
