@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T12:46:04+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 4,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 4
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-11-29T13:16:08+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7018,65 +7003,30 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-09T13:36:44+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Antalya'da soğuk havaya rağmen kar manzaralı deniz keyfi",
+     "kaynak": "İhlas Haber Ajansı",
+     "url": "https://www.iha.com.tr/antalya-haberleri/antalyada-kar-manzarali-deniz-keyfi-denizin-sicakligi-hava-sicakligini-ikiye-katladi-528614583"
+    }
+   ],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-07T23:05:42+03:00",
-   "baslik": "Danimarka, Antalya'daki hentbol şölenini kayıpsız tamamladı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/danimarka-antalyada-rakip-tanimadi-yunanistani-da-farkli-gecti-26-41",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261207-danimarka-antalyadaki-hentbol-solenini-kayipsiz-tamamladi-ca6d4.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-07T23:07:38+03:00",
-   "baslik": "Aksulu sporcu Rümeysa Altay muay thai şampiyonasında altın madalya kazandı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/aksulu-rumeysa-ringde-sampiyon-oldu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261207-aksulu-sporcu-rumeysa-altay-muay-thai-sampiyonasinda-altin-bace7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-07T23:08:57+03:00",
-   "baslik": "Balıkesir İl Sağlık Müdürü Çavdar'dan Antalya'ya ziyaret",
-   "kaynak": "Balıkesir Birlik Gazetesi",
-   "kaynak_url": "https://balikesirbirlikgazetesi.com/gundem/cavdar-dan-antalya-ya-ziyaret.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
-   },
-   "dosya": "karantina/haber/20261207-balikesir-il-saglik-muduru-cavdardan-antalyaya-ziyaret-a2615.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-12-07T23:09:07+03:00",
    "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
@@ -11311,6 +11261,57 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 17:09)"
+  },
+  {
+   "tarih": "2026-12-09T13:38:37+03:00",
+   "baslik": "Antalya'da soğuk havaya rağmen kar manzaralı deniz keyfi",
+   "kaynak": "İhlas Haber Ajansı",
+   "kaynak_url": "https://www.iha.com.tr/antalya-haberleri/antalyada-kar-manzarali-deniz-keyfi-denizin-sicakligi-hava-sicakligini-ikiye-katladi-528614583",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261209-antalyada-soguk-havaya-ragmen-kar-manzarali-deniz-keyfi-d3ea4.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-09T13:39:26+03:00",
+   "baslik": "Aksu'da 35 mahallede sağlık ve sosyal destek hizmeti verildi",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyanin-35-mahallesine-sosyal-yardim-yapildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261209-aksuda-35-mahallede-saglik-ve-sosyal-destek-hizmeti-verildi-c5037.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "38b5d535c4d1e635",
+    "puan": 8,
+    "gerekce": "Belediye ekiplerinin sosyal destek ve ev ziyaretleri için oldukça uygun bir görseldir.",
+    "gorunen": "Yaşlı bir adamla sohbet eden gönüllü genç kadın",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-09T13:40:56+03:00",
+   "baslik": "Çalışanlardan sendikalara aidat indirimi ve mali şeffaflık çağrısı",
+   "dosya": "20261209-calisanlardan-sendikalara-aidat-indirimi-ve-mali-seffaflik-bce35.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:38)"
   }
  ]
 }
