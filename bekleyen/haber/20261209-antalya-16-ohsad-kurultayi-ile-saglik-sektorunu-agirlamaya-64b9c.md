@@ -43,8 +43,8 @@ kaynak: '- Medikal News'
 kaynak_url: https://www.medikalnews.com/ohsad-kurultayi-saglik-sektorunu-16-kez-antalyada-bulusturuyor/
 bekleme:
   ilk: '2026-12-09T21:08:53+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T23:08:53+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T03:08:53+03:00'
   brief:
     ana_konu: 16. OHSAD Sağlık Kurultayı'nın Antalya'da düzenlenmesi
     olmasi_gereken:

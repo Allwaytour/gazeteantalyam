@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T22:46:56+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-11-29T23:16:46+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7024,41 +7009,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 10.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-09T23:37:29+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T10:04:35+03:00",
-   "baslik": "Antalyaspor'da Kenneth Paal sözleşmesini feshederek Hollanda'ya gitti",
-   "dosya": "20261207-antalyasporda-kenneth-paal-sozlesmesini-feshederek-dc68e.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T10:04:35+03:00",
-   "baslik": "Antalyaspor'da maaşlar ödendi, gözler 12 Aralık gecesinde",
-   "dosya": "20261207-antalyasporda-maaslar-odendi-gozler-12-aralik-gecesinde-c13cc.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T10:34:26+03:00",
-   "baslik": "Aksulu sporcu Rümeysa Altay muay thai şampiyonasında altın madalya kazandı",
-   "dosya": "20261207-aksulu-sporcu-rumeysa-altay-muay-thai-sampiyonasinda-altin-bace7.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T10:34:26+03:00",
-   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
-   "dosya": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-08T10:34:26+03:00",
    "baslik": "Antalya'da kadına yönelik şiddet olaylarının ardından barodan gerçek adalet çağrısı",
@@ -12137,6 +12103,38 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 02:43)"
+  },
+  {
+   "tarih": "2026-12-09T23:37:48+03:00",
+   "baslik": "Alanya Kaymakamı Öztürk gazileri makamında ağırladı",
+   "dosya": "20261209-alanya-kaymakami-ozturk-gazileri-makaminda-agirladi-e1f04.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:09)"
+  },
+  {
+   "tarih": "2026-12-09T23:37:48+03:00",
+   "baslik": "Antalya 16. OHSAD Kurultayı ile sağlık sektörünü ağırlamaya hazırlanıyor",
+   "dosya": "20261209-antalya-16-ohsad-kurultayi-ile-saglik-sektorunu-agirlamaya-64b9c.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:08)"
+  },
+  {
+   "tarih": "2026-12-09T23:37:48+03:00",
+   "baslik": "Antalya Doğal Yaşam Parkı'nda hayvanlar için kış tedbirleri alındı",
+   "dosya": "20261209-antalya-dogal-yasam-parkinda-hayvanlar-icin-kis-tedbirleri-bef0b.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-09T23:37:48+03:00",
+   "baslik": "Finike'nin afetlere karşı direnci güçlendiriliyor",
+   "dosya": "20261209-finikenin-afetlere-karsi-direnci-guclendiriliyor-d208b.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:09)"
   }
  ]
 }

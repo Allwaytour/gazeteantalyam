@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/finike/finikeden-afetlere-karsi-ornek-proje/390984
 bekleme:
   ilk: '2026-12-09T21:09:07+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T23:09:07+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T03:09:07+03:00'
   brief:
     ana_konu: Finike Belediyesi'nin afet hazırlık projesinin tanıtımı
     olmasi_gereken:

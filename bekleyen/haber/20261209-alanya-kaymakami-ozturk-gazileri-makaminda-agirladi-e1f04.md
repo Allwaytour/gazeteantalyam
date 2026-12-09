@@ -44,8 +44,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanya-kaymakami-ozturk-gazileri-makaminda-agirladi
 bekleme:
   ilk: '2026-12-09T21:09:24+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T23:09:24+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T03:09:24+03:00'
   brief:
     ana_konu: Alanya Kaymakamı'nın gazileri makamında ağırlaması
     olmasi_gereken:
