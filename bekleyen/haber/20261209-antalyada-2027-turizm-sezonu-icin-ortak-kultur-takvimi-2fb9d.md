@@ -42,8 +42,8 @@ kaynak: Turizm Gazetesi
 kaynak_url: https://www.turizmgazetesi.com/haber/antalya-2027-ye-kultur-etkinlikleriyle-hazirlaniyor-hedef-turizmi-yil-geneline-yaymak/96177
 bekleme:
   ilk: '2026-12-09T15:37:27+03:00'
-  deneme: 1
-  sonraki: '2026-12-09T21:37:27+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T03:37:27+03:00'
   brief:
     ana_konu: Antalya'da turizm ve kültür etkinlikleri planlama toplantısı yapıldı.
     olmasi_gereken:

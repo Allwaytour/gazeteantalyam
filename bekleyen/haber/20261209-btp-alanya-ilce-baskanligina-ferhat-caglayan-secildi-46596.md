@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/btp-alanya-ilce-kongresi-gerceklestirildi-yeni-baskan-ferhat-caglayan-oldu/391005
 bekleme:
   ilk: '2026-12-09T19:37:44+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T21:37:44+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T01:37:44+03:00'
   brief:
     ana_konu: BTP Alanya İlçe Kongresi ve yeni hizmet binasının açılışı
     olmasi_gereken:

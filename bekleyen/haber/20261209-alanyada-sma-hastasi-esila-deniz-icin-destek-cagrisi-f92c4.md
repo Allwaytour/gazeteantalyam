@@ -40,8 +40,8 @@ kaynak: Bölge Gündemi
 kaynak_url: https://www.bolgegundemi.com/antalya/alanyada-sma-tip-1-hastasi-esila-deniz-icin-annesinden-yardim-cagrisi-255264.html
 bekleme:
   ilk: '2026-12-09T19:10:53+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T21:10:53+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T01:10:53+03:00'
   brief:
     ana_konu: SMA hastası çocuk için yapılan yardım çağrısı haberi.
     olmasi_gereken:
@@ -62,7 +62,7 @@ bekleme:
     - sağlık desteği
     tarihi_haber: false
     hassas: true
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796831464
 ---
 Alanya'da SMA Tip-1 hastalığıyla mücadele eden Esila Deniz Yiğitbay'ın ailesi zor günlerden geçiyor. Küçük çocuğun annesi, kızının durumunun giderek kötüleştiğini ve zamanın hızla aleyhlerine işlediğini ifade etti.
