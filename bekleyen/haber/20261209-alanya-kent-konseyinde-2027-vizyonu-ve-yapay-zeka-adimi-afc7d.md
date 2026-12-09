@@ -44,8 +44,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanya-kent-konseyinde-2027-stratejisi-ve-yapay-zeka-hamlesi
 bekleme:
   ilk: '2026-12-09T22:39:19+03:00'
-  deneme: 0
-  sonraki: '2026-12-10T00:39:19+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T04:39:19+03:00'
   brief:
     ana_konu: Alanya Kent Konseyi Yürütme Kurulu toplantısı
     olmasi_gereken:

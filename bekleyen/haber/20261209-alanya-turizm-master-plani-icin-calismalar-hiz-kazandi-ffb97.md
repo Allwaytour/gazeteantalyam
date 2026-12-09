@@ -43,8 +43,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanya-turizm-master-planinda-kritik-viraj
 bekleme:
   ilk: '2026-12-09T22:39:59+03:00'
-  deneme: 0
-  sonraki: '2026-12-10T00:39:59+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T04:39:59+03:00'
   brief:
     ana_konu: ALTSO yönetim kurulu toplantısı
     olmasi_gereken:

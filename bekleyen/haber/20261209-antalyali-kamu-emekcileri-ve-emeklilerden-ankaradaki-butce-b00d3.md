@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/kamu-is-konfederasyonu-antalya-il-baskani-acardan-19-aralik-ankara-cagrisi-halkca-bir-butce-istiyoruz/391002
 bekleme:
   ilk: '2026-12-09T18:42:31+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T00:42:31+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T06:42:31+03:00'
   brief:
     ana_konu: Kamu Is Konfederasyonu Antalya Il Baskani Sadik Acar'in Ankara'daki bütce eylemi cagrisi
     olmasi_gereken:
