@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T11:46:01+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-11-29T12:15:59+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7024,111 +7009,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.75,
    "islenen": 10
+  },
+  {
+   "tarih": "2026-12-09T12:36:23+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 2,
+   "iptal": 3,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-07T22:11:43+03:00",
-   "baslik": "Alanya'da apartman yangını paniği",
-   "dosya": "20261207-alanyada-apartman-yangini-panigi-5ef13.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:33)"
-  },
-  {
-   "tarih": "2026-12-07T22:11:43+03:00",
-   "baslik": "Alanya'daki asayiş operasyonlarında bir kişi tutuklandı, iki sanığa hapis",
-   "dosya": "20261207-alanyadaki-asayis-operasyonlarinda-bir-kisi-tutuklandi-iki-a393f.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:33)"
-  },
-  {
-   "tarih": "2026-12-07T22:11:43+03:00",
-   "baslik": "Antalya'da kadına yönelik şiddet olaylarının ardından barodan gerçek adalet çağrısı",
-   "dosya": "20261207-antalyada-kadina-yonelik-siddet-olaylarinin-ardindan-barodan-73718.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:03)"
-  },
-  {
-   "tarih": "2026-12-07T22:11:43+03:00",
-   "baslik": "Antalya'da orman yangını: Mangal ateşinden sıçrayan alevler söndürüldü",
-   "dosya": "20261207-antalyada-orman-yangini-mangal-atesinden-sicrayan-alevler-9cf48.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:36)"
-  },
-  {
-   "tarih": "2026-12-07T22:35:46+03:00",
-   "baslik": "Antalya'da EDS uygulaması tartışmaları beraberinde getirdi",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-eds-bilmecesi-chpli-baskan-busra-ozdemiri-hedef-aldi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261207-antalyada-eds-uygulamasi-tartismalari-beraberinde-getirdi-e103b.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "a91bbbf99b84c84c",
-    "puan": 8,
-    "gerekce": "Haberin ana konusu olan EDS sistemini ve trafik denetleme kamerasını doğrudan temsil etmektedir.",
-    "gorunen": "Yol kenarında bulunan bir trafik denetleme kamerası.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-07T22:36:06+03:00",
-   "baslik": "Manavgat'ta yardım işareti yapan çocuk Karaman'da bulundu",
-   "kaynak": "Yeni Şafak",
-   "kaynak_url": "https://www.yenisafak.com/gundem/manavgatta-yardim-isareti-yapan-kiz-cocugu-karamanda-bulundu-ifadesi-ortaya-cikti-4880945",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261207-manavgatta-yardim-isareti-yapan-cocuk-karamanda-bulundu-8a160.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-07T22:36:26+03:00",
-   "baslik": "Antalya'daki derneklerden otizmli Umut'un ölümüyle ilgili tepki",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-engelsiz-yasam-derneginden-16-yasindaki-otizmli-umutun-olumu-sonrasi-tepki-yasam-hakki-ihmal-edilemez/390862",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261207-antalyadaki-derneklerden-otizmli-umutun-olumuyle-ilgili-d664f.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-07T22:37:02+03:00",
-   "baslik": "Antalyaspor'da maaşlar ödendi, gözler 12 Aralık gecesinde",
-   "dosya": "20261207-antalyasporda-maaslar-odendi-gozler-12-aralik-gecesinde-c13cc.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:12)"
-  },
   {
    "tarih": "2026-12-07T22:37:02+03:00",
    "baslik": "Antalyaspor'da Ömer Faruk Beyaz'ın performansı eleştiriliyor",
@@ -11277,6 +11175,121 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 09:36)"
+  },
+  {
+   "tarih": "2026-12-09T12:36:35+03:00",
+   "baslik": "Aksulu üretici Nurcan Kazıkçı seradan pazara uzanan mesaisini anlatıyor",
+   "kaynak": "Antalya Hürses",
+   "kaynak_url": "https://www.antalyahurses.com/kadin-ciftci-nurcanin-bitmeyen-mesaisi/562658",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261209-aksulu-uretici-nurcan-kazikci-seradan-pazara-uzanan-d53c4.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "d0c97f9fa04e7a29",
+    "puan": 8,
+    "gerekce": "Sera üretimi domates hasadını ve sebzeyi açıkça gösteriyor, okuru yanıltmıyor.",
+    "gorunen": "Dallarda damlalı taze kırmızı domatesler",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-09T12:36:56+03:00",
+   "baslik": "Ali Çandır: Antalya ekonomisi büyüyor ancak vergi gelirleri başka illere gidiyor",
+   "kaynak": "Antalya İleri",
+   "kaynak_url": "https://www.ilerigazetem.com/baskan-candir-antalya-kazaniyor-vergisi-baska-illere-gidiyor/136491",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "metin: bitişik/bozuk kelimeler: örtüaltı, örtüaltı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261209-ali-candir-antalya-ekonomisi-buyuyor-ancak-vergi-gelirleri-c2f3b.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-09T12:37:26+03:00",
+   "baslik": "İstanbul'daki kurşunlama olaylarına yönelik Antalya'da operasyon",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/istanbulda-12-kursunlama-olayina-karistilar-izleri-antalyada-cikti-3-gozalti/390963",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261209-istanbuldaki-kursunlama-olaylarina-yonelik-antalyada-f549e.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-09T12:38:05+03:00",
+   "baslik": "Eğitim Sen Antalya Şube Başkanı Öztürk'ten 2026 yılı eğitim değerlendirmesi",
+   "kaynak": "Antalya Hürses",
+   "kaynak_url": "https://www.antalyahurses.com/2026da-egitimde-neler-yasandi-egitim-sen-antalyadan-yilsonu-bilancosu/562653",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Milli → Millî",
+     "etiket: Milli Eğitim Bakanlığı → Millî Eğitim Bakanlığı"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261209-egitim-sen-antalya-sube-baskani-ozturkten-2026-yili-egitim-e1cdf.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 12 column 7 (char 257)"
+   }
+  },
+  {
+   "tarih": "2026-12-09T12:38:18+03:00",
+   "baslik": "Manavgat Belediyesi'nde meclis aritmetiği ve yargı süreci gündemde",
+   "dosya": "20261208-manavgat-belediyesinde-meclis-aritmetigi-ve-yargi-sureci-f07a9.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-09T12:38:18+03:00",
+   "baslik": "MÜSİAD Antalya'dan finansman modelleri için pilot şehir önerisi",
+   "dosya": "20261208-musiad-antalyadan-finansman-modelleri-icin-pilot-sehir-22975.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-09T12:38:18+03:00",
+   "baslik": "Saadet Partisi'nden ücretli öğretmenlerin hakları için çağrı",
+   "dosya": "20261208-saadet-partisinden-ucretli-ogretmenlerin-haklari-icin-cagri-8d26b.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-09T12:38:18+03:00",
+   "baslik": "Serik'te otizmli bireyler için yatılı bakım merkezi açıldı",
+   "dosya": "20261208-serikte-otizmli-bireyler-icin-yatili-bakim-merkezi-acildi-3e220.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:06)"
   }
  ]
 }
