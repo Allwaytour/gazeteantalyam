@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T16:46:25+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.67,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-11-29T17:16:19+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7024,49 +7009,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-09T17:07:04+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T03:34:04+03:00",
-   "baslik": "Gazipaşa ve Konyaaltı'nda öğrencilere su tasarrufu anlatıldı",
-   "dosya": "20261207-gazipasa-ve-konyaaltinda-ogrencilere-su-tasarrufu-anlatildi-8e124.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T03:34:04+03:00",
-   "baslik": "Muratpaşa'da Doğu Türkistan'ın tarihi ve kültürü anlatıldı",
-   "dosya": "20261207-muratpasada-dogu-turkistanin-tarihi-ve-kulturu-anlatildi-67242.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T03:34:04+03:00",
-   "baslik": "Süper Kupa finaline Antalya ev sahipliği yapacak",
-   "dosya": "20261207-super-kupa-finaline-antalya-ev-sahipligi-yapacak-32002.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T04:04:28+03:00",
-   "baslik": "Antalyaspor'da maaşlar ödendi, gözler 12 Aralık gecesinde",
-   "dosya": "20261207-antalyasporda-maaslar-odendi-gozler-12-aralik-gecesinde-c13cc.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T04:04:28+03:00",
-   "baslik": "Gazipaşa Belediyesi personeline sağlık hizmetlerinde indirim sağlandı",
-   "dosya": "20261207-gazipasa-belediyesi-personeline-saglik-hizmetlerinde-indirim-d957d.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-08T04:04:28+03:00",
    "baslik": "Gazipaşa ve Konyaaltı'nda öğrencilere su tasarrufu anlatıldı",
@@ -11592,6 +11550,46 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 20:07)"
+  },
+  {
+   "tarih": "2026-12-09T17:11:06+03:00",
+   "baslik": "Alanya'da Atatürkçü Düşünce Derneği'nden ALTSO'ya ziyaret",
+   "dosya": "20261209-alanyada-ataturkcu-dusunce-derneginden-altsoya-ziyaret-126ab.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 21:07)"
+  },
+  {
+   "tarih": "2026-12-09T17:11:06+03:00",
+   "baslik": "Antalya Doğal Yaşam Parkı'nda hayvanlar için kış tedbirleri alındı",
+   "dosya": "20261209-antalya-dogal-yasam-parkinda-hayvanlar-icin-kis-tedbirleri-bef0b.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:09)"
+  },
+  {
+   "tarih": "2026-12-09T17:11:06+03:00",
+   "baslik": "Döşemealtı'nda düzenlenen operasyonda uyuşturucu ele geçirildi",
+   "dosya": "20261209-dosemealtinda-duzenlenen-operasyonda-uyusturucu-ele-a1c63.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 21:09)"
+  },
+  {
+   "tarih": "2026-12-09T17:11:06+03:00",
+   "baslik": "Kaan Kavaloğlu: Antalya'nın ziyaretçi kaybı daha iyi analiz edilmeli",
+   "dosya": "20261209-kaan-kavaloglu-antalyanin-ziyaretci-kaybi-daha-iyi-analiz-e1479.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 21:07)"
+  },
+  {
+   "tarih": "2026-12-09T17:11:06+03:00",
+   "baslik": "Kemer Belediyesi avukat alımı başvuruları için son gün yarın",
+   "dosya": "20261209-kemer-belediyesi-avukat-alimi-basvurulari-icin-son-gun-yarin-12c5f.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }

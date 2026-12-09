@@ -43,8 +43,8 @@ kaynak: Turizm Ekonomi
 kaynak_url: https://www.turizmekonomi.com/kaan-kavaloglu-antalyanin-ziyaretci-kaybi-daha-iyi-analiz-edilmeli
 bekleme:
   ilk: '2026-12-09T15:07:26+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T17:07:26+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T21:07:26+03:00'
   brief:
     ana_konu: Antalya turizm sektörü ve otel yatırımlarının genel görünümü
     olmasi_gereken:
