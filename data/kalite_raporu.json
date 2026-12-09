@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T16:16:22+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-11-29T16:46:25+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7024,57 +7009,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-09T16:37:01+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T03:04:02+03:00",
-   "baslik": "Gazipaşa Belediyesi personeline sağlık hizmetlerinde indirim sağlandı",
-   "dosya": "20261207-gazipasa-belediyesi-personeline-saglik-hizmetlerinde-indirim-d957d.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T03:04:02+03:00",
-   "baslik": "Gazipaşa ve Konyaaltı'nda öğrencilere su tasarrufu anlatıldı",
-   "dosya": "20261207-gazipasa-ve-konyaaltinda-ogrencilere-su-tasarrufu-anlatildi-8e124.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T03:04:02+03:00",
-   "baslik": "Muratpaşa'da Doğu Türkistan'ın tarihi ve kültürü anlatıldı",
-   "dosya": "20261207-muratpasada-dogu-turkistanin-tarihi-ve-kulturu-anlatildi-67242.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T03:04:02+03:00",
-   "baslik": "Süper Kupa finaline Antalya ev sahipliği yapacak",
-   "dosya": "20261207-super-kupa-finaline-antalya-ev-sahipligi-yapacak-32002.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T03:34:04+03:00",
-   "baslik": "Antalyaspor'da maaşlar ödendi, gözler 12 Aralık gecesinde",
-   "dosya": "20261207-antalyasporda-maaslar-odendi-gozler-12-aralik-gecesinde-c13cc.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T03:34:04+03:00",
-   "baslik": "Gazipaşa Belediyesi personeline sağlık hizmetlerinde indirim sağlandı",
-   "dosya": "20261207-gazipasa-belediyesi-personeline-saglik-hizmetlerinde-indirim-d957d.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-08T03:34:04+03:00",
    "baslik": "Gazipaşa ve Konyaaltı'nda öğrencilere su tasarrufu anlatıldı",
@@ -11526,6 +11478,117 @@
    "tarih": "2026-12-09T16:07:17+03:00",
    "baslik": "Antalyaspor'da mali kriz büyüyor: İhtar çeken futbolcu sayısı 12 oldu",
    "dosya": "20261209-antalyasporda-mali-kriz-buyuyor-ihtar-ceken-futbolcu-sayisi-6d603.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:07)"
+  },
+  {
+   "tarih": "2026-12-09T16:37:37+03:00",
+   "baslik": "Alanya Üniversitesi ile Kazakistan'daki yüksekokul arasında protokol",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanya-universitesinden-kazakistan-ile-akademik-is-birligi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Universitesi → Üniversitesi",
+     "spot: Universitesi → Üniversitesi",
+     "spot: egitim → eğitim",
+     "spot: is → iş",
+     "metin: Universitesi → Üniversitesi",
+     "metin: Iliskiler → İlişkiler",
+     "metin: Egitim → Eğitim",
+     "metin: Ici → İçi",
+     "metin: Egitim → Eğitim",
+     "metin: aldi → aldı",
+     "metin: Universitesi → Üniversitesi",
+     "metin: is → iş",
+     "metin: protokolu → protokolü",
+     "metin: ögrenci → öğrenci",
+     "metin: ögrencilerin → öğrencilerin",
+     "metin: egitim → eğitim",
+     "metin: ayrica → ayrıca",
+     "metin: Universitesi → Üniversitesi",
+     "metin: Hemserilik → Hemşirelik",
+     "metin: egitim → eğitim",
+     "metin: Turk → Türk",
+     "etiket: Alanya Universitesi → Alanya Üniversitesi"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261209-alanya-universitesi-ile-kazakistandaki-yuksekokul-arasinda-cd064.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-09T16:39:39+03:00",
+   "baslik": "Alanya taksicilerinin kulübe talebi belediyeye iletildi",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-taksicilerin-kulube-sorunu-belediyeye-iletildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+   },
+   "dosya": "karantina/haber/20261209-alanya-taksicilerinin-kulube-talebi-belediyeye-iletildi-aff8c.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-09T16:39:48+03:00",
+   "baslik": "Türkan Saylan'ın anısı Antalya'da özel programla yaşatılacak",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/turkan-saylanin-anisi-antalyada-yeniden-yasatilacak/390987",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "baslik: kesme işareti tek karaktere indirildi",
+     "metin: kesme işareti tek karaktere indirildi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261209-turkan-saylanin-anisi-antalyada-ozel-programla-yasatilacak-92a30.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "b31fbd37d919932e",
+    "puan": 8,
+    "gerekce": "Brief'teki konser salonu, sahne ve müzisyen unsurlarını net bir şekilde yansıtıyor.",
+    "gorunen": "Konser salonunda sahne alan orkestra şefi ve müzisyenler",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-09T16:40:08+03:00",
+   "baslik": "Alanya'nın efeleri öğrencilerden büyük ilgi gördü",
+   "dosya": "20261209-alanyanin-efeleri-ogrencilerden-buyuk-ilgi-gordu-e0e82.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:37)"
+  },
+  {
+   "tarih": "2026-12-09T16:40:08+03:00",
+   "baslik": "Antalya genelindeki belediye dosyaları ve yolsuzluk iddiaları",
+   "dosya": "20261209-antalya-genelindeki-belediye-dosyalari-ve-yolsuzluk-ada84.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:14)"
+  },
+  {
+   "tarih": "2026-12-09T16:40:08+03:00",
+   "baslik": "Mert7 steakhouse çalışanlarından maaş ve tazminat eylemi",
+   "dosya": "20261209-mert7-steakhouse-calisanlarindan-maas-ve-tazminat-eylemi-e30a0.md",
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 20:07)"
