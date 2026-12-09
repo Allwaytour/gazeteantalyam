@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/antalya/antalyada-10-derece-hava-sicakliginda-20-derecelik-denize-girdiler/390975
 bekleme:
   ilk: '2026-12-09T14:06:22+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T16:06:22+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T20:06:22+03:00'
   brief:
     ana_konu: Antalya'da kış aylarında denize giren vatandaşlar
     olmasi_gereken:

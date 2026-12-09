@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T15:46:22+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.67,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-11-29T16:16:22+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7026,33 +7011,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-09T16:07:12+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T02:03:57+03:00",
-   "baslik": "Antalyaspor'da Kenneth Paal sözleşmesini feshederek Hollanda'ya gitti",
-   "dosya": "20261207-antalyasporda-kenneth-paal-sozlesmesini-feshederek-dc68e.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:34)"
-  },
-  {
-   "tarih": "2026-12-08T02:33:45+03:00",
-   "baslik": "Gazipaşa Belediyesi personeline sağlık hizmetlerinde indirim sağlandı",
-   "dosya": "20261207-gazipasa-belediyesi-personeline-saglik-hizmetlerinde-indirim-d957d.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T02:33:45+03:00",
-   "baslik": "Süper Kupa finaline Antalya ev sahipliği yapacak",
-   "dosya": "20261207-super-kupa-finaline-antalya-ev-sahipligi-yapacak-32002.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-08T03:04:02+03:00",
    "baslik": "Gazipaşa Belediyesi personeline sağlık hizmetlerinde indirim sağlandı",
@@ -11531,6 +11505,30 @@
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
    }
+  },
+  {
+   "tarih": "2026-12-09T16:07:17+03:00",
+   "baslik": "Antalya'da 10 derecelik havada 20 derecelik denize girdiler",
+   "dosya": "20261209-antalyada-10-derecelik-havada-20-derecelik-denize-girdiler-c30f8.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:06)"
+  },
+  {
+   "tarih": "2026-12-09T16:07:17+03:00",
+   "baslik": "Antalya'da soğuk havaya rağmen kar manzaralı deniz keyfi",
+   "dosya": "20261209-antalyada-soguk-havaya-ragmen-kar-manzarali-deniz-keyfi-d3ea4.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 19:39)"
+  },
+  {
+   "tarih": "2026-12-09T16:07:17+03:00",
+   "baslik": "Antalyaspor'da mali kriz büyüyor: İhtar çeken futbolcu sayısı 12 oldu",
+   "dosya": "20261209-antalyasporda-mali-kriz-buyuyor-ihtar-ceken-futbolcu-sayisi-6d603.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:07)"
   }
  ]
 }

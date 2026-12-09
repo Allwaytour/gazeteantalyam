@@ -41,8 +41,8 @@ kaynak: İhlas Haber Ajansı
 kaynak_url: https://www.iha.com.tr/antalya-haberleri/antalyada-kar-manzarali-deniz-keyfi-denizin-sicakligi-hava-sicakligini-ikiye-katladi-528614583
 bekleme:
   ilk: '2026-12-09T13:39:04+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T15:39:04+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T19:39:04+03:00'
   brief:
     ana_konu: Antalya'da soğuk havada kar manzaralı denize girilmesi
     olmasi_gereken:
