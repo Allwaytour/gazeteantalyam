@@ -2,8 +2,6 @@
 title: Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi
 date: '2026-12-08T19:35:00+03:00'
 ozet: Antalya Sanayici ve İş İnsanları Derneği tarafından düzenlenen 24. Girişimcilik Günleri'nde yılın girişimcileri ve başarılı iş fikirleri ödüllerine kavuştu.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -18,24 +16,31 @@ gorsel_sinif: odeme
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: gercek
 gorsel_secim:
-  tur: kategori
+  tur: gercek
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Kürsüde konuşma yapan bir yetkili ve ANSİAD Girişimcilik Günleri logosu
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 10/10: Haberin birebir resmî tören fotoğrafıdır, etkinlik logosu ve kürsü net olarak görülmektedir.'
+  surum: b2
   konu_imza: b8a07782f074
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/kurum/a3a62e929964d310.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 10
+    esik: 7
+    gerekce: Haberin birebir resmî tören fotoğrafıdır, etkinlik logosu ve kürsü net olarak görülmektedir.
+    tarih: '2026-12-09T11:16:18+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -43,31 +48,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/iste-antalyada-2026nin-girisimcileri-ansiad-yilin-girisimcilerini-odullendirdi
-bekleme:
-  ilk: '2026-12-08T21:36:20+03:00'
-  deneme: 1
-  sonraki: '2026-12-09T03:36:20+03:00'
-  brief:
-    ana_konu: ANSİAD 24. Girişimcilik Günleri ödül töreni
-    olmasi_gereken:
-    - ödül plaketi
-    - tören sahnesi
-    varliklar:
-    - ad: ANSİAD
-      tur: kurum
-    kacinilacaklar:
-    - siyasi parti flaması
-    - kalabalık ve karmaşık arka plan
-    sorgular_en:
-    - award ceremony
-    - business award presentation
-    sorgular_tr:
-    - ödül töreni
-    - plaket takdimi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796747700
+gorsel: /images/kurum/a3a62e929964d310.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 30%
 ---
 Antalya Sanayici ve İş İnsanları Derneği (ANSİAD) tarafından bu yıl 24'üncüsü gerçekleştirilen Girişimcilik Günleri, düzenlenen ödül töreniyle tamamlandı. Etkinlik kapsamında farklı kategorilerde yılın girişimcileri belirlenirken, genç yeteneklerin iş fikirleri de ödüllendirildi.
 
