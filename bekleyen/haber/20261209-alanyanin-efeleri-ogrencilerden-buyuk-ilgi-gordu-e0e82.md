@@ -43,8 +43,8 @@ kaynak: www.alanyagazetesi.com.tr
 kaynak_url: https://www.alanyagazetesi.com.tr/alanya-nin-efeleri-bu-kez-kargicak-ortaokulu-nda-4470
 bekleme:
   ilk: '2026-12-09T14:37:40+03:00'
-  deneme: 1
-  sonraki: '2026-12-09T20:37:40+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T02:37:40+03:00'
   brief:
     ana_konu: Alanya Belediyespor voleybol takımının okul ziyareti ve öğrencilere söyleşisi
     olmasi_gereken:

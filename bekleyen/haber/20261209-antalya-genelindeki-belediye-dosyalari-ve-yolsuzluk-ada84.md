@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyanin-yolsuzluk-karnesi-milyonluk-dosyalar-agir-iddialar/390960
 bekleme:
   ilk: '2026-12-09T14:14:01+03:00'
-  deneme: 1
-  sonraki: '2026-12-09T20:14:01+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T02:14:01+03:00'
   brief:
     ana_konu: Antalya'daki belediye yolsuzluk soruşturmaları ve yargı süreçleri
     olmasi_gereken:

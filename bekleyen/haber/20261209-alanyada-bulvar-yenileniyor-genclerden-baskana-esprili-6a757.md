@@ -42,8 +42,8 @@ kaynak: www.mansetalanya.com
 kaynak_url: https://www.mansetalanya.com/genclerden-ozcelike-esprili-gonderme-biz-telefonlari-siz-alanyayi-guncelliyorsunuz
 bekleme:
   ilk: '2026-12-09T18:39:49+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T20:39:49+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T00:39:49+03:00'
   brief:
     ana_konu: Alanya'da Ahmet Tokuş Bulvarı'nda yürütülen altyapı ve yol yenileme çalışmaları
     olmasi_gereken:
