@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T05:45:31+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-11-29T06:15:30+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7015,68 +7002,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-09T06:05:58+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-07T13:38:05+03:00",
-   "baslik": "Alanya'da inşaat başvurularında büyük düşüş",
-   "dosya": "20261207-alanyada-insaat-basvurularinda-buyuk-dusus-8bae8.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-07T13:38:05+03:00",
-   "baslik": "Antalya Mermerciler Odası'ndan esnaf için yapılandırma çağrısı",
-   "dosya": "20261207-antalya-mermerciler-odasindan-esnaf-icin-yapilandirma-76f68.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-07T13:38:05+03:00",
-   "baslik": "Dünyaca ünlü hentbolcü Katrine Lunde Kepez'de genç sporcularla buluştu",
-   "dosya": "20261207-dunyaca-unlu-hentbolcu-katrine-lunde-kepezde-genc-d0487.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:33)"
-  },
-  {
-   "tarih": "2026-12-07T13:38:05+03:00",
-   "baslik": "Manavgat'ta küçük kızdan güvenlik kamerasına gizli yardım işareti",
-   "dosya": "20261207-manavgatta-kucuk-kizdan-guvenlik-kamerasina-gizli-yardim-0d536.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-07T14:04:03+03:00",
-   "baslik": "Gazipaşa Belediyesi personeline sağlık hizmetlerinde indirim sağlandı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/gazipasa-belediyesinden-personele-yuzde-25-saglik-indirimi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261207-gazipasa-belediyesi-personeline-saglik-hizmetlerinde-indirim-d957d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-07T14:04:42+03:00",
-   "baslik": "Manavgat'ta küçük kızdan güvenlik kamerasına gizli yardım işareti",
-   "dosya": "20261207-manavgatta-kucuk-kizdan-guvenlik-kamerasina-gizli-yardim-0d536.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:32)"
-  },
   {
    "tarih": "2026-12-07T14:04:42+03:00",
    "baslik": "Yeni yılın simgesi kokina Antalya'da tezgahlarında yerini aldı",
@@ -11461,6 +11402,54 @@
    "tarih": "2026-12-09T05:36:22+03:00",
    "baslik": "Antalyasporlu futbolcu Arif Kocaman bahis soruşturmasında gözaltında",
    "dosya": "20261208-antalyasporlu-futbolcu-arif-kocaman-bahis-sorusturmasinda-8194d.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T06:06:14+03:00",
+   "baslik": "ABD'den İran yaptırımları: Antalya bağlantılı rus vatandaşı listede",
+   "dosya": "20261208-abdden-iran-yaptirimlari-antalya-baglantili-rus-vatandasi-06dac.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T06:06:14+03:00",
+   "baslik": "Alanya'da kamu kurumlarına ŞÖNİM hizmetleri tanıtıldı",
+   "dosya": "20261208-alanyada-kamu-kurumlarina-sonim-hizmetleri-tanitildi-b5a8f.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T06:06:14+03:00",
+   "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
+   "dosya": "20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T06:06:14+03:00",
+   "baslik": "Anfad'da Roma fotoğrafları sergilendi",
+   "dosya": "20261208-anfadda-roma-fotograflari-sergilendi-3d23d.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T06:06:14+03:00",
+   "baslik": "Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi",
+   "dosya": "20261208-ansiad-24-girisimcilik-gunleri-odul-toreniyle-sona-erdi-ef1d8.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T06:06:14+03:00",
+   "baslik": "Antalya'da palyatif bakım sempozyumu aralık ayında düzenlenecek",
+   "dosya": "20261208-antalyada-palyatif-bakim-sempozyumu-aralik-ayinda-7dafb.md",
    "deneme": 3,
    "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
    "durum": "hata; sonraki turda yeniden"
