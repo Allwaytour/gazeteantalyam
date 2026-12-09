@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T14:16:20+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-11-29T14:46:13+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7023,57 +7008,31 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.33,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-09T14:36:39+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 4,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 3,
+    "kurum": 1
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Döşemealtı'nda sahnelenen doğaçlama tiyatro oyunu ilgi gördü",
+     "kaynak": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/yerel-haberler/antalya/dosemealtinda-kahkaha-tufani-2997571"
+    }
+   ],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T00:03:33+03:00",
-   "baslik": "Antalya'da orman yangını: Mangal ateşinden sıçrayan alevler söndürüldü",
-   "dosya": "20261207-antalyada-orman-yangini-mangal-atesinden-sicrayan-alevler-9cf48.md",
-   "deneme": 2,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-08T00:33:38+03:00",
-   "baslik": "Alanya'da apartman yangını paniği",
-   "dosya": "20261207-alanyada-apartman-yangini-panigi-5ef13.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-08T00:33:38+03:00",
-   "baslik": "Alanya'daki asayiş operasyonlarında bir kişi tutuklandı, iki sanığa hapis",
-   "dosya": "20261207-alanyadaki-asayis-operasyonlarinda-bir-kisi-tutuklandi-iki-a393f.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-08T00:33:38+03:00",
-   "baslik": "Antalya'da düzenlenen etkinlikte gönüllülük bilincine dikkat çekildi",
-   "dosya": "20261207-antalyada-duzenlenen-etkinlikte-gonulluluk-bilincine-dikkat-9a407.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-08T00:33:38+03:00",
-   "baslik": "Antgiad genç iş insanları kongresi'ne katıldı",
-   "dosya": "20261207-antgiad-genc-is-insanlari-kongresine-katildi-7cc4d.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-08T00:33:38+03:00",
-   "baslik": "Melih Dipova Türsid başkanlığına yeniden seçildi",
-   "dosya": "20261207-melih-dipova-tursid-baskanligina-yeniden-secildi-89da1.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:11)"
-  },
   {
    "tarih": "2026-12-08T00:33:38+03:00",
    "baslik": "Yeni yılın simgesi kokina Antalya'da tezgahlarında yerini aldı",
@@ -11395,6 +11354,118 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 18:08)"
+  },
+  {
+   "tarih": "2026-12-09T14:37:30+03:00",
+   "baslik": "Alanya'nın efeleri öğrencilerden büyük ilgi gördü",
+   "kaynak": "www.alanyagazetesi.com.tr",
+   "kaynak_url": "https://www.alanyagazetesi.com.tr/alanya-nin-efeleri-bu-kez-kargicak-ortaokulu-nda-4470",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Efeleri → efeleri",
+     "metin: kazandırdığı → kazandıirdığı"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261209-alanyanin-efeleri-ogrencilerden-buyuk-ilgi-gordu-e0e82.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-09T14:38:44+03:00",
+   "baslik": "Çandır: 45 milyar dolarlık ekonomiye sahip Antalya ürettiği değerin karşılığını alamıyor",
+   "kaynak": "Ekonomi Gazetesi",
+   "kaynak_url": "https://www.ekonomigazetesi.com/sehirler/candir-antalya-45-milyar-dolarlik-ekonomiye-sahip-ancak-urettigi-degerin-karsiligini-alamiyor-94123",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261209-candir-45-milyar-dolarlik-ekonomiye-sahip-antalya-urettigi-06745.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "1cbf07caee8dc826",
+    "puan": 8,
+    "gerekce": "Haberin tarım ve üretim potansiyeli vurgusuyla doğrudan örtüşüyor, kaliteli bir tarım görseli sunuyor.",
+    "gorunen": "Dalında olgunlaşan taze domatesler",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-09T14:39:41+03:00",
+   "baslik": "Kepez'de ara sokaklarda yol yenileme çalışmaları sürüyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/kepez/kepezde-ara-sokaklara-asfalt-dokunusu/390976",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "spot: bozulun → bozulan"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261209-kepezde-ara-sokaklarda-yol-yenileme-calismalari-suruyor-9de4a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "88677e53f44c8416",
+    "puan": 10,
+    "gerekce": "Haberin birebir gerçek olayından çekilmiş resmî kaynak görselidir, yol çalışmasını ve iş makinelerini net olarak göstermektedir.",
+    "gorunen": "Kepez'deki yol yapım çalışmalarında görev yapan iş makineleri ve hafriyat kamyonu",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-09T14:39:57+03:00",
+   "baslik": "Döşemealtı'nda sahnelenen doğaçlama tiyatro oyunu ilgi gördü",
+   "kaynak": "DHA | Demirören Haber Ajansı",
+   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/dosemealtinda-kahkaha-tufani-2997571",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261209-dosemealtinda-sahnelenen-dogaclama-tiyatro-oyunu-ilgi-gordu-e7fdd.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "1fcb7206cca06400",
+    "puan": 8,
+    "gerekce": "Tiyatro sahnesini ve oyuncuları net şekilde gösteriyor, haberle doğrudan uyumlu.",
+    "gorunen": "Sahnede performans sergileyen tiyatro oyuncuları",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-09T14:40:41+03:00",
+   "baslik": "Eğitim Sen Antalya Şube Başkanı Öztürk'ten 2026 yılı eğitim değerlendirmesi",
+   "dosya": "20261209-egitim-sen-antalya-sube-baskani-ozturkten-2026-yili-egitim-e1cdf.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-09T14:40:41+03:00",
+   "baslik": "İstanbul'daki kurşunlama olaylarına yönelik Antalya'da operasyon",
+   "dosya": "20261209-istanbuldaki-kursunlama-olaylarina-yonelik-antalyada-f549e.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 18:37)"
   }
  ]
 }

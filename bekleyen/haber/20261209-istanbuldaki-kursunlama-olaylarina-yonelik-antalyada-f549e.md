@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/istanbulda-12-kursunlama-olayina-karistilar-izleri-antalyada-cikti-3-gozalti/390963
 bekleme:
   ilk: '2026-12-09T12:37:57+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T14:37:57+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T18:37:57+03:00'
   brief:
     ana_konu: Suç örgütüne yönelik polis operasyonu
     olmasi_gereken:
