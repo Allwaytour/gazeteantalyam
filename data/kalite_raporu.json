@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-30T01:17:07+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-11-30T01:47:04+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7022,76 +7009,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-10T02:07:38+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 3,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T11:36:23+03:00",
-   "baslik": "Gazipaşa ve Konyaaltı'nda öğrencilere su tasarrufu anlatıldı",
-   "dosya": "20261207-gazipasa-ve-konyaaltinda-ogrencilere-su-tasarrufu-anlatildi-8e124.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-08T11:36:23+03:00",
-   "baslik": "Manavgat'ta yardım işareti yapan çocuk Karaman'da bulundu",
-   "dosya": "20261207-manavgatta-yardim-isareti-yapan-cocuk-karamanda-bulundu-8a160.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:36)"
-  },
-  {
-   "tarih": "2026-12-08T12:05:09+03:00",
-   "baslik": "Özel çocuklar ASSİM bahçesinde fidan dikti",
-   "kaynak": "www.antalyabihaber.com",
-   "kaynak_url": "https://www.antalyabihaber.com/ozel-cocuklarin-fidanlari-assim-bahcesinde-buyuyecek",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: Belediyesinin → Belediyesi'nin",
-     "metin: Belediyesinin → Belediyesi'nin"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261208-ozel-cocuklar-assim-bahcesinde-fidan-dikti-180ed.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "7394c2986a03ceda",
-    "puan": 10,
-    "gerekce": "Haberin gerçek etkinlik fotoğraflarıdır, konuyu ve kişileri eksiksiz yansıtmaktadır.",
-    "gorunen": "Özel çocuklar ve gençler çimenlik alanda fidan dikim etkinliğinde bir arada",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-08T12:05:52+03:00",
-   "baslik": "Alanya'da fırtına ağaçları devirdi ve suları dondurdu",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-firtina-agaclari-yerle-bir-etti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261208-alanyada-firtina-agaclari-devirdi-ve-sulari-dondurdu-2badd.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "a327e5c3e0867957",
-    "puan": 7,
-    "gerekce": "Fırtınanın devirdiği ağaç konusunu başarıyla yansıtıyor, ancak ortam biraz yeşil ve yaz hissi verebiliyor.",
-    "gorunen": "Yolu kapatacak şekilde devrilmiş ağaçlar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-08T12:06:11+03:00",
    "baslik": "Alanya'da gece saatlerinde hava sıcaklığı sıfırın altına düşecek",
@@ -12044,6 +11977,38 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 04:38)"
+  },
+  {
+   "tarih": "2026-12-10T02:07:55+03:00",
+   "baslik": "Antalya-Konya yolundaki iyileştirme çalışmaları için şantiye kuruldu",
+   "dosya": "20261209-antalya-konya-yolundaki-iyilestirme-calismalari-icin-santiye-50434.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:07)"
+  },
+  {
+   "tarih": "2026-12-10T02:07:55+03:00",
+   "baslik": "Antalya'da soğuk havaya rağmen kar manzaralı deniz keyfi",
+   "dosya": "20261209-antalyada-soguk-havaya-ragmen-kar-manzarali-deniz-keyfi-d3ea4.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-10T02:07:55+03:00",
+   "baslik": "Antalyaspor'da mali kriz büyüyor: İhtar çeken futbolcu sayısı 12 oldu",
+   "dosya": "20261209-antalyasporda-mali-kriz-buyuyor-ihtar-ceken-futbolcu-sayisi-6d603.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-10T02:07:55+03:00",
+   "baslik": "Mert7 steakhouse çalışanlarından maaş ve tazminat eylemi",
+   "dosya": "20261209-mert7-steakhouse-calisanlarindan-maas-ve-tazminat-eylemi-e30a0.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
