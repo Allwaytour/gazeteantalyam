@@ -45,8 +45,8 @@ kaynak: Manşet Alanya
 kaynak_url: https://www.mansetalanya.com/alanyada-ortak-akla-yapay-zeka-da-katildi
 bekleme:
   ilk: '2026-12-09T12:08:35+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T14:08:35+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T18:08:35+03:00'
   brief:
     ana_konu: Alanya Kent Konseyi toplantısı ve yapay zeka projesi tanıtımı
     olmasi_gereken:

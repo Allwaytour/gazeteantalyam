@@ -1,22 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T13:46:11+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1,
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-11-29T14:16:20+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7024,62 +7008,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-09T14:13:21+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.33,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-07T23:09:07+03:00",
-   "baslik": "Süper Kupa finaline Antalya ev sahipliği yapacak",
-   "dosya": "20261207-super-kupa-finaline-antalya-ev-sahipligi-yapacak-32002.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:32)"
-  },
-  {
-   "tarih": "2026-12-07T23:34:04+03:00",
-   "baslik": "Antalyaspor'da Kenneth Paal sözleşmesini feshederek Hollanda'ya gitti",
-   "kaynak": "Antalyam.com",
-   "kaynak_url": "https://antalyam.com/detay/paal-hollandaya-gitti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin:   → -"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261207-antalyasporda-kenneth-paal-sozlesmesini-feshederek-dc68e.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-07T23:34:43+03:00",
-   "baslik": "Dünyaca ünlü hentbolcü Katrine Lunde Kepez'de genç sporcularla buluştu",
-   "dosya": "20261207-dunyaca-unlu-hentbolcu-katrine-lunde-kepezde-genc-d0487.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-07T23:34:43+03:00",
-   "baslik": "Sillyon Antik Kenti'nin 950 metrelik caddesi konferansta ele alınacak",
-   "dosya": "20261207-sillyon-antik-kentinin-950-metrelik-caddesi-konferansta-ele-a0f27.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:04)"
-  },
-  {
-   "tarih": "2026-12-07T23:34:43+03:00",
-   "baslik": "Yeni yılın simgesi kokina Antalya'da tezgahlarında yerini aldı",
-   "dosya": "20261207-yeni-yilin-simgesi-kokina-antalyada-tezgahlarinda-yerini-34c28.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:03)"
-  },
   {
    "tarih": "2026-12-08T00:03:33+03:00",
    "baslik": "Antalya'da orman yangını: Mangal ateşinden sıçrayan alevler söndürüldü",
@@ -11347,6 +11293,108 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 18:07)"
+  },
+  {
+   "tarih": "2026-12-09T14:13:36+03:00",
+   "baslik": "Antalya genelindeki belediye dosyaları ve yolsuzluk iddiaları",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyanin-yolsuzluk-karnesi-milyonluk-dosyalar-agir-iddialar/390960",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261209-antalya-genelindeki-belediye-dosyalari-ve-yolsuzluk-ada84.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-09T14:14:09+03:00",
+   "baslik": "Antalya'da kişi başına düşen gayrisafi yurt içi hasıla açıklandı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-kisi-basina-gelir-belli-oldu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261209-antalyada-kisi-basina-dusen-gayrisafi-yurt-ici-hasila-07b79.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "23d790ec86ef0cb0",
+    "puan": 9,
+    "gerekce": "Haberin konusuna tam uygun olarak net Türk lirası banknotlarını gösteriyor.",
+    "gorunen": "Türk lirası banknot deste",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-09T14:14:23+03:00",
+   "baslik": "TÜİK verilerine göre Antalya'nın ekonomik büyüklükteki yeri açıklandı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/ekonomi/tuikin-ekonomi-haritasinda-antalyanin-yeri-dikkat-cekti/390959",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261209-tuik-verilerine-gore-antalyanin-ekonomik-buyuklukteki-yeri-24cdf.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "b8ba947887410a6a",
+    "puan": 8,
+    "gerekce": "Haberin ekonomi verileri ve grafik temasına çok uygun, okuru yanıltmıyor.",
+    "gorunen": "Ekran üzerinde finansal piyasa ve borsa grafik verileri yer alıyor.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-09T14:15:19+03:00",
+   "baslik": "Antalya'da Mevlana'nın 753. vuslat yıldönümü için Şeb-i Arus töreni düzenlenecek",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyada-seb-i-arus-bulusmasi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Vuslat → vuslat",
+     "baslik: Yıldönümü → yıldönümü"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261209-antalyada-mevlananin-753-vuslat-yildonumu-icin-seb-i-arus-290c8.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a96a706f9f0d71ec",
+    "puan": 8,
+    "gerekce": "Şeb-i Arus töreni haberini semazen görseliyle doğrudan ve başarılı şekilde destekliyor.",
+    "gorunen": "Semazen kıyafetli bir kişi kollarını açmış dua ediyor.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-09T14:17:30+03:00",
+   "baslik": "Alanya Kent Konseyi toplantısında yapay zeka destekli turizm projesi tanıtıldı",
+   "dosya": "20261209-alanya-kent-konseyi-toplantisinda-yapay-zeka-destekli-turizm-0de58.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 18:08)"
   }
  ]
 }
