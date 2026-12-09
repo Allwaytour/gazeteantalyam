@@ -40,8 +40,8 @@ kaynak: Bölge Gündemi
 kaynak_url: https://www.bolgegundemi.com/antalya/alanyada-sma-tip-1-hastasi-esila-deniz-icin-annesinden-yardim-cagrisi-255264.html
 bekleme:
   ilk: '2026-12-09T19:10:53+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T01:10:53+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T07:10:53+03:00'
   brief:
     ana_konu: SMA hastası çocuk için yapılan yardım çağrısı haberi.
     olmasi_gereken:

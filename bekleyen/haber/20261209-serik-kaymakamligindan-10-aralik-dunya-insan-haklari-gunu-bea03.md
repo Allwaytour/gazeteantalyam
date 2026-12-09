@@ -41,8 +41,8 @@ kaynak: Serik Postası Gazetesi
 kaynak_url: https://serikpostasi.com/haber/serik-kaymakamligindan-10-aralik-dunya-insan-haklari-gunu-mesaji-9469
 bekleme:
   ilk: '2026-12-09T22:38:43+03:00'
-  deneme: 0
-  sonraki: '2026-12-10T00:38:43+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T04:38:43+03:00'
   brief:
     ana_konu: Serik Kaymakamlığı'nın Dünya İnsan Hakları Günü mesajı
     olmasi_gereken:
