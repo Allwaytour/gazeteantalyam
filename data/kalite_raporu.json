@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T11:15:53+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-11-29T11:28:07+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7024,81 +7009,24 @@
    ],
    "ort_gorsel_puani": 8.67,
    "islenen": 10
+  },
+  {
+   "tarih": "2026-12-09T11:36:28+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 5,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-07T20:38:41+03:00",
-   "baslik": "Alanya'da apartman yangını paniği",
-   "dosya": "20261207-alanyada-apartman-yangini-panigi-5ef13.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-07T20:38:41+03:00",
-   "baslik": "Alanya'daki asayiş operasyonlarında bir kişi tutuklandı, iki sanığa hapis",
-   "dosya": "20261207-alanyadaki-asayis-operasyonlarinda-bir-kisi-tutuklandi-iki-a393f.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-07T20:38:41+03:00",
-   "baslik": "Antalya'da 7 güzergah kış tedbirleri kapsamında ulaşıma kapatılıyor",
-   "dosya": "20261207-antalyada-7-guzergah-kis-tedbirleri-kapsaminda-ulasima-c61d8.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-07T21:11:19+03:00",
-   "baslik": "Akseki'nin yüksek kesimlerinde kapanan mahalle yolları açıldı",
-   "dosya": "20261207-aksekinin-yuksek-kesimlerinde-kapanan-mahalle-yollari-acildi-0f138.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-07T21:11:19+03:00",
-   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
-   "dosya": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-07T21:11:19+03:00",
-   "baslik": "Alanya hayvan nakliyesi esnafına ek süre tanındı",
-   "dosya": "20261207-alanya-hayvan-nakliyesi-esnafina-ek-sure-tanindi-59112.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-07T21:11:19+03:00",
-   "baslik": "Alanya'da apartman yangını paniği",
-   "dosya": "20261207-alanyada-apartman-yangini-panigi-5ef13.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-07T21:11:19+03:00",
-   "baslik": "Alanya'daki asayiş operasyonlarında bir kişi tutuklandı, iki sanığa hapis",
-   "dosya": "20261207-alanyadaki-asayis-operasyonlarinda-bir-kisi-tutuklandi-iki-a393f.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-07T21:11:19+03:00",
-   "baslik": "Antalya'da düzenlenen etkinlikte gönüllülük bilincine dikkat çekildi",
-   "dosya": "20261207-antalyada-duzenlenen-etkinlikte-gonulluluk-bilincine-dikkat-9a407.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-07T21:38:59+03:00",
    "baslik": "Antalya'da hava sıcaklıkları yükselişe geçiyor",
@@ -11209,6 +11137,118 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-09T11:36:42+03:00",
+   "baslik": "Çalışanlardan sendikalara aidat indirimi ve mali şeffaflık çağrısı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/sendikalara-aidat-resti-yuzde-30a-dusurun",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "etiket: sendika → Sendika"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261209-calisanlardan-sendikalara-aidat-indirimi-ve-mali-seffaflik-bce35.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-09T11:38:27+03:00",
+   "baslik": "Alanya'da marketten hırsızlık yaptığı iddia edilen şüpheli serbest bırakıldı",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-market-hirsizligi-iddiasi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261209-alanyada-marketten-hirsizlik-yaptigi-iddia-edilen-supheli-d29f8.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "8cf31d677636bb1c",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan süpermarket reyonunu ve iç mekanını net şekilde gösteriyor, kurallara uygun.",
+    "gorunen": "Market reyonları ve ürünler",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-09T11:41:40+03:00",
+   "baslik": "Antalya turizminde maliyet baskısı: Kur desteği ve yenileme kredisi talebi",
+   "kaynak": "Antalya Hürses",
+   "kaynak_url": "https://www.antalyahurses.com/turizmde-rekabet-gucu-tehlikede/562644",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261209-antalya-turizminde-maliyet-baskisi-kur-destegi-ve-yenileme-dda79.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-09T11:42:51+03:00",
+   "baslik": "Antalya OSB'de üretim gücü ve sanayicilerin talepleri değerlendirildi",
+   "dosya": "20261208-antalya-osbde-uretim-gucu-ve-sanayicilerin-talepleri-720f8.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-09T11:42:51+03:00",
+   "baslik": "Antalya'da anne ve baba adaylarına yönelik eğitim programı düzenlendi",
+   "dosya": "20261208-antalyada-anne-ve-baba-adaylarina-yonelik-egitim-programi-5888d.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-09T11:42:51+03:00",
+   "baslik": "Antalya'da kamu yöneticilerine iş teftişi ve çalışma mevzuatı eğitimi",
+   "dosya": "20261208-antalyada-kamu-yoneticilerine-is-teftisi-ve-calisma-mevzuati-66e9d.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-09T11:42:51+03:00",
+   "baslik": "Antalya'da palyatif bakım sempozyumu aralık ayında düzenlenecek",
+   "dosya": "20261208-antalyada-palyatif-bakim-sempozyumu-aralik-ayinda-7dafb.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-09T11:42:51+03:00",
+   "baslik": "Antalyasporlu futbolcu Arif Kocaman bahis soruşturmasında gözaltında",
+   "dosya": "20261208-antalyasporlu-futbolcu-arif-kocaman-bahis-sorusturmasinda-8194d.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-09T11:42:51+03:00",
+   "baslik": "Bakü-Antalya uçuşlarında THY ve AZAL iş birliği dönemi",
+   "dosya": "20261208-baku-antalya-ucuslarinda-thy-ve-azal-is-birligi-donemi-8b68a.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:05)"
   }
  ]
 }

@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/baku-antalya-hattinda-yeni-donem-thy-ve-azal-ortak-ucusa-basladi/390933
 bekleme:
   ilk: '2026-12-08T22:05:51+03:00'
-  deneme: 1
-  sonraki: '2026-12-09T04:05:51+03:00'
+  deneme: 2
+  sonraki: '2026-12-09T10:05:51+03:00'
   brief:
     ana_konu: THY ve AZAL'ın Bakü-Antalya ortak uçuş anlaşması
     olmasi_gereken:
