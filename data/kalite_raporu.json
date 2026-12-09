@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T08:15:45+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-11-29T08:45:50+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7015,100 +7002,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-09T08:36:09+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-07T16:34:13+03:00",
-   "baslik": "Kaleiçi'ndeki ruhsat iptallerine hukukçu Cengizhan Gökgöz'den tepki",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/kaleicinde-ruhsat-iptaline-hukukcu-gokgozden-tepki-minareye-kulah-giydirdiler/390842",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261207-kaleicindeki-ruhsat-iptallerine-hukukcu-cengizhan-gokgozden-8c35a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "729c9f25c47b204b",
-    "puan": 9,
-    "gerekce": "Kaleiçi'nin tarihi dokusunu, marinasını ve mimarisini kusursuz şekilde yansıtıyor. Haber için oldukça uygun.",
-    "gorunen": "Antalya Kaleiçi yat limanı ve tarihi evler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-07T16:35:46+03:00",
-   "baslik": "Alanya'daki geniş mera alanı için tahsis süreci başlatıldı",
-   "kaynak": "Manşet Alanya",
-   "kaynak_url": "https://www.mansetalanya.com/mahmutlarda-70-futbol-sahasi-buyuklugundeki-mera-alanya-belediyesine-tahsis-ediliyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261207-alanyadaki-genis-mera-alani-icin-tahsis-sureci-baslatildi-69b68.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "422e80a3cb666269",
-    "puan": 7,
-    "gerekce": "Mera ve boş arazi tanımına uygun açık otlak alanı gösteriyor.",
-    "gorunen": "Yeşil çayırlar ve tek ağacın bulunduğu açık kırsal alan manzarası",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-07T16:37:00+03:00",
-   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanya-esnafinin-sorunlari-sgkya-iletildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-07T16:37:32+03:00",
-   "baslik": "Gazipaşa ve Konyaaltı'nda öğrencilere su tasarrufu anlatıldı",
-   "dosya": "20261207-gazipasa-ve-konyaaltinda-ogrencilere-su-tasarrufu-anlatildi-8e124.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:33)"
-  },
-  {
-   "tarih": "2026-12-07T16:37:32+03:00",
-   "baslik": "Muratpaşa'da Doğu Türkistan'ın tarihi ve kültürü anlatıldı",
-   "dosya": "20261207-muratpasada-dogu-turkistanin-tarihi-ve-kulturu-anlatildi-67242.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:35)"
-  },
-  {
-   "tarih": "2026-12-07T16:37:32+03:00",
-   "baslik": "Süper Kupa finaline Antalya ev sahipliği yapacak",
-   "dosya": "20261207-super-kupa-finaline-antalya-ev-sahipligi-yapacak-32002.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:32)"
-  },
   {
    "tarih": "2026-12-07T17:03:16+03:00",
    "baslik": "Antalya'da kadına yönelik şiddet olaylarının ardından barodan gerçek adalet çağrısı",
@@ -11264,6 +11173,54 @@
    "tarih": "2026-12-09T08:06:36+03:00",
    "baslik": "Antalya'da palyatif bakım sempozyumu aralık ayında düzenlenecek",
    "dosya": "20261208-antalyada-palyatif-bakim-sempozyumu-aralik-ayinda-7dafb.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T08:36:26+03:00",
+   "baslik": "ABD'den İran yaptırımları: Antalya bağlantılı rus vatandaşı listede",
+   "dosya": "20261208-abdden-iran-yaptirimlari-antalya-baglantili-rus-vatandasi-06dac.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T08:36:26+03:00",
+   "baslik": "Alanya'da kamu kurumlarına ŞÖNİM hizmetleri tanıtıldı",
+   "dosya": "20261208-alanyada-kamu-kurumlarina-sonim-hizmetleri-tanitildi-b5a8f.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T08:36:26+03:00",
+   "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
+   "dosya": "20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T08:36:26+03:00",
+   "baslik": "Anfad'da Roma fotoğrafları sergilendi",
+   "dosya": "20261208-anfadda-roma-fotograflari-sergilendi-3d23d.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T08:36:26+03:00",
+   "baslik": "Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi",
+   "dosya": "20261208-ansiad-24-girisimcilik-gunleri-odul-toreniyle-sona-erdi-ef1d8.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T08:36:26+03:00",
+   "baslik": "Antalya iş dünyasından Bakan Ersoy'a ziyaret",
+   "dosya": "20261208-antalya-is-dunyasindan-bakan-ersoya-ziyaret-7b78d.md",
    "deneme": 3,
    "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
    "durum": "hata; sonraki turda yeniden"
