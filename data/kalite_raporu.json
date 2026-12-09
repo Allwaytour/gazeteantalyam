@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T11:28:07+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.67,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-11-29T11:46:01+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7024,115 +7009,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-09T12:06:24+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 4,
+   "gec_yayinlanan": 2,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 2,
+   "kaynak": {
+    "pixabay": 4
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.75,
+   "islenen": 10
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-07T21:38:59+03:00",
-   "baslik": "Antalya'da hava sıcaklıkları yükselişe geçiyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/turkiyede-soguk-hava-ne-zaman-kiriliyor-yeni-haftada-antalyada-termometre-kaci-gosterecek/390856",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
-   },
-   "dosya": "karantina/haber/20261207-antalyada-hava-sicakliklari-yukselise-geciyor-1b64c.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-07T21:39:06+03:00",
-   "baslik": "Akseki'nin yüksek kesimlerinde kapanan mahalle yolları açıldı",
-   "dosya": "20261207-aksekinin-yuksek-kesimlerinde-kapanan-mahalle-yollari-acildi-0f138.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-07T21:39:06+03:00",
-   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
-   "dosya": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-07T21:39:06+03:00",
-   "baslik": "Alanya hayvan nakliyesi esnafına ek süre tanındı",
-   "dosya": "20261207-alanya-hayvan-nakliyesi-esnafina-ek-sure-tanindi-59112.md",
-   "deneme": 1,
-   "sonuc": "seçildi (9/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-07T21:39:06+03:00",
-   "baslik": "Alanya'da apartman yangını paniği",
-   "dosya": "20261207-alanyada-apartman-yangini-panigi-5ef13.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-07T21:39:06+03:00",
-   "baslik": "Alanya'daki asayiş operasyonlarında bir kişi tutuklandı, iki sanığa hapis",
-   "dosya": "20261207-alanyadaki-asayis-operasyonlarinda-bir-kisi-tutuklandi-iki-a393f.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-07T21:39:06+03:00",
-   "baslik": "Antalya'da düzenlenen etkinlikte gönüllülük bilincine dikkat çekildi",
-   "dosya": "20261207-antalyada-duzenlenen-etkinlikte-gonulluluk-bilincine-dikkat-9a407.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:32)"
-  },
-  {
-   "tarih": "2026-12-07T22:09:29+03:00",
-   "baslik": "Melih Dipova Türsid başkanlığına yeniden seçildi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-ulasima-buyuk-guven-melih-dipova-yeniden-tursid-baskani/390860",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: oybirliğiyle → oy birliğiyle",
-     "metin: oybirliğiyle → oy birliğiyle"
-    ],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Melih Dipova TÜRSİD başkanlığına yeniden seçildi → Melih Dipova Türsid başkanlığına yeniden seçildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261207-melih-dipova-tursid-baskanligina-yeniden-secildi-89da1.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-07T22:11:43+03:00",
-   "baslik": "Akseki'nin yüksek kesimlerinde kapanan mahalle yolları açıldı",
-   "dosya": "20261207-aksekinin-yuksek-kesimlerinde-kapanan-mahalle-yollari-acildi-0f138.md",
-   "deneme": 1,
-   "sonuc": "seçildi (10/10, kurum)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-07T22:11:43+03:00",
-   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
-   "dosya": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:37)"
-  },
   {
    "tarih": "2026-12-07T22:11:43+03:00",
    "baslik": "Alanya'da apartman yangını paniği",
@@ -11249,6 +11143,140 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 10:05)"
+  },
+  {
+   "tarih": "2026-12-09T12:06:56+03:00",
+   "baslik": "Serik Belediyesi'nde yönetim ve yetki karmaşası iddiası",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/serik-belediyesinde-yonetim-krizi-iddiasi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261209-serik-belediyesinde-yonetim-ve-yetki-karmasasi-iddiasi-412b3.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-09T12:07:44+03:00",
+   "baslik": "Gazipaşa'da üreticilerden zirai dona karşı gece mesaisi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/gazipasa/gazipasada-muz-ve-avokado-bahcelerini-don-tehlikesinden-boyle-korudular/390958",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261209-gazipasada-ureticilerden-zirai-dona-karsi-gece-mesaisi-5973f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "ba281151db4923e5",
+    "puan": 7,
+    "gerekce": "Haberin konusu olan muz üretimine uygun ancak gece nöbeti ve don riskini yansıtmayan genel bir bitki görseli.",
+    "gorunen": "Sera içinde yetişen yeşil muz salkımı ve bitkisi",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-09T12:08:11+03:00",
+   "baslik": "Alanya'da öğrenciler Anadolu bilgeliğini sahneye taşıdı",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-anadolu-bilgeligi-tilsim-sahnelendi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261209-alanyada-ogrenciler-anadolu-bilgeligini-sahneye-tasidi-fdbb7.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "9b0c491c989f5c4c",
+    "puan": 8,
+    "gerekce": "Öğrencilerin sahnede toplu gösteri yaptığı sahneyi tam olarak yansıtıyor, haberle çok uyumlu.",
+    "gorunen": "Salonda sahne üstünde gösteri yapan kalabalık öğrenci grubu.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-09T12:08:29+03:00",
+   "baslik": "Alanya Kent Konseyi toplantısında yapay zeka destekli turizm projesi tanıtıldı",
+   "kaynak": "Manşet Alanya",
+   "kaynak_url": "https://www.mansetalanya.com/alanyada-ortak-akla-yapay-zeka-da-katildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261209-alanya-kent-konseyi-toplantisinda-yapay-zeka-destekli-turizm-0de58.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-09T12:08:42+03:00",
+   "baslik": "Bakü-Antalya uçuşlarında THY ve AZAL iş birliği dönemi",
+   "dosya": "20261208-baku-antalya-ucuslarinda-thy-ve-azal-is-birligi-donemi-8b68a.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-09T12:08:42+03:00",
+   "baslik": "Kemer'de 67 ülkenin dostluğu limon fidanlarıyla ölümsüzleşti",
+   "dosya": "20261208-kemerde-67-ulkenin-dostlugu-limon-fidanlariyla-olumsuzlesti-03ebd.md",
+   "deneme": 2,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-09T12:08:42+03:00",
+   "baslik": "Kemer'de yönetim söyleşisi ve imza günü düzenlendi",
+   "dosya": "20261208-kemerde-yonetim-soylesisi-ve-imza-gunu-duzenlendi-5cfaa.md",
+   "deneme": 3,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-09T12:08:42+03:00",
+   "baslik": "Manavgat Belediyesi'nde meclis aritmetiği ve yargı süreci gündemde",
+   "dosya": "20261208-manavgat-belediyesinde-meclis-aritmetigi-ve-yargi-sureci-f07a9.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:36)"
+  },
+  {
+   "tarih": "2026-12-09T12:08:42+03:00",
+   "baslik": "Milletvekili Başkan'dan Antalya'nın yüksek kesimleri için doğal gaz çağrısı",
+   "dosya": "20261208-milletvekili-baskandan-antalyanin-yuksek-kesimleri-icin-458d4.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-09T12:08:42+03:00",
+   "baslik": "MÜSİAD Antalya'dan finansman modelleri için pilot şehir önerisi",
+   "dosya": "20261208-musiad-antalyadan-finansman-modelleri-icin-pilot-sehir-22975.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 09:36)"
   }
  ]
 }
