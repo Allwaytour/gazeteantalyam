@@ -43,8 +43,8 @@ kaynak: Dosya Haber
 kaynak_url: https://dosyahaber.com/post/antalyaspor-da-mali-kriz-derinlesti-12-futbolcudan-ihtarname-1796816756
 bekleme:
   ilk: '2026-12-09T15:37:43+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T17:37:43+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T21:37:43+03:00'
   brief:
     ana_konu: Antalyaspor'daki mali kriz ve futbolcuların ihtarname süreci
     olmasi_gereken:
