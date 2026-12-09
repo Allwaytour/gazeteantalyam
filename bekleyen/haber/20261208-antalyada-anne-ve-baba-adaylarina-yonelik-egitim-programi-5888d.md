@@ -43,8 +43,8 @@ kaynak: Aile ve Sosyal Hizmetler Bakanlığı
 kaynak_url: https://www.aile.gov.tr/antalya/haberler/antalya-da-doguma-ve-bebege-hazirlik-egitimi-programi-duezenlendi/
 bekleme:
   ilk: '2026-12-08T21:36:39+03:00'
-  deneme: 1
-  sonraki: '2026-12-09T03:36:39+03:00'
+  deneme: 2
+  sonraki: '2026-12-09T09:36:39+03:00'
   brief:
     ana_konu: Anne ve baba adaylarına yönelik düzenlenen eğitim programı
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - seminer salonu
     tarihi_haber: false
     hassas: true
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1796745388
 ---
 Antalya Aile ve Sosyal Hizmetler İl Müdürlüğü, anne ve baba adaylarını bilinçlendirmek amacıyla önemli bir eğitim programına ev sahipliği yaptı. Aile ve Sosyal Hizmetler Bakanlığı ile ONKİM Kök Hücre Teknolojileri iş birliğinde gerçekleştirilen "Doğuma ve Bebeğe Hazırlık Eğitimi Programı", ebeveyn adaylarının doğum öncesi ve sonrası süreçlere daha donanımlı hazırlanmasını hedefledi.
