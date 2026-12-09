@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/serik-belediyesinde-yonetim-krizi-iddiasi
 bekleme:
   ilk: '2026-12-09T12:07:37+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T14:07:37+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T18:07:37+03:00'
   brief:
     ana_konu: Serik Belediyesi'nde yaşanan yönetim ve yetki karmaşası iddiası
     olmasi_gereken:

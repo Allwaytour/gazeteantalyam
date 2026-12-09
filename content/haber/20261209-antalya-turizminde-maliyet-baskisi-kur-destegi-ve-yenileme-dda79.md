@@ -2,8 +2,6 @@
 title: 'Antalya turizminde maliyet baskısı: Kur desteği ve yenileme kredisi talebi'
 date: '2026-12-09T11:24:18+03:00'
 ozet: Akdeniz turizminin kalbi Antalya'da sektör temsilcileri, artan maliyetler ve kur politikası nedeniyle önümüzdeki dönemin zorlu geçeceğini belirterek özel destek çağrısı yaptı.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: otel
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Kayalık tepe üzerine inşa edilmiş otel binası
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Brief''te istenen otel binasını açıkça gösteriyor ancak yabancı bir lokasyona ait.'
+  surum: b2
   konu_imza: b96ec2d6afa8
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/90d54661f4ca43c5.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Brief'te istenen otel binasını açıkça gösteriyor ancak yabancı bir lokasyona ait.
+    tarih: '2026-12-09T14:09:03+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,31 +46,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/turizmde-rekabet-gucu-tehlikede/562644
-bekleme:
-  ilk: '2026-12-09T11:42:33+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T13:42:33+03:00'
-  brief:
-    ana_konu: Antalya turizm sektörünün maliyet artışları ve rekabet gücü sorunları
-    olmasi_gereken:
-    - otel binası
-    - turistik tesis
-    varliklar:
-    - ad: Antalya
-      tur: mekan
-    kacinilacaklar:
-    - toplantı masası
-    - mikrofon
-    sorgular_en:
-    - Antalya luxury hotel resort
-    - Turkish Riviera hotel
-    sorgular_tr:
-    - Antalya otelleri
-    - tatil tesisi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796804658
+gorsel: /images/haber-gorsel/90d54661f4ca43c5.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 30%
 ---
 Antalya'da turizm sektörü temsilcileri, önümüzdeki döneme ilişkin beklentilerini ve ekonomi yönetiminden taleplerini dile getirdi. Yakın coğrafyadaki savaşlar, bölgesel gerilimler ve Avrupa'daki ekonomik durgunluğun turizm hareketliliğini olumsuz etkilediği ifade edildi.
 

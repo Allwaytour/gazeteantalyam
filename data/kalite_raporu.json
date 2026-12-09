@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T13:16:08+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-11-29T13:46:11+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7024,49 +7009,24 @@
    ],
    "ort_gorsel_puani": 8.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-09T14:04:36+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-07T23:09:07+03:00",
-   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
-   "dosya": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:37)"
-  },
-  {
-   "tarih": "2026-12-07T23:09:07+03:00",
-   "baslik": "Antalya'da kadına yönelik şiddet olaylarının ardından barodan gerçek adalet çağrısı",
-   "dosya": "20261207-antalyada-kadina-yonelik-siddet-olaylarinin-ardindan-barodan-73718.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:03)"
-  },
-  {
-   "tarih": "2026-12-07T23:09:07+03:00",
-   "baslik": "Muğla Valisi Seddar Yavuz'un geçmişteki Kemer görevi ve kariyeri",
-   "dosya": "20261207-mugla-valisi-seddar-yavuzun-gecmisteki-kemer-gorevi-ve-ad398.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-07T23:09:07+03:00",
-   "baslik": "Muratpaşa'da Doğu Türkistan'ın tarihi ve kültürü anlatıldı",
-   "dosya": "20261207-muratpasada-dogu-turkistanin-tarihi-ve-kulturu-anlatildi-67242.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:35)"
-  },
-  {
-   "tarih": "2026-12-07T23:09:07+03:00",
-   "baslik": "Sillyon Antik Kenti'nin 950 metrelik caddesi konferansta ele alınacak",
-   "dosya": "20261207-sillyon-antik-kentinin-950-metrelik-caddesi-konferansta-ele-a0f27.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:04)"
-  },
   {
    "tarih": "2026-12-07T23:09:07+03:00",
    "baslik": "Süper Kupa finaline Antalya ev sahipliği yapacak",
@@ -11312,6 +11272,81 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 17:38)"
+  },
+  {
+   "tarih": "2026-12-09T14:05:35+03:00",
+   "baslik": "Antalya'da 10 derecelik havada 20 derecelik denize girdiler",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/video/antalya/antalyada-10-derece-hava-sicakliginda-20-derecelik-denize-girdiler/390975",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261209-antalyada-10-derecelik-havada-20-derecelik-denize-girdiler-c30f8.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-09T14:07:06+03:00",
+   "baslik": "Antalyaspor'da mali kriz büyüyor: İhtar çeken futbolcu sayısı 12 oldu",
+   "kaynak": "Ajansspor",
+   "kaynak_url": "https://ajansspor.com/haber/antalyasporda-korkulan-oldu-ihtarname-ceken-futbolcu-sayisi-12ye-ulasti-740350",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261209-antalyasporda-mali-kriz-buyuyor-ihtar-ceken-futbolcu-sayisi-6d603.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-09T14:07:38+03:00",
+   "baslik": "Mert7 steakhouse çalışanlarından maaş ve tazminat eylemi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/kepezde-operasyonlar-mert7de-odenmeyen-maaslar-iscinin-birligi-ozalpleri-yenecek/390970",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Mert7 Steakhouse çalışanlarından maaş ve tazminat eylemi → Mert7 steakhouse çalışanlarından maaş ve tazminat eylemi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261209-mert7-steakhouse-calisanlarindan-maas-ve-tazminat-eylemi-e30a0.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-09T14:07:59+03:00",
+   "baslik": "Antalya turizminde maliyet baskısı: Kur desteği ve yenileme kredisi talebi",
+   "dosya": "20261209-antalya-turizminde-maliyet-baskisi-kur-destegi-ve-yenileme-dda79.md",
+   "deneme": 1,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-09T14:07:59+03:00",
+   "baslik": "Serik Belediyesi'nde yönetim ve yetki karmaşası iddiası",
+   "dosya": "20261209-serik-belediyesinde-yonetim-ve-yetki-karmasasi-iddiasi-412b3.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 18:07)"
   }
  ]
 }
