@@ -5,6 +5,9 @@ date: 2026-12-09T13:40:00+03:00
 ozet: Antalya'nın kentleşme sürecine peyzaj mimarlığı perspektifinden bir bakış…
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261209-kentleri-buyuturken-yasami-mi-kucultuyoruz/
+aliases:
+- '/kose/20261209-kentleri-bueyuetuerken-yasami-mi-kuecueltueyoruz/'
 ---
 
 Antalya'ya uzaktan baktığımızda büyüyen bir kent görüyoruz: Yeni konut alanları, genişleyen ulaşım ağları, gelişen turizm yatırımları ve her geçen yıl artan nüfus… Peki bu büyüme, Antalya'da yaşam kalitesinin de aynı ölçüde arttığı anlamına geliyor mu?
