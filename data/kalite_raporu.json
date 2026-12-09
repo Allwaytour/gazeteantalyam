@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T18:46:34+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-11-29T19:16:38+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7020,33 +7005,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-09T19:07:00+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T05:04:09+03:00",
-   "baslik": "Antalyaspor'da maaşlar ödendi, gözler 12 Aralık gecesinde",
-   "dosya": "20261207-antalyasporda-maaslar-odendi-gozler-12-aralik-gecesinde-c13cc.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T05:04:09+03:00",
-   "baslik": "Gazipaşa Belediyesi personeline sağlık hizmetlerinde indirim sağlandı",
-   "dosya": "20261207-gazipasa-belediyesi-personeline-saglik-hizmetlerinde-indirim-d957d.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T05:04:09+03:00",
-   "baslik": "Gazipaşa ve Konyaaltı'nda öğrencilere su tasarrufu anlatıldı",
-   "dosya": "20261207-gazipasa-ve-konyaaltinda-ogrencilere-su-tasarrufu-anlatildi-8e124.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-08T05:34:16+03:00",
    "baslik": "Aksulu sporcu Rümeysa Altay muay thai şampiyonasında altın madalya kazandı",
@@ -11681,6 +11657,73 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 00:07)"
+  },
+  {
+   "tarih": "2026-12-09T19:09:06+03:00",
+   "baslik": "Alanya'da SMA hastası Esila Deniz için destek çağrısı",
+   "kaynak": "Bölge Gündemi",
+   "kaynak_url": "https://www.bolgegundemi.com/antalya/alanyada-sma-tip-1-hastasi-esila-deniz-icin-annesinden-yardim-cagrisi-255264.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261209-alanyada-sma-hastasi-esila-deniz-icin-destek-cagrisi-f92c4.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-09T19:11:13+03:00",
+   "baslik": "Alanya'da kış öncesi dere ıslahı çalışmaları başladı",
+   "kaynak": "Bölge Gündemi",
+   "kaynak_url": "https://www.bolgegundemi.com/antalya/alanyada-kis-oncesi-dere-islahi-taskin-riski-icin-ortak-mesai-255230.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261209-alanyada-kis-oncesi-dere-islahi-calismalari-basladi-df2b6.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "ea577f350ba84d49",
+    "puan": 9,
+    "gerekce": "Haberin konusu olan iş makinesi ve dere yatağı çalışmasını net bir şekilde yansıtıyor.",
+    "gorunen": "Dere yatağı temizliği yapan turuncu bir iş makinesi.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-09T19:12:01+03:00",
+   "baslik": "Manavgat'taki amfi tiyatro belediyeye tahsis edildi",
+   "kaynak": "Avrupa Gazete",
+   "kaynak_url": "https://www.avrupagazete.co.uk/manavgat-belediye-baskan-vekili-av-mehmet-cicek-amfi-tiyatronun-kullaniminin-belediyemize-tahsis-edilmesiyle-onemli-bir-kazanim-elde-ettik",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261209-manavgattaki-amfi-tiyatro-belediyeye-tahsis-edildi-e29ec.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "75f00f6a74147185",
+    "puan": 7,
+    "gerekce": "Amfi tiyatro veya açık hava sahnesi konseptini yansıtan genel bir görsel. Haberle doğrudan ilgili.",
+    "gorunen": "Boş stadyum veya amfi tiyatro koltukları",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
