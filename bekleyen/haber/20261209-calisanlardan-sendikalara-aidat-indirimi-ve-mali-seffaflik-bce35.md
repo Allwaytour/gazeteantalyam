@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/sendikalara-aidat-resti-yuzde-30a-dusurun
 bekleme:
   ilk: '2026-12-09T11:38:06+03:00'
-  deneme: 1
-  sonraki: '2026-12-09T17:38:06+03:00'
+  deneme: 2
+  sonraki: '2026-12-09T23:38:06+03:00'
   brief:
     ana_konu: Çalışanların sendikalardan aidat indirimi ve mali şeffaflık talebi
     olmasi_gereken:
