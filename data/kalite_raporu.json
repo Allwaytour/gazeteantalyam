@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T04:15:24+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-11-29T04:45:26+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7015,127 +7002,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-09T04:35:46+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-07T11:02:44+03:00",
-   "baslik": "İklim Adaleti Forumu'ndan COP31 sonrası yeni yol haritası",
-   "dosya": "20261206-iklim-adaleti-forumundan-cop31-sonrasi-yeni-yol-haritasi-b2146.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-07T11:32:30+03:00",
-   "baslik": "Manavgat'ta küçük kızdan güvenlik kamerasına gizli yardım işareti",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/manavgat/manavgatta-kucuk-kizdan-kameraya-gizli-yardim-cagrisi/390809",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Milli → Millî"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261207-manavgatta-kucuk-kizdan-guvenlik-kamerasina-gizli-yardim-0d536.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-07T11:32:43+03:00",
-   "baslik": "Vural Şahin'den meslektaşlarına birlik ve üyelik çağrısı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/sahinden-meslektaslarina-birlik-cagrisi-antalyayi-turkiyenin-en-guclu-subesi-yapalim",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261207-vural-sahinden-meslektaslarina-birlik-ve-uyelik-cagrisi-0e311.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "93b12c7e27e051a6",
-    "puan": 7,
-    "gerekce": "Mühendislerin çalışma ve toplantı ortamını başarıyla yansıtsa da yerel şube veya kişiyle doğrudan eşleşmediği için puanı 7'dir.",
-    "gorunen": "Ofis ortamında beyaz tahta önünde çalışan mühendisler.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-07T11:33:12+03:00",
-   "baslik": "Dünyaca ünlü hentbolcü Katrine Lunde Kepez'de genç sporcularla buluştu",
-   "kaynak": "DHA | Demirören Haber Ajansı",
-   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/dunya-hentbolunun-yildiz-ismi-kepezde-agirland-2995803",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: alt yapı → altyapı",
-     "metin: Milli → Millî"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261207-dunyaca-unlu-hentbolcu-katrine-lunde-kepezde-genc-d0487.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-07T11:33:25+03:00",
-   "baslik": "Antalya Mermerciler Odası'ndan esnaf için yapılandırma çağrısı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/kayitli-esnaf-korunmali",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261207-antalya-mermerciler-odasindan-esnaf-icin-yapilandirma-76f68.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-07T12:03:00+03:00",
-   "baslik": "Antalyalı judocular Kütahya'dan madalyalarla döndü",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyali-judocular-kutahyadan-madalyalarla-dondu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261207-antalyali-judocular-kutahyadan-madalyalarla-dondu-42a4f.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "431e927b830fc6c8",
-    "puan": 10,
-    "gerekce": "Haberin konusu olan judo müsabakasını ve tatamideki sporcuları doğrudan ve kusursuz şekilde gösteriyor.",
-    "gorunen": "Tatamide judo kıyafeti giyen ve mücadele eden sporcular",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-07T12:03:39+03:00",
    "baslik": "Yeni yılın simgesi kokina Antalya'da tezgahlarında yerini aldı",
@@ -11664,6 +11546,54 @@
    "baslik": "MÜSİAD Antalya'dan finansman modelleri için pilot şehir önerisi",
    "dosya": "20261208-musiad-antalyadan-finansman-modelleri-icin-pilot-sehir-22975.md",
    "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T04:36:05+03:00",
+   "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
+   "dosya": "20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T04:36:05+03:00",
+   "baslik": "Anfad'da Roma fotoğrafları sergilendi",
+   "dosya": "20261208-anfadda-roma-fotograflari-sergilendi-3d23d.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T04:36:05+03:00",
+   "baslik": "Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi",
+   "dosya": "20261208-ansiad-24-girisimcilik-gunleri-odul-toreniyle-sona-erdi-ef1d8.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T04:36:05+03:00",
+   "baslik": "Bakü-Antalya uçuşlarında THY ve AZAL iş birliği dönemi",
+   "dosya": "20261208-baku-antalya-ucuslarinda-thy-ve-azal-is-birligi-donemi-8b68a.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T04:36:05+03:00",
+   "baslik": "Kemer'de 67 ülkenin dostluğu limon fidanlarıyla ölümsüzleşti",
+   "dosya": "20261208-kemerde-67-ulkenin-dostlugu-limon-fidanlariyla-olumsuzlesti-03ebd.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T04:36:05+03:00",
+   "baslik": "Kemer'de yönetim söyleşisi ve imza günü düzenlendi",
+   "dosya": "20261208-kemerde-yonetim-soylesisi-ve-imza-gunu-duzenlendi-5cfaa.md",
+   "deneme": 3,
    "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
    "durum": "hata; sonraki turda yeniden"
   }
