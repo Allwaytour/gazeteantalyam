@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-barosu-av-hatice-kocaefe-davasinin-takipcisi-saniklarin-tutukluluguna-devam-karari/391011
 bekleme:
   ilk: '2026-12-09T21:37:55+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T23:37:55+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T03:37:55+03:00'
   brief:
     ana_konu: Avukat Hatice Kocaefe davası süreci
     olmasi_gereken:

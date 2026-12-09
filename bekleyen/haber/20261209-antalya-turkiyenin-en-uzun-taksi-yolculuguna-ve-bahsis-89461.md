@@ -41,8 +41,8 @@ kaynak: MediaCat
 kaynak_url: https://mediacat.com/yolculuk-haritasi-aciklandi-konyadan-antalyaya-uber/
 bekleme:
   ilk: '2026-12-09T21:40:38+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T23:40:38+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T03:40:38+03:00'
   brief:
     ana_konu: Uber'in 2026 ulaşım verilerine göre Antalya'nın öne çıkması
     olmasi_gereken:

@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T23:16:46+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-11-29T23:46:53+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7022,84 +7009,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-10T00:07:34+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T10:34:26+03:00",
-   "baslik": "Antalya'da kadına yönelik şiddet olaylarının ardından barodan gerçek adalet çağrısı",
-   "dosya": "20261207-antalyada-kadina-yonelik-siddet-olaylarinin-ardindan-barodan-73718.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T10:34:26+03:00",
-   "baslik": "Antalya'daki derneklerden otizmli Umut'un ölümüyle ilgili tepki",
-   "dosya": "20261207-antalyadaki-derneklerden-otizmli-umutun-olumuyle-ilgili-d664f.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T10:34:26+03:00",
-   "baslik": "Antalyaspor'da Kenneth Paal sözleşmesini feshederek Hollanda'ya gitti",
-   "dosya": "20261207-antalyasporda-kenneth-paal-sozlesmesini-feshederek-dc68e.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T10:34:26+03:00",
-   "baslik": "Antalyaspor'da maaşlar ödendi, gözler 12 Aralık gecesinde",
-   "dosya": "20261207-antalyasporda-maaslar-odendi-gozler-12-aralik-gecesinde-c13cc.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T11:04:29+03:00",
-   "baslik": "Antalyaspor ile Manisa FK maçının biletleri satışa sunuldu",
-   "kaynak": "SadeceAntalyaspor.com",
-   "kaynak_url": "https://sadeceantalyaspor.com/haber/1lig/manisa-fk-macinin-biletleri-satisa-sunuldu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261208-antalyaspor-ile-manisa-fk-macinin-biletleri-satisa-sunuldu-0e7ab.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "d817b0f285740105",
-    "puan": 7,
-    "gerekce": "Maç biletleri haberine uygun olarak stadyum tribünlerini gösteriyor ancak yeşil saha görünmüyor.",
-    "gorunen": "Stadyumda boş tribünler ve koltuklar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-08T11:05:10+03:00",
-   "baslik": "Muratpaşa'da yeni yıl çarşısı kapılarını açmaya hazırlanıyor",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/muratpasada-yeni-yil-carsisi-aciliyor/562599",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261208-muratpasada-yeni-yil-carsisi-kapilarini-acmaya-hazirlaniyor-86130.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-08T11:05:28+03:00",
    "baslik": "Antalya ve Burdur'dan Avrupa'ya 13 milyon dolarlık yılbaşı ihracatı",
@@ -12135,6 +12060,54 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 03:09)"
+  },
+  {
+   "tarih": "2026-12-10T00:07:51+03:00",
+   "baslik": "Antalya Barosu'ndan Hatice Kocaefe davasına ilişkin açıklama",
+   "dosya": "20261209-antalya-barosundan-hatice-kocaefe-davasina-iliskin-aciklama-feb9c.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:37)"
+  },
+  {
+   "tarih": "2026-12-10T00:07:51+03:00",
+   "baslik": "Antalya, Türkiye'nin en uzun taksi yolculuğuna ve bahşiş şampiyonluğuna ev sahipliği yaptı",
+   "dosya": "20261209-antalya-turkiyenin-en-uzun-taksi-yolculuguna-ve-bahsis-89461.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:40)"
+  },
+  {
+   "tarih": "2026-12-10T00:07:51+03:00",
+   "baslik": "Antalyaspor'da ekonomik seferberlik: Yönetim kaynak arayışında",
+   "dosya": "20261209-antalyasporda-ekonomik-seferberlik-yonetim-kaynak-arayisinda-654a2.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:38)"
+  },
+  {
+   "tarih": "2026-12-10T00:07:51+03:00",
+   "baslik": "Çalışanlardan sendikalara aidat indirimi ve mali şeffaflık çağrısı",
+   "dosya": "20261209-calisanlardan-sendikalara-aidat-indirimi-ve-mali-seffaflik-bce35.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-10T00:07:51+03:00",
+   "baslik": "Merkez valisi olan Birol Ekici memleketi Antalya'ya yerleşiyor",
+   "dosya": "20261209-merkez-valisi-olan-birol-ekici-memleketi-antalyaya-1b22c.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 05:42)"
+  },
+  {
+   "tarih": "2026-12-10T00:07:51+03:00",
+   "baslik": "Muratpaşa Belediye Meclisi'nde siyasi hareketlilik: Ercan Akbulut AK Parti'ye geçiyor",
+   "dosya": "20261209-muratpasa-belediye-meclisinde-siyasi-hareketlilik-ercan-ab751.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:38)"
   }
  ]
 }

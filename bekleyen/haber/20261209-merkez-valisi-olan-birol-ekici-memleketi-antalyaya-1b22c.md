@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/merkez-valisi-olan-birol-ekici-memleketi-antalyaya-dondu/390990
 bekleme:
   ilk: '2026-12-09T17:42:02+03:00'
-  deneme: 1
-  sonraki: '2026-12-09T23:42:02+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T05:42:02+03:00'
   brief:
     ana_konu: Merkez valisi Birol Ekici'nin memleketi Antalya'ya yerleşme kararı
     olmasi_gereken:

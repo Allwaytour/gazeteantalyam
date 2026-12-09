@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/antalyasporda-ekonomik-seferberlik-yonetim-kaynak-arayisinda
 bekleme:
   ilk: '2026-12-09T21:38:31+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T23:38:31+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T03:38:31+03:00'
   brief:
     ana_konu: Antalyaspor'un yaşadığı ekonomik sorunlar ve kaynak arayışı
     olmasi_gereken:
