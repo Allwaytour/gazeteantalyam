@@ -42,8 +42,8 @@ kaynak: Avrupa Gazete
 kaynak_url: https://www.avrupagazete.co.uk/ak-parti-antalya-milletvekili-atay-uslu-goc-yonetimin-konusudur-gocmen-ve-siginmaci-ise-insanligin-konusudur
 bekleme:
   ilk: '2026-12-09T20:42:25+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T22:42:25+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T02:42:25+03:00'
   brief:
     ana_konu: Atay Uslu'nun TBMM'deki konuşması
     olmasi_gereken:
