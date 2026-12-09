@@ -43,8 +43,8 @@ kaynak: dokuz8HABER
 kaynak_url: https://dokuz8haber.net/sol-parti-antalya-halk-icin-butce-demokratik-turkiye-icin-mucadeleyi-buyutelim/amp
 bekleme:
   ilk: '2026-12-09T20:08:15+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T02:08:15+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T08:08:15+03:00'
   brief:
     ana_konu: SOL Parti Antalya İl Örgütü'nün Attalos Anıtı önündeki basın açıklaması.
     olmasi_gereken:

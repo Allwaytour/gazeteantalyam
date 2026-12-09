@@ -44,8 +44,8 @@ kaynak: Antalya Hürses
 kaynak_url: https://www.antalyahurses.com/antalyanin-oncelikli-dosyalari-bakan-ersoya-sunuldu/562671
 bekleme:
   ilk: '2026-12-09T20:08:02+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T02:08:02+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T08:08:02+03:00'
   brief:
     ana_konu: ATSO heyetinin Kültür ve Turizm Bakanı Mehmet Nuri Ersoy'a yaptığı ziyaret
     olmasi_gereken:
