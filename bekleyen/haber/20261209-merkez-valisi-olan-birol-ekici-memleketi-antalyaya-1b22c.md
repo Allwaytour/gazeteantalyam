@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/merkez-valisi-olan-birol-ekici-memleketi-antalyaya-dondu/390990
 bekleme:
   ilk: '2026-12-09T17:42:02+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T19:42:02+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T23:42:02+03:00'
   brief:
     ana_konu: Merkez valisi Birol Ekici'nin memleketi Antalya'ya yerleşme kararı
     olmasi_gereken:
@@ -60,7 +60,7 @@ bekleme:
     - Birol Ekici
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796824350
 ---
 Resmi Gazete'de yayımlanan son Valiler Kararnamesi ile İçişleri Bakanlığı emrine alınarak merkez valisi olarak görevlendirilen Birol Ekici, kariyerinin ardından doğup büyüdüğü kente geri dönüyor. Şırnak'taki valilik görevi sona eren deneyimli bürokrat, atama kararının ardından hayatını uzun yıllar hizmet ettiği Antalya'da devam ettirme kararı aldı.

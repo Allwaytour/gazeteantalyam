@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/kepezde-operasyonlar-mert7de-odenmeyen-maaslar-iscinin-birligi-ozalpleri-yenecek/390970
 bekleme:
   ilk: '2026-12-09T14:07:50+03:00'
-  deneme: 1
-  sonraki: '2026-12-09T20:07:50+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T02:07:50+03:00'
   brief:
     ana_konu: Mert7 Steakhouse çalışanlarının maaş ve tazminat alacakları için yaptığı basın açıklaması
     olmasi_gereken:

@@ -43,8 +43,8 @@ kaynak: Ajansspor
 kaynak_url: https://ajansspor.com/haber/antalyasporda-korkulan-oldu-ihtarname-ceken-futbolcu-sayisi-12ye-ulasti-740350
 bekleme:
   ilk: '2026-12-09T14:07:12+03:00'
-  deneme: 1
-  sonraki: '2026-12-09T20:07:12+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T02:07:12+03:00'
   brief:
     ana_konu: Antalyaspor kulübünün yaşadığı mali kriz ve futbolcuların ihtarname süreci
     olmasi_gereken:
