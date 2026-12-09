@@ -42,8 +42,8 @@ kaynak: Bölge Gündemi
 kaynak_url: https://www.bolgegundemi.com/antalya/antalya-konya-yolunda-iyilestirme-calismasi-icin-santiye-kuruldu-255311.html
 bekleme:
   ilk: '2026-12-09T20:07:36+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T22:07:36+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T02:07:36+03:00'
   brief:
     ana_konu: Antalya-Konya yolunda kurulan şantiye tesisleri
     olmasi_gereken:
