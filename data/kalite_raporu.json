@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-29T07:45:43+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-11-29T08:15:45+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7015,114 +7002,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-09T08:06:06+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-07T15:37:11+03:00",
-   "baslik": "Alanya Belediyesi emekli personeli Hasan Gürses yaşamını yitirdi",
-   "dosya": "20261207-alanya-belediyesi-emekli-personeli-hasan-gurses-yasamini-07914.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-07T16:06:19+03:00",
-   "baslik": "Antalya'da çiçekçi tezgâhlarında yılbaşı geleneği kokina yerini aldı",
-   "kaynak": "Haber Antalya",
-   "kaynak_url": "https://www.haberantalya.com/kokina-tezgahlarda-iste-yuzyillik-yilbasi-geleneginin-hikayesi/534712",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261207-antalyada-cicekci-tezgahlarinda-yilbasi-gelenegi-kokina-09ef8.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "5a35055ef11f57fa",
-    "puan": 9,
-    "gerekce": "Kokina bitkisini ve yılbaşı geleneğini simgeleyen yapısıyla habere birebir uyuyor.",
-    "gorunen": "Koyu yeşil dikenli yapraklar arasında parlak kırmızı kokina meyveleri",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-07T16:07:42+03:00",
-   "baslik": "Alanya TOKİ konutlarında hak sahiplerinin daireleri belli oldu",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanya-tokide-daireler-belli-oldu-heyecanli-bekleyis-sona-erdi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: TOKi → TOKİ",
-     "spot: TOKi → TOKİ",
-     "spot: gerçeklesen → gerçekleşen",
-     "metin: Idaresi → İdaresi",
-     "metin: çekilisi → çekilişi",
-     "metin: gerçeklesen → gerçekleşen",
-     "metin: çekilisinin → çekilişinin",
-     "metin: erisime → erişime"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261207-alanya-toki-konutlarinda-hak-sahiplerinin-daireleri-belli-41922.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "06bd7ef3ac50433f",
-    "puan": 8,
-    "gerekce": "Modern toplu konut binalarını ve site yerleşimini net şekilde gösteriyor, habere uygun.",
-    "gorunen": "Düzenli yerleşimli çok katlı toplu konut blokları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-07T16:08:53+03:00",
-   "baslik": "Alanya Belediyesi emekli personeli Hasan Gürses yaşamını yitirdi",
-   "dosya": "20261207-alanya-belediyesi-emekli-personeli-hasan-gurses-yasamini-07914.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-07T16:08:53+03:00",
-   "baslik": "Gazipaşa Belediyesi personeline sağlık hizmetlerinde indirim sağlandı",
-   "dosya": "20261207-gazipasa-belediyesi-personeline-saglik-hizmetlerinde-indirim-d957d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:04)"
-  },
-  {
-   "tarih": "2026-12-07T16:33:04+03:00",
-   "baslik": "Antalya'da açık öğretim okulları iş ve işlemleri semineri başladı",
-   "kaynak": "Hayat Boyu Öğrenme Genel Müdürlüğü",
-   "kaynak_url": "https://hbogm.meb.gov.tr/www/acik-ogretim-okullari-is-ve-islemleri-semineri-antalya039da-basladi/icerik/2184/tr",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261207-antalyada-acik-ogretim-okullari-is-ve-islemleri-semineri-8881b.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "87bf3f20294aff16",
-    "puan": 7,
-    "gerekce": "Seminer ve konferans ortamını simgeleyen uygun bir illüstratif görseldir, okuru yanıltmaz.",
-    "gorunen": "Konferans salonunda mikrofon ve bulanık arka plan koltuklar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-07T16:34:13+03:00",
    "baslik": "Kaleiçi'ndeki ruhsat iptallerine hukukçu Cengizhan Gökgöz'den tepki",
@@ -11319,6 +11214,54 @@
   },
   {
    "tarih": "2026-12-09T07:36:22+03:00",
+   "baslik": "Antalya'da palyatif bakım sempozyumu aralık ayında düzenlenecek",
+   "dosya": "20261208-antalyada-palyatif-bakim-sempozyumu-aralik-ayinda-7dafb.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T08:06:36+03:00",
+   "baslik": "ABD'den İran yaptırımları: Antalya bağlantılı rus vatandaşı listede",
+   "dosya": "20261208-abdden-iran-yaptirimlari-antalya-baglantili-rus-vatandasi-06dac.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T08:06:36+03:00",
+   "baslik": "Alanya'da kamu kurumlarına ŞÖNİM hizmetleri tanıtıldı",
+   "dosya": "20261208-alanyada-kamu-kurumlarina-sonim-hizmetleri-tanitildi-b5a8f.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T08:06:36+03:00",
+   "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
+   "dosya": "20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T08:06:36+03:00",
+   "baslik": "Anfad'da Roma fotoğrafları sergilendi",
+   "dosya": "20261208-anfadda-roma-fotograflari-sergilendi-3d23d.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T08:06:36+03:00",
+   "baslik": "Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi",
+   "dosya": "20261208-ansiad-24-girisimcilik-gunleri-odul-toreniyle-sona-erdi-ef1d8.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-09T08:06:36+03:00",
    "baslik": "Antalya'da palyatif bakım sempozyumu aralık ayında düzenlenecek",
    "dosya": "20261208-antalyada-palyatif-bakim-sempozyumu-aralik-ayinda-7dafb.md",
    "deneme": 3,
