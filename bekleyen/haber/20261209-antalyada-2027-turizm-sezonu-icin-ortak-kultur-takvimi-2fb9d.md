@@ -42,8 +42,8 @@ kaynak: Turizm Gazetesi
 kaynak_url: https://www.turizmgazetesi.com/haber/antalya-2027-ye-kultur-etkinlikleriyle-hazirlaniyor-hedef-turizmi-yil-geneline-yaymak/96177
 bekleme:
   ilk: '2026-12-09T15:37:27+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T17:37:27+03:00'
+  deneme: 1
+  sonraki: '2026-12-09T21:37:27+03:00'
   brief:
     ana_konu: Antalya'da turizm ve kültür etkinlikleri planlama toplantısı yapıldı.
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - kültür sanat toplantısı
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796818467
 ---
 Antalya'nın 2027 yılı kültür, sanat ve festival etkinliklerini ortak bir takvim altında toplamak amacıyla İl Kültür ve Turizm Müdürlüğü koordinesinde bir çalışma başlatıldı. İl Kültür ve Turizm Müdürü başkanlığında gerçekleştirilen toplantıya ilçe belediyelerinin kültür şube müdürleri ile sektör temsilcileri katıldı. Toplantıda belediyeler, 2027 yılında bölgelerinde düzenlemeyi planladıkları etkinlikleri paylaştı. Yapılan ön çalışmada kamu tarafından planlanan 42 ve özel sektör tarafından düzenlenen 17 olmak üzere toplam 59 etkinlik tarih ve lokasyon bakımından incelendi.
