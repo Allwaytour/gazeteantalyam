@@ -5,6 +5,9 @@ date: 2026-12-09T23:38:00+03:00
 ozet: Ukrayna kökenli bir Türk olarak bu konuyu yalnızca bir sınır dışı edilme haberi olarak değerlendiremiyorum. Çünkü bir ülkenin bağımsızlığının, toprak bütünlüğünün ve ulusal egemenliğinin ne kadar önemli olduğunu çok iyi biliyorum.
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261209-alanya-misafirperverdir-sahipsiz-degil/
+aliases:
+- '/kose/20261209-alanya-mısafırperverdır-sahıpsız-degıl/'
 ---
 
 Ukrayna kökenli bir Türk olarak bu konuyu yalnızca bir sınır dışı edilme haberi olarak değerlendiremiyorum. Çünkü bir ülkenin bağımsızlığının, toprak bütünlüğünün ve ulusal egemenliğinin ne kadar önemli olduğunu çok iyi biliyorum.
