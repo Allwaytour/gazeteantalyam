@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/tuncerden-tarim-uyarisi-uretici-maliyetlerin-altinda-eziliyor
 bekleme:
   ilk: '2026-12-09T21:41:06+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T23:41:06+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T03:41:06+03:00'
   brief:
     ana_konu: Tarım sektöründeki maliyet artışları ve sera üretimi
     olmasi_gereken:

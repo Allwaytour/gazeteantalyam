@@ -42,8 +42,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/kumluca-belediyespor-antalya-buyuksehir-belediyesporu-3-0-yendi-119547179
 bekleme:
   ilk: '2026-12-09T18:10:46+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T00:10:46+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T06:10:46+03:00'
   brief:
     ana_konu: Kumluca Belediyespor ile Antalya Büyükşehir Belediyespor arasındaki futbol maçı
     olmasi_gereken:
