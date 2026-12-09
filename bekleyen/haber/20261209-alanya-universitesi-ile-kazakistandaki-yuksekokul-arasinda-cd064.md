@@ -44,8 +44,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanya-universitesinden-kazakistan-ile-akademik-is-birligi
 bekleme:
   ilk: '2026-12-09T16:38:08+03:00'
-  deneme: 1
-  sonraki: '2026-12-09T22:38:08+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T04:38:08+03:00'
   brief:
     ana_konu: Alanya Universitesi ile Kazakistan'daki bir yüksekokul arasinda imzalanan akademik is birligi protokolu.
     olmasi_gereken:

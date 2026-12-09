@@ -45,8 +45,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/aksu-devlet-hastanesi-acildi
 bekleme:
   ilk: '2026-12-09T20:39:22+03:00'
-  deneme: 0
-  sonraki: '2026-12-09T22:39:22+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T02:39:22+03:00'
   brief:
     ana_konu: Aksu Devlet Hastanesi'nin hizmete girmesi
     olmasi_gereken:
