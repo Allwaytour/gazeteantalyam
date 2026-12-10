@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/serik/yeni-parti-ilce-baskani-turhat-sordu-seriki-kim-yonetiyor/390986
 bekleme:
   ilk: '2026-12-09T20:43:05+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T02:43:05+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T08:43:05+03:00'
   brief:
     ana_konu: Serik Belediyesi'ndeki yönetim tartışmaları
     olmasi_gereken:
