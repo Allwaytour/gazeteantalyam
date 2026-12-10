@@ -42,8 +42,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/chp-alanyada-haftalik-yonetim-toplantisi
 bekleme:
   ilk: '2026-12-10T19:39:48+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T01:39:48+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T07:39:48+03:00'
   brief:
     ana_konu: CHP Alanya İlçe Başkanlığı'nın yönetim kurulu toplantısı
     olmasi_gereken:

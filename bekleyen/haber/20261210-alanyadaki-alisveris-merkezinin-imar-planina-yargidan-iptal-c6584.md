@@ -44,8 +44,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/imar-plani-davasi-alanyadaki-avmye-sok-karar
 bekleme:
   ilk: '2026-12-10T19:14:18+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T01:14:18+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T07:14:18+03:00'
   brief:
     ana_konu: Alanya'daki bir alışveriş merkezinin imar planının mahkeme kararıyla iptal edilmesi
     olmasi_gereken:

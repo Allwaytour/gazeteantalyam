@@ -43,8 +43,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/serikte-anne-ve-kizini-olduren-saniga-iki-muebbet-talebi
 bekleme:
   ilk: '2026-12-10T19:38:22+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T01:38:22+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T07:38:22+03:00'
   brief:
     ana_konu: Serik'teki cinayet davasına ilişkin mahkeme süreci.
     olmasi_gereken:

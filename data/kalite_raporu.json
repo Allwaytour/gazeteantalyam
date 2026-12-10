@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T00:18:57+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-01T00:49:05+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7022,57 +7009,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-11T01:40:59+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 2,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T09:06:34+03:00",
-   "baslik": "Anfad'da Roma fotoğrafları sergilendi",
-   "dosya": "20261208-anfadda-roma-fotograflari-sergilendi-3d23d.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-09T09:06:34+03:00",
-   "baslik": "Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi",
-   "dosya": "20261208-ansiad-24-girisimcilik-gunleri-odul-toreniyle-sona-erdi-ef1d8.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-09T09:06:34+03:00",
-   "baslik": "Antalya iş dünyasından Bakan Ersoy'a ziyaret",
-   "dosya": "20261208-antalya-is-dunyasindan-bakan-ersoya-ziyaret-7b78d.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-09T09:36:47+03:00",
-   "baslik": "ABD'den İran yaptırımları: Antalya bağlantılı rus vatandaşı listede",
-   "dosya": "20261208-abdden-iran-yaptirimlari-antalya-baglantili-rus-vatandasi-06dac.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-09T09:36:47+03:00",
-   "baslik": "Alanya'da kamu kurumlarına ŞÖNİM hizmetleri tanıtıldı",
-   "dosya": "20261208-alanyada-kamu-kurumlarina-sonim-hizmetleri-tanitildi-b5a8f.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-09T09:36:47+03:00",
-   "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
-   "dosya": "20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-09T09:36:47+03:00",
    "baslik": "Anfad'da Roma fotoğrafları sergilendi",
@@ -12179,6 +12131,54 @@
    "deneme": 3,
    "sonuc": "adayların hepsi elendi (tekrar/indirme)",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-11T01:41:19+03:00",
+   "baslik": "Alanya'daki alışveriş merkezinin imar planına yargıdan iptal kararı",
+   "dosya": "20261210-alanyadaki-alisveris-merkezinin-imar-planina-yargidan-iptal-c6584.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 07:14)"
+  },
+  {
+   "tarih": "2026-12-11T01:41:19+03:00",
+   "baslik": "Antalya Esnaf ve Sanatkarlar Odalar Birliği'ne nezaket ziyareti",
+   "dosya": "20261210-antalya-esnaf-ve-sanatkarlar-odalar-birligine-nezaket-4bd98.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-11T01:41:19+03:00",
+   "baslik": "Antalya'da oto galeriye silahlı saldırının davasında 5 tahliye",
+   "dosya": "20261210-antalyada-oto-galeriye-silahli-saldirinin-davasinda-5-76321.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-11T01:41:19+03:00",
+   "baslik": "CHP Alanya'da haftalık yönetim toplantısı düzenlendi",
+   "dosya": "20261210-chp-alanyada-haftalik-yonetim-toplantisi-duzenlendi-a5963.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 07:39)"
+  },
+  {
+   "tarih": "2026-12-11T01:41:19+03:00",
+   "baslik": "Milletvekili Abdurrahman Başkan'dan finansman çağrısı",
+   "dosya": "20261210-milletvekili-abdurrahman-baskandan-finansman-cagrisi-d5749.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 07:38)"
+  },
+  {
+   "tarih": "2026-12-11T01:41:19+03:00",
+   "baslik": "Serik'te anne ve kızını öldüren sanık hakkında iki müebbet talebi",
+   "dosya": "20261210-serikte-anne-ve-kizini-olduren-sanik-hakkinda-iki-muebbet-8541b.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 07:38)"
   }
  ]
 }
