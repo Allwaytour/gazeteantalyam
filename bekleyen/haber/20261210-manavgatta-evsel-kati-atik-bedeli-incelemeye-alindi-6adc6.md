@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/manavgat/manavgatta-evsel-kati-atik-bedeli-icin-yeni-karar/391055
 bekleme:
   ilk: '2026-12-10T15:09:42+03:00'
-  deneme: 0
-  sonraki: '2026-12-10T17:09:42+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T21:09:42+03:00'
   brief:
     ana_konu: Manavgat Belediyesi'nin evsel katı atık bedeli uygulamasıyla ilgili inceleme başlatması
     olmasi_gereken:

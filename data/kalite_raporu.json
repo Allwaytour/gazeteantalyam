@@ -1,22 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-30T15:48:16+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2,
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-11-30T16:18:21+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7032,41 +7016,24 @@
    ],
    "ort_gorsel_puani": 8.5,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-10T17:09:05+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T00:05:45+03:00",
-   "baslik": "Milletvekili Başkan'dan Antalya'nın yüksek kesimleri için doğal gaz çağrısı",
-   "dosya": "20261208-milletvekili-baskandan-antalyanin-yuksek-kesimleri-icin-458d4.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:38)"
-  },
-  {
-   "tarih": "2026-12-09T00:05:45+03:00",
-   "baslik": "MÜSİAD Antalya'dan finansman modelleri için pilot şehir önerisi",
-   "dosya": "20261208-musiad-antalyadan-finansman-modelleri-icin-pilot-sehir-22975.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:36)"
-  },
-  {
-   "tarih": "2026-12-09T00:35:57+03:00",
-   "baslik": "Alanya'da gece saatlerinde hava sıcaklığı sıfırın altına düşecek",
-   "dosya": "20261208-alanyada-gece-saatlerinde-hava-sicakligi-sifirin-altina-f7310.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-09T00:35:57+03:00",
-   "baslik": "Bakü-Antalya uçuşlarında THY ve AZAL iş birliği dönemi",
-   "dosya": "20261208-baku-antalya-ucuslarinda-thy-ve-azal-is-birligi-donemi-8b68a.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:05)"
-  },
   {
    "tarih": "2026-12-09T00:35:57+03:00",
    "baslik": "Serik'te otizmli bireyler için yatılı bakım merkezi açıldı",
@@ -11847,6 +11814,78 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 20:39)"
+  },
+  {
+   "tarih": "2026-12-10T17:09:35+03:00",
+   "baslik": "Meteorolojiden Antalya ve çevre iller için kuvvetli yağış uyarısı",
+   "kaynak": "Afyon Star Haber",
+   "kaynak_url": "https://www.afyonstarhaber.com/mgm-den-mugla-antalya-ve-konya-icin-kuvvetli-yagis-uyarisi/412488/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261210-meteorolojiden-antalya-ve-cevre-iller-icin-kuvvetli-yagis-ef024.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "2f153f681252ecd9",
+    "puan": 8,
+    "gerekce": "Brief'teki yağmurlu hava ve bulutlu gökyüzü tanımına tam uyuyor, okuru yanıltmıyor.",
+    "gorunen": "Karanlık bulutlar ve sağanak yağış manzarası",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-10T17:12:42+03:00",
+   "baslik": "Antalya'da tarımsal üretim ve atık yönetimi için iş birliği adımı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-tarimin-gelecegi-ve-atik-yonetimi-gorusuldu/391070",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261210-antalyada-tarimsal-uretim-ve-atik-yonetimi-icin-is-birligi-a5a86.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 12 column 7 (char 252)"
+   }
+  },
+  {
+   "tarih": "2026-12-10T17:13:57+03:00",
+   "baslik": "Mhp'li Türkdoğan'dan Alanya Belediyesi'nin borç açıklamasına tepki",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/mhp-alanya-ilce-baskani-turkdogan-kamuoyu-yaniltiliyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: MHP → Mhp"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261210-mhpli-turkdogandan-alanya-belediyesinin-borc-aciklamasina-52a34.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-10T17:14:22+03:00",
+   "baslik": "Manavgat'ta evsel katı atık bedeli incelemeye alındı",
+   "dosya": "20261210-manavgatta-evsel-kati-atik-bedeli-incelemeye-alindi-6adc6.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 21:09)"
   }
  ]
 }
