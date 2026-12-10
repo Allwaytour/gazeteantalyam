@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-30T07:17:28+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-11-30T07:27:32+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7022,76 +7009,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-10T08:08:14+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 3,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T16:22:44+03:00",
-   "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-sofor-esnafina-takograf-aciklamasi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-12-08T16:35:28+03:00",
-   "baslik": "Alanya'da altyapı çalışmalarına geçen yıla göre daha fazla destek veriliyor",
-   "kaynak": "Manşet Alanya",
-   "kaynak_url": "https://www.mansetalanya.com/gecen-yil-elestiri-bu-yil-guven-ozcelik-ve-ekibi-alanyanin-gelecegini-insa-ediyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261208-alanyada-altyapi-calismalarina-gecen-yila-gore-daha-fazla-342b3.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "309b4669d0233210",
-    "puan": 8,
-    "gerekce": "Altyapı ve yol yapım çalışmalarını net bir şekilde yansıtan uygun bir görsele sahiptir.",
-    "gorunen": "Sokakta kazı yapan iş makinesi ve işçiler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-08T16:37:19+03:00",
-   "baslik": "Alanya'da tehlike saçan elektrik direği endişe yaratıyor",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-bu-direk-tehlike-saciyor-acil-mudahale-cagrisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261208-alanyada-tehlike-sacan-elektrik-diregi-endise-yaratiyor-7640b.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "1fd49fa4b694f78c",
-    "puan": 7,
-    "gerekce": "Yol kenarı ve elektrik direği unsurlarını birlikte göstererek habere uygun bir atmosfer sunuyor.",
-    "gorunen": "Yol kenarından uzanan elektrik direkleri ve asfalt yol.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-08T16:37:58+03:00",
    "baslik": "Antalyasporlu futbolcu Arif Kocaman bahis soruşturmasında gözaltında",
@@ -11664,6 +11597,30 @@
    "tarih": "2026-12-10T07:38:35+03:00",
    "baslik": "BTP Alanya İlçe Başkanlığı'na Ferhat Çağlayan seçildi",
    "dosya": "20261209-btp-alanya-ilce-baskanligina-ferhat-caglayan-secildi-46596.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-10T08:08:31+03:00",
+   "baslik": "Antalya-Konya yolundaki iyileştirme çalışmaları için şantiye kuruldu",
+   "dosya": "20261209-antalya-konya-yolundaki-iyilestirme-calismalari-icin-santiye-50434.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-10T08:08:31+03:00",
+   "baslik": "Antalya'nın sektörel sorunları ve projeleri Bakan Ersoy'a iletildi",
+   "dosya": "20261209-antalyanin-sektorel-sorunlari-ve-projeleri-bakan-ersoya-3b441.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-10T08:08:31+03:00",
+   "baslik": "SOL Parti Antalya'dan bütçe ve demokrasi çağrısı",
+   "dosya": "20261209-sol-parti-antalyadan-butce-ve-demokrasi-cagrisi-9980c.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
