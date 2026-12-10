@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-30T10:17:36+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 3,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-11-30T10:47:45+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7024,102 +7011,30 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-10T11:38:39+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 4,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Antalya'da fuar turizmi kış dönemine canlılık katıyor",
+     "kaynak": "Anadolu Ajansı",
+     "url": "https://aa.com.tr/tr/ekonomi/fuar-turizmi-antalyada-kis-donemini-hareketlendiriyor/4154042"
+    }
+   ],
+   "ort_gorsel_puani": 7.67,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T19:41:28+03:00",
-   "baslik": "Antalyasporlu futbolcu Arif Kocaman bahis soruşturmasında gözaltında",
-   "dosya": "20261208-antalyasporlu-futbolcu-arif-kocaman-bahis-sorusturmasinda-8194d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:38)"
-  },
-  {
-   "tarih": "2026-12-08T20:08:08+03:00",
-   "baslik": "Antalya iş dünyasından Bakan Ersoy'a ziyaret",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/altintas-imari-ve-hal-yasasi-masada-antalyanin-talepleri-bakan-ersoyda/390927",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261208-antalya-is-dunyasindan-bakan-ersoya-ziyaret-7b78d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-12-08T20:10:05+03:00",
-   "baslik": "Antalyaspor taraftar grubu 07 Gençlik'ten Sakaryaspor taraftarlarına destek",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyadan-sakaryaya-tribun-dayanismasi-07-genclikten-sakaryaspor-taraftarlari-icin-cagri",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
-   },
-   "dosya": "karantina/haber/20261208-antalyaspor-taraftar-grubu-07-genclikten-sakaryaspor-ee142.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-08T20:11:14+03:00",
-   "baslik": "Alanya'da gece saatlerinde hava sıcaklığı sıfırın altına düşecek",
-   "dosya": "20261208-alanyada-gece-saatlerinde-hava-sicakligi-sifirin-altina-f7310.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:06)"
-  },
-  {
-   "tarih": "2026-12-08T20:11:14+03:00",
-   "baslik": "Anfad'da Roma fotoğrafları sergilendi",
-   "dosya": "20261208-anfadda-roma-fotograflari-sergilendi-3d23d.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T20:11:14+03:00",
-   "baslik": "Antalya'daki derneklerden bakım merkezleri için denetim çağrısı",
-   "dosya": "20261208-antalyadaki-derneklerden-bakim-merkezleri-icin-denetim-12f9f.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T20:11:14+03:00",
-   "baslik": "Kemer'de yönetim söyleşisi ve imza günü düzenlendi",
-   "dosya": "20261208-kemerde-yonetim-soylesisi-ve-imza-gunu-duzenlendi-5cfaa.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T20:11:14+03:00",
-   "baslik": "Milletvekili Başkan'dan Antalya'nın yüksek kesimleri için doğal gaz çağrısı",
-   "dosya": "20261208-milletvekili-baskandan-antalyanin-yuksek-kesimleri-icin-458d4.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:38)"
-  },
-  {
-   "tarih": "2026-12-08T20:11:14+03:00",
-   "baslik": "Saadet Partisi'nden ücretli öğretmenlerin hakları için çağrı",
-   "dosya": "20261208-saadet-partisinden-ucretli-ogretmenlerin-haklari-icin-cagri-8d26b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:39)"
-  },
   {
    "tarih": "2026-12-08T20:39:25+03:00",
    "baslik": "Antalya'da kamu yöneticilerine iş teftişi ve çalışma mevzuatı eğitimi",
@@ -11560,6 +11475,148 @@
    "tarih": "2026-12-10T11:11:06+03:00",
    "baslik": "Finike'nin afetlere karşı direnci güçlendiriliyor",
    "dosya": "20261209-finikenin-afetlere-karsi-direnci-guclendiriliyor-d208b.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-10T11:38:52+03:00",
+   "baslik": "Akdeniz Üniversitesinde Türk kahvesi ve küresel ticaret masaya yatırıldı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/kahve-konferasni",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261210-akdeniz-universitesinde-turk-kahvesi-ve-kuresel-ticaret-6e276.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "6afca0d334b26b48",
+    "puan": 8,
+    "gerekce": "Estetik ve dikkat çekici bir Türk kahvesi sunumu sunuyor.",
+    "gorunen": "Köpüğünde kalp şekli bulunan Türk kahvesi fincanı",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-10T11:40:24+03:00",
+   "baslik": "Antalya'da fuar turizmi kış dönemine canlılık katıyor",
+   "kaynak": "Anadolu Ajansı",
+   "kaynak_url": "https://aa.com.tr/tr/ekonomi/fuar-turizmi-antalyada-kis-donemini-hareketlendiriyor/4154042",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261210-antalyada-fuar-turizmi-kis-donemine-canlilik-katiyor-6e9b4.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "556bc88eaac415a2",
+    "puan": 8,
+    "gerekce": "Fuar alanı, stantlar ve ziyaretçi hareketliliğini net bir şekilde gösteriyor, haberi başarıyla destekliyor.",
+    "gorunen": "Geniş kapalı alanda düzenlenen kalabalık fuar ve sergi alanı.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-10T11:40:57+03:00",
+   "baslik": "Alanya halinde salatalık fiyatı doksan liraya dayandı",
+   "kaynak": "Manşet Alanya",
+   "kaynak_url": "https://www.mansetalanya.com/cacik-artik-luks-tuketim-kaleminde-konakli-ve-payallarda-salatalik-90-tlyi-gordu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261210-alanya-halinde-salatalik-fiyati-doksan-liraya-dayandi-617ed.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: Extra data: line 1 column 2272 (char 2271)"
+   }
+  },
+  {
+   "tarih": "2026-12-10T11:41:10+03:00",
+   "baslik": "Alanya'da iki tonu aşkın son kullanma tarihi geçmiş et ele geçirildi",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/alanyada-2-tonluk-zehir-deposu-muhurlendi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261210-alanyada-iki-tonu-askin-son-kullanma-tarihi-gecmis-et-ele-6d1e7.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-10T11:41:43+03:00",
+   "baslik": "Muratpaşa'da yerli malı paneli düzenlenecek",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/muratpasa/muratpasada-turkiyenin-uretim-gelecegi-bu-panelde-konusulacak/391033",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261210-muratpasada-yerli-mali-paneli-duzenlenecek-d0eb6.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a53142c07c783837",
+    "puan": 7,
+    "gerekce": "Brief'teki konferans salonu kriterine uygundur, genel bir salondur.",
+    "gorunen": "Boş geniş bir konferans salonu ve mavi koltuklar.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-10T11:42:05+03:00",
+   "baslik": "Manavgat'ta galericiler mesleki yeterlilik sınavına girdi",
+   "dosya": "20261209-manavgatta-galericiler-mesleki-yeterlilik-sinavina-girdi-aefb2.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-10T11:42:05+03:00",
+   "baslik": "Muratpaşa Belediye Meclisi'nde siyasi hareketlilik: Ercan Akbulut AK Parti'ye geçiyor",
+   "dosya": "20261209-muratpasa-belediye-meclisinde-siyasi-hareketlilik-ercan-ab751.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-10T11:42:05+03:00",
+   "baslik": "Serik Kaymakamlığı'ndan 10 Aralık Dünya İnsan Hakları Günü mesajı",
+   "dosya": "20261209-serik-kaymakamligindan-10-aralik-dunya-insan-haklari-gunu-bea03.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-10T11:42:05+03:00",
+   "baslik": "Turhan Faruk Tuncer'den tarım sektörü için acil destek çağrısı",
+   "dosya": "20261209-turhan-faruk-tuncerden-tarim-sektoru-icin-acil-destek-dc96c.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
