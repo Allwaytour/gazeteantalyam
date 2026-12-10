@@ -1,32 +1,5 @@
 [
  {
-  "tarih": "2026-12-07T20:17:57+03:00",
-  "haber": "20261207-alanya-hayvan-nakliyesi-esnafina-ek-sure-tanindi-59112.md",
-  "baslik": "Alanya hayvan nakliyesi esnafına ek süre tanındı",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 9,
-  "secilen": {},
-  "reddedilen": []
- },
- {
-  "tarih": "2026-12-07T20:18:55+03:00",
-  "haber": "20261207-alanyada-apartman-yangini-panigi-5ef13.md",
-  "baslik": "Alanya'da apartman yangını paniği",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": []
- },
- {
-  "tarih": "2026-12-07T20:21:18+03:00",
-  "haber": "20261207-alanyadaki-asayis-operasyonlarinda-bir-kisi-tutuklandi-iki-a393f.md",
-  "baslik": "Alanya'daki asayiş operasyonlarında bir kişi tutuklandı, iki sanığa hapis",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": []
- },
- {
   "tarih": "2026-12-07T20:22:36+03:00",
   "haber": "20261207-antalyada-7-guzergah-kis-tedbirleri-kapsaminda-ulasima-c61d8.md",
   "baslik": "Antalya'da 7 güzergah kış tedbirleri kapsamında ulaşıma kapatılıyor",
@@ -26734,6 +26707,181 @@
     "id": "1acadf9fd2be950c",
     "puan": 1,
     "neden": "puan 1 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-10T04:43:26+03:00",
+  "haber": "20261209-alanya-kent-konseyinde-2027-vizyonu-ve-yapay-zeka-adimi-afc7d.md",
+  "baslik": "Alanya Kent Konseyi'nde 2027 vizyonu ve yapay zeka adımı",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 9,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "916e01d2c0f74f45",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261117-antalyada-duzenlenen-cop31de-ik)"
+   },
+   {
+    "id": "be8c5062081591eb",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261124-antalya-uluslararasi-secim-foru)"
+   },
+   {
+    "id": "8419d4437caf67fe",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
+   },
+   {
+    "id": "d71de23448c24d3e",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261124-alanya-hizmet-birimindeki-makam)"
+   },
+   {
+    "id": "6bfa56a51341331e",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: kacinilacak"
+   },
+   {
+    "id": "8588b656fc7289e5",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: yabanci_bayrak, yabanci_kurum"
+   },
+   {
+    "id": "31c4acf41f049c81",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: kacinilacak"
+   },
+   {
+    "id": "3501a93ff123e29c",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: yabanci_kurum"
+   },
+   {
+    "id": "de23afa68ebd8542",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: yabanci_kurum; kesin ret: baska_sehir (berlin)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-10T04:43:32+03:00",
+  "haber": "20261209-alanya-turizm-master-plani-icin-calismalar-hiz-kazandi-ffb97.md",
+  "baslik": "Alanya Turizm Master Planı için çalışmalar hız kazandı",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "cdc34d5335cbe689",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261205-alanyada-kadinlar-basari-hikaye)"
+   },
+   {
+    "id": "8419d4437caf67fe",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
+   },
+   {
+    "id": "373b16c27e43fb9d",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
+   },
+   {
+    "id": "02d0a36cf8b15445",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
+   },
+   {
+    "id": "b9dba1721785b650",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-konyaalti-belediyesi-hayatparkt)"
+   },
+   {
+    "id": "fe52796c1a81b5e9",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261121-menderes-turelden-umit-ozlale-h)"
+   },
+   {
+    "id": "118dbee07662937f",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261117-kemer-belediyesinde-zimmet-iddi)"
+   },
+   {
+    "id": "5b372a109abdf63c",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261122-antalya-asya-tohumculuk-kongres)"
+   },
+   {
+    "id": "f7e4f8a5c9a4eee1",
+    "puan": 4,
+    "neden": "puan 4 < 7; kesin ret: kacinilacak"
+   },
+   {
+    "id": "f29d9bc2fc298545",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-10T04:43:43+03:00",
+  "haber": "20261209-serik-kaymakamligindan-10-aralik-dunya-insan-haklari-gunu-bea03.md",
+  "baslik": "Serik Kaymakamlığı'ndan 10 Aralık Dünya İnsan Hakları Günü mesajı",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "8588b656fc7289e5",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: yabanci_bayrak, yabanci_kurum"
+   },
+   {
+    "id": "101b6e7513a61a33",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: dini_yapi"
+   },
+   {
+    "id": "de23afa68ebd8542",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: yabanci_kurum; kesin ret: baska_sehir (berlin)"
+   },
+   {
+    "id": "c4b41f83db9ff716",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "7f96aa5da59bf181",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: kacinilacak"
+   },
+   {
+    "id": "7c5deb776779f06e",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: baska_sehir"
+   },
+   {
+    "id": "dcffc361605d5355",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: yabanci_kurum"
+   },
+   {
+    "id": "cb3a6d4d1fc16ed3",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: baska_sehir"
+   },
+   {
+    "id": "b93580777119ba7b",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: yabanci_bayrak, yabanci_kurum, kacinilacak"
+   },
+   {
+    "id": "3891234e56efc212",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: dini_yapi"
    }
   ]
  }
