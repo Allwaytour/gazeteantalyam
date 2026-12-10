@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-30T16:18:21+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-11-30T16:48:32+03:00",
    "surum": "k1/b2",
    "yayinlanan": 4,
@@ -7031,25 +7016,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-10T17:39:07+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T00:35:57+03:00",
-   "baslik": "Serik'te otizmli bireyler için yatılı bakım merkezi açıldı",
-   "dosya": "20261208-serikte-otizmli-bireyler-icin-yatili-bakim-merkezi-acildi-3e220.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:06)"
-  },
-  {
-   "tarih": "2026-12-09T01:05:52+03:00",
-   "baslik": "Manavgat Belediyesi'nde meclis aritmetiği ve yargı süreci gündemde",
-   "dosya": "20261208-manavgat-belediyesinde-meclis-aritmetigi-ve-yargi-sureci-f07a9.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:36)"
-  },
   {
    "tarih": "2026-12-09T02:05:53+03:00",
    "baslik": "Antalya'daki derneklerden bakım merkezleri için denetim çağrısı",
@@ -11886,6 +11870,49 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 21:09)"
+  },
+  {
+   "tarih": "2026-12-10T17:40:36+03:00",
+   "baslik": "Alanya'da vakfa ait 10 tarla açık artırmayla kiraya verilecek",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/alanyada-10-tarla-ihaleyle-kiraya-verilecek-iste-ihale-tarihleri/391071",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261210-alanyada-vakfa-ait-10-tarla-acik-artirmayla-kiraya-verilecek-f1ea1.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "d8f0f4a81b499a39",
+    "puan": 7,
+    "gerekce": "Tarla ve tarım arazilerini genel olarak gösteriyor, ekonomi haberi için uygun bir manzara.",
+    "gorunen": "Kırsal alan ve tarım arazileri",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-10T17:41:47+03:00",
+   "baslik": "Alanya'da yerel eşitlik için eylem planı hazırlıkları sürüyor",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/alanyada-yerel-esitlik-icin-eylem-plani-hazirlaniyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261210-alanyada-yerel-esitlik-icin-eylem-plani-hazirliklari-suruyor-78f64.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
