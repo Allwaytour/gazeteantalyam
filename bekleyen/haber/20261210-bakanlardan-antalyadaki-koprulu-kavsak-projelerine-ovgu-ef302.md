@@ -44,8 +44,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/iki-bakandan-kavsak-ovgusu
 bekleme:
   ilk: '2026-12-10T14:12:02+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T20:12:02+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T02:12:02+03:00'
   brief:
     ana_konu: Antalya'daki köprülü kavşak projeleri ve ulaşım yatırımları.
     olmasi_gereken:

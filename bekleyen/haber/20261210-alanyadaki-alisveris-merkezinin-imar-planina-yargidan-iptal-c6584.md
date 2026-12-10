@@ -44,8 +44,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/imar-plani-davasi-alanyadaki-avmye-sok-karar
 bekleme:
   ilk: '2026-12-10T19:14:18+03:00'
-  deneme: 0
-  sonraki: '2026-12-10T21:14:18+03:00'
+  deneme: 1
+  sonraki: '2026-12-11T01:14:18+03:00'
   brief:
     ana_konu: Alanya'daki bir alışveriş merkezinin imar planının mahkeme kararıyla iptal edilmesi
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - ticari bina
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796911980
 ---
 Alanya'nın Mahmutlar Mahallesi'nde yer alan Akdeniz Park AVM'nin bulunduğu alanı kapsayan Nazım İmar Planı hakkında yargıdan yeni bir karar çıktı. Yaklaşık 10 yıldır imar tartışmalarının merkezinde bulunan alışveriş merkeziyle ilgili davada, ilk derece mahkemesinin verdiği iptal kararı bir üst mahkeme tarafından da onaylandı.
