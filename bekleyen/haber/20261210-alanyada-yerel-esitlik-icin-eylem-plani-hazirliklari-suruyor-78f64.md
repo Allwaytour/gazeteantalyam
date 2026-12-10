@@ -43,8 +43,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/alanyada-yerel-esitlik-icin-eylem-plani-hazirlaniyor
 bekleme:
   ilk: '2026-12-10T17:42:45+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T23:42:45+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T05:42:45+03:00'
   brief:
     ana_konu: Alanya Belediyesi'nde yerel eşitlik komisyonu toplantısı yapıldı.
     olmasi_gereken:
