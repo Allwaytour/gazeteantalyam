@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-30T11:47:54+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 1,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.5,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-11-30T12:17:55+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7034,41 +7019,31 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-10T13:08:44+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2,
+    "kurum": 1
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Antalya'da yağmur suyu altyapısı güçlendiriliyor",
+     "kaynak": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/yerel-haberler/antalya/asat-yagmur-suyu-altyapisini-guclendirmeye-dev-2998191"
+    }
+   ],
+   "ort_gorsel_puani": 8.33,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T20:46:01+03:00",
-   "baslik": "Manavgat Belediyesi davasında istinaf kararı onandı",
-   "dosya": "20261208-manavgat-belediyesi-davasinda-istinaf-karari-onandi-9f6ee.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T21:12:22+03:00",
-   "baslik": "Antalya'daki derneklerden bakım merkezleri için denetim çağrısı",
-   "dosya": "20261208-antalyadaki-derneklerden-bakim-merkezleri-icin-denetim-12f9f.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T21:12:22+03:00",
-   "baslik": "Kemer'de yönetim söyleşisi ve imza günü düzenlendi",
-   "dosya": "20261208-kemerde-yonetim-soylesisi-ve-imza-gunu-duzenlendi-5cfaa.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:18)"
-  },
-  {
-   "tarih": "2026-12-08T21:12:22+03:00",
-   "baslik": "Manavgat Belediyesi davasında istinaf kararı onandı",
-   "dosya": "20261208-manavgat-belediyesi-davasinda-istinaf-karari-onandi-9f6ee.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:36)"
-  },
   {
    "tarih": "2026-12-08T21:12:22+03:00",
    "baslik": "Manavgat'ta yeşil Sanayi destek programı anlatıldı",
@@ -11676,6 +11651,81 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-10T13:08:59+03:00",
+   "baslik": "Yeni Parti Antalya'da esnaf ve vatandaşlarla bir araya geldi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/muratpasa/yeni-parti-antalya-muratpasa-carsamba-pazarinda-halk-ile-bulustu/391044",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261210-yeni-parti-antalyada-esnaf-ve-vatandaslarla-bir-araya-geldi-1b315.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-10T13:09:19+03:00",
+   "baslik": "Antalya'daki işletmeler için iş yeri ruhsatı kolaylığı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/esnaf-ve-turizmciye-ruhsat-kolayligi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261210-antalyadaki-isletmeler-icin-is-yeri-ruhsati-kolayligi-2cc0d.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "5360b618da116bed",
+    "puan": 8,
+    "gerekce": "İş yeri ruhsatı işlemlerini temsil eden resmi belge ve kalem görseli habere uygundur ancak yabancı dilde form içermektedir.",
+    "gorunen": "Masada duran resmi başvuru formu ve tükenmez kalem.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-10T13:09:41+03:00",
+   "baslik": "Antalya'da yağmur suyu altyapısı güçlendiriliyor",
+   "kaynak": "DHA | Demirören Haber Ajansı",
+   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/asat-yagmur-suyu-altyapisini-guclendirmeye-dev-2998191",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261210-antalyada-yagmur-suyu-altyapisi-guclendiriliyor-f7441.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "d1bd27cefc5cbc22",
+    "puan": 10,
+    "gerekce": "Haberin konusu olan altyapı çalışmalarını ve belediye ekiplerini doğrudan ve eksiksiz gösteriyor.",
+    "gorunen": "Belediye ekipleri sokakta altyapı ve kanal çalışması yapıyor",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-10T13:11:25+03:00",
+   "baslik": "Millî yüzücü Alperen Menç'ten yeni hedef: Avrupa ve dünya şampiyonluğu",
+   "dosya": "20261210-milli-yuzucu-alperen-mencten-yeni-hedef-avrupa-ve-dunya-7acf9.md",
+   "deneme": 1,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }
