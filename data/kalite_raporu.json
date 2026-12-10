@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-30T10:47:45+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-11-30T11:17:56+03:00",
    "surum": "k1/b2",
    "yayinlanan": 4,
@@ -7032,54 +7019,24 @@
    ],
    "ort_gorsel_puani": 7.67,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-10T12:08:32+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T20:39:25+03:00",
-   "baslik": "Antalya'da kamu yöneticilerine iş teftişi ve çalışma mevzuatı eğitimi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-calisma-kosullari-ve-is-teftisi-masaya-yatirildi/390925",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261208-antalyada-kamu-yoneticilerine-is-teftisi-ve-calisma-mevzuati-66e9d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-08T20:44:49+03:00",
-   "baslik": "Gazipaşa'da enerji tesisi projesine halktan ve siyasilerden tepki",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/gazipasa/gazipasada-cimbiti-gerginligi-cengiz-holding-projesinin-ced-toplantisi-yapilamadi/390918",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
-   },
-   "dosya": "karantina/haber/20261208-gazipasada-enerji-tesisi-projesine-halktan-ve-siyasilerden-ef667.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-08T20:46:01+03:00",
-   "baslik": "Anfad'da Roma fotoğrafları sergilendi",
-   "dosya": "20261208-anfadda-roma-fotograflari-sergilendi-3d23d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:00)"
-  },
   {
    "tarih": "2026-12-08T20:46:01+03:00",
    "baslik": "Antalya'daki derneklerden bakım merkezleri için denetim çağrısı",
@@ -11620,6 +11577,73 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-10T12:08:44+03:00",
+   "baslik": "Antalya'da yangın sahasındaki binlerce ağaç açık artırmayla satışa çıkarılıyor",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-40-bin-yanmis-agac-satisa-cikariliyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261210-antalyada-yangin-sahasindaki-binlerce-agac-acik-artirmayla-9f521.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "1e58709d3d650890",
+    "puan": 9,
+    "gerekce": "Antalya'daki yangın sahası ve satılacak yanık ağaçlar için mükemmel bir görsel uyum sağlıyor.",
+    "gorunen": "Yangın görmüş, yanık ağaç gövdeleri ve kül olmuş orman arazisi",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-10T12:10:05+03:00",
+   "baslik": "Alanya'da genç kızın karnından 10 kiloluk dev kitle çıkarıldı",
+   "kaynak": "www.mansetalanya.com",
+   "kaynak_url": "https://www.mansetalanya.com/18-yasindaki-genc-kizin-karnindan-10-kiloluk-dev-kitle-cikarildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261210-alanyada-genc-kizin-karnindan-10-kiloluk-dev-kitle-cikarildi-8448c.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a849a3b68a266012",
+    "puan": 7,
+    "gerekce": "Ameliyathane ortamı ve cerrahi ekibi başarıyla gösteriyor ancak stok fotoğraf olduğu için tam puan alamadı.",
+    "gorunen": "Ameliyathanede ameliyat gerçekleştiren cerrahi ekip ve tıbbi cihazlar.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-10T12:11:15+03:00",
+   "baslik": "Adlıhan Dere'den yerli üretim ve mahalle esnafı çağrısı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/adlihan-dere-yerli-uretime-destegi-esnafimizdan-baslatalim-119547743",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261210-adlihan-dereden-yerli-uretim-ve-mahalle-esnafi-cagrisi-dd5f3.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
