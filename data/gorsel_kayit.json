@@ -1,23 +1,5 @@
 [
  {
-  "tarih": "2026-12-07T20:42:41+03:00",
-  "haber": "20261207-alanyada-apartman-yangini-panigi-5ef13.md",
-  "baslik": "Alanya'da apartman yangını paniği",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": []
- },
- {
-  "tarih": "2026-12-07T20:44:44+03:00",
-  "haber": "20261207-alanyadaki-asayis-operasyonlarinda-bir-kisi-tutuklandi-iki-a393f.md",
-  "baslik": "Alanya'daki asayiş operasyonlarında bir kişi tutuklandı, iki sanığa hapis",
-  "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": []
- },
- {
   "tarih": "2026-12-07T20:46:47+03:00",
   "haber": "20261207-antalyada-7-guzergah-kis-tedbirleri-kapsaminda-ulasima-c61d8.md",
   "baslik": "Antalya'da 7 güzergah kış tedbirleri kapsamında ulaşıma kapatılıyor",
@@ -27039,6 +27021,121 @@
     "id": "c775575e347d041f",
     "puan": 0,
     "neden": "puan 0 < 7; kesin ret: yanlis_kisi, yabanci_kurum; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-10T07:38:35+03:00",
+  "haber": "20261209-alanyada-sma-hastasi-esila-deniz-icin-destek-cagrisi-f92c4.md",
+  "baslik": "Alanya'da SMA hastası Esila Deniz için destek çağrısı",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 9,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "47f4e965ee2be155",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261115-rusyada-al-namamisti-antalyadak)"
+   },
+   {
+    "id": "16961990079c933c",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261203-antalya-ispartalilar-derneginde)"
+   },
+   {
+    "id": "8331f3b2368558d0",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanyada-farenjit-uyarisi-her-b)"
+   },
+   {
+    "id": "e00a318206fde3dd",
+    "puan": 5,
+    "neden": "puan 5 < 7; hassas haberde tanınabilir kişi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "30645426db4a5bc3",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "a3917230b1b7e299",
+    "puan": 5,
+    "neden": "puan 5 < 7; hassas haberde tanınabilir kişi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "50782017b818497e",
+    "puan": 4,
+    "neden": "puan 4 < 7; hassas haberde tanınabilir kişi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "0d7a05c041a2d3d4",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "eb927bb8451bae62",
+    "puan": 2,
+    "neden": "puan 2 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-10T07:38:54+03:00",
+  "haber": "20261209-btp-alanya-ilce-baskanligina-ferhat-caglayan-secildi-46596.md",
+  "baslik": "BTP Alanya İlçe Başkanlığı'na Ferhat Çağlayan seçildi",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "7948523c6609511c",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261123-alanyada-yeni-sigorta-acentesi-)"
+   },
+   {
+    "id": "c8cffa0c6088b16b",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "19b426edf73e4410",
+    "puan": 2,
+    "neden": "puan 2 < 7"
+   },
+   {
+    "id": "e7882f812c6b59a7",
+    "puan": 3,
+    "neden": "puan 3 < 7; kesin ret: yanlis_kisi"
+   },
+   {
+    "id": "4806eb8b31cc05c6",
+    "puan": 3,
+    "neden": "puan 3 < 7; kesin ret: yanlis_kisi"
+   },
+   {
+    "id": "acaebaec3e0d806c",
+    "puan": 2,
+    "neden": "puan 2 < 7"
+   },
+   {
+    "id": "b899c97d3f9bf376",
+    "puan": 0,
+    "neden": "puan 0 < 7"
+   },
+   {
+    "id": "d5eba55156992c06",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "0151bdc13bbd6030",
+    "puan": 0,
+    "neden": "puan 0 < 7"
+   },
+   {
+    "id": "352ff9b91a8122c5",
+    "puan": 2,
+    "neden": "puan 2 < 7"
    }
   ]
  }
