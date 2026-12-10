@@ -1,195 +1,5 @@
 [
  {
-  "tarih": "2026-12-07T21:39:06+03:00",
-  "haber": "20261207-aksekinin-yuksek-kesimlerinde-kapanan-mahalle-yollari-acildi-0f138.md",
-  "baslik": "Akseki'nin yüksek kesimlerinde kapanan mahalle yolları açıldı",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "5d4f10d4b6ad045e",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261201-akseki-seydisehir-kara-yolunda-)"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-07T21:40:36+03:00",
-  "haber": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
-  "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "8419d4437caf67fe",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
-   },
-   {
-    "id": "02d0a36cf8b15445",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
-   },
-   {
-    "id": "373b16c27e43fb9d",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
-   },
-   {
-    "id": "ed45d5c5a1847fbf",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-goc-yonetimi-zirvesi-)"
-   },
-   {
-    "id": "118dbee07662937f",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261117-kemer-belediyesinde-zimmet-iddi)"
-   },
-   {
-    "id": "916e01d2c0f74f45",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261117-antalyada-duzenlenen-cop31de-ik)"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-07T21:41:29+03:00",
-  "haber": "20261207-alanya-hayvan-nakliyesi-esnafina-ek-sure-tanindi-59112.md",
-  "baslik": "Alanya hayvan nakliyesi esnafına ek süre tanındı",
-  "sonuc": "seçildi (9/10, pixabay)",
-  "aday_sayisi": 9,
-  "secilen": {
-   "id": "be852c11a0bc4d9d",
-   "puan": 9,
-   "gerekce": "Haberin ana konusu olan canlı hayvan taşıma aracını net bir şekilde gösteriyor.",
-   "gorunen": "Otoyolda seyir halindeki canlı hayvan taşıma kamyonu.",
-   "taninir_yuz": false,
-   "cekim_yili": ""
-  },
-  "reddedilen": [
-   {
-    "id": "3d40e729b40aba34",
-    "puan": 3,
-    "neden": "puan 3 < 7; kesin ret: kacinilacak"
-   },
-   {
-    "id": "a8ec43df1e8a1c58",
-    "puan": 2,
-    "neden": "puan 2 < 7"
-   },
-   {
-    "id": "90365b8438d730cd",
-    "puan": 1,
-    "neden": "puan 1 < 7; kesin ret: kacinilacak"
-   },
-   {
-    "id": "3c75867152334481",
-    "puan": 5,
-    "neden": "puan 5 < 7; güncel haberde eski/arşiv fotoğrafı"
-   },
-   {
-    "id": "7b49b8803779e97a",
-    "puan": 8,
-    "neden": "daha yüksek puanlı aday seçildi"
-   },
-   {
-    "id": "682d370a2c270acb",
-    "puan": 1,
-    "neden": "puan 1 < 7; kesin ret: kacinilacak"
-   },
-   {
-    "id": "749f030aba74cbf9",
-    "puan": 8,
-    "neden": "daha yüksek puanlı aday seçildi"
-   },
-   {
-    "id": "c5ca98cef624c397",
-    "puan": 1,
-    "neden": "puan 1 < 7; kesin ret: kacinilacak"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-07T21:42:20+03:00",
-  "haber": "20261207-alanyada-apartman-yangini-panigi-5ef13.md",
-  "baslik": "Alanya'da apartman yangını paniği",
-  "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": []
- },
- {
-  "tarih": "2026-12-07T21:44:21+03:00",
-  "haber": "20261207-alanyadaki-asayis-operasyonlarinda-bir-kisi-tutuklandi-iki-a393f.md",
-  "baslik": "Alanya'daki asayiş operasyonlarında bir kişi tutuklandı, iki sanığa hapis",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": []
- },
- {
-  "tarih": "2026-12-07T21:45:24+03:00",
-  "haber": "20261207-antalyada-duzenlenen-etkinlikte-gonulluluk-bilincine-dikkat-9a407.md",
-  "baslik": "Antalya'da düzenlenen etkinlikte gönüllülük bilincine dikkat çekildi",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "9f6dee3e3e0d5152",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261201-cagdas-yasami-destekleme-derneg)"
-   },
-   {
-    "id": "8f1cfe65b8b93e78",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "2c9bc98086c914cd",
-    "puan": 3,
-    "neden": "puan 3 < 7; kesin ret: baska_sehir (barcelona)"
-   },
-   {
-    "id": "da2dcda3602b7716",
-    "puan": 0,
-    "neden": "puan 0 < 7"
-   },
-   {
-    "id": "32111b747063b7f8",
-    "puan": 0,
-    "neden": "puan 0 < 7"
-   },
-   {
-    "id": "a50b68cdd077f945",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "5c555d182620f977",
-    "puan": 0,
-    "neden": "puan 0 < 7"
-   },
-   {
-    "id": "e301f14d17a05302",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "b899c97d3f9bf376",
-    "puan": 0,
-    "neden": "puan 0 < 7"
-   },
-   {
-    "id": "24438eae9b124de4",
-    "puan": 0,
-    "neden": "puan 0 < 7"
-   }
-  ]
- },
- {
   "tarih": "2026-12-07T22:09:29+03:00",
   "haber": "20261207-melih-dipova-tursid-baskanligina-yeniden-secildi-89da1.md",
   "baslik": "Melih Dipova Türsid başkanlığına yeniden seçildi",
@@ -27347,6 +27157,256 @@
     "id": "f1db6c78b0052e6d",
     "puan": 0,
     "neden": "puan 0 < 7; kesin ret: baska_sehir"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-10T09:38:42+03:00",
+  "haber": "20261209-alanya-kaymakami-ozturk-gazileri-makaminda-agirladi-e1f04.md",
+  "baslik": "Alanya Kaymakamı Öztürk gazileri makamında ağırladı",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "916e01d2c0f74f45",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261117-antalyada-duzenlenen-cop31de-ik)"
+   },
+   {
+    "id": "8419d4437caf67fe",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
+   },
+   {
+    "id": "373b16c27e43fb9d",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
+   },
+   {
+    "id": "02d0a36cf8b15445",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
+   },
+   {
+    "id": "c4b41f83db9ff716",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: kacinilacak"
+   },
+   {
+    "id": "3f21949ce6f296c2",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: kacinilacak; kesin ret: baska_sehir (singapore)"
+   },
+   {
+    "id": "f03eac2cc21412e1",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: yanlis_kisi, kacinilacak; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "a1bbc7ebc0cdadb5",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: kacinilacak; kesin ret: baska_sehir (paris)"
+   },
+   {
+    "id": "1e0d5a2a7e61af64",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: kacinilacak"
+   },
+   {
+    "id": "3567adb816b2790a",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: kacinilacak; kesin ret: baska_sehir (london)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-10T09:39:43+03:00",
+  "haber": "20261209-antalya-16-ohsad-kurultayi-ile-saglik-sektorunu-agirlamaya-64b9c.md",
+  "baslik": "Antalya 16. OHSAD Kurultayı ile sağlık sektörünü ağırlamaya hazırlanıyor",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "cdee1dd53df8dc84",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-alanya-donusu-toroslarda-iletis)"
+   },
+   {
+    "id": "5d3c11daebfcae27",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-antalyada-cocuk-acil-ve-yogun-b)"
+   },
+   {
+    "id": "6a7444df9c3104a8",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "564612262e879ff3",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "39f7c00a6877e129",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "03fd64417256a26d",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "90aa8dceadfdb067",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "053e901151acf5b1",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "adcf6c2eef11d023",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "7ed8529410ac4c29",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-10T09:40:10+03:00",
+  "haber": "20261209-antalya-barosundan-hatice-kocaefe-davasina-iliskin-aciklama-feb9c.md",
+  "baslik": "Antalya Barosu'ndan Hatice Kocaefe davasına ilişkin açıklama",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "d832c383db39e693",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261112-antalyasporun-eski-yoneticisine)"
+   },
+   {
+    "id": "25959fffabcb08de",
+    "puan": 3,
+    "neden": "puan 3 < 7; kesin ret: yabanci_bayrak, yabanci_kurum; kesin ret: baska_sehir (munich)"
+   },
+   {
+    "id": "8b85e62e66b9ce7a",
+    "puan": 6,
+    "neden": "puan 6 < 7"
+   },
+   {
+    "id": "f5a8c87e9fbaf642",
+    "puan": 3,
+    "neden": "puan 3 < 7; kesin ret: yabanci_kurum"
+   },
+   {
+    "id": "a8703977a4249901",
+    "puan": 5,
+    "neden": "puan 5 < 7; kesin ret: baska_sehir (brussels)"
+   },
+   {
+    "id": "396c25cdc83b128e",
+    "puan": 6,
+    "neden": "puan 6 < 7"
+   },
+   {
+    "id": "7a9cbedeb5d8f7df",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "bb3dfbc95d09d0ec",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "e49506fe56f6d1ea",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: yabanci_bayrak, yabanci_kurum"
+   },
+   {
+    "id": "644a74e15ab51653",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: yazi_logo"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-10T09:40:24+03:00",
+  "haber": "20261209-antalyasporda-ekonomik-seferberlik-yonetim-kaynak-arayisinda-654a2.md",
+  "baslik": "Antalyaspor'da ekonomik seferberlik: Yönetim kaynak arayışında",
+  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+  "aday_sayisi": 9,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "41e80f9bd9253f4b",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261121-antalyasporda-mali-cozum-icin-a)"
+   },
+   {
+    "id": "830dd293f12a2aa5",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261129-galatasarayda-besiktas-derbisi-)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-10T09:40:28+03:00",
+  "haber": "20261209-finikenin-afetlere-karsi-direnci-guclendiriliyor-d208b.md",
+  "baslik": "Finike'nin afetlere karşı direnci güçlendiriliyor",
+  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "8419d4437caf67fe",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
+   },
+   {
+    "id": "dab455596872e8e9",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-kepezde-ozel-bireylere-yonelik-)"
+   },
+   {
+    "id": "373b16c27e43fb9d",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
+   },
+   {
+    "id": "689d1958dfdc2372",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261111-antalyada-iklim-ideathonu-2026-)"
+   },
+   {
+    "id": "02d0a36cf8b15445",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-10T09:40:31+03:00",
+  "haber": "20261209-muratpasa-belediye-meclisinde-siyasi-hareketlilik-ercan-ab751.md",
+  "baslik": "Muratpaşa Belediye Meclisi'nde siyasi hareketlilik: Ercan Akbulut AK Parti'ye geçiyor",
+  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "916e01d2c0f74f45",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261117-antalyada-duzenlenen-cop31de-ik)"
    }
   ]
  }
