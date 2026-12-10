@@ -42,8 +42,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalyada-laboratuvara-agir-yaptirim-faaliyetine-son-verildi
 bekleme:
   ilk: '2026-12-10T22:42:31+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T00:42:31+03:00'
+  deneme: 1
+  sonraki: '2026-12-11T04:42:31+03:00'
   brief:
     ana_konu: Yapı denetim laboratuvarının faaliyetinin durdurulması
     olmasi_gereken:

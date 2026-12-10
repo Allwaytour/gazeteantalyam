@@ -1,214 +1,5 @@
 [
  {
-  "tarih": "2026-12-08T10:34:57+03:00",
-  "haber": "20261207-antalyasporda-maaslar-odendi-gozler-12-aralik-gecesinde-c13cc.md",
-  "baslik": "Antalyaspor'da maaşlar ödendi, gözler 12 Aralık gecesinde",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "41e80f9bd9253f4b",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261121-antalyasporda-mali-cozum-icin-a)"
-   },
-   {
-    "id": "830dd293f12a2aa5",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261129-galatasarayda-besiktas-derbisi-)"
-   },
-   {
-    "id": "f457459fc5fadd2f",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyaspor-kotu-gidise-konyaspo)"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-08T11:04:29+03:00",
-  "haber": "20261208-antalyaspor-ile-manisa-fk-macinin-biletleri-satisa-sunuldu-0e7ab.md",
-  "baslik": "Antalyaspor ile Manisa FK maçının biletleri satışa sunuldu",
-  "sonuc": "seçildi (7/10, pixabay)",
-  "aday_sayisi": 10,
-  "secilen": {
-   "id": "d817b0f285740105",
-   "puan": 7,
-   "gerekce": "Maç biletleri haberine uygun olarak stadyum tribünlerini gösteriyor ancak yeşil saha görünmüyor.",
-   "gorunen": "Stadyumda boş tribünler ve koltuklar",
-   "taninir_yuz": false,
-   "cekim_yili": ""
-  },
-  "reddedilen": [
-   {
-    "id": "f457459fc5fadd2f",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyaspor-kotu-gidise-konyaspo)"
-   },
-   {
-    "id": "b738edef7afac053",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanyaspor-ile-konyaspor-alanya)"
-   },
-   {
-    "id": "be04d43e59052003",
-    "puan": 6,
-    "neden": "puan 6 < 7"
-   },
-   {
-    "id": "6dffeac25c68afdc",
-    "puan": 8,
-    "neden": "kesin ret: baska_sehir (berlin)"
-   },
-   {
-    "id": "e5f72bd45f7f213f",
-    "puan": 7,
-    "neden": "daha yüksek puanlı aday seçildi"
-   },
-   {
-    "id": "f29432ffe7fede79",
-    "puan": 8,
-    "neden": "kesin ret: baska_sehir (berlin)"
-   },
-   {
-    "id": "2a75070dc08aec45",
-    "puan": 8,
-    "neden": "kesin ret: baska_sehir (barcelona)"
-   },
-   {
-    "id": "6f6b37019f82dd12",
-    "puan": 1,
-    "neden": "puan 1 < 7; kesin ret: celiski"
-   },
-   {
-    "id": "454f04b43ef6868f",
-    "puan": 1,
-    "neden": "puan 1 < 7; kesin ret: celiski"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-08T11:05:10+03:00",
-  "haber": "20261208-muratpasada-yeni-yil-carsisi-kapilarini-acmaya-hazirlaniyor-86130.md",
-  "baslik": "Muratpaşa'da yeni yıl çarşısı kapılarını açmaya hazırlanıyor",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "3fdd60c24e627032",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261201-manavgatta-duzenlenen-yardim-ke)"
-   },
-   {
-    "id": "eba16475d16bff7a",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanya-belediyesi-yerel-el-sana)"
-   },
-   {
-    "id": "743555536d599085",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261204-gazipasada-filistin-yararina-da)"
-   },
-   {
-    "id": "5e03b04f0deecb23",
-    "puan": 6,
-    "neden": "puan 6 < 7"
-   },
-   {
-    "id": "3dc6062c6b568195",
-    "puan": 6,
-    "neden": "puan 6 < 7"
-   },
-   {
-    "id": "5d5de029cebe200a",
-    "puan": 6,
-    "neden": "puan 6 < 7"
-   },
-   {
-    "id": "273347a5a1b1af29",
-    "puan": 6,
-    "neden": "puan 6 < 7"
-   },
-   {
-    "id": "3d008b0c318196fe",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "4fa98105d9d0f00e",
-    "puan": 6,
-    "neden": "puan 6 < 7"
-   },
-   {
-    "id": "c0e6fb375800322b",
-    "puan": 2,
-    "neden": "puan 2 < 7"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-08T11:05:28+03:00",
-  "haber": "20261208-antalya-ve-burdurdan-avrupaya-13-milyon-dolarlik-yilbasi-22f10.md",
-  "baslik": "Antalya ve Burdur'dan Avrupa'ya 13 milyon dolarlık yılbaşı ihracatı",
-  "sonuc": "seçildi (8/10, pixabay)",
-  "aday_sayisi": 10,
-  "secilen": {
-   "id": "dc2454c0d919aa6e",
-   "puan": 8,
-   "gerekce": "Haberin konusu olan serada çiçek hasadı ve kadın işçilerin çalışmasını somut ve net şekilde gösteriyor, okuru yanıltmıyor.",
-   "gorunen": "Sera içinde çiçek demetleri hazırlayan işçi kadın",
-   "taninir_yuz": false,
-   "cekim_yili": ""
-  },
-  "reddedilen": [
-   {
-    "id": "d0c97f9fa04e7a29",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "f314429650306b50",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "1cbf07caee8dc826",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "060e846eeddff7f0",
-    "puan": 1,
-    "neden": "puan 1 < 7"
-   },
-   {
-    "id": "5976aa0c0f0cc91f",
-    "puan": 6,
-    "neden": "puan 6 < 7"
-   },
-   {
-    "id": "a566575855005b22",
-    "puan": 1,
-    "neden": "puan 1 < 7"
-   },
-   {
-    "id": "1b37b12de4ad9d10",
-    "puan": 6,
-    "neden": "puan 6 < 7"
-   },
-   {
-    "id": "e25506e9cc64b5c8",
-    "puan": 1,
-    "neden": "puan 1 < 7"
-   },
-   {
-    "id": "32cb831c841e980b",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   }
-  ]
- },
- {
   "tarih": "2026-12-08T11:06:05+03:00",
   "haber": "20261207-aksulu-sporcu-rumeysa-altay-muay-thai-sampiyonasinda-altin-bace7.md",
   "baslik": "Aksulu sporcu Rümeysa Altay muay thai şampiyonasında altın madalya kazandı",
@@ -29616,6 +29407,241 @@
     "id": "5e75132fd2d14ab9",
     "puan": null,
     "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-sosyal-depremler-ve-k)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-11T01:11:13+03:00",
+  "haber": "20261210-antalya-arkeoloji-muzesinin-kapali-kalma-suresi-75-haftaya-cf619.md",
+  "baslik": "Antalya Arkeoloji Müzesi'nin kapalı kalma süresi 75 haftaya ulaştı",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "e453bdd9ff2d7d55",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261206-antalyada-hava-bugun-cok-bulutl)"
+   },
+   {
+    "id": "060bd51eaaa2f18b",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-cop31-sureci-surerken)"
+   },
+   {
+    "id": "4499c16acdff3b9c",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-cop31-sureci-surerken)"
+   },
+   {
+    "id": "33be8e68da3e3a32",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-kemerdeki-bes-yildizli-otelin-a)"
+   },
+   {
+    "id": "7326a4efda14b3a0",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (londra, london)"
+   },
+   {
+    "id": "bb045bba7a81b096",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (new york)"
+   },
+   {
+    "id": "c2520762fd7d9a82",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: baska_sehir"
+   },
+   {
+    "id": "6d29a22815dc0281",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: baska_sehir"
+   },
+   {
+    "id": "65b11dce58e39c1b",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: baska_sehir"
+   },
+   {
+    "id": "a75177a424064909",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (rome, roma)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-11T01:11:22+03:00",
+  "haber": "20261210-antalyada-bir-yapi-laboratuvarinin-faaliyetleri-durduruldu-26b15.md",
+  "baslik": "Antalya'da bir yapı laboratuvarının faaliyetleri durduruldu",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 9,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "40a48c54f42569bf",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261129-muratpasada-siparis-tartismasin)"
+   },
+   {
+    "id": "7eea0e9134c81428",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261201-altintasin-imar-sorunlari-adale)"
+   },
+   {
+    "id": "b44fbf1d5028a4a6",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "c697eba3621eda5b",
+    "puan": 2,
+    "neden": "puan 2 < 7"
+   },
+   {
+    "id": "bafc34f10118cf57",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "8c4dac2040a7d564",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "fd698d2a4d355f10",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "1acadf9fd2be950c",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "c2eb36819ca3c0e0",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-11T01:11:34+03:00",
+  "haber": "20261210-pegasus-hava-yollari-antalya-icin-kabin-memuru-alimi-yapacak-11fbb.md",
+  "baslik": "Pegasus Hava Yolları Antalya için kabin memuru alımı yapacak",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "f138828ca051ba5c",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g8d159f14f8f9e0018d1a1ca8307f3491981a"
+   },
+   {
+    "id": "9af9753004604821",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gc804a1f212f120580e0591091e0758fa1a84"
+   },
+   {
+    "id": "f02ea4769cbefb26",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g4d0975b00f79cabcdfc7c1d7c18f553b0a26"
+   },
+   {
+    "id": "e4d36f17502873c0",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gcced4233e725b88f9c251164e69fdb8c51e1"
+   },
+   {
+    "id": "d88f699e9e187cd2",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g753a192074c9c4dad681d1e262754209d0d3"
+   },
+   {
+    "id": "82c104e3320dfb29",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gbe2c50d78f0e0c4db057d67e9cd71a02b7ba"
+   },
+   {
+    "id": "87ec89a6048423e4",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g56a821c336889d8a1852f2c517283389329c"
+   },
+   {
+    "id": "89e9869e0c0c2c3f",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "c70a3e3303de1ffd",
+    "puan": 6,
+    "neden": "puan 6 < 7"
+   },
+   {
+    "id": "faa863f6f091d82a",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-11T01:11:48+03:00",
+  "haber": "20261210-yeni-parti-antalyada-esnaf-ve-vatandaslarla-bir-araya-geldi-1b315.md",
+  "baslik": "Yeni Parti Antalya'da esnaf ve vatandaşlarla bir araya geldi",
+  "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "eba16475d16bff7a",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanya-belediyesi-yerel-el-sana)"
+   },
+   {
+    "id": "c62a4ed6a343ad87",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g6d5fd26977d720e82055135804442b0c8483"
+   },
+   {
+    "id": "51a7ca703e68e250",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g3d8c724f93acbb9ae0f3b4cbc220f32a469d"
+   },
+   {
+    "id": "c5eadd5677c1dbb8",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g77a7715751927b796a69cc64bc5095e142cc"
+   },
+   {
+    "id": "b378239afd78b0a5",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g2def778a21a529254995adeed02f31478f8b"
+   },
+   {
+    "id": "b8ba947887410a6a",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gff0d04bfe76afa4865e95b611bc768f4815f"
+   },
+   {
+    "id": "071a09a48a3ee6c1",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/ga0e890d34c2d26f05b55cf6e7ae320aa6e07"
+   },
+   {
+    "id": "ade70ca1750c2343",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gf717e04590537ab2c46348fb83ac35ab9dcb"
+   },
+   {
+    "id": "82af3efefa961119",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g9d9e21f20088cf6b23978ebb811706ae3360"
+   },
+   {
+    "id": "5e03b04f0deecb23",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gcd8b5b50fdc579e36254f52521d60d5ecdce"
    }
   ]
  }
