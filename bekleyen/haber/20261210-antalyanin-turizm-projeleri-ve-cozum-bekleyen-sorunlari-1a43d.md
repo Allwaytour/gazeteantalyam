@@ -44,8 +44,8 @@ kaynak: Turizm Ajansı
 kaynak_url: https://www.turizmajansi.com/haber/turizmin-gozdesi-antalya-da-dikkat-ceken-projeler-donemi-basliyor-h75051
 bekleme:
   ilk: '2026-12-10T16:45:11+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T22:45:11+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T04:45:11+03:00'
   brief:
     ana_konu: Antalya Ticaret ve Sanayi Odası yönetiminin Kültür ve Turizm Bakanı Mehmet Nuri Ersoy'u ziyareti
     olmasi_gereken:
