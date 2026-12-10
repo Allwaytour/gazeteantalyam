@@ -44,8 +44,8 @@ kaynak: Bengü Türk
 kaynak_url: https://www.benguturk.com/gundem/mhp-antalya-milletvekili-abdurrahman-baskandan-finansman-cagrisi-kobilerimizin-292287h
 bekleme:
   ilk: '2026-12-10T19:38:00+03:00'
-  deneme: 0
-  sonraki: '2026-12-10T21:38:00+03:00'
+  deneme: 1
+  sonraki: '2026-12-11T01:38:00+03:00'
   brief:
     ana_konu: MHP Antalya Milletvekili Abdurrahman Başkan'ın TBMM'deki bütçe konuşması
     olmasi_gereken:
