@@ -45,8 +45,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/muratpasada-siyasi-trafik-kizisti-bir-meclis-uyesi-daha-ak-parti-yolunda/390979
 bekleme:
   ilk: '2026-12-09T21:38:12+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T03:38:12+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T09:38:12+03:00'
   brief:
     ana_konu: Ercan Akbulut'un parti geçişi haberi
     olmasi_gereken:
