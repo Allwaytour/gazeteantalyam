@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyanin-dunu-bugunu-ve-yarini-aksde-konusuldu-berkay-bahardan-duygu-dolu-anlar/391089
 bekleme:
   ilk: '2026-12-10T22:40:22+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T00:40:22+03:00'
+  deneme: 1
+  sonraki: '2026-12-11T04:40:22+03:00'
   brief:
     ana_konu: Berkay Bahar'ın katıldığı kent söyleşisi
     olmasi_gereken:

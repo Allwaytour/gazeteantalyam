@@ -1,60 +1,5 @@
 [
  {
-  "tarih": "2026-12-08T10:34:34+03:00",
-  "haber": "20261207-antalyadaki-derneklerden-otizmli-umutun-olumuyle-ilgili-d664f.md",
-  "baslik": "Antalya'daki derneklerden otizmli Umut'un ölümüyle ilgili tepki",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 8,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "8419d4437caf67fe",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
-   },
-   {
-    "id": "5bdf422f362858a9",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261204-asgari-ucret-komisyonu-yapisi-d)"
-   },
-   {
-    "id": "373b16c27e43fb9d",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
-   },
-   {
-    "id": "02d0a36cf8b15445",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
-   },
-   {
-    "id": "de1b59ad4afbaf36",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-goz-hekimleri-60-ulusal-kongre-)"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-08T10:34:40+03:00",
-  "haber": "20261207-antalyasporda-kenneth-paal-sozlesmesini-feshederek-dc68e.md",
-  "baslik": "Antalyaspor'da Kenneth Paal sözleşmesini feshederek Hollanda'ya gitti",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 6,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "41e80f9bd9253f4b",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261121-antalyasporda-mali-cozum-icin-a)"
-   },
-   {
-    "id": "a1019a08867dd2a2",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyasporda-juergen-elitim-an)"
-   }
-  ]
- },
- {
   "tarih": "2026-12-08T10:34:57+03:00",
   "haber": "20261207-antalyasporda-maaslar-odendi-gozler-12-aralik-gecesinde-c13cc.md",
   "baslik": "Antalyaspor'da maaşlar ödendi, gözler 12 Aralık gecesinde",
@@ -29556,6 +29501,121 @@
     "id": "663ee772521456c4",
     "puan": 5,
     "neden": "puan 5 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-11T00:41:11+03:00",
+  "haber": "20261210-antalya-milletvekili-kilictan-ulasim-yatirimlarina-tepki-94fe0.md",
+  "baslik": "Antalya Milletvekili Kılıç'tan ulaşım yatırımlarına tepki",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "86c21fb08d940e0a",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: yanlis_kisi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "28df658adbab0bd4",
+    "puan": 0,
+    "neden": "puan 0 < 7"
+   },
+   {
+    "id": "5f5680391794f43c",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: yanlis_kisi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "35b3ccd337cf6360",
+    "puan": 0,
+    "neden": "puan 0 < 7"
+   },
+   {
+    "id": "3f17460311546db1",
+    "puan": 0,
+    "neden": "puan 0 < 7"
+   },
+   {
+    "id": "5abe50833f34b66d",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: baska_sehir"
+   },
+   {
+    "id": "28c77a79dd500316",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: yanlis_kisi, yabanci_bayrak; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "5984bc4b7fd05c59",
+    "puan": 0,
+    "neden": "puan 0 < 7"
+   },
+   {
+    "id": "098a2063e03c0a6f",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: yanlis_kisi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "00308c14b5f751c7",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: baska_sehir"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-11T00:41:23+03:00",
+  "haber": "20261210-antalyanin-degerleri-aksdeki-kent-soylesisinde-konusuldu-fb84e.md",
+  "baslik": "Antalya'nın değerleri AKS'deki kent söyleşisinde konuşuldu",
+  "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+  "aday_sayisi": 9,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "de1b59ad4afbaf36",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-goz-hekimleri-60-ulusal-kongre-)"
+   },
+   {
+    "id": "bd098f04a3cf13b0",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261120-cop31de-afrika-ulkelerinden-gel)"
+   },
+   {
+    "id": "053e2ff62b44485a",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261112-yorsiad-uyeleri-saglik-bulusmas)"
+   },
+   {
+    "id": "576ab53408403472",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-antalyada-cocuk-acil-ve-yogun-b)"
+   },
+   {
+    "id": "36ddc9cdd3d38b17",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyada-saglik-teknolojileri-)"
+   },
+   {
+    "id": "5b80a7a3332a29dc",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261118-antalyada-sosyal-belediyecilik-)"
+   },
+   {
+    "id": "30050b3da30848f1",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-duzenlenen-kongrede-o)"
+   },
+   {
+    "id": "916e01d2c0f74f45",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261117-antalyada-duzenlenen-cop31de-ik)"
+   },
+   {
+    "id": "5e75132fd2d14ab9",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-sosyal-depremler-ve-k)"
    }
   ]
  }
