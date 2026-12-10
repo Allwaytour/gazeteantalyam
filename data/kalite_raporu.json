@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-30T14:18:13+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 4,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 4
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.25,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-11-30T14:48:04+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7032,41 +7017,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.67,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-10T15:39:19+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T22:36:56+03:00",
-   "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
-   "dosya": "20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:24)"
-  },
-  {
-   "tarih": "2026-12-08T22:36:56+03:00",
-   "baslik": "Antalya iş dünyasından Bakan Ersoy'a ziyaret",
-   "dosya": "20261208-antalya-is-dunyasindan-bakan-ersoya-ziyaret-7b78d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:09)"
-  },
-  {
-   "tarih": "2026-12-08T22:36:56+03:00",
-   "baslik": "Kemer'de yönetim söyleşisi ve imza günü düzenlendi",
-   "dosya": "20261208-kemerde-yonetim-soylesisi-ve-imza-gunu-duzenlendi-5cfaa.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:18)"
-  },
-  {
-   "tarih": "2026-12-08T23:05:41+03:00",
-   "baslik": "Antalya'da kamu yöneticilerine iş teftişi ve çalışma mevzuatı eğitimi",
-   "dosya": "20261208-antalyada-kamu-yoneticilerine-is-teftisi-ve-calisma-mevzuati-66e9d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:40)"
-  },
   {
    "tarih": "2026-12-08T23:05:41+03:00",
    "baslik": "Antalya'da palyatif bakım sempozyumu aralık ayında düzenlenecek",
@@ -11708,6 +11676,70 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 19:09)"
+  },
+  {
+   "tarih": "2026-12-10T15:39:36+03:00",
+   "baslik": "Antalya'da kazada ölen genç motokurye son yolculuğuna uğurlandı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/hayatini-kaybeden-genc-motokurye-meslektaslari-tarafindan-son-yolculuguna-ugurlandi-119548104",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261210-antalyada-kazada-olen-genc-motokurye-son-yolculuguna-50958.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "635f2d89660dd91d",
+    "puan": 7,
+    "gerekce": "Motosiklet ve polis temasını net şekilde yansıtıyor, haberi destekler nitelikte.",
+    "gorunen": "Motosiklet üzerinde polis kaskı ve ön camda POLICE yazısı",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-10T15:40:32+03:00",
+   "baslik": "Gazipaşa'da ata tohumu Karakılçık buğdayı toprakla buluştu",
+   "kaynak": "Alanya Gazetesi",
+   "kaynak_url": "https://www.alanyagazetesi.com.tr/gazipasa-belediyesi-ata-tohumu-karakilcik-bugdayini-toprakla-bulusturdu-4476",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261210-gazipasada-ata-tohumu-karakilcik-bugdayi-toprakla-bulustu-98aa9.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "ba8f500990684d60",
+    "puan": 8,
+    "gerekce": "Tohum ekimi ve buğday temasına çok uygun, okuru yanıltmıyor.",
+    "gorunen": "Kese kâğıdından buğday tohumu döken el.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-10T15:41:21+03:00",
+   "baslik": "Antalya Esnaf ve Sanatkarlar Odalar Birliği'ne nezaket ziyareti",
+   "dosya": "20261210-antalya-esnaf-ve-sanatkarlar-odalar-birligine-nezaket-4bd98.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 19:40)"
+  },
+  {
+   "tarih": "2026-12-10T15:41:21+03:00",
+   "baslik": "Antalya'da oto galeriye silahlı saldırının davasında 5 tahliye",
+   "dosya": "20261210-antalyada-oto-galeriye-silahli-saldirinin-davasinda-5-76321.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 19:41)"
   }
  ]
 }

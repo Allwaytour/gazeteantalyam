@@ -42,8 +42,8 @@ kaynak: Haber7
 kaynak_url: https://www.haber7.com/guncel/haber/3683741-antalyada-oto-galeriye-silahli-saldirinin-davasinda-5-tahliye
 bekleme:
   ilk: '2026-12-10T13:41:10+03:00'
-  deneme: 0
-  sonraki: '2026-12-10T15:41:10+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T19:41:10+03:00'
   brief:
     ana_konu: Antalya'da oto galeriye silahlı saldırı davasının ilk duruşması ve mahkeme kararı
     olmasi_gereken:
