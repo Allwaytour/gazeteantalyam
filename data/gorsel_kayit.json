@@ -1,30 +1,5 @@
 [
  {
-  "tarih": "2026-12-08T03:34:04+03:00",
-  "haber": "20261207-antalyasporda-maaslar-odendi-gozler-12-aralik-gecesinde-c13cc.md",
-  "baslik": "Antalyaspor'da maaşlar ödendi, gözler 12 Aralık gecesinde",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "41e80f9bd9253f4b",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261121-antalyasporda-mali-cozum-icin-a)"
-   },
-   {
-    "id": "830dd293f12a2aa5",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261129-galatasarayda-besiktas-derbisi-)"
-   },
-   {
-    "id": "f457459fc5fadd2f",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyaspor-kotu-gidise-konyaspo)"
-   }
-  ]
- },
- {
   "tarih": "2026-12-08T03:34:13+03:00",
   "haber": "20261207-gazipasa-belediyesi-personeline-saglik-hizmetlerinde-indirim-d957d.md",
   "baslik": "Gazipaşa Belediyesi personeline sağlık hizmetlerinde indirim sağlandı",
@@ -27249,6 +27224,61 @@
     "id": "51a7ca703e68e250",
     "puan": 2,
     "neden": "puan 2 < 7; kesin ret: baska_sehir (istanbul, galata)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-10T14:39:39+03:00",
+  "haber": "20261210-antalyasporda-yonetim-krizi-haysiyet-ve-sicil-kurulu-istifa-890c2.md",
+  "baslik": "Antalyaspor'da yönetim krizi: Haysiyet ve Sicil Kurulu istifa etti",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 9,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "41e80f9bd9253f4b",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261121-antalyasporda-mali-cozum-icin-a)"
+   },
+   {
+    "id": "98d50901513bca50",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-sampiyonlar-ligi-maci)"
+   },
+   {
+    "id": "d817b0f285740105",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261208-antalyaspor-ile-manisa-fk-macin)"
+   },
+   {
+    "id": "77cf2142b5ea0e4b",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: celiski, logo; kesin ret: baska_sehir (besiktas, istanbul)"
+   },
+   {
+    "id": "6dffeac25c68afdc",
+    "puan": 6,
+    "neden": "puan 6 < 7; kesin ret: baska_sehir (berlin)"
+   },
+   {
+    "id": "264d053629cc359a",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: celiski, logo"
+   },
+   {
+    "id": "c854c7427ec7821d",
+    "puan": 3,
+    "neden": "puan 3 < 7; kesin ret: kacinilacak"
+   },
+   {
+    "id": "d2baa447d751c452",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: celiski, logo"
+   },
+   {
+    "id": "f93d3fb3435fbfb9",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: celiski, logo"
    }
   ]
  }
