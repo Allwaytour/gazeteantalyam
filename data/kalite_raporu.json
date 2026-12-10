@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-30T09:17:34+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-11-30T09:47:36+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7022,67 +7009,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-10T10:38:29+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T18:40:19+03:00",
-   "baslik": "Antalya'da palyatif bakım sempozyumu aralık ayında düzenlenecek",
-   "dosya": "20261208-antalyada-palyatif-bakim-sempozyumu-aralik-ayinda-7dafb.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T18:40:19+03:00",
-   "baslik": "Antalyasporlu futbolcu Arif Kocaman bahis soruşturmasında gözaltında",
-   "dosya": "20261208-antalyasporlu-futbolcu-arif-kocaman-bahis-sorusturmasinda-8194d.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T18:40:19+03:00",
-   "baslik": "Kemer'de yönetim söyleşisi ve imza günü düzenlendi",
-   "dosya": "20261208-kemerde-yonetim-soylesisi-ve-imza-gunu-duzenlendi-5cfaa.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T19:11:19+03:00",
-   "baslik": "Antalya'da çevre sorunları ve yapılaşma tartışmaları büyüyor",
-   "kaynak": "Bianet",
-   "kaynak_url": "https://bianet.org/haber/cop31de-fiyasko-antalyada-yagma-326171",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
-   },
-   "dosya": "karantina/haber/20261208-antalyada-cevre-sorunlari-ve-yapilasma-tartismalari-buyuyor-fbb8f.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-08T19:12:27+03:00",
-   "baslik": "Alanya'da gece saatlerinde hava sıcaklığı sıfırın altına düşecek",
-   "dosya": "20261208-alanyada-gece-saatlerinde-hava-sicakligi-sifirin-altina-f7310.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-08T19:12:27+03:00",
-   "baslik": "Alanya'da kamu kurumlarına ŞÖNİM hizmetleri tanıtıldı",
-   "dosya": "20261208-alanyada-kamu-kurumlarina-sonim-hizmetleri-tanitildi-b5a8f.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:07)"
-  },
   {
    "tarih": "2026-12-08T19:12:27+03:00",
    "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
@@ -11519,6 +11461,54 @@
    "tarih": "2026-12-10T10:08:50+03:00",
    "baslik": "Turhan Faruk Tuncer'den tarım sektörü için acil destek çağrısı",
    "dosya": "20261209-turhan-faruk-tuncerden-tarim-sektoru-icin-acil-destek-dc96c.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-10T10:38:43+03:00",
+   "baslik": "Antalya, Türkiye'nin en uzun taksi yolculuğuna ve bahşiş şampiyonluğuna ev sahipliği yaptı",
+   "dosya": "20261209-antalya-turkiyenin-en-uzun-taksi-yolculuguna-ve-bahsis-89461.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-10T10:38:43+03:00",
+   "baslik": "Antalya'nın emektar hekimleri geleneksel kahvaltıda buluştu",
+   "dosya": "20261209-antalyanin-emektar-hekimleri-geleneksel-kahvaltida-bulustu-088c9.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-10T10:38:43+03:00",
+   "baslik": "Antalyaspor'da ekonomik seferberlik: Yönetim kaynak arayışında",
+   "dosya": "20261209-antalyasporda-ekonomik-seferberlik-yonetim-kaynak-arayisinda-654a2.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-10T10:38:43+03:00",
+   "baslik": "Finike'nin afetlere karşı direnci güçlendiriliyor",
+   "dosya": "20261209-finikenin-afetlere-karsi-direnci-guclendiriliyor-d208b.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-10T10:38:43+03:00",
+   "baslik": "Manavgat'ta galericiler mesleki yeterlilik sınavına girdi",
+   "dosya": "20261209-manavgatta-galericiler-mesleki-yeterlilik-sinavina-girdi-aefb2.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-10T10:38:43+03:00",
+   "baslik": "Muratpaşa Belediye Meclisi'nde siyasi hareketlilik: Ercan Akbulut AK Parti'ye geçiyor",
+   "dosya": "20261209-muratpasa-belediye-meclisinde-siyasi-hareketlilik-ercan-ab751.md",
    "deneme": 3,
    "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
    "durum": "hata; sonraki turda yeniden"
