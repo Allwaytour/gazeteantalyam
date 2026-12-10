@@ -1,14 +1,5 @@
 [
  {
-  "tarih": "2026-12-07T20:22:36+03:00",
-  "haber": "20261207-antalyada-7-guzergah-kis-tedbirleri-kapsaminda-ulasima-c61d8.md",
-  "baslik": "Antalya'da 7 güzergah kış tedbirleri kapsamında ulaşıma kapatılıyor",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": []
- },
- {
   "tarih": "2026-12-07T20:38:41+03:00",
   "haber": "20261207-aksekinin-yuksek-kesimlerinde-kapanan-mahalle-yollari-acildi-0f138.md",
   "baslik": "Akseki'nin yüksek kesimlerinde kapanan mahalle yolları açıldı",
@@ -26882,6 +26873,66 @@
     "id": "3891234e56efc212",
     "puan": 1,
     "neden": "puan 1 < 7; kesin ret: dini_yapi"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-10T06:08:20+03:00",
+  "haber": "20261209-merkez-valisi-olan-birol-ekici-memleketi-antalyaya-1b22c.md",
+  "baslik": "Merkez valisi olan Birol Ekici memleketi Antalya'ya yerleşiyor",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "eba16475d16bff7a",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanya-belediyesi-yerel-el-sana)"
+   },
+   {
+    "id": "916e01d2c0f74f45",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261117-antalyada-duzenlenen-cop31de-ik)"
+   },
+   {
+    "id": "c32ad7ef74de3c70",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: kacinilacak"
+   },
+   {
+    "id": "f03eac2cc21412e1",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: yabanci_polis, kacinilacak"
+   },
+   {
+    "id": "f090ff966b266de1",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: kacinilacak"
+   },
+   {
+    "id": "ac236e59681449c1",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "cf47d6d111cb4490",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "efe942e250423c75",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: dini_yapi"
+   },
+   {
+    "id": "51a7ca703e68e250",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: baska_sehir (istanbul, galata)"
+   },
+   {
+    "id": "49194ea0bbcc19b9",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: yabanci_bayrak"
    }
   ]
  }
