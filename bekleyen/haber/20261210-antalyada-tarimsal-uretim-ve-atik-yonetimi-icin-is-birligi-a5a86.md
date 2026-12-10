@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-tarimin-gelecegi-ve-atik-yonetimi-gorusuldu/391070
 bekleme:
   ilk: '2026-12-10T17:13:08+03:00'
-  deneme: 0
-  sonraki: '2026-12-10T19:13:08+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T23:13:08+03:00'
   brief:
     ana_konu: Antalya'da tarımsal üretim ve atık yönetimi üzerine kurumlar arası görüşme yapıldı.
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - tarımsal üretim
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 12 column 7 (char 252)'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796911084
 ---
 Antalya'da tarım sektörünün gelişimini desteklemek ve çevresel sürdürülebilirliği sağlamak amacıyla kurumlar arası temaslar sürüyor. Bu kapsamda, tarımsal üretim faaliyetlerinin artırılması ve süreç içinde oluşan atıkların yönetimi masaya yatırıldı.

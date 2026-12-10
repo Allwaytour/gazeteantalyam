@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/muratpasa/yeni-parti-antalya-muratpasa-carsamba-pazarinda-halk-ile-bulustu/391044
 bekleme:
   ilk: '2026-12-10T13:09:10+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T19:09:10+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T01:09:10+03:00'
   brief:
     ana_konu: Yeni Parti heyetinin pazarda vatandaşlarla buluşması
     olmasi_gereken:

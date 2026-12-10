@@ -43,8 +43,8 @@ kaynak: Aydınses Gazetesi
 kaynak_url: https://www.aydinses.com/antalyanin-birikimi-turkiyenin-gucu
 bekleme:
   ilk: '2026-12-10T16:40:26+03:00'
-  deneme: 0
-  sonraki: '2026-12-10T18:40:26+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T22:40:26+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen turizm paneli ve konuşmalar
     olmasi_gereken:
