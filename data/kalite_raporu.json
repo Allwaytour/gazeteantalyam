@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T01:19:01+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-01T01:48:59+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7022,25 +7009,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-11T02:40:57+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 2,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T09:36:47+03:00",
-   "baslik": "Anfad'da Roma fotoğrafları sergilendi",
-   "dosya": "20261208-anfadda-roma-fotograflari-sergilendi-3d23d.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-09T09:36:47+03:00",
-   "baslik": "Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi",
-   "dosya": "20261208-ansiad-24-girisimcilik-gunleri-odul-toreniyle-sona-erdi-ef1d8.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-09T09:36:47+03:00",
    "baslik": "Antalya iş dünyasından Bakan Ersoy'a ziyaret",
@@ -12179,6 +12163,22 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 07:38)"
+  },
+  {
+   "tarih": "2026-12-11T02:41:19+03:00",
+   "baslik": "Antalyaspor'da yönetim krizi: Haysiyet ve Sicil Kurulu istifa etti",
+   "dosya": "20261210-antalyasporda-yonetim-krizi-haysiyet-ve-sicil-kurulu-istifa-890c2.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-11T02:41:19+03:00",
+   "baslik": "Bakanlardan Antalya'daki köprülü kavşak projelerine övgü",
+   "dosya": "20261210-bakanlardan-antalyadaki-koprulu-kavsak-projelerine-ovgu-ef302.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
