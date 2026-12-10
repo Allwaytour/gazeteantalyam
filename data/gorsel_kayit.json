@@ -1,20 +1,5 @@
 [
  {
-  "tarih": "2026-12-07T20:38:41+03:00",
-  "haber": "20261207-aksekinin-yuksek-kesimlerinde-kapanan-mahalle-yollari-acildi-0f138.md",
-  "baslik": "Akseki'nin yüksek kesimlerinde kapanan mahalle yolları açıldı",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "5d4f10d4b6ad045e",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261201-akseki-seydisehir-kara-yolunda-)"
-   }
-  ]
- },
- {
   "tarih": "2026-12-07T20:40:38+03:00",
   "haber": "20261207-alanya-esnafinin-sosyal-guvenlik-alanindaki-talepleri-sgkya-358fd.md",
   "baslik": "Alanya esnafının sosyal güvenlik alanındaki talepleri SGK'ya iletildi",
@@ -26933,6 +26918,56 @@
     "id": "49194ea0bbcc19b9",
     "puan": 1,
     "neden": "puan 1 < 7; kesin ret: yabanci_bayrak"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-10T06:38:23+03:00",
+  "haber": "20261209-kumluca-belediyespor-sahasinda-3-puani-3-golle-aldi-334eb.md",
+  "baslik": "Kumluca Belediyespor sahasında 3 puanı 3 golle aldı",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 8,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "f457459fc5fadd2f",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyaspor-kotu-gidise-konyaspo)"
+   },
+   {
+    "id": "b738edef7afac053",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanyaspor-ile-konyaspor-alanya)"
+   },
+   {
+    "id": "2087ef8f96192e3b",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyaspor-ve-alanyaspordan-be)"
+   },
+   {
+    "id": "cb9fc730e1f7a7e9",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-gurcistandaki-macin-ardindan-go)"
+   },
+   {
+    "id": "04c3ad8c718ec226",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261204-1-lig-kuluplerinden-yayin-gelir)"
+   },
+   {
+    "id": "5dfc5c1fe53482a3",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-mahalle-macinda-sopali)"
+   },
+   {
+    "id": "3bc848e42e8f7009",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: kacinilacak"
+   },
+   {
+    "id": "3e4075b32c690b02",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: kacinilacak"
    }
   ]
  }
