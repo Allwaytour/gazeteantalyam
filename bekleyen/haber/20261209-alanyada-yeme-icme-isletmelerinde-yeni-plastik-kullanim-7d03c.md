@@ -40,8 +40,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanyada-masalara-artik-kendiliginden-gelmeyecek
 bekleme:
   ilk: '2026-12-09T21:08:33+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T03:08:33+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T09:08:33+03:00'
   brief:
     ana_konu: Alanya'daki işletmelerde tek kullanımlık plastik kullanımına getirilen kısıtlamalar.
     olmasi_gereken:
