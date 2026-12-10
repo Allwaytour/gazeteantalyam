@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-30T06:17:37+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-11-30T06:47:31+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7022,57 +7009,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-10T07:08:13+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 2,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T16:06:52+03:00",
-   "baslik": "Manavgat'taki KOBİ'lere yeşil dönüşüm için 7 milyon liraya kadar destek",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/manavgatta-imalatci-kobilere-7-milyon-tlye-kadar-destek/390910",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261208-manavgattaki-kobilere-yesil-donusum-icin-7-milyon-liraya-df647.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "c956cd7d37cbcc8d",
-    "puan": 7,
-    "gerekce": "Brief'teki toplantı salonu kriterine uygun, ancak katılımcıların yer almadığı boş bir salon.",
-    "gorunen": "U düzeninde masalar ve sandalyeler bulunan modern bir toplantı salonu",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-08T16:07:54+03:00",
-   "baslik": "Demre'de 8 kilometrelik yol yenileniyor",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/demrede-8-kilometrelik-yol-40-milyon-lira-maliyetle-yenileniyor-119545693",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261208-demrede-8-kilometrelik-yol-yenileniyor-83ed3.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "7b8ac6c600eec1d9",
-    "puan": 10,
-    "gerekce": "Haberin birebir gerçek sahnelerini, iş makinelerini ve asfaltlama çalışmasını net şekilde gösteriyor.",
-    "gorunen": "Demre yolunda asfalt serimi yapan işçiler ve iş makineleri",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-08T16:10:22+03:00",
    "baslik": "Manavgat'a yeni otel projesi için ÇED olumlu kararı verildi",
@@ -11707,6 +11659,22 @@
    "tarih": "2026-12-10T06:38:23+03:00",
    "baslik": "Kumluca Belediyespor sahasında 3 puanı 3 golle aldı",
    "dosya": "20261209-kumluca-belediyespor-sahasinda-3-puani-3-golle-aldi-334eb.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-10T07:08:20+03:00",
+   "baslik": "Alanya'da bulvar yenileniyor: Gençlerden başkana esprili gönderme",
+   "dosya": "20261209-alanyada-bulvar-yenileniyor-genclerden-baskana-esprili-6a757.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-10T07:08:20+03:00",
+   "baslik": "Antalyalı kamu emekçileri ve emeklilerden Ankara'daki bütçe eylemine katılım çağrısı",
+   "dosya": "20261209-antalyali-kamu-emekcileri-ve-emeklilerden-ankaradaki-butce-b00d3.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
