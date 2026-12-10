@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/matsoda-galericilik-mesleki-yeterlilik-sinavi-yapildi/391012
 bekleme:
   ilk: '2026-12-09T22:08:28+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T04:08:28+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T10:08:28+03:00'
   brief:
     ana_konu: Manavgat'ta düzenlenen mesleki yeterlilik sınavı
     olmasi_gereken:

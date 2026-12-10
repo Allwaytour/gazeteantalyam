@@ -44,8 +44,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/eski-ssk-hastanesi-doktorlari-bulustu
 bekleme:
   ilk: '2026-12-09T22:37:55+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T04:37:55+03:00'
+  deneme: 2
+  sonraki: '2026-12-10T10:37:55+03:00'
   brief:
     ana_konu: Emekli ve görevdeki hekimlerin bir araya geldiği kahvaltı etkinliği.
     olmasi_gereken:
