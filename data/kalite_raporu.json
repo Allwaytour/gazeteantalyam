@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-30T18:48:38+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-11-30T19:02:45+03:00",
    "surum": "k1/b2",
    "yayinlanan": 4,
@@ -7028,33 +7013,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-10T19:48:55+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T04:36:05+03:00",
-   "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
-   "dosya": "20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-09T04:36:05+03:00",
-   "baslik": "Anfad'da Roma fotoğrafları sergilendi",
-   "dosya": "20261208-anfadda-roma-fotograflari-sergilendi-3d23d.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-09T04:36:05+03:00",
-   "baslik": "Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi",
-   "dosya": "20261208-ansiad-24-girisimcilik-gunleri-odul-toreniyle-sona-erdi-ef1d8.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-09T04:36:05+03:00",
    "baslik": "Bakü-Antalya uçuşlarında THY ve AZAL iş birliği dönemi",
@@ -11983,6 +11957,30 @@
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
    }
+  },
+  {
+   "tarih": "2026-12-10T19:53:56+03:00",
+   "baslik": "Alanya'da yerel eşitlik için eylem planı hazırlıkları sürüyor",
+   "dosya": "20261210-alanyada-yerel-esitlik-icin-eylem-plani-hazirliklari-suruyor-78f64.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-10T19:53:56+03:00",
+   "baslik": "Antalya Esnaf ve Sanatkarlar Odalar Birliği'ne nezaket ziyareti",
+   "dosya": "20261210-antalya-esnaf-ve-sanatkarlar-odalar-birligine-nezaket-4bd98.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-10T19:53:56+03:00",
+   "baslik": "Antalya'da oto galeriye silahlı saldırının davasında 5 tahliye",
+   "dosya": "20261210-antalyada-oto-galeriye-silahli-saldirinin-davasinda-5-76321.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }
