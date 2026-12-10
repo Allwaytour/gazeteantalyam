@@ -2,8 +2,6 @@
 title: Antalya'da tarımsal üretim ve atık yönetimi için iş birliği adımı
 date: '2026-12-10T16:58:04+03:00'
 ozet: Antalya Ticaret Borsası ve Ziraat Mühendisleri Odası Antalya Şubesi, kentteki tarımsal üretim potansiyeli ve atıkların bertaraf edilmesini görüştü.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -17,24 +15,31 @@ gorsel_sinif: tarim
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Yeşil bir tahıl tarlası.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Haberin konusu olan tarımsal üretimi temsil eden genel bir tarla görselidir. Konuyla doğrudan ilgilidir.'
+  surum: b2
   konu_imza: 282854d276fd
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/88ecc876e0fa2601.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Haberin konusu olan tarımsal üretimi temsil eden genel bir tarla görselidir. Konuyla doğrudan ilgilidir.
+    tarih: '2026-12-10T23:40:31+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -42,32 +47,9 @@ otomatik: true
 yz: true
 kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-tarimin-gelecegi-ve-atik-yonetimi-gorusuldu/391070
-bekleme:
-  ilk: '2026-12-10T17:13:08+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T23:13:08+03:00'
-  brief:
-    ana_konu: Antalya'da tarımsal üretim ve atık yönetimi üzerine kurumlar arası görüşme yapıldı.
-    olmasi_gereken:
-    - tarım
-    - sera
-    - yeşil alan
-    varliklar:
-    - ad: Antalya Ticaret Borsası
-      tur: kurum
-    kacinilacaklar:
-    - mahkeme salonu
-    - polis aracı
-    sorgular_en:
-    - agricultural production Antalya
-    - greenhouse farming Turkey
-    sorgular_tr:
-    - Antalya tarım
-    - tarımsal üretim
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796911084
+gorsel: /images/haber-gorsel/88ecc876e0fa2601.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya'da tarım sektörünün gelişimini desteklemek ve çevresel sürdürülebilirliği sağlamak amacıyla kurumlar arası temaslar sürüyor. Bu kapsamda, tarımsal üretim faaliyetlerinin artırılması ve süreç içinde oluşan atıkların yönetimi masaya yatırıldı.
 

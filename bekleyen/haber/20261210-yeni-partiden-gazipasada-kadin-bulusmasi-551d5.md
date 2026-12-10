@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/yeni-partiden-gazipasada-kadin-bulusmasi-siyasette-esit-temsil-ve-dayanisma-vurgusu/391085
 bekleme:
   ilk: '2026-12-10T21:14:15+03:00'
-  deneme: 0
-  sonraki: '2026-12-10T23:14:15+03:00'
+  deneme: 1
+  sonraki: '2026-12-11T03:14:15+03:00'
   brief:
     ana_konu: YENİ Parti Gazipaşa kadın buluşması
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - konferans salonu
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'görüntü puanlaması yapılamadı: HTTPSConnectionPool(host=''generativelanguage.googleapis.com'', port=443): Read timed out. (read timeout=120)'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796923767
 ---
 Yeni Parti Gazipaşa İlçe Başkanlığı, kadınların siyasetteki etkinliğini artırmak ve toplumsal dayanışmayı güçlendirmek amacıyla özel bir buluşma düzenledi. Etkinliğe Yeni Parti Antalya İl Başkanı Gökhan Ölmez, İl Kadın Kolları Başkanı Füsun Çevik Karaman, il ve ilçe yöneticileri ile çok sayıda kadın katıldı.

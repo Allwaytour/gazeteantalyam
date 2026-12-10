@@ -43,8 +43,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/mhp-alanya-ilce-baskani-turkdogan-kamuoyu-yaniltiliyor
 bekleme:
   ilk: '2026-12-10T17:14:17+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T23:14:17+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T05:14:17+03:00'
   brief:
     ana_konu: MHP Alanya İlçe Başkanı Mustafa Türkdoğan'ın belediye borçları hakkındaki basın açıklaması
     olmasi_gereken:
