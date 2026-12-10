@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/atsoda-antalya-turizminin-gelecegi-masaya-yatirildi/391063
 bekleme:
   ilk: '2026-12-10T16:39:29+03:00'
-  deneme: 1
-  sonraki: '2026-12-10T22:39:29+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T04:39:29+03:00'
   brief:
     ana_konu: Antalya'da turizm ve dijitalleşme konulu panel düzenlendi.
     olmasi_gereken:
