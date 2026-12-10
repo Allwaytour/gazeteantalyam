@@ -1,22 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-30T12:17:55+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 1,
-   "kaynak": {
-    "kurum": 1,
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.33,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-11-30T12:48:09+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7041,102 +7025,24 @@
    ],
    "ort_gorsel_puani": 8.33,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-10T13:38:51+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 2,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T21:12:22+03:00",
-   "baslik": "Manavgat'ta yeşil Sanayi destek programı anlatıldı",
-   "dosya": "20261208-manavgatta-yesil-sanayi-destek-programi-anlatildi-4c2e2.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:05)"
-  },
-  {
-   "tarih": "2026-12-08T21:35:30+03:00",
-   "baslik": "Kemer'de 67 ülkenin dostluğu limon fidanlarıyla ölümsüzleşti",
-   "kaynak": "MİA Haber",
-   "kaynak_url": "https://www.miahaber.com.tr/haberler/kemerde-67-ulkenin-dostlugu-67-limon-fidaniyla-yeserecek",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261208-kemerde-67-ulkenin-dostlugu-limon-fidanlariyla-olumsuzlesti-03ebd.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-08T21:35:47+03:00",
-   "baslik": "Antalya OSB'de üretim gücü ve sanayicilerin talepleri değerlendirildi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-sanayisinde-uretim-gucu-masada-osb-heyeti-toplandi/390931",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Hasanali → Hasan Ali",
-     "metin: Hasanali → Hasan Ali",
-     "etiket: Hasanali Gönen → Hasan Ali Gönen"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261208-antalya-osbde-uretim-gucu-ve-sanayicilerin-talepleri-720f8.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-08T21:35:59+03:00",
-   "baslik": "MÜSİAD Antalya'dan finansman modelleri için pilot şehir önerisi",
-   "kaynak": "Saray Medya",
-   "kaynak_url": "https://www.saraymedya.com/haber/musiad-antalya-baskani-tahsilat-sureleri-isletmeleri-zorluyor_332406/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261208-musiad-antalyadan-finansman-modelleri-icin-pilot-sehir-22975.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-08T21:36:14+03:00",
-   "baslik": "Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/iste-antalyada-2026nin-girisimcileri-ansiad-yilin-girisimcilerini-odullendirdi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: İşinsanları → İş İnsanları",
-     "metin: İşinsanları → İş İnsanları"
-    ],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: ANSİAD 24. Girişimcilik Günleri ödül töreniyle sona erdi → Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261208-ansiad-24-girisimcilik-gunleri-odul-toreniyle-sona-erdi-ef1d8.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-08T21:36:34+03:00",
    "baslik": "Antalya'da anne ve baba adaylarına yönelik eğitim programı düzenlendi",
@@ -11723,6 +11629,88 @@
    "tarih": "2026-12-10T13:11:25+03:00",
    "baslik": "Millî yüzücü Alperen Menç'ten yeni hedef: Avrupa ve dünya şampiyonluğu",
    "dosya": "20261210-milli-yuzucu-alperen-mencten-yeni-hedef-avrupa-ve-dunya-7acf9.md",
+   "deneme": 1,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-10T13:39:55+03:00",
+   "baslik": "Antalya'da asgari ücret için 46 bin lira talebi açıklandı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/asgari-ucret-icin-46-bin-tl-talebi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261210-antalyada-asgari-ucret-icin-46-bin-lira-talebi-aciklandi-a01ca.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "d1ca3a1a8a7aa728",
+    "puan": 9,
+    "gerekce": "Brief'te istenen Türk lirası banknotlarını doğrudan gösteriyor, asgari ücret haberi için çok uygun.",
+    "gorunen": "Türk lirası banknotları",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-10T13:40:48+03:00",
+   "baslik": "Antalya Esnaf ve Sanatkarlar Odalar Birliği'ne nezaket ziyareti",
+   "kaynak": "www.buyuklimanpostasi.com",
+   "kaynak_url": "https://www.buyuklimanpostasi.com/baskan-kocal-antalya-esnaf-sanatkarlar-odalar-birligini-ziyaret-etti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Birliğine → Birliği'ne",
+     "spot: Birliğini → Birliği'ni",
+     "metin: Birliğini → Birliği'ni"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261210-antalya-esnaf-ve-sanatkarlar-odalar-birligine-nezaket-4bd98.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-10T13:41:02+03:00",
+   "baslik": "Antalya'da oto galeriye silahlı saldırının davasında 5 tahliye",
+   "kaynak": "Haber7",
+   "kaynak_url": "https://www.haber7.com/guncel/haber/3683741-antalyada-oto-galeriye-silahli-saldirinin-davasinda-5-tahliye",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261210-antalyada-oto-galeriye-silahli-saldirinin-davasinda-5-76321.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-10T13:41:46+03:00",
+   "baslik": "Alanya halinde salatalık fiyatı doksan liraya dayandı",
+   "dosya": "20261210-alanya-halinde-salatalik-fiyati-doksan-liraya-dayandi-617ed.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-10T13:41:46+03:00",
+   "baslik": "Alanya'da iki tonu aşkın son kullanma tarihi geçmiş et ele geçirildi",
+   "dosya": "20261210-alanyada-iki-tonu-askin-son-kullanma-tarihi-gecmis-et-ele-6d1e7.md",
    "deneme": 1,
    "sonuc": "seçildi (7/10, pixabay)",
    "durum": "yayinlandi"
