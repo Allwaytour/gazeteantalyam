@@ -43,8 +43,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalyada-vahsete-iki-kez-agirlastirilmis-muebbet-talebi
 bekleme:
   ilk: '2026-12-10T16:10:09+03:00'
-  deneme: 0
-  sonraki: '2026-12-10T18:10:09+03:00'
+  deneme: 1
+  sonraki: '2026-12-10T22:10:09+03:00'
   brief:
     ana_konu: Antalya'da işlenen cinayet davası için savcılığın ağırlaştırılmış müebbet istemi.
     olmasi_gereken:
