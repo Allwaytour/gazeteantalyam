@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-11-30T14:48:04+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.33,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-11-30T15:18:15+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7032,41 +7017,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-10T16:09:08+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-08T23:05:41+03:00",
-   "baslik": "Antalya'da palyatif bakım sempozyumu aralık ayında düzenlenecek",
-   "dosya": "20261208-antalyada-palyatif-bakim-sempozyumu-aralik-ayinda-7dafb.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:39)"
-  },
-  {
-   "tarih": "2026-12-08T23:05:41+03:00",
-   "baslik": "Antalyasporlu futbolcu Arif Kocaman bahis soruşturmasında gözaltında",
-   "dosya": "20261208-antalyasporlu-futbolcu-arif-kocaman-bahis-sorusturmasinda-8194d.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:38)"
-  },
-  {
-   "tarih": "2026-12-08T23:05:41+03:00",
-   "baslik": "Muratpaşa'da yeni yıl çarşısı kapılarını açmaya hazırlanıyor",
-   "dosya": "20261208-muratpasada-yeni-yil-carsisi-kapilarini-acmaya-hazirlaniyor-86130.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-08T23:05:41+03:00",
-   "baslik": "Saadet Partisi'nden ücretli öğretmenlerin hakları için çağrı",
-   "dosya": "20261208-saadet-partisinden-ucretli-ogretmenlerin-haklari-icin-cagri-8d26b.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:39)"
-  },
   {
    "tarih": "2026-12-08T23:35:40+03:00",
    "baslik": "Alanya'da kamu kurumlarına ŞÖNİM hizmetleri tanıtıldı",
@@ -11740,6 +11708,78 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 19:41)"
+  },
+  {
+   "tarih": "2026-12-10T16:09:54+03:00",
+   "baslik": "Antalya'daki cinayet davasında iki kez ağırlaştırılmış müebbet talebi",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-vahsete-iki-kez-agirlastirilmis-muebbet-talebi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261210-antalyadaki-cinayet-davasinda-iki-kez-agirlastirilmis-750a2.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-10T16:10:36+03:00",
+   "baslik": "Antalyaspor ile Manisa FK maçı ne zaman oynanacak?",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/spor/antalyaspor-manisa-fk-maci-ne-zaman-iste-tum-detaylar/391059",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik:  → ?"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261210-antalyaspor-ile-manisa-fk-maci-ne-zaman-oynanacak-7d709.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-10T16:11:33+03:00",
+   "baslik": "Antalya'daki iklim zirvesi sonrasında uzmanlardan ortak çağrı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/cop31in-ardindan-3-zirve-sonrasi-ortak-cagri-iklim-mucadelesi-kentlerde-surmeli",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261210-antalyadaki-iklim-zirvesi-sonrasinda-uzmanlardan-ortak-cagri-8090f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "21f993e0fe6a7e40",
+    "puan": 7,
+    "gerekce": "Kent ve yeşil alan dengesini estetik bir peyzajla yansıtarak iklim mücadelesi haberine uygun bir atmosfer sunuyor.",
+    "gorunen": "Gün batımında tarım arazisi ve uzaktaki yerleşim yeri binaları.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-10T16:14:04+03:00",
+   "baslik": "Bakanlardan Antalya'daki köprülü kavşak projelerine övgü",
+   "dosya": "20261210-bakanlardan-antalyadaki-koprulu-kavsak-projelerine-ovgu-ef302.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:12)"
   }
  ]
 }
