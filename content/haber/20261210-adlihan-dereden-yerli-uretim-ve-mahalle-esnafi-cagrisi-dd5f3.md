@@ -2,8 +2,6 @@
 title: Adlıhan Dere'den yerli üretim ve mahalle esnafı çağrısı
 date: '2026-12-10T11:40:00+03:00'
 ozet: Tutum, Yatırım ve Türk Malları Haftası dolayısıyla açıklama yapan Adlıhan Dere, vatandaşlara yerli ürün tercih etme ve mahalle esnafından alışveriş yapma çağrısında bulundu.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: market
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Tezgahlarda sergilenen taze domatesler, sarımsaklar ve çeşitli yeşillikler
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Yerli ürün ve manav konseptini net şekilde yansıtıyor, okuru yanıltmıyor.'
+  surum: b2
   konu_imza: 8b7a0d6704a3
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/d7c4480d048df0c5.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Yerli ürün ve manav konseptini net şekilde yansıtıyor, okuru yanıltmıyor.
+    tarih: '2026-12-10T14:12:28+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,32 +46,9 @@ otomatik: true
 yz: true
 kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/adlihan-dere-yerli-uretime-destegi-esnafimizdan-baslatalim-119547743
-bekleme:
-  ilk: '2026-12-10T12:11:21+03:00'
-  deneme: 0
-  sonraki: '2026-12-10T14:11:21+03:00'
-  brief:
-    ana_konu: Adlihan Dere'nin yerli üretim ve mahalle esnafı açıklaması
-    olmasi_gereken:
-    - esnaf dükkanı
-    - yerli ürünler
-    varliklar:
-    - ad: Adlıhan Dere
-      tur: kisi
-    - ad: Antalya Esnaf ve Sanatkarlar Odaları Birliği
-      tur: kurum
-    kacinilacaklar:
-    - yabancı marketler
-    sorgular_en:
-    - local grocery shop Turkey
-    - turkish local products market
-    sorgular_tr:
-    - mahalle bakkalı
-    - esnaf dükkanı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796892000
+gorsel: /images/haber-gorsel/d7c4480d048df0c5.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Türkiye Esnaf ve Sanatkarları Konfederasyonu Genel Başkan Vekili ve Antalya Esnaf ve Sanatkarlar Odaları Birliği Başkanı Adlıhan Dere, Tutum, Yatırım ve Türk Malları Haftası dolayısıyla değerlendirmelerde bulundu. Açıklamasında yerli ürünlerin bilinçli tercihlerle desteklenmesinin önemine işaret eden Dere, üretimin sürdürülebilirliği, mesleklerin yaşatılması ve kaynakların verimli kullanılması adına toplumun tüm kesimlerine görev düştüğünü ifade etti.
 
