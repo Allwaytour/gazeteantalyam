@@ -2,8 +2,6 @@
 title: Antalyaspor taraftarına deplasman cezası verildi
 date: '2026-12-11T11:35:00+03:00'
 ozet: Profesyonel Futbol Disiplin Kurulu, çirkin ve kötü tezahürat gerekçesiyle Antalyaspor taraftarlarına deplasman yasağı getirdi.
-gorsel: /images/kategori/spor.png
-gorsel_kredi: ''
 kategoriler:
 - Spor
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: futbol
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Kırmızı koltuklu tribünleri ve çim sahası görünen büyük bir stadyum.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Stadyum ve tribün unsurlarını barındırır ancak tribünler boştur.'
+  surum: b2
   konu_imza: 35a32bc1b2c0
-  gorsel_url: /images/kategori/spor.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/b421af7232f64627.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Stadyum ve tribün unsurlarını barındırır ancak tribünler boştur.
+    tarih: '2026-12-11T13:47:44+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,31 +46,9 @@ otomatik: true
 yz: true
 kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/antalyaspor-taraftarina-deplasman-yasagi-geldi
-bekleme:
-  ilk: '2026-12-11T11:43:47+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T13:43:47+03:00'
-  brief:
-    ana_konu: Antalyaspor taraftarlarına verilen deplasman yasağı kararı
-    olmasi_gereken:
-    - stadyum tribünü
-    - futbol sahası
-    varliklar:
-    - ad: Antalyaspor
-      tur: takim
-    kacinilacaklar:
-    - maç dışı olaylar
-    - kavga
-    sorgular_en:
-    - football stadium stands
-    - soccer match tribuna
-    sorgular_tr:
-    - stadyum tribünü
-    - futbol taraftarları
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796978100
+gorsel: /images/haber-gorsel/b421af7232f64627.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Türkiye Futbol Federasyonu Profesyonel Futbol Disiplin Kurulu, gerçekleştirilen son toplantının ardından disiplin kararlarını kamuoyuna duyurdu. Trendyol 1. Lig kapsamında daha önce oynanan Muğlaspor karşılaşmasında yaşanan çirkin ve kötü tezahürat eylemleri nedeniyle Antalyaspor dosyası da karara bağlandı.
 

@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T12:20:13+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-01T12:50:17+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7025,79 +7010,30 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-11T13:42:06+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Konyaaltı Belediyesi'nden insan hakları ve ayrımcılık eğitimi",
+     "kaynak": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/yerel-haberler/antalya/konyaaltinda-ayrimcilikla-mucadele-farkindalik-2998865"
+    }
+   ],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T13:39:26+03:00",
-   "baslik": "Aksu'da 35 mahallede sağlık ve sosyal destek hizmeti verildi",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyanin-35-mahallesine-sosyal-yardim-yapildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-aksuda-35-mahallede-saglik-ve-sosyal-destek-hizmeti-verildi-c5037.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "38b5d535c4d1e635",
-    "puan": 8,
-    "gerekce": "Belediye ekiplerinin sosyal destek ve ev ziyaretleri için oldukça uygun bir görseldir.",
-    "gorunen": "Yaşlı bir adamla sohbet eden gönüllü genç kadın",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-09T13:40:56+03:00",
-   "baslik": "Çalışanlardan sendikalara aidat indirimi ve mali şeffaflık çağrısı",
-   "dosya": "20261209-calisanlardan-sendikalara-aidat-indirimi-ve-mali-seffaflik-bce35.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:38)"
-  },
-  {
-   "tarih": "2026-12-09T14:05:35+03:00",
-   "baslik": "Antalya'da 10 derecelik havada 20 derecelik denize girdiler",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/video/antalya/antalyada-10-derece-hava-sicakliginda-20-derecelik-denize-girdiler/390975",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-antalyada-10-derecelik-havada-20-derecelik-denize-girdiler-c30f8.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T14:07:06+03:00",
-   "baslik": "Antalyaspor'da mali kriz büyüyor: İhtar çeken futbolcu sayısı 12 oldu",
-   "kaynak": "Ajansspor",
-   "kaynak_url": "https://ajansspor.com/haber/antalyasporda-korkulan-oldu-ihtarname-ceken-futbolcu-sayisi-12ye-ulasti-740350",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-antalyasporda-mali-kriz-buyuyor-ihtar-ceken-futbolcu-sayisi-6d603.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-09T14:07:38+03:00",
    "baslik": "Mert7 steakhouse çalışanlarından maaş ve tazminat eylemi",
@@ -12249,6 +12185,59 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 17:12)"
+  },
+  {
+   "tarih": "2026-12-11T13:44:00+03:00",
+   "baslik": "Antalya'da COP31 sürerken küresel sıcaklıkta 2 derece sınırı aşıldı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-cop31-duzenlenirken-dunya-daha-da-isindi-kuresel-sicaklik-artisinda-2-derece-rekoru/391130",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261211-antalyada-cop31-surerken-kuresel-sicaklikta-2-derece-siniri-0c292.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-11T13:45:15+03:00",
+   "baslik": "Konyaaltı Belediyesi'nden insan hakları ve ayrımcılık eğitimi",
+   "kaynak": "DHA | Demirören Haber Ajansı",
+   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/konyaaltinda-ayrimcilikla-mucadele-farkindalik-2998865",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-konyaalti-belediyesinden-insan-haklari-ve-ayrimcilik-egitimi-6285f.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-11T13:46:12+03:00",
+   "baslik": "Antalya'nın turizm köyleri uluslararası alanda adını duyurmaya devam ediyor",
+   "dosya": "20261211-antalyanin-turizm-koyleri-uluslararasi-alanda-adini-ddf67.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-11T13:46:12+03:00",
+   "baslik": "Antalyaspor taraftarına deplasman cezası verildi",
+   "dosya": "20261211-antalyaspor-taraftarina-deplasman-cezasi-verildi-d7fd4.md",
+   "deneme": 1,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }
