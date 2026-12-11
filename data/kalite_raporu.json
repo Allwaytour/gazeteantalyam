@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T11:50:15+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-01T12:20:13+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7027,44 +7012,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-11T13:12:10+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T13:11:17+03:00",
-   "baslik": "Alanya'da hükümlülere yönelik sağlık semineri düzenlendi",
-   "dosya": "20261209-alanyada-hukumlulere-yonelik-saglik-semineri-duzenlendi-7923c.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-09T13:11:17+03:00",
-   "baslik": "Antalya Doğal Yaşam Parkı'nda hayvanlar için kış tedbirleri alındı",
-   "dosya": "20261209-antalya-dogal-yasam-parkinda-hayvanlar-icin-kis-tedbirleri-bef0b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:09)"
-  },
-  {
-   "tarih": "2026-12-09T13:38:37+03:00",
-   "baslik": "Antalya'da soğuk havaya rağmen kar manzaralı deniz keyfi",
-   "kaynak": "İhlas Haber Ajansı",
-   "kaynak_url": "https://www.iha.com.tr/antalya-haberleri/antalyada-kar-manzarali-deniz-keyfi-denizin-sicakligi-hava-sicakligini-ikiye-katladi-528614583",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-antalyada-soguk-havaya-ragmen-kar-manzarali-deniz-keyfi-d3ea4.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-09T13:39:26+03:00",
    "baslik": "Aksu'da 35 mahallede sağlık ve sosyal destek hizmeti verildi",
@@ -12251,6 +12214,41 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-11T13:13:17+03:00",
+   "baslik": "Antalyalı gezgin Faruk Güngör'ün 17 yıllık dünya turu",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/video/antalya/ailesi-oldugunu-sanip-dua-okumustu-antalyali-gezginin-17-yillik-dunya-turu/391126",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-antalyali-gezgin-faruk-gungorun-17-yillik-dunya-turu-91e5a.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   }
+  },
+  {
+   "tarih": "2026-12-11T13:15:32+03:00",
+   "baslik": "Antalya'da Cam Piramit ve AKM'nin belediye şirketine kiralanması mecliste görüşülecek",
+   "dosya": "20261211-antalyada-cam-piramit-ve-akmnin-belediye-sirketine-49586.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:13)"
+  },
+  {
+   "tarih": "2026-12-11T13:15:32+03:00",
+   "baslik": "Manavgat'taki otel lojmanında duman alarmı",
+   "dosya": "20261211-manavgattaki-otel-lojmaninda-duman-alarmi-5f4f3.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:12)"
   }
  ]
 }

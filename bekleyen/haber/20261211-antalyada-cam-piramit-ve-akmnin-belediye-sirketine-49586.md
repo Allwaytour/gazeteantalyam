@@ -42,8 +42,8 @@ kaynak: Lider Gazete
 kaynak_url: https://www.lidergazete.com/ekonomi/antalyada-cam-piramit-ve-akm-icin-yeni-donem-10-yilligina-ansete-kiralaniyor/266308
 bekleme:
   ilk: '2026-12-11T11:13:50+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T13:13:50+03:00'
+  deneme: 1
+  sonraki: '2026-12-11T17:13:50+03:00'
   brief:
     ana_konu: Antalya'daki Cam Piramit ve Atatürk Kültür Merkezi binalarının dış görünümü.
     olmasi_gereken:

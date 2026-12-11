@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/manavgat/manavgatta-otel-lojmaninda-panik-catiya-cikan-ekipler-beklenmedik-manzara-ile-karsilasti/391105
 bekleme:
   ilk: '2026-12-11T11:12:58+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T13:12:58+03:00'
+  deneme: 1
+  sonraki: '2026-12-11T17:12:58+03:00'
   brief:
     ana_konu: Manavgat'ta otel lojmanındaki buhar sızıntısı nedeniyle yapılan itfaiye incelemesi
     olmasi_gereken:
