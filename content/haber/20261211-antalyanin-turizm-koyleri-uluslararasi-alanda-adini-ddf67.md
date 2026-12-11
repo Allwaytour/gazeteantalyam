@@ -2,8 +2,6 @@
 title: Antalya'nın turizm köyleri uluslararası alanda adını duyurmaya devam ediyor
 date: '2026-12-11T11:33:22+03:00'
 ozet: Türkiye'nin kırsal turizmdeki başarıları sürerken, Antalya'nın İbradı ilçesindeki Ormana ve Demre ilçesindeki Kale Üçağız da bu alandaki önemli örnekler arasında yer alıyor.
-gorsel: /images/kategori/turizm.png
-gorsel_kredi: ''
 kategoriler:
 - Turizm
 ilceler:
@@ -15,24 +13,31 @@ gorsel_sinif: koy
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Taş duvarlı evde mavi ahşap pencere
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Tarihi köy mimarisini ve geleneksel ev dokusunu başarıyla yansıtıyor.'
+  surum: b2
   konu_imza: 88524678e7f2
-  gorsel_url: /images/kategori/turizm.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/8832214520ea9ea0.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Tarihi köy mimarisini ve geleneksel ev dokusunu başarıyla yansıtıyor.
+    tarih: '2026-12-11T14:14:48+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,32 +45,9 @@ otomatik: true
 yz: true
 kaynak: Lider Gazete
 kaynak_url: https://www.lidergazete.com/turizm/ormana-ve-kale-ucagizin-ardindan-eski-datca-da-dunya-listesinde/266312
-bekleme:
-  ilk: '2026-12-11T11:44:14+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T13:44:14+03:00'
-  brief:
-    ana_konu: Türkiye'nin uluslararası alanda unvan kazanan turizm köyleri
-    olmasi_gereken:
-    - tarihi evler
-    - geleneksel köy dokusu
-    - doğal çevre
-    varliklar:
-    - ad: Ormana
-      tur: mekan
-    kacinilacaklar:
-    - şehir merkezi
-    - modern binalar
-    sorgular_en:
-    - historic stone houses village Turkey
-    - traditional Turkish village architecture
-    sorgular_tr:
-    - Ormana köyü evleri
-    - tarihi köy dokusu
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796978002
+gorsel: /images/haber-gorsel/8832214520ea9ea0.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya'nın İbradı ilçesindeki Ormana ile Demre ilçesindeki Kale Üçağız, ülkenin kırsal turizm alanındaki uluslararası başarılarında önemli bir yer tutuyor. Birleşmiş Milletler Turizm tarafından yürütülen En İyi Turizm Köyleri Programı kapsamında daha önce Ormana bu unvana layık görülürken, Kale Üçağız da İyileştirme Programı'ndaki çalışmaların ardından aynı başarıyı elde etti.
 

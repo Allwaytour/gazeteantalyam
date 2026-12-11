@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T12:50:17+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.5,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-01T13:20:18+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7031,89 +7016,24 @@
    ],
    "ort_gorsel_puani": 7.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-11T14:12:08+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.67,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T14:07:38+03:00",
-   "baslik": "Mert7 steakhouse çalışanlarından maaş ve tazminat eylemi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/kepezde-operasyonlar-mert7de-odenmeyen-maaslar-iscinin-birligi-ozalpleri-yenecek/390970",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Mert7 Steakhouse çalışanlarından maaş ve tazminat eylemi → Mert7 steakhouse çalışanlarından maaş ve tazminat eylemi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-mert7-steakhouse-calisanlarindan-maas-ve-tazminat-eylemi-e30a0.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T14:07:59+03:00",
-   "baslik": "Antalya turizminde maliyet baskısı: Kur desteği ve yenileme kredisi talebi",
-   "dosya": "20261209-antalya-turizminde-maliyet-baskisi-kur-destegi-ve-yenileme-dda79.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-09T14:07:59+03:00",
-   "baslik": "Serik Belediyesi'nde yönetim ve yetki karmaşası iddiası",
-   "dosya": "20261209-serik-belediyesinde-yonetim-ve-yetki-karmasasi-iddiasi-412b3.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:07)"
-  },
-  {
-   "tarih": "2026-12-09T14:13:36+03:00",
-   "baslik": "Antalya genelindeki belediye dosyaları ve yolsuzluk iddiaları",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyanin-yolsuzluk-karnesi-milyonluk-dosyalar-agir-iddialar/390960",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-antalya-genelindeki-belediye-dosyalari-ve-yolsuzluk-ada84.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T14:14:09+03:00",
-   "baslik": "Antalya'da kişi başına düşen gayrisafi yurt içi hasıla açıklandı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-kisi-basina-gelir-belli-oldu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-antalyada-kisi-basina-dusen-gayrisafi-yurt-ici-hasila-07b79.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "23d790ec86ef0cb0",
-    "puan": 9,
-    "gerekce": "Haberin konusuna tam uygun olarak net Türk lirası banknotlarını gösteriyor.",
-    "gorunen": "Türk lirası banknot deste",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-09T14:14:23+03:00",
    "baslik": "TÜİK verilerine göre Antalya'nın ekonomik büyüklükteki yeri açıklandı",
@@ -12238,6 +12158,89 @@
    "deneme": 1,
    "sonuc": "seçildi (7/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-11T14:12:41+03:00",
+   "baslik": "Eğitim Sen Antalya'dan bütçe talebiyle Ankara'ya çıkarma",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/video/gundem/egitim-sen-antalyadan-ankara-cagrisi-emegimizin-karsiligini-yillarimizin-hakkini-istiyoruz/391134",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-egitim-sen-antalyadan-butce-talebiyle-ankaraya-cikarma-c29cb.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T14:13:01+03:00",
+   "baslik": "Antalya Büyükşehir Belediyesi reklam alanları için 137 milyon liralık ihaleye çıkıyor",
+   "kaynak": "Haber Antalya",
+   "kaynak_url": "https://www.haberantalya.com/antalyada-137-milyon-tllik-dev-reklam-ihalesi/534899",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-antalya-buyuksehir-belediyesi-reklam-alanlari-icin-137-961a7.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "91f8e4e3525dd7db",
+    "puan": 7,
+    "gerekce": "Brief'te istenen billboard/açık hava reklam panosunu net şekilde gösteriyor, okuru yanıltmıyor.",
+    "gorunen": "Mavi gökyüzü önünde boş büyük açık hava reklam panosu billboard",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T14:14:20+03:00",
+   "baslik": "Antalya'da öğretmenlere yönelik yapay zeka eğitici eğitimi düzenlendi",
+   "kaynak": "MEB YENİLİK VE EĞİTİM TEKNOLOJİLERİ GENEL MÜDÜRLÜĞÜ",
+   "kaynak_url": "https://yegitek.meb.gov.tr/www/yapay-zeka-uygulamalari-egitici-egitimi-kursu-antalyada-gerceklestirildi/icerik/4098",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-antalyada-ogretmenlere-yonelik-yapay-zeka-egitici-egitimi-500cf.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "e8ff1c6d95228d6e",
+    "puan": 8,
+    "gerekce": "Bilgisayar laboratuvarı ortamını ve yetişkin katılımcıları net şekilde gösteriyor, haber konusuyla oldukça uyumlu.",
+    "gorunen": "Çok sayıda bilgisayar ve ekranın bulunduğu kalabalık bir bilgisayar laboratuvarı sınıfı.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T14:14:38+03:00",
+   "baslik": "Antalya'nın turizm köyleri uluslararası alanda adını duyurmaya devam ediyor",
+   "dosya": "20261211-antalyanin-turizm-koyleri-uluslararasi-alanda-adini-ddf67.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-11T14:14:38+03:00",
+   "baslik": "Rize'deki cinayetin firari zanlısı Antalya doğumlu Ali Apar yakalandı",
+   "dosya": "20261211-rizedeki-cinayetin-firari-zanlisi-antalya-dogumlu-ali-apar-dd1d1.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 18:13)"
   }
  ]
 }
