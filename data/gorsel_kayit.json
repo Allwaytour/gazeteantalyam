@@ -1,85 +1,5 @@
 [
  {
-  "tarih": "2026-12-08T19:12:27+03:00",
-  "haber": "20261208-alanyada-gece-saatlerinde-hava-sicakligi-sifirin-altina-f7310.md",
-  "baslik": "Alanya'da gece saatlerinde hava sıcaklığı sıfırın altına düşecek",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "e453bdd9ff2d7d55",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261206-antalyada-hava-bugun-cok-bulutl)"
-   },
-   {
-    "id": "03018b741d676251",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalya-icin-demir-yolu-ve-rayl)"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-08T19:13:24+03:00",
-  "haber": "20261208-alanyada-kamu-kurumlarina-sonim-hizmetleri-tanitildi-b5a8f.md",
-  "baslik": "Alanya'da kamu kurumlarına ŞÖNİM hizmetleri tanıtıldı",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "55d0a810b7a2d507",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261127-akdeniz-universitesi-ogrencisi-)"
-   },
-   {
-    "id": "de23afa68ebd8542",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: baska_sehir, yabanci_kurum; kesin ret: baska_sehir (berlin)"
-   },
-   {
-    "id": "d1043bc8a5ab4759",
-    "puan": 5,
-    "neden": "puan 5 < 7; kesin ret: yazi_logo"
-   },
-   {
-    "id": "d999f385427323d0",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: baska_sehir, yabanci_kurum"
-   },
-   {
-    "id": "aef3302ecccb30ae",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: baska_sehir, yabanci_kurum"
-   },
-   {
-    "id": "8588b656fc7289e5",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: baska_sehir, yabanci_bayrak, yabanci_kurum"
-   },
-   {
-    "id": "d6c4fde081a4797b",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: baska_sehir, yabanci_kurum"
-   },
-   {
-    "id": "b899c97d3f9bf376",
-    "puan": 0,
-    "neden": "puan 0 < 7; kesin ret: kacinilacak"
-   },
-   {
-    "id": "0151bdc13bbd6030",
-    "puan": 0,
-    "neden": "puan 0 < 7; kesin ret: kacinilacak"
-   },
-   {
-    "id": "d4bfcf0610f0ad1b",
-    "puan": 1,
-    "neden": "puan 1 < 7"
-   }
-  ]
- },
- {
   "tarih": "2026-12-08T19:13:54+03:00",
   "haber": "20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
   "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
@@ -29989,6 +29909,128 @@
     "id": "05d5a4b3243fb250",
     "puan": 0,
     "neden": "puan 0 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-11T14:42:21+03:00",
+  "haber": "20261211-gazipasada-ev-yangini-engelli-vatandas-yaralandi-b5e7b.md",
+  "baslik": "Gazipaşa'da ev yangını: Engelli vatandaş yaralandı",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "5b0ff9742e1d9c1b",
+    "puan": 4,
+    "neden": "puan 4 < 7; kesin ret: baska_sehir (istanbul)"
+   },
+   {
+    "id": "c13c63fe5b8d3b19",
+    "puan": 6,
+    "neden": "puan 6 < 7"
+   },
+   {
+    "id": "c4ce3c853c128ec0",
+    "puan": 3,
+    "neden": "puan 3 < 7"
+   },
+   {
+    "id": "b71fedc5aeced6a8",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "06cc5344b3b977c2",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: celiski; kesin ret: baska_sehir (cappadocia)"
+   },
+   {
+    "id": "f2d2f7787ee357ba",
+    "puan": 6,
+    "neden": "puan 6 < 7"
+   },
+   {
+    "id": "bf3bb3c94130dfe3",
+    "puan": 3,
+    "neden": "puan 3 < 7"
+   },
+   {
+    "id": "8e7a33d2ff18b2af",
+    "puan": 5,
+    "neden": "puan 5 < 7; kesin ret: yabanci_polis"
+   },
+   {
+    "id": "b899c97d3f9bf376",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: celiski"
+   },
+   {
+    "id": "a22917815eb82c56",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-11T14:42:43+03:00",
+  "haber": "20261211-finikede-kooperatifcilik-ve-cevre-konferansi-duzenlenecek-90c73.md",
+  "baslik": "Finike'de kooperatifçilik ve çevre konferansı düzenlenecek",
+  "sonuc": "seçildi (7/10, pixabay)",
+  "aday_sayisi": 10,
+  "secilen": {
+   "id": "4a4a2d8a591f9efd",
+   "puan": 7,
+   "gerekce": "Brief'te istenen konferans salonu ortamını ve oturma düzenini başarılı şekilde yansıtıyor.",
+   "gorunen": "Düzenli dizilmiş kırmızı koltuklu etkinlik salonu.",
+   "taninir_yuz": false,
+   "cekim_yili": ""
+  },
+  "reddedilen": [
+   {
+    "id": "9c3945029aa86bfa",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-cop31in-antalyanin-2027-turizm-)"
+   },
+   {
+    "id": "beb200bff1e73739",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261113-alanyada-taha-mirac-icin-yardim)"
+   },
+   {
+    "id": "be8c5062081591eb",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261124-antalya-uluslararasi-secim-foru)"
+   },
+   {
+    "id": "d924000722d892d4",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261204-bagimsiz-turkiye-partisi-alanya)"
+   },
+   {
+    "id": "327d05dd9c4333d2",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261109-bakan-memisoglu-1-5-milyonluk-s)"
+   },
+   {
+    "id": "45bcd8acc52d78e6",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261204-bakan-tekin-serikte-egitim-semp)"
+   },
+   {
+    "id": "3f17460311546db1",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "c81cf8b5ddc8ba97",
+    "puan": 6,
+    "neden": "puan 6 < 7"
+   },
+   {
+    "id": "098a2063e03c0a6f",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: yanlis_kisi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
    }
   ]
  }

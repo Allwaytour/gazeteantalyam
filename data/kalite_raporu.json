@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T13:20:18+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-12-01T13:50:06+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7031,60 +7016,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.67,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-11T14:42:08+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T14:14:23+03:00",
-   "baslik": "TÜİK verilerine göre Antalya'nın ekonomik büyüklükteki yeri açıklandı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/ekonomi/tuikin-ekonomi-haritasinda-antalyanin-yeri-dikkat-cekti/390959",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-tuik-verilerine-gore-antalyanin-ekonomik-buyuklukteki-yeri-24cdf.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "b8ba947887410a6a",
-    "puan": 8,
-    "gerekce": "Haberin ekonomi verileri ve grafik temasına çok uygun, okuru yanıltmıyor.",
-    "gorunen": "Ekran üzerinde finansal piyasa ve borsa grafik verileri yer alıyor.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-09T14:15:19+03:00",
-   "baslik": "Antalya'da Mevlana'nın 753. vuslat yıldönümü için Şeb-i Arus töreni düzenlenecek",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyada-seb-i-arus-bulusmasi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Vuslat → vuslat",
-     "baslik: Yıldönümü → yıldönümü"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-antalyada-mevlananin-753-vuslat-yildonumu-icin-seb-i-arus-290c8.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "a96a706f9f0d71ec",
-    "puan": 8,
-    "gerekce": "Şeb-i Arus töreni haberini semazen görseliyle doğrudan ve başarılı şekilde destekliyor.",
-    "gorunen": "Semazen kıyafetli bir kişi kollarını açmış dua ediyor.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-09T14:17:30+03:00",
    "baslik": "Alanya Kent Konseyi toplantısında yapay zeka destekli turizm projesi tanıtıldı",
@@ -12241,6 +12190,49 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 18:13)"
+  },
+  {
+   "tarih": "2026-12-11T14:42:21+03:00",
+   "baslik": "Gazipaşa'da ev yangını: Engelli vatandaş yaralandı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/gazipasa/gazipasada-ev-yangini-engelli-vatandas-yaralandi/391138",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-gazipasada-ev-yangini-engelli-vatandas-yaralandi-b5e7b.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T14:42:43+03:00",
+   "baslik": "Finike'de kooperatifçilik ve çevre konferansı düzenlenecek",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/finike/finikede-toracderden-mehmet-fatih-macoglu-ile-kooperatifcilik-ve-cevre-konferansi/391135",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-finikede-kooperatifcilik-ve-cevre-konferansi-duzenlenecek-90c73.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "4a4a2d8a591f9efd",
+    "puan": 7,
+    "gerekce": "Brief'te istenen konferans salonu ortamını ve oturma düzenini başarılı şekilde yansıtıyor.",
+    "gorunen": "Düzenli dizilmiş kırmızı koltuklu etkinlik salonu.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
