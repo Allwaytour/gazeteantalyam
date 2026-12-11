@@ -43,8 +43,8 @@ kaynak: 懂球帝
 kaynak_url: https://m.dongqiudi.com/en/highlights/50252292
 bekleme:
   ilk: '2026-12-11T21:44:50+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T23:44:50+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T03:44:50+03:00'
   brief:
     ana_konu: Antalyaspor ve Trabzonspor arasındaki tarihi futbol karşılaşması.
     olmasi_gereken:
