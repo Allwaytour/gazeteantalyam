@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T10:50:02+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-01T11:20:02+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7025,49 +7012,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.67,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-11T12:12:00+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T12:38:18+03:00",
-   "baslik": "Saadet Partisi'nden ücretli öğretmenlerin hakları için çağrı",
-   "dosya": "20261208-saadet-partisinden-ucretli-ogretmenlerin-haklari-icin-cagri-8d26b.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-09T12:38:18+03:00",
-   "baslik": "Serik'te otizmli bireyler için yatılı bakım merkezi açıldı",
-   "dosya": "20261208-serikte-otizmli-bireyler-icin-yatili-bakim-merkezi-acildi-3e220.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:06)"
-  },
-  {
-   "tarih": "2026-12-09T13:07:18+03:00",
-   "baslik": "Alanya için 5 günlük hava durumu raporu açıklandı",
-   "kaynak": "Bölge Gündemi",
-   "kaynak_url": "https://www.bolgegundemi.com/antalya/alanya-icin-5-gunluk-hava-tahmini-persembe-gunu-yagis-basliyor-254888.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-alanya-icin-5-gunluk-hava-durumu-raporu-aciklandi-56f0a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "bd29729e442c3685",
-    "puan": 8,
-    "gerekce": "Sağanak yağış ve ıslak sokak temasını başarılı şekilde yansıtıyor, haberin atmosferine uygun.",
-    "gorunen": "Yağmur altında tezgahını ve şemsiyesini tutan sokak satıcısı",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-09T13:10:16+03:00",
    "baslik": "Antalya ekonomisinde büyüme oranı Türkiye ortalamasının gerisinde kaldı",
@@ -12200,6 +12162,73 @@
     "editor": "yapıldı"
    },
    "dosya": "bekleyen/haber/20261211-antalyanin-turizm-koyleri-uluslararasi-alanda-adini-ddf67.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T12:12:18+03:00",
+   "baslik": "Resmi ilan fiyat tarifesinde yüzde 40'ın üzerinde artış yapıldı",
+   "kaynak": "Lider Gazete",
+   "kaynak_url": "https://www.lidergazete.com/antalya-gunlugu/resmi-ilan-ucretlerine-yuzde-40in-uzerinde-zam-yeni-tarife-resmi-gazetede-yayimlandi/266317",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-resmi-ilan-fiyat-tarifesinde-yuzde-40in-uzerinde-artis-80cf1.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "95c88b8dca25ccc0",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan gazeteleri ve basın materyallerini doğrudan yansıtıyor.",
+    "gorunen": "Masada siyah-beyaz gazeteler ve fincanda kahve duruyor.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T12:12:47+03:00",
+   "baslik": "Antalya-Konya kara yolu kar nedeniyle tır ve çekicilere kapatıldı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalya-konya-kara-yolu-kar-sebebiyle-tir-ve-cekicilere-kapatildi-119548884",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-antalya-konya-kara-yolu-kar-nedeniyle-tir-ve-cekicilere-b5a08.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "e5750bb52a7c7441",
+    "puan": 8,
+    "gerekce": "Alacabel geçidi ve kış şartlarında trafik/yol kapama haberine oldukça uygun ve net bir görsel.",
+    "gorunen": "Yoğun karla kaplı dağ geçidinde ilerleyen bir kara yolu.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T12:13:07+03:00",
+   "baslik": "Rize'deki cinayetin firari zanlısı Antalya doğumlu Ali Apar yakalandı",
+   "kaynak": "Lider Gazete",
+   "kaynak_url": "https://www.lidergazete.com/asayis/rizedeki-cinayette-antalya-detayi-firari-zanli-agir-yarali-yakalandi/266314",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-rizedeki-cinayetin-firari-zanlisi-antalya-dogumlu-ali-apar-dd1d1.md",
    "durum": "gorsel_bekliyor",
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
