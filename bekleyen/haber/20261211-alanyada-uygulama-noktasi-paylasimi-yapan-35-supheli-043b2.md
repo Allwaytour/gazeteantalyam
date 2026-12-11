@@ -41,8 +41,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/alanyada-cevirme-var-paylasimina-gecit-yok
 bekleme:
   ilk: '2026-12-11T16:14:37+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T18:14:37+03:00'
+  deneme: 1
+  sonraki: '2026-12-11T22:14:37+03:00'
   brief:
     ana_konu: Alanya'da jandarma ekiplerinin trafik denetim noktalarıyla ilgili mesajlaşma grubu paylaşımı yapan şüphelileri yakalaması
     olmasi_gereken:
