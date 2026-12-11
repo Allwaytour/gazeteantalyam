@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/cem-aruv-akdeniz-universitesi-ogrencileriyle-kariyer-soylesisinde-bulustu/391139
 bekleme:
   ilk: '2026-12-11T20:14:42+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T22:14:42+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T02:14:42+03:00'
   brief:
     ana_konu: Cem Arüv'ün Akdeniz Üniversitesi'nde gerçekleştirdiği kariyer söyleşisi
     olmasi_gereken:

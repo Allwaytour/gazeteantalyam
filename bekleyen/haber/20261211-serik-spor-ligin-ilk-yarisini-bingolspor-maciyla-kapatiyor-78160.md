@@ -43,8 +43,8 @@ kaynak: Serik Postası Gazetesi
 kaynak_url: https://serikpostasi.com/haber/serik-spor-bingolsporu-agirlayacak--9472
 bekleme:
   ilk: '2026-12-11T20:13:41+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T22:13:41+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T02:13:41+03:00'
   brief:
     ana_konu: Serik Spor'un Bingölspor ile oynayacağı futbol maçı
     olmasi_gereken:

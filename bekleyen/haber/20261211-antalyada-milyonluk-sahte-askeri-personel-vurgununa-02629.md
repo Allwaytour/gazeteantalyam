@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-3-milyon-tllik-sahte-askeri-personel-vurgunu-3-gozalti/391153
 bekleme:
   ilk: '2026-12-11T16:43:40+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T22:43:40+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T04:43:40+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen dolandırıcılık operasyonu ve polis çalışmaları
     olmasi_gereken:

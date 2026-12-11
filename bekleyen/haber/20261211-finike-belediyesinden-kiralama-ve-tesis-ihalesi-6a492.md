@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/finike/finike-belediyesinden-123-milyon-tllik-kiralama-ihalesi-10-yilligina-isletilecek/391152
 bekleme:
   ilk: '2026-12-11T16:44:06+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T22:44:06+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T04:44:06+03:00'
   brief:
     ana_konu: Finike Belediyesinin taşınmaz kiralama ihalesi
     olmasi_gereken:
