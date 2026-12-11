@@ -41,8 +41,8 @@ kaynak: Manşet Alanya
 kaynak_url: https://www.mansetalanya.com/alanya-gundogmus-yolunda-ulasima-kapatma-3-noktada-gecis-yasaklandi
 bekleme:
   ilk: '2026-12-11T18:16:39+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T20:16:39+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T00:16:39+03:00'
   brief:
     ana_konu: Alanya-Gündoğmuş yolunun ulaşıma kapatılması
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - bariyer
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797000240
 ---
 Antalya Büyükşehir Belediyesi Alanya Hizmet Birimi tarafından yapılan açıklamada, Alanya-Gündoğmuş bağlantı yolu güzergâhında güvenlik önlemleri kapsamında bazı noktaların ulaşıma kapatıldığı bildirildi. Alınan karar doğrultusunda Taşatan, Yelkörprü, Hacıbeleni, Erikçiler ve Yeniköy-Gören güzergâhları ile Başyayla Kavşağı üzerindeki üç ayrı noktada giriş ve çıkışlara izin verilmeyeceği belirtildi.
