@@ -44,8 +44,8 @@ kaynak: Antalya Haberal
 kaynak_url: https://www.antalyahaberal.com/odaklanma-ve-hafiza-sorunlarina-yonelik-menaphenol-antalyada-tanitildi-115547h.htm
 bekleme:
   ilk: '2026-12-11T21:43:09+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T23:43:09+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T03:43:09+03:00'
   brief:
     ana_konu: Menaphenol ürününün tanıtım toplantısı
     olmasi_gereken:

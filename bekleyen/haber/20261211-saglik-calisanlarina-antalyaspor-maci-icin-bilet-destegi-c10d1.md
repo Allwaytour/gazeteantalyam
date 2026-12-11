@@ -44,8 +44,8 @@ kaynak: Antalya Körfez Gazetesi
 kaynak_url: https://www.antalyakorfez.com/saglik-calisanlarina-antalyaspor-maci-mujdesi-biletleri-sendika-karsilayacak
 bekleme:
   ilk: '2026-12-11T21:13:34+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T23:13:34+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T03:13:34+03:00'
   brief:
     ana_konu: Antalyaspor'un Manisa FK ile oynayacağı maç öncesi sağlık çalışanlarına sağlanan bilet desteği.
     olmasi_gereken:
