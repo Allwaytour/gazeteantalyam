@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T18:20:38+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 10
-  },
-  {
    "tarih": "2026-12-01T18:50:42+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7035,108 +7020,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-11T19:46:15+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T19:39:01+03:00",
-   "baslik": "Alanya'da sebze ve meyve fiyatlarında güncel liste açıklandı",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyada-salatalik-90-sarimsak-150-tl",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-alanyada-sebze-ve-meyve-fiyatlarinda-guncel-liste-aciklandi-6b492.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "b6ef878cfa01e8ac",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan sebze ve meyve çeşitliliğini en iyi yansıtan, pazar veya hal ortamını çağrıştıran başarılı bir görsel.",
-    "gorunen": "Sepet içinde çeşitli taze sebzeler ve meyveler.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-09T19:39:20+03:00",
-   "baslik": "Antalya'da soğuk havaya rağmen kar manzaralı deniz keyfi",
-   "dosya": "20261209-antalyada-soguk-havaya-ragmen-kar-manzarali-deniz-keyfi-d3ea4.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:39)"
-  },
-  {
-   "tarih": "2026-12-09T20:07:30+03:00",
-   "baslik": "Antalya-Konya yolundaki iyileştirme çalışmaları için şantiye kuruldu",
-   "kaynak": "Bölge Gündemi",
-   "kaynak_url": "https://www.bolgegundemi.com/antalya/antalya-konya-yolunda-iyilestirme-calismasi-icin-santiye-kuruldu-255311.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: bölgesine → Bölgesi'ne"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-antalya-konya-yolundaki-iyilestirme-calismalari-icin-santiye-50434.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T20:07:55+03:00",
-   "baslik": "Antalya'nın sektörel sorunları ve projeleri Bakan Ersoy'a iletildi",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/antalyanin-oncelikli-dosyalari-bakan-ersoya-sunuldu/562671",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-antalyanin-sektorel-sorunlari-ve-projeleri-bakan-ersoya-3b441.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T20:08:10+03:00",
-   "baslik": "SOL Parti Antalya'dan bütçe ve demokrasi çağrısı",
-   "kaynak": "dokuz8HABER",
-   "kaynak_url": "https://dokuz8haber.net/sol-parti-antalya-halk-icin-butce-demokratik-turkiye-icin-mucadeleyi-buyutelim/amp",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-sol-parti-antalyadan-butce-ve-demokrasi-cagrisi-9980c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T20:08:31+03:00",
-   "baslik": "Antalya'da 10 derecelik havada 20 derecelik denize girdiler",
-   "dosya": "20261209-antalyada-10-derecelik-havada-20-derecelik-denize-girdiler-c30f8.md",
-   "deneme": 2,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
   {
    "tarih": "2026-12-09T20:08:31+03:00",
    "baslik": "Antalyaspor'da mali kriz büyüyor: İhtar çeken futbolcu sayısı 12 oldu",
@@ -12283,6 +12182,87 @@
    "deneme": 1,
    "sonuc": "seçildi (8/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-11T19:46:30+03:00",
+   "baslik": "Alanya'da dolu yağışı hayatı olumsuz etkiledi",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/alanyada-40-santimetrelik-dolu-felaketi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-alanyada-dolu-yagisi-hayati-olumsuz-etkiledi-34b80.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T19:47:07+03:00",
+   "baslik": "Antalyaspor Başkanı Ergün'den mali tablo ve transfer süreci açıklaması",
+   "kaynak": "Antalya Son Haber",
+   "kaynak_url": "https://www.antalyasonhaber.com/ergun-kanimizin-son-damlasina-kadar-savasacagiz-361912h.htm",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-antalyaspor-baskani-ergunden-mali-tablo-ve-transfer-sureci-e762c.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T19:47:32+03:00",
+   "baslik": "Konyaaltı'ndaki üç mahalle için imar planı itirazlarına ret kararı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/konyaalti/antalyada-3-mahalle-icin-kritik-karar-458-itiraz-kabul-gormedi/391147",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-konyaaltindaki-uc-mahalle-icin-imar-plani-itirazlarina-ret-b9b82.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T19:48:31+03:00",
+   "baslik": "Antalya'dan OYAK yönetimine şeffaflık ve temsil çağrısı",
+   "dosya": "20261211-antalyadan-oyak-yonetimine-seffaflik-ve-temsil-cagrisi-d9c4f.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:45)"
+  },
+  {
+   "tarih": "2026-12-11T19:48:31+03:00",
+   "baslik": "Konyaaltı Belediyesi'nden insan hakları ve ayrımcılık eğitimi",
+   "dosya": "20261211-konyaalti-belediyesinden-insan-haklari-ve-ayrimcilik-egitimi-6285f.md",
+   "deneme": 2,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "bekliyor (sonraki deneme 01:45)"
+  },
+  {
+   "tarih": "2026-12-11T19:48:31+03:00",
+   "baslik": "Muratpaşa meclis üyesi CHP'den istifa ederek AK Parti'ye katıldı",
+   "dosya": "20261211-muratpasa-meclis-uyesi-chpden-istifa-ederek-ak-partiye-e0f2b.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:47)"
   }
  ]
 }

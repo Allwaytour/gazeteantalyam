@@ -45,8 +45,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/muratpasa-meclis-uyesi-resmen-transfer-oldu-antalyada-chpden-ak-partiye-bir-transfer-daha
 bekleme:
   ilk: '2026-12-11T17:47:30+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T19:47:30+03:00'
+  deneme: 1
+  sonraki: '2026-12-11T23:47:30+03:00'
   brief:
     ana_konu: Muratpaşa Belediye Meclis Üyesi Ercan Akbulut'un AK Parti'ye katılımı
     olmasi_gereken:

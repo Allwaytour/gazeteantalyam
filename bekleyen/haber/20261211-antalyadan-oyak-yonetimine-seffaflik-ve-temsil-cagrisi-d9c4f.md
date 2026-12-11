@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/oyak-antalya-baskani-gunes-104-bine-yakin-emekli-uyenin-temsil-hakki-yok/391156
 bekleme:
   ilk: '2026-12-11T17:45:11+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T19:45:11+03:00'
+  deneme: 1
+  sonraki: '2026-12-11T23:45:11+03:00'
   brief:
     ana_konu: Ordu Yardımlaşma Derneği Antalya İl Başkanı Mehmet Ali Güneş'in OYAK yönetimine yönelik basın açıklaması
     olmasi_gereken:
