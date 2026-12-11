@@ -42,8 +42,8 @@ kaynak: Antalya Son Haber
 kaynak_url: https://www.antalyasonhaber.com/ergun-kanimizin-son-damlasina-kadar-savasacagiz-361912h.htm
 bekleme:
   ilk: '2026-12-11T19:47:25+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T01:47:25+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T07:47:25+03:00'
   brief:
     ana_konu: Antalyaspor'un mali durumu ve transfer süreci hakkında yapılan basın toplantısı
     olmasi_gereken:
