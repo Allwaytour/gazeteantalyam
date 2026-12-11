@@ -41,8 +41,8 @@ kaynak: HavaSosyalMedya
 kaynak_url: https://havasosyalmedya.com/pegasus-hava-yollari-antalya-ve-kktc-icin-kabin-memuru-ariyor/
 bekleme:
   ilk: '2026-12-10T22:41:30+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T04:41:30+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T10:41:30+03:00'
   brief:
     ana_konu: Pegasus Hava Yolları'nın Antalya'da kabin memuru alımı yapması
     olmasi_gereken:

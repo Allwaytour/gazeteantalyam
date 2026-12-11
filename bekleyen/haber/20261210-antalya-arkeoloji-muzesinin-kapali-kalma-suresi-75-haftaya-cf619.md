@@ -44,8 +44,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalya-muzesinde-75-haftalik-sessizlik-muze-onunde-antalya-halkina-cagri
 bekleme:
   ilk: '2026-12-10T23:09:58+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T05:09:58+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T11:09:58+03:00'
   brief:
     ana_konu: Antalya Arkeoloji Müzesi'nin uzun süredir kapalı olması ve yıkım sonrası belirsizlik
     olmasi_gereken:

@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T03:49:24+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-01T04:19:30+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7020,63 +7007,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-11T05:11:12+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T10:36:39+03:00",
-   "baslik": "Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi",
-   "dosya": "20261208-ansiad-24-girisimcilik-gunleri-odul-toreniyle-sona-erdi-ef1d8.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-09T10:36:39+03:00",
-   "baslik": "Antalya iş dünyasından Bakan Ersoy'a ziyaret",
-   "dosya": "20261208-antalya-is-dunyasindan-bakan-ersoya-ziyaret-7b78d.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-09T11:06:31+03:00",
-   "baslik": "Alanya'da hükümlülere yönelik sağlık semineri düzenlendi",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-hukumlulere-saglik-ve-farkindalik-semineri",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-alanyada-hukumlulere-yonelik-saglik-semineri-duzenlendi-7923c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T11:07:53+03:00",
-   "baslik": "Antalya Doğal Yaşam Parkı'nda hayvanlar için kış tedbirleri alındı",
-   "kaynak": "Anka Haber",
-   "kaynak_url": "https://ankahaber.net/haber/antalya-buyuksehir-belediyesi-dogal-yasam-parki-nda-soguk-havaya-karsi-ozel-onlem-74f4100c",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-antalya-dogal-yasam-parkinda-hayvanlar-icin-kis-tedbirleri-bef0b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-09T11:09:25+03:00",
    "baslik": "Antalya'da turizmcilerden yeni sezon için kur ve kredi desteği talebi",
@@ -12177,6 +12123,38 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-11T05:11:33+03:00",
+   "baslik": "Antalya Arkeoloji Müzesi'nin kapalı kalma süresi 75 haftaya ulaştı",
+   "dosya": "20261210-antalya-arkeoloji-muzesinin-kapali-kalma-suresi-75-haftaya-cf619.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 11:09)"
+  },
+  {
+   "tarih": "2026-12-11T05:11:33+03:00",
+   "baslik": "Antalya'da bir yapı laboratuvarının faaliyetleri durduruldu",
+   "dosya": "20261210-antalyada-bir-yapi-laboratuvarinin-faaliyetleri-durduruldu-26b15.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:42)"
+  },
+  {
+   "tarih": "2026-12-11T05:11:33+03:00",
+   "baslik": "Antalya'nın turizm projeleri ve çözüm bekleyen sorunları Ankara'da ele alındı",
+   "dosya": "20261210-antalyanin-turizm-projeleri-ve-cozum-bekleyen-sorunlari-1a43d.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-11T05:11:33+03:00",
+   "baslik": "Pegasus Hava Yolları Antalya için kabin memuru alımı yapacak",
+   "dosya": "20261210-pegasus-hava-yollari-antalya-icin-kabin-memuru-alimi-yapacak-11fbb.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:41)"
   }
  ]
 }
