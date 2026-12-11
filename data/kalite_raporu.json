@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T19:50:44+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-01T20:20:43+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7029,71 +7014,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-11T21:12:41+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T20:42:15+03:00",
-   "baslik": "Atay Uslu'dan göç politikası üzerine insani vurgu",
-   "kaynak": "Avrupa Gazete",
-   "kaynak_url": "https://www.avrupagazete.co.uk/ak-parti-antalya-milletvekili-atay-uslu-goc-yonetimin-konusudur-gocmen-ve-siginmaci-ise-insanligin-konusudur",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-atay-usludan-goc-politikasi-uzerine-insani-vurgu-2fae7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T20:42:33+03:00",
-   "baslik": "Yeni Parti'den Serik Belediyesi'nin yönetim yapısına yönelik iddialar",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/serik/yeni-parti-ilce-baskani-turhat-sordu-seriki-kim-yonetiyor/390986",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-yeni-partiden-serik-belediyesinin-yonetim-yapisina-yonelik-6c02d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T20:43:18+03:00",
-   "baslik": "Alanya'da bulvar yenileniyor: Gençlerden başkana esprili gönderme",
-   "dosya": "20261209-alanyada-bulvar-yenileniyor-genclerden-baskana-esprili-6a757.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:39)"
-  },
-  {
-   "tarih": "2026-12-09T20:43:18+03:00",
-   "baslik": "Alanya'nın efeleri öğrencilerden büyük ilgi gördü",
-   "dosya": "20261209-alanyanin-efeleri-ogrencilerden-buyuk-ilgi-gordu-e0e82.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:37)"
-  },
-  {
-   "tarih": "2026-12-09T20:43:18+03:00",
-   "baslik": "Antalya genelindeki belediye dosyaları ve yolsuzluk iddiaları",
-   "dosya": "20261209-antalya-genelindeki-belediye-dosyalari-ve-yolsuzluk-ada84.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:14)"
-  },
   {
    "tarih": "2026-12-09T20:43:18+03:00",
    "baslik": "Antalyalı kamu emekçileri ve emeklilerden Ankara'daki bütçe eylemine katılım çağrısı",
@@ -12259,6 +12195,70 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 02:42)"
+  },
+  {
+   "tarih": "2026-12-11T21:13:12+03:00",
+   "baslik": "Atso yönetimi Antalya'nın sorunlarını Ankara'ya taşıdı",
+   "kaynak": "Ekonomi Gazetesi",
+   "kaynak_url": "https://www.ekonomigazetesi.com/sehirler/atso-antalyanin-kronik-sorunlarini-ankaraya-tasidi-94291",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: ATSO → Atso"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-atso-yonetimi-antalyanin-sorunlarini-ankaraya-tasidi-17d3e.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T21:13:30+03:00",
+   "baslik": "Sağlık çalışanlarına Antalyaspor maçı için bilet desteği",
+   "kaynak": "Antalya Körfez Gazetesi",
+   "kaynak_url": "https://www.antalyakorfez.com/saglik-calisanlarina-antalyaspor-maci-mujdesi-biletleri-sendika-karsilayacak",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-saglik-calisanlarina-antalyaspor-maci-icin-bilet-destegi-c10d1.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T21:13:50+03:00",
+   "baslik": "Antalya'da 11 Aralık günü yoğun gündem: Valilikten uyarı ve meclis kararları",
+   "dosya": "20261211-antalyada-11-aralik-gunu-yogun-gundem-valilikten-uyari-ve-63adf.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:50)"
+  },
+  {
+   "tarih": "2026-12-11T21:13:50+03:00",
+   "baslik": "Antalyaspor'a disiplin kurulundan ceza",
+   "dosya": "20261211-antalyaspora-disiplin-kurulundan-ceza-3dcf9.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:13)"
+  },
+  {
+   "tarih": "2026-12-11T21:13:50+03:00",
+   "baslik": "Gidengelmez Dağları'ndaki maden projesi için kritik toplantı yapıldı",
+   "dosya": "20261211-gidengelmez-daglarindaki-maden-projesi-icin-kritik-toplanti-baffb.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:46)"
   }
  ]
 }
