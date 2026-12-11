@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/yeni-partiden-gazipasada-kadin-bulusmasi-siyasette-esit-temsil-ve-dayanisma-vurgusu/391085
 bekleme:
   ilk: '2026-12-10T21:14:15+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T03:14:15+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T09:14:15+03:00'
   brief:
     ana_konu: YENİ Parti Gazipaşa kadın buluşması
     olmasi_gereken:

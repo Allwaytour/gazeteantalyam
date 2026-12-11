@@ -44,8 +44,8 @@ kaynak: Alanya Gazetesi
 kaynak_url: https://www.alanyagazetesi.com.tr/alanya-da-800-yillik-sarapsa-han-genclik-merkezi-oluyor-restorasyon-projesi-onaylandi-4480
 bekleme:
   ilk: '2026-12-10T21:40:44+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T03:40:44+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T09:40:44+03:00'
   brief:
     ana_konu: 800 yıllık tarihi Şarapsa Han'ın gençlik merkezi olarak restore edilmesi.
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - Alanya tarihi kervansaray
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1796924013
 ---
 Alanya'nın önemli tarihi miraslarından biri olan ve yaklaşık 800 yıllık geçmişe sahip Şarapsa Han için yeni bir dönem başlıyor. Selçuklu döneminden günümüze ulaşan tarihi yapının, gençlerin sosyal ve kültürel faaliyetlerini yürütebileceği bir merkeze dönüştürülmesi hedefleniyor. Daha önce özel bir firmaya kiralanmasıyla gündeme gelen ve tartışmalara yol açan yapı, AK Parti Alanya İlçe Başkanı Mehmet Şarani Tavlı'nın girişimleriyle yeniden kamu hizmetine kazandırıldı.

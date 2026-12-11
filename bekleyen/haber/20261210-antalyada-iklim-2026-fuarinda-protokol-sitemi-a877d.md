@@ -45,8 +45,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-iklim-2026-basladi-acilisa-protokol-tepkisi-damga-vurdu/391083
 bekleme:
   ilk: '2026-12-10T21:14:52+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T03:14:52+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T09:14:52+03:00'
   brief:
     ana_konu: İKLİM 2026 ve Hotel-Tech fuarının açılışı
     olmasi_gereken:
