@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/yeni-parti-antalyadan-don-nobeti-tutan-ciftcilere-ziyaret
 bekleme:
   ilk: '2026-12-10T21:42:46+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T03:42:46+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T09:42:46+03:00'
   brief:
     ana_konu: YENİ Parti heyetinin Aksu'da çiftçileri ziyaret etmesi
     olmasi_gereken:

@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/vekil-kilictan-antalya-hizli-tren-tepkisi-hedefler-tutmadi-ihale-ne-zaman/391087
 bekleme:
   ilk: '2026-12-10T22:10:52+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T04:10:52+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T10:10:52+03:00'
   brief:
     ana_konu: Antalya Milletvekili Şerafettin Kılıç'ın TBMM'deki ulaşım konulu konuşması
     olmasi_gereken:

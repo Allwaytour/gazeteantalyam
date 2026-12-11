@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T02:49:14+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-01T03:19:18+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7020,41 +7007,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-11T04:11:02+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T10:06:29+03:00",
-   "baslik": "Anfad'da Roma fotoğrafları sergilendi",
-   "dosya": "20261208-anfadda-roma-fotograflari-sergilendi-3d23d.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-09T10:06:29+03:00",
-   "baslik": "Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi",
-   "dosya": "20261208-ansiad-24-girisimcilik-gunleri-odul-toreniyle-sona-erdi-ef1d8.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-09T10:06:29+03:00",
-   "baslik": "Antalya iş dünyasından Bakan Ersoy'a ziyaret",
-   "dosya": "20261208-antalya-is-dunyasindan-bakan-ersoya-ziyaret-7b78d.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-09T10:36:39+03:00",
-   "baslik": "ABD'den İran yaptırımları: Antalya bağlantılı rus vatandaşı listede",
-   "dosya": "20261208-abdden-iran-yaptirimlari-antalya-baglantili-rus-vatandasi-06dac.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-09T10:36:39+03:00",
    "baslik": "Alanya'da kamu kurumlarına ŞÖNİM hizmetleri tanıtıldı",
@@ -12177,6 +12145,38 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 09:14)"
+  },
+  {
+   "tarih": "2026-12-11T04:11:19+03:00",
+   "baslik": "Antalya Milletvekili Kılıç'tan ulaşım yatırımlarına tepki",
+   "dosya": "20261210-antalya-milletvekili-kilictan-ulasim-yatirimlarina-tepki-94fe0.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:10)"
+  },
+  {
+   "tarih": "2026-12-11T04:11:19+03:00",
+   "baslik": "Antalya'daki cinayet davasında iki kez ağırlaştırılmış müebbet talebi",
+   "dosya": "20261210-antalyadaki-cinayet-davasinda-iki-kez-agirlastirilmis-750a2.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-11T04:11:19+03:00",
+   "baslik": "Antalyaspor yarın Manisa FK'yı ağırlıyor",
+   "dosya": "20261210-antalyaspor-yarin-manisa-fkyi-agirliyor-2a68c.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 09:43)"
+  },
+  {
+   "tarih": "2026-12-11T04:11:19+03:00",
+   "baslik": "Yeni Parti Antalya'dan Aksu'daki çiftçilere don nöbeti ziyareti",
+   "dosya": "20261210-yeni-parti-antalyadan-aksudaki-ciftcilere-don-nobeti-bcb79.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 09:42)"
   }
  ]
 }

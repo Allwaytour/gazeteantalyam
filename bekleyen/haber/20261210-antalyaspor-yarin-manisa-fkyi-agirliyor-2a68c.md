@@ -42,8 +42,8 @@ kaynak: Ege Telgraf
 kaynak_url: https://egetelgraf.com/devrenin-bitimine-iki-hafta-kala-manisa-fk-icin-kader-maci-rakip-antalyaspor
 bekleme:
   ilk: '2026-12-10T21:43:11+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T03:43:11+03:00'
+  deneme: 2
+  sonraki: '2026-12-11T09:43:11+03:00'
   brief:
     ana_konu: Antalyaspor ile Manisa FK arasındaki futbol maçı.
     olmasi_gereken:
