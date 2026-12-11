@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/gazipasa/gazipasada-ev-yangini-engelli-vatandas-yaralandi/391138
 bekleme:
   ilk: '2026-12-11T14:42:31+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T16:42:31+03:00'
+  deneme: 1
+  sonraki: '2026-12-11T20:42:31+03:00'
   brief:
     ana_konu: Gazipaşa'da bir evde çıkan yangın ve itfaiye müdahalesi
     olmasi_gereken:
