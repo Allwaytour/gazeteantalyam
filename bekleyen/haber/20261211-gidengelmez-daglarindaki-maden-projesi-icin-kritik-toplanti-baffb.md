@@ -44,8 +44,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/gidengelmez-daglari-icin-kritik-esik-eksikler-masaya-yatirildi
 bekleme:
   ilk: '2026-12-11T18:46:55+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T00:46:55+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T06:46:55+03:00'
   brief:
     ana_konu: Gidengelmez Dağları'nda yapılması planlanan maden ocağı projesine karşı yürütülen hukuki ve bilimsel süreç.
     olmasi_gereken:

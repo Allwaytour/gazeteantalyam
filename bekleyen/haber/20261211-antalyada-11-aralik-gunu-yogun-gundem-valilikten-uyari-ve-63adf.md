@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/gundem/antalyada-11-aralik-gundemi-yogun-iste-kentte-one-cikan-gelismeler/391162
 bekleme:
   ilk: '2026-12-11T18:50:04+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T00:50:04+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T06:50:04+03:00'
   brief:
     ana_konu: Antalya'da 11 Aralık günü yaşanan yoğun gündem ve hava muhalefeti.
     olmasi_gereken:

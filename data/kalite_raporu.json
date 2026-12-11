@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T23:50:54+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-02T00:20:57+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7022,75 +7007,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-12T01:12:56+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T22:40:04+03:00",
-   "baslik": "Aksu Devlet Hastanesi kapılarını açtı",
-   "dosya": "20261209-aksu-devlet-hastanesi-kapilarini-acti-65987.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:39)"
-  },
-  {
-   "tarih": "2026-12-09T22:40:04+03:00",
-   "baslik": "Alanya Üniversitesi ile Kazakistan'daki yüksekokul arasında protokol",
-   "dosya": "20261209-alanya-universitesi-ile-kazakistandaki-yuksekokul-arasinda-cd064.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:38)"
-  },
-  {
-   "tarih": "2026-12-09T23:08:06+03:00",
-   "baslik": "Antalya'da kadın kooperatiflerinden yılbaşına özel el emeği ürünler",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/noel-baba-geyik-amigurumi-antalyada-yilbasi-hazirliklari-basladi/562649",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: baba → Baba"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-antalyada-kadin-kooperatiflerinden-yilbasina-ozel-el-emegi-6d936.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "d175acf9ee676cba",
-    "puan": 10,
-    "gerekce": "Haberin doğrudan kendisinden alınmış, brief'teki tüm unsurları (yılbaşı süsleri, el emeği ürünler) birebir yansıtan en uygun görsel.",
-    "gorunen": "Muratpaşa Belediyesi Kadın Kooperatifleri Ürün Satış Mağazası'ndaki yılbaşı temalı el emeği ürünler.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-09T23:08:51+03:00",
-   "baslik": "Alanya'da yeme-içme işletmelerinde yeni plastik kullanım dönemi",
-   "dosya": "20261209-alanyada-yeme-icme-isletmelerinde-yeni-plastik-kullanim-7d03c.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:08)"
-  },
-  {
-   "tarih": "2026-12-09T23:08:51+03:00",
-   "baslik": "Atay Uslu'dan göç politikası üzerine insani vurgu",
-   "dosya": "20261209-atay-usludan-goc-politikasi-uzerine-insani-vurgu-2fae7.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:42)"
-  },
-  {
-   "tarih": "2026-12-09T23:08:51+03:00",
-   "baslik": "Yeni Parti'den Serik Belediyesi'nin yönetim yapısına yönelik iddialar",
-   "dosya": "20261209-yeni-partiden-serik-belediyesinin-yonetim-yapisina-yonelik-6c02d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:43)"
-  },
   {
    "tarih": "2026-12-09T23:37:48+03:00",
    "baslik": "Alanya Kaymakamı Öztürk gazileri makamında ağırladı",
@@ -12085,6 +12017,54 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-12T01:13:12+03:00",
+   "baslik": "Antalya'da 11 Aralık günü yoğun gündem: Valilikten uyarı ve meclis kararları",
+   "dosya": "20261211-antalyada-11-aralik-gunu-yogun-gundem-valilikten-uyari-ve-63adf.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 06:50)"
+  },
+  {
+   "tarih": "2026-12-12T01:13:12+03:00",
+   "baslik": "Antalyaspor evinde kazandı: Yenilmezlik serisi 3 maça çıktı",
+   "dosya": "20261211-antalyaspor-evinde-kazandi-yenilmezlik-serisi-3-maca-cikti-804df.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:44)"
+  },
+  {
+   "tarih": "2026-12-12T01:13:12+03:00",
+   "baslik": "Gidengelmez Dağları'ndaki maden projesi için kritik toplantı yapıldı",
+   "dosya": "20261211-gidengelmez-daglarindaki-maden-projesi-icin-kritik-toplanti-baffb.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 06:46)"
+  },
+  {
+   "tarih": "2026-12-12T01:13:12+03:00",
+   "baslik": "İMO Antalya Şubesi Ankara'daki danışma kurulu toplantısına katıldı",
+   "dosya": "20261211-imo-antalya-subesi-ankaradaki-danisma-kurulu-toplantisina-d5b08.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:44)"
+  },
+  {
+   "tarih": "2026-12-12T01:13:12+03:00",
+   "baslik": "Nestor El Maestro: Galibiyetlerin geleceğine inanıyoruz",
+   "dosya": "20261211-nestor-el-maestro-galibiyetlerin-gelecegine-inaniyoruz-8159c.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:43)"
+  },
+  {
+   "tarih": "2026-12-12T01:13:12+03:00",
+   "baslik": "Osman Özköylü'den Antalyaspor için destek çağrısı",
+   "dosya": "20261211-osman-ozkoyluden-antalyaspor-icin-destek-cagrisi-2056b.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:43)"
   }
  ]
 }

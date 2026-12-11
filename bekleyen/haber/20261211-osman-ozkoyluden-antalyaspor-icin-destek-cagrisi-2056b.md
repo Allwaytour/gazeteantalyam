@@ -43,8 +43,8 @@ kaynak: Mersin Haber
 kaynak_url: https://www.mersinhaber.com/haber-antalyada-antalyaspor-teknik-direktoru-osman-ozkoylu-takimin-dagilmamasi-gerektigini-vurguladi/874258
 bekleme:
   ilk: '2026-12-11T22:43:23+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T00:43:23+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T04:43:23+03:00'
   brief:
     ana_konu: Antalyaspor teknik direktörü Osman Özköylü'nün basın toplantısı
     olmasi_gereken:
