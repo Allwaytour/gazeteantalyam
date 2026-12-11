@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T20:20:43+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-01T20:50:45+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7027,169 +7014,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-11T21:42:29+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 10
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T20:43:18+03:00",
-   "baslik": "Antalyalı kamu emekçileri ve emeklilerden Ankara'daki bütçe eylemine katılım çağrısı",
-   "dosya": "20261209-antalyali-kamu-emekcileri-ve-emeklilerden-ankaradaki-butce-b00d3.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-09T20:43:18+03:00",
-   "baslik": "Kumluca Belediyespor sahasında 3 puanı 3 golle aldı",
-   "dosya": "20261209-kumluca-belediyespor-sahasinda-3-puani-3-golle-aldi-334eb.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:10)"
-  },
-  {
-   "tarih": "2026-12-09T21:07:54+03:00",
-   "baslik": "Akademisyen Bülent Şık'tan bebek mamalarındaki kimyasal risklere karşı uyarı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/yeni-parti-pm-uyesi-ve-antalyali-akademisyen-bulent-siktan-bebek-mamasi-uyarisi-bakanlik-harekete-gecmeli/391003",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: YENİ → Yeni",
-     "metin: YENİ → Yeni",
-     "etiket: YENİ Parti → Yeni Parti"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-akademisyen-bulent-siktan-bebek-mamalarindaki-kimyasal-a57d5.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "0e974182618b26f9",
-    "puan": 9,
-    "gerekce": "Brief'te istenen bebek maması ve gıda ürünlerini net bir şekilde gösteriyor, haberle doğrudan ilgili.",
-    "gorunen": "Bebek maması kavanozu, meyve suyu, elma ve emzik",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-09T21:08:13+03:00",
-   "baslik": "Antalya'da su aboneliği işlemleri için dikkat edilmesi gerekenler",
-   "kaynak": "Haber Antalya",
-   "kaynak_url": "https://www.haberantalya.com/antalyada-asat-su-aboneligi-ve-yeni-konutlarda-su-baglantisi-islemleri/534809",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-antalyada-su-aboneligi-islemleri-icin-dikkat-edilmesi-c9bb2.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "bc1e77135d77adc5",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan su aboneliği ve su sayacı ile doğrudan ilgili, net ve açıklayıcı bir görsel.",
-    "gorunen": "Yakın çekim bir su sayacı.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-09T21:08:25+03:00",
-   "baslik": "Alanya'da yeme-içme işletmelerinde yeni plastik kullanım dönemi",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyada-masalara-artik-kendiliginden-gelmeyecek",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-alanyada-yeme-icme-isletmelerinde-yeni-plastik-kullanim-7d03c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T21:08:41+03:00",
-   "baslik": "Antalya 16. OHSAD Kurultayı ile sağlık sektörünü ağırlamaya hazırlanıyor",
-   "kaynak": "- Medikal News",
-   "kaynak_url": "https://www.medikalnews.com/ohsad-kurultayi-saglik-sektorunu-16-kez-antalyada-bulusturuyor/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-antalya-16-ohsad-kurultayi-ile-saglik-sektorunu-agirlamaya-64b9c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T21:09:00+03:00",
-   "baslik": "Finike'nin afetlere karşı direnci güçlendiriliyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/finike/finikeden-afetlere-karsi-ornek-proje/390984",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-finikenin-afetlere-karsi-direnci-guclendiriliyor-d208b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T21:09:18+03:00",
-   "baslik": "Alanya Kaymakamı Öztürk gazileri makamında ağırladı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanya-kaymakami-ozturk-gazileri-makaminda-agirladi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-alanya-kaymakami-ozturk-gazileri-makaminda-agirladi-e1f04.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T21:09:34+03:00",
-   "baslik": "Alanya'da Atatürkçü Düşünce Derneği'nden ALTSO'ya ziyaret",
-   "dosya": "20261209-alanyada-ataturkcu-dusunce-derneginden-altsoya-ziyaret-126ab.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:07)"
-  },
-  {
-   "tarih": "2026-12-09T21:09:34+03:00",
-   "baslik": "Antalyalı kamu emekçileri ve emeklilerden Ankara'daki bütçe eylemine katılım çağrısı",
-   "dosya": "20261209-antalyali-kamu-emekcileri-ve-emeklilerden-ankaradaki-butce-b00d3.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:42)"
-  },
   {
    "tarih": "2026-12-09T21:09:34+03:00",
    "baslik": "Döşemealtı'nda düzenlenen operasyonda uyuşturucu ele geçirildi",
@@ -12259,6 +12101,135 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 00:46)"
+  },
+  {
+   "tarih": "2026-12-11T21:42:59+03:00",
+   "baslik": "Odaklanma ve hafıza sorunlarına yönelik yeni ürün Antalya'da tanıtıldı",
+   "kaynak": "Antalya Haberal",
+   "kaynak_url": "https://www.antalyahaberal.com/odaklanma-ve-hafiza-sorunlarina-yonelik-menaphenol-antalyada-tanitildi-115547h.htm",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-odaklanma-ve-hafiza-sorunlarina-yonelik-yeni-urun-antalyada-73d20.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T21:43:35+03:00",
+   "baslik": "Alanya'nın Konaklı Mahallesi'nde dolu yağışı sürprizi",
+   "kaynak": "Alanya Gazetesi",
+   "kaynak_url": "https://www.alanyagazetesi.com.tr/alanya-konakli-da-dolu-surprizi-mahalle-merkezi-beyaza-burundu-4486",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-alanyanin-konakli-mahallesinde-dolu-yagisi-surprizi-57652.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "76049f381b48b457",
+    "puan": 9,
+    "gerekce": "Haberin ana konusu olan dolu yağışı sonrası oluşan beyaz örtüyü ve dolu tanelerini net bir şekilde gösteriyor.",
+    "gorunen": "Yerde birikmiş dolu taneleri.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T21:43:55+03:00",
+   "baslik": "Alanya'da üç taşınmaz için satış süreci başladı",
+   "kaynak": "Manşet Alanya",
+   "kaynak_url": "https://www.mansetalanya.com/alanyada-63-milyon-tllik-uc-tasinmaz-satisa-hazirlaniyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-alanyada-uc-tasinmaz-icin-satis-sureci-basladi-c5822.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T21:44:45+03:00",
+   "baslik": "Antalyaspor'un 2012 yılındaki Trabzonspor galibiyeti",
+   "kaynak": "懂球帝",
+   "kaynak_url": "https://m.dongqiudi.com/en/highlights/50252292",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261210-antalyasporun-2012-yilindaki-trabzonspor-galibiyeti-56780.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T21:44:56+03:00",
+   "baslik": "Antalya'da çocuklarda mevsimsel hastalık artışı",
+   "dosya": "20261211-antalyada-cocuklarda-mevsimsel-hastalik-artisi-179ed.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:20)"
+  },
+  {
+   "tarih": "2026-12-11T21:44:56+03:00",
+   "baslik": "Antalya'daki gastronomi festivalinden ünyeli öğrencilere 21 madalya",
+   "dosya": "20261211-antalyadaki-gastronomi-festivalinden-unyeli-ogrencilere-21-dda88.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:17)"
+  },
+  {
+   "tarih": "2026-12-11T21:44:56+03:00",
+   "baslik": "Antalyalı üç genç sanatçı BASE 2026 seçkisinde yer aldı",
+   "dosya": "20261211-antalyali-uc-genc-sanatci-base-2026-seckisinde-yer-aldi-e7468.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:20)"
+  },
+  {
+   "tarih": "2026-12-11T21:44:56+03:00",
+   "baslik": "Antalya'ya iz bırakan dr. Burhanettin Onat anılıyor",
+   "dosya": "20261211-antalyaya-iz-birakan-dr-burhanettin-onat-aniliyor-75a57.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:43)"
+  },
+  {
+   "tarih": "2026-12-11T21:44:56+03:00",
+   "baslik": "Fikret Türkoğlu'ndan yerel siyasetteki tartışmalara eleştiri",
+   "dosya": "20261211-fikret-turkoglundan-yerel-siyasetteki-tartismalara-elestiri-edbac.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:19)"
+  },
+  {
+   "tarih": "2026-12-11T21:44:56+03:00",
+   "baslik": "Finike Toroslar ve Akdeniz Çevre Derneği Başkanı Önder Akülkü tutuklandı",
+   "dosya": "20261211-finike-toroslar-ve-akdeniz-cevre-dernegi-baskani-onder-6ea3b.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:14)"
   }
  ]
 }

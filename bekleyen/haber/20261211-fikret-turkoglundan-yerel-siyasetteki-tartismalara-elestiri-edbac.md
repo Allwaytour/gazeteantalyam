@@ -43,8 +43,8 @@ kaynak: Bölge Gündemi
 kaynak_url: https://www.bolgegundemi.com/antalya/fikret-turkoglu-alanyadaki-yerel-siyasete-ironik-tepki-gosterdi-256601.html
 bekleme:
   ilk: '2026-12-11T19:19:48+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T21:19:48+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T01:19:48+03:00'
   brief:
     ana_konu: Fikret Türkoğlu'nun yerel siyasete yönelik eleştirel açıklaması
     olmasi_gereken:

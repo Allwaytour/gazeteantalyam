@@ -42,8 +42,8 @@ kaynak: Ünye Kent Gazetesi
 kaynak_url: https://unyekent.com/haber/antalyadan-madalyalarla-donen-unyeli-sefler-basarilarini-baskan-tavliyla-paylasti-73978
 bekleme:
   ilk: '2026-12-11T19:17:35+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T21:17:35+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T01:17:35+03:00'
   brief:
     ana_konu: Gastronomi yarışmasında madalya kazanan öğrencilerin belediye başkanını ziyareti
     olmasi_gereken:
