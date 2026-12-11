@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T10:19:56+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-01T10:50:02+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7023,84 +7010,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.2,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-11T11:41:55+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.67,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T12:36:56+03:00",
-   "baslik": "Ali Çandır: Antalya ekonomisi büyüyor ancak vergi gelirleri başka illere gidiyor",
-   "kaynak": "Antalya İleri",
-   "kaynak_url": "https://www.ilerigazetem.com/baskan-candir-antalya-kazaniyor-vergisi-baska-illere-gidiyor/136491",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "metin: bitişik/bozuk kelimeler: örtüaltı, örtüaltı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261209-ali-candir-antalya-ekonomisi-buyuyor-ancak-vergi-gelirleri-c2f3b.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-09T12:37:26+03:00",
-   "baslik": "İstanbul'daki kurşunlama olaylarına yönelik Antalya'da operasyon",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/istanbulda-12-kursunlama-olayina-karistilar-izleri-antalyada-cikti-3-gozalti/390963",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-istanbuldaki-kursunlama-olaylarina-yonelik-antalyada-f549e.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T12:38:05+03:00",
-   "baslik": "Eğitim Sen Antalya Şube Başkanı Öztürk'ten 2026 yılı eğitim değerlendirmesi",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/2026da-egitimde-neler-yasandi-egitim-sen-antalyadan-yilsonu-bilancosu/562653",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Milli → Millî",
-     "etiket: Milli Eğitim Bakanlığı → Millî Eğitim Bakanlığı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-egitim-sen-antalya-sube-baskani-ozturkten-2026-yili-egitim-e1cdf.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 12 column 7 (char 257)"
-   }
-  },
-  {
-   "tarih": "2026-12-09T12:38:18+03:00",
-   "baslik": "Manavgat Belediyesi'nde meclis aritmetiği ve yargı süreci gündemde",
-   "dosya": "20261208-manavgat-belediyesinde-meclis-aritmetigi-ve-yargi-sureci-f07a9.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-09T12:38:18+03:00",
-   "baslik": "MÜSİAD Antalya'dan finansman modelleri için pilot şehir önerisi",
-   "dosya": "20261208-musiad-antalyadan-finansman-modelleri-icin-pilot-sehir-22975.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-09T12:38:18+03:00",
    "baslik": "Saadet Partisi'nden ücretli öğretmenlerin hakları için çağrı",
@@ -12164,6 +12091,118 @@
     "gorunen": "Modern sanayi tesisi dış cephesi ve acil çıkış merdiveni",
     "taninir_yuz": false,
     "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T11:42:15+03:00",
+   "baslik": "Manavgat Belediyesi 29 ATM alanını kiraya veriyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/manavgat/manavgat-belediyesinden-29-noktada-atm-ihalesi-son-basvuru-tarihi/391115",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-manavgat-belediyesi-29-atm-alanini-kiraya-veriyor-f0e9d.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "4756412b01ea3564",
+    "puan": 8,
+    "gerekce": "ATM cihazını ve kullanımını net şekilde gösteriyor, haberin konusuyla uyumlu.",
+    "gorunen": "ATM cihazına kartını takan bir kişinin eli.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T11:42:31+03:00",
+   "baslik": "Kurşunlu Şelalesi Tabiat Parkı'nda kış sessizliği yaşanıyor",
+   "kaynak": "Lider Gazete",
+   "kaynak_url": "https://www.lidergazete.com/antalya-gunlugu/antalyanin-doga-harikasinda-kursunlu-selalesinde-kis-sessizligi/266313",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-kursunlu-selalesi-tabiat-parkinda-kis-sessizligi-yasaniyor-aa88d.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "fd5b53583e56c7da",
+    "puan": 10,
+    "gerekce": "Haberde adı geçen Kurşunlu Şelalesi'ni ve kış mevsimindeki sakin doğasını tam olarak göstermektedir.",
+    "gorunen": "Kurşunlu Şelalesi ve seyir terası",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T11:42:52+03:00",
+   "baslik": "Mehmet Şimşek'ten cari denge açıklaması",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/bakan-simsek-ekimde-cari-denge-1-milyar-dolar-fazla-verdi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "etiket: Mehmet Simsek → Mehmet Şimşek"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-mehmet-simsekten-cari-denge-aciklamasi-90bea.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "4b31608e30b44d63",
+    "puan": 8,
+    "gerekce": "Brief'teki ekonomi grafiği ve finans kriterlerine son derece uygun, başarılı bir stok görsel.",
+    "gorunen": "Ahşap masa üzerinde renkli finansal grafikler ve verileri gösteren el.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T11:43:06+03:00",
+   "baslik": "Antalyaspor taraftarına deplasman cezası verildi",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyaspor-taraftarina-deplasman-yasagi-geldi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-antalyaspor-taraftarina-deplasman-cezasi-verildi-d7fd4.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T11:44:02+03:00",
+   "baslik": "Antalya'nın turizm köyleri uluslararası alanda adını duyurmaya devam ediyor",
+   "kaynak": "Lider Gazete",
+   "kaynak_url": "https://www.lidergazete.com/turizm/ormana-ve-kale-ucagizin-ardindan-eski-datca-da-dunya-listesinde/266312",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-antalyanin-turizm-koyleri-uluslararasi-alanda-adini-ddf67.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    }
   }
  ]
