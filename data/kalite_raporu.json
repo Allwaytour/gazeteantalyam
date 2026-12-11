@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T08:19:52+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-01T08:50:05+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7018,46 +7005,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-11T09:41:35+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T11:15:25+03:00",
-   "baslik": "Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi",
-   "dosya": "20261208-ansiad-24-girisimcilik-gunleri-odul-toreniyle-sona-erdi-ef1d8.md",
-   "deneme": 2,
-   "sonuc": "seçildi (10/10, kurum)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-09T11:15:25+03:00",
-   "baslik": "Antalya iş dünyasından Bakan Ersoy'a ziyaret",
-   "dosya": "20261208-antalya-is-dunyasindan-bakan-ersoya-ziyaret-7b78d.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-09T11:36:42+03:00",
-   "baslik": "Çalışanlardan sendikalara aidat indirimi ve mali şeffaflık çağrısı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/sendikalara-aidat-resti-yuzde-30a-dusurun",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "etiket: sendika → Sendika"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-calisanlardan-sendikalara-aidat-indirimi-ve-mali-seffaflik-bce35.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-09T11:38:27+03:00",
    "baslik": "Alanya'da marketten hırsızlık yaptığı iddia edilen şüpheli serbest bırakıldı",
@@ -12116,6 +12079,30 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-11T09:41:54+03:00",
+   "baslik": "Alanya'daki 800 yıllık tarihi Şarapsa Han gençlik merkezi oluyor",
+   "dosya": "20261210-alanyadaki-800-yillik-tarihi-sarapsa-han-genclik-merkezi-bc0ad.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-11T09:41:54+03:00",
+   "baslik": "Antalya'da İklim 2026 fuarında protokol sitemi",
+   "dosya": "20261210-antalyada-iklim-2026-fuarinda-protokol-sitemi-a877d.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-11T09:41:54+03:00",
+   "baslik": "Yeni Parti'den Gazipaşa'da kadın buluşması",
+   "dosya": "20261210-yeni-partiden-gazipasada-kadin-bulusmasi-551d5.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }

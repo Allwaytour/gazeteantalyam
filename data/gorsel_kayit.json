@@ -1,114 +1,5 @@
 [
  {
-  "tarih": "2026-12-08T13:37:46+03:00",
-  "haber": "20261208-alanyada-soguk-hava-ve-ruzgar-etkili-oluyor-a6240.md",
-  "baslik": "Alanya'da soğuk hava ve rüzgar etkili oluyor",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": []
- },
- {
-  "tarih": "2026-12-08T13:40:49+03:00",
-  "haber": "20261208-antalyadaki-derneklerden-bakim-merkezleri-icin-denetim-12f9f.md",
-  "baslik": "Antalya'daki derneklerden bakım merkezleri için denetim çağrısı",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "aday_sayisi": 7,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "16961990079c933c",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261203-antalya-ispartalilar-derneginde)"
-   },
-   {
-    "id": "8419d4437caf67fe",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
-   },
-   {
-    "id": "ef38a9d3a9cbc050",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261201-antalyada-engelli-bireyler-her-)"
-   },
-   {
-    "id": "5bdf422f362858a9",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261204-asgari-ucret-komisyonu-yapisi-d)"
-   },
-   {
-    "id": "02d0a36cf8b15445",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
-   },
-   {
-    "id": "373b16c27e43fb9d",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
-   },
-   {
-    "id": "184c4979623233fa",
-    "puan": 0,
-    "neden": "puan 0 < 7; kesin ret: yanlis_kisi; kesin ret: baska_sehir (moscow); hassas haberde tanınabilir kişi"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-08T14:04:51+03:00",
-  "haber": "20261208-manavgata-yeni-otel-projesi-icin-ced-olumlu-karari-verildi-b3d6e.md",
-  "baslik": "Manavgat'a yeni otel projesi için ÇED olumlu kararı verildi",
-  "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-  "aday_sayisi": 9,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "8a3e1bc56f565eb2",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gc56be7ffd234f9532c91187834659bc0b39f"
-   },
-   {
-    "id": "83af9f6ac75b27e8",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g1d7d2438b6f41e4d2622f6b0b6377c9962f9"
-   },
-   {
-    "id": "2153bd4c97a8a2dd",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g31609cae91902996ff6e1e1754e4abce2ab7"
-   },
-   {
-    "id": "0754983b30ba662e",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g0482a1f7575ce9747ee138c06bf0825f516e"
-   },
-   {
-    "id": "442cadf4933d9f06",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gd8e88624553dd7fdf28a84e5ad8dd46cde37"
-   },
-   {
-    "id": "bf16050247206932",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g30c429ef263e69f94d0efdbf0e8630e76352"
-   },
-   {
-    "id": "8d4dc0cb95b5682a",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/ga643e5876522ac6e6ccadab4a7875508e9a3"
-   },
-   {
-    "id": "959c31531281fd14",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gb7bb5f7790842ddbd29f32791db47cc6b6c9"
-   },
-   {
-    "id": "05109406785f4c30",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g4e349ec63f7bba7e99781d763341981d2286"
-   }
-  ]
- },
- {
   "tarih": "2026-12-08T14:05:31+03:00",
   "haber": "20261208-antalya-havalimaninda-kasim-ayinda-dis-hat-yolcu-sayisi-ba933.md",
   "baslik": "Antalya Havalimanı'nda kasım ayında dış hat yolcu sayısı düştü",
@@ -29705,6 +29596,111 @@
     "id": "644a74e15ab51653",
     "puan": 0,
     "neden": "puan 0 < 7; kesin ret: yazi_logo"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-11T09:41:54+03:00",
+  "haber": "20261210-alanyadaki-800-yillik-tarihi-sarapsa-han-genclik-merkezi-bc0ad.md",
+  "baslik": "Alanya'daki 800 yıllık tarihi Şarapsa Han gençlik merkezi oluyor",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 8,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "232a1f67f003ec39",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-dertour-2027-yaz-sezonunda-alan)"
+   },
+   {
+    "id": "d180f8d344162038",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: baska_sehir"
+   },
+   {
+    "id": "b30422efe96b55d3",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: baska_sehir"
+   },
+   {
+    "id": "488c952c03e26857",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: baska_sehir"
+   },
+   {
+    "id": "5c1c122969361aff",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: baska_sehir"
+   },
+   {
+    "id": "c46adbf387b2d55d",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "a45151fe97619aa6",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: baska_sehir"
+   },
+   {
+    "id": "cff6b298a3745047",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: baska_sehir"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-11T09:42:29+03:00",
+  "haber": "20261210-antalyada-iklim-2026-fuarinda-protokol-sitemi-a877d.md",
+  "baslik": "Antalya'da İklim 2026 fuarında protokol sitemi",
+  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "053e2ff62b44485a",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261112-yorsiad-uyeleri-saglik-bulusmas)"
+   },
+   {
+    "id": "d65f0bcf02a181ca",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261210-antalyada-duzenlenen-fuarin-aci)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-11T09:43:26+03:00",
+  "haber": "20261210-yeni-partiden-gazipasada-kadin-bulusmasi-551d5.md",
+  "baslik": "Yeni Parti'den Gazipaşa'da kadın buluşması",
+  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "5b372a109abdf63c",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261122-antalya-asya-tohumculuk-kongres)"
+   },
+   {
+    "id": "ed45d5c5a1847fbf",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-goc-yonetimi-zirvesi-)"
+   },
+   {
+    "id": "6ed862684bfd9a4e",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-btp-antalya-teskilatindan-gazil)"
+   },
+   {
+    "id": "31f40cdb27f0c25f",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanyada-309-egitimciye-bilimse)"
+   },
+   {
+    "id": "bfbac9803ec6431f",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261201-antalya-turizminde-yaklasik-5-b)"
    }
   ]
  }
