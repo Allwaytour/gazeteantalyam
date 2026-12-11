@@ -1,22 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T13:50:06+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "kurum": 1,
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-01T14:20:19+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7031,89 +7015,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-11T15:12:06+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T14:17:30+03:00",
-   "baslik": "Alanya Kent Konseyi toplantısında yapay zeka destekli turizm projesi tanıtıldı",
-   "dosya": "20261209-alanya-kent-konseyi-toplantisinda-yapay-zeka-destekli-turizm-0de58.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:08)"
-  },
-  {
-   "tarih": "2026-12-09T14:37:30+03:00",
-   "baslik": "Alanya'nın efeleri öğrencilerden büyük ilgi gördü",
-   "kaynak": "www.alanyagazetesi.com.tr",
-   "kaynak_url": "https://www.alanyagazetesi.com.tr/alanya-nin-efeleri-bu-kez-kargicak-ortaokulu-nda-4470",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Efeleri → efeleri",
-     "metin: kazandırdığı → kazandıirdığı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-alanyanin-efeleri-ogrencilerden-buyuk-ilgi-gordu-e0e82.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T14:38:44+03:00",
-   "baslik": "Çandır: 45 milyar dolarlık ekonomiye sahip Antalya ürettiği değerin karşılığını alamıyor",
-   "kaynak": "Ekonomi Gazetesi",
-   "kaynak_url": "https://www.ekonomigazetesi.com/sehirler/candir-antalya-45-milyar-dolarlik-ekonomiye-sahip-ancak-urettigi-degerin-karsiligini-alamiyor-94123",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-candir-45-milyar-dolarlik-ekonomiye-sahip-antalya-urettigi-06745.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "1cbf07caee8dc826",
-    "puan": 8,
-    "gerekce": "Haberin tarım ve üretim potansiyeli vurgusuyla doğrudan örtüşüyor, kaliteli bir tarım görseli sunuyor.",
-    "gorunen": "Dalında olgunlaşan taze domatesler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-09T14:39:41+03:00",
-   "baslik": "Kepez'de ara sokaklarda yol yenileme çalışmaları sürüyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/kepez/kepezde-ara-sokaklara-asfalt-dokunusu/390976",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: bozulun → bozulan"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-kepezde-ara-sokaklarda-yol-yenileme-calismalari-suruyor-9de4a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "88677e53f44c8416",
-    "puan": 10,
-    "gerekce": "Haberin birebir gerçek olayından çekilmiş resmî kaynak görselidir, yol çalışmasını ve iş makinelerini net olarak göstermektedir.",
-    "gorunen": "Kepez'deki yol yapım çalışmalarında görev yapan iş makineleri ve hafriyat kamyonu",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-09T14:39:57+03:00",
    "baslik": "Döşemealtı'nda sahnelenen doğaçlama tiyatro oyunu ilgi gördü",
@@ -12233,6 +12152,78 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-11T15:12:23+03:00",
+   "baslik": "Antalyaspor'a disiplin kurulundan ceza",
+   "kaynak": "Van Olay",
+   "kaynak_url": "https://www.vanolay.com/tffden-vansporun-rakiplerine-ceza-yagdi-iste-pfdk-kararlari",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-antalyaspora-disiplin-kurulundan-ceza-3dcf9.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T15:13:25+03:00",
+   "baslik": "Akseki-Seydişehir kara yolu yeniden ulaşımlı açıldı",
+   "kaynak": "Canlı Gaste",
+   "kaynak_url": "https://www.canligaste.com/antalya-da-kardan-kapanan-akseki-seydisehir-yolu-acildi/969618/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: ulaşıma → ulaşımlı"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-akseki-seydisehir-kara-yolu-yeniden-ulasimli-acildi-27d57.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "b6bef8ebf450abff",
+    "puan": 8,
+    "gerekce": "Brief'teki karla kaplı dağ yolu ve asfalt yol kriterlerini başarılı şekilde karşılıyor, habere uygun.",
+    "gorunen": "Karlı orman içinden geçen asfalt kara yolu",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T15:14:02+03:00",
+   "baslik": "Finike Toroslar ve Akdeniz Çevre Derneği Başkanı Önder Akülkü tutuklandı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/finike/finike-toracder-baskani-onder-akulku-bekir-bozdag-paylasimi-iddiasiyla-tutuklandi-avukatindan-sert-itiraz/391140",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-finike-toroslar-ve-akdeniz-cevre-dernegi-baskani-onder-6ea3b.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T15:14:20+03:00",
+   "baslik": "Antalya'da otomobil park halindeki araca çarparak yan yattı",
+   "dosya": "20261211-antalyada-otomobil-park-halindeki-araca-carparak-yan-yatti-02bde.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }
