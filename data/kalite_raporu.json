@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T10:12:09+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-01T10:19:56+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7021,65 +7008,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-11T11:24:12+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 5,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 5
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.2,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T12:08:42+03:00",
-   "baslik": "Kemer'de yönetim söyleşisi ve imza günü düzenlendi",
-   "dosya": "20261208-kemerde-yonetim-soylesisi-ve-imza-gunu-duzenlendi-5cfaa.md",
-   "deneme": 3,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-09T12:08:42+03:00",
-   "baslik": "Manavgat Belediyesi'nde meclis aritmetiği ve yargı süreci gündemde",
-   "dosya": "20261208-manavgat-belediyesinde-meclis-aritmetigi-ve-yargi-sureci-f07a9.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:36)"
-  },
-  {
-   "tarih": "2026-12-09T12:08:42+03:00",
-   "baslik": "Milletvekili Başkan'dan Antalya'nın yüksek kesimleri için doğal gaz çağrısı",
-   "dosya": "20261208-milletvekili-baskandan-antalyanin-yuksek-kesimleri-icin-458d4.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-09T12:08:42+03:00",
-   "baslik": "MÜSİAD Antalya'dan finansman modelleri için pilot şehir önerisi",
-   "dosya": "20261208-musiad-antalyadan-finansman-modelleri-icin-pilot-sehir-22975.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 09:36)"
-  },
-  {
-   "tarih": "2026-12-09T12:36:35+03:00",
-   "baslik": "Aksulu üretici Nurcan Kazıkçı seradan pazara uzanan mesaisini anlatıyor",
-   "kaynak": "Antalya Hürses",
-   "kaynak_url": "https://www.antalyahurses.com/kadin-ciftci-nurcanin-bitmeyen-mesaisi/562658",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-aksulu-uretici-nurcan-kazikci-seradan-pazara-uzanan-d53c4.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "d0c97f9fa04e7a29",
-    "puan": 8,
-    "gerekce": "Sera üretimi domates hasadını ve sebzeyi açıkça gösteriyor, okuru yanıltmıyor.",
-    "gorunen": "Dallarda damlalı taze kırmızı domatesler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-09T12:36:56+03:00",
    "baslik": "Ali Çandır: Antalya ekonomisi büyüyor ancak vergi gelirleri başka illere gidiyor",
@@ -12097,6 +12043,128 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-11T11:24:30+03:00",
+   "baslik": "Antalyalı emekli bisikletiyle otuzdan fazla ülkeyi gezdi",
+   "kaynak": "Lider Gazete",
+   "kaynak_url": "https://www.lidergazete.com/antalya-gunlugu/antalyadan-dunyaya-acildi-ayni-bisikletle-30dan-fazla-ulke-gezdi/266310",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-antalyali-emekli-bisikletiyle-otuzdan-fazla-ulkeyi-gezdi-de997.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "28952a6a9f767fcf",
+    "puan": 9,
+    "gerekce": "Brief'teki tur bisikleti ve seyahat ekipmanları şartını kusursuz karşılıyor, haberin ruhunu birebir yansıtıyor.",
+    "gorunen": "Deniz kenarında tur ekipmanları ve heybelerle yüklenmiş tur bisikleti",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T11:25:27+03:00",
+   "baslik": "Korkuteli'nde kar yağışı etkili oldu",
+   "kaynak": "www.antalyabihaber.com",
+   "kaynak_url": "https://www.antalyabihaber.com/korkuteli-beyaza-burundu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-korkutelinde-kar-yagisi-etkili-oldu-d4996.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "46e228a2489b3cef",
+    "puan": 8,
+    "gerekce": "Kar kalınlığını ve etkili yağışı net bir şekilde gösteriyor, haber metnine çok uygun.",
+    "gorunen": "Üzeri kalın kar tabakasıyla kaplanmış otomobillerin sıralandığı sokak.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T11:26:21+03:00",
+   "baslik": "Batı Akdeniz'den yapılan elma ihracatı ülke genelinin yüzde 16'sını oluşturdu",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/turkiyenin-elma-ihracatinin-yuzde-16si-bati-akdenizden-119548800",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-bati-akdenizden-yapilan-elma-ihracati-ulke-genelinin-yuzde-160b0.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a2c7de8f8db8a2e0",
+    "puan": 8,
+    "gerekce": "Hasat ve meyve kasası unsurlarını barındırdığı için habere çok uygun.",
+    "gorunen": "Elma bahçesi, hasat merdiveni ve kasalar",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T11:26:57+03:00",
+   "baslik": "Burdur-Antalya kara yolunda gizli buzlanma iki tırı kaydırdı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/video/burdur/burdur-antalya-kara-yolunda-gizli-buzlanma-tehlikesi-iki-tir-kaydi/391109",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-burdur-antalya-kara-yolunda-gizli-buzlanma-iki-tiri-kaydirdi-91981.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "d2b5786ab4e92527",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan karlı ve buzlu yol şartlarını başarılı şekilde yansıtıyor.",
+    "gorunen": "Karlı manzarada uzanan buzlu bir kara yolu.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T11:27:37+03:00",
+   "baslik": "Antalya'da artan maliyetler ve finansman sorunu fabrikaları satışa çıkardı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/ekonomik-kriz-fabrikalari-durdurdu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Bölgesinde → Bölgesi'nde"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-antalyada-artan-maliyetler-ve-finansman-sorunu-fabrikalari-e5ea6.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "35c64b0109877dc1",
+    "puan": 8,
+    "gerekce": "Fabrika binası dış görünümünü net ve profesyonel şekilde yansıtıyor.",
+    "gorunen": "Modern sanayi tesisi dış cephesi ve acil çıkış merdiveni",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
