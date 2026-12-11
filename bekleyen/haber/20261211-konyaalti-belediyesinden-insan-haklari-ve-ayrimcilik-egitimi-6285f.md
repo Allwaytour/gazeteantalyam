@@ -42,8 +42,8 @@ kaynak: DHA | Demirören Haber Ajansı
 kaynak_url: https://www.dha.com.tr/yerel-haberler/antalya/konyaaltinda-ayrimcilikla-mucadele-farkindalik-2998865
 bekleme:
   ilk: '2026-12-11T13:45:39+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T15:45:39+03:00'
+  deneme: 1
+  sonraki: '2026-12-11T19:45:39+03:00'
   brief:
     ana_konu: Konyaaltı Belediyesi'nde düzenlenen insan hakları ve ayrımcılıkla mücadele konulu eğitim toplantısı
     olmasi_gereken:

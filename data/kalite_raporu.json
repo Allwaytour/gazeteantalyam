@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T14:50:21+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-01T15:20:28+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7030,115 +7015,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-11T16:12:09+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T14:40:41+03:00",
-   "baslik": "İstanbul'daki kurşunlama olaylarına yönelik Antalya'da operasyon",
-   "dosya": "20261209-istanbuldaki-kursunlama-olaylarina-yonelik-antalyada-f549e.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:37)"
-  },
-  {
-   "tarih": "2026-12-09T15:06:56+03:00",
-   "baslik": "Alanya'da Atatürkçü Düşünce Derneği'nden ALTSO'ya ziyaret",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/add-alanya-yonetiminden-altsoya-anlamli-ziyaret",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-alanyada-ataturkcu-dusunce-derneginden-altsoya-ziyaret-126ab.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T15:07:18+03:00",
-   "baslik": "Kaan Kavaloğlu: Antalya'nın ziyaretçi kaybı daha iyi analiz edilmeli",
-   "kaynak": "Turizm Ekonomi",
-   "kaynak_url": "https://www.turizmekonomi.com/kaan-kavaloglu-antalyanin-ziyaretci-kaybi-daha-iyi-analiz-edilmeli",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-kaan-kavaloglu-antalyanin-ziyaretci-kaybi-daha-iyi-analiz-e1479.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T15:08:03+03:00",
-   "baslik": "Kemer Belediyesi avukat alımı başvuruları için son gün yarın",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/kemer-belediyesinde-is-firsati-basvurular-yarin-sona-eriyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-kemer-belediyesi-avukat-alimi-basvurulari-icin-son-gun-yarin-12c5f.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T15:09:09+03:00",
-   "baslik": "Döşemealtı'nda düzenlenen operasyonda uyuşturucu ele geçirildi",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/dosemealtida-7-kilo-646-gram-esrar-ele-gecirildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: da → nda",
-     "spot: da → nda"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-dosemealtinda-duzenlenen-operasyonda-uyusturucu-ele-a1c63.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T15:37:20+03:00",
-   "baslik": "Antalya'da 2027 turizm sezonu için ortak kültür takvimi hazırlanıyor",
-   "kaynak": "Turizm Gazetesi",
-   "kaynak_url": "https://www.turizmgazetesi.com/haber/antalya-2027-ye-kultur-etkinlikleriyle-hazirlaniyor-hedef-turizmi-yil-geneline-yaymak/96177",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-antalyada-2027-turizm-sezonu-icin-ortak-kultur-takvimi-2fb9d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
-   }
-  },
   {
    "tarih": "2026-12-09T15:37:37+03:00",
    "baslik": "Antalyaspor'da mali kriz derinleşti: 12 futbolcudan ihtarname",
@@ -12221,6 +12115,108 @@
    "deneme": 1,
    "sonuc": "seçildi (7/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-11T16:12:52+03:00",
+   "baslik": "Eski Kemer kaymakamından vefat eden Bozdağ ve Akpınar kıyaslaması",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/eski-kemer-kaymakamindan-bekir-bozdag-ve-necati-akpinar-karsilastirmasi-lanet-okuyanlara-sorusturma-aciliyormus/391149",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-eski-kemer-kaymakamindan-vefat-eden-bozdag-ve-akpinar-bcec2.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "6e2d2718afd9c45b",
+    "puan": 7,
+    "gerekce": "Sosyal medya paylaşımı veya telefon kullanımı için uygun bir konsept sunuyor, okuru yanıltmıyor.",
+    "gorunen": "Takım elbisesli bir adam sokakta yürürken akıllı telefonunu kullanıyor.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T16:14:30+03:00",
+   "baslik": "Alanya'da uygulama noktası paylaşımı yapan 35 şüpheli yakalandı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/alanyada-cevirme-var-paylasimina-gecit-yok",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-alanyada-uygulama-noktasi-paylasimi-yapan-35-supheli-043b2.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T16:14:42+03:00",
+   "baslik": "Alanya Metal İşleri Odası'ndan kandil lokması ikramı",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanya-metal-isleri-odasindan-kandil-lokmasi-ikrami",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-alanya-metal-isleri-odasindan-kandil-lokmasi-ikrami-99b67.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T16:15:00+03:00",
+   "baslik": "Manavgat'ta binlerce öğrenciye sürdürülebilir kalkınma eğitimi verildi",
+   "kaynak": "Yeşil Afşin Gazetesi",
+   "kaynak_url": "https://www.yesilafsin.com/manavgatta-3-bin-500-ogrenciye-surdurulebilir-kalkinma-egitimi-verildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-manavgatta-binlerce-ogrenciye-surdurulebilir-kalkinma-e8467.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "7a10ea8a6b76007c",
+    "puan": 8,
+    "gerekce": "Eğitim ve sınıf ortamını, eğitim materyallerini net bir şekilde başarıyla yansıtıyor.",
+    "gorunen": "Masada renkli kalemlerle ders çalışan ve yazı yazan bir çocuk",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T16:16:17+03:00",
+   "baslik": "Eğitim Sen Antalya'dan bütçe talebiyle Ankara'ya çıkarma",
+   "dosya": "20261211-egitim-sen-antalyadan-butce-talebiyle-ankaraya-cikarma-c29cb.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:12)"
+  },
+  {
+   "tarih": "2026-12-11T16:16:17+03:00",
+   "baslik": "Konyaaltı Belediyesi'nden insan hakları ve ayrımcılık eğitimi",
+   "dosya": "20261211-konyaalti-belediyesinden-insan-haklari-ve-ayrimcilik-egitimi-6285f.md",
+   "deneme": 1,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "bekliyor (sonraki deneme 19:45)"
   }
  ]
 }
