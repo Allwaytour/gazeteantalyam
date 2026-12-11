@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T16:50:29+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-01T17:20:40+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7033,84 +7018,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-11T18:12:20+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T17:42:08+03:00",
-   "baslik": "Antalyaspor'da mali kriz derinleşti: 12 futbolcudan ihtarname",
-   "dosya": "20261209-antalyasporda-mali-kriz-derinlesti-12-futbolcudan-ihtarname-90a89.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-09T17:42:08+03:00",
-   "baslik": "Çalışanlardan sendikalara aidat indirimi ve mali şeffaflık çağrısı",
-   "dosya": "20261209-calisanlardan-sendikalara-aidat-indirimi-ve-mali-seffaflik-bce35.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-09T17:42:08+03:00",
-   "baslik": "Kemer Belediyesi avukat alımı başvuruları için son gün yarın",
-   "dosya": "20261209-kemer-belediyesi-avukat-alimi-basvurulari-icin-son-gun-yarin-12c5f.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:08)"
-  },
-  {
-   "tarih": "2026-12-09T18:09:20+03:00",
-   "baslik": "Kumluca Belediyespor sahasında 3 puanı 3 golle aldı",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/kumluca-belediyespor-antalya-buyuksehir-belediyesporu-3-0-yendi-119547179",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-kumluca-belediyespor-sahasinda-3-puani-3-golle-aldi-334eb.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T18:13:47+03:00",
-   "baslik": "Antalya'da artan enerji maliyetlerine karşı mevsimsel destek çağrısı",
-   "kaynak": "Avrupa Gazete",
-   "kaynak_url": "https://www.avrupagazete.co.uk/yeni-parti-antalya-milletvekili-av-cavit-ari-kisin-dogal-gaz-kotalari-artirilmali-yazin-elektrik-destegi-verilmelidir",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-antalyada-artan-enerji-maliyetlerine-karsi-mevsimsel-destek-46c32.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "b36536b6df6aa08a",
-    "puan": 9,
-    "gerekce": "Enerji tüketimi ve maliyet artışı konusunu net bir şekilde yansıtan yüksek kaliteli bir elektrik sayacı görselidir.",
-    "gorunen": "Yakın plan dijital elektrik sayacı",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-09T18:16:06+03:00",
-   "baslik": "Alanya Kent Konseyi toplantısında yapay zeka destekli turizm projesi tanıtıldı",
-   "dosya": "20261209-alanya-kent-konseyi-toplantisinda-yapay-zeka-destekli-turizm-0de58.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:08)"
-  },
   {
    "tarih": "2026-12-09T18:16:06+03:00",
    "baslik": "Antalyaspor'da mali kriz derinleşti: 12 futbolcudan ihtarname",
@@ -12266,6 +12191,91 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 21:43)"
+  },
+  {
+   "tarih": "2026-12-11T18:13:00+03:00",
+   "baslik": "Antalya kişi başına gelirde altıncı sırada yer aldı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/ekonomi/antalya-kisi-basina-gelirde-turkiyenin-6nci-sirasinda-tarimda-ilk-3te/391160",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-antalya-kisi-basina-gelirde-altinci-sirada-yer-aldi-48883.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a522e57ae2eb514c",
+    "puan": 8,
+    "gerekce": "Ekonomi, veri ve istatistik temasını net şekilde işliyor; haberin yapısına oldukça uygun.",
+    "gorunen": "Dizüstü bilgisayarla çalışan bir kadın ve yanında çizilmiş ekonomi grafikleri.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T18:14:35+03:00",
+   "baslik": "Alanya ile Gündoğmuş arasındaki bağlantı yolunda üç noktada geçiş yasaklandı",
+   "kaynak": "Manşet Alanya",
+   "kaynak_url": "https://www.mansetalanya.com/alanya-gundogmus-yolunda-ulasima-kapatma-3-noktada-gecis-yasaklandi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-alanya-ile-gundogmus-arasindaki-baglanti-yolunda-uc-noktada-46c16.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-11T18:19:29+03:00",
+   "baslik": "Gazipaşa'da yeni park projesinde çalışmalar hızla devam ediyor",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/gazipasa-belediyesinden-yeni-park",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+   },
+   "dosya": "karantina/haber/20261211-gazipasada-yeni-park-projesinde-calismalar-hizla-devam-2db42.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-11T18:19:34+03:00",
+   "baslik": "Alanya Metal İşleri Odası'ndan kandil lokması ikramı",
+   "dosya": "20261211-alanya-metal-isleri-odasindan-kandil-lokmasi-ikrami-99b67.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:14)"
+  },
+  {
+   "tarih": "2026-12-11T18:19:34+03:00",
+   "baslik": "Alanya'da uygulama noktası paylaşımı yapan 35 şüpheli yakalandı",
+   "dosya": "20261211-alanyada-uygulama-noktasi-paylasimi-yapan-35-supheli-043b2.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-11T18:19:34+03:00",
+   "baslik": "Rize'deki cinayetin firari zanlısı Antalya doğumlu Ali Apar yakalandı",
+   "dosya": "20261211-rizedeki-cinayetin-firari-zanlisi-antalya-dogumlu-ali-apar-dd1d1.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:13)"
   }
  ]
 }

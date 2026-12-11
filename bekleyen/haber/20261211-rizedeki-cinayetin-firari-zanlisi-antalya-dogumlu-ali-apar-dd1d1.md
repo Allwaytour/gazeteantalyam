@@ -41,8 +41,8 @@ kaynak: Lider Gazete
 kaynak_url: https://www.lidergazete.com/asayis/rizedeki-cinayette-antalya-detayi-firari-zanli-agir-yarali-yakalandi/266314
 bekleme:
   ilk: '2026-12-11T12:13:19+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T18:13:19+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T00:13:19+03:00'
   brief:
     ana_konu: Rize'de cinayet zanlısının yakalandığı operasyon ve gelişmeler
     olmasi_gereken:

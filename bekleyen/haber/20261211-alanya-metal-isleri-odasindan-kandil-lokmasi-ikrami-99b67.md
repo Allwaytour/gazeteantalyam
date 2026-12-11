@@ -42,8 +42,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanya-metal-isleri-odasindan-kandil-lokmasi-ikrami
 bekleme:
   ilk: '2026-12-11T16:14:51+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T18:14:51+03:00'
+  deneme: 1
+  sonraki: '2026-12-11T22:14:51+03:00'
   brief:
     ana_konu: Alanya Metal İşleri Odası tarafından Regaip Kandili dolayısıyla lokma dağıtılması.
     olmasi_gereken:
