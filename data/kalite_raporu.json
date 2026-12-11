@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T09:50:08+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-01T10:12:09+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7018,119 +7005,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-11T11:11:44+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 2,
+   "kaynak": {
+    "pixabay": 1,
+    "kurum": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T11:42:51+03:00",
-   "baslik": "Bakü-Antalya uçuşlarında THY ve AZAL iş birliği dönemi",
-   "dosya": "20261208-baku-antalya-ucuslarinda-thy-ve-azal-is-birligi-donemi-8b68a.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:05)"
-  },
-  {
-   "tarih": "2026-12-09T12:06:56+03:00",
-   "baslik": "Serik Belediyesi'nde yönetim ve yetki karmaşası iddiası",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/serik-belediyesinde-yonetim-krizi-iddiasi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-serik-belediyesinde-yonetim-ve-yetki-karmasasi-iddiasi-412b3.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T12:07:44+03:00",
-   "baslik": "Gazipaşa'da üreticilerden zirai dona karşı gece mesaisi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/gazipasa/gazipasada-muz-ve-avokado-bahcelerini-don-tehlikesinden-boyle-korudular/390958",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-gazipasada-ureticilerden-zirai-dona-karsi-gece-mesaisi-5973f.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "ba281151db4923e5",
-    "puan": 7,
-    "gerekce": "Haberin konusu olan muz üretimine uygun ancak gece nöbeti ve don riskini yansıtmayan genel bir bitki görseli.",
-    "gorunen": "Sera içinde yetişen yeşil muz salkımı ve bitkisi",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-09T12:08:11+03:00",
-   "baslik": "Alanya'da öğrenciler Anadolu bilgeliğini sahneye taşıdı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-anadolu-bilgeligi-tilsim-sahnelendi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-alanyada-ogrenciler-anadolu-bilgeligini-sahneye-tasidi-fdbb7.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "9b0c491c989f5c4c",
-    "puan": 8,
-    "gerekce": "Öğrencilerin sahnede toplu gösteri yaptığı sahneyi tam olarak yansıtıyor, haberle çok uyumlu.",
-    "gorunen": "Salonda sahne üstünde gösteri yapan kalabalık öğrenci grubu.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-09T12:08:29+03:00",
-   "baslik": "Alanya Kent Konseyi toplantısında yapay zeka destekli turizm projesi tanıtıldı",
-   "kaynak": "Manşet Alanya",
-   "kaynak_url": "https://www.mansetalanya.com/alanyada-ortak-akla-yapay-zeka-da-katildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-alanya-kent-konseyi-toplantisinda-yapay-zeka-destekli-turizm-0de58.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T12:08:42+03:00",
-   "baslik": "Bakü-Antalya uçuşlarında THY ve AZAL iş birliği dönemi",
-   "dosya": "20261208-baku-antalya-ucuslarinda-thy-ve-azal-is-birligi-donemi-8b68a.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-09T12:08:42+03:00",
-   "baslik": "Kemer'de 67 ülkenin dostluğu limon fidanlarıyla ölümsüzleşti",
-   "dosya": "20261208-kemerde-67-ulkenin-dostlugu-limon-fidanlariyla-olumsuzlesti-03ebd.md",
-   "deneme": 2,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
   {
    "tarih": "2026-12-09T12:08:42+03:00",
    "baslik": "Kemer'de yönetim söyleşisi ve imza günü düzenlendi",
@@ -12073,6 +11966,134 @@
    "tarih": "2026-12-11T10:42:01+03:00",
    "baslik": "Pegasus Hava Yolları Antalya için kabin memuru alımı yapacak",
    "dosya": "20261210-pegasus-hava-yollari-antalya-icin-kabin-memuru-alimi-yapacak-11fbb.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-11T11:11:58+03:00",
+   "baslik": "Antalya Belek Üniversitesi bünyesine profesör alınacak",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalya-belek-universitesi-ogretim-uyesi-alacak",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Resmi → Resmî"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-antalya-belek-universitesi-bunyesine-profesor-alinacak-2830c.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "eaa95d0776159b97",
+    "puan": 7,
+    "gerekce": "Üniversite kampüsü görünümü sunuyor ancak yabancı bir tarihi yapıyı gösterdiği için puanı kırıldı.",
+    "gorunen": "Tarihi ve mimari açıdan zengin bir üniversite kampüsünün kuş bakışı görünümü",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T11:12:14+03:00",
+   "baslik": "Kepez'de çöp eve dördüncü kez müdahale edildi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/kepez/kepezdeki-cop-evden-5-kamyon-atik-cikarildi-ayni-adrese-dorduncu-mudahale/391106",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-kepezde-cop-eve-dorduncu-kez-mudahale-edildi-cba64.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "0dfdc8fc165f4aea",
+    "puan": 10,
+    "gerekce": "Haberin birebir kendi olay yerini ve gerçek çöp ev görüntüsünü gösteriyor.",
+    "gorunen": "Kepez'de temizlenen çöp evin avlusu ve yığılan atıklar",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T11:12:51+03:00",
+   "baslik": "Manavgat'taki otel lojmanında duman alarmı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/video/manavgat/manavgatta-otel-lojmaninda-panik-catiya-cikan-ekipler-beklenmedik-manzara-ile-karsilasti/391105",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-manavgattaki-otel-lojmaninda-duman-alarmi-5f4f3.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T11:13:13+03:00",
+   "baslik": "Muratpaşa'da kurulan yeni yıl çarşısı kapılarını ziyaretçilere açtı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/muratpasa/muratpasada-yeni-yil-carsisi-kapilarini-acti-3-ocaka-kadar-acik/391103",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-muratpasada-kurulan-yeni-yil-carsisi-kapilarini-5b31a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "7538639b705db4e1",
+    "puan": 10,
+    "gerekce": "Haberin birebir aynısı, Muratpaşa'daki yeni yıl çarşısını stantlar ve süslemelerle tam olarak gösteriyor.",
+    "gorunen": "Yeni yıl çarşısında hediyelik eşya ve süsleri inceleyen vatandaşlar",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T11:13:44+03:00",
+   "baslik": "Antalya'da Cam Piramit ve AKM'nin belediye şirketine kiralanması mecliste görüşülecek",
+   "kaynak": "Lider Gazete",
+   "kaynak_url": "https://www.lidergazete.com/ekonomi/antalyada-cam-piramit-ve-akm-icin-yeni-donem-10-yilligina-ansete-kiralaniyor/266308",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-antalyada-cam-piramit-ve-akmnin-belediye-sirketine-49586.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T11:13:57+03:00",
+   "baslik": "Antalya Arkeoloji Müzesi'nin kapalı kalma süresi 75 haftaya ulaştı",
+   "dosya": "20261210-antalya-arkeoloji-muzesinin-kapali-kalma-suresi-75-haftaya-cf619.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-11T11:13:57+03:00",
+   "baslik": "Antalya'da bir yapı laboratuvarının faaliyetleri durduruldu",
+   "dosya": "20261210-antalyada-bir-yapi-laboratuvarinin-faaliyetleri-durduruldu-26b15.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
