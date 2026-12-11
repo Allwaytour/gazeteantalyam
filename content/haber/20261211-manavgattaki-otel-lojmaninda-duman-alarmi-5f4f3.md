@@ -2,8 +2,6 @@
 title: Manavgat'taki otel lojmanında duman alarmı
 date: '2026-12-11T11:02:36+03:00'
 ozet: Manavgat'ta bir otel lojmanının çatısından yükselen buhar, yangın paniğine yol açtı. İhbar üzerine sevk edilen itfaiye ekipleri, durumun günısı sistemindeki arızadan kaynaklandığını belirledi.
-gorsel: /images/kategori/asayis.png
-gorsel_kredi: ''
 kategoriler:
 - Asayiş
 ilceler:
@@ -14,24 +12,31 @@ gorsel_sinif: itfaiye
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Kırmızı itfaiye aracının ön kısmının yakın plan görünümü.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: İtfaiye aracını net şekilde gösteriyor ancak yakın plan olduğu için olay yerini yansıtmıyor.'
+  surum: b2
   konu_imza: 2b0cc3905498
-  gorsel_url: /images/kategori/asayis.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/92f0a72ce06bf66e.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: İtfaiye aracını net şekilde gösteriyor ancak yakın plan olduğu için olay yerini yansıtmıyor.
+    tarih: '2026-12-11T17:20:42+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,32 +44,9 @@ otomatik: true
 yz: true
 kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/manavgat/manavgatta-otel-lojmaninda-panik-catiya-cikan-ekipler-beklenmedik-manzara-ile-karsilasti/391105
-bekleme:
-  ilk: '2026-12-11T11:12:58+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T17:12:58+03:00'
-  brief:
-    ana_konu: Manavgat'ta otel lojmanındaki buhar sızıntısı nedeniyle yapılan itfaiye incelemesi
-    olmasi_gereken:
-    - itfaiye aracı
-    - itfaiye ekibi
-    varliklar:
-    - ad: Antalya Büyükşehir Belediyesi İtfaiyesi
-      tur: kurum
-    kacinilacaklar:
-    - alev
-    - yangın
-    - duman
-    sorgular_en:
-    - Turkish fire truck
-    - firefighters on duty
-    sorgular_tr:
-    - itfaiye aracı
-    - itfaiye ekibi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1796976156
+gorsel: /images/haber-gorsel/92f0a72ce06bf66e.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya'nın Manavgat ilçesinde akşam saatlerinde meydana gelen bir olay, itfaiye ekiplerini harekete geçirdi. Çolaklı Mahallesi İbni Sina Caddesi üzerinde yer alan bir otele ait personel lojmanının çatısından yoğun duman çıktığını fark eden bir vatandaş, durumu 112 Acil Çağrı Merkezi'ne aktardı. İhbar üzerine adrese Antalya Büyükşehir Belediyesi İtfaiyesi Manavgat Birimi'ne bağlı ekipler yönlendirildi.
 

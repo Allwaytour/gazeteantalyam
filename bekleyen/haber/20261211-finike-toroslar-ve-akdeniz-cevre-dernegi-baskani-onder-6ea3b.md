@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/finike/finike-toracder-baskani-onder-akulku-bekir-bozdag-paylasimi-iddiasiyla-tutuklandi-avukatindan-sert-itiraz/391140
 bekleme:
   ilk: '2026-12-11T15:14:09+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T17:14:09+03:00'
+  deneme: 1
+  sonraki: '2026-12-11T21:14:09+03:00'
   brief:
     ana_konu: Finike TORAÇDER Başkanı Önder Akülkü'nün tutuklanması haberi için adliye veya cezaevi görseli.
     olmasi_gereken:

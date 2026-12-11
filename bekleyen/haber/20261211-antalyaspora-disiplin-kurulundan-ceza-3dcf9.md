@@ -43,8 +43,8 @@ kaynak: Van Olay
 kaynak_url: https://www.vanolay.com/tffden-vansporun-rakiplerine-ceza-yagdi-iste-pfdk-kararlari
 bekleme:
   ilk: '2026-12-11T15:13:15+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T17:13:15+03:00'
+  deneme: 1
+  sonraki: '2026-12-11T21:13:15+03:00'
   brief:
     ana_konu: Profesyonel Futbol Disiplin Kurulu'nun Antalyaspor ve diğer kulüplerle ilgili kararları
     olmasi_gereken:

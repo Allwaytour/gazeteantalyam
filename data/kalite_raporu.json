@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T15:50:23+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-01T16:20:31+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7030,76 +7015,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-11T17:12:27+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "kurum": 1,
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T16:39:48+03:00",
-   "baslik": "Türkan Saylan'ın anısı Antalya'da özel programla yaşatılacak",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/turkan-saylanin-anisi-antalyada-yeniden-yasatilacak/390987",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "baslik: kesme işareti tek karaktere indirildi",
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-turkan-saylanin-anisi-antalyada-ozel-programla-yasatilacak-92a30.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "b31fbd37d919932e",
-    "puan": 8,
-    "gerekce": "Brief'teki konser salonu, sahne ve müzisyen unsurlarını net bir şekilde yansıtıyor.",
-    "gorunen": "Konser salonunda sahne alan orkestra şefi ve müzisyenler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-09T16:40:08+03:00",
-   "baslik": "Alanya'nın efeleri öğrencilerden büyük ilgi gördü",
-   "dosya": "20261209-alanyanin-efeleri-ogrencilerden-buyuk-ilgi-gordu-e0e82.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:37)"
-  },
-  {
-   "tarih": "2026-12-09T16:40:08+03:00",
-   "baslik": "Antalya genelindeki belediye dosyaları ve yolsuzluk iddiaları",
-   "dosya": "20261209-antalya-genelindeki-belediye-dosyalari-ve-yolsuzluk-ada84.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:14)"
-  },
-  {
-   "tarih": "2026-12-09T16:40:08+03:00",
-   "baslik": "Mert7 steakhouse çalışanlarından maaş ve tazminat eylemi",
-   "dosya": "20261209-mert7-steakhouse-calisanlarindan-maas-ve-tazminat-eylemi-e30a0.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:07)"
-  },
-  {
-   "tarih": "2026-12-09T17:11:06+03:00",
-   "baslik": "Alanya'da Atatürkçü Düşünce Derneği'nden ALTSO'ya ziyaret",
-   "dosya": "20261209-alanyada-ataturkcu-dusunce-derneginden-altsoya-ziyaret-126ab.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:07)"
-  },
-  {
-   "tarih": "2026-12-09T17:11:06+03:00",
-   "baslik": "Antalya Doğal Yaşam Parkı'nda hayvanlar için kış tedbirleri alındı",
-   "dosya": "20261209-antalya-dogal-yasam-parkinda-hayvanlar-icin-kis-tedbirleri-bef0b.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:09)"
-  },
   {
    "tarih": "2026-12-09T17:11:06+03:00",
    "baslik": "Döşemealtı'nda düzenlenen operasyonda uyuşturucu ele geçirildi",
@@ -12233,6 +12167,81 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 20:42)"
+  },
+  {
+   "tarih": "2026-12-11T17:12:56+03:00",
+   "baslik": "Alanya'da 7 yayla yolu kış tedbirleri kapsamında ulaşıma kapatıldı",
+   "kaynak": "Alanya Gazetesi",
+   "kaynak_url": "https://www.alanyagazetesi.com.tr/son-dakika-alanya-da-7-yayla-yolu-3-ay-boyunca-trafige-kapatildi-4488",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261211-alanyada-7-yayla-yolu-kis-tedbirleri-kapsaminda-ulasima-17855.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "1084ae703f35f058",
+    "puan": 10,
+    "gerekce": "Haberin konusu olan Alanya yayla yollarındaki kış tedbirleri ve yol kapatma çalışmalarını birebir ve güncel olarak göstermektedir.",
+    "gorunen": "Karda yol açma çalışması yapan iş makinesi ve araç.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-11T17:14:02+03:00",
+   "baslik": "Kemer'de yasal süreci tamamlanan kaçak yapılar yıkılıyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/kemer/kemerde-kacak-yapilara-gecit-yok-yasal-sureci-tamamlanan-yapilar-yikiliyor/391155",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-kemerde-yasal-sureci-tamamlanan-kacak-yapilar-yikiliyor-005e3.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-11T17:17:56+03:00",
+   "baslik": "Antalya'da Cam Piramit ve AKM'nin belediye şirketine kiralanması mecliste görüşülecek",
+   "dosya": "20261211-antalyada-cam-piramit-ve-akmnin-belediye-sirketine-49586.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-11T17:17:56+03:00",
+   "baslik": "Antalyaspor'a disiplin kurulundan ceza",
+   "dosya": "20261211-antalyaspora-disiplin-kurulundan-ceza-3dcf9.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 21:13)"
+  },
+  {
+   "tarih": "2026-12-11T17:17:56+03:00",
+   "baslik": "Finike Toroslar ve Akdeniz Çevre Derneği Başkanı Önder Akülkü tutuklandı",
+   "dosya": "20261211-finike-toroslar-ve-akdeniz-cevre-dernegi-baskani-onder-6ea3b.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 21:14)"
+  },
+  {
+   "tarih": "2026-12-11T17:17:56+03:00",
+   "baslik": "Manavgat'taki otel lojmanında duman alarmı",
+   "dosya": "20261211-manavgattaki-otel-lojmaninda-duman-alarmi-5f4f3.md",
+   "deneme": 2,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }
