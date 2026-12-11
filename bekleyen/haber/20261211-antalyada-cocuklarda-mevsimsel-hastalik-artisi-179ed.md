@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-cocuklarda-virus-alarmi-aileler-dikkat/391154
 bekleme:
   ilk: '2026-12-11T19:20:02+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T01:20:02+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T07:20:02+03:00'
   brief:
     ana_konu: Çocuklarda görülen mevsimsel viral hastalıklar ve uzman görüşü.
     olmasi_gereken:

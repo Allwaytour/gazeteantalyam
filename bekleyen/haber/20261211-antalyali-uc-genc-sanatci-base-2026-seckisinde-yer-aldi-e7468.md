@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/au-mezunlari-base-2026da-sanat-dunyasiyla-bulusuyor
 bekleme:
   ilk: '2026-12-11T19:20:35+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T01:20:35+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T07:20:35+03:00'
   brief:
     ana_konu: Genç sanatçıların eserlerinin sergilendiği bir sanat etkinliği.
     olmasi_gereken:
