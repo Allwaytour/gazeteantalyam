@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T17:50:26+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-01T18:20:38+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7033,127 +7020,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-11T19:16:02+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 1,
+   "gorsel_yok": 4,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T18:43:36+03:00",
-   "baslik": "Serik Belediyesi'nde yönetim ve yetki karmaşası iddiası",
-   "dosya": "20261209-serik-belediyesinde-yonetim-ve-yetki-karmasasi-iddiasi-412b3.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:07)"
-  },
-  {
-   "tarih": "2026-12-09T19:09:06+03:00",
-   "baslik": "Alanya'da SMA hastası Esila Deniz için destek çağrısı",
-   "kaynak": "Bölge Gündemi",
-   "kaynak_url": "https://www.bolgegundemi.com/antalya/alanyada-sma-tip-1-hastasi-esila-deniz-icin-annesinden-yardim-cagrisi-255264.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-alanyada-sma-hastasi-esila-deniz-icin-destek-cagrisi-f92c4.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-12-09T19:11:13+03:00",
-   "baslik": "Alanya'da kış öncesi dere ıslahı çalışmaları başladı",
-   "kaynak": "Bölge Gündemi",
-   "kaynak_url": "https://www.bolgegundemi.com/antalya/alanyada-kis-oncesi-dere-islahi-taskin-riski-icin-ortak-mesai-255230.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-alanyada-kis-oncesi-dere-islahi-calismalari-basladi-df2b6.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "ea577f350ba84d49",
-    "puan": 9,
-    "gerekce": "Haberin konusu olan iş makinesi ve dere yatağı çalışmasını net bir şekilde yansıtıyor.",
-    "gorunen": "Dere yatağı temizliği yapan turuncu bir iş makinesi.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-09T19:12:01+03:00",
-   "baslik": "Manavgat'taki amfi tiyatro belediyeye tahsis edildi",
-   "kaynak": "Avrupa Gazete",
-   "kaynak_url": "https://www.avrupagazete.co.uk/manavgat-belediye-baskan-vekili-av-mehmet-cicek-amfi-tiyatronun-kullaniminin-belediyemize-tahsis-edilmesiyle-onemli-bir-kazanim-elde-ettik",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-manavgattaki-amfi-tiyatro-belediyeye-tahsis-edildi-e29ec.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "75f00f6a74147185",
-    "puan": 7,
-    "gerekce": "Amfi tiyatro veya açık hava sahnesi konseptini yansıtan genel bir görsel. Haberle doğrudan ilgili.",
-    "gorunen": "Boş stadyum veya amfi tiyatro koltukları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-09T19:37:34+03:00",
-   "baslik": "BTP Alanya İlçe Başkanlığı'na Ferhat Çağlayan seçildi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/btp-alanya-ilce-kongresi-gerceklestirildi-yeni-baskan-ferhat-caglayan-oldu/391005",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261209-btp-alanya-ilce-baskanligina-ferhat-caglayan-secildi-46596.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-09T19:38:38+03:00",
-   "baslik": "Alanya erişilebilirlik projesi için beş ülkeden gençleri ağırlayacak",
-   "kaynak": "www.mansetalanya.com",
-   "kaynak_url": "https://www.mansetalanya.com/alku-harekete",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261209-alanya-erisilebilirlik-projesi-icin-bes-ulkeden-gencleri-cbd55.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "28c850df82a4579b",
-    "puan": 7,
-    "gerekce": "Üniversite kampüs ortamını ve öğrencileri başarıyla yansıtıyor, haberin atmosferine uygun.",
-    "gorunen": "Modern bir üniversite kampüsünde oturan öğrenciler.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-09T19:39:01+03:00",
    "baslik": "Alanya'da sebze ve meyve fiyatlarında güncel liste açıklandı",
@@ -12295,6 +12179,110 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 22:44)"
+  },
+  {
+   "tarih": "2026-12-11T19:17:14+03:00",
+   "baslik": "Antalya'daki gastronomi festivalinden ünyeli öğrencilere 21 madalya",
+   "kaynak": "Ünye Kent Gazetesi",
+   "kaynak_url": "https://unyekent.com/haber/antalyadan-madalyalarla-donen-unyeli-sefler-basarilarini-baskan-tavliyla-paylasti-73978",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Antalya'daki gastronomi festivalinden Ünyeli öğrencilere 21 madalya → Antalya'daki gastronomi festivalinden ünyeli öğrencilere 21 madalya"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-antalyadaki-gastronomi-festivalinden-unyeli-ogrencilere-21-dda88.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T19:19:09+03:00",
+   "baslik": "Alanya'da gençlere Kızılay gönüllülüğü anlatıldı",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-genclere-kizilay-gonullulugu-anlatildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+   },
+   "dosya": "karantina/haber/20261211-alanyada-genclere-kizilay-gonullulugu-anlatildi-7b78c.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-11T19:19:18+03:00",
+   "baslik": "Fikret Türkoğlu'ndan yerel siyasetteki tartışmalara eleştiri",
+   "kaynak": "Bölge Gündemi",
+   "kaynak_url": "https://www.bolgegundemi.com/antalya/fikret-turkoglu-alanyadaki-yerel-siyasete-ironik-tepki-gosterdi-256601.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-fikret-turkoglundan-yerel-siyasetteki-tartismalara-elestiri-edbac.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T19:19:57+03:00",
+   "baslik": "Antalya'da çocuklarda mevsimsel hastalık artışı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-cocuklarda-virus-alarmi-aileler-dikkat/391154",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-antalyada-cocuklarda-mevsimsel-hastalik-artisi-179ed.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T19:20:26+03:00",
+   "baslik": "Antalyalı üç genç sanatçı BASE 2026 seçkisinde yer aldı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/au-mezunlari-base-2026da-sanat-dunyasiyla-bulusuyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-antalyali-uc-genc-sanatci-base-2026-seckisinde-yer-aldi-e7468.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T19:20:43+03:00",
+   "baslik": "Kemer'de yasal süreci tamamlanan kaçak yapılar yıkılıyor",
+   "dosya": "20261211-kemerde-yasal-sureci-tamamlanan-kacak-yapilar-yikiliyor-005e3.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }
