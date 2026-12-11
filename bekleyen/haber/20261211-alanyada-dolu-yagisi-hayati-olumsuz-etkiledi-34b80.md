@@ -41,8 +41,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/alanyada-40-santimetrelik-dolu-felaketi
 bekleme:
   ilk: '2026-12-11T19:46:59+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T21:46:59+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T01:46:59+03:00'
   brief:
     ana_konu: Alanya'da etkili olan dolu yağışı
     olmasi_gereken:

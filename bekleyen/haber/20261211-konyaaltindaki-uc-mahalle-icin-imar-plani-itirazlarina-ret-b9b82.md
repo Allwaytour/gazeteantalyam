@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/konyaalti/antalyada-3-mahalle-icin-kritik-karar-458-itiraz-kabul-gormedi/391147
 bekleme:
   ilk: '2026-12-11T19:48:24+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T21:48:24+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T01:48:24+03:00'
   brief:
     ana_konu: Konyaaltı'ndaki üç mahalle için imar planı itirazlarının reddedilmesi süreci
     olmasi_gereken:
