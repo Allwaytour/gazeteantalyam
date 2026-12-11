@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/ak-partili-buyuksehirde-ak-partinin-arapsuyu-itirazi-ne-olacak/391151
 bekleme:
   ilk: '2026-12-11T16:44:46+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T22:44:46+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T04:44:46+03:00'
   brief:
     ana_konu: Antalya Büyükşehir Belediye Meclisi'nde gerçekleştirilecek imar planı itirazı toplantısı.
     olmasi_gereken:
