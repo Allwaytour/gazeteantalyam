@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T18:50:42+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-01T19:20:41+03:00",
    "surum": "k1/b2",
    "yayinlanan": 4,
@@ -7033,33 +7018,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-11T20:12:42+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T20:08:31+03:00",
-   "baslik": "Antalyaspor'da mali kriz büyüyor: İhtar çeken futbolcu sayısı 12 oldu",
-   "dosya": "20261209-antalyasporda-mali-kriz-buyuyor-ihtar-ceken-futbolcu-sayisi-6d603.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:07)"
-  },
-  {
-   "tarih": "2026-12-09T20:08:31+03:00",
-   "baslik": "Merkez valisi olan Birol Ekici memleketi Antalya'ya yerleşiyor",
-   "dosya": "20261209-merkez-valisi-olan-birol-ekici-memleketi-antalyaya-1b22c.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:42)"
-  },
-  {
-   "tarih": "2026-12-09T20:08:31+03:00",
-   "baslik": "Mert7 steakhouse çalışanlarından maaş ve tazminat eylemi",
-   "dosya": "20261209-mert7-steakhouse-calisanlarindan-maas-ve-tazminat-eylemi-e30a0.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:07)"
-  },
   {
    "tarih": "2026-12-09T20:38:40+03:00",
    "baslik": "Aksu Devlet Hastanesi kapılarını açtı",
@@ -12263,6 +12237,57 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:47)"
+  },
+  {
+   "tarih": "2026-12-11T20:13:34+03:00",
+   "baslik": "Serik Spor ligin ilk yarısını Bingölspor maçıyla kapatıyor",
+   "kaynak": "Serik Postası Gazetesi",
+   "kaynak_url": "https://serikpostasi.com/haber/serik-spor-bingolsporu-agirlayacak--9472",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin:  → ."
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-serik-spor-ligin-ilk-yarisini-bingolspor-maciyla-kapatiyor-78160.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T20:13:49+03:00",
+   "baslik": "Cem Arüv, Akdeniz Üniversitesi öğrencileriyle kariyer yolculuğunu konuştu",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/cem-aruv-akdeniz-universitesi-ogrencileriyle-kariyer-soylesisinde-bulustu/391139",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik:  → ,",
+     "metin: Merkezine → Merkezi'ne"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261211-cem-aruv-akdeniz-universitesi-ogrencileriyle-kariyer-7c96d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-11T20:14:52+03:00",
+   "baslik": "Eğitim Sen Antalya'dan bütçe talebiyle Ankara'ya çıkarma",
+   "dosya": "20261211-egitim-sen-antalyadan-butce-talebiyle-ankaraya-cikarma-c29cb.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:12)"
   }
  ]
 }

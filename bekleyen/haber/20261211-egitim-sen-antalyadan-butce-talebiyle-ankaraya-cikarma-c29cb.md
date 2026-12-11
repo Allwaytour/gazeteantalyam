@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/gundem/egitim-sen-antalyadan-ankara-cagrisi-emegimizin-karsiligini-yillarimizin-hakkini-istiyoruz/391134
 bekleme:
   ilk: '2026-12-11T14:12:50+03:00'
-  deneme: 1
-  sonraki: '2026-12-11T20:12:50+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T02:12:50+03:00'
   brief:
     ana_konu: Eğitim Sen Antalya üyelerinin bütçe talepleriyle ilgili basın açıklaması ve Ankara yolculuğu
     olmasi_gereken:
