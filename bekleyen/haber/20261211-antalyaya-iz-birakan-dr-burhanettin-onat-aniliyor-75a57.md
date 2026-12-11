@@ -42,8 +42,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalyaya-damga-vuran-isim-icin-anma-toreni
 bekleme:
   ilk: '2026-12-11T15:43:37+03:00'
-  deneme: 0
-  sonraki: '2026-12-11T17:43:37+03:00'
+  deneme: 1
+  sonraki: '2026-12-11T21:43:37+03:00'
   brief:
     ana_konu: Dr. Burhanettin Onat'ın Uncalı Mezarlığı'ndaki kabri başında düzenlenecek anma töreni
     olmasi_gereken:
