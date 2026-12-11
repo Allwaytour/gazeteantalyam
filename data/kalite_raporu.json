@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-01T01:48:59+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-01T02:19:19+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7022,17 +7007,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-11T03:10:59+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-09T09:36:47+03:00",
-   "baslik": "Antalya iş dünyasından Bakan Ersoy'a ziyaret",
-   "dosya": "20261208-antalya-is-dunyasindan-bakan-ersoya-ziyaret-7b78d.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-09T10:06:29+03:00",
    "baslik": "ABD'den İran yaptırımları: Antalya bağlantılı rus vatandaşı listede",
@@ -12176,6 +12166,14 @@
    "tarih": "2026-12-11T02:41:19+03:00",
    "baslik": "Bakanlardan Antalya'daki köprülü kavşak projelerine övgü",
    "dosya": "20261210-bakanlardan-antalyadaki-koprulu-kavsak-projelerine-ovgu-ef302.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-11T03:11:14+03:00",
+   "baslik": "Manavgat'ta evsel katı atık bedeli incelemeye alındı",
+   "dosya": "20261210-manavgatta-evsel-kati-atik-bedeli-incelemeye-alindi-6adc6.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
