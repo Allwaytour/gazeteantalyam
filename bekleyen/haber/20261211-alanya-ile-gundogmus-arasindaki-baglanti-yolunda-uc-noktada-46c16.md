@@ -41,8 +41,8 @@ kaynak: Manşet Alanya
 kaynak_url: https://www.mansetalanya.com/alanya-gundogmus-yolunda-ulasima-kapatma-3-noktada-gecis-yasaklandi
 bekleme:
   ilk: '2026-12-11T18:16:39+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T00:16:39+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T06:16:39+03:00'
   brief:
     ana_konu: Alanya-Gündoğmuş yolunun ulaşıma kapatılması
     olmasi_gereken:
