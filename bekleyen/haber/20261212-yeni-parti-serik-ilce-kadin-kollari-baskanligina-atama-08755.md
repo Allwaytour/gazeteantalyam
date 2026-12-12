@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalya-serikin-yeni-baskani-belli-oldu-serik-ilce-kadin-kollari-baskani-kim
 bekleme:
   ilk: '2026-12-12T15:15:14+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T17:15:14+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T21:15:14+03:00'
   brief:
     ana_konu: Yeni Parti Serik Ilce Kadin Kollari Baskanligina yapilan atama
     olmasi_gereken:

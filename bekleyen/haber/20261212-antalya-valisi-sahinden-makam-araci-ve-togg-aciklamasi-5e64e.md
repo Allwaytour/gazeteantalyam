@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-valisi-sahinden-togg-sorusu-uzerine-dikkat-ceken-yanit/391192
 bekleme:
   ilk: '2026-12-12T11:44:39+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T17:44:39+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T23:44:39+03:00'
   brief:
     ana_konu: Antalya Valisi Hulusi Şahin'in makam aracı ve Togg açıklaması yaptığı toplantı.
     olmasi_gereken:
