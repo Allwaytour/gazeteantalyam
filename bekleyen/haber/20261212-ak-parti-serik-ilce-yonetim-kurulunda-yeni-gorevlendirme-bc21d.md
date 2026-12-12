@@ -42,8 +42,8 @@ kaynak: Serik Postası Gazetesi
 kaynak_url: https://serikpostasi.com/haber/ak-parti-serik-ilce-yonetiminde-yeni-gorevlendirme-9479
 bekleme:
   ilk: '2026-12-12T23:45:06+03:00'
-  deneme: 0
-  sonraki: '2026-12-13T01:45:06+03:00'
+  deneme: 1
+  sonraki: '2026-12-13T05:45:06+03:00'
   brief:
     ana_konu: Ak Parti Serik İlçe Yönetim Kurulu'nda yeni görevlendirme yapılması.
     olmasi_gereken:

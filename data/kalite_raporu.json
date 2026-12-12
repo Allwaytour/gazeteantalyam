@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-03T01:23:23+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-03T01:53:16+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7020,57 +7007,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-13T02:14:51+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 3,
+   "kaynak": {
+    "kurum": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 10.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T20:23:12+03:00",
-   "baslik": "Alanya Belediyesi bünyesinde Yerel Eşitlik Birimi kuruldu",
-   "dosya": "20261210-alanya-belediyesi-bunyesinde-yerel-esitlik-birimi-kuruldu-9a8f6.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-10T20:23:12+03:00",
-   "baslik": "Alanya'da yerel eşitlik için eylem planı hazırlıkları sürüyor",
-   "dosya": "20261210-alanyada-yerel-esitlik-icin-eylem-plani-hazirliklari-suruyor-78f64.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-10T20:23:12+03:00",
-   "baslik": "Antalya Esnaf ve Sanatkarlar Odalar Birliği'ne nezaket ziyareti",
-   "dosya": "20261210-antalya-esnaf-ve-sanatkarlar-odalar-birligine-nezaket-4bd98.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-10T20:23:12+03:00",
-   "baslik": "Antalya'da oto galeriye silahlı saldırının davasında 5 tahliye",
-   "dosya": "20261210-antalyada-oto-galeriye-silahli-saldirinin-davasinda-5-76321.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-10T20:23:12+03:00",
-   "baslik": "Bakanlardan Antalya'daki köprülü kavşak projelerine övgü",
-   "dosya": "20261210-bakanlardan-antalyadaki-koprulu-kavsak-projelerine-ovgu-ef302.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-10T20:45:17+03:00",
-   "baslik": "Alanya Belediyesi bünyesinde Yerel Eşitlik Birimi kuruldu",
-   "dosya": "20261210-alanya-belediyesi-bunyesinde-yerel-esitlik-birimi-kuruldu-9a8f6.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-10T20:45:17+03:00",
    "baslik": "Alanya'da yerel eşitlik için eylem planı hazırlıkları sürüyor",
@@ -12265,6 +12219,70 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 07:16)"
+  },
+  {
+   "tarih": "2026-12-13T02:15:09+03:00",
+   "baslik": "Döşemealtı halıları dijital dünyada sergileniyor",
+   "kaynak": "Türkiye Turizm",
+   "kaynak_url": "https://www.turkiyeturizm.com/asirlik-dosemealti-halilari-dijital-dunyaya-tasindi-82312h.htm",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261212-dosemealti-halilari-dijital-dunyada-sergileniyor-9f686.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "420ef09cb178f9a2",
+    "puan": 10,
+    "gerekce": "Haberin konusunu, dijital sergileme teknolojisini ve Döşemealtı halısı desenlerini birebir ve en doğru şekilde yansıtmaktadır.",
+    "gorunen": "Dijital sergi alanında Döşemealtı halısı desenleri yansıtılmış duvar önünde inceleme yapan iki kişi.",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-13T02:16:09+03:00",
+   "baslik": "AK Parti Serik İlçe Yönetim Kurulu'nda yeni görevlendirme",
+   "dosya": "20261212-ak-parti-serik-ilce-yonetim-kurulunda-yeni-gorevlendirme-bc21d.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 05:45)"
+  },
+  {
+   "tarih": "2026-12-13T02:16:09+03:00",
+   "baslik": "Antalya milletvekili Poyraz'dan TBMM'deki ticari tartışmaya tepki",
+   "dosya": "20261212-antalya-milletvekili-poyrazdan-tbmmdeki-ticari-tartismaya-792ae.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-13T02:16:09+03:00",
+   "baslik": "Antalya valisi Şahin'den iş dünyasına değişim ve ahlak vurgusu",
+   "dosya": "20261212-antalya-valisi-sahinden-is-dunyasina-degisim-ve-ahlak-63ff7.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-13T02:16:09+03:00",
+   "baslik": "Antalya'da gecelik turizm geliri 107 dolara yükseldi",
+   "dosya": "20261212-antalyada-gecelik-turizm-geliri-107-dolara-yukseldi-c4932.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 07:48)"
+  },
+  {
+   "tarih": "2026-12-13T02:16:09+03:00",
+   "baslik": "Antalya'da üniversite öğrencilerine meslekleri yerinde tanıma fırsatı",
+   "dosya": "20261212-antalyada-universite-ogrencilerine-meslekleri-yerinde-tanima-3a18f.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }

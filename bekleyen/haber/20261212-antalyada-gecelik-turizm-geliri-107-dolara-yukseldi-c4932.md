@@ -42,8 +42,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/antalyada-gecelik-turizm-geliri-107-dolara-cikti-cop31-etkisi
 bekleme:
   ilk: '2026-12-12T19:48:43+03:00'
-  deneme: 1
-  sonraki: '2026-12-13T01:48:43+03:00'
+  deneme: 2
+  sonraki: '2026-12-13T07:48:43+03:00'
   brief:
     ana_konu: Antalya'da turizm gelirlerinin artması ve şehir otellerinin tercih edilmesi
     olmasi_gereken:
