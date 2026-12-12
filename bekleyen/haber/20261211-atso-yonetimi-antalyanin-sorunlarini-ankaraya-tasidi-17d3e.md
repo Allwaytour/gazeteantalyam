@@ -43,8 +43,8 @@ kaynak: Ekonomi Gazetesi
 kaynak_url: https://www.ekonomigazetesi.com/sehirler/atso-antalyanin-kronik-sorunlarini-ankaraya-tasidi-94291
 bekleme:
   ilk: '2026-12-11T21:13:23+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T03:13:23+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T09:13:23+03:00'
   brief:
     ana_konu: ATSO heyetinin Kültür ve Turizm Bakanı Mehmet Nuri Ersoy ile gerçekleştirdiği görüşme.
     olmasi_gereken:
