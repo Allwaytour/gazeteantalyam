@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-02T15:22:32+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-02T15:52:35+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7026,41 +7013,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-12T16:44:14+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T11:11:06+03:00",
-   "baslik": "Alanya Kent Konseyi'nde 2027 vizyonu ve yapay zeka adımı",
-   "dosya": "20261209-alanya-kent-konseyinde-2027-vizyonu-ve-yapay-zeka-adimi-afc7d.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-10T11:11:06+03:00",
-   "baslik": "Alanya Turizm Master Planı için çalışmalar hız kazandı",
-   "dosya": "20261209-alanya-turizm-master-plani-icin-calismalar-hiz-kazandi-ffb97.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-10T11:11:06+03:00",
-   "baslik": "Antalya, Türkiye'nin en uzun taksi yolculuğuna ve bahşiş şampiyonluğuna ev sahipliği yaptı",
-   "dosya": "20261209-antalya-turkiyenin-en-uzun-taksi-yolculuguna-ve-bahsis-89461.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-10T11:11:06+03:00",
-   "baslik": "Antalya'nın emektar hekimleri geleneksel kahvaltıda buluştu",
-   "dosya": "20261209-antalyanin-emektar-hekimleri-geleneksel-kahvaltida-bulustu-088c9.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-10T11:11:06+03:00",
    "baslik": "Antalyaspor'da ekonomik seferberlik: Yönetim kaynak arayışında",
@@ -12445,6 +12413,74 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 19:48)"
+  },
+  {
+   "tarih": "2026-12-12T16:44:36+03:00",
+   "baslik": "Finike'de sosyal medyadaki hakaret paylaşımı şüphelisi tutuklandı",
+   "kaynak": "Canlı Gaste",
+   "kaynak_url": "https://www.canligaste.com/bozdag-in-hatirasina-hakaretten-finike-de-supheli-tutuklandi/970390/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-finikede-sosyal-medyadaki-hakaret-paylasimi-suphelisi-cb9e9.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-12T16:44:57+03:00",
+   "baslik": "Akdeniz Üniversitesi Rektörü Özkan'dan Kıbrıs'ta kadınlara değişim çağrısı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/akdeniz-universitesi-rektoru-prof-dr-ozkandan-kibrista-kadinlara-cagri-degisimin-on-saflarinda-yer-almalilar/391218",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-akdeniz-universitesi-rektoru-ozkandan-kibrista-kadinlara-4a87b.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-12T16:45:13+03:00",
+   "baslik": "Barut Hotels'in kurucusu Ali İhsan Barut yaşamını yitirdi",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/turk-turizminin-aci-kaybi-barut-otellerinin-kurucusu-ali-ihsan-barut-hayatini-kaybetti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin:  \n\n → \n\n",
+     "metin:  \n\n → \n\n"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-barut-hotelsin-kurucusu-ali-ihsan-barut-yasamini-yitirdi-b962d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-12T16:45:31+03:00",
+   "baslik": "Milletvekili Cavit Arı'dan yerli üretim ve millî ekonomi vurgusu",
+   "dosya": "20261212-milletvekili-cavit-aridan-yerli-uretim-ve-milli-ekonomi-a6fbd.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:16)"
   }
  ]
 }

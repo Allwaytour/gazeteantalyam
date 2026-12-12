@@ -41,8 +41,8 @@ kaynak: Avrupa Gazete
 kaynak_url: https://www.avrupagazete.co.uk/yeni-parti-antalya-milletvekili-av-cavit-ari-yerli-mali-bilinci-her-yerde-artirilmalidir
 bekleme:
   ilk: '2026-12-12T14:16:13+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T16:16:13+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T20:16:13+03:00'
   brief:
     ana_konu: Milletvekili Cavit Arı'nın yerli üretim ve milli ekonomi açıklaması
     olmasi_gereken:
