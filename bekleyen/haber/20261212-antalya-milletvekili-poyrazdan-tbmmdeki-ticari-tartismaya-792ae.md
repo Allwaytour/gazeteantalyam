@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalya-milletvekilinden-ak-parti-ve-dem-partiye-ikonik-gonderme
 bekleme:
   ilk: '2026-12-12T13:46:02+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T15:46:02+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T19:46:02+03:00'
   brief:
     ana_konu: İYİ Parti Antalya Milletvekili Uğur Poyraz'ın Meclis'teki açıklamaları
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - TBMM kürsü
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 23 column 7 (char 551)'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797070680
 ---
 Türkiye Büyük Millet Meclisi Genel Kurulu'nda Ticaret Bakanlığı'nın bütçe görüşmeleri sırasında, İsrail'le ticaret iddiaları nedeniyle milletvekilleri arasında tartışma ve gerginlik yaşandı. Bütçe sunumu esnasında ortaya atılan iddialar üzerine iki parti milletvekilleri arasında tansiyon yükseldi. Yaşanan bu olay siyaset sahnesinde farklı değerlendirmelere neden oldu.
