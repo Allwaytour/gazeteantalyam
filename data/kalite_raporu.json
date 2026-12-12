@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-02T17:52:50+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-02T18:22:59+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7028,76 +7013,30 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-12T19:14:25+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Ege ve Akdeniz'in sanat eserleri Antalya'da sanatseverlerle buluştu",
+     "kaynak": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/yerel-haberler/antalya/egeden-akdenize-sanat-eserleri-sergilendi-2999256"
+    }
+   ],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T13:41:46+03:00",
-   "baslik": "Alanya halinde salatalık fiyatı doksan liraya dayandı",
-   "dosya": "20261210-alanya-halinde-salatalik-fiyati-doksan-liraya-dayandi-617ed.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-10T13:41:46+03:00",
-   "baslik": "Alanya'da iki tonu aşkın son kullanma tarihi geçmiş et ele geçirildi",
-   "dosya": "20261210-alanyada-iki-tonu-askin-son-kullanma-tarihi-gecmis-et-ele-6d1e7.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-10T14:10:34+03:00",
-   "baslik": "Bakanlardan Antalya'daki köprülü kavşak projelerine övgü",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/iki-bakandan-kavsak-ovgusu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261210-bakanlardan-antalyadaki-koprulu-kavsak-projelerine-ovgu-ef302.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-10T14:12:08+03:00",
-   "baslik": "Antalya'da mimarlara yönelik iki önemli etkinlik düzenlenecek",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-mimarlar-icin-iki-onemli-bulusma-iste-etkinlik-takvimi/391043",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261210-antalyada-mimarlara-yonelik-iki-onemli-etkinlik-duzenlenecek-cf009.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "03de0279249bf2c7",
-    "puan": 7,
-    "gerekce": "Mimarlık öğrencileri ve mesleki sergi/çalışma alanını doğrudan gösteriyor, haberle uyumlu.",
-    "gorunen": "Mimarlık proje sergi alanı ve çalışma masaları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-10T14:12:23+03:00",
-   "baslik": "Adlıhan Dere'den yerli üretim ve mahalle esnafı çağrısı",
-   "dosya": "20261210-adlihan-dereden-yerli-uretim-ve-mahalle-esnafi-cagrisi-dd5f3.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
   {
    "tarih": "2026-12-10T14:39:39+03:00",
    "baslik": "Antalyaspor'da yönetim krizi: Haysiyet ve Sicil Kurulu istifa etti",
@@ -12395,6 +12334,105 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 22:44)"
+  },
+  {
+   "tarih": "2026-12-12T19:14:39+03:00",
+   "baslik": "Antalya'da İçişleri Bakanlığı personel alımı başvuruları uzatıldı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-is-arayanlar-dikkat-basvuru-suresi-uzatildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261212-antalyada-icisleri-bakanligi-personel-alimi-basvurulari-8f9c7.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "dcc65e63c692e6bb",
+    "puan": 8,
+    "gerekce": "Personel alımı ve başvuru haberine uygun, çalışma masası ve bilgisayar temasını doğrudan yansıtmaktadır.",
+    "gorunen": "Ahşap masada dizüstü bilgisayar kullanan bir kişinin elleri",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-12T19:15:54+03:00",
+   "baslik": "Ege ve Akdeniz'in sanat eserleri Antalya'da sanatseverlerle buluştu",
+   "kaynak": "DHA | Demirören Haber Ajansı",
+   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/egeden-akdenize-sanat-eserleri-sergilendi-2999256",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261212-ege-ve-akdenizin-sanat-eserleri-antalyada-sanatseverlerle-34248.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "02ac1d72f68c4be6",
+    "puan": 8,
+    "gerekce": "Sergi salonunu, tabloları ve heykelleri net şekilde gösteriyor, habere çok uygun.",
+    "gorunen": "Sanat galerisinde tabloları inceleyen bir ziyaretçi",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-12T19:16:09+03:00",
+   "baslik": "Kemerli yıldız kız basketbolcular il üçüncüsü oldu",
+   "kaynak": "Kemer Gözcü Gazetesi",
+   "kaynak_url": "https://www.kemergozcu.com/haber/kemerin-yildiz-kizlari-il-ucuncusu-oldu-33228.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-kemerli-yildiz-kiz-basketbolcular-il-ucuncusu-oldu-d9873.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-12T19:16:49+03:00",
+   "baslik": "Kemer'de Mustafa Ertuğrul Aker anısına sportif etkinlikler düzenlendi",
+   "kaynak": "Kemer Gözcü Gazetesi",
+   "kaynak_url": "https://www.kemergozcu.com/haber/kemerde-109-yillik-kahramanlik-destanina-sporla-saygi-33227.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261212-kemerde-mustafa-ertugrul-aker-anisina-sportif-etkinlikler-8bc0b.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "02f6ad6ededa1f0b",
+    "puan": 8,
+    "gerekce": "Öğrencileri ve spor sahasını gösteren uygun bir etkinlik fotoğrafı.",
+    "gorunen": "Atletizm pistinde koşan sporcu öğrenciler.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-12T19:17:02+03:00",
+   "baslik": "Batı Akdeniz heyetinden brüksel'de ihracat ve vize teması",
+   "dosya": "20261212-bati-akdeniz-heyetinden-brukselde-ihracat-ve-vize-temasi-e581c.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:15)"
   }
  ]
 }
