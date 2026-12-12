@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-02T21:23:11+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 2,
-   "karantina": 0,
-   "gorsel_yok": 4,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-12-02T21:52:59+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7020,60 +7005,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-12T22:14:34+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T16:42:57+03:00",
-   "baslik": "Antalya'nın turizm projeleri ve çözüm bekleyen sorunları Ankara'da ele alındı",
-   "kaynak": "Turizm Ajansı",
-   "kaynak_url": "https://www.turizmajansi.com/haber/turizmin-gozdesi-antalya-da-dikkat-ceken-projeler-donemi-basliyor-h75051",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261210-antalyanin-turizm-projeleri-ve-cozum-bekleyen-sorunlari-1a43d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-10T16:45:18+03:00",
-   "baslik": "Antalyaspor'da yönetim krizi: Haysiyet ve Sicil Kurulu istifa etti",
-   "dosya": "20261210-antalyasporda-yonetim-krizi-haysiyet-ve-sicil-kurulu-istifa-890c2.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:39)"
-  },
-  {
-   "tarih": "2026-12-10T17:09:35+03:00",
-   "baslik": "Meteorolojiden Antalya ve çevre iller için kuvvetli yağış uyarısı",
-   "kaynak": "Afyon Star Haber",
-   "kaynak_url": "https://www.afyonstarhaber.com/mgm-den-mugla-antalya-ve-konya-icin-kuvvetli-yagis-uyarisi/412488/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261210-meteorolojiden-antalya-ve-cevre-iller-icin-kuvvetli-yagis-ef024.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "2f153f681252ecd9",
-    "puan": 8,
-    "gerekce": "Brief'teki yağmurlu hava ve bulutlu gökyüzü tanımına tam uyuyor, okuru yanıltmıyor.",
-    "gorunen": "Karanlık bulutlar ve sağanak yağış manzarası",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-10T17:12:42+03:00",
    "baslik": "Antalya'da tarımsal üretim ve atık yönetimi için iş birliği adımı",
@@ -12293,6 +12242,49 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 03:15)"
+  },
+  {
+   "tarih": "2026-12-12T22:14:49+03:00",
+   "baslik": "Gazipaşa seferini yapan yolcu uçağı Antalya'ya iniş yaptı",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/gazipasa-ucagi-olumsuz-hava-kosullari-nedeniyle-antalyaya-indi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: yaǡış → yağış",
+     "metin: görülüş → görüş"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261212-gazipasa-seferini-yapan-yolcu-ucagi-antalyaya-inis-yapti-1593e.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "c9890155051d71d4",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan olumsuz hava koşullarını ve yolcu uçağını çok iyi temsil ediyor.",
+    "gorunen": "bulutlu ve karanlık havada uçuş yapan yolcu uçağı",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-12T22:15:06+03:00",
+   "baslik": "Antalya'da gecelik turizm geliri 107 dolara yükseldi",
+   "dosya": "20261212-antalyada-gecelik-turizm-geliri-107-dolara-yukseldi-c4932.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:48)"
+  },
+  {
+   "tarih": "2026-12-12T22:15:06+03:00",
+   "baslik": "Gündoğmuş heyetinden Alanya'nın il olması gündemiyle ziyaret",
+   "dosya": "20261212-gundogmus-heyetinden-alanyanin-il-olmasi-gundemiyle-ziyaret-ff8cd.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:45)"
   }
  ]
 }
