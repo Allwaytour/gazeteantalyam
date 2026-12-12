@@ -45,8 +45,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyanin-2027-ticaret-ve-sanayi-vizyonu-antgiad-panelinde-ele-alindi/391193
 bekleme:
   ilk: '2026-12-12T18:45:21+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T20:45:21+03:00'
+  deneme: 1
+  sonraki: '2026-12-13T00:45:21+03:00'
   brief:
     ana_konu: Antalya'nın ticaret ve sanayi vizyonunun ele alındığı ekonomi paneli
     olmasi_gereken:

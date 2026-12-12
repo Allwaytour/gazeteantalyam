@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antgiaddan-antalyaya-buyuk-mujde-2028de-is-dunyasinin-kalbi-kentte-atacak/391188
 bekleme:
   ilk: '2026-12-12T18:45:45+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T20:45:45+03:00'
+  deneme: 1
+  sonraki: '2026-12-13T00:45:45+03:00'
   brief:
     ana_konu: ANTGİAD üye toplantısı ve paneli
     olmasi_gereken:

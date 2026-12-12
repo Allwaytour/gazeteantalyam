@@ -40,8 +40,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/gazipasada-korkutan-kaza-otomobil-dereye-savruldu
 bekleme:
   ilk: '2026-12-12T15:16:00+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T21:16:00+03:00'
+  deneme: 2
+  sonraki: '2026-12-13T03:16:00+03:00'
   brief:
     ana_konu: Gazipaşa'da otomobilin dereye uçmasıyle sonuçlanan trafik kazası.
     olmasi_gereken:
