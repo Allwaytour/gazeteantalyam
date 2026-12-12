@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/kemer/necati-baskan-gecerse-biz-de-geceriz-kemerde-ak-partiye-4lu-transfer-iddiasi/391235
 bekleme:
   ilk: '2026-12-12T18:44:39+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T20:44:39+03:00'
+  deneme: 1
+  sonraki: '2026-12-13T00:44:39+03:00'
   brief:
     ana_konu: Kemer Belediye Başkanı Necati Topaloğlu'nun parti değişikliği iddiası
     olmasi_gereken:

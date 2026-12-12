@@ -42,8 +42,8 @@ kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/antalya-da-yeni-evli-cifti-kaza-ayirdi/579313/
 bekleme:
   ilk: '2026-12-12T18:44:52+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T20:44:52+03:00'
+  deneme: 1
+  sonraki: '2026-12-13T00:44:52+03:00'
   brief:
     ana_konu: Antalya-Konya kara yolunda iki otomobilin çarpışmasıyla sonuçlanan trafik kazası
     olmasi_gereken:

@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-02T19:53:04+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 8
-  },
-  {
    "tarih": "2026-12-02T20:22:52+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7024,73 +7009,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-12T20:44:34+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T15:10:54+03:00",
-   "baslik": "Yeni Parti Antalya'da esnaf ve vatandaşlarla bir araya geldi",
-   "dosya": "20261210-yeni-parti-antalyada-esnaf-ve-vatandaslarla-bir-araya-geldi-1b315.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:09)"
-  },
-  {
-   "tarih": "2026-12-10T15:39:36+03:00",
-   "baslik": "Antalya'da kazada ölen genç motokurye son yolculuğuna uğurlandı",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/hayatini-kaybeden-genc-motokurye-meslektaslari-tarafindan-son-yolculuguna-ugurlandi-119548104",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261210-antalyada-kazada-olen-genc-motokurye-son-yolculuguna-50958.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "635f2d89660dd91d",
-    "puan": 7,
-    "gerekce": "Motosiklet ve polis temasını net şekilde yansıtıyor, haberi destekler nitelikte.",
-    "gorunen": "Motosiklet üzerinde polis kaskı ve ön camda POLICE yazısı",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-10T15:40:32+03:00",
-   "baslik": "Gazipaşa'da ata tohumu Karakılçık buğdayı toprakla buluştu",
-   "kaynak": "Alanya Gazetesi",
-   "kaynak_url": "https://www.alanyagazetesi.com.tr/gazipasa-belediyesi-ata-tohumu-karakilcik-bugdayini-toprakla-bulusturdu-4476",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261210-gazipasada-ata-tohumu-karakilcik-bugdayi-toprakla-bulustu-98aa9.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "ba8f500990684d60",
-    "puan": 8,
-    "gerekce": "Tohum ekimi ve buğday temasına çok uygun, okuru yanıltmıyor.",
-    "gorunen": "Kese kâğıdından buğday tohumu döken el.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-10T15:41:21+03:00",
-   "baslik": "Antalya Esnaf ve Sanatkarlar Odalar Birliği'ne nezaket ziyareti",
-   "dosya": "20261210-antalya-esnaf-ve-sanatkarlar-odalar-birligine-nezaket-4bd98.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:40)"
-  },
   {
    "tarih": "2026-12-10T15:41:21+03:00",
    "baslik": "Antalya'da oto galeriye silahlı saldırının davasında 5 tahliye",
@@ -12362,6 +12296,51 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:44)"
+  },
+  {
+   "tarih": "2026-12-12T20:44:48+03:00",
+   "baslik": "İMO Antalya'dan onur gecesi: İnşaat mühendisleri günah keçisi ilan edildi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/imo-antalya-subesinden-meslekte-25-40-50-ve-60-yil-onur-gecesi-insaat-muhendisleri-gunah-kecisi-ilan-edildi/391241",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin:   → '"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-imo-antalyadan-onur-gecesi-insaat-muhendisleri-gunah-kecisi-9e5cf.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-12T20:45:00+03:00",
+   "baslik": "Antalya'da iki otomobil çarpıştı: Yeni evli çiftten acı haber geldi",
+   "dosya": "20261212-antalyada-iki-otomobil-carpisti-yeni-evli-ciftten-aci-haber-027c7.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:44)"
+  },
+  {
+   "tarih": "2026-12-12T20:45:00+03:00",
+   "baslik": "Kemer belediye başkanı Necati Topaloğlu'nun AK Parti'ye geçeceği öne sürüldü",
+   "dosya": "20261212-kemer-belediye-baskani-necati-topaloglunun-ak-partiye-bbec0.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:44)"
+  },
+  {
+   "tarih": "2026-12-12T20:45:00+03:00",
+   "baslik": "Milletvekili Cavit Arı'dan yerli üretim ve millî ekonomi vurgusu",
+   "dosya": "20261212-milletvekili-cavit-aridan-yerli-uretim-ve-milli-ekonomi-a6fbd.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:16)"
   }
  ]
 }
