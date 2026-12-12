@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/manavgatta-29-atm-alani-ihaleye-cikiyor
 bekleme:
   ilk: '2026-12-12T14:47:00+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T16:47:00+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T20:47:00+03:00'
   brief:
     ana_konu: Manavgat'ta ATM alanları kiralama ihalesi
     olmasi_gereken:
@@ -62,7 +62,7 @@ bekleme:
     - bankamatik
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'görüntü puanlaması yapılamadı: HTTPSConnectionPool(host=''generativelanguage.googleapis.com'', port=443): Read timed out. (read timeout=120)'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797074760
 ---
 Antalya'nın Manavgat ilçesinde belediyeye ait yirmi dokuz adet ATM alanı, açık teklif usulüyle gerçekleştirilecek kiralama ihalesiyle işletmeye açılacak. Belediye tarafından duyurulan kiralama süreci üç yılı kapsayacak ve ihale işlemleri 30 Aralık 2026 tarihinde Manavgat Belediyesi Side Ek Hizmet Binası'nda yapılacak.

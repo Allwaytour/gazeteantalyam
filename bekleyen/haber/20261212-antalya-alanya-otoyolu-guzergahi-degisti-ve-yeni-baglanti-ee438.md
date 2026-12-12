@@ -40,8 +40,8 @@ kaynak: Haber Gündemim
 kaynak_url: https://www.habergundemim.com/antalya-alanya-otoyolu-guzergahi-degisti-yeni-baglanti-yollari-belli-oldu-7984302
 bekleme:
   ilk: '2026-12-12T11:14:31+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T17:14:31+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T23:14:31+03:00'
   brief:
     ana_konu: Antalya-Alanya Otoyolu güzergah değişikliği
     olmasi_gereken:
