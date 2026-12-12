@@ -43,8 +43,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalyaspor-seriye-bagladi-akreplerden-7-puanlik-cikis
 bekleme:
   ilk: '2026-12-11T22:44:01+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T04:44:01+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T10:44:01+03:00'
   brief:
     ana_konu: Antalyaspor'un Manisa FK galibiyeti
     olmasi_gereken:

@@ -43,8 +43,8 @@ kaynak: Mersin Haber
 kaynak_url: https://www.mersinhaber.com/haber-antalyada-nestor-el-maestro-galibiyetlerin-gelecegine-inaniyoruz/874255
 bekleme:
   ilk: '2026-12-11T22:43:47+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T04:43:47+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T10:43:47+03:00'
   brief:
     ana_konu: Teknik direktörün maç sonu basın toplantısı
     olmasi_gereken:

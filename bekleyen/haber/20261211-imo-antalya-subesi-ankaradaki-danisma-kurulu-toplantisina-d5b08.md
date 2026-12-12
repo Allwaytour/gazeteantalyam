@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/imo-antalya-50-donem-2-danisma-kurulu-ankarada-toplandi/391173
 bekleme:
   ilk: '2026-12-11T22:44:23+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T04:44:23+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T10:44:23+03:00'
   brief:
     ana_konu: İnşaat Mühendisleri Odası'nın Ankara'daki danışma kurulu toplantısı.
     olmasi_gereken:
