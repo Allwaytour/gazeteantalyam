@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-02T13:52:28+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-02T14:22:29+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7028,33 +7013,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.25,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-12T15:14:08+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T10:08:50+03:00",
-   "baslik": "Manavgat'ta galericiler mesleki yeterlilik sınavına girdi",
-   "dosya": "20261209-manavgatta-galericiler-mesleki-yeterlilik-sinavina-girdi-aefb2.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-10T10:08:50+03:00",
-   "baslik": "Muratpaşa Belediye Meclisi'nde siyasi hareketlilik: Ercan Akbulut AK Parti'ye geçiyor",
-   "dosya": "20261209-muratpasa-belediye-meclisinde-siyasi-hareketlilik-ercan-ab751.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-10T10:08:50+03:00",
-   "baslik": "Turhan Faruk Tuncer'den tarım sektörü için acil destek çağrısı",
-   "dosya": "20261209-turhan-faruk-tuncerden-tarim-sektoru-icin-acil-destek-dc96c.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-10T10:38:43+03:00",
    "baslik": "Antalya, Türkiye'nin en uzun taksi yolculuğuna ve bahşiş şampiyonluğuna ev sahipliği yaptı",
@@ -12395,6 +12369,66 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-12T15:14:29+03:00",
+   "baslik": "Yeni Parti Serik İlçe Kadın Kolları Başkanlığına atama yapıldı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalya-serikin-yeni-baskani-belli-oldu-serik-ilce-kadin-kollari-baskani-kim",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Ilce → İlçe",
+     "spot: Ilce → İlçe",
+     "metin: layik → layık",
+     "metin: hesabi → hesabı",
+     "metin: uzerinden → üzerinden",
+     "metin: Ilce → İlçe",
+     "metin: basarili → başarılı",
+     "metin: Ibrahim → İbrahim",
+     "metin: baskan → başkan",
+     "metin: basari → başarı"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-yeni-parti-serik-ilce-kadin-kollari-baskanligina-atama-08755.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-12T15:15:54+03:00",
+   "baslik": "Gazipaşa'da otomobil dereye uçtu: 2 yaralı",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/gazipasada-korkutan-kaza-otomobil-dereye-savruldu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: hakimiyetini → hâkimiyetini",
+     "metin: mýahaleleri → müdahaleleri"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-gazipasada-otomobil-dereye-uctu-2-yarali-928cc.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 12 column 7 (char 292)"
+   }
+  },
+  {
+   "tarih": "2026-12-12T15:16:31+03:00",
+   "baslik": "Batı Akdeniz heyetinden brüksel'de ihracat ve vize teması",
+   "dosya": "20261212-bati-akdeniz-heyetinden-brukselde-ihracat-ve-vize-temasi-e581c.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 19:15)"
   }
  ]
 }

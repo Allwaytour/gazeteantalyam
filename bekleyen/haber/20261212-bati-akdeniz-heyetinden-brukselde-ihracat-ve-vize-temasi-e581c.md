@@ -42,8 +42,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/baib-heyeti-ab-yetkililerine-yas-meyve-sebze-ihracatindaki-sorunlari-aktardi-119549957
 bekleme:
   ilk: '2026-12-12T13:15:42+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T15:15:42+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T19:15:42+03:00'
   brief:
     ana_konu: Batı Akdeniz İhracatçılar Birliği heyetinin Brüksel'deki temasları
     olmasi_gereken:
