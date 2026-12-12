@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-02T23:23:07+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 3,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 8
-  },
-  {
    "tarih": "2026-12-02T23:53:18+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7022,25 +7007,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-13T00:14:41+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T19:15:19+03:00",
-   "baslik": "Mhp'li Türkdoğan'dan Alanya Belediyesi'nin borç açıklamasına tepki",
-   "dosya": "20261210-mhpli-turkdogandan-alanya-belediyesinin-borc-aciklamasina-52a34.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:14)"
-  },
-  {
-   "tarih": "2026-12-10T19:15:19+03:00",
-   "baslik": "Turizm birikimi Türkiye'nin gücü olmalı",
-   "dosya": "20261210-turizm-birikimi-turkiyenin-gucu-olmali-6ca25.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:40)"
-  },
   {
    "tarih": "2026-12-10T19:15:19+03:00",
    "baslik": "Yeni Parti Antalya'da esnaf ve vatandaşlarla bir araya geldi",
@@ -12276,6 +12258,32 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 05:44)"
+  },
+  {
+   "tarih": "2026-12-13T00:15:03+03:00",
+   "baslik": "Profesyonel otel yöneticileri Antalya'daki gala gecesinde bir araya geldi",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/profesyonel-otel-yoneticileri-antalyada-gala-gecesinde-bulustu-119550418",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "baslik: metin Türkçe karaktersiz"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261212-profesyonel-otel-yoneticileri-antalyadaki-gala-gecesinde-bir-1eb6f.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-13T00:15:26+03:00",
+   "baslik": "Antalya'da cezaevinde hayatını kaybeden gencin annesinden iddialar",
+   "dosya": "20261212-antalyada-cezaevinde-hayatini-kaybeden-gencin-annesinden-6c1e9.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
