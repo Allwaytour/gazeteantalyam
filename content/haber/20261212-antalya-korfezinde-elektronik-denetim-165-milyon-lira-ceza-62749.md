@@ -2,8 +2,6 @@
 title: 'Antalya Körfezi''nde elektronik denetim: 165 milyon lira ceza'
 date: '2026-12-12T13:57:41+03:00'
 ozet: Antalya Büyükşehir Belediyesi, körfezde yürüttüğü teknolojik denetimlerle deniz kirliliğinin önüne geçmeye çalışıyor.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler:
@@ -14,24 +12,31 @@ gorsel_sinif: deniz
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Açık denizde seyreden balıkçı teknesi ve etrafındaki kuşlar
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Deniz ve gemi unsurlarını içerdiği için haberi kısmen destekliyor, ancak özel olarak sahil denetim botunu yansıtmıyor.'
+  surum: b2
   konu_imza: 84148e70bbbc
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/ee5bf679d8f01d15.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Deniz ve gemi unsurlarını içerdiği için haberi kısmen destekliyor, ancak özel olarak sahil denetim botunu yansıtmıyor.
+    tarih: '2026-12-12T16:16:08+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,34 +44,9 @@ otomatik: true
 yz: true
 kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-korfezi-24-saat-izleniyor-gemilere-165-milyon-tl-ceza/391207
-bekleme:
-  ilk: '2026-12-12T14:15:20+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T16:15:20+03:00'
-  brief:
-    ana_konu: Antalya Körfezi'nde yürütülen deniz denetimleri.
-    olmasi_gereken:
-    - deniz
-    - sahil
-    - denetim botu
-    varliklar:
-    - ad: Antalya Büyükşehir Belediyesi
-      tur: kurum
-    - ad: Antalya Körfezi
-      tur: mekan
-    kacinilacaklar:
-    - aşırı kirlilik
-    - çöp dağları
-    sorgular_en:
-    - patrol boat sea Antalya
-    - mediterranean coast view
-    sorgular_tr:
-    - Antalya Körfezi deniz
-    - sahil denetim botu
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797073061
+gorsel: /images/haber-gorsel/ee5bf679d8f01d15.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya Büyükşehir Belediyesi, deniz ekosisteminin korunması amacıyla Antalya Körfezi'ndeki denetim faaliyetlerini kesintisiz olarak sürdürüyor. Çalışmalar kapsamında Elektronik Gemi Denetim Sistemi (EGDS) kullanılarak körfez günün her saati kontrol altında tutuluyor. Termal kameralar ve gelişmiş görüntüleme teknolojileriyle desteklenen sistem sayesinde, gemilerin hareketleri anlık olarak izleniyor ve olası kirlilik durumlarına hızlıca müdahale ediliyor.
 

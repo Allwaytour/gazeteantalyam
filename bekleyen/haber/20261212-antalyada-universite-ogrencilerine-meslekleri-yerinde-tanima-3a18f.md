@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/egitim/antalya-iskurdan-universitelilere-meslekleri-yerinde-tanima-firsati/391199
 bekleme:
   ilk: '2026-12-12T13:48:05+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T15:48:05+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T19:48:05+03:00'
   brief:
     ana_konu: Antalya'da üniversite öğrencilerine yönelik düzenlenen mesleki rehberlik ve kariyer programı.
     olmasi_gereken:
@@ -69,7 +69,7 @@ bekleme:
     - kariyer günü öğrenciler
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797068617
 ---
 Antalya Çalışma ve İş Kurumu İl Müdürlüğü (İŞKUR), üniversite öğrencilerinin teorik birikimlerini iş yaşamındaki pratik uygulamalarla buluşturmak amacıyla mesleki rehberlik faaliyetleri gerçekleştirdi. Ulusal Staj Programı çerçevesinde eylül, ekim ve kasım aylarında hayata geçirilen etkinlikler altı hafta sürdü. Psikoloji, psikolojik danışmanlık ve rehberlik, sosyoloji, sosyal hizmet ile çalışma ekonomisi ve endüstri ilişkileri bölümlerinde okuyan çok sayıda öğrenci, farklı kurumları ziyaret ederek meslekleri yerinde gözlemleme şansı yakaladı.
