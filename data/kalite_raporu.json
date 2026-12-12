@@ -1,22 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-02T12:22:07+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1,
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-02T12:52:26+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7028,57 +7012,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-12T13:43:57+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T08:08:31+03:00",
-   "baslik": "Antalya-Konya yolundaki iyileştirme çalışmaları için şantiye kuruldu",
-   "dosya": "20261209-antalya-konya-yolundaki-iyilestirme-calismalari-icin-santiye-50434.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-10T08:08:31+03:00",
-   "baslik": "Antalya'nın sektörel sorunları ve projeleri Bakan Ersoy'a iletildi",
-   "dosya": "20261209-antalyanin-sektorel-sorunlari-ve-projeleri-bakan-ersoya-3b441.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-10T08:08:31+03:00",
-   "baslik": "SOL Parti Antalya'dan bütçe ve demokrasi çağrısı",
-   "dosya": "20261209-sol-parti-antalyadan-butce-ve-demokrasi-cagrisi-9980c.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-10T09:08:43+03:00",
-   "baslik": "Aksu Devlet Hastanesi kapılarını açtı",
-   "dosya": "20261209-aksu-devlet-hastanesi-kapilarini-acti-65987.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-10T09:08:43+03:00",
-   "baslik": "Alanya'da yeme-içme işletmelerinde yeni plastik kullanım dönemi",
-   "dosya": "20261209-alanyada-yeme-icme-isletmelerinde-yeni-plastik-kullanim-7d03c.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-10T09:08:43+03:00",
-   "baslik": "Atay Uslu'dan göç politikası üzerine insani vurgu",
-   "dosya": "20261209-atay-usludan-goc-politikasi-uzerine-insani-vurgu-2fae7.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-10T09:08:43+03:00",
    "baslik": "Yeni Parti'den Serik Belediyesi'nin yönetim yapısına yönelik iddialar",
@@ -12208,6 +12159,105 @@
    "deneme": 1,
    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-12T13:45:00+03:00",
+   "baslik": "Antalya valisi Şahin'den iş dünyasına değişim ve ahlak vurgusu",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalya-valisi-gercekte-kimlerin-kazandigini-acikladi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Antalya Valisi Şahin'den iş dünyasına değişim ve ahlak vurgusu → Antalya valisi Şahin'den iş dünyasına değişim ve ahlak vurgusu"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-antalya-valisi-sahinden-is-dunyasina-degisim-ve-ahlak-63ff7.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-12T13:45:54+03:00",
+   "baslik": "Antalya milletvekili Poyraz'dan TBMM'deki ticari tartışmaya tepki",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalya-milletvekilinden-ak-parti-ve-dem-partiye-ikonik-gonderme",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-antalya-milletvekili-poyrazdan-tbmmdeki-ticari-tartismaya-792ae.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 23 column 7 (char 551)"
+   }
+  },
+  {
+   "tarih": "2026-12-12T13:46:32+03:00",
+   "baslik": "Alanya'da kazılan yolun asfaltlanmaması mahalleliyi isyan ettirdi",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-bitmeyen-yol-calismasi-vatandasi-bezdirdi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261212-alanyada-kazilan-yolun-asfaltlanmamasi-mahalleliyi-isyan-a0bdc.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "284a6f805e8a7b06",
+    "puan": 8,
+    "gerekce": "Bozuk toprak yol ve yol çalışmasını simgeleyen koni habere oldukça uygun.",
+    "gorunen": "Toprak yolda turuncu trafik konisi ve bozuk zemin",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-12T13:47:09+03:00",
+   "baslik": "Antalya'da üniversite öğrencilerine meslekleri yerinde tanıma fırsatı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/egitim/antalya-iskurdan-universitelilere-meslekleri-yerinde-tanima-firsati/391199",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-antalyada-universite-ogrencilerine-meslekleri-yerinde-tanima-3a18f.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-12T13:48:12+03:00",
+   "baslik": "Antalya-Alanya otoyolu güzergâhı değişti ve yeni bağlantı yolları belli oldu",
+   "dosya": "20261212-antalya-alanya-otoyolu-guzergahi-degisti-ve-yeni-baglanti-ee438.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:14)"
+  },
+  {
+   "tarih": "2026-12-12T13:48:12+03:00",
+   "baslik": "Antalya Valisi Şahin'den makam aracı ve Togg açıklaması",
+   "dosya": "20261212-antalya-valisi-sahinden-makam-araci-ve-togg-aciklamasi-5e64e.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:44)"
   }
  ]
 }
