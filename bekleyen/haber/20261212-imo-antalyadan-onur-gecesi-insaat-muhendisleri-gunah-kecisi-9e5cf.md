@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/imo-antalya-subesinden-meslekte-25-40-50-ve-60-yil-onur-gecesi-insaat-muhendisleri-gunah-kecisi-ilan-edildi/391241
 bekleme:
   ilk: '2026-12-12T20:44:54+03:00'
-  deneme: 1
-  sonraki: '2026-12-13T02:44:54+03:00'
+  deneme: 2
+  sonraki: '2026-12-13T08:44:54+03:00'
   brief:
     ana_konu: İnşaat Mühendisleri Odası Antalya Şubesi'nin meslekte kıdem dolduran üyeler için düzenlediği onur ve plaket töreni.
     olmasi_gereken:
