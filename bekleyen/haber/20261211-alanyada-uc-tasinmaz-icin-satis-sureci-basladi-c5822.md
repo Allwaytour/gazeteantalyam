@@ -41,8 +41,8 @@ kaynak: Manşet Alanya
 kaynak_url: https://www.mansetalanya.com/alanyada-63-milyon-tllik-uc-tasinmaz-satisa-hazirlaniyor
 bekleme:
   ilk: '2026-12-11T21:44:39+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T03:44:39+03:00'
+  deneme: 2
+  sonraki: '2026-12-12T09:44:39+03:00'
   brief:
     ana_konu: Alanya'da mahkeme yoluyla satışa çıkarılan taşınmazlar
     olmasi_gereken:
