@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-02T22:53:03+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-02T23:23:07+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7020,78 +7007,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-12T23:44:36+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T19:11:12+03:00",
-   "baslik": "Kemer'de İslam dinini seçen rus vatandaşı Olena Shevchenko ihtida merasimiyle Müslüman oldu",
-   "kaynak": "Diyanet Haber",
-   "kaynak_url": "https://www.diyanethaber.com.tr/rusya-vatandasi-olena-shevchenko-kemerde-musluman-oldu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Kemer'de İslam dinini seçen Rus vatandaşı Olena Shevchenko ihtida merasimiyle Müslüman oldu → Kemer'de İslam dinini seçen rus vatandaşı Olena Shevchenko ihtida merasimiyle Müslüman oldu"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261210-kemerde-islam-dinini-secen-rus-vatandasi-olena-shevchenko-64431.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "746de93dc795c06c",
-    "puan": 8,
-    "gerekce": "Haberde geçen Kur'an-ı Kerim ve dinî kitaplar unsurunu doğrudan ve başarılı bir şekilde temsil ediyor.",
-    "gorunen": "Yakın plan çekilmiş Kur'an-ı Kerim cildi.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-10T19:13:32+03:00",
-   "baslik": "Alanya'daki alışveriş merkezinin imar planına yargıdan iptal kararı",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/imar-plani-davasi-alanyadaki-avmye-sok-karar",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261210-alanyadaki-alisveris-merkezinin-imar-planina-yargidan-iptal-c6584.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
-   }
-  },
-  {
-   "tarih": "2026-12-10T19:15:19+03:00",
-   "baslik": "Antalya'da tarımsal üretim ve atık yönetimi için iş birliği adımı",
-   "dosya": "20261210-antalyada-tarimsal-uretim-ve-atik-yonetimi-icin-is-birligi-a5a86.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:13)"
-  },
-  {
-   "tarih": "2026-12-10T19:15:19+03:00",
-   "baslik": "Antalya'da turizmi yıla yayma hedefi ve dijital projeler masaya yatırıldı",
-   "dosya": "20261210-antalyada-turizmi-yila-yayma-hedefi-ve-dijital-projeler-b4c92.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 22:39)"
-  },
-  {
-   "tarih": "2026-12-10T19:15:19+03:00",
-   "baslik": "Antalya'nın turizm projeleri ve çözüm bekleyen sorunları Ankara'da ele alındı",
-   "dosya": "20261210-antalyanin-turizm-projeleri-ve-cozum-bekleyen-sorunlari-1a43d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:45)"
-  },
   {
    "tarih": "2026-12-10T19:15:19+03:00",
    "baslik": "Mhp'li Türkdoğan'dan Alanya Belediyesi'nin borç açıklamasına tepki",
@@ -12255,6 +12188,94 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-12T23:44:48+03:00",
+   "baslik": "Antalya'da yılbaşı tatili hareketleniyor: 3 gecelik fırsat",
+   "kaynak": "Haber Antalya",
+   "kaynak_url": "https://www.haberantalya.com/antalyada-yilbasi-tatili-hareketleniyor-3-gecelik-firsat/534983",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261212-antalyada-yilbasi-tatili-hareketleniyor-3-gecelik-firsat-17efa.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "442cadf4933d9f06",
+    "puan": 8,
+    "gerekce": "Otel dış görünümünü net şekilde gösteriyor, haberle uyumlu ve kural ihlali yok.",
+    "gorunen": "Mavi cam korkuluklu modern bir otel binası ve bulutlu gökyüzü",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-12T23:45:00+03:00",
+   "baslik": "AK Parti Serik İlçe Yönetim Kurulu'nda yeni görevlendirme",
+   "kaynak": "Serik Postası Gazetesi",
+   "kaynak_url": "https://serikpostasi.com/haber/ak-parti-serik-ilce-yonetiminde-yeni-gorevlendirme-9479",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Ak → AK",
+     "spot: Ak → AK",
+     "metin: Ak → AK",
+     "etiket: Ak Parti Serik İlçe Başkanlığı → AK Parti Serik İlçe Başkanlığı"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-ak-parti-serik-ilce-yonetim-kurulunda-yeni-gorevlendirme-bc21d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-12T23:45:31+03:00",
+   "baslik": "Antalya'da sahipsiz hayvanlar için belediyeler arası iş birliği dönemi",
+   "kaynak": "Haber Antalya",
+   "kaynak_url": "https://www.haberantalya.com/antalyada-sahipsiz-kopekler-icin-belediyeler-arasinda-is-birligi-hazirligi/534963",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261212-antalyada-sahipsiz-hayvanlar-icin-belediyeler-arasi-is-b9553.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "41e911747a62d8a8",
+    "puan": 7,
+    "gerekce": "Sokak köpeği temasını karşılıyor, ancak belediye iş birliği vurgusu eksik. Genel bir sokak köpeği görseli olarak kullanılabilir.",
+    "gorunen": "Gelincik tarlasında duran bir köpek",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-12T23:45:44+03:00",
+   "baslik": "Antalya Valisi Şahin'den makam aracı ve Togg açıklaması",
+   "dosya": "20261212-antalya-valisi-sahinden-makam-araci-ve-togg-aciklamasi-5e64e.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-12T23:45:44+03:00",
+   "baslik": "Turizm sektörünün sorunları meclis gündemine taşındı",
+   "dosya": "20261212-turizm-sektorunun-sorunlari-meclis-gundemine-tasindi-8f3f6.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 05:44)"
   }
  ]
 }
