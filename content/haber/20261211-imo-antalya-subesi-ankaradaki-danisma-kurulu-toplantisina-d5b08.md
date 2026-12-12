@@ -2,8 +2,6 @@
 title: İMO Antalya Şubesi Ankara'daki danışma kurulu toplantısına katıldı
 date: '2026-12-11T22:06:46+03:00'
 ozet: İnşaat Mühendisleri Odası Antalya Şubesi yönetimi, Ankara'da düzenlenen 50. Dönem 2. Danışma Kurulu Toplantısı'nda mesleki sorunları ve gelecek dönem planlarını görüştü.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler:
@@ -17,24 +15,31 @@ gorsel_sinif: toplanti
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Cam bölmeli modern bir toplantı odası ve uzun masa.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Ankara''daki kurumsal bir genel merkez toplantı salonunu çok iyi yansıtıyor.'
+  surum: b2
   konu_imza: 19d898874168
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/ce3a753626c72a37.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Ankara'daki kurumsal bir genel merkez toplantı salonunu çok iyi yansıtıyor.
+    tarih: '2026-12-12T11:15:24+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -42,33 +47,9 @@ otomatik: true
 yz: true
 kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/imo-antalya-50-donem-2-danisma-kurulu-ankarada-toplandi/391173
-bekleme:
-  ilk: '2026-12-11T22:44:23+03:00'
-  deneme: 2
-  sonraki: '2026-12-12T10:44:23+03:00'
-  brief:
-    ana_konu: İnşaat Mühendisleri Odası'nın Ankara'daki danışma kurulu toplantısı.
-    olmasi_gereken:
-    - toplantı masası
-    - konuşmacılar
-    - kurumsal ortam
-    varliklar:
-    - ad: İMO Genel Merkezi
-      tur: mekan
-    kacinilacaklar:
-    - inşaat sahası
-    - baret
-    - yol çalışması
-    sorgular_en:
-    - professional meeting room
-    - conference table meeting
-    sorgular_tr:
-    - toplantı masası
-    - kurumsal toplantı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797016006
+gorsel: /images/haber-gorsel/ce3a753626c72a37.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 60%
 ---
 TMMOB İnşaat Mühendisleri Odası (İMO) 50. Dönem 2. Danışma Kurulu Toplantısı, 11 Aralık 2026 tarihinde Ankara'da gerçekleştirildi. İMO Genel Merkezi'nde düzenlenen toplantıya, Türkiye genelindeki tüm şube ve temsilciliklerden Danışma Kurulu üyeleri katılım sağladı. Etkinlikte, inşaat mühendisliği mesleğinin güncel sorunları ve önümüzdeki dönemin yol haritası detaylı bir şekilde ele alındı.
 

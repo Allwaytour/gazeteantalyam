@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-02T09:52:00+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-02T10:21:58+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7012,33 +6999,30 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-12T11:13:54+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Muratpaşa Belediyesi Turunç Masa'ya kasım ayında 12 bin başvuru yapıldı",
+     "kaynak": "İhlas Haber Ajansı",
+     "url": "https://www.iha.com.tr/antalya-haberleri/turunc-masaya-kasim-ayinda-12-bin-337-basvuru-530095393"
+    }
+   ],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T04:38:16+03:00",
-   "baslik": "Antalya'nın emektar hekimleri geleneksel kahvaltıda buluştu",
-   "dosya": "20261209-antalyanin-emektar-hekimleri-geleneksel-kahvaltida-bulustu-088c9.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:37)"
-  },
-  {
-   "tarih": "2026-12-10T04:38:16+03:00",
-   "baslik": "Manavgat'ta galericiler mesleki yeterlilik sınavına girdi",
-   "dosya": "20261209-manavgatta-galericiler-mesleki-yeterlilik-sinavina-girdi-aefb2.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:08)"
-  },
-  {
-   "tarih": "2026-12-10T04:43:26+03:00",
-   "baslik": "Alanya Kent Konseyi'nde 2027 vizyonu ve yapay zeka adımı",
-   "dosya": "20261209-alanya-kent-konseyinde-2027-vizyonu-ve-yapay-zeka-adimi-afc7d.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:39)"
-  },
   {
    "tarih": "2026-12-10T04:43:26+03:00",
    "baslik": "Alanya Turizm Master Planı için çalışmalar hız kazandı",
@@ -12057,6 +12041,66 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-12T11:14:23+03:00",
+   "baslik": "Antalya-Alanya otoyolu güzergâhı değişti ve yeni bağlantı yolları belli oldu",
+   "kaynak": "Haber Gündemim",
+   "kaynak_url": "https://www.habergundemim.com/antalya-alanya-otoyolu-guzergahi-degisti-yeni-baglanti-yollari-belli-oldu-7984302",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: güzergahı → güzergâhı",
+     "spot: güzergah → güzergâh",
+     "metin: güzergahında → güzergâhında",
+     "metin: güzergahı → güzergâhı",
+     "metin: güzergahı → güzergâhı",
+     "metin: güzergahındaki → güzergâhındaki"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-antalya-alanya-otoyolu-guzergahi-degisti-ve-yeni-baglanti-ee438.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-12T11:14:37+03:00",
+   "baslik": "Muratpaşa Belediyesi Turunç Masa'ya kasım ayında 12 bin başvuru yapıldı",
+   "kaynak": "İhlas Haber Ajansı",
+   "kaynak_url": "https://www.iha.com.tr/antalya-haberleri/turunc-masaya-kasim-ayinda-12-bin-337-basvuru-530095393",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "baslik: kesme işareti tek karaktere indirildi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261212-muratpasa-belediyesi-turunc-masaya-kasim-ayinda-12-bin-7f8d0.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "aec5ed78aa227ebe",
+    "puan": 8,
+    "gerekce": "Belediye çağrı merkezi ve halkla ilişkiler ofisi ortamını başarıyla ve profesyonelce yansıtmaktadır.",
+    "gorunen": "Ofiste bilgisayar başında çalışan ve kulaklıklı müşteri temsilcisi kadın",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-12T11:15:18+03:00",
+   "baslik": "İMO Antalya Şubesi Ankara'daki danışma kurulu toplantısına katıldı",
+   "dosya": "20261211-imo-antalya-subesi-ankaradaki-danisma-kurulu-toplantisina-d5b08.md",
+   "deneme": 3,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }
