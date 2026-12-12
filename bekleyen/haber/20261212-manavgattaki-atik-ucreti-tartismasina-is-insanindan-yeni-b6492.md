@@ -41,8 +41,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/manavgattaki-tartismada-yeni-boyut-bu-sorular-cok-konusulacak
 bekleme:
   ilk: '2026-12-12T16:15:28+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T22:15:28+03:00'
+  deneme: 2
+  sonraki: '2026-12-13T04:15:28+03:00'
   brief:
     ana_konu: Manavgat Konyalı İş İnsanları Derneği Başkanı Sedat Eken'in açıklaması
     olmasi_gereken:
