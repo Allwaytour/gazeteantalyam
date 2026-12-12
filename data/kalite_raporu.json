@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-02T11:22:09+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.5,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-02T11:52:15+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7030,17 +7015,24 @@
    ],
    "ort_gorsel_puani": 10.0,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-12T12:44:05+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T07:08:20+03:00",
-   "baslik": "Antalyalı kamu emekçileri ve emeklilerden Ankara'daki bütçe eylemine katılım çağrısı",
-   "dosya": "20261209-antalyali-kamu-emekcileri-ve-emeklilerden-ankaradaki-butce-b00d3.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-10T07:38:35+03:00",
    "baslik": "Alanya'da SMA hastası Esila Deniz için destek çağrısı",
@@ -12178,6 +12170,30 @@
     "puan": 10,
     "gerekce": "Haberin konusu olan el sanatları kursunu, kursiyerleri ve çalışma masasını doğrudan ve en doğru şekilde gösteriyor.",
     "gorunen": "Atatürk Sanat Eğitim Merkezi'nde çini boyama kursuna katılan kursiyerler",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-12T12:45:22+03:00",
+   "baslik": "Alanya'da hortum seralara zarar verdi",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-hortum-seralari-vurdu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261212-alanyada-hortum-seralara-zarar-verdi-387cc.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "90895fa2ea96d07a",
+    "puan": 7,
+    "gerekce": "Seraları ve tarım alanlarını net gösteriyor fakat zarar görmemiş, sağlam durumdalar.",
+    "gorunen": "Plastik örtülü tünel seralar ve yeşil tarım alanları.",
     "taninir_yuz": false,
     "cekim_yili": ""
    }
