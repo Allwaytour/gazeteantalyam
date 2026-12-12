@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-02T10:21:58+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-02T10:52:01+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7020,33 +7007,24 @@
    ],
    "ort_gorsel_puani": 8.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-12T11:44:04+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T04:43:26+03:00",
-   "baslik": "Alanya Turizm Master Planı için çalışmalar hız kazandı",
-   "dosya": "20261209-alanya-turizm-master-plani-icin-calismalar-hiz-kazandi-ffb97.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:39)"
-  },
-  {
-   "tarih": "2026-12-10T04:43:26+03:00",
-   "baslik": "Serik Kaymakamlığı'ndan 10 Aralık Dünya İnsan Hakları Günü mesajı",
-   "dosya": "20261209-serik-kaymakamligindan-10-aralik-dunya-insan-haklari-gunu-bea03.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:38)"
-  },
-  {
-   "tarih": "2026-12-10T06:08:20+03:00",
-   "baslik": "Merkez valisi olan Birol Ekici memleketi Antalya'ya yerleşiyor",
-   "dosya": "20261209-merkez-valisi-olan-birol-ekici-memleketi-antalyaya-1b22c.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-10T06:38:23+03:00",
    "baslik": "Kumluca Belediyespor sahasında 3 puanı 3 golle aldı",
@@ -12101,6 +12079,73 @@
    "deneme": 3,
    "sonuc": "seçildi (8/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-12T11:44:31+03:00",
+   "baslik": "Antalya Valisi Şahin'den makam aracı ve Togg açıklaması",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-valisi-sahinden-togg-sorusu-uzerine-dikkat-ceken-yanit/391192",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-antalya-valisi-sahinden-makam-araci-ve-togg-aciklamasi-5e64e.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-12T11:44:46+03:00",
+   "baslik": "Antalya'da turist sayısında düşüş yaşandı gecelik gelir arttı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-turist-sayisi-dustu-gecelik-gelir-artti-cop31de-tercih-sehir-otelleri-oldu/391191",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261212-antalyada-turist-sayisinda-dusus-yasandi-gecelik-gelir-artti-cb199.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "0916d8f349de9241",
+    "puan": 8,
+    "gerekce": "Brief'e uygun olarak Antalya'daki şehir oteli ve binalarını gösteriyor, haberi başarıyla destekliyor.",
+    "gorunen": "Antalya'da çok katlı modern şehir otelleri ve apartmanlar",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-12T11:46:01+03:00",
+   "baslik": "Alanya'da kırsal mahallelerin yerleşik alan sınırları yeniden çiziliyor",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-arazisi-olanlari-ilgilendiren-karar-sinirlar-yeniden-ciziliyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261212-alanyada-kirsal-mahallelerin-yerlesik-alan-sinirlari-yeniden-92780.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "10feff46dcac0826",
+    "puan": 7,
+    "gerekce": "Kırsal mahalle konseptine ve köy yerleşimi dokusuna uygun geleneksel bir ev detayı gösteriyor.",
+    "gorunen": "Ahşap ve taş detaylı, pencerelerinde çiçekler bulunan geleneksel köy evi cephesi.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
