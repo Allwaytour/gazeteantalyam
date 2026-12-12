@@ -1,20 +1,5 @@
 [
  {
-  "tarih": "2026-12-09T10:36:58+03:00",
-  "haber": "20261208-alanyada-kamu-kurumlarina-sonim-hizmetleri-tanitildi-b5a8f.md",
-  "baslik": "Alanya'da kamu kurumlarına ŞÖNİM hizmetleri tanıtıldı",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "55d0a810b7a2d507",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261127-akdeniz-universitesi-ogrencisi-)"
-   }
-  ]
- },
- {
   "tarih": "2026-12-09T10:37:10+03:00",
   "haber": "20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
   "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
@@ -32904,6 +32889,61 @@
     "id": "4b76c09e9b679a64",
     "puan": 4,
     "neden": "puan 4 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-12T08:43:51+03:00",
+  "haber": "20261211-cem-aruv-akdeniz-universitesi-ogrencileriyle-kariyer-7c96d.md",
+  "baslik": "Cem Arüv, Akdeniz Üniversitesi öğrencileriyle kariyer yolculuğunu konuştu",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 9,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "03193f5129fae474",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanya-universitesi-aday-ogrenc)"
+   },
+   {
+    "id": "30050b3da30848f1",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-duzenlenen-kongrede-o)"
+   },
+   {
+    "id": "3ff2b14f496eecb0",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-cihat-yayci-antalyada-konustu-t)"
+   },
+   {
+    "id": "965d9c415bff4229",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261118-akdeniz-universitesinde-yapay-z)"
+   },
+   {
+    "id": "b7ac26ab0010054d",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261201-konyaaltindaki-otellere-yonelik)"
+   },
+   {
+    "id": "74119856577b835d",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: kacinilacak"
+   },
+   {
+    "id": "787c7dc7c1f1e0fa",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: kacinilacak"
+   },
+   {
+    "id": "378918470551d597",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: dini_yapi, kacinilacak"
+   },
+   {
+    "id": "e566affd82d22cc0",
+    "puan": 5,
+    "neden": "puan 5 < 7"
    }
   ]
  }
