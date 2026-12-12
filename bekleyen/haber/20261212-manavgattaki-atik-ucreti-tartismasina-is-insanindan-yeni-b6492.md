@@ -41,8 +41,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/manavgattaki-tartismada-yeni-boyut-bu-sorular-cok-konusulacak
 bekleme:
   ilk: '2026-12-12T16:15:28+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T18:15:28+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T22:15:28+03:00'
   brief:
     ana_konu: Manavgat Konyalı İş İnsanları Derneği Başkanı Sedat Eken'in açıklaması
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - dernek başkanı basın toplantısı
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797080340
 ---
 Antalya'nın Manavgat ilçesinde evsel katı atık ücretleri hakkında başlatılan tartışmalar sürerken, konuya dair sivil toplum kanadından yeni bir değerlendirme geldi. Manavgat Konyalı İş İnsanları Derneği Yönetim Kurulu Başkanı Sedat Eken, günlerdir gündemde yer alan artışlarla ilgili tarafsız bir yaklaşım sergilemek istediğini ifade etti.

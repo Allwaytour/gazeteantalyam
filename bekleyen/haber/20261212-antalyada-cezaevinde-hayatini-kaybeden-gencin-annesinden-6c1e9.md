@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-cezaevinde-supheli-olum-anneden-intihar-susu-vermesinler-feryadi/391196
 bekleme:
   ilk: '2026-12-12T12:14:25+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T18:14:25+03:00'
+  deneme: 2
+  sonraki: '2026-12-13T00:14:25+03:00'
   brief:
     ana_konu: Antalya'da cezaevinde meydana gelen şüpheli ölümün ardından yürütülen adli süreç.
     olmasi_gereken:

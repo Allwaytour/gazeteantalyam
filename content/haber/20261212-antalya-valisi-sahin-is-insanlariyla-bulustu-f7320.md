@@ -2,8 +2,6 @@
 title: Antalya Valisi Şahin iş insanlarıyla buluştu
 date: '2026-12-12T15:27:01+03:00'
 ozet: Antalya Valisi Hulusi Şahin, Antalya Genç İş İnsanları Derneği tarafından düzenlenen programda iş dünyasıyla bir araya geldi.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: protokol
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: gercek
 gorsel_secim:
-  tur: kategori
+  tur: gercek
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Antalya Valisi Hulusi Şahin ve ANTGİAD başkanı plaket takdim ederken kürsüde duruyor.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 9/10: Vali Hulusi Şahin ve iş dünyası buluşmasını, kurumun etkinliğinde çekilen net fotoğrafla doğrudan yansıtıyor.'
+  surum: b2
   konu_imza: bd057ad273ce
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/kurum/d095e815dbb48624.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 9
+    esik: 7
+    gerekce: Vali Hulusi Şahin ve iş dünyası buluşmasını, kurumun etkinliğinde çekilen net fotoğrafla doğrudan yansıtıyor.
+    tarih: '2026-12-12T18:17:17+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,34 +46,9 @@ otomatik: true
 yz: true
 kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/vali-sahin-antgiad-uyeleriyle-bir-araya-geldi-119550132
-bekleme:
-  ilk: '2026-12-12T15:45:21+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T17:45:21+03:00'
-  brief:
-    ana_konu: Antalya Valisi Hulusi Şahin'in iş insanlarıyla yaptığı toplantı
-    olmasi_gereken:
-    - toplantı masası
-    - protokol
-    - iş insanları
-    varliklar:
-    - ad: Hulusi Şahin
-      tur: kisi
-    - ad: Antalya Genç İş İnsanları Derneği
-      tur: kurum
-    kacinilacaklar:
-    - spor müsabakası
-    - sokak görüntüsü
-    sorgular_en:
-    - business meeting protocol Turkey
-    - governor meeting businessmen
-    sorgular_tr:
-    - Antalya Valisi toplantı
-    - İŞ insanları buluşması
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
-  kaynak_ts: 1797078421
+gorsel: /images/kurum/d095e815dbb48624.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 40%
 ---
 Antalya Valisi Hulusi Şahin, Antalya Genç İş İnsanları Derneği (ANTGİAD) üyeleriyle buluştu. Ortak Vizyon, Ortak Gelecek temasıyla gerçekleştirilen iş insanları buluşmasına Vali Şahin'in yanı sıra Antalya Milletvekili Aliye Coşar, Vali Yardımcısı Erol Tanrıkulu, Antalya Ticaret ve Sanayi Odası Başkanı Berkay Bahar, Antalya Organize Sanayi Bölgesi Başkanı Hasan Ali Gönen, ANTGİAD Başkanı Ercan Yavaş ve dernek üyesi iş insanları katılım gösterdi.
 

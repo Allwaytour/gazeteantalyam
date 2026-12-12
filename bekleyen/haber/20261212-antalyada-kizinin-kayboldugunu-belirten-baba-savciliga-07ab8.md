@@ -41,8 +41,8 @@ kaynak: Son Dakika
 kaynak_url: https://www.sondakika.com/3-sayfa/haber-antalya-kas-ta-bir-baba-evde-bulamadigi-15-20519076/
 bekleme:
   ilk: '2026-12-12T16:15:53+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T18:15:53+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T22:15:53+03:00'
   brief:
     ana_konu: Kaybolan kızı için savcılığa başvuran babanın durumu
     olmasi_gereken:

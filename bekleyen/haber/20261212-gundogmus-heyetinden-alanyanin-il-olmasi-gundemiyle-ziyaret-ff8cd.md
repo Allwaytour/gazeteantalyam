@@ -45,8 +45,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/gundogmus-heyetinden-turkdogana-ziyaret-gundem-alanyanin-il-olmasi
 bekleme:
   ilk: '2026-12-12T15:45:34+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T17:45:34+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T21:45:34+03:00'
   brief:
     ana_konu: MHP Gündoğmuş ve Alanya ilçe teşkilatlarının Alanya'nın il olması gündemiyle gerçekleştirdiği ziyaret
     olmasi_gereken:
