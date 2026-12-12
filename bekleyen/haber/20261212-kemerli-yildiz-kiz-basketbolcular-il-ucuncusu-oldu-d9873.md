@@ -44,8 +44,8 @@ kaynak: Kemer Gözcü Gazetesi
 kaynak_url: https://www.kemergozcu.com/haber/kemerin-yildiz-kizlari-il-ucuncusu-oldu-33228.html
 bekleme:
   ilk: '2026-12-12T19:16:42+03:00'
-  deneme: 1
-  sonraki: '2026-12-13T01:16:42+03:00'
+  deneme: 2
+  sonraki: '2026-12-13T07:16:42+03:00'
   brief:
     ana_konu: Kemerli yıldız kız basketbolcuların il üçüncülüğü başarısı
     olmasi_gereken:
