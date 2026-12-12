@@ -41,8 +41,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/turk-turizminin-aci-kaybi-barut-otellerinin-kurucusu-ali-ihsan-barut-hayatini-kaybetti
 bekleme:
   ilk: '2026-12-12T16:45:21+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T18:45:21+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T22:45:21+03:00'
   brief:
     ana_konu: Barut Hotels kurucusu Ali İhsan Barut'un vefatı ve turizm yatırımları
     olmasi_gereken:

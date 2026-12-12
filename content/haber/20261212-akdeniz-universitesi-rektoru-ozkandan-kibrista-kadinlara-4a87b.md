@@ -2,8 +2,6 @@
 title: Akdeniz Üniversitesi Rektörü Özkan'dan Kıbrıs'ta kadınlara değişim çağrısı
 date: '2026-12-12T15:58:00+03:00'
 ozet: Akdeniz Üniversitesi Rektörü Prof. Dr. Özlenen Özkan, Kıbrıs'ta düzenlenen zirvede tıp alanındaki öncü çalışmaları paylaşarak kadınların bilim ve girişimcilikte ön saflarda yer alması gerektiğini belirtti.
-gorsel: /images/kategori/saglik.png
-gorsel_kredi: ''
 kategoriler:
 - Sağlık
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: universite
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Kürsüde mikrofon önünde konuşma yapan cüppeli ve kepli kadın mezun/akademisyen.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Kürsüde konuşan kadın akademisyen ve konferans ortamı kriterlerini başarıyla karşılıyor.'
+  surum: b2
   konu_imza: ea3dd213b799
-  gorsel_url: /images/kategori/saglik.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/ebc6f25296a7b5b4.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Kürsüde konuşan kadın akademisyen ve konferans ortamı kriterlerini başarıyla karşılıyor.
+    tarih: '2026-12-12T18:47:00+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,33 +46,9 @@ otomatik: true
 yz: true
 kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/akdeniz-universitesi-rektoru-prof-dr-ozkandan-kibrista-kadinlara-cagri-degisimin-on-saflarinda-yer-almalilar/391218
-bekleme:
-  ilk: '2026-12-12T16:45:03+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T18:45:03+03:00'
-  brief:
-    ana_konu: Akdeniz Üniversitesi Rektörü Özlenen Özkan'ın Kıbrıs'taki zirvede yaptığı konuşma
-    olmasi_gereken:
-    - konferans salonu
-    - kürsüde konuşan kadın akademisyen
-    varliklar:
-    - ad: Özlenen Özkan
-      tur: kisi
-    - ad: Akdeniz Üniversitesi
-      tur: kurum
-    kacinilacaklar:
-    - ameliyathane ortamı
-    - organ nakli görselleri
-    sorgular_en:
-    - female university rector speaking at conference
-    - woman academic giving speech podium
-    sorgular_tr:
-    - kadın rektör konuşma
-    - üniversite konferans salonu kürsü
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797080280
+gorsel: /images/haber-gorsel/ebc6f25296a7b5b4.jpg
+gorsel_kredi: ''
+gorsel_konum: 30% 40%
 ---
 Akdeniz Üniversitesi Rektörü Prof. Dr. Özlenen Özkan, Kıbrıs Türk Girişimci Kadınlar Derneği tarafından hayata geçirilen "İş'te Kadınlar Zirvede VI: Yeni Dünya" etkinliğinde konuşmacı sıfatıyla yer aldı. Çukurova Üniversitesi eski Rektörü Prof. Dr. Meryem Tuncel'in yönetimini üstlendiği "Yeni Dünyada Sağlık" oturumunda söz alan Rektör Özkan, sağlık sektöründeki dönüşümleri ve gelecekteki tedavi yaklaşımlarını dinleyicilerle paylaştı.
 

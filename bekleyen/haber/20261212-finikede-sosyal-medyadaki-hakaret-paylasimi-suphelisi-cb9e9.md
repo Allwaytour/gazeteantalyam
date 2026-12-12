@@ -41,8 +41,8 @@ kaynak: Canlı Gaste
 kaynak_url: https://www.canligaste.com/bozdag-in-hatirasina-hakaretten-finike-de-supheli-tutuklandi/970390/
 bekleme:
   ilk: '2026-12-12T16:44:50+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T18:44:50+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T22:44:50+03:00'
   brief:
     ana_konu: Sosyal medyadaki hakaret paylaşımı nedeniyle şüphelinin tutuklanması
     olmasi_gereken:
