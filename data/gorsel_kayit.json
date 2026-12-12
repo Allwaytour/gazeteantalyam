@@ -1,20 +1,5 @@
 [
  {
-  "tarih": "2026-12-09T08:06:41+03:00",
-  "haber": "20261208-alanyada-kamu-kurumlarina-sonim-hizmetleri-tanitildi-b5a8f.md",
-  "baslik": "Alanya'da kamu kurumlarına ŞÖNİM hizmetleri tanıtıldı",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "55d0a810b7a2d507",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261127-akdeniz-universitesi-ogrencisi-)"
-   }
-  ]
- },
- {
   "tarih": "2026-12-09T08:06:45+03:00",
   "haber": "20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
   "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
@@ -31839,6 +31824,66 @@
     "id": "4b76c09e9b679a64",
     "puan": 4,
     "neden": "puan 4 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-12T03:13:20+03:00",
+  "haber": "20261211-antalyaspora-disiplin-kurulundan-ceza-3dcf9.md",
+  "baslik": "Antalyaspor'a disiplin kurulundan ceza",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "f457459fc5fadd2f",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyaspor-kotu-gidise-konyaspo)"
+   },
+   {
+    "id": "2087ef8f96192e3b",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyaspor-ve-alanyaspordan-be)"
+   },
+   {
+    "id": "b738edef7afac053",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanyaspor-ile-konyaspor-alanya)"
+   },
+   {
+    "id": "a67ba138ba651ba3",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261201-alanyaspor-pfdkya-uc-ayri-gerek)"
+   },
+   {
+    "id": "04c3ad8c718ec226",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261204-1-lig-kuluplerinden-yayin-gelir)"
+   },
+   {
+    "id": "57a651e2007239d5",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: logo"
+   },
+   {
+    "id": "6dffeac25c68afdc",
+    "puan": 8,
+    "neden": "kesin ret: baska_sehir (berlin)"
+   },
+   {
+    "id": "d033bc991e588f59",
+    "puan": 0,
+    "neden": "puan 0 < 7; güncel haberde eski/arşiv fotoğrafı"
+   },
+   {
+    "id": "08d7922df9d85f5e",
+    "puan": 0,
+    "neden": "puan 0 < 7"
+   },
+   {
+    "id": "ac236e59681449c1",
+    "puan": 0,
+    "neden": "puan 0 < 7"
    }
   ]
  }
