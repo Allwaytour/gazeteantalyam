@@ -1,55 +1,5 @@
 [
  {
-  "tarih": "2026-12-09T10:37:10+03:00",
-  "haber": "20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
-  "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "eba16475d16bff7a",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanya-belediyesi-yerel-el-sana)"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-09T10:37:10+03:00",
-  "haber": "20261208-anfadda-roma-fotograflari-sergilendi-3d23d.md",
-  "baslik": "Anfad'da Roma fotoğrafları sergilendi",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "053e2ff62b44485a",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261112-yorsiad-uyeleri-saglik-bulusmas)"
-   },
-   {
-    "id": "b9d1d45860a6f325",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261127-manavgatta-huzurevi-sakinleri-v)"
-   },
-   {
-    "id": "9dee094cb23d4d3c",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261116-antalya-osbnin-yesil-donusum-pr)"
-   },
-   {
-    "id": "ff371496e52132cb",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261201-kemer-kultur-evi-ogrencileri-ta)"
-   },
-   {
-    "id": "698d5ef7be1938fe",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261110-antalyada-duzenlenen-cop31de-ma)"
-   }
-  ]
- },
- {
   "tarih": "2026-12-09T10:37:16+03:00",
   "haber": "20261208-ansiad-24-girisimcilik-gunleri-odul-toreniyle-sona-erdi-ef1d8.md",
   "baslik": "Ansiad 24. Girişimcilik Günleri ödül töreniyle sona erdi",
@@ -32944,6 +32894,116 @@
     "id": "e566affd82d22cc0",
     "puan": 5,
     "neden": "puan 5 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-12T09:13:40+03:00",
+  "haber": "20261211-atso-yonetimi-antalyanin-sorunlarini-ankaraya-tasidi-17d3e.md",
+  "baslik": "Atso yönetimi Antalya'nın sorunlarını Ankara'ya taşıdı",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "916e01d2c0f74f45",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261117-antalyada-duzenlenen-cop31de-ik)"
+   },
+   {
+    "id": "7f4609dbbbf09cad",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: yazi_logo"
+   },
+   {
+    "id": "082352d840cade76",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (istanbul, bogaz)"
+   },
+   {
+    "id": "184c4979623233fa",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: yanlis_kisi, yabanci_kurum; kesin ret: baska_sehir (moscow); kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "6c1142def904fc52",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (istanbul, bogaz)"
+   },
+   {
+    "id": "e2a3c18598f37418",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: yanlis_kisi, yabanci_kurum; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır); güncel haberde eski/arşiv fotoğrafı"
+   },
+   {
+    "id": "24d6b8f3aee618b0",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (istanbul)"
+   },
+   {
+    "id": "3501a93ff123e29c",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: yabanci_kurum"
+   },
+   {
+    "id": "b77b0acb0e2968ed",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "86c96035169f85b5",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: yanlis_kisi, yabanci_kurum; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır); güncel haberde eski/arşiv fotoğrafı"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-12T09:13:48+03:00",
+  "haber": "20261211-saglik-calisanlarina-antalyaspor-maci-icin-bilet-destegi-c10d1.md",
+  "baslik": "Sağlık çalışanlarına Antalyaspor maçı için bilet desteği",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 8,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "5dfc5c1fe53482a3",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-mahalle-macinda-sopali)"
+   },
+   {
+    "id": "b738edef7afac053",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanyaspor-ile-konyaspor-alanya)"
+   },
+   {
+    "id": "2087ef8f96192e3b",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyaspor-ve-alanyaspordan-be)"
+   },
+   {
+    "id": "f457459fc5fadd2f",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyaspor-kotu-gidise-konyaspo)"
+   },
+   {
+    "id": "3e4075b32c690b02",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261210-antalyaspor-ile-manisa-fk-maci-)"
+   },
+   {
+    "id": "6dffeac25c68afdc",
+    "puan": 7,
+    "neden": "kesin ret: baska_sehir (berlin)"
+   },
+   {
+    "id": "3bc848e42e8f7009",
+    "puan": 4,
+    "neden": "puan 4 < 7; kesin ret: kacinilacak"
+   },
+   {
+    "id": "5f359763c7356071",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: celiski"
    }
   ]
  }
