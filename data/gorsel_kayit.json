@@ -1,59 +1,5 @@
 [
  {
-  "tarih": "2026-12-09T09:37:23+03:00",
-  "haber": "20261208-antalya-is-dunyasindan-bakan-ersoya-ziyaret-7b78d.md",
-  "baslik": "Antalya iş dünyasından Bakan Ersoy'a ziyaret",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "eba16475d16bff7a",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanya-belediyesi-yerel-el-sana)"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-09T10:06:29+03:00",
-  "haber": "20261208-abdden-iran-yaptirimlari-antalya-baglantili-rus-vatandasi-06dac.md",
-  "baslik": "ABD'den İran yaptırımları: Antalya bağlantılı rus vatandaşı listede",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": []
- },
- {
-  "tarih": "2026-12-09T10:06:34+03:00",
-  "haber": "20261208-alanyada-kamu-kurumlarina-sonim-hizmetleri-tanitildi-b5a8f.md",
-  "baslik": "Alanya'da kamu kurumlarına ŞÖNİM hizmetleri tanıtıldı",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "55d0a810b7a2d507",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261127-akdeniz-universitesi-ogrencisi-)"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-09T10:06:36+03:00",
-  "haber": "20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
-  "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "eba16475d16bff7a",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanya-belediyesi-yerel-el-sana)"
-   }
-  ]
- },
- {
   "tarih": "2026-12-09T10:07:26+03:00",
   "haber": "20261208-anfadda-roma-fotograflari-sergilendi-3d23d.md",
   "baslik": "Anfad'da Roma fotoğrafları sergilendi",
@@ -32592,6 +32538,231 @@
     "id": "ab53b3d1f17ccd53",
     "puan": 1,
     "neden": "puan 1 < 7; kesin ret: dini_yapi; kesin ret: baska_sehir (ankara)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-12T07:43:40+03:00",
+  "haber": "20261211-antalyada-cocuklarda-mevsimsel-hastalik-artisi-179ed.md",
+  "baslik": "Antalya'da çocuklarda mevsimsel hastalık artışı",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 8,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "eec0af9a505e8fb1",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261201-alanyada-saglik-ocagi-ve-imar-s)"
+   },
+   {
+    "id": "bf6dc1c1c116a3f6",
+    "puan": 9,
+    "neden": "hassas haberde tanınabilir kişi"
+   },
+   {
+    "id": "66bcb0f392c7ee2f",
+    "puan": 9,
+    "neden": "hassas haberde tanınabilir kişi"
+   },
+   {
+    "id": "361dcd767f896907",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: celiski; hassas haberde tanınabilir kişi"
+   },
+   {
+    "id": "f07be676272b2a5e",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: celiski; hassas haberde tanınabilir kişi"
+   },
+   {
+    "id": "684ce737a561761c",
+    "puan": 2,
+    "neden": "puan 2 < 7; hassas haberde tanınabilir kişi"
+   },
+   {
+    "id": "a027fd595c874313",
+    "puan": 3,
+    "neden": "puan 3 < 7; hassas haberde tanınabilir kişi"
+   },
+   {
+    "id": "febe286850158b7e",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-12T07:43:48+03:00",
+  "haber": "20261211-antalyadaki-gastronomi-festivalinden-unyeli-ogrencilere-21-dda88.md",
+  "baslik": "Antalya'daki gastronomi festivalinden ünyeli öğrencilere 21 madalya",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "bc75c6100b85e9d9",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261123-muratpasa-belediyesinin-genc-te)"
+   },
+   {
+    "id": "dab455596872e8e9",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-kepezde-ozel-bireylere-yonelik-)"
+   },
+   {
+    "id": "3a932016e4511819",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-ogrencilere-yonelik-u)"
+   },
+   {
+    "id": "50a425298a29abad",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-sosyalfest-calistayi-)"
+   },
+   {
+    "id": "30050b3da30848f1",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-duzenlenen-kongrede-o)"
+   },
+   {
+    "id": "8419d4437caf67fe",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
+   },
+   {
+    "id": "0f1cf9b177e7f771",
+    "puan": 0,
+    "neden": "puan 0 < 7"
+   },
+   {
+    "id": "c68f5cea471ac124",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "8a66dd33d5cc9463",
+    "puan": 1,
+    "neden": "puan 1 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "9dfa5ed7973bc3d1",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: yabanci_kurum; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-12T07:43:58+03:00",
+  "haber": "20261211-antalyali-uc-genc-sanatci-base-2026-seckisinde-yer-aldi-e7468.md",
+  "baslik": "Antalyalı üç genç sanatçı BASE 2026 seçkisinde yer aldı",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 9,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "b9d1d45860a6f325",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-manavgatta-huzurevi-sakinleri-v)"
+   },
+   {
+    "id": "3381c4719b22b3a0",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-muzisyen-portrelerini)"
+   },
+   {
+    "id": "c52cbed8f27d45a7",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261120-tat-ve-sanat-lezzetli-resimler-)"
+   },
+   {
+    "id": "ff371496e52132cb",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261201-kemer-kultur-evi-ogrencileri-ta)"
+   },
+   {
+    "id": "cdbc1b1ae3c9b5f6",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "44d38fc0776cafd7",
+    "puan": 6,
+    "neden": "puan 6 < 7"
+   },
+   {
+    "id": "f6d96a34315d3349",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "ddeb6b153a11ac2b",
+    "puan": 3,
+    "neden": "puan 3 < 7; kesin ret: yabanci_kurum; kesin ret: baska_sehir (paris)"
+   },
+   {
+    "id": "66c5766e7ae77ff8",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-12T07:44:11+03:00",
+  "haber": "20261211-fikret-turkoglundan-yerel-siyasetteki-tartismalara-elestiri-edbac.md",
+  "baslik": "Fikret Türkoğlu'ndan yerel siyasetteki tartışmalara eleştiri",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "5bdf422f362858a9",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261204-asgari-ucret-komisyonu-yapisi-d)"
+   },
+   {
+    "id": "6c9288f6fdf5983a",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261201-antalya-turizminde-yaklasik-5-b)"
+   },
+   {
+    "id": "86c21fb08d940e0a",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: yanlis_kisi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "184c4979623233fa",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: yanlis_kisi, yabanci_kurum; kesin ret: baska_sehir (moscow); kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "5f5680391794f43c",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: yanlis_kisi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "28c77a79dd500316",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: yanlis_kisi, yabanci_bayrak; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "32d42a4e8db81469",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: yanlis_kisi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "098a2063e03c0a6f",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: yanlis_kisi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "4f054a799fb68b78",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: yanlis_kisi, yabanci_bayrak; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "86c96035169f85b5",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: yanlis_kisi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
    }
   ]
  }
