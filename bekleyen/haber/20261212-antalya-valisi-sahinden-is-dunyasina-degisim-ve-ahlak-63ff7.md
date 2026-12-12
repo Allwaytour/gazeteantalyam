@@ -44,8 +44,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalya-valisi-gercekte-kimlerin-kazandigini-acikladi
 bekleme:
   ilk: '2026-12-12T13:45:49+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T19:45:49+03:00'
+  deneme: 2
+  sonraki: '2026-12-13T01:45:49+03:00'
   brief:
     ana_konu: Antalya'da iş dünyası ve ekonomi konulu protokol toplantısı
     olmasi_gereken:

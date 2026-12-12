@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalya-milletvekilinden-ak-parti-ve-dem-partiye-ikonik-gonderme
 bekleme:
   ilk: '2026-12-12T13:46:02+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T19:46:02+03:00'
+  deneme: 2
+  sonraki: '2026-12-13T01:46:02+03:00'
   brief:
     ana_konu: İYİ Parti Antalya Milletvekili Uğur Poyraz'ın Meclis'teki açıklamaları
     olmasi_gereken:

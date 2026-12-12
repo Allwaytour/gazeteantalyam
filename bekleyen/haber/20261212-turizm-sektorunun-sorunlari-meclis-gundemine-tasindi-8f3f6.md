@@ -43,8 +43,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/turizmcinin-yuku-agirlasiyor-mecliste-gundeme-getirdi
 bekleme:
   ilk: '2026-12-12T17:44:59+03:00'
-  deneme: 0
-  sonraki: '2026-12-12T19:44:59+03:00'
+  deneme: 1
+  sonraki: '2026-12-12T23:44:59+03:00'
   brief:
     ana_konu: Meclis'te turizm bütçesi ve sektör sorunları üzerine yapılan konuşma.
     olmasi_gereken:

@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/egitim/antalya-iskurdan-universitelilere-meslekleri-yerinde-tanima-firsati/391199
 bekleme:
   ilk: '2026-12-12T13:48:05+03:00'
-  deneme: 1
-  sonraki: '2026-12-12T19:48:05+03:00'
+  deneme: 2
+  sonraki: '2026-12-13T01:48:05+03:00'
   brief:
     ana_konu: Antalya'da üniversite öğrencilerine yönelik düzenlenen mesleki rehberlik ve kariyer programı.
     olmasi_gereken:
