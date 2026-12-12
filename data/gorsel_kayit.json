@@ -1,20 +1,5 @@
 [
  {
-  "tarih": "2026-12-09T09:36:54+03:00",
-  "haber": "20261208-alanyada-sofor-esnafina-takograf-duzenlemesi-aciklamasi-bcb84.md",
-  "baslik": "Alanya'da şoför esnafına takograf düzenlemesi açıklaması",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "eba16475d16bff7a",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanya-belediyesi-yerel-el-sana)"
-   }
-  ]
- },
- {
   "tarih": "2026-12-09T09:36:57+03:00",
   "haber": "20261208-anfadda-roma-fotograflari-sergilendi-3d23d.md",
   "baslik": "Anfad'da Roma fotoğrafları sergilendi",
@@ -32527,6 +32512,61 @@
     "id": "07c8d54adb028b3d",
     "puan": 1,
     "neden": "puan 1 < 7; kesin ret: yabanci_bayrak"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-12T06:43:38+03:00",
+  "haber": "20261211-alanya-ile-gundogmus-arasindaki-baglanti-yolunda-uc-noktada-46c16.md",
+  "baslik": "Alanya ile Gündoğmuş arasındaki bağlantı yolunda üç noktada geçiş yasaklandı",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 9,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "937d51fef6281cf3",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-1-ve-2-mayis-tarihler)"
+   },
+   {
+    "id": "aac68717c82e4ddc",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261112-antalyada-expo-bulvari-8-gun-tr)"
+   },
+   {
+    "id": "4acf3105ec4e20bf",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261114-antalya-kent-merkezinde-yol-kap)"
+   },
+   {
+    "id": "7f9c522846d0071a",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "a1aebda1b3bda8ee",
+    "puan": 3,
+    "neden": "puan 3 < 7"
+   },
+   {
+    "id": "d860d9f37ec5815b",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "91e624f52576ca65",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "ede024cbb9462087",
+    "puan": 3,
+    "neden": "puan 3 < 7"
+   },
+   {
+    "id": "8d203580be862a9e",
+    "puan": 5,
+    "neden": "puan 5 < 7"
    }
   ]
  }
