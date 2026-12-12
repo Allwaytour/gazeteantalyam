@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-02T12:52:26+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 10.0,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-02T13:22:20+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7027,49 +7012,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-12T14:13:59+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "kurum": 1,
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T09:08:43+03:00",
-   "baslik": "Yeni Parti'den Serik Belediyesi'nin yönetim yapısına yönelik iddialar",
-   "dosya": "20261209-yeni-partiden-serik-belediyesinin-yonetim-yapisina-yonelik-6c02d.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-10T09:38:42+03:00",
-   "baslik": "Alanya Kaymakamı Öztürk gazileri makamında ağırladı",
-   "dosya": "20261209-alanya-kaymakami-ozturk-gazileri-makaminda-agirladi-e1f04.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-10T09:38:42+03:00",
-   "baslik": "Antalya 16. OHSAD Kurultayı ile sağlık sektörünü ağırlamaya hazırlanıyor",
-   "dosya": "20261209-antalya-16-ohsad-kurultayi-ile-saglik-sektorunu-agirlamaya-64b9c.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-10T09:38:42+03:00",
-   "baslik": "Antalya Barosu'ndan Hatice Kocaefe davasına ilişkin açıklama",
-   "dosya": "20261209-antalya-barosundan-hatice-kocaefe-davasina-iliskin-aciklama-feb9c.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-10T09:38:42+03:00",
-   "baslik": "Antalyaspor'da ekonomik seferberlik: Yönetim kaynak arayışında",
-   "dosya": "20261209-antalyasporda-ekonomik-seferberlik-yonetim-kaynak-arayisinda-654a2.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-10T09:38:42+03:00",
    "baslik": "Finike'nin afetlere karşı direnci güçlendiriliyor",
@@ -12258,6 +12219,107 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 17:44)"
+  },
+  {
+   "tarih": "2026-12-12T14:14:17+03:00",
+   "baslik": "Antalya Körfezi'nde elektronik denetim: 165 milyon lira ceza",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-korfezi-24-saat-izleniyor-gemilere-165-milyon-tl-ceza/391207",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-antalya-korfezinde-elektronik-denetim-165-milyon-lira-ceza-62749.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-12T14:15:34+03:00",
+   "baslik": "Antalya'nın ekonomik geleceği ve 2027 beklentileri iş dünyası buluşmasında ele alındı",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/antalya-nin-ekonomik-gelecegi-is-dunyasiyla-konusuldu/579310/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261212-antalyanin-ekonomik-gelecegi-ve-2027-beklentileri-is-dunyasi-b2e23.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "8b799d1e7bd43231",
+    "puan": 9,
+    "gerekce": "Haberin konusunu ve iş dünyası buluşmasını doğrudan yansıtan, konuya uygun bir toplantı görseli.",
+    "gorunen": "İş dünyasından isimlerin katıldığı ve tokalaştığı bir konferans salonu buluşması.",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-12T14:15:54+03:00",
+   "baslik": "Alanya Cuma Pazarı'nda çileğin kilogramı 500 liradan satışa sunuldu",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanyaya-yagis-soku-tezgahlar-bos-cilek-500-lira",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Pazarında → Pazarı'nda"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261212-alanya-cuma-pazarinda-cilegin-kilogrami-500-liradan-satisa-abdcc.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "eff4af39d1e79a32",
+    "puan": 8,
+    "gerekce": "Pazar tezgahı, çilek kasaları ve satış anı haberi başarıyla yansıtıyor.",
+    "gorunen": "Açık havada pazarcı tezgahında çilek satışı",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-12T14:16:07+03:00",
+   "baslik": "Milletvekili Cavit Arı'dan yerli üretim ve millî ekonomi vurgusu",
+   "kaynak": "Avrupa Gazete",
+   "kaynak_url": "https://www.avrupagazete.co.uk/yeni-parti-antalya-milletvekili-av-cavit-ari-yerli-mali-bilinci-her-yerde-artirilmalidir",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: milli → millî",
+     "metin: milli → millî",
+     "metin: milli → millî",
+     "metin: milli → millî"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-milletvekili-cavit-aridan-yerli-uretim-ve-milli-ekonomi-a6fbd.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-12T14:16:22+03:00",
+   "baslik": "Antalya'da cezaevinde hayatını kaybeden gencin annesinden iddialar",
+   "dosya": "20261212-antalyada-cezaevinde-hayatini-kaybeden-gencin-annesinden-6c1e9.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 18:14)"
   }
  ]
 }
