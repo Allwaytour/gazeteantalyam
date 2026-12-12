@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-02T10:52:01+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-02T11:22:09+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7022,25 +7009,30 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-12T12:13:59+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "kurum": 1
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Antalya'da geleneksel el sanatları kursları yoğun ilgi görüyor",
+     "kaynak": "Anka Haber",
+     "url": "https://ankahaber.net/haber/atasem-de-kece-cini-ve-su-kabagi-suslemeleri-sanata-donusuyor-ef188850"
+    }
+   ],
+   "ort_gorsel_puani": 10.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T06:38:23+03:00",
-   "baslik": "Kumluca Belediyespor sahasında 3 puanı 3 golle aldı",
-   "dosya": "20261209-kumluca-belediyespor-sahasinda-3-puani-3-golle-aldi-334eb.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-10T07:08:20+03:00",
-   "baslik": "Alanya'da bulvar yenileniyor: Gençlerden başkana esprili gönderme",
-   "dosya": "20261209-alanyada-bulvar-yenileniyor-genclerden-baskana-esprili-6a757.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-10T07:08:20+03:00",
    "baslik": "Antalyalı kamu emekçileri ve emeklilerden Ankara'daki bütçe eylemine katılım çağrısı",
@@ -12143,6 +12135,49 @@
     "puan": 7,
     "gerekce": "Kırsal mahalle konseptine ve köy yerleşimi dokusuna uygun geleneksel bir ev detayı gösteriyor.",
     "gorunen": "Ahşap ve taş detaylı, pencerelerinde çiçekler bulunan geleneksel köy evi cephesi.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-12T12:14:17+03:00",
+   "baslik": "Antalya'da cezaevinde hayatını kaybeden gencin annesinden iddialar",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-cezaevinde-supheli-olum-anneden-intihar-susu-vermesinler-feryadi/391196",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-antalyada-cezaevinde-hayatini-kaybeden-gencin-annesinden-6c1e9.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-12T12:14:38+03:00",
+   "baslik": "Antalya'da geleneksel el sanatları kursları yoğun ilgi görüyor",
+   "kaynak": "Anka Haber",
+   "kaynak_url": "https://ankahaber.net/haber/atasem-de-kece-cini-ve-su-kabagi-suslemeleri-sanata-donusuyor-ef188850",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261212-antalyada-geleneksel-el-sanatlari-kurslari-yogun-ilgi-96180.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "b68d7f141c729676",
+    "puan": 10,
+    "gerekce": "Haberin konusu olan el sanatları kursunu, kursiyerleri ve çalışma masasını doğrudan ve en doğru şekilde gösteriyor.",
+    "gorunen": "Atatürk Sanat Eğitim Merkezi'nde çini boyama kursuna katılan kursiyerler",
     "taninir_yuz": false,
     "cekim_yili": ""
    }
