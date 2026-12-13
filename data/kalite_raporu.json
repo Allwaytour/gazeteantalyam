@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-03T19:54:57+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-03T20:25:02+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7006,107 +6991,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-13T20:46:21+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1,
+    "kurum": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T11:26:57+03:00",
-   "baslik": "Burdur-Antalya kara yolunda gizli buzlanma iki tırı kaydırdı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/video/burdur/burdur-antalya-kara-yolunda-gizli-buzlanma-tehlikesi-iki-tir-kaydi/391109",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261211-burdur-antalya-kara-yolunda-gizli-buzlanma-iki-tiri-kaydirdi-91981.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "d2b5786ab4e92527",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan karlı ve buzlu yol şartlarını başarılı şekilde yansıtıyor.",
-    "gorunen": "Karlı manzarada uzanan buzlu bir kara yolu.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-11T11:27:37+03:00",
-   "baslik": "Antalya'da artan maliyetler ve finansman sorunu fabrikaları satışa çıkardı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/ekonomik-kriz-fabrikalari-durdurdu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Bölgesinde → Bölgesi'nde"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261211-antalyada-artan-maliyetler-ve-finansman-sorunu-fabrikalari-e5ea6.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "35c64b0109877dc1",
-    "puan": 8,
-    "gerekce": "Fabrika binası dış görünümünü net ve profesyonel şekilde yansıtıyor.",
-    "gorunen": "Modern sanayi tesisi dış cephesi ve acil çıkış merdiveni",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-11T11:42:15+03:00",
-   "baslik": "Manavgat Belediyesi 29 ATM alanını kiraya veriyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/manavgat/manavgat-belediyesinden-29-noktada-atm-ihalesi-son-basvuru-tarihi/391115",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261211-manavgat-belediyesi-29-atm-alanini-kiraya-veriyor-f0e9d.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "4756412b01ea3564",
-    "puan": 8,
-    "gerekce": "ATM cihazını ve kullanımını net şekilde gösteriyor, haberin konusuyla uyumlu.",
-    "gorunen": "ATM cihazına kartını takan bir kişinin eli.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-11T11:42:31+03:00",
-   "baslik": "Kurşunlu Şelalesi Tabiat Parkı'nda kış sessizliği yaşanıyor",
-   "kaynak": "Lider Gazete",
-   "kaynak_url": "https://www.lidergazete.com/antalya-gunlugu/antalyanin-doga-harikasinda-kursunlu-selalesinde-kis-sessizligi/266313",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261211-kursunlu-selalesi-tabiat-parkinda-kis-sessizligi-yasaniyor-aa88d.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "fd5b53583e56c7da",
-    "puan": 10,
-    "gerekce": "Haberde adı geçen Kurşunlu Şelalesi'ni ve kış mevsimindeki sakin doğasını tam olarak göstermektedir.",
-    "gorunen": "Kurşunlu Şelalesi ve seyir terası",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-11T11:42:52+03:00",
    "baslik": "Mehmet Şimşek'ten cari denge açıklaması",
@@ -12568,6 +12471,70 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 01:48)"
+  },
+  {
+   "tarih": "2026-12-13T20:46:36+03:00",
+   "baslik": "Alacabel geçidinde tır trafiği açıldı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/alacabelde-kar-mesaisi-suruyor-antalya-konya-yolu-acildi-mi/391307",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261213-alacabel-gecidinde-tir-trafigi-acildi-b75e3.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a8e27be0e2531180",
+    "puan": 8,
+    "gerekce": "Alacabel geçidindeki kar yağışı ve yol durumunu başarıyla simüle eden uygun bir kış yolu karesi.",
+    "gorunen": "Yoğun kar yağışıyla kapanmış ve üzerinde tekerlek izleri bulunan virajlı yol.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-13T20:47:15+03:00",
+   "baslik": "Antalya Bilim Merkezi'nde çocuklar oyun tabanlı kodlama öğreniyor",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/antalya-bilim-merkezinde-cocuklar-dunyalarini-kodluyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261213-antalya-bilim-merkezinde-cocuklar-oyun-tabanli-kodlama-c464b.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "403f3ebae392d324",
+    "puan": 10,
+    "gerekce": "Haberin birebir olayını, mekanını ve çocukların bilgisayar başındaki eğitimini eksiksiz ve doğru şekilde yansıtıyor.",
+    "gorunen": "Sınıfta bilgisayar başında kodlama yapan çocuklar ve onlara yardımcı olan bir eğitmen.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-13T20:47:33+03:00",
+   "baslik": "Antalya Devlet Opera ve Balesi'nden yeni çocuk oyunu prömiyeri",
+   "dosya": "20261213-antalya-devlet-opera-ve-balesinden-yeni-cocuk-oyunu-6d5b2.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:46)"
+  },
+  {
+   "tarih": "2026-12-13T20:47:33+03:00",
+   "baslik": "Forum X'ten Antalya için ortak akıl ve bağımsız düşünce vurgusu",
+   "dosya": "20261213-forum-xten-antalya-icin-ortak-akil-ve-bagimsiz-dusunce-5e35a.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:46)"
   }
  ]
 }

@@ -42,8 +42,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/forum-x-baskani-haciarifoglu-platformun-hedeflerini-anlatti
 bekleme:
   ilk: '2026-12-13T14:46:15+03:00'
-  deneme: 1
-  sonraki: '2026-12-13T20:46:15+03:00'
+  deneme: 2
+  sonraki: '2026-12-14T02:46:15+03:00'
   brief:
     ana_konu: Forum X Başkanı Mehmet Haciarifoğlu'nun kent inisiyatifi ve hedefleri hakkındaki açıklamaları.
     olmasi_gereken:
