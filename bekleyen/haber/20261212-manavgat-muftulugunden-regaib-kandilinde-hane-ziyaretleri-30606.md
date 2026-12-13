@@ -41,8 +41,8 @@ kaynak: Nehir Haber
 kaynak_url: https://www.nehir.net/manavgat-son-dakika-haberleri/manavgat-muftulugu-nden-regaib-kandili-nde-hane-ziyaretleri-27248849
 bekleme:
   ilk: '2026-12-13T09:47:58+03:00'
-  deneme: 1
-  sonraki: '2026-12-13T15:47:58+03:00'
+  deneme: 2
+  sonraki: '2026-12-13T21:47:58+03:00'
   brief:
     ana_konu: Manavgat İlçe Müftülüğü'nün ihtiyaç sahibi ailelere yönelik gerçekleştirdiği kandil ziyareti.
     olmasi_gereken:

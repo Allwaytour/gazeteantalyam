@@ -42,8 +42,8 @@ kaynak: Antalya3T
 kaynak_url: https://www.antalyabihaber.com/antalyada-turk-sanat-muzigiyle-10-yillik-yolculuk
 bekleme:
   ilk: '2026-12-13T09:55:25+03:00'
-  deneme: 1
-  sonraki: '2026-12-13T15:55:25+03:00'
+  deneme: 2
+  sonraki: '2026-12-13T21:55:25+03:00'
   brief:
     ana_konu: Hoş Seda Korosu'nun 10'uncu yıl dönümü konseri
     olmasi_gereken:

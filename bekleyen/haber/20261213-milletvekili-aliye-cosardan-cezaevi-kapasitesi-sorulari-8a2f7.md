@@ -43,8 +43,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/aliye-cosardan-akin-gurleke-cezaevi-sorulari
 bekleme:
   ilk: '2026-12-13T13:48:46+03:00'
-  deneme: 0
-  sonraki: '2026-12-13T15:48:46+03:00'
+  deneme: 1
+  sonraki: '2026-12-13T19:48:46+03:00'
   brief:
     ana_konu: Milletvekili Aliye Coşar'ın Meclis'e sunduğu cezaevi soru önergesi
     olmasi_gereken:
