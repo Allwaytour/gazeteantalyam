@@ -44,8 +44,8 @@ kaynak: Turizm Aktüel
 kaynak_url: https://www.turizmaktuel.com/haber/antalya-ya-11-ayda-ne-kadar-turist-geldi
 bekleme:
   ilk: '2026-12-13T10:46:08+03:00'
-  deneme: 0
-  sonraki: '2026-12-13T12:46:08+03:00'
+  deneme: 1
+  sonraki: '2026-12-13T16:46:08+03:00'
   brief:
     ana_konu: Antalya turizm verileri ve genel turistik hareketlilik
     olmasi_gereken:
