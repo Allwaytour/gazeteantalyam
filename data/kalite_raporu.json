@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-03T18:24:52+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-03T18:54:56+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7008,43 +6995,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-13T19:16:15+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T10:42:01+03:00",
-   "baslik": "Pegasus Hava Yolları Antalya için kabin memuru alımı yapacak",
-   "dosya": "20261210-pegasus-hava-yollari-antalya-icin-kabin-memuru-alimi-yapacak-11fbb.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-11T11:11:58+03:00",
-   "baslik": "Antalya Belek Üniversitesi bünyesine profesör alınacak",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/antalya-belek-universitesi-ogretim-uyesi-alacak",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Resmi → Resmî"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261211-antalya-belek-universitesi-bunyesine-profesor-alinacak-2830c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "eaa95d0776159b97",
-    "puan": 7,
-    "gerekce": "Üniversite kampüsü görünümü sunuyor ancak yabancı bir tarihi yapıyı gösterdiği için puanı kırıldı.",
-    "gorunen": "Tarihi ve mimari açıdan zengin bir üniversite kampüsünün kuş bakışı görünümü",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-11T11:12:14+03:00",
    "baslik": "Kepez'de çöp eve dördüncü kez müdahale edildi",
@@ -12634,6 +12600,33 @@
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
    }
+  },
+  {
+   "tarih": "2026-12-13T19:16:46+03:00",
+   "baslik": "Paşinyan'dan Antalya'daki muz paylaşımına yeni video eklendi",
+   "kaynak": "Türkiye Gazetesi",
+   "kaynak_url": "https://www.turkiyegazetesi.com.tr/dunya/pasinyandan-antalya-gondermesi-bu-kez-muzu-ucagin-camina-yapistirdi-1835533",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261213-pasinyandan-antalyadaki-muz-paylasimina-yeni-video-eklendi-58ea9.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-13T19:17:11+03:00",
+   "baslik": "Menderes Türel'den Melih Gökçek'in su indirimi uyarısı anısı",
+   "dosya": "20261213-menderes-turelden-melih-gokcekin-su-indirimi-uyarisi-anisi-6fc6c.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:47)"
   }
  ]
 }
