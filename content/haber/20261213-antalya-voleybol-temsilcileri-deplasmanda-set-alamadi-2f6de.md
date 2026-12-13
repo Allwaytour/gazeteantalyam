@@ -2,8 +2,6 @@
 title: Antalya voleybol temsilcileri deplasmanda set alamadı
 date: '2026-12-13T21:00:00+03:00'
 ozet: Kadınlar Voleybol 1. Ligi'nde mücadele eden Antalya takımları, 12. hafta karşılaşmalarında rakiplerine mağlup oldu.
-gorsel: /images/kategori/spor.png
-gorsel_kredi: ''
 kategoriler:
 - Spor
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: voleybol
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Kapalı spor salonunda voleybol takımı ve antrenör toplantı halinde
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Kapalı salon voleybol maçını ve takımı net şekilde gösteriyor, haberle tam uyumlu.'
+  surum: b2
   konu_imza: 6d77ddaec233
-  gorsel_url: /images/kategori/spor.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/e148af2b3a1943ac.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Kapalı salon voleybol maçını ve takımı net şekilde gösteriyor, haberle tam uyumlu.
+    tarih: '2026-12-13T23:16:46+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,34 +46,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyanin-sultanlari-set-alamadi-deplasmanda-guclu-rakiplerine-yenildiler
-bekleme:
-  ilk: '2026-12-13T21:16:34+03:00'
-  deneme: 0
-  sonraki: '2026-12-13T23:16:34+03:00'
-  brief:
-    ana_konu: Kadınlar Voleybol 1. Ligi'nde mücadele eden Antalya takımlarının deplasman maçları
-    olmasi_gereken:
-    - voleybol maçı
-    - kapalı spor salonu
-    - voleybol file ve sahası
-    varliklar:
-    - ad: Muratpaşa Belediyespor
-      tur: takim
-    - ad: Manavgat Belediyespor
-      tur: takim
-    kacinilacaklar:
-    - açık alan
-    - farklı branşlar
-    sorgular_en:
-    - indoor volleyball match women
-    - volleyball players in action
-    sorgular_tr:
-    - kadın voleybol maçı
-    - kapalı spor salonu voleybol
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797184800
+gorsel: /images/haber-gorsel/e148af2b3a1943ac.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Arabica Coffee House Kadınlar Voleybol 1. Ligi'nde mücadele eden Antalya temsilcileri, ligin 12. haftasında deplasmanda oynadıkları karşılaşmalarda set alamadan sahadan mağlubiyetle ayrıldı. Muratpaşa Belediyespor ile Manavgat Belediyespor zorlu deplasmanlarda rakiplerine boyun eğdi.
 

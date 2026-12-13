@@ -43,8 +43,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/menderes-turelden-melih-gokcek-anisi
 bekleme:
   ilk: '2026-12-13T16:47:32+03:00'
-  deneme: 1
-  sonraki: '2026-12-13T22:47:32+03:00'
+  deneme: 2
+  sonraki: '2026-12-14T04:47:32+03:00'
   brief:
     ana_konu: Menderes Türel geçmiş dönem anılarını anlatıyor
     olmasi_gereken:
