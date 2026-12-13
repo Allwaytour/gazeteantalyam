@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/sevginin-oldugu-yerde-umutlar-buyur
 bekleme:
   ilk: '2026-12-13T13:19:29+03:00'
-  deneme: 0
-  sonraki: '2026-12-13T15:19:29+03:00'
+  deneme: 1
+  sonraki: '2026-12-13T19:19:29+03:00'
   brief:
     ana_konu: Antalya'da motosiklet tutkunları ve özel gereksinimli çocukların buluşması
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - motosiklet sosyal sorumluluk
     tarihi_haber: false
     hassas: true
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797155220
 ---
 Sosyal sorumluluk çalışmalarına imza atan Antalya motosiklet camiası, özel gereksinimli çocukların yüzünü güldürmek amacıyla bir araya geldi. Antalya Motosiklet Sürücüleri Derneği, MOTOCLUP Türkiye Ailesi, Motosiklet Sürücüleri Federasyonu ve MOSEF Antalya İl Yönetimi iş birliğiyle gerçekleştirilen buluşma, renkli görüntülere sahne oldu.

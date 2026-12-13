@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-03T14:54:40+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-03T15:24:37+03:00",
    "surum": "k1/b2",
    "yayinlanan": 5,
@@ -7030,33 +7015,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-13T15:45:49+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T04:11:19+03:00",
-   "baslik": "Antalya'daki cinayet davasında iki kez ağırlaştırılmış müebbet talebi",
-   "dosya": "20261210-antalyadaki-cinayet-davasinda-iki-kez-agirlastirilmis-750a2.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-11T04:11:19+03:00",
-   "baslik": "Antalyaspor yarın Manisa FK'yı ağırlıyor",
-   "dosya": "20261210-antalyaspor-yarin-manisa-fkyi-agirliyor-2a68c.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 09:43)"
-  },
-  {
-   "tarih": "2026-12-11T04:11:19+03:00",
-   "baslik": "Yeni Parti Antalya'dan Aksu'daki çiftçilere don nöbeti ziyareti",
-   "dosya": "20261210-yeni-parti-antalyadan-aksudaki-ciftcilere-don-nobeti-bcb79.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 09:42)"
-  },
   {
    "tarih": "2026-12-11T04:41:28+03:00",
    "baslik": "Antalya'da turizmi yıla yayma hedefi ve dijital projeler masaya yatırıldı",
@@ -12468,6 +12444,62 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-13T15:46:01+03:00",
+   "baslik": "Serik'te dereye düşen iki kardeş için arama çalışması başlatıldı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/dereye-dusen-2-kardes-kayboldu-119550863",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261213-serikte-dereye-dusen-iki-kardes-icin-arama-calismasi-033cc.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "f172f42cd42b1e53",
+    "puan": 8,
+    "gerekce": "Dere kenarı ve arama botundaki ekipleri net bir şekilde göstererek haberi başarıyla destekliyor.",
+    "gorunen": "Köprü altında dere içerisinde hareket eden turuncu botlu arama ekibi.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-13T15:46:23+03:00",
+   "baslik": "Antalya'da müstakil evin çatısındaki kümes yandı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/mustakil-evin-catisinda-cikan-yanginda-horoz-ve-tavuklar-telef-oldu-119550856",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261213-antalyada-mustakil-evin-catisindaki-kumes-yandi-0e642.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "08d566f179c469cf",
+    "puan": 8,
+    "gerekce": "Çatı yangını ve itfaiye ekibi unsurlarını doğrudan ve başarılı şekilde yansıtıyor.",
+    "gorunen": "Çatı yangınına müdahale eden itfaiye ekipleri ve alevler.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-13T15:46:40+03:00",
+   "baslik": "Antalya'da motosiklet tutkunları özel gereksinimli çocuklarla buluştu",
+   "dosya": "20261213-antalyada-motosiklet-tutkunlari-ozel-gereksinimli-cocuklarla-e4556.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 19:19)"
   }
  ]
 }
