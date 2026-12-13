@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T01:25:40+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-04T01:55:31+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7009,70 +6996,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-14T01:50:02+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T15:14:20+03:00",
-   "baslik": "Antalya'da otomobil park halindeki araca çarparak yan yattı",
-   "dosya": "20261211-antalyada-otomobil-park-halindeki-araca-carparak-yan-yatti-02bde.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-11T15:43:08+03:00",
-   "baslik": "Antalya'ya iz bırakan dr. Burhanettin Onat anılıyor",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyaya-damga-vuran-isim-icin-anma-toreni",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Antalya'ya iz bırakan Dr. Burhanettin Onat anılıyor → Antalya'ya iz bırakan dr. Burhanettin Onat anılıyor"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-antalyaya-iz-birakan-dr-burhanettin-onat-aniliyor-75a57.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-11T15:45:19+03:00",
-   "baslik": "Antalyalı gezgin Faruk Güngör'ün 17 yıllık dünya turu",
-   "dosya": "20261211-antalyali-gezgin-faruk-gungorun-17-yillik-dunya-turu-91e5a.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-11T16:12:52+03:00",
-   "baslik": "Eski Kemer kaymakamından vefat eden Bozdağ ve Akpınar kıyaslaması",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/eski-kemer-kaymakamindan-bekir-bozdag-ve-necati-akpinar-karsilastirmasi-lanet-okuyanlara-sorusturma-aciliyormus/391149",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261211-eski-kemer-kaymakamindan-vefat-eden-bozdag-ve-akpinar-bcec2.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "6e2d2718afd9c45b",
-    "puan": 7,
-    "gerekce": "Sosyal medya paylaşımı veya telefon kullanımı için uygun bir konsept sunuyor, okuru yanıltmıyor.",
-    "gorunen": "Takım elbisesli bir adam sokakta yürürken akıllı telefonunu kullanıyor.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-11T16:14:30+03:00",
    "baslik": "Alanya'da uygulama noktası paylaşımı yapan 35 şüpheli yakalandı",
@@ -12355,6 +12296,54 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-14T01:50:20+03:00",
+   "baslik": "Serik'te şehit yakınları ve gaziler iftar programında buluştu",
+   "kaynak": "Haber7",
+   "kaynak_url": "https://m.haber7.com/guncel/haber/2351574-serikte-sehit-aileleri-ve-gazilere-iftar",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261213-serikte-sehit-yakinlari-ve-gaziler-iftar-programinda-bulustu-f0328.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "959e9668f78d3ee8",
+    "puan": 8,
+    "gerekce": "Haberin içeriği olan toplu iftar yemeğini ve katılımcıları net bir şekilde yansıtıyor. Yerel bir iftar programı için uygun bir görsel.",
+    "gorunen": "İftar çadırında yer sofrasında yemek yiyen kalabalık bir grup insan.",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-14T01:50:35+03:00",
+   "baslik": "Antalya okullarında Yerli Malı Haftası coğrafi işaret temasıyla kutlanıyor",
+   "dosya": "20261213-antalya-okullarinda-yerli-mali-haftasi-cografi-isaret-76050.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 07:47)"
+  },
+  {
+   "tarih": "2026-12-14T01:50:35+03:00",
+   "baslik": "Milletvekili Aliye Coşar'dan cezaevi kapasitesi soruları",
+   "dosya": "20261213-milletvekili-aliye-cosardan-cezaevi-kapasitesi-sorulari-8a2f7.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-14T01:50:35+03:00",
+   "baslik": "Wizz Air'den Antalya'ya uçuş artışı kararı",
+   "dosya": "20261213-wizz-airden-antalyaya-ucus-artisi-karari-36e71.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 05:47)"
   }
  ]
 }
