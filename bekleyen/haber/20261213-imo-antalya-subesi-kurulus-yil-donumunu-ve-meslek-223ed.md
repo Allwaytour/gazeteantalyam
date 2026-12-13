@@ -45,8 +45,8 @@ kaynak: www.antalyabihaber.com
 kaynak_url: https://www.antalyabihaber.com/imoda-meslegin-cinarlarina-vefa
 bekleme:
   ilk: '2026-12-13T01:15:07+03:00'
-  deneme: 0
-  sonraki: '2026-12-13T03:15:07+03:00'
+  deneme: 1
+  sonraki: '2026-12-13T07:15:07+03:00'
   brief:
     ana_konu: İMO Antalya Şubesi'nin kuruluş yıl dönümü plaket töreni
     olmasi_gereken:
