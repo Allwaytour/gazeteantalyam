@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-yerli-mali-haftasi-2-kez-cografi-isaretlerle-kutlaniyor/391304
 bekleme:
   ilk: '2026-12-13T19:47:26+03:00'
-  deneme: 0
-  sonraki: '2026-12-13T21:47:26+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T01:47:26+03:00'
   brief:
     ana_konu: Antalya okullarında coğrafi işaret temalı Yerli Malı Haftası kutlamaları
     olmasi_gereken:
