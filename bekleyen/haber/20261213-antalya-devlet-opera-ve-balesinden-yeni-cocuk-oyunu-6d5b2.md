@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/kultur-sanat/antalyada-okulumuz-orman-oyununun-promiyeri-yapilacak/391263
 bekleme:
   ilk: '2026-12-13T18:46:35+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T00:46:35+03:00'
+  deneme: 2
+  sonraki: '2026-12-14T06:46:35+03:00'
   brief:
     ana_konu: Antalya Devlet Opera ve Balesi'nin Okulumuz Orman çocuk oyununun sahne gösterisi
     olmasi_gereken:

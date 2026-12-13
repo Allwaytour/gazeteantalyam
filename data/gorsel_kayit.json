@@ -1,25 +1,5 @@
 [
  {
-  "tarih": "2026-12-10T10:40:29+03:00",
-  "haber": "20261209-antalyasporda-ekonomik-seferberlik-yonetim-kaynak-arayisinda-654a2.md",
-  "baslik": "Antalyaspor'da ekonomik seferberlik: Yönetim kaynak arayışında",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 9,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "41e80f9bd9253f4b",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261121-antalyasporda-mali-cozum-icin-a)"
-   },
-   {
-    "id": "830dd293f12a2aa5",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261129-galatasarayda-besiktas-derbisi-)"
-   }
-  ]
- },
- {
   "tarih": "2026-12-10T10:40:33+03:00",
   "haber": "20261209-finikenin-afetlere-karsi-direnci-guclendiriliyor-d208b.md",
   "baslik": "Finike'nin afetlere karşı direnci güçlendiriliyor",
@@ -33701,6 +33681,66 @@
     "id": "5d8d5121cf8c60b4",
     "puan": 1,
     "neden": "puan 1 < 7; kesin ret: baska_sehir (milano, milan)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-14T00:46:45+03:00",
+  "haber": "20261213-antalya-devlet-opera-ve-balesinden-yeni-cocuk-oyunu-6d5b2.md",
+  "baslik": "Antalya Devlet Opera ve Balesi'nden yeni çocuk oyunu prömiyeri",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "ef38a9d3a9cbc050",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261201-antalyada-engelli-bireyler-her-)"
+   },
+   {
+    "id": "b31fbd37d919932e",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261209-turkan-saylanin-anisi-antalyada)"
+   },
+   {
+    "id": "28642d7bea18c31f",
+    "puan": 2,
+    "neden": "puan 2 < 7"
+   },
+   {
+    "id": "b007f46dad3b651d",
+    "puan": 3,
+    "neden": "puan 3 < 7"
+   },
+   {
+    "id": "78dd547399775db4",
+    "puan": 2,
+    "neden": "puan 2 < 7"
+   },
+   {
+    "id": "166406ef95fa8a8d",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "f8657a95fbe1768b",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "eed71fec41895ebe",
+    "puan": 3,
+    "neden": "puan 3 < 7"
+   },
+   {
+    "id": "e6f30f7678f96a94",
+    "puan": 2,
+    "neden": "puan 2 < 7"
+   },
+   {
+    "id": "b86441a0b623c9b3",
+    "puan": 3,
+    "neden": "puan 3 < 7"
    }
   ]
  }
