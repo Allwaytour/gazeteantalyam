@@ -1,22 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-03T15:54:36+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1,
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-03T16:24:50+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7017,49 +7001,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-13T16:45:55+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T05:11:33+03:00",
-   "baslik": "Antalya Arkeoloji Müzesi'nin kapalı kalma süresi 75 haftaya ulaştı",
-   "dosya": "20261210-antalya-arkeoloji-muzesinin-kapali-kalma-suresi-75-haftaya-cf619.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 11:09)"
-  },
-  {
-   "tarih": "2026-12-11T05:11:33+03:00",
-   "baslik": "Antalya'da bir yapı laboratuvarının faaliyetleri durduruldu",
-   "dosya": "20261210-antalyada-bir-yapi-laboratuvarinin-faaliyetleri-durduruldu-26b15.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:42)"
-  },
-  {
-   "tarih": "2026-12-11T05:11:33+03:00",
-   "baslik": "Antalya'nın turizm projeleri ve çözüm bekleyen sorunları Ankara'da ele alındı",
-   "dosya": "20261210-antalyanin-turizm-projeleri-ve-cozum-bekleyen-sorunlari-1a43d.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-11T05:11:33+03:00",
-   "baslik": "Pegasus Hava Yolları Antalya için kabin memuru alımı yapacak",
-   "dosya": "20261210-pegasus-hava-yollari-antalya-icin-kabin-memuru-alimi-yapacak-11fbb.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:41)"
-  },
-  {
-   "tarih": "2026-12-11T05:41:25+03:00",
-   "baslik": "Mhp'li Türkdoğan'dan Alanya Belediyesi'nin borç açıklamasına tepki",
-   "dosya": "20261210-mhpli-turkdogandan-alanya-belediyesinin-borc-aciklamasina-52a34.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-11T06:11:40+03:00",
    "baslik": "Alanya'da yerel eşitlik için eylem planı hazırlıkları sürüyor",
@@ -12487,6 +12446,57 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 19:48)"
+  },
+  {
+   "tarih": "2026-12-13T16:46:22+03:00",
+   "baslik": "Menderes Türel'den Melih Gökçek'in su indirimi uyarısı anısı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/menderes-turelden-melih-gokcek-anisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261213-menderes-turelden-melih-gokcekin-su-indirimi-uyarisi-anisi-6fc6c.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-13T16:47:39+03:00",
+   "baslik": "Antalya'da 11 aylık turist sayısı 15,6 milyonu aştı",
+   "dosya": "20261213-antalyada-11-aylik-turist-sayisi-15-6-milyonu-asti-ab60d.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:46)"
+  },
+  {
+   "tarih": "2026-12-13T16:47:39+03:00",
+   "baslik": "Antalya'da kereste fabrikasında patlama: 1 kişi hayatını kaybetti",
+   "dosya": "20261213-antalyada-kereste-fabrikasinda-patlama-1-kisi-hayatini-ab433.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:17)"
+  },
+  {
+   "tarih": "2026-12-13T16:47:39+03:00",
+   "baslik": "Forum X'ten Antalya için ortak akıl ve bağımsız düşünce vurgusu",
+   "dosya": "20261213-forum-xten-antalya-icin-ortak-akil-ve-bagimsiz-dusunce-5e35a.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:46)"
+  },
+  {
+   "tarih": "2026-12-13T16:47:39+03:00",
+   "baslik": "Zeynep Dağıstanlı'nın kozmik felek sergisi izlenime sunuldu",
+   "dosya": "20261213-zeynep-dagistanlinin-kozmik-felek-sergisi-izlenime-sunuldu-bc164.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }
