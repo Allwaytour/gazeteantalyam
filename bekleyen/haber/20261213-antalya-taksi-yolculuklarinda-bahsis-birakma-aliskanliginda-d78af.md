@@ -39,8 +39,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/bahsis-birakmada-antalya-ilk-sirada/391283
 bekleme:
   ilk: '2026-12-13T15:16:12+03:00'
-  deneme: 0
-  sonraki: '2026-12-13T17:16:12+03:00'
+  deneme: 1
+  sonraki: '2026-12-13T21:16:12+03:00'
   brief:
     ana_konu: Antalya'nın taksi yolculuklarında bahşiş bırakmada ilk sırada yer alması
     olmasi_gereken:

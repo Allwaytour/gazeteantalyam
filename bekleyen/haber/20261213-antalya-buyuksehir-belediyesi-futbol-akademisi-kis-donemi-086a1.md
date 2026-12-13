@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/spor/antalya-buyuksehir-belediyesi-ucretsiz-futbol-akademisi-kis-donemi-kayitlari-basliyor/391282
 bekleme:
   ilk: '2026-12-13T15:16:41+03:00'
-  deneme: 0
-  sonraki: '2026-12-13T17:16:41+03:00'
+  deneme: 1
+  sonraki: '2026-12-13T21:16:41+03:00'
   brief:
     ana_konu: Antalya Büyükşehir Belediyesi ücretsiz Futbol Akademisi kış dönemi kayıtları
     olmasi_gereken:

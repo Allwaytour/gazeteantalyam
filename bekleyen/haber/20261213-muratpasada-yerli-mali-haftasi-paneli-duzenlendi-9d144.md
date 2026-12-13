@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/muratpasa/antalyada-yerli-mali-haftasi-paneli-uretim-ve-teknoloji-seferberligi-vurgusu/391257
 bekleme:
   ilk: '2026-12-13T11:17:39+03:00'
-  deneme: 1
-  sonraki: '2026-12-13T17:17:39+03:00'
+  deneme: 2
+  sonraki: '2026-12-13T23:17:39+03:00'
   brief:
     ana_konu: Muratpaşa Belediyesi'nde düzenlenen Yerli Malı Haftası paneli
     olmasi_gereken:
