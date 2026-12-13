@@ -44,8 +44,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/hur-diren-dagdan-vefa-ve-dayanisma-vurgusu
 bekleme:
   ilk: '2026-12-13T15:17:02+03:00'
-  deneme: 1
-  sonraki: '2026-12-13T21:17:02+03:00'
+  deneme: 2
+  sonraki: '2026-12-14T03:17:02+03:00'
   brief:
     ana_konu: Hür Diren Dağ Ankara'da temaslarda bulundu.
     olmasi_gereken:
