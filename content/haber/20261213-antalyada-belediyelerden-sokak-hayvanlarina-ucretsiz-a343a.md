@@ -2,8 +2,6 @@
 title: Antalya'da belediyelerden sokak hayvanlarına ücretsiz kısırlaştırma hizmeti
 date: '2026-12-13T06:25:00+03:00'
 ozet: Antalya'daki ilçe belediyeleri ve Büyükşehir Belediyesi, sahipsiz hayvanların sağlıklı yaşamı için ücretsiz kısırlaştırma, tedavi ve rehabilitasyon hizmetlerini sürdürüyor.
-gorsel: /images/kategori/yasam.png
-gorsel_kredi: ''
 kategoriler:
 - Yaşam
 ilceler:
@@ -17,24 +15,31 @@ gorsel_sinif: sokakhayvani
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Tel örgü arkasından bakan Beagle cinsi köpek.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Barınak veya koruma alanı hissi veren tel örgü arkasındaki köpek görüntüsü, sokak hayvanları ve bakım hizmetleri haberi için oldukça uygun.'
+  surum: b2
   konu_imza: dcd4da62328d
-  gorsel_url: /images/kategori/yasam.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/f97d3c7390798a9f.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Barınak veya koruma alanı hissi veren tel örgü arkasındaki köpek görüntüsü, sokak hayvanları ve bakım hizmetleri haberi için oldukça uygun.
+    tarih: '2026-12-13T11:48:29+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -42,33 +47,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyada-belediyelerden-sokak-hayvanlari-icin-ucretsiz-hizmet-iste-hizmet-noktalari
-bekleme:
-  ilk: '2026-12-13T09:46:05+03:00'
-  deneme: 0
-  sonraki: '2026-12-13T11:46:05+03:00'
-  brief:
-    ana_konu: Antalya'da belediyelerin sokak hayvanları için sunduğu ücretsiz kısırlaştırma ve bakım hizmetleri.
-    olmasi_gereken:
-    - sokak hayvanı
-    - bakımevi ortamı
-    varliklar:
-    - ad: Antalya Büyükşehir Belediyesi
-      tur: kurum
-    kacinilacaklar:
-    - kan
-    - cerrahi işlem görüntüsü
-    - acı çeken hayvan
-    sorgular_en:
-    - stray cat
-    - stray dog
-    - animal shelter
-    sorgular_tr:
-    - sokak hayvanı
-    - barınak
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797132300
+gorsel: /images/haber-gorsel/f97d3c7390798a9f.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya genelinde belediyeler, sokak hayvanlarının kontrolsüz çoğalmasını önlemek ve daha sağlıklı bir yaşam sürmelerini sağlamak amacıyla ücretsiz veterinerlik hizmetleri sunuyor. Bu kapsamda aşılama, parazit uygulamaları, cerrahi müdahale ve kısırlaştırma gibi işlemler, belediyelerin bünyesindeki rehabilitasyon merkezlerinde gerçekleştiriliyor.
 
