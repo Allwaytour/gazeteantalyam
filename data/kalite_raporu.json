@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-03T08:23:53+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-03T08:53:59+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7018,59 +7005,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-13T09:45:25+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T22:13:45+03:00",
-   "baslik": "Antalya'daki cinayet davasında iki kez ağırlaştırılmış müebbet talebi",
-   "dosya": "20261210-antalyadaki-cinayet-davasinda-iki-kez-agirlastirilmis-750a2.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:10)"
-  },
-  {
-   "tarih": "2026-12-10T22:39:43+03:00",
-   "baslik": "Antalya'nın değerleri AKS'deki kent söyleşisinde konuşuldu",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyanin-dunu-bugunu-ve-yarini-aksde-konusuldu-berkay-bahardan-duygu-dolu-anlar/391089",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Dünü → dünü",
-     "metin: Bugünü → bugünü",
-     "metin: Yarını → yarını"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261210-antalyanin-degerleri-aksdeki-kent-soylesisinde-konusuldu-fb84e.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
-   }
-  },
-  {
-   "tarih": "2026-12-10T22:41:18+03:00",
-   "baslik": "Pegasus Hava Yolları Antalya için kabin memuru alımı yapacak",
-   "kaynak": "HavaSosyalMedya",
-   "kaynak_url": "https://havasosyalmedya.com/pegasus-hava-yollari-antalya-ve-kktc-icin-kabin-memuru-ariyor/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261210-pegasus-hava-yollari-antalya-icin-kabin-memuru-alimi-yapacak-11fbb.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-10T22:41:58+03:00",
    "baslik": "Antalya'da evinin önünde saldırıya uğrayan kadının yaşadığı dehşet",
@@ -12182,6 +12132,66 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 15:15)"
+  },
+  {
+   "tarih": "2026-12-13T09:45:57+03:00",
+   "baslik": "Antalya'da belediyelerden sokak hayvanlarına ücretsiz kısırlaştırma hizmeti",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-belediyelerden-sokak-hayvanlari-icin-ucretsiz-hizmet-iste-hizmet-noktalari",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261213-antalyada-belediyelerden-sokak-hayvanlarina-ucretsiz-a343a.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-13T09:46:36+03:00",
+   "baslik": "Antalya'da sağanak yağış uyarısı: Şemsiyelerinizi yanınıza almayı unutmayın",
+   "kaynak": "Canlı Gaste",
+   "kaynak_url": "https://www.canligaste.com/antalya-da-yagisli-hava-semsiye-almayi-unutmayin-13-12-2026/970809/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: : → .",
+     "metin: : → ."
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261213-antalyada-saganak-yagis-uyarisi-semsiyelerinizi-yaniniza-a80e3.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-13T09:47:51+03:00",
+   "baslik": "Manavgat Müftülüğü'nden Regaib Kandili'nde hane ziyaretleri",
+   "kaynak": "Nehir Haber",
+   "kaynak_url": "https://www.nehir.net/manavgat-son-dakika-haberleri/manavgat-muftulugu-nden-regaib-kandili-nde-hane-ziyaretleri-27248849",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261212-manavgat-muftulugunden-regaib-kandilinde-hane-ziyaretleri-30606.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
