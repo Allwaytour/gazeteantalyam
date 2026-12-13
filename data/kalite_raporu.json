@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-03T10:24:06+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-03T10:54:18+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7020,36 +7007,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-13T11:15:22+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T23:09:52+03:00",
-   "baslik": "Antalya Arkeoloji Müzesi'nin kapalı kalma süresi 75 haftaya ulaştı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalya-muzesinde-75-haftalik-sessizlik-muze-onunde-antalya-halkina-cagri",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261210-antalya-arkeoloji-muzesinin-kapali-kalma-suresi-75-haftaya-cf619.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-10T23:10:15+03:00",
-   "baslik": "Antalya'nın turizm projeleri ve çözüm bekleyen sorunları Ankara'da ele alındı",
-   "dosya": "20261210-antalyanin-turizm-projeleri-ve-cozum-bekleyen-sorunlari-1a43d.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:45)"
-  },
   {
    "tarih": "2026-12-10T23:39:57+03:00",
    "baslik": "Antalya'da İklim 2026 fuarında protokol sitemi",
@@ -12212,6 +12187,59 @@
     "editor": "yapıldı"
    },
    "dosya": "bekleyen/haber/20261213-antalyada-11-aylik-turist-sayisi-15-6-milyonu-asti-ab60d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-13T11:15:37+03:00",
+   "baslik": "Antalya ekim ayında en yüksek doluluk oranına ulaştı",
+   "kaynak": "Türkiye Turizm",
+   "kaynak_url": "https://www.turkiyeturizm.com/otel-doluluklari-dustu-turizmin-yeni-kazanani-istanbul-ve-anadolu-82316h.htm",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: ayni → aynı",
+     "metin: sirada → sırada",
+     "metin: aldi → aldı",
+     "metin: yi → yı",
+     "metin: Istanbul → İstanbul",
+     "metin: ayrica → ayrıca",
+     "metin: yilinin → yılının",
+     "metin: sekilde → şekilde",
+     "metin: Istanbul → İstanbul"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261213-antalya-ekim-ayinda-en-yuksek-doluluk-oranina-ulasti-beedb.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "22684e978f7180fa",
+    "puan": 8,
+    "gerekce": "Antalya'nın turizm potansiyelini, sahilini ve otel binalarını net şekilde gösteriyor, habere çok uygun.",
+    "gorunen": "Antalya'da sahil şeridi, oteller ve limandaki tekneler.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-13T11:16:21+03:00",
+   "baslik": "Muratpaşa'da Yerli Malı Haftası paneli düzenlendi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/muratpasa/antalyada-yerli-mali-haftasi-paneli-uretim-ve-teknoloji-seferberligi-vurgusu/391257",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261213-muratpasada-yerli-mali-haftasi-paneli-duzenlendi-9d144.md",
    "durum": "gorsel_bekliyor",
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
