@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-03T09:55:28+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 4,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-03T10:24:06+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7020,17 +7007,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-13T10:45:20+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-10T22:42:45+03:00",
-   "baslik": "Turizm birikimi Türkiye'nin gücü olmalı",
-   "dosya": "20261210-turizm-birikimi-turkiyenin-gucu-olmali-6ca25.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:40)"
-  },
   {
    "tarih": "2026-12-10T23:09:52+03:00",
    "baslik": "Antalya Arkeoloji Müzesi'nin kapalı kalma süresi 75 haftaya ulaştı",
@@ -12202,6 +12194,27 @@
     "gorunen": "Sarı renkli boş bir tarla ve ortasından geçen toprak yol.",
     "taninir_yuz": false,
     "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-13T10:45:51+03:00",
+   "baslik": "Antalya'da 11 aylık turist sayısı 15,6 milyonu aştı",
+   "kaynak": "Turizm Aktüel",
+   "kaynak_url": "https://www.turizmaktuel.com/haber/antalya-ya-11-ayda-ne-kadar-turist-geldi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Ajansının → Ajansı'nın"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261213-antalyada-11-aylik-turist-sayisi-15-6-milyonu-asti-ab60d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    }
   }
  ]
