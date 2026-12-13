@@ -44,8 +44,8 @@ kaynak: İhlas Haber Ajansı
 kaynak_url: https://www.iha.com.tr/antalya-haberleri/topcu-yuzbasi-mustafa-ertugrul-aker-kemerde-anildi-530744011
 bekleme:
   ilk: '2026-12-13T17:46:29+03:00'
-  deneme: 0
-  sonraki: '2026-12-13T19:46:29+03:00'
+  deneme: 1
+  sonraki: '2026-12-13T23:46:29+03:00'
   brief:
     ana_konu: Topçu Yüzbaşı Mustafa Ertuğrul Aker'in Kemer'deki anma töreni
     olmasi_gereken:

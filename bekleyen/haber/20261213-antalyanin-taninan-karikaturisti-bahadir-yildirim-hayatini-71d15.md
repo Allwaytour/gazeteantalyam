@@ -42,8 +42,8 @@ kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/antalya-nin-unlu-karikaturisti-bahadir-yildirim-hayatini-kaybetti/579319/
 bekleme:
   ilk: '2026-12-13T17:47:21+03:00'
-  deneme: 0
-  sonraki: '2026-12-13T19:47:21+03:00'
+  deneme: 1
+  sonraki: '2026-12-13T23:47:21+03:00'
   brief:
     ana_konu: Antalya'nın tanınan karikatüristi Bahattin Bahadır Yıldırım'ın vefatı
     olmasi_gereken:

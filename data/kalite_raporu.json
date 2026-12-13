@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-03T18:54:56+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-03T19:25:13+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7008,103 +6993,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-13T19:46:12+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T11:12:14+03:00",
-   "baslik": "Kepez'de çöp eve dördüncü kez müdahale edildi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/kepez/kepezdeki-cop-evden-5-kamyon-atik-cikarildi-ayni-adrese-dorduncu-mudahale/391106",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261211-kepezde-cop-eve-dorduncu-kez-mudahale-edildi-cba64.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "0dfdc8fc165f4aea",
-    "puan": 10,
-    "gerekce": "Haberin birebir kendi olay yerini ve gerçek çöp ev görüntüsünü gösteriyor.",
-    "gorunen": "Kepez'de temizlenen çöp evin avlusu ve yığılan atıklar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-11T11:12:51+03:00",
-   "baslik": "Manavgat'taki otel lojmanında duman alarmı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/video/manavgat/manavgatta-otel-lojmaninda-panik-catiya-cikan-ekipler-beklenmedik-manzara-ile-karsilasti/391105",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-manavgattaki-otel-lojmaninda-duman-alarmi-5f4f3.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-11T11:13:13+03:00",
-   "baslik": "Muratpaşa'da kurulan yeni yıl çarşısı kapılarını ziyaretçilere açtı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/muratpasa/muratpasada-yeni-yil-carsisi-kapilarini-acti-3-ocaka-kadar-acik/391103",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261211-muratpasada-kurulan-yeni-yil-carsisi-kapilarini-5b31a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "7538639b705db4e1",
-    "puan": 10,
-    "gerekce": "Haberin birebir aynısı, Muratpaşa'daki yeni yıl çarşısını stantlar ve süslemelerle tam olarak gösteriyor.",
-    "gorunen": "Yeni yıl çarşısında hediyelik eşya ve süsleri inceleyen vatandaşlar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-11T11:13:44+03:00",
-   "baslik": "Antalya'da Cam Piramit ve AKM'nin belediye şirketine kiralanması mecliste görüşülecek",
-   "kaynak": "Lider Gazete",
-   "kaynak_url": "https://www.lidergazete.com/ekonomi/antalyada-cam-piramit-ve-akm-icin-yeni-donem-10-yilligina-ansete-kiralaniyor/266308",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-antalyada-cam-piramit-ve-akmnin-belediye-sirketine-49586.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-11T11:13:57+03:00",
-   "baslik": "Antalya Arkeoloji Müzesi'nin kapalı kalma süresi 75 haftaya ulaştı",
-   "dosya": "20261210-antalya-arkeoloji-muzesinin-kapali-kalma-suresi-75-haftaya-cf619.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-11T11:13:57+03:00",
    "baslik": "Antalya'da bir yapı laboratuvarının faaliyetleri durduruldu",
@@ -12627,6 +12531,57 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 22:47)"
+  },
+  {
+   "tarih": "2026-12-13T19:46:27+03:00",
+   "baslik": "Antalya okullarında Yerli Malı Haftası coğrafi işaret temasıyla kutlanıyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-yerli-mali-haftasi-2-kez-cografi-isaretlerle-kutlaniyor/391304",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261213-antalya-okullarinda-yerli-mali-haftasi-cografi-isaret-76050.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-13T19:47:37+03:00",
+   "baslik": "Antalya'da motosiklet tutkunları özel gereksinimli çocuklarla buluştu",
+   "dosya": "20261213-antalyada-motosiklet-tutkunlari-ozel-gereksinimli-cocuklarla-e4556.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:19)"
+  },
+  {
+   "tarih": "2026-12-13T19:47:37+03:00",
+   "baslik": "Antalya'da yaşayan malatyalılardan memleketle bağları koparmama çağrısı",
+   "dosya": "20261213-antalyada-yasayan-malatyalilardan-memleketle-baglari-000dc.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:17)"
+  },
+  {
+   "tarih": "2026-12-13T19:47:37+03:00",
+   "baslik": "Antalya'nın tanınan karikatüristi Bahadır Yıldırım hayatını kaybetti",
+   "dosya": "20261213-antalyanin-taninan-karikaturisti-bahadir-yildirim-hayatini-71d15.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:47)"
+  },
+  {
+   "tarih": "2026-12-13T19:47:37+03:00",
+   "baslik": "Topçu Yüzbaşı Mustafa Ertuğrul Aker Kemer'de anıldı",
+   "dosya": "20261213-topcu-yuzbasi-mustafa-ertugrul-aker-kemerde-anildi-a3eba.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:46)"
   }
  ]
 }

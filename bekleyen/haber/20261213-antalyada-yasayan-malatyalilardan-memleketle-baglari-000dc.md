@@ -43,8 +43,8 @@ kaynak: Gazete Malatya
 kaynak_url: https://www.gazetemalatya.com/amp/gundem/baskan-er-antalya-da-yasayan-malatyalilardan-geri-donus-istedi-34793
 bekleme:
   ilk: '2026-12-13T17:17:37+03:00'
-  deneme: 0
-  sonraki: '2026-12-13T19:17:37+03:00'
+  deneme: 1
+  sonraki: '2026-12-13T23:17:37+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen Malatyalılar buluşma gecesi
     olmasi_gereken:

@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/sevginin-oldugu-yerde-umutlar-buyur
 bekleme:
   ilk: '2026-12-13T13:19:29+03:00'
-  deneme: 1
-  sonraki: '2026-12-13T19:19:29+03:00'
+  deneme: 2
+  sonraki: '2026-12-14T01:19:29+03:00'
   brief:
     ana_konu: Antalya'da motosiklet tutkunları ve özel gereksinimli çocukların buluşması
     olmasi_gereken:
