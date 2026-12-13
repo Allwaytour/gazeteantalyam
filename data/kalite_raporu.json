@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-03T13:24:35+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-03T13:54:36+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7026,33 +7011,30 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-13T14:15:46+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Zeynep Dağıstanlı'nın kozmik felek sergisi izlenime sunuldu",
+     "kaynak": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/yerel-haberler/antalya/kozmik-felek-sergisi-3000005"
+    }
+   ],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T01:41:19+03:00",
-   "baslik": "Milletvekili Abdurrahman Başkan'dan finansman çağrısı",
-   "dosya": "20261210-milletvekili-abdurrahman-baskandan-finansman-cagrisi-d5749.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:38)"
-  },
-  {
-   "tarih": "2026-12-11T01:41:19+03:00",
-   "baslik": "Serik'te anne ve kızını öldüren sanık hakkında iki müebbet talebi",
-   "dosya": "20261210-serikte-anne-ve-kizini-olduren-sanik-hakkinda-iki-muebbet-8541b.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:38)"
-  },
-  {
-   "tarih": "2026-12-11T02:41:19+03:00",
-   "baslik": "Antalyaspor'da yönetim krizi: Haysiyet ve Sicil Kurulu istifa etti",
-   "dosya": "20261210-antalyasporda-yonetim-krizi-haysiyet-ve-sicil-kurulu-istifa-890c2.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-11T02:41:19+03:00",
    "baslik": "Bakanlardan Antalya'daki köprülü kavşak projelerine övgü",
@@ -12356,6 +12338,70 @@
     "editor": "yapıldı"
    },
    "dosya": "bekleyen/haber/20261213-milletvekili-aliye-cosardan-cezaevi-kapasitesi-sorulari-8a2f7.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-13T14:15:58+03:00",
+   "baslik": "Antalya'da Şeb-i Arus programıyla anılan Mevlana'nın öğretileri aktarıldı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyada-mevlana-seb-i-arus-programiyla-anildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261213-antalyada-seb-i-arus-programiyla-anilan-mevlananin-c24eb.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "722fe9c9cf96746f",
+    "puan": 8,
+    "gerekce": "Şeb-i Arus anma etkinliğini ve sema gösterisini doğrudan ve başarılı biçimde temsil ediyor.",
+    "gorunen": "Salonda sahne alarak sema eden semazenler",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-13T14:16:19+03:00",
+   "baslik": "Zeynep Dağıstanlı'nın kozmik felek sergisi izlenime sunuldu",
+   "kaynak": "DHA | Demirören Haber Ajansı",
+   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/kozmik-felek-sergisi-3000005",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: rengarenk → rengârenk"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261213-zeynep-dagistanlinin-kozmik-felek-sergisi-izlenime-sunuldu-bc164.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-13T14:17:00+03:00",
+   "baslik": "Antalya'da kereste fabrikasında patlama: 1 kişi hayatını kaybetti",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/1-kisinin-hayatini-kaybetmisti-o-kereste-fabrikasindaki-patlama-ani-guvenlik-kamerasinda",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261213-antalyada-kereste-fabrikasinda-patlama-1-kisi-hayatini-ab433.md",
    "durum": "gorsel_bekliyor",
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
