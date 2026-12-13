@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/baskan-akdogan-kamu-kurumlarini-isaret-etti-antalyadaki-103-rapor-skandalinda-gozler-kamu-kurumlarinda
 bekleme:
   ilk: '2026-12-13T03:15:18+03:00'
-  deneme: 1
-  sonraki: '2026-12-13T09:15:18+03:00'
+  deneme: 2
+  sonraki: '2026-12-13T15:15:18+03:00'
   brief:
     ana_konu: İnşaat Mühendisleri Odası Antalya Şube Başkanı'nın basın açıklaması
     olmasi_gereken:
