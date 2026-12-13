@@ -5,6 +5,9 @@ date: 2026-12-13T22:17:00+03:00
 ozet: Bir toplumda dürüst olmak, kurallara uymak ve başkalarının hakkına saygı göstermek ne zamandan beri dezavantaj haline geldi?
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261213-bu-ulkede-durust-olmak-suc-mu/
+aliases:
+- '/kose/20261213-bu-uelkede-dueruest-olmak-suc-mu/'
 ---
 
 Son zamanlarda bu soruyu kendime daha sık soruyorum.
