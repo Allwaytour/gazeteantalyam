@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-03T21:25:02+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-03T21:55:13+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7005,73 +6992,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-13T22:16:24+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 2,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T12:13:07+03:00",
-   "baslik": "Rize'deki cinayetin firari zanlısı Antalya doğumlu Ali Apar yakalandı",
-   "kaynak": "Lider Gazete",
-   "kaynak_url": "https://www.lidergazete.com/asayis/rizedeki-cinayette-antalya-detayi-firari-zanli-agir-yarali-yakalandi/266314",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-rizedeki-cinayetin-firari-zanlisi-antalya-dogumlu-ali-apar-dd1d1.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-11T12:45:59+03:00",
-   "baslik": "Antalya'da otomobil park halindeki araca çarparak yan yattı",
-   "kaynak": "Lider Gazete",
-   "kaynak_url": "https://www.lidergazete.com/asayis/antalyada-viraji-donerken-park-halindeki-araca-carpti-otomobil-yan-yatti/266321",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "etiket: itfaiye → İtfaiye"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-antalyada-otomobil-park-halindeki-araca-carparak-yan-yatti-02bde.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-12-11T12:49:42+03:00",
-   "baslik": "Küresel sıcaklık artışı kasım ayında ilk kez iki dereceyi aştı",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/dunyada-sicaklik-rekoru-ilk-kez-aylik-bazda-2-dereceyi-asti-119548924",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261211-kuresel-sicaklik-artisi-kasim-ayinda-ilk-kez-iki-dereceyi-b76de.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "41d24b6679f3b497",
-    "puan": 8,
-    "gerekce": "Küresel ısınma ve sıcaklık rekorlarını orman yangını ve termometre ile net biçimde anlatıyor.",
-    "gorunen": "Yanan orman arka planında termometre ve dünya figürü tutan el.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-11T13:13:17+03:00",
    "baslik": "Antalyalı gezgin Faruk Güngör'ün 17 yıllık dünya turu",
@@ -12472,6 +12408,30 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 01:17)"
+  },
+  {
+   "tarih": "2026-12-13T22:16:34+03:00",
+   "baslik": "Hoş Seda Korosu'ndan 10'uncu yıla özel Türk sanat müziği konseri",
+   "dosya": "20261212-hos-seda-korosundan-10uncu-yila-ozel-turk-sanat-muzigi-99589.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-13T22:16:34+03:00",
+   "baslik": "Manavgat Müftülüğü'nden Regaib Kandili'nde hane ziyaretleri",
+   "dosya": "20261212-manavgat-muftulugunden-regaib-kandilinde-hane-ziyaretleri-30606.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-13T22:16:34+03:00",
+   "baslik": "Antalya okullarında Yerli Malı Haftası coğrafi işaret temasıyla kutlanıyor",
+   "dosya": "20261213-antalya-okullarinda-yerli-mali-haftasi-cografi-isaret-76050.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }
