@@ -1,141 +1,5 @@
 [
  {
-  "tarih": "2026-12-10T10:40:36+03:00",
-  "haber": "20261209-manavgatta-galericiler-mesleki-yeterlilik-sinavina-girdi-aefb2.md",
-  "baslik": "Manavgat'ta galericiler mesleki yeterlilik sınavına girdi",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": []
- },
- {
-  "tarih": "2026-12-10T10:40:40+03:00",
-  "haber": "20261209-muratpasa-belediye-meclisinde-siyasi-hareketlilik-ercan-ab751.md",
-  "baslik": "Muratpaşa Belediye Meclisi'nde siyasi hareketlilik: Ercan Akbulut AK Parti'ye geçiyor",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "916e01d2c0f74f45",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261117-antalyada-duzenlenen-cop31de-ik)"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-10T11:08:40+03:00",
-  "haber": "20261210-milli-yuzucu-alperen-mencten-yeni-hedef-avrupa-ve-dunya-7acf9.md",
-  "baslik": "Millî yüzücü Alperen Menç'ten yeni hedef: Avrupa ve dünya şampiyonluğu",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "4eb5fe7cc2000f78",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261203-toroslar-yuzme-spor-kulubu-spor)"
-   },
-   {
-    "id": "38e83787b6768a9a",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "23392ac56252a03f",
-    "puan": 6,
-    "neden": "puan 6 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
-   },
-   {
-    "id": "cbbeb2291f647347",
-    "puan": 6,
-    "neden": "puan 6 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
-   },
-   {
-    "id": "8a75f5b11951a876",
-    "puan": 3,
-    "neden": "puan 3 < 7"
-   },
-   {
-    "id": "318071649890f4a0",
-    "puan": 6,
-    "neden": "puan 6 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
-   },
-   {
-    "id": "8e1272d52a88482b",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "138c2b5c460e3b38",
-    "puan": 6,
-    "neden": "puan 6 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
-   },
-   {
-    "id": "c1e3ff368068cf41",
-    "puan": 4,
-    "neden": "puan 4 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
-   },
-   {
-    "id": "d913e1d7648a11d9",
-    "puan": 6,
-    "neden": "puan 6 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-10T11:09:16+03:00",
-  "haber": "20261210-antalya-ihracatinin-yaridan-fazlasi-tarimdan-saglandi-fae1e.md",
-  "baslik": "Antalya ihracatının yarıdan fazlası tarımdan sağlandı",
-  "sonuc": "seçildi (8/10, pixabay)",
-  "aday_sayisi": 8,
-  "secilen": {
-   "id": "985ab25ccf41820e",
-   "puan": 8,
-   "gerekce": "Antalya'nın tarım ve ihracat potansiyelini ve örtü altı tarımı doğrudan yansıtan başarılı bir görsel.",
-   "gorunen": "Toprak dolu kasalar içinde yeşeren taze fide ve bitki filizleri",
-   "taninir_yuz": false,
-   "cekim_yili": ""
-  },
-  "reddedilen": [
-   {
-    "id": "d0c97f9fa04e7a29",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261209-aksulu-uretici-nurcan-kazikci-s)"
-   },
-   {
-    "id": "1cbf07caee8dc826",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261209-candir-45-milyar-dolarlik-ekono)"
-   },
-   {
-    "id": "20222d3a8757fc2f",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261203-antalyada-seralardaki-don-riski)"
-   },
-   {
-    "id": "54d71a0b836c4d2c",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261127-kumluca-ciftcisinin-sulama-ve-v)"
-   },
-   {
-    "id": "e453bdd9ff2d7d55",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261206-antalyada-hava-bugun-cok-bulutl)"
-   },
-   {
-    "id": "b899c97d3f9bf376",
-    "puan": 1,
-    "neden": "puan 1 < 7"
-   },
-   {
-    "id": "0151bdc13bbd6030",
-    "puan": 1,
-    "neden": "puan 1 < 7"
-   }
-  ]
- },
- {
   "tarih": "2026-12-10T11:10:03+03:00",
   "haber": "20261210-antalyada-market-siparisi-veren-kadin-kapisinda-saldiriya-06274.md",
   "baslik": "Antalya'da market siparişi veren kadın kapısında saldırıya uğradı",
@@ -33761,6 +33625,238 @@
     "id": "516992f48c363b91",
     "puan": 5,
     "neden": "puan 5 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-14T01:43:54+03:00",
+  "haber": "20261214-antalyada-okullarda-tatil-kararinin-kapsami-bekleniyor-9ca9b.md",
+  "baslik": "Antalya'da okullarda tatil kararının kapsamı bekleniyor",
+  "sonuc": "seçildi (8/10, pixabay)",
+  "aday_sayisi": 9,
+  "secilen": {
+   "id": "731a0dc9479eb373",
+   "puan": 8,
+   "gerekce": "Okul binası iç mekanını net bir şekilde gösteriyor. Haberle doğrudan ilgili ve herhangi bir ihlal içermiyor.",
+   "gorunen": "Okul koridoru ve öğrenci dolapları.",
+   "taninir_yuz": false,
+   "cekim_yili": ""
+  },
+  "reddedilen": [
+   {
+    "id": "2848b8833b37380d",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261204-kadem-ozbaydan-okul-binalarinin)"
+   },
+   {
+    "id": "8e2e19370b5363f2",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261209-egitim-sen-antalya-sube-baskani)"
+   },
+   {
+    "id": "a8b5002bda6085ab",
+    "puan": 2,
+    "neden": "puan 2 < 7"
+   },
+   {
+    "id": "928b397c20e6c127",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "a5677fd8e88088ed",
+    "puan": 7,
+    "neden": "daha yüksek puanlı aday seçildi"
+   },
+   {
+    "id": "2eaf612870649509",
+    "puan": 7,
+    "neden": "daha yüksek puanlı aday seçildi"
+   },
+   {
+    "id": "faf9fcf23b41a4fd",
+    "puan": 6,
+    "neden": "puan 6 < 7"
+   },
+   {
+    "id": "59c4030f32e57040",
+    "puan": 7,
+    "neden": "daha yüksek puanlı aday seçildi"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-14T01:44:11+03:00",
+  "haber": "20261214-antalyasporda-sander-van-de-streek-belirsizligi-81b59.md",
+  "baslik": "Antalyaspor'da Sander van de Streek belirsizliği",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "a1019a08867dd2a2",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyasporda-juergen-elitim-an)"
+   },
+   {
+    "id": "7538455cf74e5550",
+    "puan": 0,
+    "neden": "puan 0 < 7; güncel haberde eski/arşiv fotoğrafı"
+   },
+   {
+    "id": "efdd02dc8e336198",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: celiski"
+   },
+   {
+    "id": "c168ac3c2ca24d0e",
+    "puan": 0,
+    "neden": "puan 0 < 7; güncel haberde eski/arşiv fotoğrafı"
+   },
+   {
+    "id": "5f359763c7356071",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: celiski"
+   },
+   {
+    "id": "22f4773c803e0a3d",
+    "puan": 0,
+    "neden": "puan 0 < 7"
+   },
+   {
+    "id": "6f6b37019f82dd12",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: celiski"
+   },
+   {
+    "id": "3b991fa127fa1ae8",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: baska_sehir"
+   },
+   {
+    "id": "41a6a88ac70e75f6",
+    "puan": 0,
+    "neden": "puan 0 < 7"
+   },
+   {
+    "id": "4b76c09e9b679a64",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-14T01:44:33+03:00",
+  "haber": "20261213-selami-sahinin-antalya-konseri-iptal-edildi-be90f.md",
+  "baslik": "Selami Şahin'in Antalya konseri iptal edildi",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 9,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "572f7250b2d56c8e",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-lvbel-c5-bu-aksam-antalyada-sah)"
+   },
+   {
+    "id": "e002867076cb4239",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261205-dedubluman-bu-aksam-antalyada-k)"
+   },
+   {
+    "id": "beb200bff1e73739",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261113-alanyada-taha-mirac-icin-yardim)"
+   },
+   {
+    "id": "83bf29600ec8acb8",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-lvbel-c5-bu-aksam-antalyada-sah)"
+   },
+   {
+    "id": "5dda68484bc6b4c1",
+    "puan": 0,
+    "neden": "puan 0 < 7"
+   },
+   {
+    "id": "c37856df940f7478",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "d5989c11d710a9ba",
+    "puan": 5,
+    "neden": "puan 5 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "93fe4d160518a8e3",
+    "puan": 6,
+    "neden": "puan 6 < 7"
+   },
+   {
+    "id": "52c5793718f4b707",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-14T01:44:50+03:00",
+  "haber": "20261213-antalyada-motosiklet-tutkunlari-ozel-gereksinimli-cocuklarla-e4556.md",
+  "baslik": "Antalya'da motosiklet tutkunları özel gereksinimli çocuklarla buluştu",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "bd36c544469e626e",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261209-alanyada-vefa-haftasi-kapsamind)"
+   },
+   {
+    "id": "be8304052921a9de",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261118-busra-ozdemir-sosyal-medya-hesa)"
+   },
+   {
+    "id": "1aa9792a29276105",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-duzenlenen-uluslarara)"
+   },
+   {
+    "id": "8f1cfe65b8b93e78",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "395ca70e8458e2b0",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "716dc087c812d7bb",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: logo (dosya adı/etiketlerde logo, amblem)"
+   },
+   {
+    "id": "c0a69770463c3cd9",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: hassas"
+   },
+   {
+    "id": "5e8553f460451f46",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "df35c3ffd2049e69",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "fb09d2366ab3ba07",
+    "puan": 1,
+    "neden": "puan 1 < 7"
    }
   ]
  }

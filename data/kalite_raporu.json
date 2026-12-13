@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T00:55:21+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-04T01:25:40+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7007,97 +6994,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-14T01:43:40+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T14:42:43+03:00",
-   "baslik": "Finike'de kooperatifçilik ve çevre konferansı düzenlenecek",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/finike/finikede-toracderden-mehmet-fatih-macoglu-ile-kooperatifcilik-ve-cevre-konferansi/391135",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261211-finikede-kooperatifcilik-ve-cevre-konferansi-duzenlenecek-90c73.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "4a4a2d8a591f9efd",
-    "puan": 7,
-    "gerekce": "Brief'te istenen konferans salonu ortamını ve oturma düzenini başarılı şekilde yansıtıyor.",
-    "gorunen": "Düzenli dizilmiş kırmızı koltuklu etkinlik salonu.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-11T15:12:23+03:00",
-   "baslik": "Antalyaspor'a disiplin kurulundan ceza",
-   "kaynak": "Van Olay",
-   "kaynak_url": "https://www.vanolay.com/tffden-vansporun-rakiplerine-ceza-yagdi-iste-pfdk-kararlari",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-antalyaspora-disiplin-kurulundan-ceza-3dcf9.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-11T15:13:25+03:00",
-   "baslik": "Akseki-Seydişehir kara yolu yeniden ulaşımlı açıldı",
-   "kaynak": "Canlı Gaste",
-   "kaynak_url": "https://www.canligaste.com/antalya-da-kardan-kapanan-akseki-seydisehir-yolu-acildi/969618/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: ulaşıma → ulaşımlı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261211-akseki-seydisehir-kara-yolu-yeniden-ulasimli-acildi-27d57.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "b6bef8ebf450abff",
-    "puan": 8,
-    "gerekce": "Brief'teki karla kaplı dağ yolu ve asfalt yol kriterlerini başarılı şekilde karşılıyor, habere uygun.",
-    "gorunen": "Karlı orman içinden geçen asfalt kara yolu",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-11T15:14:02+03:00",
-   "baslik": "Finike Toroslar ve Akdeniz Çevre Derneği Başkanı Önder Akülkü tutuklandı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/finike/finike-toracder-baskani-onder-akulku-bekir-bozdag-paylasimi-iddiasiyla-tutuklandi-avukatindan-sert-itiraz/391140",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-finike-toroslar-ve-akdeniz-cevre-dernegi-baskani-onder-6ea3b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-11T15:14:20+03:00",
    "baslik": "Antalya'da otomobil park halindeki araca çarparak yan yattı",
@@ -12369,6 +12283,78 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 07:17)"
+  },
+  {
+   "tarih": "2026-12-14T01:43:54+03:00",
+   "baslik": "Antalya'da okullarda tatil kararının kapsamı bekleniyor",
+   "kaynak": "Bölge Gündemi",
+   "kaynak_url": "https://www.bolgegundemi.com/antalya/antalyada-okullarda-tatil-kararinin-kapsami-henuz-netlesmedi-258639.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261214-antalyada-okullarda-tatil-kararinin-kapsami-bekleniyor-9ca9b.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "731a0dc9479eb373",
+    "puan": 8,
+    "gerekce": "Okul binası iç mekanını net bir şekilde gösteriyor. Haberle doğrudan ilgili ve herhangi bir ihlal içermiyor.",
+    "gorunen": "Okul koridoru ve öğrenci dolapları.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-14T01:44:11+03:00",
+   "baslik": "Antalyaspor'da Sander van de Streek belirsizliği",
+   "kaynak": "Antalyam.com",
+   "kaynak_url": "https://antalyam.com/detay/esi-acikladi-streek-yol-ayriminda",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-antalyasporda-sander-van-de-streek-belirsizligi-81b59.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T01:44:33+03:00",
+   "baslik": "Selami Şahin'in Antalya konseri iptal edildi",
+   "kaynak": "Bölge Gündemi",
+   "kaynak_url": "https://www.bolgegundemi.com/magazin/selami-sahinin-istanbul-kayseri-ve-antalya-konserleri-iptal-edildi-258050.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: resmi → resmî"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261213-selami-sahinin-antalya-konseri-iptal-edildi-be90f.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T01:44:50+03:00",
+   "baslik": "Antalya'da motosiklet tutkunları özel gereksinimli çocuklarla buluştu",
+   "dosya": "20261213-antalyada-motosiklet-tutkunlari-ozel-gereksinimli-cocuklarla-e4556.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
