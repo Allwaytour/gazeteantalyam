@@ -40,8 +40,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/1-kisinin-hayatini-kaybetmisti-o-kereste-fabrikasindaki-patlama-ani-guvenlik-kamerasinda
 bekleme:
   ilk: '2026-12-13T14:17:12+03:00'
-  deneme: 1
-  sonraki: '2026-12-13T20:17:12+03:00'
+  deneme: 2
+  sonraki: '2026-12-14T02:17:12+03:00'
   brief:
     ana_konu: Kereste fabrikasında meydana gelen patlama olayı
     olmasi_gereken:
