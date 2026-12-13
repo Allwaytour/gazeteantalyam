@@ -1,40 +1,5 @@
 [
  {
-  "tarih": "2026-12-10T10:40:33+03:00",
-  "haber": "20261209-finikenin-afetlere-karsi-direnci-guclendiriliyor-d208b.md",
-  "baslik": "Finike'nin afetlere karşı direnci güçlendiriliyor",
-  "sonuc": "görüntü puanlaması yapılamadı: 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/g",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "8419d4437caf67fe",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
-   },
-   {
-    "id": "dab455596872e8e9",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261127-kepezde-ozel-bireylere-yonelik-)"
-   },
-   {
-    "id": "373b16c27e43fb9d",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
-   },
-   {
-    "id": "689d1958dfdc2372",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261111-antalyada-iklim-ideathonu-2026-)"
-   },
-   {
-    "id": "02d0a36cf8b15445",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
-   }
-  ]
- },
- {
   "tarih": "2026-12-10T10:40:36+03:00",
   "haber": "20261209-manavgatta-galericiler-mesleki-yeterlilik-sinavina-girdi-aefb2.md",
   "baslik": "Manavgat'ta galericiler mesleki yeterlilik sınavına girdi",
@@ -33741,6 +33706,61 @@
     "id": "b86441a0b623c9b3",
     "puan": 3,
     "neden": "puan 3 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-14T01:18:09+03:00",
+  "haber": "20261213-pasinyandan-antalyadaki-muz-paylasimina-yeni-video-eklendi-58ea9.md",
+  "baslik": "Paşinyan'dan Antalya'daki muz paylaşımına yeni video eklendi",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 9,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "e46b5d59b0f77b38",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-manavgattaki-ureticilerden-itha)"
+   },
+   {
+    "id": "dcc65e63c692e6bb",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261212-antalyada-icisleri-bakanligi-pe)"
+   },
+   {
+    "id": "689d1958dfdc2372",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261111-antalyada-iklim-ideathonu-2026-)"
+   },
+   {
+    "id": "99a1e8fe813feacf",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261206-e-okul-sisteminde-not-silme-yet)"
+   },
+   {
+    "id": "d9716dd808da001f",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "eb747284caa5fab3",
+    "puan": 7,
+    "neden": "kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "166dfd5738ff80b7",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "8172d60f610815ec",
+    "puan": 2,
+    "neden": "puan 2 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "516992f48c363b91",
+    "puan": 5,
+    "neden": "puan 5 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
    }
   ]
  }

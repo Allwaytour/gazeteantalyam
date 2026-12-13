@@ -40,8 +40,8 @@ kaynak: Türkiye Gazetesi
 kaynak_url: https://www.turkiyegazetesi.com.tr/dunya/pasinyandan-antalya-gondermesi-bu-kez-muzu-ucagin-camina-yapistirdi-1835533
 bekleme:
   ilk: '2026-12-13T19:17:00+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T01:17:00+03:00'
+  deneme: 2
+  sonraki: '2026-12-14T07:17:00+03:00'
   brief:
     ana_konu: Nikol Paşinyan'ın muz paylaşımları
     olmasi_gereken:

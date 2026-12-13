@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T00:25:32+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 3,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-04T00:55:21+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7007,36 +6994,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-14T01:16:32+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T14:14:38+03:00",
-   "baslik": "Rize'deki cinayetin firari zanlısı Antalya doğumlu Ali Apar yakalandı",
-   "dosya": "20261211-rizedeki-cinayetin-firari-zanlisi-antalya-dogumlu-ali-apar-dd1d1.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:13)"
-  },
-  {
-   "tarih": "2026-12-11T14:42:21+03:00",
-   "baslik": "Gazipaşa'da ev yangını: Engelli vatandaş yaralandı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/gazipasa/gazipasada-ev-yangini-engelli-vatandas-yaralandi/391138",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-gazipasada-ev-yangini-engelli-vatandas-yaralandi-b5e7b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-11T14:42:43+03:00",
    "baslik": "Finike'de kooperatifçilik ve çevre konferansı düzenlenecek",
@@ -12370,6 +12343,32 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 06:46)"
+  },
+  {
+   "tarih": "2026-12-14T01:18:04+03:00",
+   "baslik": "Korkuteli'nde mantar hasadı öncesi sıkı denetim",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/turkiyenin-mantar-deposunda-siki-denetim-korkutelinde-hasat-oncesi-hareketlilik",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+   },
+   "dosya": "karantina/haber/20261213-korkutelinde-mantar-hasadi-oncesi-siki-denetim-d1174.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-14T01:18:09+03:00",
+   "baslik": "Paşinyan'dan Antalya'daki muz paylaşımına yeni video eklendi",
+   "dosya": "20261213-pasinyandan-antalyadaki-muz-paylasimina-yeni-video-eklendi-58ea9.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 07:17)"
   }
  ]
 }
