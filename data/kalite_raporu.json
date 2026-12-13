@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T02:25:36+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-04T02:55:32+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7011,87 +6998,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-14T02:46:46+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 2,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T16:14:30+03:00",
-   "baslik": "Alanya'da uygulama noktası paylaşımı yapan 35 şüpheli yakalandı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/alanyada-cevirme-var-paylasimina-gecit-yok",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-alanyada-uygulama-noktasi-paylasimi-yapan-35-supheli-043b2.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-11T16:14:42+03:00",
-   "baslik": "Alanya Metal İşleri Odası'ndan kandil lokması ikramı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanya-metal-isleri-odasindan-kandil-lokmasi-ikrami",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-alanya-metal-isleri-odasindan-kandil-lokmasi-ikrami-99b67.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-11T16:15:00+03:00",
-   "baslik": "Manavgat'ta binlerce öğrenciye sürdürülebilir kalkınma eğitimi verildi",
-   "kaynak": "Yeşil Afşin Gazetesi",
-   "kaynak_url": "https://www.yesilafsin.com/manavgatta-3-bin-500-ogrenciye-surdurulebilir-kalkinma-egitimi-verildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261211-manavgatta-binlerce-ogrenciye-surdurulebilir-kalkinma-e8467.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "7a10ea8a6b76007c",
-    "puan": 8,
-    "gerekce": "Eğitim ve sınıf ortamını, eğitim materyallerini net bir şekilde başarıyla yansıtıyor.",
-    "gorunen": "Masada renkli kalemlerle ders çalışan ve yazı yazan bir çocuk",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-11T16:16:17+03:00",
-   "baslik": "Eğitim Sen Antalya'dan bütçe talebiyle Ankara'ya çıkarma",
-   "dosya": "20261211-egitim-sen-antalyadan-butce-talebiyle-ankaraya-cikarma-c29cb.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:12)"
-  },
-  {
-   "tarih": "2026-12-11T16:16:17+03:00",
-   "baslik": "Konyaaltı Belediyesi'nden insan hakları ve ayrımcılık eğitimi",
-   "dosya": "20261211-konyaalti-belediyesinden-insan-haklari-ve-ayrimcilik-egitimi-6285f.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 19:45)"
-  },
   {
    "tarih": "2026-12-11T16:43:20+03:00",
    "baslik": "Antalya'da milyonluk sahte askerî personel vurgununa tutuklama",
@@ -12344,6 +12268,73 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 05:47)"
+  },
+  {
+   "tarih": "2026-12-14T02:47:04+03:00",
+   "baslik": "Skål International Antalya yeni yıl galasında buluştu",
+   "kaynak": "www.turizmdays.com",
+   "kaynak_url": "https://www.turizmdays.com/news/skl-antalyadan-gorkemli-yeni-yil-galasi-34617",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-skal-international-antalya-yeni-yil-galasinda-bulustu-dfaae.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T02:47:25+03:00",
+   "baslik": "Serik'te dere ve köprü altlarında taşkın önlemi",
+   "kaynak": "Serik Postası Gazetesi",
+   "kaynak_url": "https://serikpostasi.com/haber/serikte-dsi-ve-sulama-birligi-tarafindan-dere-ve-kopru-alti-temizlik-calismalari-suruyor-9484",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261213-serikte-dere-ve-kopru-altlarinda-taskin-onlemi-899a4.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a9d631554aa63109",
+    "puan": 9,
+    "gerekce": "Haberin konusu olan dere yatağı temizliği ve iş makinesi unsurlarını birebir ve doğru şekilde yansıtıyor.",
+    "gorunen": "Dere yatağında çalışan özel yapım iş makineleri.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-14T02:47:46+03:00",
+   "baslik": "Antalya'da kereste fabrikasında patlama: 1 kişi hayatını kaybetti",
+   "dosya": "20261213-antalyada-kereste-fabrikasinda-patlama-1-kisi-hayatini-ab433.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-14T02:47:46+03:00",
+   "baslik": "Forum X'ten Antalya için ortak akıl ve bağımsız düşünce vurgusu",
+   "dosya": "20261213-forum-xten-antalya-icin-ortak-akil-ve-bagimsiz-dusunce-5e35a.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-14T02:47:46+03:00",
+   "baslik": "Urap 2026-2027 sıralaması açıklandı: Akdeniz Üniversitesi ilk 30 içinde",
+   "dosya": "20261213-urap-2026-2027-siralamasi-aciklandi-akdeniz-universitesi-ilk-559f9.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:18)"
   }
  ]
 }

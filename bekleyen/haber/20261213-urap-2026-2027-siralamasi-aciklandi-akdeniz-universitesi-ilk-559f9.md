@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/urap-2026-2027-siralamasinda-akdeniz-universitesinin-yeri-belli-oldu/391303
 bekleme:
   ilk: '2026-12-13T20:18:27+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T02:18:27+03:00'
+  deneme: 2
+  sonraki: '2026-12-14T08:18:27+03:00'
   brief:
     ana_konu: Urap 2026-2027 universite siralamalari aciklandi.
     olmasi_gereken:
