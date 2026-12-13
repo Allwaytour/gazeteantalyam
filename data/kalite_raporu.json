@@ -1,27 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-03T16:55:02+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [
-    {
-     "baslik": "Antalya'nın 11 aylık ihracatı 2 milyar doları geçti",
-     "kaynak": "DHA | Demirören Haber Ajansı",
-     "url": "https://www.dha.com.tr/yerel-haberler/antalya/antalyanin-ihracati-2-milyar-dolari-asti-yuzd-2993585"
-    }
-   ],
-   "ort_gorsel_puani": 8.33,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-03T17:24:47+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7016,41 +6995,30 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-13T17:46:02+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Topçu Yüzbaşı Mustafa Ertuğrul Aker Kemer'de anıldı",
+     "kaynak": "İhlas Haber Ajansı",
+     "url": "https://www.iha.com.tr/antalya-haberleri/topcu-yuzbasi-mustafa-ertugrul-aker-kemerde-anildi-530744011"
+    }
+   ],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T09:41:54+03:00",
-   "baslik": "Yeni Parti'den Gazipaşa'da kadın buluşması",
-   "dosya": "20261210-yeni-partiden-gazipasada-kadin-bulusmasi-551d5.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-11T10:11:45+03:00",
-   "baslik": "Antalya Milletvekili Kılıç'tan ulaşım yatırımlarına tepki",
-   "dosya": "20261210-antalya-milletvekili-kilictan-ulasim-yatirimlarina-tepki-94fe0.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-11T10:11:45+03:00",
-   "baslik": "Antalya'da İklim 2026 fuarında protokol sitemi",
-   "dosya": "20261210-antalyada-iklim-2026-fuarinda-protokol-sitemi-a877d.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-11T10:11:45+03:00",
-   "baslik": "Antalyaspor yarın Manisa FK'yı ağırlıyor",
-   "dosya": "20261210-antalyaspor-yarin-manisa-fkyi-agirliyor-2a68c.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-11T10:11:45+03:00",
    "baslik": "Yeni Parti Antalya'dan Aksu'daki çiftçilere don nöbeti ziyareti",
@@ -12542,6 +12510,95 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:17)"
+  },
+  {
+   "tarih": "2026-12-13T17:46:17+03:00",
+   "baslik": "Topçu Yüzbaşı Mustafa Ertuğrul Aker Kemer'de anıldı",
+   "kaynak": "İhlas Haber Ajansı",
+   "kaynak_url": "https://www.iha.com.tr/antalya-haberleri/topcu-yuzbasi-mustafa-ertugrul-aker-kemerde-anildi-530744011",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261213-topcu-yuzbasi-mustafa-ertugrul-aker-kemerde-anildi-a3eba.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-13T17:46:36+03:00",
+   "baslik": "COP31 kongre ve etkinlik turizminde yeni fırsatlar sundu",
+   "kaynak": "İstanbul Ticaret Gazetesi",
+   "kaynak_url": "https://istanbulticaretgazetesi.com/cop31in-turizme-etkisi-kongre-ve-etkinlik-turizminde-yeni-firsatlar",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Cop31 → COP31",
+     "spot: Cop31 → COP31"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261213-cop31-kongre-ve-etkinlik-turizminde-yeni-firsatlar-sundu-277aa.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "8c28c96b0e81e08d",
+    "puan": 8,
+    "gerekce": "Kongre ve etkinlik turizmi brief'ine ve konferans salonu gereksinimine uygun, şık bir iç mekan sunuyor.",
+    "gorunen": "Lüks ve geniş bir konferans veya etkinlik salonunun iç görünümü",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-13T17:46:53+03:00",
+   "baslik": "Manavgat'taki güneş enerjisi santrali projesinde ÇED süreci bitti",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/dev-projeye-ced-engeli",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261213-manavgattaki-gunes-enerjisi-santrali-projesinde-ced-sureci-015d3.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "07b416a639b0217f",
+    "puan": 8,
+    "gerekce": "Manavgat'taki güneş enerjisi santrali projesi haberi için aranan arazi ve güneş panelleri kriterlerini doğrudan karşılıyor.",
+    "gorunen": "Geniş araziye düzenli sıralar halinde kurulmuş güneş paneli tarlalarının havadan görünümü.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-13T17:47:12+03:00",
+   "baslik": "Antalya'nın tanınan karikatüristi Bahadır Yıldırım hayatını kaybetti",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/antalya-nin-unlu-karikaturisti-bahadir-yildirim-hayatini-kaybetti/579319/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261213-antalyanin-taninan-karikaturisti-bahadir-yildirim-hayatini-71d15.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
