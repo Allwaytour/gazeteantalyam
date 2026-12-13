@@ -2,8 +2,6 @@
 title: Muratpaşa'da teknoloji devrimi ve yerli üretim vurgusu
 date: '2026-12-13T09:45:00+03:00'
 ozet: Muratpaşa Belediyesi tarafından düzenlenen panelde, Türkiye'nin teknolojik dönüşüme uyum sağlamasının ekonomik bağımsızlık için kritik öneme sahip olduğu vurgulandı.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler:
@@ -17,24 +15,31 @@ gorsel_sinif: toplanti
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: gercek
 gorsel_secim:
-  tur: kategori
+  tur: gercek
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Kültür merkezinde düzenlenen panel sonrası katılımcılar ve konuşmacılar sahnede el sallıyor.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 10/10: Haberin gerçek etkinlik mekanını ve katılımcıları birebir gösteriyor, brief''e tamamen uygun.'
+  surum: b2
   konu_imza: d42f556f140a
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/kurum/dbabea9cc0eb1ab0.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 10
+    esik: 7
+    gerekce: Haberin gerçek etkinlik mekanını ve katılımcıları birebir gösteriyor, brief'e tamamen uygun.
+    tarih: '2026-12-13T12:23:35+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -42,34 +47,9 @@ otomatik: true
 yz: true
 kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/uysal-teknoloji-devrimini-kacirma-luksumuz-yok-/579316/
-bekleme:
-  ilk: '2026-12-13T09:53:29+03:00'
-  deneme: 0
-  sonraki: '2026-12-13T11:53:29+03:00'
-  brief:
-    ana_konu: Muratpaşa Belediyesi'nde düzenlenen yerli üretim ve teknoloji konulu panel.
-    olmasi_gereken:
-    - konuşmacılar
-    - panel sahnesi
-    - kültür merkezi salonu
-    varliklar:
-    - ad: Ümit Uysal
-      tur: kisi
-    - ad: Türkan Şoray Kültür Merkezi
-      tur: mekan
-    kacinilacaklar:
-    - siyasi parti logoları
-    - slogan içeren pankartlar
-    sorgular_en:
-    - conference panel discussion
-    - municipal meeting hall
-    sorgular_tr:
-    - panel toplantısı
-    - konferans salonu
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797144300
+gorsel: /images/kurum/dbabea9cc0eb1ab0.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Muratpaşa Belediyesi, 12-18 Aralık Yerli Malı Haftası kapsamında Türkan Şoray Kültür Merkezi'nde önemli bir panele ev sahipliği yaptı. Türkiye'nin üretim geçmişi ve geleceğinin ele alındığı "Türkiye'nin Üretim Tarihi: Sanayide, Tarımda, Teknolojide Yerli Malı" başlıklı etkinlikte, dijitalleşme ve yüksek teknolojiye geçişin gerekliliği masaya yatırıldı.
 
