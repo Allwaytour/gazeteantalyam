@@ -43,8 +43,8 @@ kaynak: Batman Sonsöz Gazetesi
 kaynak_url: https://www.batmansonsoz.net/haber/petrolspor-antalyaspor-macinin-skorunu-bil-pizza-veya-hamburger-kazan-116054.html
 bekleme:
   ilk: '2026-12-14T20:20:46+03:00'
-  deneme: 1
-  sonraki: '2026-12-15T02:20:46+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T08:20:46+03:00'
   brief:
     ana_konu: Antalyaspor maçına yönelik skor tahmin yarışması
     olmasi_gereken:

@@ -44,8 +44,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanyada-yesil-donusum-ve-egitim-gundemi
 bekleme:
   ilk: '2026-12-14T20:19:29+03:00'
-  deneme: 1
-  sonraki: '2026-12-15T02:19:29+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T08:19:29+03:00'
   brief:
     ana_konu: Alanya'daki resmi kurum toplantısı ve okul ziyareti
     olmasi_gereken:

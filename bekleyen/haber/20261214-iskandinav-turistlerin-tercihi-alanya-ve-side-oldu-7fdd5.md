@@ -44,8 +44,8 @@ kaynak: Nehir Haber
 kaynak_url: https://www.nehir.net/ekonomi/iskandinav-turistin-tatil-seceneklerinde-alanya-ve-side-one-cikti-27248894
 bekleme:
   ilk: '2026-12-15T00:19:52+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T02:19:52+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T06:19:52+03:00'
   brief:
     ana_konu: İskandinav turistlerin tatil tercihlerinde Side ve Alanya'nın öne çıkması
     olmasi_gereken:
