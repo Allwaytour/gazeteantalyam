@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-akpde-genclik-kollarinda-ayrilik/391393
 bekleme:
   ilk: '2026-12-14T21:19:31+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T23:19:31+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T03:19:31+03:00'
   brief:
     ana_konu: Niyazi Alkan'ın görevden ayrılma açıklaması
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - AK Parti Antalya
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797271858
 ---
 AK Parti Antalya teşkilatında bayrak değişimi yaşandı. 2023 yılından bu yana il gençlik kolları başkanlığı görevini sürdüren Niyazi Alkan, 14 Aralık 2026 tarihinde yaptığı yazılı açıklama ile görevini bıraktığını duyurdu. Alkan, ayrılık kararının yaş haddi kriteri doğrultusunda alındığını belirtti.

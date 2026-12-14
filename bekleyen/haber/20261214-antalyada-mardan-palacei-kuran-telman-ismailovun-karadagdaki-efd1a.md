@@ -41,8 +41,8 @@ kaynak: Patronlar Dünyası
 kaynak_url: https://www.patronlardunyasi.com/antalyadaki-mardan-palacein-kurucusu-rus-oligark-telman-ismailovun-karadagdaki-villalarina-safak-baskini
 bekleme:
   ilk: '2026-12-14T21:49:33+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T23:49:33+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T03:49:33+03:00'
   brief:
     ana_konu: Telman İsmailov'un Karadağ'daki villalarına düzenlenen polis baskını.
     olmasi_gereken:

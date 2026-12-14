@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/gundem/antalyada-14-aralik-hareketliligi-yangin-arama-calismalari-ve-meclis-gundemi/391379
 bekleme:
   ilk: '2026-12-14T17:49:29+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T23:49:29+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T05:49:29+03:00'
   brief:
     ana_konu: Antalya'da 14 Aralık günü yaşanan olaylar ve belediye meclisi toplantısı.
     olmasi_gereken:
