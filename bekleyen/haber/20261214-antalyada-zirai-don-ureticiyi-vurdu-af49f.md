@@ -40,8 +40,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyada-ciftcinin-kabusu-gercek-oldu-sezonluk-emek-tehlikede
 bekleme:
   ilk: '2026-12-14T04:47:07+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T10:47:07+03:00'
+  deneme: 2
+  sonraki: '2026-12-14T16:47:07+03:00'
   brief:
     ana_konu: Antalya'da zirai donun seralara etkisi
     olmasi_gereken:
