@@ -2,8 +2,6 @@
 title: Kepez'deki kış spor okullarında yedi farklı branşta eğitimler sürüyor
 date: '2026-12-14T10:48:00+03:00'
 ozet: Kepez Belediyesi tarafından düzenlenen kış spor okullarında 747 öğrenci yedi farklı branşta eğitim alıyor. En yoğun ilgiyi voleybol branşı gördü.
-gorsel: /images/kategori/spor.png
-gorsel_kredi: ''
 kategoriler:
 - Spor
 ilceler:
@@ -17,24 +15,31 @@ gorsel_sinif: basketbol
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: gercek
 gorsel_secim:
-  tur: kategori
+  tur: gercek
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Spor salonunda voleybol toplarıyla eğitim alan kız çocukları
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 10/10: Haberin gerçek olayına ait, çocuk sporcuları ve ekipmanları kusursuz şekilde gösteren orijinal kurum fotoğrafı.'
+  surum: b2
   konu_imza: 2474885520bb
-  gorsel_url: /images/kategori/spor.png
-  kontrol: {}
+  gorsel_url: /images/kurum/5b49538706de3522.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 10
+    esik: 7
+    gerekce: Haberin gerçek olayına ait, çocuk sporcuları ve ekipmanları kusursuz şekilde gösteren orijinal kurum fotoğrafı.
+    tarih: '2026-12-14T16:24:31+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -42,33 +47,9 @@ otomatik: true
 yz: true
 kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/kepez-de-sporla-buyuyen-nesiller-guclu-yarinlar/579349/
-bekleme:
-  ilk: '2026-12-14T13:50:53+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T15:50:53+03:00'
-  brief:
-    ana_konu: Kepez Belediyesi Kış Spor Okulları'nda çocukların spor eğitimleri devam ediyor.
-    olmasi_gereken:
-    - spor salonu
-    - çocuk sporcular
-    - çeşitli spor ekipmanları
-    varliklar:
-    - ad: Kepez Belediyesi
-      tur: kurum
-    - ad: Turgut Özal Spor Salonu
-      tur: mekan
-    kacinilacaklar:
-    - yetişkin profesyonel müsabakalar
-    sorgular_en:
-    - children sports training indoor gym
-    - youth sports school activities
-    sorgular_tr:
-    - çocuk spor eğitimi salon
-    - kış spor okulu
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-  kaynak_ts: 1797234480
+gorsel: /images/kurum/5b49538706de3522.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Kepez Belediyesi'nin çocukların sporla büyümesini ve geleceğin sporcuları arasına katılmasını sağlamak amacıyla hayata geçirdiği kış spor okullarında çalışmalar devam ediyor. Basketbol, cimnastik, futbol, güreş, tekvando, tenis ve voleybol olmak üzere toplam yedi branşta yürütülen eğitimlerde 747 öğrenci yer alıyor. Sezon boyunca çocukların farklı branşlara gösterdiği ilgi dikkat çekerken, en çok tercih edilen alan 205 öğrencinin katıldığı voleybol oldu.
 

@@ -40,8 +40,8 @@ kaynak: İhlas Haber Ajansı
 kaynak_url: https://www.iha.com.tr/antalya-haberleri/once-park-halindeki-araclara-ardindan-kaldirimdaki-agaca-carpti-531079558
 bekleme:
   ilk: '2026-12-14T09:47:35+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T15:47:35+03:00'
+  deneme: 2
+  sonraki: '2026-12-14T21:47:35+03:00'
   brief:
     ana_konu: Muratpaşa'da meydana gelen maddi hasarlı trafik kazası.
     olmasi_gereken:

@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyanin-sut-markasindan-2027-hamlesi-yorukoglu-yeni-sut-tozu-dolum-tesisinin-temelini-atti/391355
 bekleme:
   ilk: '2026-12-14T14:18:53+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T16:18:53+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T20:18:53+03:00'
   brief:
     ana_konu: Yörükoğlu Süt yeni süt tozu dolum tesisinin temelini attı.
     olmasi_gereken:

@@ -2,8 +2,6 @@
 title: Bucak Belediye Oğuzhanspor liderliğini korudu
 date: '2026-12-14T10:04:00+03:00'
 ozet: Bucak Belediye Oğuzhanspor, deplasmanda kazandığı galibiyetle puanını 25'e yükselterek ligdeki liderlik koltuğundaki yerini sağlamlaştırdı.
-gorsel: /images/kategori/spor.png
-gorsel_kredi: ''
 kategoriler:
 - Spor
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: futbol
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Çim sahasında topa doğru koşan bir çocuk futbolcu.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Futbol ve futbolcu temasına uygun, haberi destekleyen genel bir futbol sahası görselidir.'
+  surum: b2
   konu_imza: 84ce680de6d6
-  gorsel_url: /images/kategori/spor.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/5aa6cd77d7a37e4e.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Futbol ve futbolcu temasına uygun, haberi destekleyen genel bir futbol sahası görselidir.
+    tarih: '2026-12-14T16:23:04+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,31 +46,9 @@ otomatik: true
 yz: true
 kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/bucak-liderligini-surdurdu/579343/
-bekleme:
-  ilk: '2026-12-14T10:17:39+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T16:17:39+03:00'
-  brief:
-    ana_konu: Bucak Belediye Oğuzhanspor'un ligdeki liderliğini koruduğu futbol maçı.
-    olmasi_gereken:
-    - futbol maçı
-    - futbolcular
-    varliklar:
-    - ad: Bucak Belediye Oğuzhanspor
-      tur: takim
-    kacinilacaklar:
-    - taraftar kavgası
-    - saha dışı olaylar
-    sorgular_en:
-    - football match
-    - soccer players
-    sorgular_tr:
-    - futbol maçı
-    - futbolcular
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797231840
+gorsel: /images/haber-gorsel/5aa6cd77d7a37e4e.jpg
+gorsel_kredi: ''
+gorsel_konum: 75% 45%
 ---
 Bucak Belediye Oğuzhanspor, MAKÜ İstiklal Stadı'nda oynanan karşılaşmada rakibiyle karşı karşıya geldi. Mücadeleyi orta hakem Umut Kılınç yönetirken, yardımcılıklarını Sümeyra Gökmen ve Samet Pehlivanoğlu üstlendi. İlk yarısı karşılıklı ataklarla geçen ve gol sesi çıkmayan mücadelenin ikinci devresinde oyun üstünlüğünü eline alan Bucak Belediye Oğuzhanspor, 56'ncı dakikada penaltı kazandı.
 
