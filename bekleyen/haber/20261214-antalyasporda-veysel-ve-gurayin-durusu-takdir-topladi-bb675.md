@@ -44,8 +44,8 @@ kaynak: SadeceAntalyaspor.com
 kaynak_url: https://sadeceantalyaspor.com/yazilar/hakanaydin/ozur-dileriz
 bekleme:
   ilk: '2026-12-14T09:48:13+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T11:48:13+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T15:48:13+03:00'
   brief:
     ana_konu: Antalyaspor'un Manisa FK maçı sonrası oyuncuların performansı
     olmasi_gereken:

@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T10:56:16+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-04T11:26:27+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7031,130 +7018,22 @@
    ],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-14T11:47:35+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T19:19:09+03:00",
-   "baslik": "Alanya'da gençlere Kızılay gönüllülüğü anlatıldı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-genclere-kizilay-gonullulugu-anlatildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
-   },
-   "dosya": "karantina/haber/20261211-alanyada-genclere-kizilay-gonullulugu-anlatildi-7b78c.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-11T19:19:18+03:00",
-   "baslik": "Fikret Türkoğlu'ndan yerel siyasetteki tartışmalara eleştiri",
-   "kaynak": "Bölge Gündemi",
-   "kaynak_url": "https://www.bolgegundemi.com/antalya/fikret-turkoglu-alanyadaki-yerel-siyasete-ironik-tepki-gosterdi-256601.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-fikret-turkoglundan-yerel-siyasetteki-tartismalara-elestiri-edbac.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-11T19:19:57+03:00",
-   "baslik": "Antalya'da çocuklarda mevsimsel hastalık artışı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-cocuklarda-virus-alarmi-aileler-dikkat/391154",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-antalyada-cocuklarda-mevsimsel-hastalik-artisi-179ed.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-11T19:20:26+03:00",
-   "baslik": "Antalyalı üç genç sanatçı BASE 2026 seçkisinde yer aldı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/au-mezunlari-base-2026da-sanat-dunyasiyla-bulusuyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-antalyali-uc-genc-sanatci-base-2026-seckisinde-yer-aldi-e7468.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-11T19:20:43+03:00",
-   "baslik": "Kemer'de yasal süreci tamamlanan kaçak yapılar yıkılıyor",
-   "dosya": "20261211-kemerde-yasal-sureci-tamamlanan-kacak-yapilar-yikiliyor-005e3.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-11T19:46:30+03:00",
-   "baslik": "Alanya'da dolu yağışı hayatı olumsuz etkiledi",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/alanyada-40-santimetrelik-dolu-felaketi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-alanyada-dolu-yagisi-hayati-olumsuz-etkiledi-34b80.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-11T19:47:07+03:00",
-   "baslik": "Antalyaspor Başkanı Ergün'den mali tablo ve transfer süreci açıklaması",
-   "kaynak": "Antalya Son Haber",
-   "kaynak_url": "https://www.antalyasonhaber.com/ergun-kanimizin-son-damlasina-kadar-savasacagiz-361912h.htm",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-antalyaspor-baskani-ergunden-mali-tablo-ve-transfer-sureci-e762c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-11T19:47:32+03:00",
    "baslik": "Konyaaltı'ndaki üç mahalle için imar planı itirazlarına ret kararı",
@@ -12255,6 +12134,95 @@
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
    }
+  },
+  {
+   "tarih": "2026-12-14T11:47:54+03:00",
+   "baslik": "Antalya Burdurlular Derneği'nden tarhana etkinliği",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/burdur-kulturu-antalyada-yasatildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-antalya-burdurlular-derneginden-tarhana-etkinligi-a4a3e.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T11:48:57+03:00",
+   "baslik": "Antalya Ticaret Borsasından su anayasası ve ortak planlama çağrısı",
+   "kaynak": "Antalya İleri",
+   "kaynak_url": "https://www.ilerigazetem.com/baskan-candirdan-antalya-icin-su-anayasasi-onerisi/136563",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-antalya-ticaret-borsasindan-su-anayasasi-ve-ortak-planlama-d8694.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T11:49:53+03:00",
+   "baslik": "Turizm istihdamının yüzde 89'u konaklama ve yiyecek sektöründe",
+   "kaynak": "Turizm Güncel",
+   "kaynak_url": "https://www.turizmguncel.com/haber/turizm-istihdami-2-milyon-sinirinda-istanbul-antalyayi-ikiye-katladi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-turizm-istihdaminin-yuzde-89u-konaklama-ve-yiyecek-306f2.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T11:50:05+03:00",
+   "baslik": "Wizz Air'den Antalya'ya uçuş artışı kararı",
+   "dosya": "20261213-wizz-airden-antalyaya-ucus-artisi-karari-36e71.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-14T11:50:05+03:00",
+   "baslik": "Antalyaspor'da Veysel ve Güray'ın duruşu takdir topladı",
+   "dosya": "20261214-antalyasporda-veysel-ve-gurayin-durusu-takdir-topladi-bb675.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 15:48)"
+  },
+  {
+   "tarih": "2026-12-14T11:50:05+03:00",
+   "baslik": "Antalyaspor'un 60. yıl gecesinde mali tablo ve iletişim tartışmaları",
+   "dosya": "20261214-antalyasporun-60-yil-gecesinde-mali-tablo-ve-iletisim-40dd0.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 15:48)"
+  },
+  {
+   "tarih": "2026-12-14T11:50:05+03:00",
+   "baslik": "Muratpaşa'da trafik kazası: Park halindeki araçlara çarptı",
+   "dosya": "20261214-muratpasada-trafik-kazasi-park-halindeki-araclara-carpti-f6645.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 15:47)"
   }
  ]
 }
