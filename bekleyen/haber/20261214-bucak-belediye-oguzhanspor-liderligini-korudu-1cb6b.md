@@ -43,8 +43,8 @@ kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/bucak-liderligini-surdurdu/579343/
 bekleme:
   ilk: '2026-12-14T10:17:39+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T12:17:39+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T16:17:39+03:00'
   brief:
     ana_konu: Bucak Belediye Oğuzhanspor'un ligdeki liderliğini koruduğu futbol maçı.
     olmasi_gereken:
