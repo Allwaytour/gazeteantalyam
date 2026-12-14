@@ -2,8 +2,6 @@
 title: Kaş'ta atıl arazilere lavanta fidesi dikiliyor
 date: '2026-12-14T12:05:06+03:00'
 ozet: Antalya Büyükşehir Belediyesi, Kaş ilçesindeki kullanılmayan bir araziyi tarıma kazandırmak amacıyla lavanta dikim çalışması başlattı.
-gorsel: /images/kategori/yasam.png
-gorsel_kredi: ''
 kategoriler:
 - Yaşam
 ilceler:
@@ -15,24 +13,31 @@ onem: 2
 yazim_denetim: y1
 yazim_duzeltme: ceşidi→çeşidi
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Saksılarda dikime hazır lavanta fideleri
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 9/10: Haberin konusu olan lavanta fidelerini ve dikim hazırlığını doğrudan ve net şekilde gösteriyor.'
+  surum: b2
   konu_imza: fc06aff12941
-  gorsel_url: /images/kategori/yasam.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/161c2880c5c722d8.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 9
+    esik: 7
+    gerekce: Haberin konusu olan lavanta fidelerini ve dikim hazırlığını doğrudan ve net şekilde gösteriyor.
+    tarih: '2026-12-14T14:21:35+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,34 +45,9 @@ otomatik: true
 yz: true
 kaynak: Afyon Star Haber
 kaynak_url: https://www.afyonstarhaber.com/kas-ta-8-dekarlik-alana-lavanta-dikiliyor/413547/
-bekleme:
-  ilk: '2026-12-14T12:19:12+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T14:19:12+03:00'
-  brief:
-    ana_konu: Antalya'nın Kaş ilçesinde atıl bir araziye lavanta fidelerinin dikilmesi.
-    olmasi_gereken:
-    - lavanta fidesi
-    - tarım arazisi
-    - toprak
-    varliklar:
-    - ad: Antalya Büyükşehir Belediyesi
-      tur: kurum
-    - ad: Yeşilbarak Mahallesi
-      tur: mekan
-    kacinilacaklar:
-    - şehir merkezi
-    - kapalı alan
-    sorgular_en:
-    - lavender seedlings planting
-    - agriculture field Turkey
-    sorgular_tr:
-    - lavanta dikimi
-    - tarla
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: 'görüntü puanlaması yapılamadı: Expecting value: line 1 column 1653 (char 1652)'
-  kaynak_ts: 1797239106
+gorsel: /images/haber-gorsel/161c2880c5c722d8.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya Büyükşehir Belediyesi, tarımsal üretimi artırmak ve az su tüketen bitkileri yaygınlaştırmak için yürüttüğü çalışmalarına bir yenisini ekledi. Bu kapsamda Kaş ilçesine bağlı Yeşilbarak Mahallesi'nde bulunan 8 dekarlık atıl arazi değerlendiriliyor. Bölgeye toplam 3 bin lavanta fidesi toprakla buluşturuluyor.
 
