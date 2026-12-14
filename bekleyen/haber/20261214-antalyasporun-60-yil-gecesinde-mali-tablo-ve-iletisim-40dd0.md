@@ -43,8 +43,8 @@ kaynak: SadeceAntalyaspor.com
 kaynak_url: https://sadeceantalyaspor.com/yazilar/fahrettinkayan/dolu-masalar-cevapsiz-sorular
 bekleme:
   ilk: '2026-12-14T09:48:33+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T15:48:33+03:00'
+  deneme: 2
+  sonraki: '2026-12-14T21:48:33+03:00'
   brief:
     ana_konu: Antalyaspor'un 60. yıl dayanışma gecesi ve kulübün mali durumu
     olmasi_gereken:
