@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T05:55:45+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-04T06:26:00+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7015,41 +7002,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-14T06:17:00+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T17:17:56+03:00",
-   "baslik": "Manavgat'taki otel lojmanında duman alarmı",
-   "dosya": "20261211-manavgattaki-otel-lojmaninda-duman-alarmi-5f4f3.md",
-   "deneme": 2,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-11T17:43:46+03:00",
-   "baslik": "Alanya'daki yurtlar arası spor turnuvasında rekabet heyecanı sürüyor",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyada-yurtlar-arasi-rekabet-kizisiyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261211-alanyadaki-yurtlar-arasi-spor-turnuvasinda-rekabet-heyecani-0e256.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "952c8ce101125c97",
-    "puan": 7,
-    "gerekce": "Alanya'da düzenlenen yurtlar arası spor müsabakalarındaki plaj voleybolu turnuvası heyecanını yansıtıyor, okuru yanıltmıyor.",
-    "gorunen": "Plaj voleybolu sahasında file önünde duran sporcu ve tribünler.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-11T17:44:06+03:00",
    "baslik": "Kemer Belediyesi kaçak yapılara karşı yıkımlarını sürdürüyor",
@@ -12266,6 +12234,22 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-14T06:17:07+03:00",
+   "baslik": "Antalya'nın tanınan karikatüristi Bahadır Yıldırım hayatını kaybetti",
+   "dosya": "20261213-antalyanin-taninan-karikaturisti-bahadir-yildirim-hayatini-71d15.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-14T06:17:07+03:00",
+   "baslik": "Wizz Air'den Antalya'ya uçuş artışı kararı",
+   "dosya": "20261213-wizz-airden-antalyaya-ucus-artisi-karari-36e71.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 11:47)"
   }
  ]
 }

@@ -41,8 +41,8 @@ kaynak: Haber Antalya
 kaynak_url: https://www.haberantalya.com/wizz-airdan-antalya-hamlesi-avrupadan-ucuslar-artiyor/535000
 bekleme:
   ilk: '2026-12-13T23:47:17+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T05:47:17+03:00'
+  deneme: 2
+  sonraki: '2026-12-14T11:47:17+03:00'
   brief:
     ana_konu: Wizz Air şirketinin Antalya uçuşlarını artırma kararı
     olmasi_gereken:
