@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-binalar-alarm-veriyor-balkondan-kopan-beton-parcalari-aracin-uzerine-dustu/391388
 bekleme:
   ilk: '2026-12-14T18:48:56+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T20:48:56+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T00:48:56+03:00'
   brief:
     ana_konu: Balkondan düşen beton parçalarının araca zarar vermesi
     olmasi_gereken:

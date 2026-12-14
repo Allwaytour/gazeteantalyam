@@ -41,8 +41,8 @@ kaynak: Bölge Gündemi
 kaynak_url: https://www.bolgegundemi.com/antalya/akdenizde-kas-aciklarinda-22-ve-19-buyuklugunde-deprem-olculdu-258830.html
 bekleme:
   ilk: '2026-12-14T14:21:01+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T20:21:01+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T02:21:01+03:00'
   brief:
     ana_konu: Akdeniz'de Kaş açıklarında meydana gelen hafif şiddetli depremler.
     olmasi_gereken:

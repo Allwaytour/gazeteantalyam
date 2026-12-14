@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T19:57:05+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-04T20:27:35+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7037,59 +7024,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.33,
    "islenen": 12
+  },
+  {
+   "tarih": "2026-12-14T20:48:18+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-12T14:15:34+03:00",
-   "baslik": "Antalya'nın ekonomik geleceği ve 2027 beklentileri iş dünyası buluşmasında ele alındı",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/antalya-nin-ekonomik-gelecegi-is-dunyasiyla-konusuldu/579310/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261212-antalyanin-ekonomik-gelecegi-ve-2027-beklentileri-is-dunyasi-b2e23.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "8b799d1e7bd43231",
-    "puan": 9,
-    "gerekce": "Haberin konusunu ve iş dünyası buluşmasını doğrudan yansıtan, konuya uygun bir toplantı görseli.",
-    "gorunen": "İş dünyasından isimlerin katıldığı ve tokalaştığı bir konferans salonu buluşması.",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-12T14:15:54+03:00",
-   "baslik": "Alanya Cuma Pazarı'nda çileğin kilogramı 500 liradan satışa sunuldu",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyaya-yagis-soku-tezgahlar-bos-cilek-500-lira",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Pazarında → Pazarı'nda"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261212-alanya-cuma-pazarinda-cilegin-kilogrami-500-liradan-satisa-abdcc.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "eff4af39d1e79a32",
-    "puan": 8,
-    "gerekce": "Pazar tezgahı, çilek kasaları ve satış anı haberi başarıyla yansıtıyor.",
-    "gorunen": "Açık havada pazarcı tezgahında çilek satışı",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-12T14:16:07+03:00",
    "baslik": "Milletvekili Cavit Arı'dan yerli üretim ve millî ekonomi vurgusu",
@@ -12659,6 +12609,22 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:54)"
+  },
+  {
+   "tarih": "2026-12-14T20:49:07+03:00",
+   "baslik": "Akdeniz'de Kaş açıklarında art arda iki deprem ölçüldü",
+   "dosya": "20261214-akdenizde-kas-aciklarinda-art-arda-iki-deprem-olculdu-4840d.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:21)"
+  },
+  {
+   "tarih": "2026-12-14T20:49:07+03:00",
+   "baslik": "Muratpaşa'da balkonlardan düşen beton parçaları araçta hasara yol açtı",
+   "dosya": "20261214-muratpasada-balkonlardan-dusen-beton-parcalari-aracta-hasara-b7774.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:48)"
   }
  ]
 }
