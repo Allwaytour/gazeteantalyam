@@ -1,22 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T12:56:41+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1,
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.5,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-04T13:26:41+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7029,71 +7013,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-14T13:35:29+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T21:13:30+03:00",
-   "baslik": "Sağlık çalışanlarına Antalyaspor maçı için bilet desteği",
-   "kaynak": "Antalya Körfez Gazetesi",
-   "kaynak_url": "https://www.antalyakorfez.com/saglik-calisanlarina-antalyaspor-maci-mujdesi-biletleri-sendika-karsilayacak",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-saglik-calisanlarina-antalyaspor-maci-icin-bilet-destegi-c10d1.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-11T21:13:50+03:00",
-   "baslik": "Antalya'da 11 Aralık günü yoğun gündem: Valilikten uyarı ve meclis kararları",
-   "dosya": "20261211-antalyada-11-aralik-gunu-yogun-gundem-valilikten-uyari-ve-63adf.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:50)"
-  },
-  {
-   "tarih": "2026-12-11T21:13:50+03:00",
-   "baslik": "Antalyaspor'a disiplin kurulundan ceza",
-   "dosya": "20261211-antalyaspora-disiplin-kurulundan-ceza-3dcf9.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:13)"
-  },
-  {
-   "tarih": "2026-12-11T21:13:50+03:00",
-   "baslik": "Gidengelmez Dağları'ndaki maden projesi için kritik toplantı yapıldı",
-   "dosya": "20261211-gidengelmez-daglarindaki-maden-projesi-icin-kritik-toplanti-baffb.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:46)"
-  },
-  {
-   "tarih": "2026-12-11T21:42:59+03:00",
-   "baslik": "Odaklanma ve hafıza sorunlarına yönelik yeni ürün Antalya'da tanıtıldı",
-   "kaynak": "Antalya Haberal",
-   "kaynak_url": "https://www.antalyahaberal.com/odaklanma-ve-hafiza-sorunlarina-yonelik-menaphenol-antalyada-tanitildi-115547h.htm",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-odaklanma-ve-hafiza-sorunlarina-yonelik-yeni-urun-antalyada-73d20.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-11T21:43:35+03:00",
    "baslik": "Alanya'nın Konaklı Mahallesi'nde dolu yağışı sürprizi",
@@ -12236,6 +12173,97 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 16:49)"
+  },
+  {
+   "tarih": "2026-12-14T13:35:45+03:00",
+   "baslik": "Antalya'da gübre üreticileri ruhsat engeliyle kapanma riskiyle karşı karşıya",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-gubre-ureticilerine-ruhsat-engeli",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261214-antalyada-gubre-ureticileri-ruhsat-engeliyle-kapanma-9d599.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "fe1566d491e9c7f6",
+    "puan": 7,
+    "gerekce": "Brief'teki üretim tesisi kriterini karşılıyor ancak gübreye özgü unsurlar net seçilmiyor.",
+    "gorunen": "Endüstriyel üretim tesisi boru hatları",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-14T13:37:57+03:00",
+   "baslik": "Antalya'da meclis öncesi AK Parti grubunda buluşma",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/vekil-ozdemir-yeni-partisiyle-meclis-oncesi-yeniden-bir-araya-geldi/391347",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Meclis → meclis"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-antalyada-meclis-oncesi-ak-parti-grubunda-bulusma-55ff3.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T13:39:15+03:00",
+   "baslik": "İklim 2026 kongresi tamamlandı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/iklim-2026-tamamlandi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-iklim-2026-kongresi-tamamlandi-ed98c.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T13:39:51+03:00",
+   "baslik": "Antalyaspor eski antrenörü İlker Püren Fenerbahçe'de görev yapıyor",
+   "kaynak": "Bitlis Postası",
+   "kaynak_url": "https://www.bitlispostasi.com/ilker-puren-kimdir-kariyerinde-kac-takim-var-fenerbahcedeki-rolu-ne",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-antalyaspor-eski-antrenoru-ilker-puren-fenerbahcede-gorev-431c6.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T13:40:09+03:00",
+   "baslik": "Aksu'daki tartışmalı imar uygulamasına mahkemeden ret kararı",
+   "dosya": "20261214-aksudaki-tartismali-imar-uygulamasina-mahkemeden-ret-karari-88d30.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 19:17)"
   }
  ]
 }
