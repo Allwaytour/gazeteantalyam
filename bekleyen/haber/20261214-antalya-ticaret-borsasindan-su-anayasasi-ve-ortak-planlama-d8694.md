@@ -43,8 +43,8 @@ kaynak: Antalya İleri
 kaynak_url: https://www.ilerigazetem.com/baskan-candirdan-antalya-icin-su-anayasasi-onerisi/136563
 bekleme:
   ilk: '2026-12-14T11:49:25+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T13:49:25+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T17:49:25+03:00'
   brief:
     ana_konu: Antalya'da su kaynaklarının korunması ve su yönetimi toplantısı
     olmasi_gereken:
