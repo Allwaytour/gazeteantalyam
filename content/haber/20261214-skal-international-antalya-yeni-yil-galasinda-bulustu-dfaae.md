@@ -2,8 +2,6 @@
 title: Skål International Antalya yeni yıl galasında buluştu
 date: '2026-12-14T01:29:32+03:00'
 ozet: Antalya turizm profesyonelleri, geleneksel yeni yıl galasında bir araya gelerek dayanışma mesajları verdi.
-gorsel: /images/kategori/turizm.png
-gorsel_kredi: ''
 kategoriler:
 - Turizm
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: konser
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Şık bir restoranda çiçek aranjmanlı gala yemeği masası
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Brief''teki gala yemeği ortamını ve masa düzenini başarılı şekilde yansıtıyor, etkinlik atmosferi veriyor.'
+  surum: b2
   konu_imza: 3e3ff106d36c
-  gorsel_url: /images/kategori/turizm.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/6ca61651e4dd8355.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Brief'teki gala yemeği ortamını ve masa düzenini başarılı şekilde yansıtıyor, etkinlik atmosferi veriyor.
+    tarih: '2026-12-14T14:49:30+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,33 +46,9 @@ otomatik: true
 yz: true
 kaynak: www.turizmdays.com
 kaynak_url: https://www.turizmdays.com/news/skl-antalyadan-gorkemli-yeni-yil-galasi-34617
-bekleme:
-  ilk: '2026-12-14T02:47:18+03:00'
-  deneme: 2
-  sonraki: '2026-12-14T14:47:18+03:00'
-  brief:
-    ana_konu: Skål International Antalya'nın yeni yıl galası.
-    olmasi_gereken:
-    - gala yemeği ortamı
-    - turizm profesyonelleri
-    varliklar:
-    - ad: Skål International Antalya
-      tur: kurum
-    - ad: Aska Lara Resort & Spa
-      tur: mekan
-    kacinilacaklar:
-    - siyasi semboller
-    - başka bir etkinliğe ait pankartlar
-    sorgular_en:
-    - gala dinner event
-    - tourism professionals meeting
-    sorgular_tr:
-    - gala yemeği
-    - turizm sektörü toplantısı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797200972
+gorsel: /images/haber-gorsel/6ca61651e4dd8355.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya turizm sektörünün önde gelen sivil toplum kuruluşlarından Skål International Antalya, yeni yıl coşkusunu kutlamak amacıyla geleneksel yıl sonu galasında buluştu. Kundu'da bulunan Aska Lara Resort & Spa'nın ev sahipliğinde gerçekleşen organizasyona, yaklaşık 140 turizm profesyoneli katılım sağladı.
 
