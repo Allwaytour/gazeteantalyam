@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/vekil-ozdemir-yeni-partisiyle-meclis-oncesi-yeniden-bir-araya-geldi/391347
 bekleme:
   ilk: '2026-12-14T13:39:09+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T19:39:09+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T01:39:09+03:00'
   brief:
     ana_konu: Antalya'da belediye meclisi öncesi siyasi parti grup toplantısı düzenlendi.
     olmasi_gereken:

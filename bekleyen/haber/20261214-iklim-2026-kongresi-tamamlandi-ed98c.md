@@ -41,8 +41,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/iklim-2026-tamamlandi
 bekleme:
   ilk: '2026-12-14T13:39:45+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T19:39:45+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T01:39:45+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen iklimlendirme kongresinin oturumları ve katılımcıları
     olmasi_gereken:

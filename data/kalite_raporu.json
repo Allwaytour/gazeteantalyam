@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T18:57:07+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-04T19:26:54+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7033,144 +7020,24 @@
    ],
    "ort_gorsel_puani": null,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-14T19:48:10+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-12T10:44:07+03:00",
-   "baslik": "Osman Özköylü'den Antalyaspor için destek çağrısı",
-   "dosya": "20261211-osman-ozkoyluden-antalyaspor-icin-destek-cagrisi-2056b.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-12T11:14:23+03:00",
-   "baslik": "Antalya-Alanya otoyolu güzergâhı değişti ve yeni bağlantı yolları belli oldu",
-   "kaynak": "Haber Gündemim",
-   "kaynak_url": "https://www.habergundemim.com/antalya-alanya-otoyolu-guzergahi-degisti-yeni-baglanti-yollari-belli-oldu-7984302",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: güzergahı → güzergâhı",
-     "spot: güzergah → güzergâh",
-     "metin: güzergahında → güzergâhında",
-     "metin: güzergahı → güzergâhı",
-     "metin: güzergahı → güzergâhı",
-     "metin: güzergahındaki → güzergâhındaki"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261212-antalya-alanya-otoyolu-guzergahi-degisti-ve-yeni-baglanti-ee438.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-12T11:14:37+03:00",
-   "baslik": "Muratpaşa Belediyesi Turunç Masa'ya kasım ayında 12 bin başvuru yapıldı",
-   "kaynak": "İhlas Haber Ajansı",
-   "kaynak_url": "https://www.iha.com.tr/antalya-haberleri/turunc-masaya-kasim-ayinda-12-bin-337-basvuru-530095393",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "baslik: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261212-muratpasa-belediyesi-turunc-masaya-kasim-ayinda-12-bin-7f8d0.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "aec5ed78aa227ebe",
-    "puan": 8,
-    "gerekce": "Belediye çağrı merkezi ve halkla ilişkiler ofisi ortamını başarıyla ve profesyonelce yansıtmaktadır.",
-    "gorunen": "Ofiste bilgisayar başında çalışan ve kulaklıklı müşteri temsilcisi kadın",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-12T11:15:18+03:00",
-   "baslik": "İMO Antalya Şubesi Ankara'daki danışma kurulu toplantısına katıldı",
-   "dosya": "20261211-imo-antalya-subesi-ankaradaki-danisma-kurulu-toplantisina-d5b08.md",
-   "deneme": 3,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-12T11:44:31+03:00",
-   "baslik": "Antalya Valisi Şahin'den makam aracı ve Togg açıklaması",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-valisi-sahinden-togg-sorusu-uzerine-dikkat-ceken-yanit/391192",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261212-antalya-valisi-sahinden-makam-araci-ve-togg-aciklamasi-5e64e.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-12T11:44:46+03:00",
-   "baslik": "Antalya'da turist sayısında düşüş yaşandı gecelik gelir arttı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-turist-sayisi-dustu-gecelik-gelir-artti-cop31de-tercih-sehir-otelleri-oldu/391191",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261212-antalyada-turist-sayisinda-dusus-yasandi-gecelik-gelir-artti-cb199.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "0916d8f349de9241",
-    "puan": 8,
-    "gerekce": "Brief'e uygun olarak Antalya'daki şehir oteli ve binalarını gösteriyor, haberi başarıyla destekliyor.",
-    "gorunen": "Antalya'da çok katlı modern şehir otelleri ve apartmanlar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-12T11:46:01+03:00",
-   "baslik": "Alanya'da kırsal mahallelerin yerleşik alan sınırları yeniden çiziliyor",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-arazisi-olanlari-ilgilendiren-karar-sinirlar-yeniden-ciziliyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261212-alanyada-kirsal-mahallelerin-yerlesik-alan-sinirlari-yeniden-92780.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "10feff46dcac0826",
-    "puan": 7,
-    "gerekce": "Kırsal mahalle konseptine ve köy yerleşimi dokusuna uygun geleneksel bir ev detayı gösteriyor.",
-    "gorunen": "Ahşap ve taş detaylı, pencerelerinde çiçekler bulunan geleneksel köy evi cephesi.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-12T12:14:17+03:00",
    "baslik": "Antalya'da cezaevinde hayatını kaybeden gencin annesinden iddialar",
@@ -12755,6 +12622,78 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 22:51)"
+  },
+  {
+   "tarih": "2026-12-14T19:48:42+03:00",
+   "baslik": "Döşemealtı'ndaki 6 parsel için beklenen imar değişikliğine onay çıkmadı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-6-parsel-icin-flas-karar-imar-degisikligine-vize-cikmadi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261214-dosemealtindaki-6-parsel-icin-beklenen-imar-degisikligine-2c17f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "6179f48f4b617b67",
+    "puan": 8,
+    "gerekce": "İmar planı değişikliği haberini doğrudan destekleyen, konuyla ilgili somut bir görsel.",
+    "gorunen": "Mimari bir proje çizimi (plan) ve üzerinde kalem.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-14T19:50:38+03:00",
+   "baslik": "Antalya'da 14 Aralık'ta asayiş, ekonomi ve belediye meclisi gündemi",
+   "dosya": "20261214-antalyada-14-aralikta-asayis-ekonomi-ve-belediye-meclisi-84265.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:49)"
+  },
+  {
+   "tarih": "2026-12-14T19:50:38+03:00",
+   "baslik": "Antalya'da meclis öncesi AK Parti grubunda buluşma",
+   "dosya": "20261214-antalyada-meclis-oncesi-ak-parti-grubunda-bulusma-55ff3.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:39)"
+  },
+  {
+   "tarih": "2026-12-14T19:50:38+03:00",
+   "baslik": "Antalyaspor eski antrenörü İlker Püren Fenerbahçe'de görev yapıyor",
+   "dosya": "20261214-antalyaspor-eski-antrenoru-ilker-puren-fenerbahcede-gorev-431c6.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:40)"
+  },
+  {
+   "tarih": "2026-12-14T19:50:38+03:00",
+   "baslik": "Cam Piramit ve AKM'nin kiralanması teklifi meclis gündeminde",
+   "dosya": "20261214-cam-piramit-ve-akmnin-kiralanmasi-teklifi-meclis-gundeminde-0bc64.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:20)"
+  },
+  {
+   "tarih": "2026-12-14T19:50:38+03:00",
+   "baslik": "İbradı'da çeyrek asırdır atıl duran otel turizme açılıyor",
+   "dosya": "20261214-ibradida-ceyrek-asirdir-atil-duran-otel-turizme-aciliyor-ff4ef.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:22)"
+  },
+  {
+   "tarih": "2026-12-14T19:50:38+03:00",
+   "baslik": "İklim 2026 kongresi tamamlandı",
+   "dosya": "20261214-iklim-2026-kongresi-tamamlandi-ed98c.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:39)"
   }
  ]
 }

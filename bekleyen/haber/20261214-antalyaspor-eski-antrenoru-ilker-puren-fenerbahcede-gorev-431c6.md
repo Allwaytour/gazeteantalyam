@@ -44,8 +44,8 @@ kaynak: Bitlis Postası
 kaynak_url: https://www.bitlispostasi.com/ilker-puren-kimdir-kariyerinde-kac-takim-var-fenerbahcedeki-rolu-ne
 bekleme:
   ilk: '2026-12-14T13:40:00+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T19:40:00+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T01:40:00+03:00'
   brief:
     ana_konu: Futbol antrenörü İlker Püren'in kariyeri ve Fenerbahçe'deki görevi.
     olmasi_gereken:
