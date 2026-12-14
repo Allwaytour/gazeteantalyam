@@ -45,8 +45,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/iki-baskan-da-mecliste-yoktu-kocagoze-transfer-uysala-adaylik-iddiasi/391381
 bekleme:
   ilk: '2026-12-14T18:50:25+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T20:50:25+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T00:50:25+03:00'
   brief:
     ana_konu: Mesut Kocagöz ve Ümit Uysal'ın siyasi gündemdeki yerleri
     olmasi_gereken:

@@ -44,8 +44,8 @@ kaynak: DHA | Demirören Haber Ajansı
 kaynak_url: https://www.dha.com.tr/yerel-haberler/antalya/akdeniz-universitesi-ile-aksu-belediyesi-arasin-3000709
 bekleme:
   ilk: '2026-12-14T19:19:53+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T21:19:53+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T01:19:53+03:00'
   brief:
     ana_konu: Akdeniz Üniversitesi ve Aksu Belediyesi arasındaki iş birliği protokolünün imza töreni.
     olmasi_gereken:

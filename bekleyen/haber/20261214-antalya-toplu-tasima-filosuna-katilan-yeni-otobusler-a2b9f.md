@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalyanin-yeni-otobusleri-gorucuye-cikti
 bekleme:
   ilk: '2026-12-14T14:49:08+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T20:49:08+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T02:49:08+03:00'
   brief:
     ana_konu: Antalya Büyükşehir Belediyesi'nin yeni toplu taşıma otobüsleri
     olmasi_gereken:
