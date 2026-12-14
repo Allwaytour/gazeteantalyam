@@ -42,8 +42,8 @@ kaynak: Anka Haber
 kaynak_url: https://ankahaber.net/haber/antalya-dogal-yasam-parki-ogrencileri-bilgilendirmeye-devam-ediyor-b4c0ac22
 bekleme:
   ilk: '2026-12-14T11:19:44+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T13:19:44+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T17:19:44+03:00'
   brief:
     ana_konu: Antalya Doğal Yaşam Parkı'nda öğrencilere yönelik düzenlenen yaban hayatı ve maymun bilgilendirme etkinliği
     olmasi_gereken:

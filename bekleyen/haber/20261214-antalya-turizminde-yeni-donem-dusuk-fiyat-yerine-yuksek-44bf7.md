@@ -43,8 +43,8 @@ kaynak: Turizm Güncel
 kaynak_url: https://www.turizmguncel.com/haber/antalyada-otel-yoneticilerinden-yeni-sezon-stratejisi-ucuz-fiyat-degil-yuksek-hizmet-kalitesi
 bekleme:
   ilk: '2026-12-14T10:49:05+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T12:49:05+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T16:49:05+03:00'
   brief:
     ana_konu: POYD yıl sonu galasında turizm sektörü temsilcilerinin bir araya gelmesi
     olmasi_gereken:
