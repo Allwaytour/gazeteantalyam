@@ -40,8 +40,8 @@ kaynak: Bölge Gündemi
 kaynak_url: https://www.bolgegundemi.com/magazin/selami-sahinin-istanbul-kayseri-ve-antalya-konserleri-iptal-edildi-258050.html
 bekleme:
   ilk: '2026-12-14T01:44:42+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T07:44:42+03:00'
+  deneme: 2
+  sonraki: '2026-12-14T13:44:42+03:00'
   brief:
     ana_konu: Selami Şahin'in konser iptali haberi
     olmasi_gereken:
