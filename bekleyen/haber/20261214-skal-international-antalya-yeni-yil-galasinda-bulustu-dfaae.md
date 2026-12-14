@@ -43,8 +43,8 @@ kaynak: www.turizmdays.com
 kaynak_url: https://www.turizmdays.com/news/skl-antalyadan-gorkemli-yeni-yil-galasi-34617
 bekleme:
   ilk: '2026-12-14T02:47:18+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T04:47:18+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T08:47:18+03:00'
   brief:
     ana_konu: Skål International Antalya'nın yeni yıl galası.
     olmasi_gereken:

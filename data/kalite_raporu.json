@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T04:25:52+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-04T04:55:48+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7013,60 +7000,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-14T04:46:48+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T16:45:53+03:00",
-   "baslik": "Gazipaşa'da ev yangını: Engelli vatandaş yaralandı",
-   "dosya": "20261211-gazipasada-ev-yangini-engelli-vatandas-yaralandi-b5e7b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:42)"
-  },
-  {
-   "tarih": "2026-12-11T17:12:56+03:00",
-   "baslik": "Alanya'da 7 yayla yolu kış tedbirleri kapsamında ulaşıma kapatıldı",
-   "kaynak": "Alanya Gazetesi",
-   "kaynak_url": "https://www.alanyagazetesi.com.tr/son-dakika-alanya-da-7-yayla-yolu-3-ay-boyunca-trafige-kapatildi-4488",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261211-alanyada-7-yayla-yolu-kis-tedbirleri-kapsaminda-ulasima-17855.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "1084ae703f35f058",
-    "puan": 10,
-    "gerekce": "Haberin konusu olan Alanya yayla yollarındaki kış tedbirleri ve yol kapatma çalışmalarını birebir ve güncel olarak göstermektedir.",
-    "gorunen": "Karda yol açma çalışması yapan iş makinesi ve araç.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-11T17:14:02+03:00",
-   "baslik": "Kemer'de yasal süreci tamamlanan kaçak yapılar yıkılıyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/kemer/kemerde-kacak-yapilara-gecit-yok-yasal-sureci-tamamlanan-yapilar-yikiliyor/391155",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-kemerde-yasal-sureci-tamamlanan-kacak-yapilar-yikiliyor-005e3.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
   {
    "tarih": "2026-12-11T17:17:56+03:00",
    "baslik": "Antalya'da Cam Piramit ve AKM'nin belediye şirketine kiralanması mecliste görüşülecek",
@@ -12264,6 +12215,57 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 07:44)"
+  },
+  {
+   "tarih": "2026-12-14T04:47:04+03:00",
+   "baslik": "Antalya'da zirai don üreticiyi vurdu",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-ciftcinin-kabusu-gercek-oldu-sezonluk-emek-tehlikede",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-antalyada-zirai-don-ureticiyi-vurdu-af49f.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T04:47:12+03:00",
+   "baslik": "Geri Gönderme Merkezi için yemek hizmeti ihalesi yapılacak",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/yemek-hizmet-alimi-yapilacak",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261214-geri-gonderme-merkezi-icin-yemek-hizmeti-ihalesi-yapilacak-6bf2a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "3acae1e37c7fcb15",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan yemek hizmeti ihalesi için uygun, endüstriyel mutfak ekipmanlarını net bir şekilde gösteren, insan içermeyen başarılı bir görsel.",
+    "gorunen": "Endüstriyel yemek servisinde kullanılan metal yemek ısıtıcıları ve üst üste dizilmiş tabaklar.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-14T04:47:26+03:00",
+   "baslik": "Skål International Antalya yeni yıl galasında buluştu",
+   "dosya": "20261214-skal-international-antalya-yeni-yil-galasinda-bulustu-dfaae.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:47)"
   }
  ]
 }
