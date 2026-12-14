@@ -5,6 +5,9 @@ date: 2026-12-14T09:51:00+03:00
 ozet: Antalya, 2026 yılını turizm açısından düşündürücü bir tabloyla kapatmaya hazırlanıyor.
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261214-turist-azaliyor-ne-yapmaliyiz/
+aliases:
+- '/kose/20261214-turıst-azalıyor-ne-yapmalıyız/'
 ---
 
 Açıklanan son verilere göre Antalya'yı ziyaret eden turist sayısı 15 milyon 658 bine ulaşırken, yılın ilk 11 ayında geçen yılın aynı dönemine göre yüzde 6,46'lık bir gerileme yaşandı. Geçtiğimiz yıla kıyasla yaklaşık bir milyon turistlik kayıp söz konusu.

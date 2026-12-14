@@ -5,6 +5,9 @@ date: 2026-12-14T09:48:00+03:00
 ozet: Sağlık ve güzellik denildiğinde akla yalnızca dış görünüş gelmemelidir.
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261214-saglikli-yasam-guzelligin-ve-gelecegin-anahtari/
+aliases:
+- '/kose/20261214-saglikli-yasam-guezelligin-ve-gelecegin-anahtari/'
 ---
 
 Sağlıklı Yaşam, Güzelliğin ve Geleceğin Anahtarı
