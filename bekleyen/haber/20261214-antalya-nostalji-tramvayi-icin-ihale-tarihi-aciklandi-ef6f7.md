@@ -44,8 +44,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/nostalji-tramvay-geri-donuyor
 bekleme:
   ilk: '2026-12-14T15:19:43+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T17:19:43+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T21:19:43+03:00'
   brief:
     ana_konu: Antalya'da nostalji tramvayı hattının yenilenmesi ve ihale süreci
     olmasi_gereken:

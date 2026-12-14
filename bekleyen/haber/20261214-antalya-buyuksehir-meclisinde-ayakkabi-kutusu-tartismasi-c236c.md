@@ -45,8 +45,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/buyuksehir-meclisinde-ayakkabi-kutusu-hesaplasmasi-yayicidan-bayraktara-sert-gonderme/391364
 bekleme:
   ilk: '2026-12-14T15:23:02+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T17:23:02+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T21:23:02+03:00'
   brief:
     ana_konu: Antalya Büyükşehir Belediye Meclisi toplantısında grup sözcülerinin açıklamaları
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - Antalya Büyükşehir Belediyesi meclis salonu
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'görüntü puanlaması yapılamadı: HTTPSConnectionPool(host=''generativelanguage.googleapis.com'', port=443): Read timed out. (read timeout=120)'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797249720
 ---
 Antalya Büyükşehir Belediye Meclisi'nin aralık ayı toplantısı, grup sözcülerinin karşılıklı açıklamalarına sahne oldu. Toplantının gündeminde meclisteki siyasi transferler ve geçmiş dönem protestoları yer aldı.
