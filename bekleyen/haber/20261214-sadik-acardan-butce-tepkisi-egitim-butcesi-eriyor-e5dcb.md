@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/egitim-is-antalya-sube-baskani-sadik-acardan-butce-tepkisi
 bekleme:
   ilk: '2026-12-14T16:51:28+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T18:51:28+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T22:51:28+03:00'
   brief:
     ana_konu: Eğitim bütçesi ve okullardaki sorunlar hakkında yapılan basın açıklaması.
     olmasi_gereken:

@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T18:27:03+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-04T18:57:07+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7029,49 +7014,28 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-14T19:18:17+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [
+    {
+     "baslik": "Akdeniz Üniversitesi ile Aksu Belediyesi arasında iş birliği protokolü imzalandı",
+     "kaynak": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/yerel-haberler/antalya/akdeniz-universitesi-ile-aksu-belediyesi-arasin-3000709"
+    }
+   ],
+   "ort_gorsel_puani": null,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-12T09:44:06+03:00",
-   "baslik": "Odaklanma ve hafıza sorunlarına yönelik yeni ürün Antalya'da tanıtıldı",
-   "dosya": "20261211-odaklanma-ve-hafiza-sorunlarina-yonelik-yeni-urun-antalyada-73d20.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-12T10:13:55+03:00",
-   "baslik": "Antalyaspor'un 2012 yılındaki Trabzonspor galibiyeti",
-   "dosya": "20261210-antalyasporun-2012-yilindaki-trabzonspor-galibiyeti-56780.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-12T10:13:55+03:00",
-   "baslik": "Alanya'da üç taşınmaz için satış süreci başladı",
-   "dosya": "20261211-alanyada-uc-tasinmaz-icin-satis-sureci-basladi-c5822.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-12T10:44:07+03:00",
-   "baslik": "Antalyaspor evinde kazandı: Yenilmezlik serisi 3 maça çıktı",
-   "dosya": "20261211-antalyaspor-evinde-kazandi-yenilmezlik-serisi-3-maca-cikti-804df.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-12T10:44:07+03:00",
-   "baslik": "Nestor El Maestro: Galibiyetlerin geleceğine inanıyoruz",
-   "dosya": "20261211-nestor-el-maestro-galibiyetlerin-gelecegine-inaniyoruz-8159c.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-12T10:44:07+03:00",
    "baslik": "Osman Özköylü'den Antalyaspor için destek çağrısı",
@@ -12729,6 +12693,68 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:49)"
+  },
+  {
+   "tarih": "2026-12-14T19:18:50+03:00",
+   "baslik": "Safinaz'ın İzdivacı tiyatro oyunu Antalya'da sahneleniyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/muratpasa/safinazin-izdivaci-18-aralikta-izleyicileri-kahkahaya-bogacak/391373",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-safinazin-izdivaci-tiyatro-oyunu-antalyada-sahneleniyor-a405c.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T19:19:24+03:00",
+   "baslik": "Akdeniz Üniversitesi ile Aksu Belediyesi arasında iş birliği protokolü imzalandı",
+   "kaynak": "DHA | Demirören Haber Ajansı",
+   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/akdeniz-universitesi-ile-aksu-belediyesi-arasin-3000709",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-akdeniz-universitesi-ile-aksu-belediyesi-arasinda-is-birligi-6353d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T19:20:10+03:00",
+   "baslik": "Aksu'daki tartışmalı imar uygulamasına mahkemeden ret kararı",
+   "dosya": "20261214-aksudaki-tartismali-imar-uygulamasina-mahkemeden-ret-karari-88d30.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-14T19:20:10+03:00",
+   "baslik": "Antalya'da Türk-İş'ten vergide adalet çağrısı",
+   "dosya": "20261214-antalyada-turk-isten-vergide-adalet-cagrisi-a4b0f.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:18)"
+  },
+  {
+   "tarih": "2026-12-14T19:20:10+03:00",
+   "baslik": "Sadık Acar'dan bütçe tepkisi: Eğitim bütçesi eriyor",
+   "dosya": "20261214-sadik-acardan-butce-tepkisi-egitim-butcesi-eriyor-e5dcb.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:51)"
   }
  ]
 }
