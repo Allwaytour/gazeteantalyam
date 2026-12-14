@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-barosundan-tbbde-15-yillik-turuncu-sorgusu-sorumlular-hakkinda-islem-yapildi-mi/391390
 bekleme:
   ilk: '2026-12-14T20:19:12+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T22:19:12+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T02:19:12+03:00'
   brief:
     ana_konu: Antalya Barosu Başkanı Ali Çağdaş Bozaner'in TBB Genel Kurulu'ndaki konuşması
     olmasi_gereken:

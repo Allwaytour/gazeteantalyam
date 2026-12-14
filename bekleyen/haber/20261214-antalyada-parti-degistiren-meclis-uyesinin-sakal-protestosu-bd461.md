@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/ak-partiye-gecti-ama-muhittin-bocek-icin-uzattigi-sakali-chpde-kaldi/391359
 bekleme:
   ilk: '2026-12-14T16:20:16+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T22:20:16+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T04:20:16+03:00'
   brief:
     ana_konu: Parti değiştiren meclis üyesinin belediye meclis toplantısına katılması
     olmasi_gereken:

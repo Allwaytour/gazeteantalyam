@@ -40,8 +40,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/kasta-denizden-uyusturucu-sevkiyatina-baskin-11-gozalti
 bekleme:
   ilk: '2026-12-14T15:51:01+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T21:51:01+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T03:51:01+03:00'
   brief:
     ana_konu: Kaş'ta gerçekleştirilen uyuşturucu operasyonu.
     olmasi_gereken:

@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/kepez/antalya-il-mill-egitim-muduru-mehmet-yasin-eristen-okul-ziyareti/391343
 bekleme:
   ilk: '2026-12-14T20:19:45+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T22:19:45+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T02:19:45+03:00'
   brief:
     ana_konu: İl Millî Eğitim Müdürü'nün okul ziyareti
     olmasi_gereken:
