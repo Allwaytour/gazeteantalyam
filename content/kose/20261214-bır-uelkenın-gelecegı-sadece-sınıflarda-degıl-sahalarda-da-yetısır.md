@@ -5,6 +5,9 @@ date: 2026-12-14T09:46:00+03:00
 ozet: Bir ülkenin geleceğini yalnızca sınav sonuçları, diploma sayıları ve akademik başarılarla değerlendirebilir miyiz?
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261214-bir-ulkenin-gelecegi-sadece-siniflarda-degil-sahalarda-da-yetisir/
+aliases:
+- '/kose/20261214-bır-uelkenın-gelecegı-sadece-sınıflarda-degıl-sahalarda-da-yetısır/'
 ---
 
 Çocuklarımızın matematikte kaç doğru yaptığını, hangi liseyi kazandığını, hangi üniversiteye yerleştiğini konuşuyoruz. Peki, kaç çocuğumuzun düzenli spor yaptığını, takım olmayı öğrendiğini, fiziksel ve sosyal açıdan sağlıklı geliştiğini ne kadar sorguluyoruz?
