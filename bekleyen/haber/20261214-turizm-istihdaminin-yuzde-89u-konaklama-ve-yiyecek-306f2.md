@@ -40,8 +40,8 @@ kaynak: Turizm Güncel
 kaynak_url: https://www.turizmguncel.com/haber/turizm-istihdami-2-milyon-sinirinda-istanbul-antalyayi-ikiye-katladi
 bekleme:
   ilk: '2026-12-14T11:49:59+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T17:49:59+03:00'
+  deneme: 2
+  sonraki: '2026-12-14T23:49:59+03:00'
   brief:
     ana_konu: Türkiye turizm sektöründeki istihdamın otel ve yiyecek-içecek alanlarında yoğunlaşması.
     olmasi_gereken:
