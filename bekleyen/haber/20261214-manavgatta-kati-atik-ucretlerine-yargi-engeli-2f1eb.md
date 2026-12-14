@@ -43,8 +43,8 @@ kaynak: Nehir Haber
 kaynak_url: https://www.nehir.net/siyaset/mhp-den-manavgat-ta-kati-atik-ucretine-iptal-davasi-27248897
 bekleme:
   ilk: '2026-12-14T23:49:44+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T01:49:44+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T05:49:44+03:00'
   brief:
     ana_konu: Manavgat'ta katı atık ücretlerine karşı açılan dava
     olmasi_gereken:

@@ -44,8 +44,8 @@ kaynak: Haberler
 kaynak_url: https://www.haberler.com/spor/tff-super-kupa-toplantisini-yapti-final-9-ocak-20525549-haberi/
 bekleme:
   ilk: '2026-12-14T23:49:08+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T01:49:08+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T05:49:08+03:00'
   brief:
     ana_konu: Turkcell Süper Kupa finalinin Antalya Stadyumu'nda oynanacak olması
     olmasi_gereken:

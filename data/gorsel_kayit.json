@@ -1,170 +1,5 @@
 [
  {
-  "tarih": "2026-12-11T18:14:35+03:00",
-  "haber": "20261211-alanya-ile-gundogmus-arasindaki-baglanti-yolunda-uc-noktada-46c16.md",
-  "baslik": "Alanya ile Gündoğmuş arasındaki bağlantı yolunda üç noktada geçiş yasaklandı",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 9,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "937d51fef6281cf3",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-1-ve-2-mayis-tarihler)"
-   },
-   {
-    "id": "aac68717c82e4ddc",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261112-antalyada-expo-bulvari-8-gun-tr)"
-   },
-   {
-    "id": "4acf3105ec4e20bf",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261114-antalya-kent-merkezinde-yol-kap)"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-11T18:19:34+03:00",
-  "haber": "20261211-alanya-metal-isleri-odasindan-kandil-lokmasi-ikrami-99b67.md",
-  "baslik": "Alanya Metal İşleri Odası'ndan kandil lokması ikramı",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "bbfdb37ffc518dce",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261120-alanya-kizilay-subesinden-ihtiy)"
-   },
-   {
-    "id": "90ea5cc1357fbefe",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261107-antalya-valisi-sahinden-cop31-s)"
-   },
-   {
-    "id": "5426e9f0dce1bbf7",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261109-cop31-zirvesinde-antalya-mutfag)"
-   },
-   {
-    "id": "455e6a00569da934",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "434196127e3088e9",
-    "puan": 2,
-    "neden": "puan 2 < 7"
-   },
-   {
-    "id": "6bd65c418e0b427d",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "eec1b0fdb5cc0ffd",
-    "puan": 6,
-    "neden": "puan 6 < 7"
-   },
-   {
-    "id": "36b3e5f1f27b3e6b",
-    "puan": 2,
-    "neden": "puan 2 < 7"
-   },
-   {
-    "id": "d29556796ada692d",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "565c967107dffa6f",
-    "puan": 6,
-    "neden": "puan 6 < 7"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-11T18:19:43+03:00",
-  "haber": "20261211-alanyada-uygulama-noktasi-paylasimi-yapan-35-supheli-043b2.md",
-  "baslik": "Alanya'da uygulama noktası paylaşımı yapan 35 şüpheli yakalandı",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "eba16475d16bff7a",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanya-belediyesi-yerel-el-sana)"
-   },
-   {
-    "id": "aadba180d3a84615",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261202-alanyada-iki-mahallenin-20-yill)"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-11T18:20:39+03:00",
-  "haber": "20261211-rizedeki-cinayetin-firari-zanlisi-antalya-dogumlu-ali-apar-dd1d1.md",
-  "baslik": "Rize'deki cinayetin firari zanlısı Antalya doğumlu Ali Apar yakalandı",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "a849a3b68a266012",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261210-alanyada-genc-kizin-karnindan-1)"
-   },
-   {
-    "id": "47f4e965ee2be155",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261115-rusyada-al-namamisti-antalyadak)"
-   },
-   {
-    "id": "fa0998f1bbb441b0",
-    "puan": 4,
-    "neden": "puan 4 < 7; kesin ret: yabanci_polis"
-   },
-   {
-    "id": "b899c97d3f9bf376",
-    "puan": 0,
-    "neden": "puan 0 < 7"
-   },
-   {
-    "id": "0151bdc13bbd6030",
-    "puan": 0,
-    "neden": "puan 0 < 7"
-   },
-   {
-    "id": "29942a21e3eef28c",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "d1043bc8a5ab4759",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "77468cf12e2ad94c",
-    "puan": 0,
-    "neden": "puan 0 < 7"
-   },
-   {
-    "id": "46058019729ee1fd",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "05d5a4b3243fb250",
-    "puan": 0,
-    "neden": "puan 0 < 7"
-   }
-  ]
- },
- {
   "tarih": "2026-12-11T18:43:05+03:00",
   "haber": "20261211-muratpasa-belediyesinde-gecici-cagri-merkezi-kesintisi-e04de.md",
   "baslik": "Muratpaşa Belediyesi'nde geçici çağrı merkezi kesintisi",
@@ -34088,6 +33923,241 @@
     "id": "c81cf8b5ddc8ba97",
     "puan": 6,
     "neden": "puan 6 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-15T02:19:15+03:00",
+  "haber": "20261214-antalya-barosundan-tbb-genel-kurulunda-yargi-ve-mali-tablo-3bdaf.md",
+  "baslik": "Antalya Barosu'ndan TBB Genel Kurulu'nda yargı ve mali tablo eleştirisi",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "45bcd8acc52d78e6",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261204-bakan-tekin-serikte-egitim-semp)"
+   },
+   {
+    "id": "a3b10253b27ba088",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: dini_yapi"
+   },
+   {
+    "id": "3f17460311546db1",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "10f3ac4c0e2c774d",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "098a2063e03c0a6f",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: yanlis_kisi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "a94fe62c37e7cdd2",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "28c77a79dd500316",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: yanlis_kisi, yabanci_bayrak; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "bb78318ad3993676",
+    "puan": 0,
+    "neden": "puan 0 < 7"
+   },
+   {
+    "id": "ee206e8de8347c1e",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "f045ee0d5a6e2497",
+    "puan": 4,
+    "neden": "puan 4 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-15T02:19:22+03:00",
+  "haber": "20261214-manavgatta-kati-atik-ucretlerine-yargi-engeli-2f1eb.md",
+  "baslik": "Manavgat'ta katı atık ücretlerine yargı engeli",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "fe52796c1a81b5e9",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261121-menderes-turelden-umit-ozlale-h)"
+   },
+   {
+    "id": "53a787146450bc55",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261118-alanyanin-il-olma-talebi-mhp-li)"
+   },
+   {
+    "id": "1b55eb1b219d8715",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261104-antalyasporun-fifadaki-dosya-sa)"
+   },
+   {
+    "id": "25959fffabcb08de",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: yabanci_kurum; kesin ret: baska_sehir (munich)"
+   },
+   {
+    "id": "f5a8c87e9fbaf642",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: yabanci_kurum"
+   },
+   {
+    "id": "f2f509bab86a2c49",
+    "puan": 3,
+    "neden": "puan 3 < 7; kesin ret: baska_sehir (brussels, bruksel)"
+   },
+   {
+    "id": "5b0ff9742e1d9c1b",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: baska_sehir (istanbul)"
+   },
+   {
+    "id": "d3cd3cf0e9a7a63b",
+    "puan": 3,
+    "neden": "puan 3 < 7; kesin ret: hakim_tokmagi"
+   },
+   {
+    "id": "5128112befd160ad",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: baska_sehir (istanbul)"
+   },
+   {
+    "id": "f3a74f2881621451",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-15T02:19:34+03:00",
+  "haber": "20261214-turkcell-super-kupa-finali-antalyada-oynanacak-22fb6.md",
+  "baslik": "Turkcell Süper Kupa finali Antalya'da oynanacak",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 9,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "b738edef7afac053",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanyaspor-ile-konyaspor-alanya)"
+   },
+   {
+    "id": "e453bdd9ff2d7d55",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261206-antalyada-hava-bugun-cok-bulutl)"
+   },
+   {
+    "id": "2087ef8f96192e3b",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyaspor-ve-alanyaspordan-be)"
+   },
+   {
+    "id": "33be8e68da3e3a32",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-kemerdeki-bes-yildizli-otelin-a)"
+   },
+   {
+    "id": "f457459fc5fadd2f",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyaspor-kotu-gidise-konyaspo)"
+   },
+   {
+    "id": "060bd51eaaa2f18b",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-cop31-sureci-surerken)"
+   },
+   {
+    "id": "be04d43e59052003",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: logo"
+   },
+   {
+    "id": "6dffeac25c68afdc",
+    "puan": 5,
+    "neden": "puan 5 < 7; kesin ret: baska_sehir (berlin)"
+   },
+   {
+    "id": "5f359763c7356071",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: celiski"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-15T02:19:37+03:00",
+  "haber": "20261214-yorukoglu-sut-yeni-dolum-tesisi-icin-temel-atti-dfd1b.md",
+  "baslik": "Yörükoğlu Süt yeni dolum tesisi için temel attı",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "38cd7243024d4ed6",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "87fdfde399f8c147",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "7712502a0f75738d",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "6249129510859cc1",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "00e4e22cc7eb2051",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "67c884428e5b2099",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "4ec021a181f54fac",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "13b1e5620fa08a12",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "bb61ac01ef10c8bd",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "9209cadd75913d2d",
+    "puan": 5,
+    "neden": "puan 5 < 7"
    }
   ]
  }
