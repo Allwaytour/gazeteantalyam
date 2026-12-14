@@ -45,8 +45,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/buyuksehir-meclisinde-ayakkabi-kutusu-hesaplasmasi-yayicidan-bayraktara-sert-gonderme/391364
 bekleme:
   ilk: '2026-12-14T15:23:02+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T21:23:02+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T03:23:02+03:00'
   brief:
     ana_konu: Antalya Büyükşehir Belediye Meclisi toplantısında grup sözcülerinin açıklamaları
     olmasi_gereken:

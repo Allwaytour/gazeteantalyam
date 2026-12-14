@@ -41,8 +41,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/kumluca-ilcesinde-devrilen-motosikletin-surucusu-yaralandi-119551980
 bekleme:
   ilk: '2026-12-14T18:49:30+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T20:49:30+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T00:49:30+03:00'
   brief:
     ana_konu: Kumluca'da meydana gelen motosiklet kazası
     olmasi_gereken:

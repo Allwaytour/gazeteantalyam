@@ -44,8 +44,8 @@ kaynak: Avrupa Gazete
 kaynak_url: https://www.avrupagazete.co.uk/saadet-partisi-antalya-milletvekili-serafettin-kilic-tarim-bir-milli-guvenlik-meselesidir
 bekleme:
   ilk: '2026-12-14T15:24:58+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T21:24:58+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T03:24:58+03:00'
   brief:
     ana_konu: Saadet Partisi Antalya Milletvekili Şerafettin Kılıç'ın TBMM'deki bütçe konuşması
     olmasi_gereken:

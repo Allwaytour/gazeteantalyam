@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/gundem/dr-burhanettin-onat-kimdir-antalyanin-tarihine-damga-vuran-isim/391361
 bekleme:
   ilk: '2026-12-14T15:23:20+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T21:23:20+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T03:23:20+03:00'
   brief:
     ana_konu: Dr. Burhanettin Onat'ın vefatının 50. yılı nedeniyle düzenlenecek anma töreni.
     olmasi_gereken:
