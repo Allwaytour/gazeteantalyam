@@ -43,8 +43,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-bitmeyen-yol-cilesine-mahalle-muhtarindan-sert-tepki
 bekleme:
   ilk: '2026-12-14T18:19:45+03:00'
-  deneme: 1
-  sonraki: '2026-12-15T00:19:45+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T06:19:45+03:00'
   brief:
     ana_konu: Alanya'da yol çalışması sonrası oluşan bozuk yol durumu
     olmasi_gereken:

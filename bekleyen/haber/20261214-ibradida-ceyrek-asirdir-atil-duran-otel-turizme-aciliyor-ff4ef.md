@@ -44,8 +44,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/ibradi-ilcesinde-25-yildir-atil-durumdaki-otel-turizme-kazandiriliyor-119551924
 bekleme:
   ilk: '2026-12-14T17:22:28+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T23:22:28+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T05:22:28+03:00'
   brief:
     ana_konu: İbradı'da atıl durumdaki binanın butik otele dönüştürülmesi
     olmasi_gereken:

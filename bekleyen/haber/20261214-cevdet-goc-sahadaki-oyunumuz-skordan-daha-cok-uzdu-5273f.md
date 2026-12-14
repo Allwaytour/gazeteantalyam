@@ -43,8 +43,8 @@ kaynak: Antalya Son Haber
 kaynak_url: https://www.antalyasonhaber.com/cevdet-goc-iyi-giden-oyunumuzu-sahada-gorememek-bizi-skordan-daha-cok-uzdu-365039h.htm
 bekleme:
   ilk: '2026-12-14T21:20:26+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T23:20:26+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T03:20:26+03:00'
   brief:
     ana_konu: Vanspor FK Teknik Direktörü Cevdet Göç'ün maç sonu basın toplantısı açıklamaları
     olmasi_gereken:
