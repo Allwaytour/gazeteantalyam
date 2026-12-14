@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T00:57:20+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 8
-  },
-  {
    "tarih": "2026-12-05T01:24:37+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7027,99 +7012,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-15T01:48:50+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 4,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-12T20:45:00+03:00",
-   "baslik": "Kemer belediye başkanı Necati Topaloğlu'nun AK Parti'ye geçeceği öne sürüldü",
-   "dosya": "20261212-kemer-belediye-baskani-necati-topaloglunun-ak-partiye-bbec0.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:44)"
-  },
-  {
-   "tarih": "2026-12-12T20:45:00+03:00",
-   "baslik": "Milletvekili Cavit Arı'dan yerli üretim ve millî ekonomi vurgusu",
-   "dosya": "20261212-milletvekili-cavit-aridan-yerli-uretim-ve-milli-ekonomi-a6fbd.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:16)"
-  },
-  {
-   "tarih": "2026-12-12T21:14:42+03:00",
-   "baslik": "Korkuteli'nde tarım arazilerinin sulanması için ihale süreci başlatıldı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/korkutelide-33-hektarlik-alan-sulanacak",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261212-korkutelinde-tarim-arazilerinin-sulanmasi-icin-ihale-sureci-96c26.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "2d00fcd9d6ea1f12",
-    "puan": 8,
-    "gerekce": "Tarım arazisi ve sulama kanalı kriterlerini net şekilde karşılıyor, haber için uygun bir görsel.",
-    "gorunen": "Meyve bahçeleri arasında yer alan sulama kanalı ve gün batımı manzarası",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-12T21:14:55+03:00",
-   "baslik": "Antalya'daki Malatyalılar buluşmasında dayanışma ve birlik mesajı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyada-malatyalilar-gecesinde-birlik-ve-beraberlik-mesaji",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261212-antalyadaki-malatyalilar-bulusmasinda-dayanisma-ve-birlik-d83bd.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "1ee6b0c6b4393524",
-    "puan": 8,
-    "gerekce": "Dernek gecesi ve hemşeri buluşması haberinin atmosferine ve toplantı salonu kriterine uygundur.",
-    "gorunen": "Toplantı salonunda sunum yapan bir kişi ve kalabalık katılımcılar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-12T21:15:11+03:00",
-   "baslik": "Antalya turizminde gelir adaletsizliği meclis gündeminde",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalya-turizminde-gelir-tartismasi-milletvekili-kilic-esnafin-neden-kazanamadigini-meclise-tasidi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Antalya turizminde gelir adaletsizliği Meclis gündeminde → Antalya turizminde gelir adaletsizliği meclis gündeminde"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261212-antalya-turizminde-gelir-adaletsizligi-meclis-gundeminde-7d853.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "b78f263346498193",
-    "puan": 10,
-    "gerekce": "Haberin konusu olan Antalya turizmini ve sahil manzarasını eksiksiz yansıtıyor, siyasetçi içermiyor.",
-    "gorunen": "Antalya Konyaaltı sahil şeridi, deniz ve arkasında dağ manzarası",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-12T21:17:00+03:00",
    "baslik": "Antalya'nın 2027 ticaret ve sanayi vizyonu masaya yatırıldı",
@@ -12292,6 +12200,46 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 07:19)"
+  },
+  {
+   "tarih": "2026-12-15T01:49:07+03:00",
+   "baslik": "Akdeniz Üniversitesi ile Aksu Belediyesi arasında iş birliği protokolü imzalandı",
+   "dosya": "20261214-akdeniz-universitesi-ile-aksu-belediyesi-arasinda-is-birligi-6353d.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 07:19)"
+  },
+  {
+   "tarih": "2026-12-15T01:49:07+03:00",
+   "baslik": "Antalya'da meclis öncesi AK Parti grubunda buluşma",
+   "dosya": "20261214-antalyada-meclis-oncesi-ak-parti-grubunda-bulusma-55ff3.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-15T01:49:07+03:00",
+   "baslik": "Antalyaspor eski antrenörü İlker Püren Fenerbahçe'de görev yapıyor",
+   "dosya": "20261214-antalyaspor-eski-antrenoru-ilker-puren-fenerbahcede-gorev-431c6.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-15T01:49:07+03:00",
+   "baslik": "Cam Piramit ve AKM'nin kiralanması teklifi meclis gündeminde",
+   "dosya": "20261214-cam-piramit-ve-akmnin-kiralanmasi-teklifi-meclis-gundeminde-0bc64.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-15T01:49:07+03:00",
+   "baslik": "İklim 2026 kongresi tamamlandı",
+   "dosya": "20261214-iklim-2026-kongresi-tamamlandi-ed98c.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
