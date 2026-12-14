@@ -43,8 +43,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyadaki-tartismali-avmde-imar-kararina-mahkemeden-ret
 bekleme:
   ilk: '2026-12-14T07:17:37+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T09:17:37+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T13:17:37+03:00'
   brief:
     ana_konu: Aksu'daki imar davasının mahkeme tarafından reddedilmesi
     olmasi_gereken:

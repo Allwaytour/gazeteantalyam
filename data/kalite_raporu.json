@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T08:56:11+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-04T09:26:14+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7015,72 +7002,28 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-14T09:47:13+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [
+    {
+     "baslik": "Muratpaşa'da trafik kazası: Park halindeki araçlara çarptı",
+     "kaynak": "İhlas Haber Ajansı",
+     "url": "https://www.iha.com.tr/antalya-haberleri/once-park-halindeki-araclara-ardindan-kaldirimdaki-agaca-carpti-531079558"
+    }
+   ],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T18:19:34+03:00",
-   "baslik": "Alanya'da uygulama noktası paylaşımı yapan 35 şüpheli yakalandı",
-   "dosya": "20261211-alanyada-uygulama-noktasi-paylasimi-yapan-35-supheli-043b2.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-11T18:19:34+03:00",
-   "baslik": "Rize'deki cinayetin firari zanlısı Antalya doğumlu Ali Apar yakalandı",
-   "dosya": "20261211-rizedeki-cinayetin-firari-zanlisi-antalya-dogumlu-ali-apar-dd1d1.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:13)"
-  },
-  {
-   "tarih": "2026-12-11T18:43:05+03:00",
-   "baslik": "Muratpaşa Belediyesi'nde geçici çağrı merkezi kesintisi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/muratpasa-belediyesi-duyurdu-turunc-masa-4-saat-hizmet-vermeyecek/391164",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Belediyesinde → Belediyesi'nde",
-     "metin: Merkezinde → Merkezi'nde"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261211-muratpasa-belediyesinde-gecici-cagri-merkezi-kesintisi-e04de.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "4b1589b89d6e5d7e",
-    "puan": 9,
-    "gerekce": "Çağrı merkezi çalışma ortamını ve ekipmanlarını en iyi yansıtan, haberin içeriğiyle tam uyumlu görsel.",
-    "gorunen": "Ofis ortamında bilgisayar başında çalışan, kulaklıklı bir kadın.",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-11T18:44:42+03:00",
-   "baslik": "Alanya'da trafik denetimlerini haber veren Whatsapp grubu üyelerine operasyon",
-   "kaynak": "www.mansetalanya.com",
-   "kaynak_url": "https://www.mansetalanya.com/alanyada-whatsapp-gruplari-mercek-altinda-35-kisilik-trafik-alarm-grubu-yakalandi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "baslik: metin Türkçe karaktersiz"
-    ],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Alanya'da trafik denetimlerini haber veren WhatsApp grubu üyelerine operasyon → Alanya'da trafik denetimlerini haber veren Whatsapp grubu üyelerine operasyon"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261211-alanyada-trafik-denetimlerini-haber-veren-whatsapp-grubu-46344.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-12-11T18:46:37+03:00",
    "baslik": "Gidengelmez Dağları'ndaki maden projesi için kritik toplantı yapıldı",
@@ -12186,6 +12129,71 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 14:47)"
+  },
+  {
+   "tarih": "2026-12-14T09:47:28+03:00",
+   "baslik": "Muratpaşa'da trafik kazası: Park halindeki araçlara çarptı",
+   "kaynak": "İhlas Haber Ajansı",
+   "kaynak_url": "https://www.iha.com.tr/antalya-haberleri/once-park-halindeki-araclara-ardindan-kaldirimdaki-agaca-carpti-531079558",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-muratpasada-trafik-kazasi-park-halindeki-araclara-carpti-f6645.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T09:47:50+03:00",
+   "baslik": "Antalyaspor'da Veysel ve Güray'ın duruşu takdir topladı",
+   "kaynak": "SadeceAntalyaspor.com",
+   "kaynak_url": "https://sadeceantalyaspor.com/yazilar/hakanaydin/ozur-dileriz",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-antalyasporda-veysel-ve-gurayin-durusu-takdir-topladi-bb675.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T09:48:27+03:00",
+   "baslik": "Antalyaspor'un 60. yıl gecesinde mali tablo ve iletişim tartışmaları",
+   "kaynak": "SadeceAntalyaspor.com",
+   "kaynak_url": "https://sadeceantalyaspor.com/yazilar/fahrettinkayan/dolu-masalar-cevapsiz-sorular",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-antalyasporun-60-yil-gecesinde-mali-tablo-ve-iletisim-40dd0.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T09:48:44+03:00",
+   "baslik": "Aksu'daki tartışmalı imar uygulamasına mahkemeden ret kararı",
+   "dosya": "20261214-aksudaki-tartismali-imar-uygulamasina-mahkemeden-ret-karari-88d30.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 13:17)"
   }
  ]
 }
