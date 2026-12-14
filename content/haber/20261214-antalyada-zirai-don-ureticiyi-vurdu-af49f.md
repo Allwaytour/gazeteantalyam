@@ -2,8 +2,6 @@
 title: Antalya'da zirai don üreticiyi vurdu
 date: '2026-12-14T02:35:00+03:00'
 ozet: Kentte etkili olan soğuk hava dalgası nedeniyle seralarda don nöbeti tutan çiftçiler, ürünlerini korumak için yoğun çaba harcıyor.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler: []
@@ -13,24 +11,31 @@ gorsel_sinif: sera
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Büyük cam tavanlı botanik sera içi ve yeşil bitkiler.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Sera ortamını açıkça gösteriyor ancak zirai don vurgusu zayıf.'
+  surum: b2
   konu_imza: b176421e6299
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/e80cc2d7b89060ed.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Sera ortamını açıkça gösteriyor ancak zirai don vurgusu zayıf.
+    tarih: '2026-12-14T16:52:00+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -38,32 +43,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyada-ciftcinin-kabusu-gercek-oldu-sezonluk-emek-tehlikede
-bekleme:
-  ilk: '2026-12-14T04:47:07+03:00'
-  deneme: 2
-  sonraki: '2026-12-14T16:47:07+03:00'
-  brief:
-    ana_konu: Antalya'da zirai donun seralara etkisi
-    olmasi_gereken:
-    - sera
-    - sebze bitkileri
-    varliklar:
-    - ad: Antalya
-      tur: mekan
-    kacinilacaklar:
-    - kar
-    - yangın
-    - insan yüzü
-    sorgular_en:
-    - greenhouse
-    - vegetable farm
-    sorgular_tr:
-    - sera
-    - tarım alanı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797204900
+gorsel: /images/haber-gorsel/e80cc2d7b89060ed.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya'da son günlerde etkisini gösteren soğuk hava dalgası, tarımsal üretimi olumsuz etkiledi. Antalya Valiliği tarafından yapılan kuvvetli yağış, kar, dolu ve zirai don uyarılarının ardından üreticiler seralarında önlem almaya başladı. Sıcaklıkların gece saatlerinde 2-3 dereceye kadar düşmesiyle birlikte çiftçiler, ürünlerini korumak için seralarda soba yakarak don nöbeti tutuyor.
 

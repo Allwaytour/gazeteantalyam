@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T16:26:45+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-04T16:56:46+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7029,57 +7014,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.25,
    "islenen": 11
+  },
+  {
+   "tarih": "2026-12-14T16:48:01+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-12T02:13:33+03:00",
-   "baslik": "Alanya'da dolu yağışı hayatı olumsuz etkiledi",
-   "dosya": "20261211-alanyada-dolu-yagisi-hayati-olumsuz-etkiledi-34b80.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:46)"
-  },
-  {
-   "tarih": "2026-12-12T02:13:33+03:00",
-   "baslik": "Antalyaspor Başkanı Ergün'den mali tablo ve transfer süreci açıklaması",
-   "dosya": "20261211-antalyaspor-baskani-ergunden-mali-tablo-ve-transfer-sureci-e762c.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:47)"
-  },
-  {
-   "tarih": "2026-12-12T02:13:33+03:00",
-   "baslik": "Eğitim Sen Antalya'dan bütçe talebiyle Ankara'ya çıkarma",
-   "dosya": "20261211-egitim-sen-antalyadan-butce-talebiyle-ankaraya-cikarma-c29cb.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-12T02:13:33+03:00",
-   "baslik": "Konyaaltı Belediyesi'nden insan hakları ve ayrımcılık eğitimi",
-   "dosya": "20261211-konyaalti-belediyesinden-insan-haklari-ve-ayrimcilik-egitimi-6285f.md",
-   "deneme": 3,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-12T02:13:33+03:00",
-   "baslik": "Konyaaltı'ndaki üç mahalle için imar planı itirazlarına ret kararı",
-   "dosya": "20261211-konyaaltindaki-uc-mahalle-icin-imar-plani-itirazlarina-ret-b9b82.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:48)"
-  },
-  {
-   "tarih": "2026-12-12T02:43:25+03:00",
-   "baslik": "Cem Arüv, Akdeniz Üniversitesi öğrencileriyle kariyer yolculuğunu konuştu",
-   "dosya": "20261211-cem-aruv-akdeniz-universitesi-ogrencileriyle-kariyer-7c96d.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 08:14)"
-  },
   {
    "tarih": "2026-12-12T02:43:25+03:00",
    "baslik": "Gazipaşa'da ev yangını: Engelli vatandaş yaralandı",
@@ -12476,6 +12428,97 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 20:18)"
+  },
+  {
+   "tarih": "2026-12-14T16:48:44+03:00",
+   "baslik": "Alanya yat limanı için imar planı revizyonu süreci başlatıldı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-yat-limani-icin-dugmeye-basildi-planlar-degisiyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Alanya Yat Limanı için imar planı revizyonu süreci başlatıldı → Alanya yat limanı için imar planı revizyonu süreci başlatıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261214-alanya-yat-limani-icin-imar-plani-revizyonu-sureci-b70c0.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "244230f42e01c712",
+    "puan": 10,
+    "gerekce": "Görsel doğrudan Alanya Yat Limanı'nı ve Kızılkule'yi net bir şekilde gösterdiği için haberle mükemmel uyum sağlıyor.",
+    "gorunen": "Alanya Yat Limanı, Kızılkule ve sahil şeridi genel görünümü",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-14T16:48:58+03:00",
+   "baslik": "Antalya'da 15 katlı yapılaşma talebine meclisten onay çıkmadı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyadaki-15-katli-yapilasmaya-izin-cikmadi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-antalyada-15-katli-yapilasma-talebine-meclisten-onay-cikmadi-eb939.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T16:51:17+03:00",
+   "baslik": "Sadık Acar'dan bütçe tepkisi: Eğitim bütçesi eriyor",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/egitim-is-antalya-sube-baskani-sadik-acardan-butce-tepkisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Milli → Millî",
+     "etiket: Milli Eğitim Bakanlığı → Millî Eğitim Bakanlığı"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-sadik-acardan-butce-tepkisi-egitim-butcesi-eriyor-e5dcb.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T16:51:39+03:00",
+   "baslik": "Antalya toplu taşıma filosuna katılan yeni otobüsler tanıtıldı",
+   "dosya": "20261214-antalya-toplu-tasima-filosuna-katilan-yeni-otobusler-a2b9f.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:49)"
+  },
+  {
+   "tarih": "2026-12-14T16:51:39+03:00",
+   "baslik": "Antalya turizminde yeni dönem: Düşük fiyat yerine yüksek hizmet kalitesi hedefi",
+   "dosya": "20261214-antalya-turizminde-yeni-donem-dusuk-fiyat-yerine-yuksek-44bf7.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:49)"
+  },
+  {
+   "tarih": "2026-12-14T16:51:39+03:00",
+   "baslik": "Antalya'da zirai don üreticiyi vurdu",
+   "dosya": "20261214-antalyada-zirai-don-ureticiyi-vurdu-af49f.md",
+   "deneme": 3,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }
