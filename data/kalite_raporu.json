@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T04:55:48+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-04T05:25:47+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7015,17 +7002,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-14T05:17:03+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T17:17:56+03:00",
-   "baslik": "Antalya'da Cam Piramit ve AKM'nin belediye şirketine kiralanması mecliste görüşülecek",
-   "dosya": "20261211-antalyada-cam-piramit-ve-akmnin-belediye-sirketine-49586.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-11T17:17:56+03:00",
    "baslik": "Antalyaspor'a disiplin kurulundan ceza",
@@ -12266,6 +12258,14 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 08:47)"
+  },
+  {
+   "tarih": "2026-12-14T05:17:09+03:00",
+   "baslik": "Menderes Türel'den Melih Gökçek'in su indirimi uyarısı anısı",
+   "dosya": "20261213-menderes-turelden-melih-gokcekin-su-indirimi-uyarisi-anisi-6fc6c.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
