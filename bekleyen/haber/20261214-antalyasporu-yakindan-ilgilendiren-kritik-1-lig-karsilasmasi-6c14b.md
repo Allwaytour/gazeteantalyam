@@ -42,8 +42,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/vanspor-erokspor-maci-ne-zaman-saat-kacta-ve-hangi-kanalda
 bekleme:
   ilk: '2026-12-14T18:49:20+03:00'
-  deneme: 1
-  sonraki: '2026-12-15T00:49:20+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T06:49:20+03:00'
   brief:
     ana_konu: Vanspor ve Erokspor arasındaki Trendyol 1. Lig futbol maçı.
     olmasi_gereken:

@@ -41,8 +41,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/tam-1-milyar-tl-alanyada-zengin-olma-hayali-suruyor
 bekleme:
   ilk: '2026-12-14T18:49:54+03:00'
-  deneme: 1
-  sonraki: '2026-12-15T00:49:54+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T06:49:54+03:00'
   brief:
     ana_konu: Alanya'da yılbaşı biletlerine olan yoğun ilgi
     olmasi_gereken:

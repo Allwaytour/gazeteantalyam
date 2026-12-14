@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/muratpasa/safinazin-izdivaci-18-aralikta-izleyicileri-kahkahaya-bogacak/391373
 bekleme:
   ilk: '2026-12-14T19:19:08+03:00'
-  deneme: 1
-  sonraki: '2026-12-15T01:19:08+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T07:19:08+03:00'
   brief:
     ana_konu: Safinaz'ın İzdivacı adlı tiyatro oyununun gösterimi
     olmasi_gereken:
