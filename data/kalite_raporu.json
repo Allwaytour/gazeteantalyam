@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T02:55:32+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-04T03:25:55+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7013,53 +7000,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-14T03:16:44+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 2,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T16:43:20+03:00",
-   "baslik": "Antalya'da milyonluk sahte askerî personel vurgununa tutuklama",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-3-milyon-tllik-sahte-askeri-personel-vurgunu-3-gozalti/391153",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: askeri → askerî",
-     "spot: askeri → askerî",
-     "metin: askeri → askerî"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-antalyada-milyonluk-sahte-askeri-personel-vurgununa-02629.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-11T16:43:55+03:00",
-   "baslik": "Finike Belediyesi'nden kiralama ve tesis ihalesi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/finike/finike-belediyesinden-123-milyon-tllik-kiralama-ihalesi-10-yilligina-isletilecek/391152",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Belediyesinden → Belediyesi'nden"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-finike-belediyesinden-kiralama-ve-tesis-ihalesi-6a492.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-11T16:44:16+03:00",
    "baslik": "Antalya'da Arapsuyu imar planı itirazı meclis gündeminde",
@@ -12335,6 +12291,22 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 08:18)"
+  },
+  {
+   "tarih": "2026-12-14T03:16:50+03:00",
+   "baslik": "Antalya Büyükşehir Belediyesi Futbol Akademisi kış dönemi kayıtları başlıyor",
+   "dosya": "20261213-antalya-buyuksehir-belediyesi-futbol-akademisi-kis-donemi-086a1.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-14T03:16:50+03:00",
+   "baslik": "Antalya taksi yolculuklarında bahşiş bırakma alışkanlığında ilk sırada yer aldı",
+   "dosya": "20261213-antalya-taksi-yolculuklarinda-bahsis-birakma-aliskanliginda-d78af.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
