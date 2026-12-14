@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/zafer-partisi-antalyada-kongre-heyecani-tarih-belli-oldu/391376
 bekleme:
   ilk: '2026-12-14T17:54:01+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T19:54:01+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T23:54:01+03:00'
   brief:
     ana_konu: Zafer Partisi Antalya İl Başkanlığı 3. Olağan İl Kongresi hazırlıkları
     olmasi_gereken:

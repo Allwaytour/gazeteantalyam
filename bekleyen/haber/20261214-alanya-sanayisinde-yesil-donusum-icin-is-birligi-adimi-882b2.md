@@ -45,8 +45,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/altsoda-alanya-sanayisinde-yesil-donusum-icin-buyuk-adim
 bekleme:
   ilk: '2026-12-14T17:54:11+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T19:54:11+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T23:54:11+03:00'
   brief:
     ana_konu: ALTSO'da düzenlenen yeşil sanayi ve sürdürülebilirlik konulu toplantı
     olmasi_gereken:

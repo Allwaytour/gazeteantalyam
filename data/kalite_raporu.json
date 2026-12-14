@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T19:26:54+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-04T19:57:05+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7035,223 +7022,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-14T20:18:20+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 4,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.33,
+   "islenen": 12
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-12T12:14:17+03:00",
-   "baslik": "Antalya'da cezaevinde hayatını kaybeden gencin annesinden iddialar",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-cezaevinde-supheli-olum-anneden-intihar-susu-vermesinler-feryadi/391196",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261212-antalyada-cezaevinde-hayatini-kaybeden-gencin-annesinden-6c1e9.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-12T12:14:38+03:00",
-   "baslik": "Antalya'da geleneksel el sanatları kursları yoğun ilgi görüyor",
-   "kaynak": "Anka Haber",
-   "kaynak_url": "https://ankahaber.net/haber/atasem-de-kece-cini-ve-su-kabagi-suslemeleri-sanata-donusuyor-ef188850",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261212-antalyada-geleneksel-el-sanatlari-kurslari-yogun-ilgi-96180.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "b68d7f141c729676",
-    "puan": 10,
-    "gerekce": "Haberin konusu olan el sanatları kursunu, kursiyerleri ve çalışma masasını doğrudan ve en doğru şekilde gösteriyor.",
-    "gorunen": "Atatürk Sanat Eğitim Merkezi'nde çini boyama kursuna katılan kursiyerler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-12T12:45:22+03:00",
-   "baslik": "Alanya'da hortum seralara zarar verdi",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-hortum-seralari-vurdu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261212-alanyada-hortum-seralara-zarar-verdi-387cc.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "90895fa2ea96d07a",
-    "puan": 7,
-    "gerekce": "Seraları ve tarım alanlarını net gösteriyor fakat zarar görmemiş, sağlam durumdalar.",
-    "gorunen": "Plastik örtülü tünel seralar ve yeşil tarım alanları.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-12T13:15:15+03:00",
-   "baslik": "Batı Akdeniz heyetinden brüksel'de ihracat ve vize teması",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/baib-heyeti-ab-yetkililerine-yas-meyve-sebze-ihracatindaki-sorunlari-aktardi-119549957",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Batı Akdeniz heyetinden Brüksel'de ihracat ve vize teması → Batı Akdeniz heyetinden brüksel'de ihracat ve vize teması"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261212-bati-akdeniz-heyetinden-brukselde-ihracat-ve-vize-temasi-e581c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-12T13:17:05+03:00",
-   "baslik": "Antalya-Alanya otoyolu güzergâhı değişti ve yeni bağlantı yolları belli oldu",
-   "dosya": "20261212-antalya-alanya-otoyolu-guzergahi-degisti-ve-yeni-baglanti-ee438.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-12T13:45:00+03:00",
-   "baslik": "Antalya valisi Şahin'den iş dünyasına değişim ve ahlak vurgusu",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalya-valisi-gercekte-kimlerin-kazandigini-acikladi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Antalya Valisi Şahin'den iş dünyasına değişim ve ahlak vurgusu → Antalya valisi Şahin'den iş dünyasına değişim ve ahlak vurgusu"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261212-antalya-valisi-sahinden-is-dunyasina-degisim-ve-ahlak-63ff7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-12T13:45:54+03:00",
-   "baslik": "Antalya milletvekili Poyraz'dan TBMM'deki ticari tartışmaya tepki",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalya-milletvekilinden-ak-parti-ve-dem-partiye-ikonik-gonderme",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261212-antalya-milletvekili-poyrazdan-tbmmdeki-ticari-tartismaya-792ae.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 23 column 7 (char 551)"
-   }
-  },
-  {
-   "tarih": "2026-12-12T13:46:32+03:00",
-   "baslik": "Alanya'da kazılan yolun asfaltlanmaması mahalleliyi isyan ettirdi",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-bitmeyen-yol-calismasi-vatandasi-bezdirdi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261212-alanyada-kazilan-yolun-asfaltlanmamasi-mahalleliyi-isyan-a0bdc.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "284a6f805e8a7b06",
-    "puan": 8,
-    "gerekce": "Bozuk toprak yol ve yol çalışmasını simgeleyen koni habere oldukça uygun.",
-    "gorunen": "Toprak yolda turuncu trafik konisi ve bozuk zemin",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-12T13:47:09+03:00",
-   "baslik": "Antalya'da üniversite öğrencilerine meslekleri yerinde tanıma fırsatı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/egitim/antalya-iskurdan-universitelilere-meslekleri-yerinde-tanima-firsati/391199",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261212-antalyada-universite-ogrencilerine-meslekleri-yerinde-tanima-3a18f.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-12-12T13:48:12+03:00",
-   "baslik": "Antalya-Alanya otoyolu güzergâhı değişti ve yeni bağlantı yolları belli oldu",
-   "dosya": "20261212-antalya-alanya-otoyolu-guzergahi-degisti-ve-yeni-baglanti-ee438.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:14)"
-  },
-  {
-   "tarih": "2026-12-12T13:48:12+03:00",
-   "baslik": "Antalya Valisi Şahin'den makam aracı ve Togg açıklaması",
-   "dosya": "20261212-antalya-valisi-sahinden-makam-araci-ve-togg-aciklamasi-5e64e.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:44)"
-  },
-  {
-   "tarih": "2026-12-12T14:14:17+03:00",
-   "baslik": "Antalya Körfezi'nde elektronik denetim: 165 milyon lira ceza",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-korfezi-24-saat-izleniyor-gemilere-165-milyon-tl-ceza/391207",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261212-antalya-korfezinde-elektronik-denetim-165-milyon-lira-ceza-62749.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-12T14:15:34+03:00",
    "baslik": "Antalya'nın ekonomik geleceği ve 2027 beklentileri iş dünyası buluşmasında ele alındı",
@@ -12694,6 +12482,183 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 01:39)"
+  },
+  {
+   "tarih": "2026-12-14T20:18:41+03:00",
+   "baslik": "Antalya Barosu'ndan TBB Genel Kurulu'nda yargı ve mali tablo eleştirisi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-barosundan-tbbde-15-yillik-turuncu-sorgusu-sorumlular-hakkinda-islem-yapildi-mi/391390",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: uyguladığını → uygulandığını"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-antalya-barosundan-tbb-genel-kurulunda-yargi-ve-mali-tablo-3bdaf.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T20:19:23+03:00",
+   "baslik": "Alanya'da sanayi ve eğitim gündemi masaya yatırıldı",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanyada-yesil-donusum-ve-egitim-gundemi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-alanyada-sanayi-ve-egitim-gundemi-masaya-yatirildi-9788b.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T20:19:36+03:00",
+   "baslik": "İl Millî Eğitim Müdürü Eriş'ten okul ziyareti",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/kepez/antalya-il-mill-egitim-muduru-mehmet-yasin-eristen-okul-ziyareti/391343",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "spot: Ortaokulunu → Ortaokulu'nu",
+     "metin: Ortaokulunda → Ortaokulu'nda"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-il-milli-egitim-muduru-eristen-okul-ziyareti-c71bc.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T20:19:58+03:00",
+   "baslik": "Sigorta Sektör Ligi'nin 17. sezonu Antalya'da düzenlenecek",
+   "kaynak": "Sigorta Medya",
+   "kaynak_url": "https://sigortamedya.com.tr/sigorta-sektor-liginin-17-sezonu-antalyada-duzenlenecek/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261214-sigorta-sektor-liginin-17-sezonu-antalyada-duzenlenecek-da865.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "64a4f4238b41d9ce",
+    "puan": 8,
+    "gerekce": "Haberin içeriği olan amatör futbol turnuvası ve spor sahası atmosferini başarıyla yansıtıyor.",
+    "gorunen": "Halı sahada top süren bir futbolcu.",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-14T20:20:16+03:00",
+   "baslik": "Antalya evlenme ve boşanma hızında Türkiye ortalamasını geride bıraktı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-evlenen-de-bosanan-da-cok",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261214-antalya-evlenme-ve-bosanma-hizinda-turkiye-ortalamasini-21701.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "677c95490f45630b",
+    "puan": 7,
+    "gerekce": "Grafikler ve veri analizi vurgusu, haberin istatistiksel yönünü iyi yansıtıyor. Kaçınılacaklar listesindeki 'mutlu çift' veya 'düğün' görseli değil, iş odaklı bir analiz.",
+    "gorunen": "Grafiklerin ve hesap makinesinin olduğu masada el sıkışan iki kişi.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-14T20:20:36+03:00",
+   "baslik": "Antalyaspor maçının skorunu tahmin edenler ödül kazanıyor",
+   "kaynak": "Batman Sonsöz Gazetesi",
+   "kaynak_url": "https://www.batmansonsoz.net/haber/petrolspor-antalyaspor-macinin-skorunu-bil-pizza-veya-hamburger-kazan-116054.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-antalyaspor-macinin-skorunu-tahmin-edenler-odul-kazaniyor-62ce9.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T20:20:55+03:00",
+   "baslik": "Alanya Kaymakamı Öztürk'ten okul ziyareti",
+   "dosya": "20261214-alanya-kaymakami-ozturkten-okul-ziyareti-555b2.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:20)"
+  },
+  {
+   "tarih": "2026-12-14T20:20:55+03:00",
+   "baslik": "Alanya sanayisinde yeşil dönüşüm için iş birliği adımı",
+   "dosya": "20261214-alanya-sanayisinde-yesil-donusum-icin-is-birligi-adimi-882b2.md",
+   "deneme": 1,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "bekliyor (sonraki deneme 23:54)"
+  },
+  {
+   "tarih": "2026-12-14T20:20:55+03:00",
+   "baslik": "Alanya'da trafik yoğunluğu sürücüleri ve yayaları zorluyor",
+   "dosya": "20261214-alanyada-trafik-yogunlugu-suruculeri-ve-yayalari-zorluyor-16f1a.md",
+   "deneme": 1,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-14T20:20:55+03:00",
+   "baslik": "Alanya'da yol çalışması sonrası bırakılan çukurlar tepki çekti",
+   "dosya": "20261214-alanyada-yol-calismasi-sonrasi-birakilan-cukurlar-tepki-ead03.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:19)"
+  },
+  {
+   "tarih": "2026-12-14T20:20:55+03:00",
+   "baslik": "Yörükoğlu Süt yeni dolum tesisi için temel attı",
+   "dosya": "20261214-yorukoglu-sut-yeni-dolum-tesisi-icin-temel-atti-dfd1b.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:18)"
+  },
+  {
+   "tarih": "2026-12-14T20:20:55+03:00",
+   "baslik": "Zafer Partisi Antalya il kongresi aralık ayında yapılacak",
+   "dosya": "20261214-zafer-partisi-antalya-il-kongresi-aralik-ayinda-yapilacak-25611.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:54)"
   }
  ]
 }
