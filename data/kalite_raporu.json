@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T10:26:17+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-04T10:56:16+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7025,30 +7012,28 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-14T11:17:32+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [
+    {
+     "baslik": "Antalya Doğal Yaşam Parkı'nda öğrencilere maymunlar tanıtıldı",
+     "kaynak": "Anka Haber",
+     "url": "https://ankahaber.net/haber/antalya-dogal-yasam-parki-ogrencileri-bilgilendirmeye-devam-ediyor-b4c0ac22"
+    }
+   ],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T19:17:14+03:00",
-   "baslik": "Antalya'daki gastronomi festivalinden ünyeli öğrencilere 21 madalya",
-   "kaynak": "Ünye Kent Gazetesi",
-   "kaynak_url": "https://unyekent.com/haber/antalyadan-madalyalarla-donen-unyeli-sefler-basarilarini-baskan-tavliyla-paylasti-73978",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Antalya'daki gastronomi festivalinden Ünyeli öğrencilere 21 madalya → Antalya'daki gastronomi festivalinden ünyeli öğrencilere 21 madalya"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-antalyadaki-gastronomi-festivalinden-unyeli-ogrencilere-21-dda88.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-11T19:19:09+03:00",
    "baslik": "Alanya'da gençlere Kızılay gönüllülüğü anlatıldı",
@@ -12248,6 +12233,28 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 16:47)"
+  },
+  {
+   "tarih": "2026-12-14T11:18:06+03:00",
+   "baslik": "Antalya Doğal Yaşam Parkı'nda öğrencilere maymunlar tanıtıldı",
+   "kaynak": "Anka Haber",
+   "kaynak_url": "https://ankahaber.net/haber/antalya-dogal-yasam-parki-ogrencileri-bilgilendirmeye-devam-ediyor-b4c0ac22",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "spot: öğrencilerime → öğrencilerine",
+     "metin: imkanı → imkânı"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-antalya-dogal-yasam-parkinda-ogrencilere-maymunlar-tanitildi-7e9a9.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
