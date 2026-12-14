@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T06:55:55+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-04T07:25:58+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7015,36 +7002,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-14T07:17:05+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T17:45:40+03:00",
-   "baslik": "Muratpaşa meclis üyesi CHP'den istifa ederek AK Parti'ye katıldı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/muratpasa-meclis-uyesi-resmen-transfer-oldu-antalyada-chpden-ak-partiye-bir-transfer-daha",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261211-muratpasa-meclis-uyesi-chpden-istifa-ederek-ak-partiye-e0f2b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-11T17:47:40+03:00",
-   "baslik": "Antalya'da Cam Piramit ve AKM'nin belediye şirketine kiralanması mecliste görüşülecek",
-   "dosya": "20261211-antalyada-cam-piramit-ve-akmnin-belediye-sirketine-49586.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:13)"
-  },
   {
    "tarih": "2026-12-11T17:47:40+03:00",
    "baslik": "Antalya'ya iz bırakan dr. Burhanettin Onat anılıyor",
@@ -12223,6 +12196,33 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 10:47)"
+  },
+  {
+   "tarih": "2026-12-14T07:17:29+03:00",
+   "baslik": "Aksu'daki tartışmalı imar uygulamasına mahkemeden ret kararı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyadaki-tartismali-avmde-imar-kararina-mahkemeden-ret",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261214-aksudaki-tartismali-imar-uygulamasina-mahkemeden-ret-karari-88d30.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-14T07:17:52+03:00",
+   "baslik": "Paşinyan'dan Antalya'daki muz paylaşımına yeni video eklendi",
+   "dosya": "20261213-pasinyandan-antalyadaki-muz-paylasimina-yeni-video-eklendi-58ea9.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
