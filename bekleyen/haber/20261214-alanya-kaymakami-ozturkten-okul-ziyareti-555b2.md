@@ -43,8 +43,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanya-kaymakami-ozturk-ogrencilerle-bulustu
 bekleme:
   ilk: '2026-12-14T18:20:11+03:00'
-  deneme: 1
-  sonraki: '2026-12-15T00:20:11+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T06:20:11+03:00'
   brief:
     ana_konu: Alanya Kaymakamı'nın okul ziyareti
     olmasi_gereken:
