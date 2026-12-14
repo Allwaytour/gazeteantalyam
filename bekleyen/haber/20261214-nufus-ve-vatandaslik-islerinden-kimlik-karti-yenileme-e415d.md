@@ -41,8 +41,8 @@ kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/nufus-ve-vatandaslik-isleri-nden-kimlik-karti-uyarisi/579369/
 bekleme:
   ilk: '2026-12-14T15:49:28+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T21:49:28+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T03:49:28+03:00'
   brief:
     ana_konu: Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü'nün kimlik kartı yenileme uyarısı
     olmasi_gereken:
