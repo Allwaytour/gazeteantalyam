@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/konyaalti-belediyesinin-sgk-takas-teklifi-buyuksehir-meclisinden-gecti/391369
 bekleme:
   ilk: '2026-12-14T16:18:10+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T18:18:10+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T22:18:10+03:00'
   brief:
     ana_konu: Antalya Büyükşehir Belediye Meclisi toplantısında alınan karar
     olmasi_gereken:

@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/burdur-kulturu-antalyada-yasatildi
 bekleme:
   ilk: '2026-12-14T11:48:04+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T17:48:04+03:00'
+  deneme: 2
+  sonraki: '2026-12-14T23:48:04+03:00'
   brief:
     ana_konu: Antalya Burdurlular Derneği tarafından düzenlenen tarhana etkinliği
     olmasi_gereken:
