@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-04T08:26:08+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-04T08:48:28+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7015,27 +7002,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-14T08:47:09+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-11T18:19:29+03:00",
-   "baslik": "Gazipaşa'da yeni park projesinde çalışmalar hızla devam ediyor",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/gazipasa-belediyesinden-yeni-park",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
-   },
-   "dosya": "karantina/haber/20261211-gazipasada-yeni-park-projesinde-calismalar-hizla-devam-2db42.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-12-11T18:19:34+03:00",
    "baslik": "Alanya Metal İşleri Odası'ndan kandil lokması ikramı",
@@ -12193,6 +12175,14 @@
    "tarih": "2026-12-14T08:17:11+03:00",
    "baslik": "Antalya okullarında Yerli Malı Haftası coğrafi işaret temasıyla kutlanıyor",
    "dosya": "20261213-antalya-okullarinda-yerli-mali-haftasi-cografi-isaret-76050.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-14T08:47:14+03:00",
+   "baslik": "Urap 2026-2027 sıralaması açıklandı: Akdeniz Üniversitesi ilk 30 içinde",
+   "dosya": "20261213-urap-2026-2027-siralamasi-aciklandi-akdeniz-universitesi-ilk-559f9.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
