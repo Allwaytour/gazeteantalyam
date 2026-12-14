@@ -41,8 +41,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyadaki-15-katli-yapilasmaya-izin-cikmadi
 bekleme:
   ilk: '2026-12-14T16:50:03+03:00'
-  deneme: 1
-  sonraki: '2026-12-14T22:50:03+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T04:50:03+03:00'
   brief:
     ana_konu: Antalya Büyükşehir Belediyesi meclisinde imar planı teklifinin reddedilmesi
     olmasi_gereken:
