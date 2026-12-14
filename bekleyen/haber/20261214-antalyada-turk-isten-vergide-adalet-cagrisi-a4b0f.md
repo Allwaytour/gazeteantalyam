@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/gundem/turk-isten-antalyada-vergide-adalet-cagrisi/391351
 bekleme:
   ilk: '2026-12-14T13:18:09+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T15:18:09+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T19:18:09+03:00'
   brief:
     ana_konu: Türk-İş'e bağlı sendikaların Antalya'daki vergide adalet basın açıklaması
     olmasi_gereken:

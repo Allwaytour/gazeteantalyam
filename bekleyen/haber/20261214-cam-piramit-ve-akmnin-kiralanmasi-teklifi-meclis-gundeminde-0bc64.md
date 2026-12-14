@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-cam-piramit-ve-akmnin-10-yilligina-kiralanma-teklifi-tartisma-yaratti-yapilarin-mimari-yoneticisinden-kritik-uyari/391349
 bekleme:
   ilk: '2026-12-14T13:20:18+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T15:20:18+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T19:20:18+03:00'
   brief:
     ana_konu: Antalya'da Cam Piramit ve AKM'nin kiraya verilmesi planlanan tesislerin dış görünümü.
     olmasi_gereken:
