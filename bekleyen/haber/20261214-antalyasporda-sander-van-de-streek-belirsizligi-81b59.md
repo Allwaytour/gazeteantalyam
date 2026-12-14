@@ -42,8 +42,8 @@ kaynak: Antalyam.com
 kaynak_url: https://antalyam.com/detay/esi-acikladi-streek-yol-ayriminda
 bekleme:
   ilk: '2026-12-14T01:44:28+03:00'
-  deneme: 0
-  sonraki: '2026-12-14T03:44:28+03:00'
+  deneme: 1
+  sonraki: '2026-12-14T07:44:28+03:00'
   brief:
     ana_konu: Sander van de Streek'in Antalyaspor'daki geleceği
     olmasi_gereken:
