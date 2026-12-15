@@ -41,8 +41,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyasporda-19-milyon-tllik-tebligat-mustafa-yilmazdan-flas-aciklama
 bekleme:
   ilk: '2026-12-15T14:22:40+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T16:22:40+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T20:22:40+03:00'
   brief:
     ana_konu: Antalyaspor eski başkanı Mustafa Yılmaz'ın borç tebligatı açıklaması
     olmasi_gereken:

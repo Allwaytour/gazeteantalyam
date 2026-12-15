@@ -40,8 +40,8 @@ kaynak: Bölge Gündemi
 kaynak_url: https://www.bolgegundemi.com/antalya/alanya-2027-iskandinav-turizm-pazarinda-yuzde-687-payla-lider-259689.html
 bekleme:
   ilk: '2026-12-15T13:54:41+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T15:54:41+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T19:54:41+03:00'
   brief:
     ana_konu: Alanya'nın 2027 İskandinav turizm pazarında lider olması
     olmasi_gereken:
