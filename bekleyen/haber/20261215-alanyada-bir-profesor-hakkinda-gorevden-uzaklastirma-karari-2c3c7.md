@@ -40,8 +40,8 @@ kaynak: Manşet Alanya
 kaynak_url: https://www.mansetalanya.com/alanyada-mhrs-iddialari-sonrasi-profesore-3-aylik-gorevden-uzaklastirma
 bekleme:
   ilk: '2026-12-15T21:21:10+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T23:21:10+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T03:21:10+03:00'
   brief:
     ana_konu: Alanya'da bir profesörün görevden uzaklaştırılması
     olmasi_gereken:
@@ -61,7 +61,7 @@ bekleme:
     - devlet hastanesi
     tarihi_haber: false
     hassas: true
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797335460
 ---
 Alanya'da görev yapan bir profesör hakkında, sağlık hizmetleri sürecindeki bazı usulsüzlük iddiaları nedeniyle idari işlem başlatıldı. İddialara göre, Merkezi Hekim Randevu Sistemi (MHRS) üzerinden profesör adına randevu alan hastaların, öğretim üyesinin hastanede bulunmadığı zamanlarda asistan hekimler tarafından muayene edildiği öne sürüldü.

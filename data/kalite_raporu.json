@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T21:28:56+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-05T21:59:04+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7031,129 +7018,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-15T23:20:53+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T01:18:09+03:00",
-   "baslik": "Paşinyan'dan Antalya'daki muz paylaşımına yeni video eklendi",
-   "dosya": "20261213-pasinyandan-antalyadaki-muz-paylasimina-yeni-video-eklendi-58ea9.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:17)"
-  },
-  {
-   "tarih": "2026-12-14T01:43:54+03:00",
-   "baslik": "Antalya'da okullarda tatil kararının kapsamı bekleniyor",
-   "kaynak": "Bölge Gündemi",
-   "kaynak_url": "https://www.bolgegundemi.com/antalya/antalyada-okullarda-tatil-kararinin-kapsami-henuz-netlesmedi-258639.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261214-antalyada-okullarda-tatil-kararinin-kapsami-bekleniyor-9ca9b.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "731a0dc9479eb373",
-    "puan": 8,
-    "gerekce": "Okul binası iç mekanını net bir şekilde gösteriyor. Haberle doğrudan ilgili ve herhangi bir ihlal içermiyor.",
-    "gorunen": "Okul koridoru ve öğrenci dolapları.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-14T01:44:11+03:00",
-   "baslik": "Antalyaspor'da Sander van de Streek belirsizliği",
-   "kaynak": "Antalyam.com",
-   "kaynak_url": "https://antalyam.com/detay/esi-acikladi-streek-yol-ayriminda",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-antalyasporda-sander-van-de-streek-belirsizligi-81b59.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T01:44:33+03:00",
-   "baslik": "Selami Şahin'in Antalya konseri iptal edildi",
-   "kaynak": "Bölge Gündemi",
-   "kaynak_url": "https://www.bolgegundemi.com/magazin/selami-sahinin-istanbul-kayseri-ve-antalya-konserleri-iptal-edildi-258050.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: resmi → resmî"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261213-selami-sahinin-antalya-konseri-iptal-edildi-be90f.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T01:44:50+03:00",
-   "baslik": "Antalya'da motosiklet tutkunları özel gereksinimli çocuklarla buluştu",
-   "dosya": "20261213-antalyada-motosiklet-tutkunlari-ozel-gereksinimli-cocuklarla-e4556.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-14T01:50:20+03:00",
-   "baslik": "Serik'te şehit yakınları ve gaziler iftar programında buluştu",
-   "kaynak": "Haber7",
-   "kaynak_url": "https://m.haber7.com/guncel/haber/2351574-serikte-sehit-aileleri-ve-gazilere-iftar",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261213-serikte-sehit-yakinlari-ve-gaziler-iftar-programinda-bulustu-f0328.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "959e9668f78d3ee8",
-    "puan": 8,
-    "gerekce": "Haberin içeriği olan toplu iftar yemeğini ve katılımcıları net bir şekilde yansıtıyor. Yerel bir iftar programı için uygun bir görsel.",
-    "gorunen": "İftar çadırında yer sofrasında yemek yiyen kalabalık bir grup insan.",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-14T01:50:35+03:00",
-   "baslik": "Antalya okullarında Yerli Malı Haftası coğrafi işaret temasıyla kutlanıyor",
-   "dosya": "20261213-antalya-okullarinda-yerli-mali-haftasi-cografi-isaret-76050.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:47)"
-  },
-  {
-   "tarih": "2026-12-14T01:50:35+03:00",
-   "baslik": "Milletvekili Aliye Coşar'dan cezaevi kapasitesi soruları",
-   "dosya": "20261213-milletvekili-aliye-cosardan-cezaevi-kapasitesi-sorulari-8a2f7.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-14T01:50:35+03:00",
    "baslik": "Wizz Air'den Antalya'ya uçuş artışı kararı",
@@ -12337,6 +12219,137 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 02:52)"
+  },
+  {
+   "tarih": "2026-12-15T23:21:13+03:00",
+   "baslik": "Alanya'da üreticiler maliyet artışları nedeniyle zor günler geçiriyor",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanyada-uretici-darbogazda-ciftci-uretimden-cekiliyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261215-alanyada-ureticiler-maliyet-artislari-nedeniyle-zor-gunler-6109b.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "f348d87747989594",
+    "puan": 8,
+    "gerekce": "Üretim ve hasat sürecini yansıttığı için haberle oldukça uyumlu ve somut bir görsel.",
+    "gorunen": "Ahşap kasalarda hasat edilmiş avokadolar.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-15T23:21:33+03:00",
+   "baslik": "Antalya'da 25 ressamdan Türkan Saylan'a sanatla vefa",
+   "kaynak": "Antalya3T",
+   "kaynak_url": "https://www.antalyabihaber.com/25-ressamdan-turkan-saylana-sanatla-vefa",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: yağlıboya → yağlı boya"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-antalyada-25-ressamdan-turkan-saylana-sanatla-vefa-be738.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-15T23:21:50+03:00",
+   "baslik": "Antalyaspor'da 58 milyon liralık haciz şoku",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyasporda-58-milyonluk-haciz-krizi-60-eski-yoneticiye-borc-faturasi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-antalyasporda-58-milyon-liralik-haciz-soku-e1650.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-15T23:22:08+03:00",
+   "baslik": "Antalya'da yanlış teşhis davasında hastaneye tazminat cezası",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/kalp-krizi-geciren-hastayi-taburcu-eden-hastaneye-tazminat-cezasi/579411/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261215-antalyada-yanlis-teshis-davasinda-hastaneye-tazminat-cezasi-823ee.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "4f9bab9eafe6b72e",
+    "puan": 7,
+    "gerekce": "Hastaneyi temsil eden uygun bir görsel ancak dış görünüş değil iç mekan koridorudur. Brief'teki 'hastane binası' beklentisini kısmen karşılar.",
+    "gorunen": "Modern bir hastane koridoru.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-15T23:22:20+03:00",
+   "baslik": "Antalyaspor sezonun ilk yarısını Batman'da kapatıyor",
+   "kaynak": "Batman Rehber Gazetesi",
+   "kaynak_url": "https://batmanrehbergazetesi.com/batman-petrolspor-son-macta-evinde-antalyaspor-ile-karsilasacak-mac-yine-1330da",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-antalyaspor-sezonun-ilk-yarisini-batmanda-kapatiyor-16d65.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-15T23:22:48+03:00",
+   "baslik": "Alanya'da bir profesör hakkında görevden uzaklaştırma kararı",
+   "dosya": "20261215-alanyada-bir-profesor-hakkinda-gorevden-uzaklastirma-karari-2c3c7.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:21)"
+  },
+  {
+   "tarih": "2026-12-15T23:22:48+03:00",
+   "baslik": "Antalya'da seralarda plastik ip yerine pamuk ipi dönemi başlatılıyor",
+   "dosya": "20261215-antalyada-seralarda-plastik-ip-yerine-pamuk-ipi-donemi-5625d.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-15T23:22:48+03:00",
+   "baslik": "Muratpaşa'daki Kızılarık Mahallesi'nde mülkiyet sorunu çözüldü",
+   "dosya": "20261215-muratpasadaki-kizilarik-mahallesinde-mulkiyet-sorunu-cozuldu-7bd1d.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:20)"
   }
  ]
 }

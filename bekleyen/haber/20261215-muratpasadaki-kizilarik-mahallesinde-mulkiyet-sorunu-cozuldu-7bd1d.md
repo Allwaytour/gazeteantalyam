@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-kizilarikta-3-yillik-direnis-kazandi-halk-davul-zurnayla-kutladi/391469
 bekleme:
   ilk: '2026-12-15T21:20:57+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T23:20:57+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T03:20:57+03:00'
   brief:
     ana_konu: Kızılarık Mahallesi'nde mülkiyet sorununun çözülmesinin ardından mahallelinin kutlama yapması.
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - mahalleli kutlama
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797357146
 ---
 Antalya'nın Muratpaşa ilçesine bağlı Kızılarık Mahallesi'nde yaşayan vatandaşların, evlerine gelen yıkım tebligatları sonrası başlattığı uzun soluklu barınma hakkı mücadelesi mutlu sona ulaştı. Yaklaşık 100 yıl önce kurulan mahalledeki 400 haneyi ilgilendiren mülkiyet uyuşmazlığı, Vakıflar Genel Müdürlüğü, Milli Emlak Genel Müdürlüğü ve ilgili bakanlıkların yürüttüğü görüşmeler neticesinde çözüme kavuşturuldu.
