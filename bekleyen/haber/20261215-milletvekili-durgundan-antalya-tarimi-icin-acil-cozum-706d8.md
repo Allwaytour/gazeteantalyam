@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/mhp-milletvekili-butce-gorusmelerinde-antalyanin-tarimdaki-rolune-dikkat-cekti-ekonomi-ve-gidada-antalya-vazgecilmez
 bekleme:
   ilk: '2026-12-15T22:22:39+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T00:22:39+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T04:22:39+03:00'
   brief:
     ana_konu: Milletvekili Hilmi Durgun'un meclis konuşması
     olmasi_gereken:
@@ -68,7 +68,7 @@ bekleme:
     - Hilmi Durgun
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797328380
 ---
 Milliyetçi Hareket Partisi (MHP) Antalya Milletvekili Hilmi Durgun, Türkiye Büyük Millet Meclisi Genel Kurulu'nda Tarım ve Orman Bakanlığı'nın 2027 yılı bütçe görüşmeleri sırasında söz aldı. Tarımın bir milli güvenlik meselesi olduğunu belirten Durgun, Türkiye'nin örtü altı üretim merkezi olan Antalya'nın gıda arz güvenliği açısından vazgeçilmez bir role sahip olduğunu ifade etti. Kumluca'dan Kaş'a, Aksu'dan Gazipaşa'ya kadar geniş bir coğrafyada üreticilerin artan maliyetlere rağmen üretime devam ettiğini vurgulayan Durgun, portakal, mandalina, limon ve nar gibi ürünlerin düşük fiyatlar nedeniyle dalında kalmasına dikkat çekti.

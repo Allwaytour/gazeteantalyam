@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/insaat-muhendislerine-15-yeni-sozlesme-hangi-haklar-tanindi/391467
 bekleme:
   ilk: '2026-12-15T22:21:51+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T00:21:51+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T04:21:51+03:00'
   brief:
     ana_konu: İnşaat mühendisleri için hazırlanan yeni tip sözleşmelerin duyurulması.
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - proje dosyası
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: 'seçilen görsel indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g1b596c33bc01bf8c668e3e11b017083ffd93d3f427a4182868546dd707fe89dc466925a1548f394cd76d7ceb896cccc73f1bf'
   kaynak_ts: 1797352837
 ---
 TMMOB İnşaat Mühendisleri Odası (İMO), inşaat mühendislerinin çalışma hayatındaki belirsizlikleri gidermek ve hak kayıplarının önüne geçmek için hazırladığı 15 tip sözleşmeyi kamuoyuyla paylaştı. "Talebimiz Geleceğimiz" ve "Sözde Kalmasın, Yazılı Olsun" sloganlarıyla duyurulan sözleşme örneklerine, Oda'nın internet sitesi üzerinden erişim sağlanabiliyor.

@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/baskan-vekili-busra-ozdemir-cozecegiz-dedi-yasin-arslan-antalya-otobusle-dolsa-da-ulasim-sorunu-cozulmez/391442
 bekleme:
   ilk: '2026-12-15T22:22:09+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T00:22:09+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T04:22:09+03:00'
   brief:
     ana_konu: Antalya'da toplu taşıma sistemine yönelik tartışmalar ve otobüs yatırımları.
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - toplu taşıma
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797335460
 ---
 Antalya Büyükşehir Belediye Meclisi'nin 14 Aralık 2026 tarihli toplantısında, toplu taşıma filosuna yapılan yatırımlar ve ulaşım politikaları gündeme geldi. Meclis oturumunda, Başkan Vekili Büşra Özdemir ile YENİ Parti Grup Sözcüsü Gülen Ercan arasında otobüs alımlarının geçmişi ve sahipliği üzerine siyasi bir tartışma yaşandı. Ercan, mevcut yönetimin önceki dönem yatırımlarını kendi çalışmaları gibi sunduğunu iddia ederken, Özdemir ise göreve geldikten sonra gerçekleştirilen alımları savundu.
