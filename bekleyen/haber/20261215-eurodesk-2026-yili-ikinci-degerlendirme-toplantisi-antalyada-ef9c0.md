@@ -41,8 +41,8 @@ kaynak: Medya Midas
 kaynak_url: https://www.medyamidas.com/egitim/eurodesk-2026-yili-2-degerlendirme-toplantisi-gerceklestirildi
 bekleme:
   ilk: '2026-12-15T18:56:01+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T20:56:01+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T00:56:01+03:00'
   brief:
     ana_konu: Antalya'da gerçekleştirilen Eurodesk değerlendirme toplantısı
     olmasi_gereken:
@@ -62,7 +62,7 @@ bekleme:
     - kurum toplantısı
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797340812
 ---
 Eurodesk 2026 Yılı 2. Değerlendirme Toplantısı, Antalya'da yetkililerin katılımıyla gerçekleştirildi. Gerçekleştirilen oturumda, Eskişehir genelinde yıl boyunca hayata geçirilen faaliyetler ile gençlerin Avrupa'daki çeşitli fırsatlara erişimini kolaylaştıran çalışmalar ele alındı.

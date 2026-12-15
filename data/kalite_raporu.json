@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T19:29:10+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-05T19:59:48+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7029,49 +7016,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-15T21:20:41+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-13T20:18:35+03:00",
-   "baslik": "Antalya'da kereste fabrikasında patlama: 1 kişi hayatını kaybetti",
-   "dosya": "20261213-antalyada-kereste-fabrikasinda-patlama-1-kisi-hayatini-ab433.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:17)"
-  },
-  {
-   "tarih": "2026-12-13T20:18:35+03:00",
-   "baslik": "Milletvekili Aliye Coşar'dan cezaevi kapasitesi soruları",
-   "dosya": "20261213-milletvekili-aliye-cosardan-cezaevi-kapasitesi-sorulari-8a2f7.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:48)"
-  },
-  {
-   "tarih": "2026-12-13T20:46:36+03:00",
-   "baslik": "Alacabel geçidinde tır trafiği açıldı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/alacabelde-kar-mesaisi-suruyor-antalya-konya-yolu-acildi-mi/391307",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261213-alacabel-gecidinde-tir-trafigi-acildi-b75e3.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "a8e27be0e2531180",
-    "puan": 8,
-    "gerekce": "Alacabel geçidindeki kar yağışı ve yol durumunu başarıyla simüle eden uygun bir kış yolu karesi.",
-    "gorunen": "Yoğun kar yağışıyla kapanmış ve üzerinde tekerlek izleri bulunan virajlı yol.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-13T20:47:15+03:00",
    "baslik": "Antalya Bilim Merkezi'nde çocuklar oyun tabanlı kodlama öğreniyor",
@@ -12228,6 +12188,52 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 00:29)"
+  },
+  {
+   "tarih": "2026-12-15T21:20:57+03:00",
+   "baslik": "Muratpaşa'daki Kızılarık Mahallesi'nde mülkiyet sorunu çözüldü",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-kizilarikta-3-yillik-direnis-kazandi-halk-davul-zurnayla-kutladi/391469",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-muratpasadaki-kizilarik-mahallesinde-mulkiyet-sorunu-cozuldu-7bd1d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-15T21:21:09+03:00",
+   "baslik": "Alanya'da bir profesör hakkında görevden uzaklaştırma kararı",
+   "kaynak": "Manşet Alanya",
+   "kaynak_url": "https://www.mansetalanya.com/alanyada-mhrs-iddialari-sonrasi-profesore-3-aylik-gorevden-uzaklastirma",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-alanyada-bir-profesor-hakkinda-gorevden-uzaklastirma-karari-2c3c7.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-15T21:21:28+03:00",
+   "baslik": "Eurodesk 2026 yılı ikinci değerlendirme toplantısı Antalya'da yapıldı",
+   "dosya": "20261215-eurodesk-2026-yili-ikinci-degerlendirme-toplantisi-antalyada-ef9c0.md",
+   "deneme": 1,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "bekliyor (sonraki deneme 00:56)"
   }
  ]
 }
