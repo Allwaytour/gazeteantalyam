@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T14:28:27+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-05T14:58:26+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7035,25 +7020,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-15T15:50:07+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-13T12:48:38+03:00",
-   "baslik": "Hoş Seda Korosu'ndan 10'uncu yıla özel Türk sanat müziği konseri",
-   "dosya": "20261212-hos-seda-korosundan-10uncu-yila-ozel-turk-sanat-muzigi-99589.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 15:55)"
-  },
-  {
-   "tarih": "2026-12-13T12:48:38+03:00",
-   "baslik": "Antalya'da 11 aylık turist sayısı 15,6 milyonu aştı",
-   "dosya": "20261213-antalyada-11-aylik-turist-sayisi-15-6-milyonu-asti-ab60d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 16:46)"
-  },
   {
    "tarih": "2026-12-13T13:17:56+03:00",
    "baslik": "Antalya'da yağmur sonrası Beydağları ve deniz manzarası görüntülendi",
@@ -12206,6 +12190,54 @@
    "deneme": 1,
    "sonuc": "seçildi (8/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-15T15:52:14+03:00",
+   "baslik": "Alanya'daki tropikal meyve üreticileri için ithalat düzenlemesi çağrısı",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanyadan-getirip-gundeme-tasidi-muz-ve-avokado-cagrisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261215-alanyadaki-tropikal-meyve-ureticileri-icin-ithalat-d15d0.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "265315fffc844854",
+    "puan": 8,
+    "gerekce": "Brief'te istenen avokado ve muzu açıkça gösteriyor, tropikal meyve üretimi haberine görsel olarak çok uygun.",
+    "gorunen": "Tezgahta sergilenen avokado, muz ve çeşitli taze meyveler.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-15T15:52:34+03:00",
+   "baslik": "Antalya'daki maden ve GES projeleri Türkiye Büyük Millet Meclisi'ne taşındı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyanin-dogasi-icin-alarm-maden-ve-ges-projeleri-tbmmde/391445",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261215-antalyadaki-maden-ve-ges-projeleri-turkiye-buyuk-millet-c397a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "512bc06f1c97a816",
+    "puan": 8,
+    "gerekce": "Antalya'nın doğa ve orman yapısını net şekilde yansıtıyor, maden projelerinin tartışıldığı bölgeyi temsil edebilir.",
+    "gorunen": "Antalya sahil şeridi, ormanlık tepeler ve deniz manzarası",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
