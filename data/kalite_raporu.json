@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T10:28:12+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-05T10:58:16+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7027,33 +7014,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-15T11:49:41+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 2,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-13T06:46:42+03:00",
-   "baslik": "Kemer belediye başkanı Necati Topaloğlu'nun AK Parti'ye geçeceği öne sürüldü",
-   "dosya": "20261212-kemer-belediye-baskani-necati-topaloglunun-ak-partiye-bbec0.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-13T07:15:36+03:00",
-   "baslik": "İMO Antalya Şubesi kuruluş yıl dönümünü ve meslek çınarlarını kutladı",
-   "dosya": "20261213-imo-antalya-subesi-kurulus-yil-donumunu-ve-meslek-223ed.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 13:15)"
-  },
-  {
-   "tarih": "2026-12-13T07:45:49+03:00",
-   "baslik": "Kemerli yıldız kız basketbolcular il üçüncüsü oldu",
-   "dosya": "20261212-kemerli-yildiz-kiz-basketbolcular-il-ucuncusu-oldu-d9873.md",
-   "deneme": 3,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-13T08:15:35+03:00",
    "baslik": "Antalya'da gecelik turizm geliri 107 dolara yükseldi",
@@ -12149,6 +12127,46 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-15T11:50:10+03:00",
+   "baslik": "Kaş'taki mermer ocağı projesi Meclis gündeminde",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/siyaset/aliye-cosardan-kasta-3-bin-319-agac-tehlikede-mermer-ocagi-projesi-meclis-gundeminde/391419",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261215-kastaki-mermer-ocagi-projesi-meclis-gundeminde-b9eeb.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "3c2cf05ff777d503",
+    "puan": 8,
+    "gerekce": "Brief'te istenen çam ormanı ve dağ manzarası unsurlarını başarıyla karşılıyor, okuru yanıltmıyor.",
+    "gorunen": "Çam ağaçları arasından görünen dağ ve orman manzarası",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-15T11:51:11+03:00",
+   "baslik": "Manavgat'ta katı atık ücretlerine yargı engeli",
+   "dosya": "20261214-manavgatta-kati-atik-ucretlerine-yargi-engeli-2f1eb.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-15T11:51:11+03:00",
+   "baslik": "Turkcell Süper Kupa finali Antalya'da oynanacak",
+   "dosya": "20261214-turkcell-super-kupa-finali-antalyada-oynanacak-22fb6.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
