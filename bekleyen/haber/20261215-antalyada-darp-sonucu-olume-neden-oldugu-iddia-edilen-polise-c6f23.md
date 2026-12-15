@@ -42,8 +42,8 @@ kaynak: DHA | Demirören Haber Ajansı
 kaynak_url: https://www.dha.com.tr/yerel-haberler/antalya/darp-sonucu-olume-neden-oldugu-ileri-surulen-po-3001343
 bekleme:
   ilk: '2026-12-15T21:53:10+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T23:53:10+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T03:53:10+03:00'
   brief:
     ana_konu: Darp sonucu ölüm iddiasıyla açılan dava
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - Antalya Adliyesi
     tarihi_haber: false
     hassas: true
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797345854
 ---
 Antalya'da 25 Nisan tarihinde yaşanan olayda, hakkında yakalama kararı bulunan Emre Çakıl, Konyaaltı ilçesinde polis ekipleri tarafından gözaltına alınmak istendiği sırada yaşanan arbede sonrası hastaneye kaldırılmıştı. Beyin kanaması teşhisiyle tedavi altına alınan 24 yaşındaki Çakıl, bir ay süren yaşam mücadelesini 24 Mayıs'ta kaybetti. Olayla ilgili başlatılan soruşturma kapsamında, çevredeki bir iş yerinin güvenlik kamerasına yansıyan görüntüler dosyaya girdi.

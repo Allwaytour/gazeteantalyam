@@ -43,8 +43,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanya-turizminde-iki-farkli-tablo-almanlar-rekor-kiriyor-kucuk-oteller-alarm-veriyor
 bekleme:
   ilk: '2026-12-15T17:54:35+03:00'
-  deneme: 1
-  sonraki: '2026-12-15T23:54:35+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T05:54:35+03:00'
   brief:
     ana_konu: Alanya turizm sezonu ve otellerin durumu
     olmasi_gereken:

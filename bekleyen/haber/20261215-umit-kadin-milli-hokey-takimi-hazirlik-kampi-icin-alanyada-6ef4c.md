@@ -42,8 +42,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/avrupa-sampiyonasi-oncesi-alanyada-milli-heyecan
 bekleme:
   ilk: '2026-12-15T21:54:56+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T23:54:56+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T03:54:56+03:00'
   brief:
     ana_konu: Ümit Kadın Milli Hokey Takımı'nın Alanya'daki hazırlık kampı
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - kadın hokey takımı
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797328500
 ---
 Polonya'nın Gniezno kentinde 15-17 Ocak 2027 tarihleri arasında düzenlenecek olan Avrupa Şampiyonası'na hazırlanan Ümit Kadın Milli Hokey Takımı, kamp çalışmaları için Alanya'yı tercih etti. Şampiyona öncesi form durumlarını en üst seviyeye çıkarmayı hedefleyen ay-yıldızlı ekip, Alanya'daki spor tesislerinde yoğun bir hazırlık programı uygulayacak.

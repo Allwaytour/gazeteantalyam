@@ -40,8 +40,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-emre-cakilin-olumune-iliskin-iddianame-kabul-edildi-polise-vurma-diye-yalvarmis/391457
 bekleme:
   ilk: '2026-12-15T17:51:06+03:00'
-  deneme: 1
-  sonraki: '2026-12-15T23:51:06+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T05:51:06+03:00'
   brief:
     ana_konu: Emre Çakıl'ın ölümüne ilişkin açılan davanın iddianamesinin kabul edilmesi
     olmasi_gereken:
@@ -59,7 +59,7 @@ bekleme:
     - Antalya Adliyesi
     tarihi_haber: false
     hassas: true
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797345806
 ---
 Antalya'nın Konyaaltı ilçesinde polis ekiplerinin müdahalesi sonrasında hastanede yaşamını yitiren Emre Çakıl'ın ölümüne ilişkin adli süreç ilerliyor. Nisan ayında yaşanan olayda, tehlikeli şerit değiştirdiği gerekçesiyle durdurulan araçtan inerek kaçan ve sahil bandındaki tuvalette yakalanan Çakıl, ekip aracına götürüldüğü sırada fenalaşmıştı. Hastanede tedavi altına alınan genç, bir aylık yaşam mücadelesini kaybederek vefat etmişti.

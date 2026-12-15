@@ -43,8 +43,8 @@ kaynak: Nehir Haber
 kaynak_url: https://www.nehir.net/manavgat-son-dakika-haberleri/manavgat-devlet-hastanesi-nde-esra-ozdemir-in-sozlesmesi-uzatildi-27248918
 bekleme:
   ilk: '2026-12-15T21:52:57+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T23:52:57+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T03:52:57+03:00'
   brief:
     ana_konu: Manavgat Devlet Hastanesi'nde idari sözleşme yenilenmesi
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - hastane binası
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797353685
 ---
 Manavgat Devlet Hastanesi yönetiminde görev değişikliği ve sözleşme süreçlerine ilişkin yeni bir açıklama yapıldı. Hastane yönetimi tarafından paylaşılan bilgilere göre, İdari ve Mali Hizmetler Müdürü Esra Özdemir ile yola devam etme kararı alındı.
