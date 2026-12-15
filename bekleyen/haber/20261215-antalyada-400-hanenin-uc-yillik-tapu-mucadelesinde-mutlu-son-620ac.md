@@ -43,8 +43,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyada-3-yildir-yikim-korkusuyla-yasayan-mahallede-tarihi-gelisme
 bekleme:
   ilk: '2026-12-15T20:51:02+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T22:51:02+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T02:51:02+03:00'
   brief:
     ana_konu: Mahalle sakinlerinin tapu sorunlarının çözüme kavuşturulması.
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - mahalle sakinleri
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797355980
 ---
 Antalya'da yaklaşık 100 yıl önce kurulan ve üç yıldır yıkım endişesiyle gündeme gelen mahallede, barınma hakkı mücadelesi olumlu bir noktaya ulaştı. Tahtacı Türkmen Alevileri tarafından kurulan bölgedeki 400 hane ile Sadrazam Kuyucu Murat Paşa Bin Abdüsselam Vakfı arasında süregelen anlaşmazlık, ilgili bakanlıklar ve genel müdürlüklerin uzlaşmasıyla çözüme kavuştu. 4706 sayılı yasa kapsamında mahalle sakinlerinin arsalarını ve evlerini satın alabilmelerinin önü açıldı.

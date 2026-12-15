@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T20:58:52+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-12-05T21:28:56+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7031,94 +7016,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-15T22:50:48+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-13T23:16:38+03:00",
-   "baslik": "Menderes Türel'den Melih Gökçek'in su indirimi uyarısı anısı",
-   "dosya": "20261213-menderes-turelden-melih-gokcekin-su-indirimi-uyarisi-anisi-6fc6c.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:47)"
-  },
-  {
-   "tarih": "2026-12-13T23:47:04+03:00",
-   "baslik": "Wizz Air'den Antalya'ya uçuş artışı kararı",
-   "kaynak": "Haber Antalya",
-   "kaynak_url": "https://www.haberantalya.com/wizz-airdan-antalya-hamlesi-avrupadan-ucuslar-artiyor/535000",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261213-wizz-airden-antalyaya-ucus-artisi-karari-36e71.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-13T23:47:28+03:00",
-   "baslik": "Antalya'da yaşayan malatyalılardan memleketle bağları koparmama çağrısı",
-   "dosya": "20261213-antalyada-yasayan-malatyalilardan-memleketle-baglari-000dc.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:17)"
-  },
-  {
-   "tarih": "2026-12-13T23:47:28+03:00",
-   "baslik": "Antalya'nın tanınan karikatüristi Bahadır Yıldırım hayatını kaybetti",
-   "dosya": "20261213-antalyanin-taninan-karikaturisti-bahadir-yildirim-hayatini-71d15.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:47)"
-  },
-  {
-   "tarih": "2026-12-13T23:47:28+03:00",
-   "baslik": "Muratpaşa'da Yerli Malı Haftası paneli düzenlendi",
-   "dosya": "20261213-muratpasada-yerli-mali-haftasi-paneli-duzenlendi-9d144.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-13T23:47:28+03:00",
-   "baslik": "Topçu Yüzbaşı Mustafa Ertuğrul Aker Kemer'de anıldı",
-   "dosya": "20261213-topcu-yuzbasi-mustafa-ertugrul-aker-kemerde-anildi-a3eba.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:46)"
-  },
-  {
-   "tarih": "2026-12-14T00:46:45+03:00",
-   "baslik": "Antalya Devlet Opera ve Balesi'nden yeni çocuk oyunu prömiyeri",
-   "dosya": "20261213-antalya-devlet-opera-ve-balesinden-yeni-cocuk-oyunu-6d5b2.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 06:46)"
-  },
-  {
-   "tarih": "2026-12-14T01:18:04+03:00",
-   "baslik": "Korkuteli'nde mantar hasadı öncesi sıkı denetim",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/turkiyenin-mantar-deposunda-siki-denetim-korkutelinde-hasat-oncesi-hareketlilik",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
-   },
-   "dosya": "karantina/haber/20261213-korkutelinde-mantar-hasadi-oncesi-siki-denetim-d1174.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-12-14T01:18:09+03:00",
    "baslik": "Paşinyan'dan Antalya'daki muz paylaşımına yeni video eklendi",
@@ -12297,6 +12212,131 @@
    "deneme": 1,
    "sonuc": "adayların hepsi elendi (tekrar/indirme)",
    "durum": "bekliyor (sonraki deneme 02:22)"
+  },
+  {
+   "tarih": "2026-12-15T22:51:03+03:00",
+   "baslik": "Gazipaşa'da FSRU projesi için halk bilgilendirme toplantısı yapılacak",
+   "kaynak": "Alanya Gazetesi",
+   "kaynak_url": "https://www.alanyagazetesi.com.tr/gazipasa-da-doga-ve-ormanlar-icin-kritik-gun-fsru-projesine-karsi-halk-bulusuyor-4514",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: ; → ,"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261215-gazipasada-fsru-projesi-icin-halk-bilgilendirme-toplantisi-fa1d1.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "d3a2e710ddf0169e",
+    "puan": 9,
+    "gerekce": "Bilgilendirme toplantısı konseptini en iyi yansıtan görsel. Bir konuşmacı ve dinleyici kitlesi (kısmen) vurgulanmış.",
+    "gorunen": "Bir sunum yapan, konuşma yapan kişi.",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-15T22:51:54+03:00",
+   "baslik": "Akseki'de hafif şiddetli deprem",
+   "kaynak": "Lider Gazete",
+   "kaynak_url": "https://www.lidergazete.com/antalya-gunlugu/antalyada-deprem-aksekide-21-buyuklugunde-sarsinti/266502",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-aksekide-hafif-siddetli-deprem-6e1d8.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-15T22:52:15+03:00",
+   "baslik": "Antalya'da tırın altında kalan kişi itfaiye ekiplerince kurtarıldı",
+   "kaynak": "Haber Antalya",
+   "kaynak_url": "https://www.haberantalya.com/antalyada-tirin-altinda-kalan-adam-hava-yastigiyla-kurtarildi/535118",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Elcin → Elçin",
+     "metin: Elcin → Elçin",
+     "metin: Elcin → Elçin",
+     "metin: Elcin → Elçin"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-antalyada-tirin-altinda-kalan-kisi-itfaiye-ekiplerince-2c6cf.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-15T22:52:37+03:00",
+   "baslik": "Maydanoz alırken dikkat: Zehirli otlar sofralara karışabiliyor",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/birkac-yapragi-bile-tehlikeli-olabilir-maydanoz-demetlerine-dikkat/579426/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261215-maydanoz-alirken-dikkat-zehirli-otlar-sofralara-13226.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "cc612ad368fb6a9f",
+    "puan": 9,
+    "gerekce": "Haberin ana konusu olan taze maydanoz demetini net ve sade bir şekilde gösteriyor. Brief ile tam uyumlu.",
+    "gorunen": "Beyaz arka plan üzerinde taze kıvırcık maydanoz demeti.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-15T22:53:01+03:00",
+   "baslik": "Alexandra Stan yeni yıl galası için Antalya'ya geliyor",
+   "dosya": "20261215-alexandra-stan-yeni-yil-galasi-icin-antalyaya-geliyor-2885c.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:51)"
+  },
+  {
+   "tarih": "2026-12-15T22:53:01+03:00",
+   "baslik": "Antalya'da 400 hanenin üç yıllık tapu mücadelesinde mutlu son",
+   "dosya": "20261215-antalyada-400-hanenin-uc-yillik-tapu-mucadelesinde-mutlu-son-620ac.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:51)"
+  },
+  {
+   "tarih": "2026-12-15T22:53:01+03:00",
+   "baslik": "Antalyaspor ilk devrenin son maçında Petrolspor'a konuk olacak",
+   "dosya": "20261215-antalyaspor-ilk-devrenin-son-macinda-petrolspora-konuk-462a2.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:26)"
+  },
+  {
+   "tarih": "2026-12-15T22:53:01+03:00",
+   "baslik": "Serik'te iki ayrı acı olay: Yangın ve dere faciası",
+   "dosya": "20261215-serikte-iki-ayri-aci-olay-yangin-ve-dere-faciasi-345c6.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:52)"
   }
  ]
 }

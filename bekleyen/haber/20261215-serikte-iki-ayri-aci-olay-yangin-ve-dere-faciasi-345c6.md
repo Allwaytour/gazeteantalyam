@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-pes-pese-iki-aci-olay-yanginda-2-cocuk-oldu-derede-1-cocuk-araniyor/391468
 bekleme:
   ilk: '2026-12-15T20:52:02+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T22:52:02+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T02:52:02+03:00'
   brief:
     ana_konu: Serik'te meydana gelen yangın ve dere faciası sonrası yürütülen çalışmalar.
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - jandarma aracı
     tarihi_haber: false
     hassas: true
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797355810
 ---
 Antalya'nın Serik ilçesine bağlı Töngüşlü Mahallesi'nde iki katlı prefabrik bir evde henüz belirlenemeyen bir nedenle yangın çıktı. İhbar üzerine bölgeye sevk edilen itfaiye ekipleri, yaklaşık 30 dakikalık müdahalenin ardından alevleri kontrol altına alarak söndürdü. Ekiplerin evde yaptığı incelemelerde, yaşları 2 ile 6 arasında değişen iki çocuğun hayatını kaybettiği belirlendi. Jandarma ekipleri yangının çıkış nedenine ilişkin soruşturma başlattı.
