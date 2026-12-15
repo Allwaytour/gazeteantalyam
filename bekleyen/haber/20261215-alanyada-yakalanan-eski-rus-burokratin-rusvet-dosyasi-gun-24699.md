@@ -42,8 +42,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-yaka-paca-yakalanmisti-eski-rus-bakanin-krili-rusvet-gecmisi-ortaya-cikti
 bekleme:
   ilk: '2026-12-15T19:51:36+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T21:51:36+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T01:51:36+03:00'
   brief:
     ana_konu: Uluslararası aranan Vadim Saburov'un Alanya'da yakalanması
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - gözaltı
     tarihi_haber: false
     hassas: true
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797348240
 ---
 Rusya'da hakkında uluslararası arama kararı bulunan ve Milli İstihbarat Teşkilatı ile emniyet ekiplerinin ortak çalışmasıyla Alanya'da yakalanan Vadim Saburov'un yargı süreci gündemdeki yerini koruyor. Habarovsk Bölgesi'nde doğal kaynaklar ve tarımdan sorumlu başbakan yardımcısı olarak görev yaptığı dönemde yolsuzlukla suçlanan Saburov'un, orman arazilerinin kiralanması ihalelerinde avantaj sağlama karşılığında rüşvet aldığı tespit edildi.

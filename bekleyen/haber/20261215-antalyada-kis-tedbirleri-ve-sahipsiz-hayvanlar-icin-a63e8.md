@@ -45,8 +45,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyada-kis-tedbirleri-ve-sahipsiz-hayvanlar-masaya-yatirildi
 bekleme:
   ilk: '2026-12-15T19:21:48+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T21:21:48+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T01:21:48+03:00'
   brief:
     ana_konu: Antalya'da kış trafik tedbirleri ve hayvan koruma kurulu toplantısı
     olmasi_gereken:
@@ -67,7 +67,7 @@ bekleme:
     - Antalya Valiliği toplantı
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797350400
 ---
 Antalya'da kış mevsiminin getirdiği olumsuz hava koşullarına karşı hazırlıklar hız kesmeden devam ediyor. Antalya Valisi Hulusi Şahin, Antalya Büyükşehir Belediye Başkan Vekili Büşra Özdemir ve İl Emniyet Müdürü Dr. Sabit Akın Zaimoğlu, ilgili kurum temsilcileriyle bir araya gelerek iki önemli başlığı değerlendirdi. Kış Mevsimi Trafik Tedbirleri Toplantısı ve İl Hayvanları Koruma Kurulu Toplantısı kapsamında, kentin kış aylarındaki güvenliği ve sahipsiz hayvanların refahı için atılacak adımlar görüşüldü.

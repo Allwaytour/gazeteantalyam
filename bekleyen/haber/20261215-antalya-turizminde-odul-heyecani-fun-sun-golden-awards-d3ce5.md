@@ -42,8 +42,8 @@ kaynak: Turizm Ajansı
 kaynak_url: https://www.turizmajansi.com/haber/fun-sun-yilin-en-basarili-50-seyahat-acentesini-odullendiriyor-h75109
 bekleme:
   ilk: '2026-12-15T19:22:40+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T21:22:40+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T01:22:40+03:00'
   brief:
     ana_konu: Turizm sektörü ödül töreni ve acente buluşması
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - turizm sektörü toplantısı
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797340560
 ---
 Turizm sektörünün önemli organizasyonlarından biri olan Fun&Sun Golden Awards, bu yıl da uluslararası katılımla Antalya'da gerçekleştirilecek. Rusya ve Belarus'tan gelecek seyahat acentesi temsilcilerinin katılımıyla düzenlenecek etkinlik, 25-29 Aralık tarihleri arasında Cornelia Diamond Golf Resort & Spa'da yapılacak. Program kapsamında otel temsilcileri ile seyahat acenteleri bir araya gelerek yeni ticari bağlantılar kurma imkanı bulacak.

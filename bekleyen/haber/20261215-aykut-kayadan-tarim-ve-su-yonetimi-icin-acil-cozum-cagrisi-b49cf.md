@@ -42,8 +42,8 @@ kaynak: Avrupa Gazete
 kaynak_url: https://www.avrupagazete.co.uk/yeni-parti-antalya-milletvekili-aykut-kaya-yerli-urunlerimize-ve-ureticilerimize-sahip-cikmanizi-talep-ediyoruz
 bekleme:
   ilk: '2026-12-15T19:55:00+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T21:55:00+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T01:55:00+03:00'
   brief:
     ana_konu: Aykut Kaya'nın TBMM'deki konuşması
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - TBMM Genel Kurulu
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797340279
 ---
 Yeni Parti Antalya Milletvekili Aykut Kaya, TBMM Genel Kurulu'nda Tarım ve Orman Bakanlığı'nın bütçesi üzerine yaptığı konuşmada Antalya'nın tarım ve su altyapısındaki sorunlarına dikkat çekti. Kaya, özellikle orman kadastrosu nedeniyle arazilerinde mağduriyet yaşayan vatandaşların sorunlarını dile getirerek, bu arazilerin hakkaniyetli bir inceleme sonrası vatandaşlara devredilmesi için yasal düzenleme çağrısında bulundu.
