@@ -41,8 +41,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/seralarda-plastik-ip-yerine-pamuk-ipi-donemi
 bekleme:
   ilk: '2026-12-15T11:21:10+03:00'
-  deneme: 1
-  sonraki: '2026-12-15T17:21:10+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T23:21:10+03:00'
   brief:
     ana_konu: Serada pamuk esaslı biyobozunur ip kullanımı ve tarımsal üretim çalışmaları
     olmasi_gereken:
