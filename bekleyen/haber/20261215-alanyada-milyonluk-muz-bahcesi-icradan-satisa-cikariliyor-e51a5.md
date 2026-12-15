@@ -41,8 +41,8 @@ kaynak: www.mansetalanya.com
 kaynak_url: https://www.mansetalanya.com/alanyada-627-milyon-tllik-muz-bahcesi-satisa-cikiyor
 bekleme:
   ilk: '2026-12-15T13:54:05+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T15:54:05+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T19:54:05+03:00'
   brief:
     ana_konu: Alanya'da muz bahçesinin satışa çıkarılması
     olmasi_gereken:
@@ -62,7 +62,7 @@ bekleme:
     - Alanya muz
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797330660
 ---
 Alanya'da bulunan değerli bir tarım arazisi yargı yoluyla yeni sahibini bekliyor. İlgili mahkemenin satış memurluğu tarafından paylaşılan duyuruya göre, Uğrak Mahallesi sınırları içerisinde yer alan 220 ada 3 numaralı parseldeki arazi için ihale süreci başlatıldı.

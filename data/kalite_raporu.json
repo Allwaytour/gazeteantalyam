@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T15:28:36+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.33,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-05T15:58:34+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7036,113 +7021,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.33,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-15T16:50:21+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-13T14:17:00+03:00",
-   "baslik": "Antalya'da kereste fabrikasında patlama: 1 kişi hayatını kaybetti",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/1-kisinin-hayatini-kaybetmisti-o-kereste-fabrikasindaki-patlama-ani-guvenlik-kamerasinda",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261213-antalyada-kereste-fabrikasinda-patlama-1-kisi-hayatini-ab433.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-13T14:46:09+03:00",
-   "baslik": "Forum X'ten Antalya için ortak akıl ve bağımsız düşünce vurgusu",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/forum-x-baskani-haciarifoglu-platformun-hedeflerini-anlatti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "etiket: Mehmet Haciarifoğlu → Mehmet Hacıarifoğlu"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261213-forum-xten-antalya-icin-ortak-akil-ve-bagimsiz-dusunce-5e35a.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-13T14:46:46+03:00",
-   "baslik": "Kira-Der'den barınma mücadelesi verenler için yeni proje",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/kira-derden-askida-kira-odemesi-projesi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261213-kira-derden-barinma-mucadelesi-verenler-icin-yeni-proje-495ed.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "e3bed8c11c6ebc3a",
-    "puan": 8,
-    "gerekce": "Brief'te istenen konut binası ve apartman tanımına oldukça uygun, net bir dış cephe fotoğrafı.",
-    "gorunen": "Gündüz vakti açık mavi gökyüzü altında duran çok katlı standart bir konut apartmanı.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-13T15:15:57+03:00",
-   "baslik": "Antalya taksi yolculuklarında bahşiş bırakma alışkanlığında ilk sırada yer aldı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/bahsis-birakmada-antalya-ilk-sirada/391283",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261213-antalya-taksi-yolculuklarinda-bahsis-birakma-aliskanliginda-d78af.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-13T15:16:35+03:00",
-   "baslik": "Antalya Büyükşehir Belediyesi Futbol Akademisi kış dönemi kayıtları başlıyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/spor/antalya-buyuksehir-belediyesi-ucretsiz-futbol-akademisi-kis-donemi-kayitlari-basliyor/391282",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261213-antalya-buyuksehir-belediyesi-futbol-akademisi-kis-donemi-086a1.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-13T15:16:47+03:00",
    "baslik": "Dağ'dan Ankara'da dayanışma ve vefa vurgusu",
@@ -12216,6 +12110,78 @@
    "tarih": "2026-12-15T16:26:19+03:00",
    "baslik": "Antalyaspor'un eski başkanı Mustafa Yılmaz'dan borç tebligatı açıklaması",
    "dosya": "20261215-antalyasporun-eski-baskani-mustafa-yilmazdan-borc-tebligati-c6708.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:22)"
+  },
+  {
+   "tarih": "2026-12-15T16:51:44+03:00",
+   "baslik": "Alexandra Stan yeni yıl galası için Antalya'ya geliyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/alexandra-stan-galatasaray-galasi-icin-yeniden-antalyada/391450",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-alexandra-stan-yeni-yil-galasi-icin-antalyaya-geliyor-2885c.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-15T16:52:52+03:00",
+   "baslik": "Antalya emniyetinin haftalık asayiş bilançosu açıklandı",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/antalyada-1-haftada-261-kisi-tutuklandi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261215-antalya-emniyetinin-haftalik-asayis-bilancosu-aciklandi-21d12.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-15T16:53:01+03:00",
+   "baslik": "Alanya'da Esila bebek için zaman daralıyor",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-yasayanlar-dikkat-esila-bebek-icin-kritik-zaman",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-alanyada-esila-bebek-icin-zaman-daraliyor-52748.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-15T16:54:33+03:00",
+   "baslik": "Alanya'da milyonluk muz bahçesi icradan satışa çıkarılıyor",
+   "dosya": "20261215-alanyada-milyonluk-muz-bahcesi-icradan-satisa-cikariliyor-e51a5.md",
+   "deneme": 1,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "bekliyor (sonraki deneme 19:54)"
+  },
+  {
+   "tarih": "2026-12-15T16:54:33+03:00",
+   "baslik": "Antalya'da örtü altı tarımına öncülük eden dr. Ünal'dan sektöre katkı",
+   "dosya": "20261215-antalyada-ortu-alti-tarimina-onculuk-eden-dr-unaldan-sektore-d31e7.md",
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 20:22)"

@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-ortu-alti-oncusu-turk-tarimina-380-sebze-cesidi-kazandirdi/391437
 bekleme:
   ilk: '2026-12-15T14:22:10+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T16:22:10+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T20:22:10+03:00'
   brief:
     ana_konu: Antalya'da seracılık ve tohum ıslahı çalışmaları
     olmasi_gereken:
