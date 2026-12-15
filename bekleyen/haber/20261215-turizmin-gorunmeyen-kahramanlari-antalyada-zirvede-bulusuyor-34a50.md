@@ -43,8 +43,8 @@ kaynak: Tourism Today
 kaynak_url: https://www.tourismtoday.net/turizm-haberleri/stk/turizmin-gorunmeyen-kahramanlari-antalyada-bulusuyor-housekeeping-365-zirvesi-basliyor
 bekleme:
   ilk: '2026-12-15T12:21:51+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T14:21:51+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T18:21:51+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen otel housekeeping zirvesi
     olmasi_gereken:

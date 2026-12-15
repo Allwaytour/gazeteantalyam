@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T12:58:25+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-05T13:28:26+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7036,57 +7021,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-15T14:20:18+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-13T11:46:46+03:00",
-   "baslik": "Demre'deki mermer ocağının kapasite artışı için ÇED süreci başlatıldı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/demrede-mermer-ocagi-buyutuluyor-75-futbol-sahasi-kadar-alan-kaplayacak",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261213-demredeki-mermer-ocaginin-kapasite-artisi-icin-ced-sureci-8d8fc.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "e55e104633fc3a52",
-    "puan": 10,
-    "gerekce": "Mermer ocağı kapasite artışı haberi için görsel açıdan kusursuz bir uyum sağlıyor.",
-    "gorunen": "Dağlık yamaçta devasa basamaklı mermer ocağı ve hafriyat",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-13T11:47:54+03:00",
-   "baslik": "AK Parti Serik İlçe Yönetim Kurulu'nda yeni görevlendirme",
-   "dosya": "20261212-ak-parti-serik-ilce-yonetim-kurulunda-yeni-gorevlendirme-bc21d.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-13T11:47:54+03:00",
-   "baslik": "Antalya'da belediyelerden sokak hayvanlarına ücretsiz kısırlaştırma hizmeti",
-   "dosya": "20261213-antalyada-belediyelerden-sokak-hayvanlarina-ucretsiz-a343a.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-13T11:47:54+03:00",
-   "baslik": "Antalya'da sağanak yağış uyarısı: Şemsiyelerinizi yanınıza almayı unutmayın",
-   "dosya": "20261213-antalyada-saganak-yagis-uyarisi-semsiyelerinizi-yaniniza-a80e3.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
   {
    "tarih": "2026-12-13T12:16:40+03:00",
    "baslik": "Antalya'da COP31 ile turizm çeşitliliği ve altyapı vurgusu",
@@ -12149,6 +12101,78 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 17:29)"
+  },
+  {
+   "tarih": "2026-12-15T14:20:55+03:00",
+   "baslik": "Alanya'da elektrik faturaları için yeni tavan fiyat beklentisi",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/alanyada-elektrik-faturalarina-zam-gundemde-kimler-etkilenecek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261215-alanyada-elektrik-faturalari-icin-yeni-tavan-fiyat-18910.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "46b345b1acec11e2",
+    "puan": 8,
+    "gerekce": "Brief'teki elektrik sayacı ve enerji tüketim sayaçları tanımına birebir uyan net bir görsel.",
+    "gorunen": "İç mekanizması görünen mekanik elektrik sayacı",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-15T14:22:03+03:00",
+   "baslik": "Antalya'da örtü altı tarımına öncülük eden dr. Ünal'dan sektöre katkı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-ortu-alti-oncusu-turk-tarimina-380-sebze-cesidi-kazandirdi/391437",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Antalya'da örtü altı tarımına öncülük eden Dr. Ünal'dan sektöre katkı → Antalya'da örtü altı tarımına öncülük eden dr. Ünal'dan sektöre katkı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-antalyada-ortu-alti-tarimina-onculuk-eden-dr-unaldan-sektore-d31e7.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-15T14:22:32+03:00",
+   "baslik": "Antalyaspor'un eski başkanı Mustafa Yılmaz'dan borç tebligatı açıklaması",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyasporda-19-milyon-tllik-tebligat-mustafa-yilmazdan-flas-aciklama",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-antalyasporun-eski-baskani-mustafa-yilmazdan-borc-tebligati-c6708.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-15T14:22:59+03:00",
+   "baslik": "Turizmin görünmeyen kahramanları Antalya'da zirvede buluşuyor",
+   "dosya": "20261215-turizmin-gorunmeyen-kahramanlari-antalyada-zirvede-bulusuyor-34a50.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 18:21)"
   }
  ]
 }
