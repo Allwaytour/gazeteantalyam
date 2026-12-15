@@ -42,8 +42,8 @@ kaynak: Batman Rehber Gazetesi
 kaynak_url: https://batmanrehbergazetesi.com/batman-petrolspor-son-macta-evinde-antalyaspor-ile-karsilasacak-mac-yine-1330da
 bekleme:
   ilk: '2026-12-15T23:22:42+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T01:22:42+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T05:22:42+03:00'
   brief:
     ana_konu: Antalyaspor'un Batman Petrolspor ile oynayacağı maç
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - stadyum
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797320640
 ---
 Trendyol 1. Lig'de heyecan, ilk yarının son karşılaşmalarıyla devam ediyor. Antalya temsilcisi Antalyaspor, ligin ilk devresini tamamlayacağı kritik mücadelede Batman Petrolspor'a konuk olacak. 19 Aralık 2026 Cumartesi günü Batman Şehir Stadyumu'nda oynanacak olan karşılaşma, saat 13.30'da başlayacak.

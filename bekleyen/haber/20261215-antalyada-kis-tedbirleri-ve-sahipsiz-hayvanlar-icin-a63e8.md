@@ -45,8 +45,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyada-kis-tedbirleri-ve-sahipsiz-hayvanlar-masaya-yatirildi
 bekleme:
   ilk: '2026-12-15T19:21:48+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T01:21:48+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T07:21:48+03:00'
   brief:
     ana_konu: Antalya'da kış trafik tedbirleri ve hayvan koruma kurulu toplantısı
     olmasi_gereken:

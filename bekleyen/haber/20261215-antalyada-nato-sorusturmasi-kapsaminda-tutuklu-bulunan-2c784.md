@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/nato-tutuklusu-akdeniz-universitesi-ogrencisi-deniz-tahliye-edildi/391463
 bekleme:
   ilk: '2026-12-15T19:22:05+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T01:22:05+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T07:22:05+03:00'
   brief:
     ana_konu: NATO soruşturması kapsamında tutuklu bulunan öğrencinin tahliye edilmesi
     olmasi_gereken:

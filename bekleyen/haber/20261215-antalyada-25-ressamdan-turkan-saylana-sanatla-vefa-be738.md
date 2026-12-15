@@ -43,8 +43,8 @@ kaynak: Antalya3T
 kaynak_url: https://www.antalyabihaber.com/25-ressamdan-turkan-saylana-sanatla-vefa
 bekleme:
   ilk: '2026-12-15T23:21:41+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T01:21:41+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T05:21:41+03:00'
   brief:
     ana_konu: Türkan Saylan anısına düzenlenen resim sergisi
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - sanat galerisi
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797325500
 ---
 Antalya'da Nazım Hikmet Kültür Merkezi, anlamlı bir sanat etkinliğine ev sahipliği yaptı. Çağdaş Yaşamı Destekleme Derneği (ÇYDD) Antalya Şubesi tarafından düzenlenen program kapsamında, 25 ressamın hazırladığı 30 adet yağlı boya ve akrilik çalışma sergilendi. Sergide yer alan eserler arasında Türkan Saylan'ın portrelerinin yanı sıra kadın ve genç kız temalı çalışmalar da sanatseverlerin beğenisine sunuldu.
