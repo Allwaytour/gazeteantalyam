@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T04:27:36+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-05T04:57:32+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7025,39 +7012,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-15T05:49:10+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-13T01:15:00+03:00",
-   "baslik": "İMO Antalya Şubesi kuruluş yıl dönümünü ve meslek çınarlarını kutladı",
-   "kaynak": "www.antalyabihaber.com",
-   "kaynak_url": "https://www.antalyabihaber.com/imoda-meslegin-cinarlarina-vefa",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Cumhuriyetin → Cumhuriyet'in",
-     "metin:  \n\n → \n\n"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261213-imo-antalya-subesi-kurulus-yil-donumunu-ve-meslek-223ed.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-13T01:15:18+03:00",
-   "baslik": "Antalya'nın 2027 ticaret ve sanayi vizyonu masaya yatırıldı",
-   "dosya": "20261212-antalyanin-2027-ticaret-ve-sanayi-vizyonu-masaya-yatirildi-8ce66.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 06:45)"
-  },
   {
    "tarih": "2026-12-13T01:15:18+03:00",
    "baslik": "Antgiad buluşmasında Antalya için 2028 kongre müjdesi",
@@ -12131,6 +12101,22 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-15T05:49:25+03:00",
+   "baslik": "İbradı'da çeyrek asırdır atıl duran otel turizme açılıyor",
+   "dosya": "20261214-ibradida-ceyrek-asirdir-atil-duran-otel-turizme-aciliyor-ff4ef.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-15T05:49:25+03:00",
+   "baslik": "Turkcell Süper Kupa finali Antalya'da oynanacak",
+   "dosya": "20261214-turkcell-super-kupa-finali-antalyada-oynanacak-22fb6.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 11:49)"
   }
  ]
 }
