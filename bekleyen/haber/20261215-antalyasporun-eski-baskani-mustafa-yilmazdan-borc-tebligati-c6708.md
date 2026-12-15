@@ -41,8 +41,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyasporda-19-milyon-tllik-tebligat-mustafa-yilmazdan-flas-aciklama
 bekleme:
   ilk: '2026-12-15T14:22:40+03:00'
-  deneme: 1
-  sonraki: '2026-12-15T20:22:40+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T02:22:40+03:00'
   brief:
     ana_konu: Antalyaspor eski başkanı Mustafa Yılmaz'ın borç tebligatı açıklaması
     olmasi_gereken:
@@ -60,7 +60,7 @@ bekleme:
     - Antalyaspor stadyumu
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797332820
 ---
 Antalyaspor'da geçmiş dönemde görev yapan 60 eski yöneticiye ulaştırılan toplam 58 milyon liralık SGK ve vergi borcu haczi gündemdeki yerini korurken, eski başkanlardan Mustafa Yılmaz konuya ilişkin açıklamalarda bulundu.

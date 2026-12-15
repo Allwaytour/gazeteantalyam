@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/yeni-parti-antalya-il-orgutu-19-ilcede-sahaya-cikti/391458
 bekleme:
   ilk: '2026-12-15T18:29:45+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T20:29:45+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T00:29:45+03:00'
   brief:
     ana_konu: Yeni Parti Antalya İl Örgütünün saha çalışması
     olmasi_gereken:

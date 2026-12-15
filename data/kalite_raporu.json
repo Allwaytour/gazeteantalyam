@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T18:58:50+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-05T19:29:10+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7031,75 +7016,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-15T20:50:40+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-13T19:47:37+03:00",
-   "baslik": "Antalya'nın tanınan karikatüristi Bahadır Yıldırım hayatını kaybetti",
-   "dosya": "20261213-antalyanin-taninan-karikaturisti-bahadir-yildirim-hayatini-71d15.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:47)"
-  },
-  {
-   "tarih": "2026-12-13T19:47:37+03:00",
-   "baslik": "Topçu Yüzbaşı Mustafa Ertuğrul Aker Kemer'de anıldı",
-   "dosya": "20261213-topcu-yuzbasi-mustafa-ertugrul-aker-kemerde-anildi-a3eba.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:46)"
-  },
-  {
-   "tarih": "2026-12-13T20:16:38+03:00",
-   "baslik": "Finike'de düzenlenen süs tavukları gösterisinde iki ırk tescil edildi",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/finikede-ege-ve-akdeniz-milli-irklar-sus-tavuklari-gosterisi-duzenlendi-119551036",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261213-finikede-duzenlenen-sus-tavuklari-gosterisinde-iki-irk-a134e.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "fb01bcfe116ce718",
-    "puan": 8,
-    "gerekce": "Haberdeki süs tavukları ve horozlar konusunu başarıyla yansıtıyor, okuru yanıltmıyor.",
-    "gorunen": "Duvar önünde yan yana duran farklı renklerde tavuk ve horozlar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-13T20:16:54+03:00",
-   "baslik": "Urap 2026-2027 sıralaması açıklandı: Akdeniz Üniversitesi ilk 30 içinde",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/urap-2026-2027-siralamasinda-akdeniz-universitesinin-yeri-belli-oldu/391303",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Universitesi → Üniversitesi",
-     "spot: turkiye → Türkiye",
-     "spot: antalya → Antalya",
-     "spot: universitesi → Üniversitesi",
-     "spot: sirada → sırada",
-     "spot: aldi → aldı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261213-urap-2026-2027-siralamasi-aciklandi-akdeniz-universitesi-ilk-559f9.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-13T20:18:35+03:00",
    "baslik": "Antalya'da kereste fabrikasında patlama: 1 kişi hayatını kaybetti",
@@ -12238,6 +12170,64 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 02:22)"
+  },
+  {
+   "tarih": "2026-12-15T20:50:55+03:00",
+   "baslik": "Antalya'da 400 hanenin üç yıllık tapu mücadelesinde mutlu son",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-3-yildir-yikim-korkusuyla-yasayan-mahallede-tarihi-gelisme",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Muratpaşa → Murat Paşa"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-antalyada-400-hanenin-uc-yillik-tapu-mucadelesinde-mutlu-son-620ac.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-15T20:51:09+03:00",
+   "baslik": "Serik'te iki ayrı acı olay: Yangın ve dere faciası",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-pes-pese-iki-aci-olay-yanginda-2-cocuk-oldu-derede-1-cocuk-araniyor/391468",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "etiket: itfaiye → İtfaiye"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-serikte-iki-ayri-aci-olay-yangin-ve-dere-faciasi-345c6.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-15T20:52:17+03:00",
+   "baslik": "Antalyaspor'un eski başkanı Mustafa Yılmaz'dan borç tebligatı açıklaması",
+   "dosya": "20261215-antalyasporun-eski-baskani-mustafa-yilmazdan-borc-tebligati-c6708.md",
+   "deneme": 2,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "bekliyor (sonraki deneme 02:22)"
+  },
+  {
+   "tarih": "2026-12-15T20:52:17+03:00",
+   "baslik": "Yeni Parti Antalya il örgütü 19 ilçede saha çalışması gerçekleştirdi",
+   "dosya": "20261215-yeni-parti-antalya-il-orgutu-19-ilcede-saha-calismasi-3b507.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:29)"
   }
  ]
 }
