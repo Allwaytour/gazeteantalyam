@@ -1,27 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T16:58:39+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [
-    {
-     "baslik": "Yunus Şimşek'ten Antalya'daki kongrede sağlık başvurusu rekoru vurgusu",
-     "kaynak": "DHA | Demirören Haber Ajansı",
-     "url": "https://www.dha.com.tr/yerel-haberler/antalya/hep-sen-genel-baskani-simsek-bu-dunyada-bir-re-2994911"
-    }
-   ],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-05T17:28:47+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7031,78 +7010,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-15T18:50:17+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-13T17:16:29+03:00",
-   "baslik": "Antalya Şehir Hastanesi tramvay hattı için çağrı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/ak-partili-ismail-haydardan-busra-ozdemir-ve-ali-cetine-cagri-fatih-sehir-hastanesi-tramvayi-icin-engel-kalmadi/391292",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261213-antalya-sehir-hastanesi-tramvay-hatti-icin-cagri-aa7a7.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "e4fcd639459a5baa",
-    "puan": 8,
-    "gerekce": "Antalya'da çekilmiş otantik bir tramvay görseli, haber konusunu doğrudan destekliyor.",
-    "gorunen": "Antalya'da tarihi saat kulesi önünden geçen nostaljik tramvay",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-13T17:16:45+03:00",
-   "baslik": "Isparta-Antalya kara yolunda düşen kaya parçaları temizlendi",
-   "kaynak": "Milliyet",
-   "kaynak_url": "https://www.milliyet.com.tr/yerel-haberler/isparta/isparta-antalya-kara-yoluna-dusen-kaya-parcalar-7720976",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261213-isparta-antalya-kara-yolunda-dusen-kaya-parcalari-temizlendi-608ca.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "52d8dd9e23b5fc93",
-    "puan": 7,
-    "gerekce": "Dağlık arazideki karayolunu gösteriyor ancak Isparta-Antalya yoluna özel spesifik bir detay içermiyor.",
-    "gorunen": "Ormanlık dağ arasında kıvrılan asfalt yol ve araçlar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-13T17:17:06+03:00",
-   "baslik": "Antalya'da yaşayan malatyalılardan memleketle bağları koparmama çağrısı",
-   "kaynak": "Gazete Malatya",
-   "kaynak_url": "https://www.gazetemalatya.com/amp/gundem/baskan-er-antalya-da-yasayan-malatyalilardan-geri-donus-istedi-34793",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Antalya'da yaşayan Malatyalılardan memleketle bağları koparmama çağrısı → Antalya'da yaşayan malatyalılardan memleketle bağları koparmama çağrısı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261213-antalyada-yasayan-malatyalilardan-memleketle-baglari-000dc.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-13T17:17:43+03:00",
    "baslik": "Antalya Büyükşehir Belediyesi Futbol Akademisi kış dönemi kayıtları başlıyor",
@@ -12236,6 +12161,41 @@
    "deneme": 2,
    "sonuc": "adayların hepsi elendi (tekrar/indirme)",
    "durum": "bekliyor (sonraki deneme 00:21)"
+  },
+  {
+   "tarih": "2026-12-15T18:55:45+03:00",
+   "baslik": "Eurodesk 2026 yılı ikinci değerlendirme toplantısı Antalya'da yapıldı",
+   "kaynak": "Medya Midas",
+   "kaynak_url": "https://www.medyamidas.com/egitim/eurodesk-2026-yili-2-degerlendirme-toplantisi-gerceklestirildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-eurodesk-2026-yili-ikinci-degerlendirme-toplantisi-antalyada-ef9c0.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-15T18:56:07+03:00",
+   "baslik": "Alanya'da Esila bebek için zaman daralıyor",
+   "dosya": "20261215-alanyada-esila-bebek-icin-zaman-daraliyor-52748.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-15T18:56:07+03:00",
+   "baslik": "Alexandra Stan yeni yıl galası için Antalya'ya geliyor",
+   "dosya": "20261215-alexandra-stan-yeni-yil-galasi-icin-antalyaya-geliyor-2885c.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:51)"
   }
  ]
 }

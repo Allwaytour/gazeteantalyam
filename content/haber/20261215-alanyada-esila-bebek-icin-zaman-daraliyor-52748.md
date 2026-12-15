@@ -2,8 +2,6 @@
 title: Alanya'da Esila bebek için zaman daralıyor
 date: '2026-12-15T16:24:00+03:00'
 ozet: SMA Tip-1 teşhisi konulan 15 aylık Esila Deniz Yiğitbay'ın Dubai'deki gen tedavisi için başlatılan yardım kampanyasında hedefin yüzde 63'üne ulaşıldı.
-gorsel: /images/kategori/saglik.png
-gorsel_kredi: ''
 kategoriler:
 - Sağlık
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: bebek
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Çimlerin üzerinde oturan neşeli sarı saçlı bebek
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Brief''teki bebek portresi şartına uygun, temiz ve pozitif bir stok fotoğraf.'
+  surum: b2
   konu_imza: 44b71d74432d
-  gorsel_url: /images/kategori/saglik.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/013ce541009d4b69.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Brief'teki bebek portresi şartına uygun, temiz ve pozitif bir stok fotoğraf.
+    tarih: '2026-12-15T18:56:46+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,29 +46,9 @@ otomatik: true
 yz: true
 kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-yasayanlar-dikkat-esila-bebek-icin-kritik-zaman
-bekleme:
-  ilk: '2026-12-15T16:53:20+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T18:53:20+03:00'
-  brief:
-    ana_konu: SMA hastası bebek için yardım kampanyası
-    olmasi_gereken:
-    - bebek portresi
-    varliklar:
-    - ad: Esila Deniz Yiğitbay
-      tur: kisi
-    kacinilacaklar:
-    - tıbbi cihaz
-    - yoğun bakım
-    sorgular_en:
-    - cute baby portrait
-    - happy infant
-    sorgular_tr:
-    - bebek fotoğrafı
-    tarihi_haber: false
-    hassas: true
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797341040
+gorsel: /images/haber-gorsel/013ce541009d4b69.jpg
+gorsel_kredi: ''
+gorsel_konum: 55% 35%
 ---
 Alanya'da henüz 7 günlükken SMA Tip-1 teşhisi konulan 15 aylık Esila Deniz Yiğitbay'ın tedavisi amacıyla Antalya Valiliği izniyle sürdürülen yardım kampanyasında önemli bir aşamaya gelindi. Birinci yılını dolduran kampanyada, son bağışlarla birlikte hedefin yüzde 63'üne ulaşıldı ve ihtiyaç duyulan miktar 560 bin dolara geriledi. Tedavinin gerçekleştirileceği hastanenin aileye indirim sağladığı, ancak 31 Aralık'a kadar kalan tutarın toplanamaması durumunda maliyetin yeniden artacağı belirtildi.
 
