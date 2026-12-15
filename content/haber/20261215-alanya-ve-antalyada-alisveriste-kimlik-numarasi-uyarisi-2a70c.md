@@ -2,8 +2,6 @@
 title: Alanya ve Antalya'da alışverişte kimlik numarası uyarısı
 date: '2026-12-15T12:42:00+03:00'
 ozet: Mağazalarda ve internet alışverişlerinde talep edilen T.C. kimlik numaraları kişisel verilerin güvenliğini gündeme getirirken, uzmanlar vatandaşları uyardı.
-gorsel: /images/kategori/yasam.png
-gorsel_kredi: ''
 kategoriler:
 - Yaşam
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: telefon
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Ahşap zemin üzerinde ekranında güvenlik ve kilit simgesi olan akıllı telefon.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Dijital güvenlik ve mobil alışveriş temasına çok uygun, konuyu net ve başarıyla özetliyor.'
+  surum: b2
   konu_imza: 2effab2844e5
-  gorsel_url: /images/kategori/yasam.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/76955975c263d0f7.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Dijital güvenlik ve mobil alışveriş temasına çok uygun, konuyu net ve başarıyla özetliyor.
+    tarih: '2026-12-15T15:21:45+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,31 +46,9 @@ otomatik: true
 yz: true
 kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-alisveris-yapanlara-duyuruldu-bu-hata-size-pahaliya-patlayabilir
-bekleme:
-  ilk: '2026-12-15T12:52:15+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T14:52:15+03:00'
-  brief:
-    ana_konu: Alışverişlerde kimlik numarası verilmesi ve kişisel verilerin güvenliği konusu.
-    olmasi_gereken:
-    - alışveriş ortamı
-    - dijital ekran veya telefon
-    varliklar:
-    - ad: Alanya
-      tur: mekan
-    kacinilacaklar:
-    - suç unsurları
-    - kisi yüzleri
-    sorgular_en:
-    - online shopping safety
-    - data privacy mobile
-    sorgular_tr:
-    - alışveriş güvenliği
-    - kişisel veri
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-  kaynak_ts: 1797327720
+gorsel: /images/haber-gorsel/76955975c263d0f7.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Alanya ve Antalya genelinde mağazalardan alışveriş yapan, indirim kampanyalarına katılan veya internet üzerinden sipariş veren vatandaşların karşılaştığı T.C. kimlik numarası talepleri, kişisel verilerin güvenliği konusunu yeniden tartışmaya açtı. Uzmanlar, tüketicilerin kimlik bilgilerini paylaşmadan önce bu talebin hukuki dayanağını mutlaka sorgulaması gerektiğine dikkat çekti.
 
