@@ -44,8 +44,8 @@ kaynak: Nehir Haber
 kaynak_url: https://www.nehir.net/manavgat-son-dakika-haberleri/anadolu-universitesi-aof-sinavlari-manavgat-ta-yapilacak-27248900
 bekleme:
   ilk: '2026-12-14T22:19:46+03:00'
-  deneme: 1
-  sonraki: '2026-12-15T04:19:46+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T10:19:46+03:00'
   brief:
     ana_konu: Anadolu Üniversitesi'nin Manavgat'ta sınav merkezi açma kararı
     olmasi_gereken:

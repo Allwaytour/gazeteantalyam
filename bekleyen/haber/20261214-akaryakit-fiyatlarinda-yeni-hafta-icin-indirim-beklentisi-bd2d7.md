@@ -39,8 +39,8 @@ kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/akaryakita-indirimin-gelecegi-tarih-belli-oldu/579332/
 bekleme:
   ilk: '2026-12-14T22:20:05+03:00'
-  deneme: 1
-  sonraki: '2026-12-15T04:20:05+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T10:20:05+03:00'
   brief:
     ana_konu: Akaryakıt fiyatlarında indirim beklentisi
     olmasi_gereken:

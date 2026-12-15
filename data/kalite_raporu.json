@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T03:27:32+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-05T03:57:34+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7025,43 +7012,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-15T04:49:07+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-12T23:45:44+03:00",
-   "baslik": "Turizm sektörünün sorunları meclis gündemine taşındı",
-   "dosya": "20261212-turizm-sektorunun-sorunlari-meclis-gundemine-tasindi-8f3f6.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:44)"
-  },
-  {
-   "tarih": "2026-12-13T00:15:03+03:00",
-   "baslik": "Profesyonel otel yöneticileri Antalya'daki gala gecesinde bir araya geldi",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/profesyonel-otel-yoneticileri-antalyada-gala-gecesinde-bulustu-119550418",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "baslik: metin Türkçe karaktersiz"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261212-profesyonel-otel-yoneticileri-antalyadaki-gala-gecesinde-bir-1eb6f.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-13T00:15:26+03:00",
-   "baslik": "Antalya'da cezaevinde hayatını kaybeden gencin annesinden iddialar",
-   "dosya": "20261212-antalyada-cezaevinde-hayatini-kaybeden-gencin-annesinden-6c1e9.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-13T00:44:56+03:00",
    "baslik": "Antalya'da iki otomobil çarpıştı: Yeni evli çiftten acı haber geldi",
@@ -12141,6 +12107,30 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-15T04:49:25+03:00",
+   "baslik": "Akaryakıt fiyatlarında yeni hafta için indirim beklentisi",
+   "dosya": "20261214-akaryakit-fiyatlarinda-yeni-hafta-icin-indirim-beklentisi-bd2d7.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:20)"
+  },
+  {
+   "tarih": "2026-12-15T04:49:25+03:00",
+   "baslik": "Antalya'da parti değiştiren meclis üyesinin sakal protestosu sürüyor",
+   "dosya": "20261214-antalyada-parti-degistiren-meclis-uyesinin-sakal-protestosu-bd461.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-15T04:49:25+03:00",
+   "baslik": "Manavgat'ta Anadolu Üniversitesi AÖF sınav merkezi açılıyor",
+   "dosya": "20261214-manavgatta-anadolu-universitesi-aof-sinav-merkezi-aciliyor-07826.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:19)"
   }
  ]
 }
