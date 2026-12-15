@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/akseki/akseki-belediyesi-1-muhendis-alacak-basvurular-21-aralikta-basliyor/391413
 bekleme:
   ilk: '2026-12-15T11:23:18+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T13:23:18+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T17:23:18+03:00'
   brief:
     ana_konu: Akseki Belediyesinin mühendis alımı duyurusu
     olmasi_gereken:
