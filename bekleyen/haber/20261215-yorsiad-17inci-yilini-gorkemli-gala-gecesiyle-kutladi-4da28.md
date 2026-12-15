@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/yorsiad-17nci-yilini-gorkemli-gala-gecesiyle-kutladi/391415
 bekleme:
   ilk: '2026-12-15T11:29:42+03:00'
-  deneme: 1
-  sonraki: '2026-12-15T17:29:42+03:00'
+  deneme: 2
+  sonraki: '2026-12-15T23:29:42+03:00'
   brief:
     ana_konu: YÖRSİAD 17inci kuruluş yıl dönümünü gala gecesiyle kutladı.
     olmasi_gereken:
