@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T21:59:04+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-05T22:29:02+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7033,36 +7018,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-15T23:50:38+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 2,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T01:50:35+03:00",
-   "baslik": "Wizz Air'den Antalya'ya uçuş artışı kararı",
-   "dosya": "20261213-wizz-airden-antalyaya-ucus-artisi-karari-36e71.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:47)"
-  },
-  {
-   "tarih": "2026-12-14T02:47:04+03:00",
-   "baslik": "Skål International Antalya yeni yıl galasında buluştu",
-   "kaynak": "www.turizmdays.com",
-   "kaynak_url": "https://www.turizmdays.com/news/skl-antalyadan-gorkemli-yeni-yil-galasi-34617",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-skal-international-antalya-yeni-yil-galasinda-bulustu-dfaae.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-14T02:47:25+03:00",
    "baslik": "Serik'te dere ve köprü altlarında taşkın önlemi",
@@ -12350,6 +12321,22 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 03:20)"
+  },
+  {
+   "tarih": "2026-12-15T23:50:55+03:00",
+   "baslik": "Akseki Belediyesi mühendis alacak: Başvurular aralık ayında başlıyor",
+   "dosya": "20261215-akseki-belediyesi-muhendis-alacak-basvurular-aralik-ayinda-2821b.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-15T23:50:55+03:00",
+   "baslik": "Yörsiad 17inci yılını görkemli gala gecesiyle kutladı",
+   "dosya": "20261215-yorsiad-17inci-yilini-gorkemli-gala-gecesiyle-kutladi-4da28.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
