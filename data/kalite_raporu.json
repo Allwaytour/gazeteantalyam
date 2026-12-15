@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T11:28:18+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 4,
-   "kaynak": {
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 10.0,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-12-05T11:58:12+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7038,31 +7023,22 @@
    ],
    "ort_gorsel_puani": 9.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-15T12:49:59+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-13T09:46:36+03:00",
-   "baslik": "Antalya'da sağanak yağış uyarısı: Şemsiyelerinizi yanınıza almayı unutmayın",
-   "kaynak": "Canlı Gaste",
-   "kaynak_url": "https://www.canligaste.com/antalya-da-yagisli-hava-semsiye-almayi-unutmayin-13-12-2026/970809/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: : → .",
-     "metin: : → ."
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261213-antalyada-saganak-yagis-uyarisi-semsiyelerinizi-yaniniza-a80e3.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-13T09:47:51+03:00",
    "baslik": "Manavgat Müftülüğü'nden Regaib Kandili'nde hane ziyaretleri",
@@ -12213,6 +12189,25 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-15T12:51:14+03:00",
+   "baslik": "Alanya ve Antalya'da alışverişte kimlik numarası uyarısı",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-alisveris-yapanlara-duyuruldu-bu-hata-size-pahaliya-patlayabilir",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-alanya-ve-antalyada-alisveriste-kimlik-numarasi-uyarisi-2a70c.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
   }
  ]
 }
