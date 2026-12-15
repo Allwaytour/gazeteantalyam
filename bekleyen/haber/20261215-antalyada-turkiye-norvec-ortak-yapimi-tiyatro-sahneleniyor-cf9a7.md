@@ -44,8 +44,8 @@ kaynak: www.antalyabihaber.com
 kaynak_url: https://www.antalyabihaber.com/antalyada-tiyatro-sahnesinde-turkiye-norvec-bulusmasi
 bekleme:
   ilk: '2026-12-15T20:22:11+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T22:22:11+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T02:22:11+03:00'
   brief:
     ana_konu: Türkiye-Norveç ortak yapımı tiyatro oyununun sahnelenmesi
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - tiyatro oyunu
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797340260
 ---
 Haşim İşcan Kültür Merkezi, Türkiye-Norveç diplomatik ilişkilerinin tesis edilmesinin 100. yılına özel uluslararası bir projeye ev sahipliği yapıyor. Devlet Tiyatroları Genel Müdürlüğü ile The Ibsen Company iş birliğiyle sahneye taşınan Henrik Ibsen'in eseri 'Karısına Göre Bir Halk Düşmanı', sanatseverlerle buluşuyor. Yılmaz Onay'ın Türkçeye kazandırdığı eserin sahne uyarlamasını Tamer Levent üstlenirken, yönetmen koltuğunda Christian Holm Glad oturuyor.

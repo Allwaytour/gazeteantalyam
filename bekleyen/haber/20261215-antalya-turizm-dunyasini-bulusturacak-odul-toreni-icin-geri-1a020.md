@@ -42,8 +42,8 @@ kaynak: Turizm Aktüel
 kaynak_url: https://www.turizmaktuel.com/haber/geleneksel-fun-sun-golden-awards-odul-toreni-antalya-da-yapilacak
 bekleme:
   ilk: '2026-12-15T20:21:10+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T22:21:10+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T02:21:10+03:00'
   brief:
     ana_konu: Turizm acenteleri için düzenlenen ödül töreni ve sektörel buluşma.
     olmasi_gereken:
