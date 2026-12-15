@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T09:58:00+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-05T10:28:12+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7025,33 +7012,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 10.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-15T11:28:42+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-13T06:46:42+03:00",
-   "baslik": "Antalya'da iki otomobil çarpıştı: Yeni evli çiftten acı haber geldi",
-   "dosya": "20261212-antalyada-iki-otomobil-carpisti-yeni-evli-ciftten-aci-haber-027c7.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-13T06:46:42+03:00",
-   "baslik": "Antalya'nın 2027 ticaret ve sanayi vizyonu masaya yatırıldı",
-   "dosya": "20261212-antalyanin-2027-ticaret-ve-sanayi-vizyonu-masaya-yatirildi-8ce66.md",
-   "deneme": 3,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-13T06:46:42+03:00",
-   "baslik": "Antgiad buluşmasında Antalya için 2028 kongre müjdesi",
-   "dosya": "20261212-antgiad-bulusmasinda-antalya-icin-2028-kongre-mujdesi-f2bea.md",
-   "deneme": 3,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-13T06:46:42+03:00",
    "baslik": "Kemer belediye başkanı Necati Topaloğlu'nun AK Parti'ye geçeceği öne sürüldü",
@@ -12101,6 +12079,75 @@
    "durum": "gorsel_bekliyor",
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-15T11:28:56+03:00",
+   "baslik": "Antalya'da emekliler ve işçiler borç batağında",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/emekli-krediyle-isci-borcla-ayakta",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261215-antalyada-emekliler-ve-isciler-borc-bataginda-83b97.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "d8f4a8fd24c18d5a",
+    "puan": 8,
+    "gerekce": "Kredi kartı borçlanması ve finansal sıkıntı konusunu doğrudan ve net biçimde temsil ediyor.",
+    "gorunen": "Kot pantolonun cebinden dışarı sarkan çok sayıda kredi kartı.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-15T11:29:29+03:00",
+   "baslik": "Yörsiad 17inci yılını görkemli gala gecesiyle kutladı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/yorsiad-17nci-yilini-gorkemli-gala-gecesiyle-kutladi/391415",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "metin: kesme işareti tek karaktere indirildi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-yorsiad-17inci-yilini-gorkemli-gala-gecesiyle-kutladi-4da28.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-15T11:29:50+03:00",
+   "baslik": "Antalya'da can sıkıntısıyla başladığı sanat yolculuğunda rölyef ustası oldu",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/can-sikintisindan-basladi-bir-rolyef-ustasina-donustu-sanatin-yasi-yok",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261215-antalyada-can-sikintisiyla-basladigi-sanat-yolculugunda-a0cbd.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "72c8c1d195fde21b",
+    "puan": 8,
+    "gerekce": "Rölyef sanatını ve atölye ortamını çok iyi yansıtıyor, fakat ana karakter Kazım Durmuş değil.",
+    "gorunen": "Atölyede rölyef ve kabartma çiçek çalışması yapan sanatçı",
+    "taninir_yuz": false,
+    "cekim_yili": ""
    }
   }
  ]
