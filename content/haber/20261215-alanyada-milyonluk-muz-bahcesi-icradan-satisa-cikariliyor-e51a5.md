@@ -2,8 +2,6 @@
 title: Alanya'da milyonluk muz bahçesi icradan satışa çıkarılıyor
 date: '2026-12-15T13:31:00+03:00'
 ozet: Alanya'da yer alan geniş yüzölçümlü bir muz bahçesi, mahkeme eliyle açık artırma usulüyle satışa sunuluyor.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -14,24 +12,31 @@ gorsel_sinif: muz
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Muz ağaçları ve yapraklarından oluşan bir muz bahçesi.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Haberin ana konusu olan muz bahçesini net bir şekilde gösteriyor. Brief''teki kaçınılacak unsurları içermiyor.'
+  surum: b2
   konu_imza: 27adeb57481a
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/d3b3810b3fd801e9.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Haberin ana konusu olan muz bahçesini net bir şekilde gösteriyor. Brief'teki kaçınılacak unsurları içermiyor.
+    tarih: '2026-12-15T19:58:49+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,31 +44,9 @@ otomatik: true
 yz: true
 kaynak: www.mansetalanya.com
 kaynak_url: https://www.mansetalanya.com/alanyada-627-milyon-tllik-muz-bahcesi-satisa-cikiyor
-bekleme:
-  ilk: '2026-12-15T13:54:05+03:00'
-  deneme: 1
-  sonraki: '2026-12-15T19:54:05+03:00'
-  brief:
-    ana_konu: Alanya'da muz bahçesinin satışa çıkarılması
-    olmasi_gereken:
-    - muz ağaçları
-    - tarım arazisi
-    varliklar:
-    - ad: Alanya
-      tur: mekan
-    kacinilacaklar:
-    - mahkeme
-    - bina
-    sorgular_en:
-    - banana plantation Turkey
-    - banana orchard
-    sorgular_tr:
-    - muz bahçesi
-    - Alanya muz
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
-  kaynak_ts: 1797330660
+gorsel: /images/haber-gorsel/d3b3810b3fd801e9.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Alanya'da bulunan değerli bir tarım arazisi yargı yoluyla yeni sahibini bekliyor. İlgili mahkemenin satış memurluğu tarafından paylaşılan duyuruya göre, Uğrak Mahallesi sınırları içerisinde yer alan 220 ada 3 numaralı parseldeki arazi için ihale süreci başlatıldı.
 

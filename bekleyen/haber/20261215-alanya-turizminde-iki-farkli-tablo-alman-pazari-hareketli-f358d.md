@@ -43,8 +43,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanya-turizminde-iki-farkli-tablo-almanlar-rekor-kiriyor-kucuk-oteller-alarm-veriyor
 bekleme:
   ilk: '2026-12-15T17:54:35+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T19:54:35+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T23:54:35+03:00'
   brief:
     ana_konu: Alanya turizm sezonu ve otellerin durumu
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - tatil tesisi
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797345240
 ---
 Avrupa pazarında faaliyet gösteren önemli tur operatörlerinden TUI Deutschland, 2027 yaz sezonu erken rezervasyon verilerini paylaştı. Açıklanan listede Alanya, en yakın rakibi Mallorca'yı geride bırakarak ilk sıraya adını yazdırdı. Temmuz ve ağustos dönemindeki misafirlerin yüzde 60'ını çocuklu ailelerin oluşturduğu ifade edilirken, şirketin 2027 yazında çocuklara ücretsiz konaklama ve yüzde 40'a varan erken rezervasyon indirimi uygulayacağı bildirildi.

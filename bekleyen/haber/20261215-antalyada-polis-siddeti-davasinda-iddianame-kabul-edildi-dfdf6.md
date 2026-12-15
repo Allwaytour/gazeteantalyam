@@ -40,8 +40,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-emre-cakilin-olumune-iliskin-iddianame-kabul-edildi-polise-vurma-diye-yalvarmis/391457
 bekleme:
   ilk: '2026-12-15T17:51:06+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T19:51:06+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T23:51:06+03:00'
   brief:
     ana_konu: Emre Çakıl'ın ölümüne ilişkin açılan davanın iddianamesinin kabul edilmesi
     olmasi_gereken:

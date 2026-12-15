@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T17:58:49+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-05T18:28:47+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7024,192 +7011,31 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-15T19:50:21+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 4,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 3,
+    "kurum": 1
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "10. Akdeniz Bilişim Zirvesi 4 bini aşkın katılımcıyla gerçekleşti",
+     "kaynak": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/yerel-haberler/antalya/10-akdeniz-bilisim-zirvesi-4-bini-askin-katil-3001283"
+    }
+   ],
+   "ort_gorsel_puani": 8.75,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-13T17:46:17+03:00",
-   "baslik": "Topçu Yüzbaşı Mustafa Ertuğrul Aker Kemer'de anıldı",
-   "kaynak": "İhlas Haber Ajansı",
-   "kaynak_url": "https://www.iha.com.tr/antalya-haberleri/topcu-yuzbasi-mustafa-ertugrul-aker-kemerde-anildi-530744011",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261213-topcu-yuzbasi-mustafa-ertugrul-aker-kemerde-anildi-a3eba.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-13T17:46:36+03:00",
-   "baslik": "COP31 kongre ve etkinlik turizminde yeni fırsatlar sundu",
-   "kaynak": "İstanbul Ticaret Gazetesi",
-   "kaynak_url": "https://istanbulticaretgazetesi.com/cop31in-turizme-etkisi-kongre-ve-etkinlik-turizminde-yeni-firsatlar",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Cop31 → COP31",
-     "spot: Cop31 → COP31"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261213-cop31-kongre-ve-etkinlik-turizminde-yeni-firsatlar-sundu-277aa.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "8c28c96b0e81e08d",
-    "puan": 8,
-    "gerekce": "Kongre ve etkinlik turizmi brief'ine ve konferans salonu gereksinimine uygun, şık bir iç mekan sunuyor.",
-    "gorunen": "Lüks ve geniş bir konferans veya etkinlik salonunun iç görünümü",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-13T17:46:53+03:00",
-   "baslik": "Manavgat'taki güneş enerjisi santrali projesinde ÇED süreci bitti",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/dev-projeye-ced-engeli",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261213-manavgattaki-gunes-enerjisi-santrali-projesinde-ced-sureci-015d3.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "07b416a639b0217f",
-    "puan": 8,
-    "gerekce": "Manavgat'taki güneş enerjisi santrali projesi haberi için aranan arazi ve güneş panelleri kriterlerini doğrudan karşılıyor.",
-    "gorunen": "Geniş araziye düzenli sıralar halinde kurulmuş güneş paneli tarlalarının havadan görünümü.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-13T17:47:12+03:00",
-   "baslik": "Antalya'nın tanınan karikatüristi Bahadır Yıldırım hayatını kaybetti",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/antalya-nin-unlu-karikaturisti-bahadir-yildirim-hayatini-kaybetti/579319/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261213-antalyanin-taninan-karikaturisti-bahadir-yildirim-hayatini-71d15.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-13T18:16:08+03:00",
-   "baslik": "Türkan Saylan Antalya'da anıldı: Eğitim ve çağdaşlık vurgusu",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/gundem/turkan-saylan-antalyada-anildi-egitim-ve-cagdaslik-vurgusu/391300",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261213-turkan-saylan-antalyada-anildi-egitim-ve-cagdaslik-vurgusu-c98f9.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "d7927dbfede9f552",
-    "puan": 7,
-    "gerekce": "Brief'te istenen konferans salonu ortamını ve sandalyeleri yansıtıyor ancak insansız bir stok görsel.",
-    "gorunen": "Konferans salonunda düzenli sıralar halinde dizilmiş boş siyah sandalyeler.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-13T18:16:56+03:00",
-   "baslik": "Sözlerle Burdur programı 2027 yılında da TRT Antalya Radyosu'nda yayınlanacak",
-   "kaynak": "Burdur Yenigün",
-   "kaynak_url": "https://www.burduryenigun.com/sozlerle-burdur-2027de-de-trt-antalya-radyosunda-dinleyicilerle-bulusacak",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261213-sozlerle-burdur-programi-2027-yilinda-da-trt-antalya-78a01.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "84f22601934f7801",
-    "puan": 8,
-    "gerekce": "Brief'te istenen mikrofon ve stüdyo atmosferini başarılı şekilde yansıtıyor, radyo programı haberine oldukça uygun.",
-    "gorunen": "Stüdyo ortamında profesyonel mikrofon ve ses ekipmanları.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-13T18:46:29+03:00",
-   "baslik": "Antalya Devlet Opera ve Balesi'nden yeni çocuk oyunu prömiyeri",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/video/kultur-sanat/antalyada-okulumuz-orman-oyununun-promiyeri-yapilacak/391263",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261213-antalya-devlet-opera-ve-balesinden-yeni-cocuk-oyunu-6d5b2.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-13T19:16:46+03:00",
-   "baslik": "Paşinyan'dan Antalya'daki muz paylaşımına yeni video eklendi",
-   "kaynak": "Türkiye Gazetesi",
-   "kaynak_url": "https://www.turkiyegazetesi.com.tr/dunya/pasinyandan-antalya-gondermesi-bu-kez-muzu-ucagin-camina-yapistirdi-1835533",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261213-pasinyandan-antalyadaki-muz-paylasimina-yeni-video-eklendi-58ea9.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-13T19:17:11+03:00",
-   "baslik": "Menderes Türel'den Melih Gökçek'in su indirimi uyarısı anısı",
-   "dosya": "20261213-menderes-turelden-melih-gokcekin-su-indirimi-uyarisi-anisi-6fc6c.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:47)"
-  },
   {
    "tarih": "2026-12-13T19:46:27+03:00",
    "baslik": "Antalya okullarında Yerli Malı Haftası coğrafi işaret temasıyla kutlanıyor",
@@ -12256,6 +12082,153 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-15T19:51:20+03:00",
+   "baslik": "Alanya'da yakalanan eski rus bürokratın rüşvet dosyası gün yüzüne çıktı",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-yaka-paca-yakalanmisti-eski-rus-bakanin-krili-rusvet-gecmisi-ortaya-cikti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Alanya'da yakalanan eski Rus bürokratın rüşvet dosyası gün yüzüne çıktı → Alanya'da yakalanan eski rus bürokratın rüşvet dosyası gün yüzüne çıktı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-alanyada-yakalanan-eski-rus-burokratin-rusvet-dosyasi-gun-24699.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-15T19:52:09+03:00",
+   "baslik": "Serik İlçe Sağlık Müdürü Akkaya'dan karbonmonoksit zehirlenmesi uyarısı",
+   "kaynak": "Serik Postası Gazetesi",
+   "kaynak_url": "https://serikpostasi.com/haber/serik-ilce-saglik-muduru-dr-seyda-akkayadan-karbonmonoksit-zehirlenmesi-uya-9494",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261215-serik-ilce-saglik-muduru-akkayadan-karbonmonoksit-13a23.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "aafae1f756713a5b",
+    "puan": 9,
+    "gerekce": "Haberin konusu olan soba kullanımı ve kış mevsimi atmosferini birebir yansıtıyor.",
+    "gorunen": "Soba başında oturan bir kadın.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-15T19:52:58+03:00",
+   "baslik": "Muratpaşa'da atıklar geri dönüşümle ekonomiye kazandırılıyor",
+   "kaynak": "Hürriyet",
+   "kaynak_url": "https://www.hurriyet.com.tr/yerel-haberler/antalya/muratpasada-atiklar-ekonomik-degere-donusturul-43415317",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261215-muratpasada-atiklar-geri-donusumle-ekonomiye-kazandiriliyor-52b3d.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "12c7eefd6a42abfc",
+    "puan": 10,
+    "gerekce": "Haberin konusu olan Muratpaşa Belediyesi'nin atık toplama çalışmasını ve ilgili kurumu birebir yansıtan, yerel bir görsel.",
+    "gorunen": "Muratpaşa Belediyesi atık toplama aracı ve görevliler",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-15T19:54:45+03:00",
+   "baslik": "Aykut Kaya'dan tarım ve su yönetimi için acil çözüm çağrısı",
+   "kaynak": "Avrupa Gazete",
+   "kaynak_url": "https://www.avrupagazete.co.uk/yeni-parti-antalya-milletvekili-aykut-kaya-yerli-urunlerimize-ve-ureticilerimize-sahip-cikmanizi-talep-ediyoruz",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-aykut-kayadan-tarim-ve-su-yonetimi-icin-acil-cozum-cagrisi-b49cf.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-15T19:55:13+03:00",
+   "baslik": "10. Akdeniz Bilişim Zirvesi 4 bini aşkın katılımcıyla gerçekleşti",
+   "kaynak": "DHA | Demirören Haber Ajansı",
+   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/10-akdeniz-bilisim-zirvesi-4-bini-askin-katil-3001283",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin:  → \"",
+     "metin:  → \""
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261215-10-akdeniz-bilisim-zirvesi-4-bini-askin-katilimciyla-159cf.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "eabbb11869479130",
+    "puan": 8,
+    "gerekce": "Bilişim zirvesi atmosferini, sahneyi ve teknoloji temasını en iyi yansıtan görsel.",
+    "gorunen": "Sahnedeki konuşmacı ve arkasındaki dev ekranda dünya haritası ile grafikler.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-15T19:55:46+03:00",
+   "baslik": "Alanya, 2027 iskandinav turizm pazarında yüzde 68,7 payla ilk sırada yer aldı",
+   "dosya": "20261215-alanya-2027-iskandinav-turizm-pazarinda-yuzde-68-7-payla-ilk-a9697.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:54)"
+  },
+  {
+   "tarih": "2026-12-15T19:55:46+03:00",
+   "baslik": "Alanya turizminde iki farklı tablo: Alman pazarı hareketli, küçük oteller riskte",
+   "dosya": "20261215-alanya-turizminde-iki-farkli-tablo-alman-pazari-hareketli-f358d.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:54)"
+  },
+  {
+   "tarih": "2026-12-15T19:55:46+03:00",
+   "baslik": "Alanya'da milyonluk muz bahçesi icradan satışa çıkarılıyor",
+   "dosya": "20261215-alanyada-milyonluk-muz-bahcesi-icradan-satisa-cikariliyor-e51a5.md",
+   "deneme": 2,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-15T19:55:46+03:00",
+   "baslik": "Antalya'da polis şiddeti davasında iddianame kabul edildi",
+   "dosya": "20261215-antalyada-polis-siddeti-davasinda-iddianame-kabul-edildi-dfdf6.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:51)"
   }
  ]
 }
