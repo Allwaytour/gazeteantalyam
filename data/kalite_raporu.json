@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T11:58:12+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-05T12:28:23+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7036,66 +7021,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-15T13:20:23+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-13T09:47:51+03:00",
-   "baslik": "Manavgat Müftülüğü'nden Regaib Kandili'nde hane ziyaretleri",
-   "kaynak": "Nehir Haber",
-   "kaynak_url": "https://www.nehir.net/manavgat-son-dakika-haberleri/manavgat-muftulugu-nden-regaib-kandili-nde-hane-ziyaretleri-27248849",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261212-manavgat-muftulugunden-regaib-kandilinde-hane-ziyaretleri-30606.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-13T09:53:10+03:00",
-   "baslik": "Muratpaşa'da teknoloji devrimi ve yerli üretim vurgusu",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/uysal-teknoloji-devrimini-kacirma-luksumuz-yok-/579316/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261213-muratpasada-teknoloji-devrimi-ve-yerli-uretim-vurgusu-cf527.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-13T09:53:40+03:00",
-   "baslik": "Hoş Seda Korosu'ndan 10'uncu yıla özel Türk sanat müziği konseri",
-   "kaynak": "Antalya3T",
-   "kaynak_url": "https://www.antalyabihaber.com/antalyada-turk-sanat-muzigiyle-10-yillik-yolculuk",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261212-hos-seda-korosundan-10uncu-yila-ozel-turk-sanat-muzigi-99589.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-13T10:15:41+03:00",
    "baslik": "Manavgat'ta 17 dönümlük tarım arazisi icradan satışa çıkarıldı",
@@ -12208,6 +12151,46 @@
    "gorsel": {
     "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
    }
+  },
+  {
+   "tarih": "2026-12-15T13:24:09+03:00",
+   "baslik": "Antalya iş gücü piyasasında açık iş sayısı iş arayanları geride bıraktı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyada-iskura-kayitli-85-bin-kisi-is-ariyor-93-bin-acik-is-bulunuyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261215-antalya-is-gucu-piyasasinda-acik-is-sayisi-is-arayanlari-92d8f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "240593c1ecd438a2",
+    "puan": 8,
+    "gerekce": "İş görüşmesi ve başvuru sürecini açıkça gösterdiği için haberle doğrudan uyumludur.",
+    "gorunen": "Ofis masasında CV inceleyen insan kaynakları yetkilisi ve aday.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-15T13:24:28+03:00",
+   "baslik": "Akseki Belediyesi mühendis alacak: Başvurular aralık ayında başlıyor",
+   "dosya": "20261215-akseki-belediyesi-muhendis-alacak-basvurular-aralik-ayinda-2821b.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-15T13:24:28+03:00",
+   "baslik": "Antalya'da seralarda plastik ip yerine pamuk ipi dönemi başlatılıyor",
+   "dosya": "20261215-antalyada-seralarda-plastik-ip-yerine-pamuk-ipi-donemi-5625d.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:21)"
   }
  ]
 }
