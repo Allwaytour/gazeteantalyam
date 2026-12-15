@@ -42,8 +42,8 @@ kaynak: Batman Çağdaş
 kaynak_url: https://www.batmancagdas.com/petrolspor-ilk-devreyi-antalyaspor-maciyla-kapatacak
 bekleme:
   ilk: '2026-12-15T16:26:13+03:00'
-  deneme: 0
-  sonraki: '2026-12-15T18:26:13+03:00'
+  deneme: 1
+  sonraki: '2026-12-15T22:26:13+03:00'
   brief:
     ana_konu: Antalyaspor ile Batman Petrolspor arasındaki TFF 1. Lig futbol maçı.
     olmasi_gereken:
@@ -68,7 +68,7 @@ bekleme:
     - stadyum
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797339000
 ---
 TFF 1. Lig'de ilk devre, 19. hafta karşılaşmalarıyla kapanacak. Son dönemde yakaladığı çıkışla dikkat çeken Antalyaspor, ligin ilk devresinin son sınavında deplasmanda Batman Petrolspor'un konuğu olacak. Üst sıralardaki dengeleri yakından ilgilendiren bu kritik mücadele, iki renktaş ekibi karşı karşıya getirecek.

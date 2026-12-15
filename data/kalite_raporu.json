@@ -1,22 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-05T16:28:36+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1,
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-05T16:58:39+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7032,60 +7016,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.33,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-15T18:20:18+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-13T16:46:22+03:00",
-   "baslik": "Menderes Türel'den Melih Gökçek'in su indirimi uyarısı anısı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/menderes-turelden-melih-gokcek-anisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261213-menderes-turelden-melih-gokcekin-su-indirimi-uyarisi-anisi-6fc6c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-13T16:47:39+03:00",
-   "baslik": "Antalya'da 11 aylık turist sayısı 15,6 milyonu aştı",
-   "dosya": "20261213-antalyada-11-aylik-turist-sayisi-15-6-milyonu-asti-ab60d.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:46)"
-  },
-  {
-   "tarih": "2026-12-13T16:47:39+03:00",
-   "baslik": "Antalya'da kereste fabrikasında patlama: 1 kişi hayatını kaybetti",
-   "dosya": "20261213-antalyada-kereste-fabrikasinda-patlama-1-kisi-hayatini-ab433.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:17)"
-  },
-  {
-   "tarih": "2026-12-13T16:47:39+03:00",
-   "baslik": "Forum X'ten Antalya için ortak akıl ve bağımsız düşünce vurgusu",
-   "dosya": "20261213-forum-xten-antalya-icin-ortak-akil-ve-bagimsiz-dusunce-5e35a.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:46)"
-  },
-  {
-   "tarih": "2026-12-13T16:47:39+03:00",
-   "baslik": "Zeynep Dağıstanlı'nın kozmik felek sergisi izlenime sunuldu",
-   "dosya": "20261213-zeynep-dagistanlinin-kozmik-felek-sergisi-izlenime-sunuldu-bc164.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
   {
    "tarih": "2026-12-13T17:16:29+03:00",
    "baslik": "Antalya Şehir Hastanesi tramvay hattı için çağrı",
@@ -12210,6 +12158,84 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:29)"
+  },
+  {
+   "tarih": "2026-12-15T18:21:47+03:00",
+   "baslik": "Alanya'da şiddetli yağışlar sonrası heyelan ve yol çökmeleri yaşandı",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/alanyada-korkutan-goruntuler-cok-sayida-ev-bosaltildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261215-alanyada-siddetli-yagislar-sonrasi-heyelan-ve-yol-cokmeleri-fc277.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "8c869d40ce018648",
+    "puan": 9,
+    "gerekce": "Brief'te istenen çökmüş yol ve hasar görmüş zemin unsurunu birebir ve başarılı şekilde göstermektedir.",
+    "gorunen": "Şiddetli yağış nedeniyle çökmüş ve yarığı oluşan asfalt yol",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-15T18:26:57+03:00",
+   "baslik": "Antalya'da yılbaşı çiçek pazarında durgunluk hakim",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-cicek-piyasasinda-yilbasi-durgunlugu-alim-uysaldan-sektore-kritik-degerlendirme/391460",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "etiketler: Türkçe karakteri eksik kelimeler: Alim",
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+   },
+   "dosya": "karantina/haber/20261215-antalyada-yilbasi-cicek-pazarinda-durgunluk-hakim-6b02c.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-15T18:29:37+03:00",
+   "baslik": "Yeni Parti Antalya il örgütü 19 ilçede saha çalışması gerçekleştirdi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/yeni-parti-antalya-il-orgutu-19-ilcede-sahaya-cikti/391458",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261215-yeni-parti-antalya-il-orgutu-19-ilcede-saha-calismasi-3b507.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-15T18:31:22+03:00",
+   "baslik": "Antalyaspor ilk devrenin son maçında Petrolspor'a konuk olacak",
+   "dosya": "20261215-antalyaspor-ilk-devrenin-son-macinda-petrolspora-konuk-462a2.md",
+   "deneme": 1,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "bekliyor (sonraki deneme 22:26)"
+  },
+  {
+   "tarih": "2026-12-15T18:31:22+03:00",
+   "baslik": "Turizmin görünmeyen kahramanları Antalya'da zirvede buluşuyor",
+   "dosya": "20261215-turizmin-gorunmeyen-kahramanlari-antalyada-zirvede-bulusuyor-34a50.md",
+   "deneme": 2,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "bekliyor (sonraki deneme 00:21)"
   }
  ]
 }

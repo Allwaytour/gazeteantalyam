@@ -43,8 +43,8 @@ kaynak: Tourism Today
 kaynak_url: https://www.tourismtoday.net/turizm-haberleri/stk/turizmin-gorunmeyen-kahramanlari-antalyada-bulusuyor-housekeeping-365-zirvesi-basliyor
 bekleme:
   ilk: '2026-12-15T12:21:51+03:00'
-  deneme: 1
-  sonraki: '2026-12-15T18:21:51+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T00:21:51+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen otel housekeeping zirvesi
     olmasi_gereken:
@@ -67,7 +67,7 @@ bekleme:
     - turizm toplantısı
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797325380
 ---
 Otel Temizlik Eğitimi ve Dekorasyonu Derneği Akdeniz Topluluğu ev sahipliğinde ve Linos Works organizasyonuyla gerçekleştirilecek olan HOUSEKEEPING 365 Zirvesi, turizm sektörünün karar vericilerini aynı çatı altında buluşturacak. Türkiye'nin farklı bölgelerinden çok sayıda Executive Housekeeper ile tedarikçi firmayı ağırlayacak olan buluşma, konaklama sektöründe hizmet kalitesini, sürdürülebilirliği ve insan kaynağını güçlendirmeyi amaçlıyor.
