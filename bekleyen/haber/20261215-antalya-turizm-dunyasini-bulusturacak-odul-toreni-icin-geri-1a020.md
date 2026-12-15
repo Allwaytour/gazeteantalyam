@@ -42,8 +42,8 @@ kaynak: Turizm Aktüel
 kaynak_url: https://www.turizmaktuel.com/haber/geleneksel-fun-sun-golden-awards-odul-toreni-antalya-da-yapilacak
 bekleme:
   ilk: '2026-12-15T20:21:10+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T02:21:10+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T08:21:10+03:00'
   brief:
     ana_konu: Turizm acenteleri için düzenlenen ödül töreni ve sektörel buluşma.
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - otel konferans salonu
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797353218
 ---
 Antalya, turizm sektörünün önemli etkinliklerinden birine daha ev sahipliği yapmaya hazırlanıyor. FUN&SUN tarafından her yıl düzenlenen ve başarılı acentelerin ödüllendirildiği Golden Awards, bu yıl 25-29 Aralık tarihleri arasında Belek'te bulunan Cornelia Diamond Golf Resort & Spa'da yapılacak. Etkinlik, Rusya ve Belarus'tan gelecek seyahat acentesi temsilcilerini bir araya getirecek.
