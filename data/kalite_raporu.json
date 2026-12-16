@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T23:31:07+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-07T00:01:07+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6998,17 +6985,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-17T01:53:01+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T22:49:03+03:00",
-   "baslik": "Muratpaşa'da trafik kazası: Park halindeki araçlara çarptı",
-   "dosya": "20261214-muratpasada-trafik-kazasi-park-halindeki-araclara-carpti-f6645.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-14T22:49:03+03:00",
    "baslik": "Nüfus ve Vatandaşlık İşleri'nden kimlik kartı yenileme uyarısı",
@@ -11988,6 +11980,25 @@
    "deneme": 2,
    "sonuc": "seçildi (7/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-17T01:53:33+03:00",
+   "baslik": "Antalyaspor ve Beşiktaş mücadelesinden geriye kalanlar",
+   "kaynak": "Gündem Beşiktaş",
+   "kaynak_url": "https://gundembesiktas.com/grafik/hafta/2010-11-23",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-antalyaspor-ve-besiktas-mucadelesinden-geriye-kalanlar-54477.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
