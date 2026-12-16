@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T14:37:05+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-06T15:00:19+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7015,68 +7000,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-16T17:22:17+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T17:23:51+03:00",
-   "baslik": "Antalya nostalji tramvayı için ihale tarihi açıklandı",
-   "dosya": "20261214-antalya-nostalji-tramvayi-icin-ihale-tarihi-aciklandi-ef6f7.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-14T17:23:51+03:00",
-   "baslik": "Dr. Burhanettin Onat vefatının 50. yılında Antalya'da anılacak",
-   "dosya": "20261214-dr-burhanettin-onat-vefatinin-50-yilinda-antalyada-anilacak-1f5fc.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:23)"
-  },
-  {
-   "tarih": "2026-12-14T17:49:16+03:00",
-   "baslik": "Antalya'da 14 Aralık'ta asayiş, ekonomi ve belediye meclisi gündemi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/gundem/antalyada-14-aralik-hareketliligi-yangin-arama-calismalari-ve-meclis-gundemi/391379",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-antalyada-14-aralikta-asayis-ekonomi-ve-belediye-meclisi-84265.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T17:50:36+03:00",
-   "baslik": "Antalya eski belediye başkanı Burhanettin Onat anıldı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyanin-eski-belediye-baskani-burhanettin-onat-anildi/391378",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261214-antalya-eski-belediye-baskani-burhanettin-onat-anildi-41e1d.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "b3fd5eb49b16a6ad",
-    "puan": 7,
-    "gerekce": "Genel bir mezarlık ortamını ve kabirleri gösteriyor, anma haberi için kabul edilebilir düzeyde ilgili.",
-    "gorunen": "Çiçekli ve sarmaşıklı mezar taşları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-14T17:51:54+03:00",
    "baslik": "Antalya müzesi'nin sesi Döşemealtı'nda tiyatro sahnesinde yankılandı",
@@ -11981,6 +11920,38 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 20:23)"
+  },
+  {
+   "tarih": "2026-12-16T17:26:12+03:00",
+   "baslik": "Antalyaspor maçının biletleri satışa sunuldu",
+   "dosya": "20261216-antalyaspor-macinin-biletleri-satisa-sunuldu-f6354.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-16T17:26:12+03:00",
+   "baslik": "BİK Bölge Müdürü uluçamlıbel'den Jandarma Komutanı Bekmez'e ziyaret",
+   "dosya": "20261216-bik-bolge-muduru-ulucamlibelden-jandarma-komutani-bekmeze-646bd.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:55)"
+  },
+  {
+   "tarih": "2026-12-16T17:26:12+03:00",
+   "baslik": "Döşemealtı'nda sağlık ve hasta nakil hizmetleri kesintisiz sürüyor",
+   "dosya": "20261216-dosemealtinda-saglik-ve-hasta-nakil-hizmetleri-kesintisiz-69f92.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:22)"
+  },
+  {
+   "tarih": "2026-12-16T17:26:12+03:00",
+   "baslik": "Kumluca'da hırdavat dükkanında başlayan üretim 4 ülkeye ulaştı",
+   "dosya": "20261216-kumlucada-hirdavat-dukkaninda-baslayan-uretim-4-ulkeye-b7f83.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:22)"
   }
  ]
 }

@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyada-saglik-hizmeti-ucretsiz-veriliyor
 bekleme:
   ilk: '2026-12-16T11:22:21+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T17:22:21+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T23:22:21+03:00'
   brief:
     ana_konu: Döşemealtı Belediyesi tarafından yürütülen sağlık ve hasta nakil hizmetleri
     olmasi_gereken:
