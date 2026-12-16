@@ -42,8 +42,8 @@ kaynak: Batman Sonsöz Gazetesi
 kaynak_url: https://www.batmansonsoz.net/haber/aydin-gulmez-den-taraftar-gruplarina-birlik-cagrisi-gun-birlik-olma-gunudur-116134.html
 bekleme:
   ilk: '2026-12-16T20:24:38+03:00'
-  deneme: 1
-  sonraki: '2026-12-17T02:24:38+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T08:24:38+03:00'
   brief:
     ana_konu: Aydın Gülmez'in taraftarlara birlik çağrısı
     olmasi_gereken:

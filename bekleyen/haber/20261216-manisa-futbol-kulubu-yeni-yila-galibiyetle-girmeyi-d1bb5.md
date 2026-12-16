@@ -41,8 +41,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/manisa-haberleri/manisa-fk-yeni-yila-rahat-girmek-istiyor-119553259
 bekleme:
   ilk: '2026-12-16T20:23:55+03:00'
-  deneme: 1
-  sonraki: '2026-12-17T02:23:55+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T08:23:55+03:00'
   brief:
     ana_konu: Manisa Futbol Kulübü'nün yaklaşan Sarıyer maçı öncesi hazırlık süreci.
     olmasi_gereken:

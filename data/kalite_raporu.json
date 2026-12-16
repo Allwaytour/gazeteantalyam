@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-07T00:31:12+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-07T01:01:04+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6996,44 +6983,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-17T02:53:19+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T23:19:09+03:00",
-   "baslik": "Antalya'da 15 katlı yapılaşma talebine meclisten onay çıkmadı",
-   "dosya": "20261214-antalyada-15-katli-yapilasma-talebine-meclisten-onay-cikmadi-eb939.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:50)"
-  },
-  {
-   "tarih": "2026-12-14T23:19:09+03:00",
-   "baslik": "Sadık Acar'dan bütçe tepkisi: Eğitim bütçesi eriyor",
-   "dosya": "20261214-sadik-acardan-butce-tepkisi-egitim-butcesi-eriyor-e5dcb.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:51)"
-  },
-  {
-   "tarih": "2026-12-14T23:49:04+03:00",
-   "baslik": "Turkcell Süper Kupa finali Antalya'da oynanacak",
-   "kaynak": "Haberler",
-   "kaynak_url": "https://www.haberler.com/spor/tff-super-kupa-toplantisini-yapti-final-9-ocak-20525549-haberi/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-turkcell-super-kupa-finali-antalyada-oynanacak-22fb6.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-14T23:49:30+03:00",
    "baslik": "Manavgat'ta katı atık ücretlerine yargı engeli",
@@ -11997,6 +11962,30 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-17T02:53:25+03:00",
+   "baslik": "Antalya'da çiftçilerden ve tarım esnafından 72 ay yapılandırma talebi",
+   "dosya": "20261216-antalyada-ciftcilerden-ve-tarim-esnafindan-72-ay-d9ee7.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-17T02:53:25+03:00",
+   "baslik": "Aydın Gülmez'den Antalyaspor maçı öncesi birlik çağrısı",
+   "dosya": "20261216-aydin-gulmezden-antalyaspor-maci-oncesi-birlik-cagrisi-22e68.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:24)"
+  },
+  {
+   "tarih": "2026-12-17T02:53:25+03:00",
+   "baslik": "Manisa Futbol Kulübü yeni yıla galibiyetle girmeyi hedefliyor",
+   "dosya": "20261216-manisa-futbol-kulubu-yeni-yila-galibiyetle-girmeyi-d1bb5.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:23)"
   }
  ]
 }
