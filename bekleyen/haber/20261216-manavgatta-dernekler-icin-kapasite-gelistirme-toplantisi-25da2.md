@@ -44,8 +44,8 @@ kaynak: Nehir Haber
 kaynak_url: https://www.nehir.net/manavgat-son-dakika-haberleri/manavgat-ta-ortak-kapasite-ve-gelisim-projesi-toplantisi-yapildi-27248945
 bekleme:
   ilk: '2026-12-16T19:54:01+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T21:54:01+03:00'
+  deneme: 1
+  sonraki: '2026-12-17T01:54:01+03:00'
   brief:
     ana_konu: Manavgat'ta düzenlenen sivil toplum kuruluşları kapasite geliştirme toplantısı.
     olmasi_gereken:
