@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T09:29:49+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-06T09:59:54+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7027,60 +7012,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-16T11:51:57+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T15:23:58+03:00",
-   "baslik": "Antalya'da grip vakalarına karşı bağışıklığı destekleyen 7 besin",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/grip-vakalari-artiyor-iste-bagisiklik-sistemini-guclendiren-7-besin/579367/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261214-antalyada-grip-vakalarina-karsi-bagisikligi-destekleyen-7-4ce78.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "7898c836346c44de",
-    "puan": 10,
-    "gerekce": "Bağışıklık güçlendirici meyve ve sebzeleri doğrudan ve net şekilde gösteriyor.",
-    "gorunen": "Masada limon, portakal, zencefil ve kuruyemişler.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-14T15:24:49+03:00",
-   "baslik": "Antalya milletvekili Şerafettin Kılıç'tan tarım ve bütçe eleştirisi",
-   "kaynak": "Avrupa Gazete",
-   "kaynak_url": "https://www.avrupagazete.co.uk/saadet-partisi-antalya-milletvekili-serafettin-kilic-tarim-bir-milli-guvenlik-meselesidir",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-antalya-milletvekili-serafettin-kilictan-tarim-ve-butce-b8608.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T15:25:04+03:00",
-   "baslik": "Antalya'da Türk-İş'ten vergide adalet çağrısı",
-   "dosya": "20261214-antalyada-turk-isten-vergide-adalet-cagrisi-a4b0f.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:18)"
-  },
   {
    "tarih": "2026-12-14T15:25:04+03:00",
    "baslik": "Cam Piramit ve AKM'nin kiralanması teklifi meclis gündeminde",
@@ -11907,6 +11856,68 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-16T11:52:19+03:00",
+   "baslik": "Manavgat Belediyespor'dan taraftara kritik maç daveti",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/manavgat/manavgat-belediyesporun-kritik-macina-taraftar-daveti/391495",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-manavgat-belediyespordan-taraftara-kritik-mac-daveti-fecee.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-16T11:53:16+03:00",
+   "baslik": "Gazipaşa Belediyespor'dan hakem tepkisi",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/gazipasa-belediyespordan-tffye-rest-emegimizi-calanlara-hakkimiz-haramdir",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-gazipasa-belediyespordan-hakem-tepkisi-62942.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-16T11:53:35+03:00",
+   "baslik": "Antalya'daki Trabzon Tanıtım Günleri'nde Vakfıkebir standına yoğun ilgi",
+   "kaynak": "VAKFIKEBİR BÜYÜKLİMAN POSTASI GAZETESİ",
+   "kaynak_url": "https://www.buyuklimanpostasi.com/antalya-trabzon-gunlerine-vakfikebir-damgasini-vurdu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261216-antalyadaki-trabzon-tanitim-gunlerinde-vakfikebir-standina-f98de.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a65c7606d5c43521",
+    "puan": 7,
+    "gerekce": "Vakfıkebir ekmeğini andıran geleneksel ekmekleri gösteriyor ancak tanıtım standı ortamını yansıtmıyor.",
+    "gorunen": "Yakın çekim yuvarlak ve esmer geleneksel ekmek somunları",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
