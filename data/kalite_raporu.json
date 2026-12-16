@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T11:00:12+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 1,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-06T11:30:05+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7029,33 +7014,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-16T13:22:12+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T15:51:16+03:00",
-   "baslik": "Antalya'da meclis öncesi AK Parti grubunda buluşma",
-   "dosya": "20261214-antalyada-meclis-oncesi-ak-parti-grubunda-bulusma-55ff3.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:39)"
-  },
-  {
-   "tarih": "2026-12-14T15:51:16+03:00",
-   "baslik": "Antalyaspor eski antrenörü İlker Püren Fenerbahçe'de görev yapıyor",
-   "dosya": "20261214-antalyaspor-eski-antrenoru-ilker-puren-fenerbahcede-gorev-431c6.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:40)"
-  },
-  {
-   "tarih": "2026-12-14T15:51:16+03:00",
-   "baslik": "Antalyaspor'da Veysel ve Güray'ın duruşu takdir topladı",
-   "dosya": "20261214-antalyasporda-veysel-ve-gurayin-durusu-takdir-topladi-bb675.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:48)"
-  },
   {
    "tarih": "2026-12-14T15:51:16+03:00",
    "baslik": "Antalyaspor'un 60. yıl gecesinde mali tablo ve iletişim tartışmaları",
@@ -11940,6 +11914,40 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-16T13:23:27+03:00",
+   "baslik": "Manavgat'ta muhasebede yapay zeka ve dijital dönüşüm eğitimi",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/manavgatta-muhasebede-yapay-zeka-ve-dijital-donusum-egitimi-duzenlendi-119553588",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261216-manavgatta-muhasebede-yapay-zeka-ve-dijital-donusum-egitimi-74b4d.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-16T13:26:01+03:00",
+   "baslik": "Döşemealtı'nda sağlık ve hasta nakil hizmetleri kesintisiz sürüyor",
+   "dosya": "20261216-dosemealtinda-saglik-ve-hasta-nakil-hizmetleri-kesintisiz-69f92.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:22)"
+  },
+  {
+   "tarih": "2026-12-16T13:26:01+03:00",
+   "baslik": "Kumluca'da hırdavat dükkanında başlayan üretim 4 ülkeye ulaştı",
+   "dosya": "20261216-kumlucada-hirdavat-dukkaninda-baslayan-uretim-4-ulkeye-b7f83.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }
