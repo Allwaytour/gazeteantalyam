@@ -41,8 +41,8 @@ kaynak: Haber Antalya
 kaynak_url: https://www.haberantalya.com/antalyada-tirin-altinda-kalan-adam-hava-yastigiyla-kurtarildi/535118
 bekleme:
   ilk: '2026-12-15T22:52:23+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T04:52:23+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T10:52:23+03:00'
   brief:
     ana_konu: Tırın altında kalan kişinin itfaiye tarafından kurtarılması
     olmasi_gereken:

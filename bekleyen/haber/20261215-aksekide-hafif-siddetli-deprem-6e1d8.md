@@ -41,8 +41,8 @@ kaynak: Lider Gazete
 kaynak_url: https://www.lidergazete.com/antalya-gunlugu/antalyada-deprem-aksekide-21-buyuklugunde-sarsinti/266502
 bekleme:
   ilk: '2026-12-15T22:52:00+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T04:52:00+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T10:52:00+03:00'
   brief:
     ana_konu: Akseki'de meydana gelen hafif şiddetli deprem
     olmasi_gereken:
