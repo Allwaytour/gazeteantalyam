@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T04:59:35+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-06T05:29:35+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7025,35 +7012,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-16T06:57:24+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T13:19:50+03:00",
-   "baslik": "Cam Piramit ve AKM'nin kiralanması teklifi meclis gündeminde",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-cam-piramit-ve-akmnin-10-yilligina-kiralanma-teklifi-tartisma-yaratti-yapilarin-mimari-yoneticisinden-kritik-uyari/391349",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: meclis → Meclis",
-     "spot: kiralanması → kiralanmasını",
-     "spot: planlanan → planlayan",
-     "metin: \n\n  → \n\n"
-    ],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Cam Piramit ve AKM'nin kiralanması teklifi Meclis gündeminde → Cam Piramit ve AKM'nin kiralanması teklifi meclis gündeminde"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-cam-piramit-ve-akmnin-kiralanmasi-teklifi-meclis-gundeminde-0bc64.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-14T13:20:26+03:00",
    "baslik": "Aksu'daki tartışmalı imar uygulamasına mahkemeden ret kararı",
@@ -12074,6 +12048,14 @@
    "tarih": "2026-12-16T06:51:41+03:00",
    "baslik": "Yeni Parti Antalya il örgütü 19 ilçede saha çalışması gerçekleştirdi",
    "dosya": "20261215-yeni-parti-antalya-il-orgutu-19-ilcede-saha-calismasi-3b507.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-16T06:57:43+03:00",
+   "baslik": "Eurodesk 2026 yılı ikinci değerlendirme toplantısı Antalya'da yapıldı",
+   "dosya": "20261215-eurodesk-2026-yili-ikinci-degerlendirme-toplantisi-antalyada-ef9c0.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
