@@ -2,8 +2,6 @@
 title: İnşaat mühendisleri için 15 yeni tip sözleşme yayımlandı
 date: '2026-12-15T19:40:37+03:00'
 ozet: TMMOB İnşaat Mühendisleri Odası, mesleki hakları korumak ve çalışma koşullarını iyileştirmek amacıyla 15 farklı tip sözleşmeyi kullanıma sundu.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: insaat
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Bilgisayar ekranında teknik çizim ve proje planı inceleyen bir mühendis.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Haberin konusu olan mühendislik ve teknik doküman/proje çizimi unsurlarını başarıyla yansıtıyor. Görsel, profesyonel bir çalışma ortamını temsil ediyor.'
+  surum: b2
   konu_imza: ae4ba25537e5
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/506d69fa5cc2337c.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Haberin konusu olan mühendislik ve teknik doküman/proje çizimi unsurlarını başarıyla yansıtıyor. Görsel, profesyonel bir çalışma ortamını temsil ediyor.
+    tarih: '2026-12-16T04:52:09+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,31 +46,9 @@ otomatik: true
 yz: true
 kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/insaat-muhendislerine-15-yeni-sozlesme-hangi-haklar-tanindi/391467
-bekleme:
-  ilk: '2026-12-15T22:21:51+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T04:21:51+03:00'
-  brief:
-    ana_konu: İnşaat mühendisleri için hazırlanan yeni tip sözleşmelerin duyurulması.
-    olmasi_gereken:
-    - inşaat mühendisi
-    - proje çizimleri veya teknik dokümanlar
-    varliklar:
-    - ad: TMMOB İnşaat Mühendisleri Odası
-      tur: kurum
-    kacinilacaklar:
-    - siyasetçi
-    - kaza veya yıkım görüntüsü
-    sorgular_en:
-    - civil engineer with blueprints
-    - construction project planning
-    sorgular_tr:
-    - inşaat mühendisi
-    - proje dosyası
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: 'seçilen görsel indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g1b596c33bc01bf8c668e3e11b017083ffd93d3f427a4182868546dd707fe89dc466925a1548f394cd76d7ceb896cccc73f1bf'
-  kaynak_ts: 1797352837
+gorsel: /images/haber-gorsel/506d69fa5cc2337c.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 TMMOB İnşaat Mühendisleri Odası (İMO), inşaat mühendislerinin çalışma hayatındaki belirsizlikleri gidermek ve hak kayıplarının önüne geçmek için hazırladığı 15 tip sözleşmeyi kamuoyuyla paylaştı. "Talebimiz Geleceğimiz" ve "Sözde Kalmasın, Yazılı Olsun" sloganlarıyla duyurulan sözleşme örneklerine, Oda'nın internet sitesi üzerinden erişim sağlanabiliyor.
 

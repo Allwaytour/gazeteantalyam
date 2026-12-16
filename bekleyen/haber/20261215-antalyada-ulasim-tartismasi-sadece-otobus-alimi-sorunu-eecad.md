@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/baskan-vekili-busra-ozdemir-cozecegiz-dedi-yasin-arslan-antalya-otobusle-dolsa-da-ulasim-sorunu-cozulmez/391442
 bekleme:
   ilk: '2026-12-15T22:22:09+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T04:22:09+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T10:22:09+03:00'
   brief:
     ana_konu: Antalya'da toplu taşıma sistemine yönelik tartışmalar ve otobüs yatırımları.
     olmasi_gereken:
