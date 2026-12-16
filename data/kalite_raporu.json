@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T09:59:54+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-06T10:30:05+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7027,41 +7014,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-16T12:22:00+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T15:25:04+03:00",
-   "baslik": "Cam Piramit ve AKM'nin kiralanması teklifi meclis gündeminde",
-   "dosya": "20261214-cam-piramit-ve-akmnin-kiralanmasi-teklifi-meclis-gundeminde-0bc64.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:20)"
-  },
-  {
-   "tarih": "2026-12-14T15:48:11+03:00",
-   "baslik": "Gazipaşa ve Finike'de üreticilere yönelik bilgilendirme çalışmaları yapıldı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/gazipasada-zeytinyagi-ureticilerine-kalite-egitimi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261214-gazipasa-ve-finikede-ureticilere-yonelik-bilgilendirme-c0c68.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "450a13a593e25c72",
-    "puan": 9,
-    "gerekce": "Zeytin taneleri ve zeytinyağı detayını mükemmel biçimde yansıtıyor, haberin özetiyle birebir uyumlu.",
-    "gorunen": "Kaseden akan zeytinyağı ve taze zeytin taneleri",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-14T15:48:33+03:00",
    "baslik": "Nüfus ve Vatandaşlık İşleri'nden kimlik kartı yenileme uyarısı",
@@ -11917,6 +11885,50 @@
     "gorunen": "Yakın çekim yuvarlak ve esmer geleneksel ekmek somunları",
     "taninir_yuz": false,
     "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-16T12:22:24+03:00",
+   "baslik": "Atso başkanı Bahar'dan Altıntaş ve hal yasası açıklaması",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/konysiadin-konugu-atso-baskani-bahar-oldu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: bahar → Bahar",
+     "baslik: altıntaş → Altıntaş"
+    ],
+    "kurallar": [
+     "spot: kesme işareti tek karaktere indirildi",
+     "metin: kesme işareti tek karaktere indirildi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-atso-baskani-bahardan-altintas-ve-hal-yasasi-aciklamasi-1a49b.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-16T12:22:48+03:00",
+   "baslik": "Kekova'daki 4 bin 700 yıllık batık Türkiye'nin en önemli ikinci keşfi seçildi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/kekovadaki-4-bin-700-yillik-batik-turkiyenin-en-onemli-2nci-arkeolojik-kesfi/391499",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-kekovadaki-4-bin-700-yillik-batik-turkiyenin-en-onemli-42b70.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
    }
   }
  ]
