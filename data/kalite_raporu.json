@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T05:59:41+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-06T06:29:45+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7023,49 +7010,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-16T08:21:32+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 2,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T13:37:57+03:00",
-   "baslik": "Antalya'da meclis öncesi AK Parti grubunda buluşma",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/vekil-ozdemir-yeni-partisiyle-meclis-oncesi-yeniden-bir-araya-geldi/391347",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Meclis → meclis"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-antalyada-meclis-oncesi-ak-parti-grubunda-bulusma-55ff3.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T13:39:15+03:00",
-   "baslik": "İklim 2026 kongresi tamamlandı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/iklim-2026-tamamlandi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-iklim-2026-kongresi-tamamlandi-ed98c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-14T13:39:51+03:00",
    "baslik": "Antalyaspor eski antrenörü İlker Püren Fenerbahçe'de görev yapıyor",
@@ -12038,6 +11998,22 @@
    "tarih": "2026-12-16T07:51:54+03:00",
    "baslik": "Antalya'da NATO soruşturması kapsamında tutuklu bulunan öğrenci tahliye edildi",
    "dosya": "20261215-antalyada-nato-sorusturmasi-kapsaminda-tutuklu-bulunan-2c784.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-16T08:21:49+03:00",
+   "baslik": "Antalya turizm dünyasını buluşturacak ödül töreni için geri sayım başladı",
+   "dosya": "20261215-antalya-turizm-dunyasini-bulusturacak-odul-toreni-icin-geri-1a020.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-16T08:21:49+03:00",
+   "baslik": "Aykut Kaya'dan tarım ve su yönetimi için acil çözüm çağrısı",
+   "dosya": "20261215-aykut-kayadan-tarim-ve-su-yonetimi-icin-acil-cozum-cagrisi-b49cf.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
