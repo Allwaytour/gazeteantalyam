@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T13:00:16+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-12-06T13:30:19+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7026,39 +7011,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-16T15:22:07+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T16:51:17+03:00",
-   "baslik": "Sadık Acar'dan bütçe tepkisi: Eğitim bütçesi eriyor",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/egitim-is-antalya-sube-baskani-sadik-acardan-butce-tepkisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Milli → Millî",
-     "etiket: Milli Eğitim Bakanlığı → Millî Eğitim Bakanlığı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-sadik-acardan-butce-tepkisi-egitim-butcesi-eriyor-e5dcb.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T16:51:39+03:00",
-   "baslik": "Antalya toplu taşıma filosuna katılan yeni otobüsler tanıtıldı",
-   "dosya": "20261214-antalya-toplu-tasima-filosuna-katilan-yeni-otobusler-a2b9f.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:49)"
-  },
   {
    "tarih": "2026-12-14T16:51:39+03:00",
    "baslik": "Antalya turizminde yeni dönem: Düşük fiyat yerine yüksek hizmet kalitesi hedefi",
@@ -11971,6 +11941,51 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 18:52)"
+  },
+  {
+   "tarih": "2026-12-16T15:22:25+03:00",
+   "baslik": "Antalyaspor maçının biletleri satışa sunuldu",
+   "kaynak": "Batman Rehber Gazetesi",
+   "kaynak_url": "https://batmanrehbergazetesi.com/batman-petrolspor-antalyaspor-macinin-biletleri-satisa-cikti-iste-fiyatlar",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-antalyaspor-macinin-biletleri-satisa-sunuldu-f6354.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-16T15:23:11+03:00",
+   "baslik": "Manavgat'taki güneş enerjisi santrali projesine tepki",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/manavgatta-628-milyonluk-projeye-tepki",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: artırın → artıran"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261216-manavgattaki-gunes-enerjisi-santrali-projesine-tepki-706b2.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "6a6377c73c339c98",
+    "puan": 8,
+    "gerekce": "Tarım arazileri üzerindeki güneş panellerini gösterdiği için haberin çevre ve arazi tartışması bağlamına çok uygun.",
+    "gorunen": "Yeşil arazi ve tarım alanları arasına kurulmuş güneş paneli tarlası",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
