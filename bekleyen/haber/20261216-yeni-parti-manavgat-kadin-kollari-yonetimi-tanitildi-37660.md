@@ -42,8 +42,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/yeni-parti-manavgat-kadin-kollari-yonetimi-tanitildi-119553792
 bekleme:
   ilk: '2026-12-16T15:53:49+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T17:53:49+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T21:53:49+03:00'
   brief:
     ana_konu: Yeni Parti Manavgat Kadın Kolları yönetimi tanıtım toplantısı
     olmasi_gereken:
