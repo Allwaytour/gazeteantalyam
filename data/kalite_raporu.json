@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T18:30:38+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-06T19:00:37+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7002,49 +6989,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-16T20:52:39+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T19:48:42+03:00",
-   "baslik": "Döşemealtı'ndaki 6 parsel için beklenen imar değişikliğine onay çıkmadı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-6-parsel-icin-flas-karar-imar-degisikligine-vize-cikmadi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261214-dosemealtindaki-6-parsel-icin-beklenen-imar-degisikligine-2c17f.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "6179f48f4b617b67",
-    "puan": 8,
-    "gerekce": "İmar planı değişikliği haberini doğrudan destekleyen, konuyla ilgili somut bir görsel.",
-    "gorunen": "Mimari bir proje çizimi (plan) ve üzerinde kalem.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-14T19:50:38+03:00",
-   "baslik": "Antalya'da 14 Aralık'ta asayiş, ekonomi ve belediye meclisi gündemi",
-   "dosya": "20261214-antalyada-14-aralikta-asayis-ekonomi-ve-belediye-meclisi-84265.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:49)"
-  },
-  {
-   "tarih": "2026-12-14T19:50:38+03:00",
-   "baslik": "Antalya'da meclis öncesi AK Parti grubunda buluşma",
-   "dosya": "20261214-antalyada-meclis-oncesi-ak-parti-grubunda-bulusma-55ff3.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:39)"
-  },
   {
    "tarih": "2026-12-14T19:50:38+03:00",
    "baslik": "Antalyaspor eski antrenörü İlker Püren Fenerbahçe'de görev yapıyor",
@@ -11924,6 +11886,77 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 02:23)"
+  },
+  {
+   "tarih": "2026-12-16T20:52:53+03:00",
+   "baslik": "Antalya Tenis İhtisas Kulübü Türkiye Tenis Ligi finallerinde mağlup oldu",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/spor/turkiye-tenis-ligi-finallerinde-antalya-ekibi-atikten-sanssiz-yenilgi-2-1/391530",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261216-antalya-tenis-ihtisas-kulubu-turkiye-tenis-ligi-finallerinde-7f664.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "2de0d091d1070d54",
+    "puan": 7,
+    "gerekce": "Tenis maçı atmosferini ve brief'teki unsurları başarıyla yansıtıyor. Ancak sporcu haberdeki kişi değil.",
+    "gorunen": "Tenis kortunda raketle vuruş yapan bir erkek tenisçi.",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-16T20:53:15+03:00",
+   "baslik": "Kemer Belediyesi geçici personel alımı yapacak",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/kemer-belediyesine-6-ay-sureli-gecici-isci-alinacak",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: personellerin → personelin",
+     "metin:  →  ",
+     "metin: ikametgah → ikametgâh"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-kemer-belediyesi-gecici-personel-alimi-yapacak-cc91f.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-16T20:53:51+03:00",
+   "baslik": "Yılbaşı öncesi sahte alkol uyarısı: Hayati risk taşıyor",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/yilbasi-oncesi-sahte-alkol-uyarisi/579450/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261216-yilbasi-oncesi-sahte-alkol-uyarisi-hayati-risk-tasiyor-f537e.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "6ad7e15af1a2dc89",
+    "puan": 7,
+    "gerekce": "Ölümcül tehlikeyi simgeleyen güçlü bir görsel, sahte alkolün hayati risk taşımasıyla iyi örtüşüyor.",
+    "gorunen": "Kapüşonlu bir kişinin tuttuğu kuru kafa ve kemik figürlü kart.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
