@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T05:29:35+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-06T05:39:51+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7025,17 +7012,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-16T07:21:39+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T13:20:26+03:00",
-   "baslik": "Aksu'daki tartışmalı imar uygulamasına mahkemeden ret kararı",
-   "dosya": "20261214-aksudaki-tartismali-imar-uygulamasina-mahkemeden-ret-karari-88d30.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-14T13:20:26+03:00",
    "baslik": "Antalya Doğal Yaşam Parkı'nda öğrencilere maymunlar tanıtıldı",
@@ -12056,6 +12048,14 @@
    "tarih": "2026-12-16T06:57:43+03:00",
    "baslik": "Eurodesk 2026 yılı ikinci değerlendirme toplantısı Antalya'da yapıldı",
    "dosya": "20261215-eurodesk-2026-yili-ikinci-degerlendirme-toplantisi-antalyada-ef9c0.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-16T07:21:56+03:00",
+   "baslik": "Antalya'da kış tedbirleri ve sahipsiz hayvanlar için koordinasyon toplantısı",
+   "dosya": "20261215-antalyada-kis-tedbirleri-ve-sahipsiz-hayvanlar-icin-a63e8.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
