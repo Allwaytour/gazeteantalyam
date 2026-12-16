@@ -42,8 +42,8 @@ kaynak: Antalya Son Haber
 kaynak_url: https://www.antalyasonhaber.com/ergun-kanimizin-son-damlasina-kadar-savasacagiz-361912h.htm
 bekleme:
   ilk: '2026-12-16T21:54:18+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T23:54:18+03:00'
+  deneme: 1
+  sonraki: '2026-12-17T03:54:18+03:00'
   brief:
     ana_konu: Antalyaspor Başkanı Mustafa Ergün'ün basın toplantısı
     olmasi_gereken:

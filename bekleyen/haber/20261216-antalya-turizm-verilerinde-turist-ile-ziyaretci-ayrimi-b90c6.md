@@ -42,8 +42,8 @@ kaynak: Haber Antalya
 kaynak_url: https://www.haberantalya.com/antalya-turizminde-gercek-rakamlar-turist-mi-ziyaretci-mi/535169
 bekleme:
   ilk: '2026-12-16T21:53:35+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T23:53:35+03:00'
+  deneme: 1
+  sonraki: '2026-12-17T03:53:35+03:00'
   brief:
     ana_konu: Antalya turizm verilerinin analizi ve turist-ziyaretçi kavramlarının tartışılması.
     olmasi_gereken:
