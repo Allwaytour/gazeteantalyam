@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T03:59:28+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-06T04:29:24+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7027,17 +7012,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-16T06:21:28+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T12:52:03+03:00",
-   "baslik": "Antalya turizminde yeni dönem: Düşük fiyat yerine yüksek hizmet kalitesi hedefi",
-   "dosya": "20261214-antalya-turizminde-yeni-donem-dusuk-fiyat-yerine-yuksek-44bf7.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 19 column 7 (char 502)",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-14T13:18:02+03:00",
    "baslik": "Antalya'da Türk-İş'ten vergide adalet çağrısı",
@@ -12090,6 +12080,14 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 11:21)"
+  },
+  {
+   "tarih": "2026-12-16T06:21:46+03:00",
+   "baslik": "Alanya turizminde iki farklı tablo: Alman pazarı hareketli, küçük oteller riskte",
+   "dosya": "20261215-alanya-turizminde-iki-farkli-tablo-alman-pazari-hareketli-f358d.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
