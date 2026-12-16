@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/kekovadaki-4-bin-700-yillik-batik-turkiyenin-en-onemli-2nci-arkeolojik-kesfi/391499
 bekleme:
   ilk: '2026-12-16T12:22:49+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T14:22:49+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T18:22:49+03:00'
   brief:
     ana_konu: Antalya Kekova açıklarında bulunan 4 bin 700 yıllık antik gemi batığı
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - antik gemi batığı
     tarihi_haber: true
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797411533
 ---
 Türkiye genelinde gerçekleştirilen arkeolojik çalışmalar sonucunda yılın en dikkat çekici keşifleri belirlendi. Uzmanlar tarafından hazırlanan ve ülke genelindeki önemli buluntuların yer aldığı seçkide, Antalya'nın sığ ve derin sularındaki araştırmalar da öne çıktı. Kekova Adası açıklarında yürütülen su altı çalışmalarında gün yüzüne çıkarılan ve Guinness Dünya Rekorları tarafından dünyanın bilinen en eski gemi batığı olarak tescillenen eser, listede ikinci sırada kendine yer buldu.
