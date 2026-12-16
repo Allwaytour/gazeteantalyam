@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T18:00:43+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.67,
-   "islenen": 8
-  },
-  {
    "tarih": "2026-12-06T18:30:38+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7004,79 +6989,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.33,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-16T20:22:28+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 3,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T18:50:33+03:00",
-   "baslik": "Turizm istihdamının yüzde 89'u konaklama ve yiyecek sektöründe",
-   "dosya": "20261214-turizm-istihdaminin-yuzde-89u-konaklama-ve-yiyecek-306f2.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:49)"
-  },
-  {
-   "tarih": "2026-12-14T19:18:50+03:00",
-   "baslik": "Safinaz'ın İzdivacı tiyatro oyunu Antalya'da sahneleniyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/muratpasa/safinazin-izdivaci-18-aralikta-izleyicileri-kahkahaya-bogacak/391373",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-safinazin-izdivaci-tiyatro-oyunu-antalyada-sahneleniyor-a405c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T19:19:24+03:00",
-   "baslik": "Akdeniz Üniversitesi ile Aksu Belediyesi arasında iş birliği protokolü imzalandı",
-   "kaynak": "DHA | Demirören Haber Ajansı",
-   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/akdeniz-universitesi-ile-aksu-belediyesi-arasin-3000709",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-akdeniz-universitesi-ile-aksu-belediyesi-arasinda-is-birligi-6353d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T19:20:10+03:00",
-   "baslik": "Aksu'daki tartışmalı imar uygulamasına mahkemeden ret kararı",
-   "dosya": "20261214-aksudaki-tartismali-imar-uygulamasina-mahkemeden-ret-karari-88d30.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-14T19:20:10+03:00",
-   "baslik": "Antalya'da Türk-İş'ten vergide adalet çağrısı",
-   "dosya": "20261214-antalyada-turk-isten-vergide-adalet-cagrisi-a4b0f.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:18)"
-  },
-  {
-   "tarih": "2026-12-14T19:20:10+03:00",
-   "baslik": "Sadık Acar'dan bütçe tepkisi: Eğitim bütçesi eriyor",
-   "dosya": "20261214-sadik-acardan-butce-tepkisi-egitim-butcesi-eriyor-e5dcb.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:51)"
-  },
   {
    "tarih": "2026-12-14T19:48:42+03:00",
    "baslik": "Döşemealtı'ndaki 6 parsel için beklenen imar değişikliğine onay çıkmadı",
@@ -11900,6 +11828,102 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:55)"
+  },
+  {
+   "tarih": "2026-12-16T20:22:42+03:00",
+   "baslik": "Konyaaltı'nda Yörük kültürünü yaşatan müze kapılarını açtı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/yoruk-kulturun-hafizasi-cennet-vadisinde-yasatiliyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-konyaaltinda-yoruk-kulturunu-yasatan-muze-kapilarini-acti-d6027.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-16T20:23:38+03:00",
+   "baslik": "Antalya'da yağışlar sonrası Üzümdere Irmağı'nda görsel şölen",
+   "kaynak": "Gezelim",
+   "kaynak_url": "https://www.gezelim.com/dagdan-fiskiran-su-selaleye-donustu-antalyada-irmak-ile-bulusan-sular-mest-etti-176674.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "metin: bitişik/bozuk kelimeler: Üzümdere, Üzümdere"
+    ],
+    "degisiklikler": [
+     "metin: yeraltı → yer altı",
+     "metin: doğa severlerin → doğaseverlerin"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261216-antalyada-yagislar-sonrasi-uzumdere-irmaginda-gorsel-solen-32543.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-16T20:23:49+03:00",
+   "baslik": "Manisa Futbol Kulübü yeni yıla galibiyetle girmeyi hedefliyor",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/manisa-haberleri/manisa-fk-yeni-yila-rahat-girmek-istiyor-119553259",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-manisa-futbol-kulubu-yeni-yila-galibiyetle-girmeyi-d1bb5.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-16T20:24:11+03:00",
+   "baslik": "Aydın Gülmez'den Antalyaspor maçı öncesi birlik çağrısı",
+   "kaynak": "Batman Sonsöz Gazetesi",
+   "kaynak_url": "https://www.batmansonsoz.net/haber/aydin-gulmez-den-taraftar-gruplarina-birlik-cagrisi-gun-birlik-olma-gunudur-116134.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: hemşehricilik → hemşehrilik"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-aydin-gulmezden-antalyaspor-maci-oncesi-birlik-cagrisi-22e68.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-16T20:24:44+03:00",
+   "baslik": "Antalya'da çiftçilerden ve tarım esnafından 72 ay yapılandırma talebi",
+   "dosya": "20261216-antalyada-ciftcilerden-ve-tarim-esnafindan-72-ay-d9ee7.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:24)"
+  },
+  {
+   "tarih": "2026-12-16T20:24:44+03:00",
+   "baslik": "Manisa FK gözünü Sarıyer maçına çevirdi",
+   "dosya": "20261216-manisa-fk-gozunu-sariyer-macina-cevirdi-1af8b.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:23)"
   }
  ]
 }

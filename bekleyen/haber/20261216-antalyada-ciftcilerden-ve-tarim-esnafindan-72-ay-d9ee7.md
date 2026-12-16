@@ -43,8 +43,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/ciftciye-72-ay-yapilandirma-talebi
 bekleme:
   ilk: '2026-12-16T14:24:42+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T20:24:42+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T02:24:42+03:00'
   brief:
     ana_konu: Antalya'da çiftçilerin ve tarım esnafının finansman sıkıntıları ile borç yapılandırma talepleri.
     olmasi_gereken:
