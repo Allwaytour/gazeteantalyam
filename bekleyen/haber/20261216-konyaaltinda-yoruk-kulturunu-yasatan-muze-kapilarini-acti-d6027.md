@@ -42,8 +42,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/yoruk-kulturun-hafizasi-cennet-vadisinde-yasatiliyor
 bekleme:
   ilk: '2026-12-16T20:22:54+03:00'
-  deneme: 1
-  sonraki: '2026-12-17T02:22:54+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T08:22:54+03:00'
   brief:
     ana_konu: Konyaaltı'nda açılan Yörük Müzesi ve sergilenen kültürel öğeler
     olmasi_gereken:
