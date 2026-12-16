@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T20:00:55+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-06T20:30:48+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7002,57 +6989,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-16T22:22:51+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T20:20:55+03:00",
-   "baslik": "Alanya sanayisinde yeşil dönüşüm için iş birliği adımı",
-   "dosya": "20261214-alanya-sanayisinde-yesil-donusum-icin-is-birligi-adimi-882b2.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 23:54)"
-  },
-  {
-   "tarih": "2026-12-14T20:20:55+03:00",
-   "baslik": "Alanya'da trafik yoğunluğu sürücüleri ve yayaları zorluyor",
-   "dosya": "20261214-alanyada-trafik-yogunlugu-suruculeri-ve-yayalari-zorluyor-16f1a.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-14T20:20:55+03:00",
-   "baslik": "Alanya'da yol çalışması sonrası bırakılan çukurlar tepki çekti",
-   "dosya": "20261214-alanyada-yol-calismasi-sonrasi-birakilan-cukurlar-tepki-ead03.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:19)"
-  },
-  {
-   "tarih": "2026-12-14T20:20:55+03:00",
-   "baslik": "Yörükoğlu Süt yeni dolum tesisi için temel attı",
-   "dosya": "20261214-yorukoglu-sut-yeni-dolum-tesisi-icin-temel-atti-dfd1b.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:18)"
-  },
-  {
-   "tarih": "2026-12-14T20:20:55+03:00",
-   "baslik": "Zafer Partisi Antalya il kongresi aralık ayında yapılacak",
-   "dosya": "20261214-zafer-partisi-antalya-il-kongresi-aralik-ayinda-yapilacak-25611.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:54)"
-  },
-  {
-   "tarih": "2026-12-14T20:49:07+03:00",
-   "baslik": "Akdeniz'de Kaş açıklarında art arda iki deprem ölçüldü",
-   "dosya": "20261214-akdenizde-kas-aciklarinda-art-arda-iki-deprem-olculdu-4840d.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:21)"
-  },
   {
    "tarih": "2026-12-14T20:49:07+03:00",
    "baslik": "Muratpaşa'da balkonlardan düşen beton parçaları araçta hasara yol açtı",
@@ -11945,6 +11897,89 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 03:53)"
+  },
+  {
+   "tarih": "2026-12-16T22:23:11+03:00",
+   "baslik": "Rusya'dan Antalya'ya uçuş kotalarında 2027 yaz sezonu için kısıtlama kararı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/rusyadan-gelen-ucus-kotalarinda-sok-dusus-antalyaya-gelecek-turist-sayisinda-sert-dusus-kapida-mi/391538",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: tur → Tur"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-rusyadan-antalyaya-ucus-kotalarinda-2027-yaz-sezonu-icin-6513a.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-16T22:23:30+03:00",
+   "baslik": "Gazipaşa'da kontrolden çıkan araç cami duvarına çarptı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/100-metre-boyunca-onune-geleni-yikti-cami-duvarina-carparak-durabildi-119554070",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-gazipasada-kontrolden-cikan-arac-cami-duvarina-carpti-db76b.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-16T22:23:59+03:00",
+   "baslik": "Antalya OSB'de yeşil dönüşüm ve su verimliliği zirvesi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-osbde-yesil-donusum-zirvesi/391537",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-antalya-osbde-yesil-donusum-ve-su-verimliligi-zirvesi-93519.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-16T22:24:19+03:00",
+   "baslik": "Antalya kış turizminde 10 ay hedefi için ortak kampanya çağrısı",
+   "dosya": "20261216-antalya-kis-turizminde-10-ay-hedefi-icin-ortak-kampanya-57214.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:23)"
+  },
+  {
+   "tarih": "2026-12-16T22:24:19+03:00",
+   "baslik": "Konyaaltı'nda Yörük kültürünü yaşatan müze kapılarını açtı",
+   "dosya": "20261216-konyaaltinda-yoruk-kulturunu-yasatan-muze-kapilarini-acti-d6027.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:22)"
+  },
+  {
+   "tarih": "2026-12-16T22:24:19+03:00",
+   "baslik": "Manisa Futbol Kulübü yeni yıla galibiyetle girmeyi hedefliyor",
+   "dosya": "20261216-manisa-futbol-kulubu-yeni-yila-galibiyetle-girmeyi-d1bb5.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:23)"
   }
  ]
 }
