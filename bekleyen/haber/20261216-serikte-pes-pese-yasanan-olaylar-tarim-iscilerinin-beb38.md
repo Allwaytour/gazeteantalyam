@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/tarim-senden-serikteki-olumlere-isyan-hep-bizim-cocuklarimiz-oluyor/391528
 bekleme:
   ilk: '2026-12-16T18:55:12+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T20:55:12+03:00'
+  deneme: 1
+  sonraki: '2026-12-17T00:55:12+03:00'
   brief:
     ana_konu: Serik'te tarım işçilerinin yaşadığı trajik olaylar ve arama çalışmaları
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - dere yatağı
     tarihi_haber: false
     hassas: true
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797435457
 ---
 Antalya'nın Serik ilçesinde geçimini tarımla sağlayan işçi ailelerinin çocuklarının hayatını kaybettiği iki ayrı olay derin üzüntü yarattı. Sera işçiliği yapan Suriyeli bir ailenin konakladığı konteynerde anne ve babanın işte olduğu sırada yangın çıktı. Kısa sürede yayılan alevlerin arasında kalan altı yaşındaki Bera Steyf ile iki yaşındaki kardeşi Aye Steyf yaşamını yitirdi. Yaşanan bu facianın ardından Tarım İşçileri Sendikası bir açıklama yaparak tarım işçilerinin karşı karşıya kaldığı zorlu barınma ve çalışma şartlarına dikkat çekti.

@@ -41,8 +41,8 @@ kaynak: Batman Rehber Gazetesi
 kaynak_url: https://batmanrehbergazetesi.com/batman-petrolspor-antalyaspor-macinin-biletleri-satisa-cikti-iste-fiyatlar
 bekleme:
   ilk: '2026-12-16T15:22:34+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T21:22:34+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T03:22:34+03:00'
   brief:
     ana_konu: Antalyaspor ile Batman Petrolspor maçı öncesi bilet satışları ve stadyum hazırlıkları.
     olmasi_gereken:

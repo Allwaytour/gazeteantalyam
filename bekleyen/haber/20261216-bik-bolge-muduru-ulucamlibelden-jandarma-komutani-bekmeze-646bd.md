@@ -43,8 +43,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/bik-bolge-muduru-ulucamlibelden-jandarma-komutani-bekmeze-ziyaret
 bekleme:
   ilk: '2026-12-16T14:55:30+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T20:55:30+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T02:55:30+03:00'
   brief:
     ana_konu: Basın İlan Kurumu Antalya Bölge Müdürü'nün İl Jandarma Komutanı Hüseyin Bekmez'i ziyareti
     olmasi_gereken:
