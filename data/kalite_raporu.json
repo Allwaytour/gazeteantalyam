@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T11:30:05+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-06T12:00:16+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7027,33 +7012,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-16T13:52:29+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T15:51:16+03:00",
-   "baslik": "Antalyaspor'un 60. yıl gecesinde mali tablo ve iletişim tartışmaları",
-   "dosya": "20261214-antalyasporun-60-yil-gecesinde-mali-tablo-ve-iletisim-40dd0.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:48)"
-  },
-  {
-   "tarih": "2026-12-14T15:51:16+03:00",
-   "baslik": "İklim 2026 kongresi tamamlandı",
-   "dosya": "20261214-iklim-2026-kongresi-tamamlandi-ed98c.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:39)"
-  },
-  {
-   "tarih": "2026-12-14T15:51:16+03:00",
-   "baslik": "Kepez'deki kış spor okullarında yedi farklı branşta eğitimler sürüyor",
-   "dosya": "20261214-kepezdeki-kis-spor-okullarinda-yedi-farkli-bransta-egitimler-217c3.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 12 column 7 (char 311)",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-14T16:18:01+03:00",
    "baslik": "Konyaaltı Belediyesi'nin SGK takas teklifi Büyükşehir Meclisi'nden geçti",
@@ -11945,6 +11919,30 @@
    "tarih": "2026-12-16T13:26:01+03:00",
    "baslik": "Kumluca'da hırdavat dükkanında başlayan üretim 4 ülkeye ulaştı",
    "dosya": "20261216-kumlucada-hirdavat-dukkaninda-baslayan-uretim-4-ulkeye-b7f83.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-16T13:54:51+03:00",
+   "baslik": "Gazipaşa Belediyespor'dan hakem tepkisi",
+   "dosya": "20261216-gazipasa-belediyespordan-hakem-tepkisi-62942.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:53)"
+  },
+  {
+   "tarih": "2026-12-16T13:54:51+03:00",
+   "baslik": "Kumluca'da hırdavat dükkanında başlayan üretim 4 ülkeye ulaştı",
+   "dosya": "20261216-kumlucada-hirdavat-dukkaninda-baslayan-uretim-4-ulkeye-b7f83.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:22)"
+  },
+  {
+   "tarih": "2026-12-16T13:54:51+03:00",
+   "baslik": "Manavgat Belediyespor'dan taraftara kritik maç daveti",
+   "dosya": "20261216-manavgat-belediyespordan-taraftara-kritik-mac-daveti-fecee.md",
    "deneme": 1,
    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "durum": "hata; sonraki turda yeniden"

@@ -40,8 +40,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/kucuk-bir-atolyede-baslayan-perde-uretimini-uluslararasi-pazara-tasidi-119553355
 bekleme:
   ilk: '2026-12-16T11:22:49+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T13:22:49+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T17:22:49+03:00'
   brief:
     ana_konu: Antalya'nın Kumluca ilçesinde perde üretimi yaparak yurt dışına ihraç eden bir işletme
     olmasi_gereken:

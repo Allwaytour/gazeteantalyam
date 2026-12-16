@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/gazipasa-belediyespordan-tffye-rest-emegimizi-calanlara-hakkimiz-haramdir
 bekleme:
   ilk: '2026-12-16T11:53:26+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T13:53:26+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T17:53:26+03:00'
   brief:
     ana_konu: Gazipaşa Belediyespor ile Korkuteli Belediyespor arasında oynanan futbol maçı sonrasında yaşanan hakem tartışmaları.
     olmasi_gereken:
