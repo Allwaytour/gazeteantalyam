@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T08:59:49+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-06T09:29:49+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7025,149 +7012,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-16T11:21:50+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 5,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T14:20:21+03:00",
-   "baslik": "Akdeniz'de Kaş açıklarında art arda iki deprem ölçüldü",
-   "kaynak": "Bölge Gündemi",
-   "kaynak_url": "https://www.bolgegundemi.com/antalya/akdenizde-kas-aciklarinda-22-ve-19-buyuklugunde-deprem-olculdu-258830.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-akdenizde-kas-aciklarinda-art-arda-iki-deprem-olculdu-4840d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T14:21:09+03:00",
-   "baslik": "Kaş'ta atıl arazilere lavanta fidesi dikiliyor",
-   "dosya": "20261214-kasta-atil-arazilere-lavanta-fidesi-dikiliyor-302f5.md",
-   "deneme": 1,
-   "sonuc": "seçildi (9/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-14T14:48:13+03:00",
-   "baslik": "29 ilde sahte içki operasyonu: 76 şüpheliye adli işlem",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/29-ilde-sahte-icki-operasyonu-76-supheli-hakkinda-adli-islem/579366/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261214-29-ilde-sahte-icki-operasyonu-76-supheliye-adli-islem-5805c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "c55932a8a00fcee3",
-    "puan": 7,
-    "gerekce": "Sahte içki operasyonu haberi için içki şişelerini somut olarak gösteriyor, okuru yanıltmıyor.",
-    "gorunen": "Karanlık arka planda içki şişelerinin boyun kısımları.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-14T14:49:00+03:00",
-   "baslik": "Antalya toplu taşıma filosuna katılan yeni otobüsler tanıtıldı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyanin-yeni-otobusleri-gorucuye-cikti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-antalya-toplu-tasima-filosuna-katilan-yeni-otobusler-a2b9f.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T14:49:18+03:00",
-   "baslik": "Skål International Antalya yeni yıl galasında buluştu",
-   "dosya": "20261214-skal-international-antalya-yeni-yil-galasinda-bulustu-dfaae.md",
-   "deneme": 3,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-14T15:18:23+03:00",
-   "baslik": "Antalya nostalji tramvayı için ihale tarihi açıklandı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/nostalji-tramvay-geri-donuyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: icin → için"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-antalya-nostalji-tramvayi-icin-ihale-tarihi-aciklandi-ef6f7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T15:19:53+03:00",
-   "baslik": "Antalya Büyükşehir Meclisi'nde ayakkabı kutusu tartışması",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/buyuksehir-meclisinde-ayakkabi-kutusu-hesaplasmasi-yayicidan-bayraktara-sert-gonderme/391364",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: çaſrıda → çağrıda",
-     "metin: ayrılmayacaƟını → ayrılmayacağını"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-antalya-buyuksehir-meclisinde-ayakkabi-kutusu-tartismasi-c236c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-   }
-  },
-  {
-   "tarih": "2026-12-14T15:23:12+03:00",
-   "baslik": "Dr. Burhanettin Onat vefatının 50. yılında Antalya'da anılacak",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/gundem/dr-burhanettin-onat-kimdir-antalyanin-tarihine-damga-vuran-isim/391361",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-dr-burhanettin-onat-vefatinin-50-yilinda-antalyada-anilacak-1f5fc.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-14T15:23:58+03:00",
    "baslik": "Antalya'da grip vakalarına karşı bağışıklığı destekleyen 7 besin",
@@ -11940,6 +11802,108 @@
    "tarih": "2026-12-16T10:51:56+03:00",
    "baslik": "Milletvekili Durgun'dan Antalya tarımı için acil çözüm çağrısı",
    "dosya": "20261215-milletvekili-durgundan-antalya-tarimi-icin-acil-cozum-706d8.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-16T11:22:12+03:00",
+   "baslik": "Döşemealtı'nda sağlık ve hasta nakil hizmetleri kesintisiz sürüyor",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-saglik-hizmeti-ucretsiz-veriliyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-dosemealtinda-saglik-ve-hasta-nakil-hizmetleri-kesintisiz-69f92.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-16T11:22:34+03:00",
+   "baslik": "Kumluca'da hırdavat dükkanında başlayan üretim 4 ülkeye ulaştı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/kucuk-bir-atolyede-baslayan-perde-uretimini-uluslararasi-pazara-tasidi-119553355",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-kumlucada-hirdavat-dukkaninda-baslayan-uretim-4-ulkeye-b7f83.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-16T11:23:36+03:00",
+   "baslik": "Antalya'da kültürler buluşması göç ve uyum temasını ele alacak",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-birlikte-yasama-kulturu-sanatla-gucleniyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261216-antalyada-kulturler-bulusmasi-goc-ve-uyum-temasini-ele-c7ecc.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "0ee456a904e31ec0",
+    "puan": 7,
+    "gerekce": "Kültürel dans ve sahne performansını yansıtıyor, habere uygun ancak kalabalık bir ekip göstermiyor.",
+    "gorunen": "Sahne ışıkları altında renkli kıyafetlerle dans eden iki performans sanatçısı.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-16T11:23:52+03:00",
+   "baslik": "Akseki'de hafif şiddetli deprem",
+   "dosya": "20261215-aksekide-hafif-siddetli-deprem-6e1d8.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-16T11:23:52+03:00",
+   "baslik": "Antalya'da 25 ressamdan Türkan Saylan'a sanatla vefa",
+   "dosya": "20261215-antalyada-25-ressamdan-turkan-saylana-sanatla-vefa-be738.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-16T11:23:52+03:00",
+   "baslik": "Antalya'da tırın altında kalan kişi itfaiye ekiplerince kurtarıldı",
+   "dosya": "20261215-antalyada-tirin-altinda-kalan-kisi-itfaiye-ekiplerince-2c6cf.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-16T11:23:52+03:00",
+   "baslik": "Antalyaspor sezonun ilk yarısını Batman'da kapatıyor",
+   "dosya": "20261215-antalyaspor-sezonun-ilk-yarisini-batmanda-kapatiyor-16d65.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-16T11:23:52+03:00",
+   "baslik": "Antalyaspor'da 58 milyon liralık haciz şoku",
+   "dosya": "20261215-antalyasporda-58-milyon-liralik-haciz-soku-e1650.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
