@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T17:30:37+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-06T18:00:43+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7003,82 +6988,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-16T19:52:33+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2,
+    "kurum": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.33,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T18:49:27+03:00",
-   "baslik": "Kumluca'da motosiklet kazası: Bir yaralı",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/kumluca-ilcesinde-devrilen-motosikletin-surucusu-yaralandi-119551980",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-kumlucada-motosiklet-kazasi-bir-yarali-8588d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T18:49:39+03:00",
-   "baslik": "Alanya'da yılbaşı çekilişi heyecanı: Biletlere yoğun ilgi var",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/tam-1-milyar-tl-alanyada-zengin-olma-hayali-suruyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-alanyada-yilbasi-cekilisi-heyecani-biletlere-yogun-ilgi-var-338f1.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T18:50:01+03:00",
-   "baslik": "Antalya siyasetinde hareketli günler: İki başkan meclis toplantısında yer almadı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/iki-baskan-da-mecliste-yoktu-kocagoze-transfer-uysala-adaylik-iddiasi/391381",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-antalya-siyasetinde-hareketli-gunler-iki-baskan-meclis-7b6ad.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T18:50:33+03:00",
-   "baslik": "Antalya'da 15 katlı yapılaşma talebine meclisten onay çıkmadı",
-   "dosya": "20261214-antalyada-15-katli-yapilasma-talebine-meclisten-onay-cikmadi-eb939.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:50)"
-  },
-  {
-   "tarih": "2026-12-14T18:50:33+03:00",
-   "baslik": "Nüfus ve Vatandaşlık İşleri'nden kimlik kartı yenileme uyarısı",
-   "dosya": "20261214-nufus-ve-vatandaslik-islerinden-kimlik-karti-yenileme-e415d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:49)"
-  },
   {
    "tarih": "2026-12-14T18:50:33+03:00",
    "baslik": "Turizm istihdamının yüzde 89'u konaklama ve yiyecek sektöründe",
@@ -11873,6 +11801,105 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 22:25)"
+  },
+  {
+   "tarih": "2026-12-16T19:52:58+03:00",
+   "baslik": "Gazipaşa'da havacılık sektörü gençlerle buluştu",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/gazipasada-havacilik-sektoru-genclerle-bulustu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261216-gazipasada-havacilik-sektoru-genclerle-bulustu-dfef3.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "9e54a27ea0cd25db",
+    "puan": 8,
+    "gerekce": "Haberin içeriği olan 'öğrencilerle buluşma' ve 'dinleyici' temasını birebir yansıtıyor. Konferans ortamını başarıyla temsil ediyor.",
+    "gorunen": "Bir konferans salonunda veya sınıfta ders dinleyen öğrenciler.",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-16T19:53:17+03:00",
+   "baslik": "Batı Akdeniz'de işletmelere 15 milyon TL'ye kadar faizsiz kredi desteği",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/faizsiz-kredi-destegi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261216-bati-akdenizde-isletmelere-15-milyon-tlye-kadar-faizsiz-dc523.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "58dfceb0c00bf9f4",
+    "puan": 7,
+    "gerekce": "Yatırım ve finansal planlama temasını başarıyla yansıtan, ofis ortamını destekleyen bir görsel.",
+    "gorunen": "Bir masa üzerinde grafikler, laptop ve kahve fincanı; grafik üzerinde işaret eden bir el.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-16T19:53:54+03:00",
+   "baslik": "Manavgat'ta dernekler için kapasite geliştirme toplantısı düzenlendi",
+   "kaynak": "Nehir Haber",
+   "kaynak_url": "https://www.nehir.net/manavgat-son-dakika-haberleri/manavgat-ta-ortak-kapasite-ve-gelisim-projesi-toplantisi-yapildi-27248945",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-manavgatta-dernekler-icin-kapasite-gelistirme-toplantisi-25da2.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-16T19:54:11+03:00",
+   "baslik": "Demre'deki Kömürlük Sahili'nde yenileme çalışmaları tamamlandı",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/demre-de-sahil-bandi-daha-guvenli-hale-geldi/579486/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261216-demredeki-komurluk-sahilinde-yenileme-calismalari-tamamlandi-c7c7d.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "0b6bb110a29f0f9d",
+    "puan": 10,
+    "gerekce": "Haberin konusunu, mekânını ve yapılan çalışmayı birebir yansıtan, güncel ve doğru bir görsel.",
+    "gorunen": "Demre Kömürlük Sahili'nde devam eden istinat duvarı inşaatı ve çalışan işçiler.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-16T19:55:57+03:00",
+   "baslik": "Dağcı ve fotoğrafçı Gülşen Antalya'da doğa hikayelerini paylaştı",
+   "dosya": "20261216-dagci-ve-fotografci-gulsen-antalyada-doga-hikayelerini-c586b.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:55)"
   }
  ]
 }
