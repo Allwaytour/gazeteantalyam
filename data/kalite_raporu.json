@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T12:30:12+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-06T13:00:16+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7026,78 +7011,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-16T14:52:21+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T16:22:05+03:00",
-   "baslik": "Kumluca'da kuyumcuya soygun girişimi: Şüpheli kısa sürede yakalandı",
-   "dosya": "20261214-kumlucada-kuyumcuya-soygun-girisimi-supheli-kisa-surede-d1706.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-14T16:22:05+03:00",
-   "baslik": "Muratpaşa'da trafik kazası: Park halindeki araçlara çarptı",
-   "dosya": "20261214-muratpasada-trafik-kazasi-park-halindeki-araclara-carpti-f6645.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:47)"
-  },
-  {
-   "tarih": "2026-12-14T16:22:05+03:00",
-   "baslik": "Yörükoğlu Süt yeni dolum tesisi için temel attı",
-   "dosya": "20261214-yorukoglu-sut-yeni-dolum-tesisi-icin-temel-atti-dfd1b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:18)"
-  },
-  {
-   "tarih": "2026-12-14T16:48:44+03:00",
-   "baslik": "Alanya yat limanı için imar planı revizyonu süreci başlatıldı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-yat-limani-icin-dugmeye-basildi-planlar-degisiyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Alanya Yat Limanı için imar planı revizyonu süreci başlatıldı → Alanya yat limanı için imar planı revizyonu süreci başlatıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261214-alanya-yat-limani-icin-imar-plani-revizyonu-sureci-b70c0.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "244230f42e01c712",
-    "puan": 10,
-    "gerekce": "Görsel doğrudan Alanya Yat Limanı'nı ve Kızılkule'yi net bir şekilde gösterdiği için haberle mükemmel uyum sağlıyor.",
-    "gorunen": "Alanya Yat Limanı, Kızılkule ve sahil şeridi genel görünümü",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-14T16:48:58+03:00",
-   "baslik": "Antalya'da 15 katlı yapılaşma talebine meclisten onay çıkmadı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyadaki-15-katli-yapilasmaya-izin-cikmadi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-antalyada-15-katli-yapilasma-talebine-meclisten-onay-cikmadi-eb939.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-14T16:51:17+03:00",
    "baslik": "Sadık Acar'dan bütçe tepkisi: Eğitim bütçesi eriyor",
@@ -11938,6 +11869,108 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 17:53)"
+  },
+  {
+   "tarih": "2026-12-16T14:53:23+03:00",
+   "baslik": "Antalya'daki dans yarışmasında kürsüye çıktı",
+   "kaynak": "Haber Kıbrıs",
+   "kaynak_url": "https://haberkibris.com/su-sonmez-antalyada-kursuden-inmedi-1252-2026-12-16.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261216-antalyadaki-dans-yarismasinda-kursuye-cikti-0f768.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-16T14:54:21+03:00",
+   "baslik": "Gazipaşa'da yeni yıl pazarı heyecanı başlıyor",
+   "kaynak": "www.alanyagazetesi.com.tr",
+   "kaynak_url": "https://www.alanyagazetesi.com.tr/foto-galeri/gazipasa-da-yeni-yil-coskusu-basliyor_123",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261216-gazipasada-yeni-yil-pazari-heyecani-basliyor-7517e.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "7dce1d7586883881",
+    "puan": 8,
+    "gerekce": "Yeni yıl pazarı kalabalığını ve stantları başarılı şekilde gösteriyor.",
+    "gorunen": "Kabalık yeni yıl pazarı ve aydınlatmalar",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-16T14:54:56+03:00",
+   "baslik": "BİK Bölge Müdürü uluçamlıbel'den Jandarma Komutanı Bekmez'e ziyaret",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/bik-bolge-muduru-ulucamlibelden-jandarma-komutani-bekmeze-ziyaret",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "metin: kesme işareti tek karaktere indirildi",
+     "başlık cümle düzenine getirildi: BİK Bölge Müdürü Uluçamlıbel'den Jandarma Komutanı Bekmez'e ziyaret → BİK Bölge Müdürü uluçamlıbel'den Jandarma Komutanı Bekmez'e ziyaret"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-bik-bolge-muduru-ulucamlibelden-jandarma-komutani-bekmeze-646bd.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-16T14:56:45+03:00",
+   "baslik": "Anex, Rusya'nın 14 şehrinden Antalya'ya turist getirecek",
+   "kaynak": "Turizm Aktüel",
+   "kaynak_url": "https://www.turizmaktuel.com/haber/anex-rusya-nin-14-sehrinden-antalya-ya-turist-getirecek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: ANEX → Anex",
+     "spot: ANEX → Anex",
+     "metin: ANEX → Anex",
+     "metin: ANEX → Anex",
+     "etiket: ANEX → Anex"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261216-anex-rusyanin-14-sehrinden-antalyaya-turist-getirecek-b73d7.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "6d2fd2077a057978",
+    "puan": 8,
+    "gerekce": "Uçak ve havalimanı brief şartlarını net şekilde karşılar, turizm ve uçuş programı haberine uygundur.",
+    "gorunen": "Gece vakti havalimanı pistinde duran büyük bir kargo uçağı",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-16T14:57:03+03:00",
+   "baslik": "Antalyaspor'da kulübe ihtarname gönderen futbolcu sayısı 15'e ulaştı",
+   "dosya": "20261216-antalyasporda-kulube-ihtarname-gonderen-futbolcu-sayisi-15e-4dc1f.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 18:52)"
   }
  ]
 }

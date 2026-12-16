@@ -41,8 +41,8 @@ kaynak: Ajansspor
 kaynak_url: https://ajansspor.com/haber/antalyasporda-ihtarname-gonderen-futbolcu-sayisi-15e-cikti-740840
 bekleme:
   ilk: '2026-12-16T12:52:23+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T14:52:23+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T18:52:23+03:00'
   brief:
     ana_konu: Antalyaspor kulübünde yaşanan mali kriz ve futbolcu ihtarname gelişmesi
     olmasi_gereken:
