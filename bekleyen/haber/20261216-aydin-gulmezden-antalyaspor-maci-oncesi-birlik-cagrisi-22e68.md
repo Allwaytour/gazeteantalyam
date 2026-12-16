@@ -42,8 +42,8 @@ kaynak: Batman Sonsöz Gazetesi
 kaynak_url: https://www.batmansonsoz.net/haber/aydin-gulmez-den-taraftar-gruplarina-birlik-cagrisi-gun-birlik-olma-gunudur-116134.html
 bekleme:
   ilk: '2026-12-16T20:24:38+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T22:24:38+03:00'
+  deneme: 1
+  sonraki: '2026-12-17T02:24:38+03:00'
   brief:
     ana_konu: Aydın Gülmez'in taraftarlara birlik çağrısı
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - taraftarlar
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797403680
 ---
 Batman Petrolspor'un eski kulüp başkanı Aydın Gülmez, yaklaşan Antalyaspor müsabakası öncesinde taraftar gruplarına yönelik önemli açıklamalarda bulundu. Tribünlerde yaşanan fikir ayrılıklarının kulübe zarar verdiğini belirten Gülmez, taraftarları Batmanlılık ve hemşehrilik bilinciyle hareket etmeye davet etti.
