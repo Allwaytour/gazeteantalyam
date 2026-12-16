@@ -1,27 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T14:00:17+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [
-    {
-     "baslik": "Sağlık Bakanı Memişoğlu Antalya'da geleneksel tıp kongresinde konuştu",
-     "kaynak": "Bilim ve Sağlık Haber Ajansı",
-     "url": "https://www.bsha.com.tr/bakan-memisoglu-antalyada-uluslararasi-getat-kongresinde-konustu/"
-    }
-   ],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-06T14:30:20+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7023,100 +7002,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-16T16:22:08+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T16:51:39+03:00",
-   "baslik": "Antalya'da zirai don üreticiyi vurdu",
-   "dosya": "20261214-antalyada-zirai-don-ureticiyi-vurdu-af49f.md",
-   "deneme": 3,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-14T17:19:01+03:00",
-   "baslik": "Alanya'da öğrencilere değerler eğitimi verildi",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/mahmutlarda-ogrencilere-degerler-egitimi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261214-alanyada-ogrencilere-degerler-egitimi-verildi-d735b.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "d7aa2f0cb2b7574e",
-    "puan": 7,
-    "gerekce": "Sınıf ortamını açıkça gösteriyor ancak öğrenciler yok.",
-    "gorunen": "Boş bir sınıf, tahta, sıralar ve harita",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-14T17:21:58+03:00",
-   "baslik": "İbradı'da çeyrek asırdır atıl duran otel turizme açılıyor",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/ibradi-ilcesinde-25-yildir-atil-durumdaki-otel-turizme-kazandiriliyor-119551924",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-ibradida-ceyrek-asirdir-atil-duran-otel-turizme-aciliyor-ff4ef.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T17:23:21+03:00",
-   "baslik": "Gazipaşa'da sağanak dereleri taşırdı: 15 tekne battı",
-   "kaynak": "Ege Alternatif",
-   "kaynak_url": "https://www.egealternatif.com/haber/gazipasa-da-taskin-15-tekneyi-batirdi_106426/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261214-gazipasada-saganak-dereleri-tasirdi-15-tekne-batti-e7e55.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "942a95e4a1feb75c",
-    "puan": 8,
-    "gerekce": "Taşkın ve su basmış marina ortamını iyi yansıtıyor, haberin içeriğiyle uyumlu.",
-    "gorunen": "Su baskınına uğramış marina ve kıyıda bağlı tekneler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-14T17:23:51+03:00",
-   "baslik": "Antalya Büyükşehir Meclisi'nde ayakkabı kutusu tartışması",
-   "dosya": "20261214-antalya-buyuksehir-meclisinde-ayakkabi-kutusu-tartismasi-c236c.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-14T17:23:51+03:00",
-   "baslik": "Antalya Doğal Yaşam Parkı'nda öğrencilere maymunlar tanıtıldı",
-   "dosya": "20261214-antalya-dogal-yasam-parkinda-ogrencilere-maymunlar-tanitildi-7e9a9.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-14T17:23:51+03:00",
    "baslik": "Antalya nostalji tramvayı için ihale tarihi açıklandı",
@@ -11994,6 +11897,92 @@
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
    }
+  },
+  {
+   "tarih": "2026-12-16T16:22:26+03:00",
+   "baslik": "Antalya kış turizminde 10 ay hedefi için ortak kampanya çağrısı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/turizmde-12-ay-yerine-10-ay-hedefi-recep-yavuzdan-antalya-kis-turizmi-icin-ortak-kampanya-cagrisi/391518",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-antalya-kis-turizminde-10-ay-hedefi-icin-ortak-kampanya-57214.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-16T16:23:38+03:00",
+   "baslik": "Gazipaşa'da planlanan FSRU terminali projesi tartışma yarattı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/gazipasa/gazipasada-akdeniz-foklarinin-yuvalari-ve-muz-bahceleri-lng-terminaline-feda-mi-edilecek/391517",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261216-gazipasada-planlanan-fsru-terminali-projesi-tartisma-yaratti-80122.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "f7aed70dcd9ed961",
+    "puan": 8,
+    "gerekce": "Brief'te istenen sahil şeridini ve Akdeniz kıyısı doğasını net bir şekilde yansıtmaktadır.",
+    "gorunen": "Kayalıklar ve çakıl taşlı plajla buluşan masmavi deniz manzarası",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-16T16:25:02+03:00",
+   "baslik": "Kültür ve Turizm Bakanı Ersoy'dan Serik'teki yangın için taziye",
+   "kaynak": "Afyon Star Haber",
+   "kaynak_url": "https://www.afyonstarhaber.com/bakan-ersoy-dan-serik-te-hayatini-kaybeden-iki-kardes-icin-taziye-mesaji/414249/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-kultur-ve-turizm-bakani-ersoydan-serikteki-yangin-icin-ff0e9.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-16T16:25:42+03:00",
+   "baslik": "Antalya Ticaret ve Sanayi Odası başkanı Bahar'dan kent planlaması uyarısı",
+   "dosya": "20261216-antalya-ticaret-ve-sanayi-odasi-baskani-bahardan-kent-95894.md",
+   "deneme": 1,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-16T16:25:42+03:00",
+   "baslik": "Antalya'da çiftçilerden ve tarım esnafından 72 ay yapılandırma talebi",
+   "dosya": "20261216-antalyada-ciftcilerden-ve-tarim-esnafindan-72-ay-d9ee7.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:24)"
+  },
+  {
+   "tarih": "2026-12-16T16:25:42+03:00",
+   "baslik": "Manisa FK gözünü Sarıyer maçına çevirdi",
+   "dosya": "20261216-manisa-fk-gozunu-sariyer-macina-cevirdi-1af8b.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:23)"
   }
  ]
 }

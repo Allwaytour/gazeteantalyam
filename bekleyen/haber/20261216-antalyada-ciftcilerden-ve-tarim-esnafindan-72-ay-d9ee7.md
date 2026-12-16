@@ -43,8 +43,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/ciftciye-72-ay-yapilandirma-talebi
 bekleme:
   ilk: '2026-12-16T14:24:42+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T16:24:42+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T20:24:42+03:00'
   brief:
     ana_konu: Antalya'da çiftçilerin ve tarım esnafının finansman sıkıntıları ile borç yapılandırma talepleri.
     olmasi_gereken:
@@ -67,7 +67,7 @@ bekleme:
     - Antalya çiftçi
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 12 column 7 (char 228)'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797414840
 ---
 Yeni Parti Antalya Milletvekili Aykut Kaya, Türkiye Büyük Millet Meclisi Genel Kurulu'nda gerçekleştirilen bütçe görüşmelerinde Antalya tarımının karşı karşıya kaldığı finansman problemlerini dile getirdi. Kaya, üreticilerin yanı sıra tarım sektörüne girdi sağlayan esnafın da nakit akışında ciddi zorluklar yaşadığını belirtti.

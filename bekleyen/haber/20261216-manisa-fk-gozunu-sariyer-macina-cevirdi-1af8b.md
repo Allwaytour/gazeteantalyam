@@ -40,8 +40,8 @@ kaynak: Ege Telgraf
 kaynak_url: https://www.egetelgraf.com/manisa-fk-ates-hattindan-uzaklasmak-istiyor
 bekleme:
   ilk: '2026-12-16T14:23:05+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T16:23:05+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T20:23:05+03:00'
   brief:
     ana_konu: Manisa Futbol Kulübü'nün futbol takımı antrenmanı
     olmasi_gereken:
