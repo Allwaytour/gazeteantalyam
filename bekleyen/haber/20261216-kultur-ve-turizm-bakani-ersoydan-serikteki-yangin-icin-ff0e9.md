@@ -42,8 +42,8 @@ kaynak: Afyon Star Haber
 kaynak_url: https://www.afyonstarhaber.com/bakan-ersoy-dan-serik-te-hayatini-kaybeden-iki-kardes-icin-taziye-mesaji/414249/
 bekleme:
   ilk: '2026-12-16T16:25:32+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T18:25:32+03:00'
+  deneme: 1
+  sonraki: '2026-12-16T22:25:32+03:00'
   brief:
     ana_konu: Kültür ve Turizm Bakanı Mehmet Nuri Ersoy'un taziye mesajı açıklaması
     olmasi_gereken:

@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/kekovadaki-4-bin-700-yillik-batik-turkiyenin-en-onemli-2nci-arkeolojik-kesfi/391499
 bekleme:
   ilk: '2026-12-16T12:22:49+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T18:22:49+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T00:22:49+03:00'
   brief:
     ana_konu: Antalya Kekova açıklarında bulunan 4 bin 700 yıllık antik gemi batığı
     olmasi_gereken:

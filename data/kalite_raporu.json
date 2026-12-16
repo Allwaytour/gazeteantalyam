@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T17:00:31+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 8
-  },
-  {
    "tarih": "2026-12-06T17:30:37+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7003,49 +6990,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-16T19:22:32+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T18:48:24+03:00",
-   "baslik": "Muratpaşa'da balkonlardan düşen beton parçaları araçta hasara yol açtı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-binalar-alarm-veriyor-balkondan-kopan-beton-parcalari-aracin-uzerine-dustu/391388",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-muratpasada-balkonlardan-dusen-beton-parcalari-aracta-hasara-b7774.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T18:49:09+03:00",
-   "baslik": "Antalyaspor'u yakından ilgilendiren kritik 1. lig karşılaşması",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/vanspor-erokspor-maci-ne-zaman-saat-kacta-ve-hangi-kanalda",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Antalyaspor'u yakından ilgilendiren kritik 1. Lig karşılaşması → Antalyaspor'u yakından ilgilendiren kritik 1. lig karşılaşması"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-antalyasporu-yakindan-ilgilendiren-kritik-1-lig-karsilasmasi-6c14b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-14T18:49:27+03:00",
    "baslik": "Kumluca'da motosiklet kazası: Bir yaralı",
@@ -11897,6 +11857,22 @@
    "deneme": 1,
    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-16T19:26:55+03:00",
+   "baslik": "Kekova'daki 4 bin 700 yıllık batık Türkiye'nin en önemli ikinci keşfi seçildi",
+   "dosya": "20261216-kekovadaki-4-bin-700-yillik-batik-turkiyenin-en-onemli-42b70.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:22)"
+  },
+  {
+   "tarih": "2026-12-16T19:26:55+03:00",
+   "baslik": "Kültür ve Turizm Bakanı Ersoy'dan Serik'teki yangın için taziye",
+   "dosya": "20261216-kultur-ve-turizm-bakani-ersoydan-serikteki-yangin-icin-ff0e9.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:25)"
   }
  ]
 }
