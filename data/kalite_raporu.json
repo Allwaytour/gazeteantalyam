@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T01:59:23+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-06T02:29:19+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7025,108 +7012,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-16T04:21:24+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T10:47:48+03:00",
-   "baslik": "Hull City'den Antalya'ya turizm atağı",
-   "kaynak": "BodrumTime",
-   "kaynak_url": "https://bodrumtime.net/haber/39906/acun-ilicalinin-kulubu-tatil-satisina-basladi-vitrinde-bodrum-marmaris-ve",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Paxımum → Paximum"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261214-hull-cityden-antalyaya-turizm-atagi-e9201.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "38ee5c5650ea3886",
-    "puan": 9,
-    "gerekce": "Antalya'nın turistik bir mekanını başarıyla temsil ediyor, haberin turizm odağıyla tam uyumlu ve kaçınılacaklar listesindeki futbol unsurlarını içermiyor.",
-    "gorunen": "Antalya Kaş'taki Kaputaş Plajı'nın turkuaz denizi ve kumsalı.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-14T10:48:09+03:00",
-   "baslik": "Antalya'da 9 ilçede su kesintisi yaşanıyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-su-kesintisi-12-ilcede-cok-sayida-mahalle-etkilendi/391327",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261214-antalyada-9-ilcede-su-kesintisi-yasaniyor-ce1b3.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "76a02e41a01a095d",
-    "puan": 9,
-    "gerekce": "Haberin konusu olan su kesintisini temsil eden modern bir musluk görseli. Brief'teki 'musluk' beklentisini tam olarak karşılıyor.",
-    "gorunen": "Modern bir banyo lavabosu ve musluğu.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-14T10:49:00+03:00",
-   "baslik": "Antalya turizminde yeni dönem: Düşük fiyat yerine yüksek hizmet kalitesi hedefi",
-   "kaynak": "Turizm Güncel",
-   "kaynak_url": "https://www.turizmguncel.com/haber/antalyada-otel-yoneticilerinden-yeni-sezon-stratejisi-ucuz-fiyat-degil-yuksek-hizmet-kalitesi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-antalya-turizminde-yeni-donem-dusuk-fiyat-yerine-yuksek-44bf7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T10:49:13+03:00",
-   "baslik": "Antalya'da zirai don üreticiyi vurdu",
-   "dosya": "20261214-antalyada-zirai-don-ureticiyi-vurdu-af49f.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 16:47)"
-  },
-  {
-   "tarih": "2026-12-14T11:18:06+03:00",
-   "baslik": "Antalya Doğal Yaşam Parkı'nda öğrencilere maymunlar tanıtıldı",
-   "kaynak": "Anka Haber",
-   "kaynak_url": "https://ankahaber.net/haber/antalya-dogal-yasam-parki-ogrencileri-bilgilendirmeye-devam-ediyor-b4c0ac22",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: öğrencilerime → öğrencilerine",
-     "metin: imkanı → imkânı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-antalya-dogal-yasam-parkinda-ogrencilere-maymunlar-tanitildi-7e9a9.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-14T11:47:54+03:00",
    "baslik": "Antalya Burdurlular Derneği'nden tarhana etkinliği",
@@ -12217,6 +12118,46 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 08:52)"
+  },
+  {
+   "tarih": "2026-12-16T04:21:41+03:00",
+   "baslik": "Antalya merkezli 7 ilde yasa dışı bahis operasyonu",
+   "dosya": "20261215-antalya-merkezli-7-ilde-yasa-disi-bahis-operasyonu-fdb8c.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 09:52)"
+  },
+  {
+   "tarih": "2026-12-16T04:21:41+03:00",
+   "baslik": "Antalya'da darp sonucu ölüme neden olduğu iddia edilen polise 18 yıl hapis istemi",
+   "dosya": "20261215-antalyada-darp-sonucu-olume-neden-oldugu-iddia-edilen-polise-c6f23.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 09:53)"
+  },
+  {
+   "tarih": "2026-12-16T04:21:41+03:00",
+   "baslik": "Manavgat Devlet Hastanesi'nde idari kadroda sözleşme yenilendi",
+   "dosya": "20261215-manavgat-devlet-hastanesinde-idari-kadroda-sozlesme-b2bca.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 09:52)"
+  },
+  {
+   "tarih": "2026-12-16T04:21:41+03:00",
+   "baslik": "Milletvekili Kılıç'tan tarım sektöründe liyakat çağrısı",
+   "dosya": "20261215-milletvekili-kilictan-tarim-sektorunde-liyakat-cagrisi-8746d.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:21)"
+  },
+  {
+   "tarih": "2026-12-16T04:21:41+03:00",
+   "baslik": "Ümit Kadın Milli Hokey Takımı hazırlık kampı için Alanya'da",
+   "dosya": "20261215-umit-kadin-milli-hokey-takimi-hazirlik-kampi-icin-alanyada-6ef4c.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 09:54)"
   }
  ]
 }

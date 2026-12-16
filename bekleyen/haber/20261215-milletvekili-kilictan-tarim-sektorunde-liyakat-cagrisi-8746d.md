@@ -43,8 +43,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/tarimda-alarm-veren-istihdam-tablosu-milletvekili-kilictan-liyakat-isyani
 bekleme:
   ilk: '2026-12-15T22:21:34+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T04:21:34+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T10:21:34+03:00'
   brief:
     ana_konu: Şerafettin Kılıç'ın tarım sektöründeki istihdam sorunlarına dair açıklaması
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - TBMM kürsü
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797358800
 ---
 Saadet Partisi Antalya Milletvekili Şerafettin Kılıç, tarım sektöründeki istihdam sorunlarına dikkat çekerek önemli açıklamalarda bulundu. Gıda mühendislerinin iş arayışında olduğunu, ziraat mühendislerinin ise meslekleri dışında çalışmak zorunda kaldığını belirten Kılıç, bu durumun tarımsal üretim ve gıda güvenliği açısından risk oluşturduğunu ifade etti.

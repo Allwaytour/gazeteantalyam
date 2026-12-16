@@ -43,8 +43,8 @@ kaynak: Nehir Haber
 kaynak_url: https://www.nehir.net/manavgat-son-dakika-haberleri/antalya-ve-6-ilde-34-adrese-es-zamanli-bahis-operasyonu-27248927
 bekleme:
   ilk: '2026-12-15T21:52:47+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T03:52:47+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T09:52:47+03:00'
   brief:
     ana_konu: Yasa dışı bahis operasyonu
     olmasi_gereken:

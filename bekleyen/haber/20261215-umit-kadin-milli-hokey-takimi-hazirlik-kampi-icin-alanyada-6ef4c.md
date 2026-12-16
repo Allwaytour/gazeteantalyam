@@ -42,8 +42,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/avrupa-sampiyonasi-oncesi-alanyada-milli-heyecan
 bekleme:
   ilk: '2026-12-15T21:54:56+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T03:54:56+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T09:54:56+03:00'
   brief:
     ana_konu: Ümit Kadın Milli Hokey Takımı'nın Alanya'daki hazırlık kampı
     olmasi_gereken:

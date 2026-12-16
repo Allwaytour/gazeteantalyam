@@ -43,8 +43,8 @@ kaynak: Nehir Haber
 kaynak_url: https://www.nehir.net/manavgat-son-dakika-haberleri/manavgat-devlet-hastanesi-nde-esra-ozdemir-in-sozlesmesi-uzatildi-27248918
 bekleme:
   ilk: '2026-12-15T21:52:57+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T03:52:57+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T09:52:57+03:00'
   brief:
     ana_konu: Manavgat Devlet Hastanesi'nde idari sözleşme yenilenmesi
     olmasi_gereken:
