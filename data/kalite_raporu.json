@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T23:01:07+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-06T23:08:57+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6996,41 +6983,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-17T01:22:55+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 4,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 4
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T22:20:17+03:00",
-   "baslik": "İl Millî Eğitim Müdürü Eriş'ten okul ziyareti",
-   "dosya": "20261214-il-milli-egitim-muduru-eristen-okul-ziyareti-c71bc.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:19)"
-  },
-  {
-   "tarih": "2026-12-14T22:20:17+03:00",
-   "baslik": "Kaş'ta denizden uyuşturucu sevkiyatına jandarma baskını: 11 gözaltı",
-   "dosya": "20261214-kasta-denizden-uyusturucu-sevkiyatina-jandarma-baskini-11-a78fe.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:51)"
-  },
-  {
-   "tarih": "2026-12-14T22:49:03+03:00",
-   "baslik": "Antalyaspor maçının skorunu tahmin edenler ödül kazanıyor",
-   "dosya": "20261214-antalyaspor-macinin-skorunu-tahmin-edenler-odul-kazaniyor-62ce9.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:20)"
-  },
-  {
-   "tarih": "2026-12-14T22:49:03+03:00",
-   "baslik": "Konyaaltı Belediyesi'nin SGK takas teklifi Büyükşehir Meclisi'nden geçti",
-   "dosya": "20261214-konyaalti-belediyesinin-sgk-takas-teklifi-buyuksehir-cf238.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:18)"
-  },
   {
    "tarih": "2026-12-14T22:49:03+03:00",
    "baslik": "Muratpaşa'da trafik kazası: Park halindeki araçlara çarptı",
@@ -11938,6 +11908,86 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 04:23)"
+  },
+  {
+   "tarih": "2026-12-17T01:23:20+03:00",
+   "baslik": "Antalya'dan çıkan tarihi batık dünya rekorlar listesine girdi",
+   "kaynak": "Kemer Gözcü",
+   "kaynak_url": "https://www.kemergozcu.com/haber/turkiyenin-tarihine-isik-tutan-10-kesif-antalyadan-dunya-rekoru-33320.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261216-antalyadan-cikan-tarihi-batik-dunya-rekorlar-listesine-girdi-e1eb9.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "5710168525ac1ba5",
+    "puan": 8,
+    "gerekce": "Haberdeki batıkla doğrudan ilişkili olan amforaları net bir şekilde gösteriyor. Arkeolojik bağlamı doğru yansıtıyor.",
+    "gorunen": "Bir müzede sergilenen çok sayıda antik kil amfora.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-17T01:23:37+03:00",
+   "baslik": "Kepez'de 68 mahalle için kapsamlı temizlik seferberliği",
+   "kaynak": "Kemer Gözcü",
+   "kaynak_url": "https://www.kemergozcu.com/haber/kepezde-68-mahalle-icin-temizlik-seferberligi-33314.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261216-kepezde-68-mahalle-icin-kapsamli-temizlik-seferberligi-2079c.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "af1848fa01d17627",
+    "puan": 7,
+    "gerekce": "Temizlik ekipmanını net bir şekilde gösteriyor. Haberle doğrudan ilgili ve herhangi bir ihlal içermiyor.",
+    "gorunen": "Sokak süpürme aracının fırçası.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-17T01:23:56+03:00",
+   "baslik": "Kemer Anadolu Lisesi öğrencilerinden duygu dolu şiir dinletisi",
+   "kaynak": "Kemer Gözcü",
+   "kaynak_url": "https://www.kemergozcu.com/haber/kemerde-ogrencilerden-duygu-dolu-siir-dinletisi-33313.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261216-kemer-anadolu-lisesi-ogrencilerinden-duygu-dolu-siir-7aa77.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "e6c73043cd0f49e2",
+    "puan": 8,
+    "gerekce": "Okul etkinliği atmosferini, mikrofon kullanımını ve öğrenci katılımını başarıyla yansıtıyor. Haberle doğrudan ilgili.",
+    "gorunen": "Mikrofon tutan genç bir kız ve arkasında onu izleyen/alkışlayan çocuklar.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-17T01:24:08+03:00",
+   "baslik": "Serik'te peş peşe yaşanan olaylar tarım işçilerinin koşullarını gündeme getirdi",
+   "dosya": "20261216-serikte-pes-pese-yasanan-olaylar-tarim-iscilerinin-beb38.md",
+   "deneme": 2,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }
