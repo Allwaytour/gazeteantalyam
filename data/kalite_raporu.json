@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T16:30:35+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-06T17:00:31+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7005,41 +6990,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-16T18:52:29+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T18:20:20+03:00",
-   "baslik": "Antalya'da parti değiştiren meclis üyesinin sakal protestosu sürüyor",
-   "dosya": "20261214-antalyada-parti-degistiren-meclis-uyesinin-sakal-protestosu-bd461.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:20)"
-  },
-  {
-   "tarih": "2026-12-14T18:20:20+03:00",
-   "baslik": "Hilmi Durgun'dan çiftçi için destek çağrısı: Ödemeler avans olarak yapılsın",
-   "dosya": "20261214-hilmi-durgundan-ciftci-icin-destek-cagrisi-odemeler-avans-acc11.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, kurum)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-14T18:20:20+03:00",
-   "baslik": "Kaş'ta denizden uyuşturucu sevkiyatına jandarma baskını: 11 gözaltı",
-   "dosya": "20261214-kasta-denizden-uyusturucu-sevkiyatina-jandarma-baskini-11-a78fe.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:51)"
-  },
-  {
-   "tarih": "2026-12-14T18:20:20+03:00",
-   "baslik": "Konyaaltı Belediyesi'nin SGK takas teklifi Büyükşehir Meclisi'nden geçti",
-   "dosya": "20261214-konyaalti-belediyesinin-sgk-takas-teklifi-buyuksehir-cf238.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:18)"
-  },
   {
    "tarih": "2026-12-14T18:48:24+03:00",
    "baslik": "Muratpaşa'da balkonlardan düşen beton parçaları araçta hasara yol açtı",
@@ -11888,6 +11854,49 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:53)"
+  },
+  {
+   "tarih": "2026-12-16T18:53:36+03:00",
+   "baslik": "Serik'te peş peşe yaşanan olaylar tarım işçilerinin koşullarını gündeme getirdi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/tarim-senden-serikteki-olumlere-isyan-hep-bizim-cocuklarimiz-oluyor/391528",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-serikte-pes-pese-yasanan-olaylar-tarim-iscilerinin-beb38.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-16T18:58:22+03:00",
+   "baslik": "Antalyaspor'da kulübe ihtarname gönderen futbolcu sayısı 15'e ulaştı",
+   "dosya": "20261216-antalyasporda-kulube-ihtarname-gonderen-futbolcu-sayisi-15e-4dc1f.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:52)"
+  },
+  {
+   "tarih": "2026-12-16T18:58:22+03:00",
+   "baslik": "Kekova'daki 4 bin 700 yıllık batık Türkiye'nin en önemli ikinci keşfi seçildi",
+   "dosya": "20261216-kekovadaki-4-bin-700-yillik-batik-turkiyenin-en-onemli-42b70.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-16T18:58:22+03:00",
+   "baslik": "Kültür ve Turizm Bakanı Ersoy'dan Serik'teki yangın için taziye",
+   "dosya": "20261216-kultur-ve-turizm-bakani-ersoydan-serikteki-yangin-icin-ff0e9.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }
