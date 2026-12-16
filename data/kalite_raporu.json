@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T03:29:23+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-06T03:59:28+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7027,78 +7014,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-16T05:51:24+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T12:18:46+03:00",
-   "baslik": "Kaş'ta atıl arazilere lavanta fidesi dikiliyor",
-   "kaynak": "Afyon Star Haber",
-   "kaynak_url": "https://www.afyonstarhaber.com/kas-ta-8-dekarlik-alana-lavanta-dikiliyor/413547/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-kasta-atil-arazilere-lavanta-fidesi-dikiliyor-302f5.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: Expecting value: line 1 column 1653 (char 1652)"
-   }
-  },
-  {
-   "tarih": "2026-12-14T12:19:38+03:00",
-   "baslik": "Manavgat'ta hortum: Ağaçlar devrildi, araçlar hasar gördü",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/video/manavgat/manavgati-hortum-vurdu-park-halindeki-araclar-ezildi-enerji-hatlari-koptu/391342",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261214-manavgatta-hortum-agaclar-devrildi-araclar-hasar-gordu-dc8a2.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "8d6a8a3766a36e7a",
-    "puan": 9,
-    "gerekce": "Brief'teki devrilmiş ağaç ve hasarlı araç kriterlerini kusursuz karşılıyor, haber için ideal.",
-    "gorunen": "Fırtına nedeniyle üzerine çam ağacı devrilmiş ve ön camı kırılmış gri otomobil",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-14T12:21:39+03:00",
-   "baslik": "Bucak Belediye Oğuzhanspor liderliğini korudu",
-   "dosya": "20261214-bucak-belediye-oguzhanspor-liderligini-korudu-1cb6b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 16:17)"
-  },
-  {
-   "tarih": "2026-12-14T12:50:07+03:00",
-   "baslik": "Almanya pazarındaki daralma Antalya turizmini de etkiledi",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/alman-turistte-1-milyonluk-dusus",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
-   },
-   "dosya": "karantina/haber/20261214-almanya-pazarindaki-daralma-antalya-turizmini-de-etkiledi-68eb4.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-12-14T12:52:03+03:00",
    "baslik": "Antalya turizminde yeni dönem: Düşük fiyat yerine yüksek hizmet kalitesi hedefi",
@@ -12127,6 +12058,38 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 10:52)"
+  },
+  {
+   "tarih": "2026-12-16T05:51:46+03:00",
+   "baslik": "Antalya'da 25 ressamdan Türkan Saylan'a sanatla vefa",
+   "dosya": "20261215-antalyada-25-ressamdan-turkan-saylana-sanatla-vefa-be738.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 11:21)"
+  },
+  {
+   "tarih": "2026-12-16T05:51:46+03:00",
+   "baslik": "Antalya'da polis şiddeti davasında iddianame kabul edildi",
+   "dosya": "20261215-antalyada-polis-siddeti-davasinda-iddianame-kabul-edildi-dfdf6.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-16T05:51:46+03:00",
+   "baslik": "Antalyaspor sezonun ilk yarısını Batman'da kapatıyor",
+   "dosya": "20261215-antalyaspor-sezonun-ilk-yarisini-batmanda-kapatiyor-16d65.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 11:22)"
+  },
+  {
+   "tarih": "2026-12-16T05:51:46+03:00",
+   "baslik": "Antalyaspor'da 58 milyon liralık haciz şoku",
+   "dosya": "20261215-antalyasporda-58-milyon-liralik-haciz-soku-e1650.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 11:21)"
   }
  ]
 }

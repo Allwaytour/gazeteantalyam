@@ -42,8 +42,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/antalyasporda-58-milyonluk-haciz-krizi-60-eski-yoneticiye-borc-faturasi
 bekleme:
   ilk: '2026-12-15T23:21:58+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T05:21:58+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T11:21:58+03:00'
   brief:
     ana_konu: Antalyaspor'un borç krizi ve haciz süreci
     olmasi_gereken:
@@ -62,7 +62,7 @@ bekleme:
     - Antalyaspor
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797324480
 ---
 Antalyaspor'da geçmiş yıllardan devreden mali yükümlülükler kulübü ve eski yöneticileri zor durumda bıraktı. Mustafa Yılmaz ve Aziz Çetin'in başkanlık dönemlerine ait SGK ve gelir vergisi borçları nedeniyle, yaklaşık 60 eski yöneticiye toplam 58 milyon liralık haciz tebligatı gönderildiği öğrenildi. Söz konusu borçların, Sabri Gülel'in başkanlığı döneminde yapılandırılarak uzun vadeli ödeme planına bağlandığı ancak ödemelerin aksatılması sonucu yapılandırmanın bozulduğu belirtildi.
