@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/manavgat/manavgat-belediyesporun-kritik-macina-taraftar-daveti/391495
 bekleme:
   ilk: '2026-12-16T11:53:04+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T17:53:04+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T23:53:04+03:00'
   brief:
     ana_konu: Manavgat Belediyespor futbol takımının antrenmanı ve yaklaşan maçı.
     olmasi_gereken:

@@ -44,8 +44,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/konysiadin-konugu-atso-baskani-bahar-oldu
 bekleme:
   ilk: '2026-12-16T12:22:31+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T18:22:31+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T00:22:31+03:00'
   brief:
     ana_konu: ATSO Başkanı Berkay Bahar bir sivil toplum kuruluşu toplantısında konuşma yapıyor.
     olmasi_gereken:

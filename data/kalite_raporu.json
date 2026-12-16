@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T16:00:25+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 8
-  },
-  {
    "tarih": "2026-12-06T16:30:35+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7005,97 +6992,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-16T18:27:52+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T17:54:29+03:00",
-   "baslik": "Antalya nostalji tramvayı için ihale tarihi açıklandı",
-   "dosya": "20261214-antalya-nostalji-tramvayi-icin-ihale-tarihi-aciklandi-ef6f7.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:19)"
-  },
-  {
-   "tarih": "2026-12-14T18:18:38+03:00",
-   "baslik": "Alanya'da trafik yoğunluğu sürücüleri ve yayaları zorluyor",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-trafik-cilesi-buyuyor-kavsaklar-cozum-bekliyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-alanyada-trafik-yogunlugu-suruculeri-ve-yayalari-zorluyor-16f1a.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T18:19:37+03:00",
-   "baslik": "Alanya'da yol çalışması sonrası bırakılan çukurlar tepki çekti",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-bitmeyen-yol-cilesine-mahalle-muhtarindan-sert-tepki",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: alacami → Alacami",
-     "metin: alacami → Alacami",
-     "metin: alacami → Alacami"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-alanyada-yol-calismasi-sonrasi-birakilan-cukurlar-tepki-ead03.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T18:20:00+03:00",
-   "baslik": "Alanya Kaymakamı Öztürk'ten okul ziyareti",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanya-kaymakami-ozturk-ogrencilerle-bulustu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: Ortaokulunu → Ortaokulu'nu",
-     "metin: Ortaokuluna → Ortaokulu'na"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-alanya-kaymakami-ozturkten-okul-ziyareti-555b2.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T18:20:20+03:00",
-   "baslik": "Antalya Burdurlular Derneği'nden tarhana etkinliği",
-   "dosya": "20261214-antalya-burdurlular-derneginden-tarhana-etkinligi-a4a3e.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:48)"
-  },
-  {
-   "tarih": "2026-12-14T18:20:20+03:00",
-   "baslik": "Antalya Ticaret Borsasından su anayasası ve ortak planlama çağrısı",
-   "dosya": "20261214-antalya-ticaret-borsasindan-su-anayasasi-ve-ortak-planlama-d8694.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:49)"
-  },
   {
    "tarih": "2026-12-14T18:20:20+03:00",
    "baslik": "Antalya'da parti değiştiren meclis üyesinin sakal protestosu sürüyor",
@@ -11928,6 +11840,54 @@
    "deneme": 2,
    "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
    "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-16T18:31:47+03:00",
+   "baslik": "Antalya kış turizminde 10 ay hedefi için ortak kampanya çağrısı",
+   "dosya": "20261216-antalya-kis-turizminde-10-ay-hedefi-icin-ortak-kampanya-57214.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:23)"
+  },
+  {
+   "tarih": "2026-12-16T18:31:47+03:00",
+   "baslik": "Atso başkanı Bahar'dan Altıntaş ve hal yasası açıklaması",
+   "dosya": "20261216-atso-baskani-bahardan-altintas-ve-hal-yasasi-aciklamasi-1a49b.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:22)"
+  },
+  {
+   "tarih": "2026-12-16T18:31:47+03:00",
+   "baslik": "Gazipaşa Belediyespor'dan hakem tepkisi",
+   "dosya": "20261216-gazipasa-belediyespordan-hakem-tepkisi-62942.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:53)"
+  },
+  {
+   "tarih": "2026-12-16T18:31:47+03:00",
+   "baslik": "Kekova'daki 4 bin 700 yıllık batık Türkiye'nin en önemli ikinci keşfi seçildi",
+   "dosya": "20261216-kekovadaki-4-bin-700-yillik-batik-turkiyenin-en-onemli-42b70.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-16T18:31:47+03:00",
+   "baslik": "Kültür ve Turizm Bakanı Ersoy'dan Serik'teki yangın için taziye",
+   "dosya": "20261216-kultur-ve-turizm-bakani-ersoydan-serikteki-yangin-icin-ff0e9.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-16T18:31:47+03:00",
+   "baslik": "Manavgat Belediyespor'dan taraftara kritik maç daveti",
+   "dosya": "20261216-manavgat-belediyespordan-taraftara-kritik-mac-daveti-fecee.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:53)"
   }
  ]
 }
