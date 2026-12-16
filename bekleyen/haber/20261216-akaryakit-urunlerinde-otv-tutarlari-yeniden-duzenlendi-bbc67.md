@@ -40,8 +40,8 @@ kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/akaryakitta-otv-tutarlari-yeniden-belirlendi/579445/
 bekleme:
   ilk: '2026-12-16T21:23:59+03:00'
-  deneme: 0
-  sonraki: '2026-12-16T23:23:59+03:00'
+  deneme: 1
+  sonraki: '2026-12-17T03:23:59+03:00'
   brief:
     ana_konu: Akaryakıt ürünlerinde ÖTV tutarlarının yeniden belirlenmesi
     olmasi_gereken:
