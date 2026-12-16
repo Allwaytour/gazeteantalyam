@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/rusyadan-gelen-ucus-kotalarinda-sok-dusus-antalyaya-gelecek-turist-sayisinda-sert-dusus-kapida-mi/391538
 bekleme:
   ilk: '2026-12-16T22:23:20+03:00'
-  deneme: 0
-  sonraki: '2026-12-17T00:23:20+03:00'
+  deneme: 1
+  sonraki: '2026-12-17T04:23:20+03:00'
   brief:
     ana_konu: Rusya-Antalya uçuş kotalarının düşürülmesi
     olmasi_gereken:

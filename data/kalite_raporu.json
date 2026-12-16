@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T22:31:08+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 9
-  },
-  {
    "tarih": "2026-12-06T23:01:07+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6998,89 +6983,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-17T00:53:02+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T21:50:07+03:00",
-   "baslik": "Kumluca'da motosiklet kazası: Bir yaralı",
-   "dosya": "20261214-kumlucada-motosiklet-kazasi-bir-yarali-8588d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:49)"
-  },
-  {
-   "tarih": "2026-12-14T22:18:59+03:00",
-   "baslik": "Manavgat'ta Anadolu Üniversitesi AÖF sınav merkezi açılıyor",
-   "kaynak": "Nehir Haber",
-   "kaynak_url": "https://www.nehir.net/manavgat-son-dakika-haberleri/anadolu-universitesi-aof-sinavlari-manavgat-ta-yapilacak-27248900",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: resmi → resmî"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-manavgatta-anadolu-universitesi-aof-sinav-merkezi-aciliyor-07826.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T22:19:57+03:00",
-   "baslik": "Akaryakıt fiyatlarında yeni hafta için indirim beklentisi",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/akaryakita-indirimin-gelecegi-tarih-belli-oldu/579332/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-akaryakit-fiyatlarinda-yeni-hafta-icin-indirim-beklentisi-bd2d7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T22:20:17+03:00",
-   "baslik": "Alanya'da sanayi ve eğitim gündemi masaya yatırıldı",
-   "dosya": "20261214-alanyada-sanayi-ve-egitim-gundemi-masaya-yatirildi-9788b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:19)"
-  },
-  {
-   "tarih": "2026-12-14T22:20:17+03:00",
-   "baslik": "Antalya Barosu'ndan TBB Genel Kurulu'nda yargı ve mali tablo eleştirisi",
-   "dosya": "20261214-antalya-barosundan-tbb-genel-kurulunda-yargi-ve-mali-tablo-3bdaf.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:19)"
-  },
-  {
-   "tarih": "2026-12-14T22:20:17+03:00",
-   "baslik": "Antalya COP31 sonrası rejeneratif turizmde oyun kurucu olmalı",
-   "dosya": "20261214-antalya-cop31-sonrasi-rejeneratif-turizmde-oyun-kurucu-07ffe.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 03:50)"
-  },
-  {
-   "tarih": "2026-12-14T22:20:17+03:00",
-   "baslik": "Antalya'da parti değiştiren meclis üyesinin sakal protestosu sürüyor",
-   "dosya": "20261214-antalyada-parti-degistiren-meclis-uyesinin-sakal-protestosu-bd461.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:20)"
-  },
   {
    "tarih": "2026-12-14T22:20:17+03:00",
    "baslik": "İl Millî Eğitim Müdürü Eriş'ten okul ziyareti",
@@ -11931,6 +11849,95 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-17T00:53:40+03:00",
+   "baslik": "Mevlüt Çavuşoğlu Spor Lisesi futsalda sezona galibiyetle başladı",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/ilk-karsilasmadan-galibiyet-basarisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261217-mevlut-cavusoglu-spor-lisesi-futsalda-sezona-galibiyetle-03c64.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-17T00:53:54+03:00",
+   "baslik": "Antalya'da Erasmus+ mesleki eğitim projeleri değerlendirildi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-erasmus-mesleki-egitim-projeleri-toplantisi/391527",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261217-antalyada-erasmus-mesleki-egitim-projeleri-degerlendirildi-aafdc.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-17T00:54:06+03:00",
+   "baslik": "MK Group'un yeni konaklama markası JYLO Antalya ve Kaş'ta açılıyor",
+   "kaynak": "Turizm Aktüel",
+   "kaynak_url": "https://www.turizmaktuel.com/haber/jylo-2027-yazinda-antalya-ve-kas-ta-aciliyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261216-mk-groupun-yeni-konaklama-markasi-jylo-antalya-ve-kasta-50d97.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-17T00:54:16+03:00",
+   "baslik": "Antalya OSB'de yeşil dönüşüm ve su verimliliği zirvesi",
+   "dosya": "20261216-antalya-osbde-yesil-donusum-ve-su-verimliligi-zirvesi-93519.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:24)"
+  },
+  {
+   "tarih": "2026-12-17T00:54:16+03:00",
+   "baslik": "Antalyaspor'da kulübe ihtarname gönderen futbolcu sayısı 15'e ulaştı",
+   "dosya": "20261216-antalyasporda-kulube-ihtarname-gonderen-futbolcu-sayisi-15e-4dc1f.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-17T00:54:16+03:00",
+   "baslik": "Gazipaşa'da kontrolden çıkan araç cami duvarına çarptı",
+   "dosya": "20261216-gazipasada-kontrolden-cikan-arac-cami-duvarina-carpti-db76b.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:23)"
+  },
+  {
+   "tarih": "2026-12-17T00:54:16+03:00",
+   "baslik": "Rusya'dan Antalya'ya uçuş kotalarında 2027 yaz sezonu için kısıtlama kararı",
+   "dosya": "20261216-rusyadan-antalyaya-ucus-kotalarinda-2027-yaz-sezonu-icin-6513a.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:23)"
   }
  ]
 }

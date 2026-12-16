@@ -41,8 +41,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/100-metre-boyunca-onune-geleni-yikti-cami-duvarina-carparak-durabildi-119554070
 bekleme:
   ilk: '2026-12-16T22:23:41+03:00'
-  deneme: 0
-  sonraki: '2026-12-17T00:23:41+03:00'
+  deneme: 1
+  sonraki: '2026-12-17T04:23:41+03:00'
   brief:
     ana_konu: Gazipaşa'da meydana gelen trafik kazası sonrası olay yerindeki hasarlı araç.
     olmasi_gereken:
