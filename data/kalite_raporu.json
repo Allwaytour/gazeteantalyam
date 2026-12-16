@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-06T06:59:44+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 3,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-06T07:30:02+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7023,71 +7010,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-16T09:21:34+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 3,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T13:48:11+03:00",
-   "baslik": "Kumluca'da kuyumcuya soygun girişimi: Şüpheli kısa sürede yakalandı",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/kumlucada-kuyumcuya-benzinli-soygun-girisimi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-kumlucada-kuyumcuya-soygun-girisimi-supheli-kisa-surede-d1706.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 8 column 7 (char 108)"
-   }
-  },
-  {
-   "tarih": "2026-12-14T13:49:06+03:00",
-   "baslik": "Ticaret Bakanlığı'ndan asgari ücret öncesi fırsatçılık uyarısı",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/bakanliktan-asgari-ucret-artisi-oncesi-firsatcilik-uyari/579350/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261214-ticaret-bakanligindan-asgari-ucret-oncesi-firsatcilik-41e0d.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "98ad187adbbdc99d",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan market reyonları ve ürün çeşitliliğini doğrudan ve net şekilde gösteriyor.",
-    "gorunen": "Market reyonundaki içecek ve ürün rafları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-14T13:49:19+03:00",
-   "baslik": "Kepez'deki kış spor okullarında yedi farklı branşta eğitimler sürüyor",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/kepez-de-sporla-buyuyen-nesiller-guclu-yarinlar/579349/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-kepezdeki-kis-spor-okullarinda-yedi-farkli-bransta-egitimler-217c3.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
   {
    "tarih": "2026-12-14T13:50:59+03:00",
    "baslik": "Selami Şahin'in Antalya konseri iptal edildi",
@@ -12003,6 +11941,30 @@
    "tarih": "2026-12-16T08:51:48+03:00",
    "baslik": "Antalya'da Türkiye-Norveç ortak yapımı tiyatro sahneleniyor",
    "dosya": "20261215-antalyada-turkiye-norvec-ortak-yapimi-tiyatro-sahneleniyor-cf9a7.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-16T09:21:51+03:00",
+   "baslik": "Alanya'da bir profesör hakkında görevden uzaklaştırma kararı",
+   "dosya": "20261215-alanyada-bir-profesor-hakkinda-gorevden-uzaklastirma-karari-2c3c7.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-16T09:21:51+03:00",
+   "baslik": "Muratpaşa'daki Kızılarık Mahallesi'nde mülkiyet sorunu çözüldü",
+   "dosya": "20261215-muratpasadaki-kizilarik-mahallesinde-mulkiyet-sorunu-cozuldu-7bd1d.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-16T09:21:51+03:00",
+   "baslik": "Serik'te iki ayrı acı olay: Yangın ve dere faciası",
+   "dosya": "20261215-serikte-iki-ayri-aci-olay-yangin-ve-dere-faciasi-345c6.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
