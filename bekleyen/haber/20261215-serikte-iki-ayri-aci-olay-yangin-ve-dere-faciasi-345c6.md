@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-pes-pese-iki-aci-olay-yanginda-2-cocuk-oldu-derede-1-cocuk-araniyor/391468
 bekleme:
   ilk: '2026-12-15T20:52:02+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T02:52:02+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T08:52:02+03:00'
   brief:
     ana_konu: Serik'te meydana gelen yangın ve dere faciası sonrası yürütülen çalışmalar.
     olmasi_gereken:

@@ -40,8 +40,8 @@ kaynak: Manşet Alanya
 kaynak_url: https://www.mansetalanya.com/alanyada-mhrs-iddialari-sonrasi-profesore-3-aylik-gorevden-uzaklastirma
 bekleme:
   ilk: '2026-12-15T21:21:10+03:00'
-  deneme: 1
-  sonraki: '2026-12-16T03:21:10+03:00'
+  deneme: 2
+  sonraki: '2026-12-16T09:21:10+03:00'
   brief:
     ana_konu: Alanya'da bir profesörün görevden uzaklaştırılması
     olmasi_gereken:
