@@ -42,8 +42,8 @@ kaynak: Antalya Körfez Gazetesi
 kaynak_url: https://www.antalyakorfez.com/antalyasporda-3-futbolcunun-alacaklari-odendi
 bekleme:
   ilk: '2026-12-17T16:26:37+03:00'
-  deneme: 0
-  sonraki: '2026-12-17T18:26:37+03:00'
+  deneme: 1
+  sonraki: '2026-12-17T22:26:37+03:00'
   brief:
     ana_konu: Antalyaspor yönetiminin futbolcuların alacaklarını ödemesi ve takımın durumu
     olmasi_gereken:
