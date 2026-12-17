@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-erasmus-mesleki-egitim-projeleri-toplantisi/391527
 bekleme:
   ilk: '2026-12-17T00:53:55+03:00'
-  deneme: 1
-  sonraki: '2026-12-17T06:53:55+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T12:53:55+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen Erasmus+ mesleki eğitim projeleri toplantısı
     olmasi_gereken:
