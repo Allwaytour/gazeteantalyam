@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-07T13:02:17+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-07T13:32:19+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6992,17 +6977,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-17T15:54:32+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T05:49:25+03:00",
-   "baslik": "İbradı'da çeyrek asırdır atıl duran otel turizme açılıyor",
-   "dosya": "20261214-ibradida-ceyrek-asirdir-atil-duran-otel-turizme-aciliyor-ff4ef.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-15T05:49:25+03:00",
    "baslik": "Turkcell Süper Kupa finali Antalya'da oynanacak",
@@ -12133,6 +12125,30 @@
     "puan": 10,
     "gerekce": "Haberin ana konusu olan lisanslı buğday depolarını ve tahıl silolarını kusursuz şekilde temsil ediyor.",
     "gorunen": "Tarım arazisinde sıralanmış büyük metal tahıl siloları ve mavi gökyüzü",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-17T15:55:16+03:00",
+   "baslik": "Kepez'deki inşaatta iskele çöken işçi kurtarıldı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/kepezde-insaatta-iskele-coktu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261217-kepezdeki-insaatta-iskele-coken-isci-kurtarildi-fa98b.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "1d918278603ffa8c",
+    "puan": 8,
+    "gerekce": "İnşaat alanı ve iskele ögesini açıkça gösteriyor, habere uygun bir stok görsel.",
+    "gorunen": "İnşaat sahasında çalışan işçiler ve iskele yapısı",
     "taninir_yuz": false,
     "cekim_yili": ""
    }
