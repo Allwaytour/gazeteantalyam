@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-07T19:51:52+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-07T20:09:03+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6994,108 +6981,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-17T21:24:54+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 4,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 3,
+    "kurum": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.25,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T12:20:16+03:00",
-   "baslik": "Kepez'de ağaç budama çalışmalarıyla sokaklar ferahladı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-agaclar-budandi-esnaf-ferahladi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261215-kepezde-agac-budama-calismalariyla-sokaklar-ferahladi-d552a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "cb2fb98068a12765",
-    "puan": 10,
-    "gerekce": "Haberin birebir kendi kurum fotoğrafıdır, mekânı ve sonucu mükemmel şekilde yansıtır.",
-    "gorunen": "Kepez'deki ağaç budama çalışmaları sonrası ferahlayan cadde ve sokakların havadan görünümü",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-15T12:20:52+03:00",
-   "baslik": "Antalya tarımının öncüsü dr. Hasan Ali Ünal'dan sektöre 380 çeşit sebze",
-   "kaynak": "İhlas Haber Ajansı",
-   "kaynak_url": "https://www.iha.com.tr/antalya-haberleri/almanyada-hasanin-biberi-turkiyede-tarimin-duayeni-531636568",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: tariminin → tarımının",
-     "metin: hala → hâlâ"
-    ],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Antalya tarımının öncüsü Dr. Hasan Ali Ünal'dan sektöre 380 çeşit sebze → Antalya tarımının öncüsü dr. Hasan Ali Ünal'dan sektöre 380 çeşit sebze"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261215-antalya-tariminin-oncusu-dr-hasan-ali-unaldan-sektore-380-ef4fc.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "4de7fb790f657765",
-    "puan": 8,
-    "gerekce": "Brief'te belirtilen modern sera ve tarım alanı kriterini açıkça ve başarılı bir şekilde karşılıyor.",
-    "gorunen": "Modern ve büyük bir cam seranın dışarıdan görünümü.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-15T12:21:20+03:00",
-   "baslik": "Turizmin görünmeyen kahramanları Antalya'da zirvede buluşuyor",
-   "kaynak": "Tourism Today",
-   "kaynak_url": "https://www.tourismtoday.net/turizm-haberleri/stk/turizmin-gorunmeyen-kahramanlari-antalyada-bulusuyor-housekeeping-365-zirvesi-basliyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261215-turizmin-gorunmeyen-kahramanlari-antalyada-zirvede-bulusuyor-34a50.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-15T12:21:56+03:00",
-   "baslik": "İskandinav turistlerin tercihi Alanya ve Side oldu",
-   "dosya": "20261214-iskandinav-turistlerin-tercihi-alanya-ve-side-oldu-7fdd5.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-15T12:51:14+03:00",
-   "baslik": "Alanya ve Antalya'da alışverişte kimlik numarası uyarısı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-alisveris-yapanlara-duyuruldu-bu-hata-size-pahaliya-patlayabilir",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261215-alanya-ve-antalyada-alisveriste-kimlik-numarasi-uyarisi-2a70c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
   {
    "tarih": "2026-12-15T13:24:09+03:00",
    "baslik": "Antalya iş gücü piyasasında açık iş sayısı iş arayanları geride bıraktı",
@@ -12287,6 +12191,105 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 00:57)"
+  },
+  {
+   "tarih": "2026-12-17T21:25:17+03:00",
+   "baslik": "Antalya'da kadın emeğine destek için yeni yıl alışveriş rotası oluşturuluyor",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-ezber-bozan-alisveris-projesi-bu-kez-rotada-kadin-emegi-var",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261217-antalyada-kadin-emegine-destek-icin-yeni-yil-alisveris-c961c.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "338d75103255edec",
+    "puan": 8,
+    "gerekce": "Kadın girişimci ve esnaf vitrini tanımına ve brief'teki butik dükkân kriterine oldukça uygun bir sokak görseli.",
+    "gorunen": "Askılarda kıyafetler ve hasır çantaların sergilendiği butik dükkân vitrini",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-17T21:25:57+03:00",
+   "baslik": "Kepez Belediyesi Göksu Mahallesi'nde yeni kreş açtı",
+   "kaynak": "Antalya3T",
+   "kaynak_url": "https://www.antalyabihaber.com/kepezin-goksu-mahallesine-yeni-kres",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261217-kepez-belediyesi-goksu-mahallesinde-yeni-kres-acti-b6742.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "96694c027d00f925",
+    "puan": 8,
+    "gerekce": "Kreş sınıfı ve çocuk mobilyalarını açıkça gösteriyor, haberle doğrudan ilgili.",
+    "gorunen": "Renkli masa ve sandalyelerle döşenmiş kreş sınıfı ve oyuncak rafları",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-17T21:26:25+03:00",
+   "baslik": "Antalya'da sahipsiz hayvanlar için yeni adımlar masaya yatırıldı",
+   "kaynak": "Haber Antalya",
+   "kaynak_url": "https://www.haberantalya.com/antalyada-sahipsiz-hayvanlar-icin-yeni-adimlar-ele-alindi/535199",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261217-antalyada-sahipsiz-hayvanlar-icin-yeni-adimlar-masaya-63f16.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "32d54b3728cf7969",
+    "puan": 10,
+    "gerekce": "Haberin konusu olan İl Hayvanları Koruma Kurulu toplantısını ve katılımcıları doğrudan göstermektedir.",
+    "gorunen": "Antalya'da düzenlenen İl Hayvanları Koruma Kurulu toplantısına katılan yetkililer",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-17T21:27:30+03:00",
+   "baslik": "Antalya'nın sinema hafızası Atatürk Kültür Parkı'nda yaşatılıyor",
+   "kaynak": "TRT Haber",
+   "kaynak_url": "https://www.trthaber.com/foto-galeri/antalyanin-sinema-hafizasi-ataturk-kultur-parkinda-yasatiliyor/79513.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261217-antalyanin-sinema-hafizasi-ataturk-kultur-parkinda-42d1d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-17T21:27:44+03:00",
+   "baslik": "Manavgat Belediyesi 29 ATM alanını kiralamak için ihaleye çıkıyor",
+   "dosya": "20261217-manavgat-belediyesi-29-atm-alanini-kiralamak-icin-ihaleye-c0882.md",
+   "deneme": 1,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }

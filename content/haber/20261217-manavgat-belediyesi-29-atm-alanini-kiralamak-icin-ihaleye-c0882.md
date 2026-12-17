@@ -2,8 +2,6 @@
 title: Manavgat Belediyesi 29 ATM alanını kiralamak için ihaleye çıkıyor
 date: '2026-12-17T12:56:10+03:00'
 ozet: Manavgat genelinde farklı mahallelerde bulunan 29 ATM kabini, üç yıl süreyle kiraya verilmek üzere açık teklif usulüyle ihaleye çıkarılıyor.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -14,24 +12,31 @@ gorsel_sinif: atm
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Sokakta park halinde kırmızı klasik otomobil
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Brief''te istenen sokak veya cadde görünümünü yansıtıyor, ancak ATM kabini yerine otomobil odaklı olduğu için puanı kırıldı.'
+  surum: b2
   konu_imza: e9246746c146
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/8b4d9549a3f3aaf7.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Brief'te istenen sokak veya cadde görünümünü yansıtıyor, ancak ATM kabini yerine otomobil odaklı olduğu için puanı kırıldı.
+    tarih: '2026-12-17T21:27:51+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,31 +44,9 @@ otomatik: true
 yz: true
 kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/manavgat/manavgatta-29-atm-icin-ihale-kira-bedelleri-dudak-ucuklatti/391565
-bekleme:
-  ilk: '2026-12-17T18:58:47+03:00'
-  deneme: 0
-  sonraki: '2026-12-17T20:58:47+03:00'
-  brief:
-    ana_konu: Manavgat Belediyesi'nin ATM kiralama ihalesi
-    olmasi_gereken:
-    - ATM kabini
-    - sokak veya cadde görünümü
-    varliklar:
-    - ad: Manavgat Belediyesi
-      tur: kurum
-    kacinilacaklar:
-    - insan yüzleri
-    - banka içi
-    sorgular_en:
-    - ATM machine street Turkey
-    - bank ATM kiosk
-    sorgular_tr:
-    - ATM kabini
-    - sokakta ATM
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797501370
+gorsel: /images/haber-gorsel/8b4d9549a3f3aaf7.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya'nın Manavgat ilçesinde belediyeye ait 29 ATM alanı, yatırımcıların teklifine sunuluyor. Farklı mahallelerde yer alan ATM kabinlerinin üç yıllık süreyle kiraya verileceği duyuruldu. İhalelerin açık teklif usulüyle gerçekleştirileceği belirtildi.
 
