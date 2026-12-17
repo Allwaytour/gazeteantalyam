@@ -43,8 +43,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalyadan-asgari-ucret-icin-yeni-tahmin
 bekleme:
   ilk: '2026-12-17T11:25:51+03:00'
-  deneme: 0
-  sonraki: '2026-12-17T13:25:51+03:00'
+  deneme: 1
+  sonraki: '2026-12-17T17:25:51+03:00'
   brief:
     ana_konu: Antalya Ticaret ve Sanayi Odası'nın toplantısında ekonomi ve asgari ücret değerlendirmesi yapıldı.
     olmasi_gereken:
