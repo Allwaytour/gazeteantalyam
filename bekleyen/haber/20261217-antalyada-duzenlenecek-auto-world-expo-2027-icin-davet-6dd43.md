@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-soforler-odasi-baskani-alkandan-auto-world-expo-2027ye-davet/391610
 bekleme:
   ilk: '2026-12-17T23:26:07+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T01:26:07+03:00'
+  deneme: 1
+  sonraki: '2026-12-18T05:26:07+03:00'
   brief:
     ana_konu: Antalya'da düzenlenecek Auto World Expo 2027 fuarı hazırlıkları ve davet açıklaması
     olmasi_gereken:
