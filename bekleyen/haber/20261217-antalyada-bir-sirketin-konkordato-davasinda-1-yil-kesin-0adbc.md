@@ -42,8 +42,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/antalyada-nemx-tarima-1-yil-kesin-muhlet-verildi
 bekleme:
   ilk: '2026-12-17T20:29:22+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T02:29:22+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T08:29:22+03:00'
   brief:
     ana_konu: Antalya'da bir şirketin konkordato davasında mahkemenin kesin mühlet kararı vermesi.
     olmasi_gereken:

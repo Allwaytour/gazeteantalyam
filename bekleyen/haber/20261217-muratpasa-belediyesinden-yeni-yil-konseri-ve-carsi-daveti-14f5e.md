@@ -43,8 +43,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyada-yeni-yil-soleni-muratpasa-belediyesinden-konser-daveti
 bekleme:
   ilk: '2026-12-17T20:28:12+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T02:28:12+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T08:28:12+03:00'
   brief:
     ana_konu: Muratpaşa Belediyesi tarafından düzenlenen yeni yıl çarşısı ve konser etkinlikleri.
     olmasi_gereken:

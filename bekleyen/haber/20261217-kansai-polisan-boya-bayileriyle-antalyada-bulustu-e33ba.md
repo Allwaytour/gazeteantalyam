@@ -44,8 +44,8 @@ kaynak: Turkchem.net
 kaynak_url: https://turkchem.net/tr/sektorden/boya-ve-kaplama/kansai-polisan-boya-bayileriyle-antalyada-bir-araya-gelerek-buyume-stratejilerini-paylasti
 bekleme:
   ilk: '2026-12-17T19:56:02+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T01:56:02+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T07:56:02+03:00'
   brief:
     ana_konu: Kansai Polisan Boya'nın Antalya'da gerçekleştirdiği bayi toplantısı
     olmasi_gereken:
