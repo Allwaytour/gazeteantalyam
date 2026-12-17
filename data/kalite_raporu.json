@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-07T17:32:46+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 8
-  },
-  {
    "tarih": "2026-12-07T19:32:49+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6992,97 +6979,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-17T20:25:18+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T11:21:05+03:00",
-   "baslik": "Antalya'da seralarda plastik ip yerine pamuk ipi dönemi başlatılıyor",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/seralarda-plastik-ip-yerine-pamuk-ipi-donemi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261215-antalyada-seralarda-plastik-ip-yerine-pamuk-ipi-donemi-5625d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-15T11:21:22+03:00",
-   "baslik": "Büyükşehir öğrenci yurtları güvenli ve konforlu barınma imkanı sunuyor",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/buyuksehir-in-ogrenci-yurtlarinda-guvenli-temiz-ve-konforlu-ortam/579407/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261215-buyuksehir-ogrenci-yurtlari-guvenli-ve-konforlu-barinma-5eb3e.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "f18f2b84249d41d0",
-    "puan": 10,
-    "gerekce": "Haberde adı geçen belediyeye ait yurdun binasını ve tabelasını doğrudan ve net şekilde göstermektedir.",
-    "gorunen": "Antalya Büyükşehir Belediyesi'ne ait Şengül Çiftçioğlu Kız Öğrenci Yurdu binasının dış cephesi ve tabelası",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-15T11:23:08+03:00",
-   "baslik": "Akseki Belediyesi mühendis alacak: Başvurular aralık ayında başlıyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/akseki/akseki-belediyesi-1-muhendis-alacak-basvurular-21-aralikta-basliyor/391413",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261215-akseki-belediyesi-muhendis-alacak-basvurular-aralik-ayinda-2821b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-15T11:28:56+03:00",
-   "baslik": "Antalya'da emekliler ve işçiler borç batağında",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/emekli-krediyle-isci-borcla-ayakta",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261215-antalyada-emekliler-ve-isciler-borc-bataginda-83b97.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "d8f4a8fd24c18d5a",
-    "puan": 8,
-    "gerekce": "Kredi kartı borçlanması ve finansal sıkıntı konusunu doğrudan ve net biçimde temsil ediyor.",
-    "gorunen": "Kot pantolonun cebinden dışarı sarkan çok sayıda kredi kartı.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-15T11:29:29+03:00",
    "baslik": "Yörsiad 17inci yılını görkemli gala gecesiyle kutladı",
@@ -12326,6 +12240,76 @@
    "deneme": 1,
    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-17T20:25:56+03:00",
+   "baslik": "Antalya'da 2027 turizm sezonu hazırlıkları erken rezervasyonla başladı",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/rusyadan-antalyaya-78-ucus-2027-sezonu-fiyatlari-belli-oldu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261217-antalyada-2027-turizm-sezonu-hazirliklari-erken-6cb49.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "dc9c01c7366856d0",
+    "puan": 8,
+    "gerekce": "Uçuş planlamaları ve turizm sezonu vurgusunu destekleyen başarılı bir uçak içi seyahat karesi.",
+    "gorunen": "Uçak penceresinden bulutların ve denizin görünümü",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-17T20:27:18+03:00",
+   "baslik": "Muratpaşa Belediyesi'nden yeni yıl konseri ve çarşı daveti",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-yeni-yil-soleni-muratpasa-belediyesinden-konser-daveti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261217-muratpasa-belediyesinden-yeni-yil-konseri-ve-carsi-daveti-14f5e.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-17T20:28:19+03:00",
+   "baslik": "Antalya'da bir şirketin konkordato davasında 1 yıl kesin mühlet kararı",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/antalyada-nemx-tarima-1-yil-kesin-muhlet-verildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261217-antalyada-bir-sirketin-konkordato-davasinda-1-yil-kesin-0adbc.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-17T20:31:38+03:00",
+   "baslik": "İzin gününde soygunu önleyen polis memuruna başarı belgesi",
+   "dosya": "20261217-izin-gununde-soygunu-onleyen-polis-memuruna-basari-belgesi-3e154.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:57)"
   }
  ]
 }
