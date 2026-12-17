@@ -259534,9 +259534,6 @@
     "once": {
      "url": "/images/haber-gorsel/4bc744648efcc0f5.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Haberin konusu olan deniz kaplumbağasını açıkça gösteriyor ancak öğrencilerin projesini doğrudan yansıtmıyor.",
      "gorunen": "Denizde yüzen bir deniz kaplumbağası.",
@@ -259552,7 +259549,7 @@
   },
   "20261217-antalyada-gunesli-hava-beklenirken-firtina-ve-sis-uyarisi-429a3.md": {
    "surum": "t2",
-   "tarih": "2026-12-17T13:28:45+03:00",
+   "tarih": "2026-12-17T14:24:31+03:00",
    "baslik": "Antalya'da güneşli hava beklenirken fırtına ve sis uyarısı",
    "durum": "bekliyor",
    "metin": {},
@@ -259570,31 +259567,258 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Antalya'yı genel olarak gösteriyor ancak fırtına ve sis uyarısı içeren metinle hava koşulları açısından çelişiyor.",
-     "gorunen": "Antalya marina ve liman görünümü, masmavi deniz ve tekneler.",
+     "gerekce": "Antalya'da güneşli ve sakin bir günü gösteren marina manzarası var ancak fırtına ve sis uyarısı uyarısıyla uyuşmuyor.",
+     "gorunen": "Antalya marina ve tekneler",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Antalya genelinde beklenen güneşli havanın yanı sıra doğu iç kesimlerde fırtına ve yüksek kesimlerde sis etkili olacak.",
+     "olmasi_gereken": [
+      "güneşli hava",
+      "sisli dağ yolu",
+      "rüzgarlı sahil"
+     ],
+     "varliklar": [
+      {
+       "ad": "Antalya",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Demre",
+       "tur": "mekan"
+      },
+      {
+       "ad": "İbradı",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Meteoroloji",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "şiddetli kar yağışı",
+      "yaz mevsimi plaj kalabalığı"
+     ],
+     "sorgular_en": [
+      "Antalya coastline sunny",
+      "foggy mountain road",
+      "stormy weather wind"
+     ],
+     "sorgular_tr": [
+      "Antalya sahili",
+      "sisli dağ",
+      "fırtınalı hava"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "732e8262d4f745a7",
+      "url": "https://pixabay.com/get/g3bde500c317ccc4012ef90448af434c90cff59933f5f6598648eda7f6fc996de3ea19791647e7ddc5fa22d60b0e064fbaf34db954241655c9c0cca62fa69bab2_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261206-denizli-antalya-kara-yolunda-ol)"
+     },
+     {
+      "id": "ffd2eb7cb88369e2",
+      "url": "https://pixabay.com/get/gbb500cd4cccad613bc14b4deb9814ee0d2942c0ba8e1b93cef2a55c054051905db5abe944817dbda184f2b168aed1326_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Yüksek kesimlerdeki sis ve yol temasını genel olarak simgeliyor ancak Antalya'ya özel görünmüyor.",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "17c6d4f2265980bc",
+      "url": "https://pixabay.com/get/ge4df3568184eac87ce405cc48d3f6986a447c78343b58b1609aea392381bf49a2216eb5ee45231ba68fc58213e730e098cb047271cc968e2fd106f8a6bd88fd3_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Antalya'nın sahil ve liman atmosferini yansıtıyor ancak fırtına/sis unsurunu doğrudan barındırmıyor.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "ba13d5e52b374234",
+      "url": "https://pixabay.com/get/g2afa552c431181539cce0b05e791dc55c6e28d10fed045cf960a5e5de2a225b7ed4179782401d36d4797a1038c1fd6a74aadcd580ee229fd15f244b20e773d08_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Antalya sahilini gösteriyor ancak fırtına veya sis etkisini yansıtmıyor.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "a0845dfe5e98865b",
+      "url": "https://pixabay.com/get/gf8d8eaf22e08d4f7816ab40254311c498015b9a04d92349e6c1c3ec5b46b2581166763c67fbba2995c953e46db49077ad9cd800a58c535d3e595612ebcff52b9_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Fırtınalı hava ve sahil şartlarını başarılı şekilde görselleştiriyor.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "835072bc0881b75d",
+      "url": "https://pixabay.com/get/g5f0cbb403573b4999f18aac610105ff53174d43256eecc6b5cb5d8cd60f5a058f56d31ecbb949e7bbe662db0432d0c40d3c3a3274d1e3d687d551c016ad01221_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Antalya konumu için uygun ancak hava koşulları sakin görünüyor.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "3a11cf289b8a3088",
+      "url": "https://pixabay.com/get/g92f1a02f38c1e8734e675fdfc606b917aa9991936a9c5bd4c30f02d2fd21b97efc393e4046dff556332140447bd53fc7_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Sis temasını işliyor fakat siyah-beyaz olması ve Antalya dokusunu vermemesi dezavantaj.",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "4e7efebc2e7391a0",
+      "url": "https://pixabay.com/get/g06a9639ca775e199a3a38f3d77538a14848c368c7d45d318ddbf0ae98412cb4a11702a34bff63d40cb91da64a4fb6efb55a092bbd2a0da14556cfc898908a101_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Fırtınalı hava uyarısıyla doğrudan örtüşen dinamik bir sahil karesi.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "c8d28dbc09ee63c4",
+      "url": "https://pixabay.com/get/gf3e6e18dc8a3f7997534e28b462cb962cec203dceb2353e879e5fb6491b261daa38d6323ef353adf3eaaac50fbc6eefedea836a71dbda05e792c23e2ed068b22_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Yaz mevsimi plaj kalabalığı ve tatil havası hissettirdiği için brief'teki kaçınılacak unsurlara giriyor.",
+      "neden": "puan 3 < 7; kesin ret: kacinilacak"
+     },
+     {
+      "id": "b2f59520fdd5a4a0",
+      "url": "https://pixabay.com/get/gaaf5f83c491d2bcaeb80a1a69e712c46683be2d641a2776a355bd48e7a0f4149b7f88f8daceb7b78646d247937b74470ca39a5707c204b0090fda2ca96641bcb_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Haberde belirtilen fırtına ve rüzgarlı sahil/alan beklentisini çok iyi karşılıyor.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     }
+    ],
+    "notlar": [
+     "Antalya Valiliği sayfası aynı haber değil (benzerlik %18)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "df9ed742f5b8ba64",
+     "yerel_url": "/images/haber-gorsel/df9ed742f5b8ba64.jpg",
+     "kaynak": "pixabay",
+     "puan": 9,
+     "gerekce": "Güneşli hava ile yüksek kesimlerdeki sis uyarılarını aynı karede kusursuz bir şekilde birleştiriyor.",
+     "gorunen": "Orman yolunda sis içinde süzülen güneş ışıkları",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "onizleme": "https://pixabay.com/get/gdfa6ef3a8ff39ee3a143bdfcc814276adce1e31fbf6f32771643cc41bacf7c6a19218f7b1ed1d710abe2cd70b05726b3931dc8f6d5f6eaa571ff3e714faf002d_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/df9ed742f5b8ba64.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Orman yolunda sis içinde süzülen güneş ışıkları",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 9/10: Güneşli hava ile yüksek kesimlerdeki sis uyarılarını aynı karede kusursuz bir şekilde birleştiriyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "konu_imza": "5833d916f088",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 9,
+      "esik": 7,
+      "gerekce": "Güneşli hava ile yüksek kesimlerdeki sis uyarılarını aynı karede kusursuz bir şekilde birleştiriyor.",
+      "tarih": "2026-12-17T14:25:15+03:00"
+     },
+     "kimlik": "df9ed742f5b8ba64",
+     "phash": "c0fa3fcb2c8f02b1",
+     "konum": "50% 50%"
     }
    },
-   "bekliyor": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
+  },
+  "20261217-ekdag-sirketinde-yonetim-degisikligi-89464.md": {
+   "surum": "t2",
+   "tarih": "2026-12-17T14:24:31+03:00",
+   "baslik": "Ekdağ şirketinde yönetim değişikliği",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/dd814ea13a937081.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Şirket yönetim kurulu toplantısını temsil eden genel bir toplantı masası görseli, haberle uyumlu ancak spesifik değil.",
+     "gorunen": "Toplantı masası ve koltuklar",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Toplantı masası ve koltuklar"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261217-demredeki-antik-tesisi-su-baskinindan-korumak-icin-savak-9bd0f.md": {
+   "surum": "t2",
+   "tarih": "2026-12-17T14:24:31+03:00",
+   "baslik": "Demre'deki antik tesisi su baskınından korumak için savak açıldı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/a116edac72789dc2.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Demre'deki antik tesis ve kalıntıları doğrudan gösteriyor, haberi iyi destekliyor.",
+     "gorunen": "Antik kalıntılar ve sütunlar",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Antik kalıntılar ve sütunlar"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
    "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-17T13:30:18+03:00",
-  "islenen": 2118,
-  "toplu_grup": 316,
-  "tek_tek_grup": 1801,
-  "degisiklik_yok": 1,
-  "gorsel_yenilenen": 732,
+  "guncelleme": "2026-12-17T14:25:22+03:00",
+  "islenen": 2120,
+  "toplu_grup": 318,
+  "tek_tek_grup": 1802,
+  "degisiklik_yok": 0,
+  "gorsel_yenilenen": 733,
   "yayindan_kaldirilacak": 1016,
-  "gorsel_korunan": 369,
+  "gorsel_korunan": 371,
   "karantina_onerisi": 20,
   "adres_degisen": 457,
-  "bekleyen": 1,
+  "bekleyen": 0,
   "uygulanan": 1
  }
 }
