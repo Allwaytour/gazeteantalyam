@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-07T17:02:41+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-07T17:32:46+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6992,33 +6977,24 @@
    ],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-17T20:03:26+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T09:49:54+03:00",
-   "baslik": "Cevdet Göç: Sahadaki oyunumuz skordan daha çok üzdü",
-   "dosya": "20261214-cevdet-goc-sahadaki-oyunumuz-skordan-daha-cok-uzdu-5273f.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-15T10:20:05+03:00",
-   "baslik": "Akaryakıt fiyatlarında yeni hafta için indirim beklentisi",
-   "dosya": "20261214-akaryakit-fiyatlarinda-yeni-hafta-icin-indirim-beklentisi-bd2d7.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-15T10:20:05+03:00",
-   "baslik": "Manavgat'ta Anadolu Üniversitesi AÖF sınav merkezi açılıyor",
-   "dosya": "20261214-manavgatta-anadolu-universitesi-aof-sinav-merkezi-aciliyor-07826.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-15T11:21:05+03:00",
    "baslik": "Antalya'da seralarda plastik ip yerine pamuk ipi dönemi başlatılıyor",
@@ -12296,6 +12272,60 @@
    "gorsel": {
     "sonuc": "adayların hepsi elendi (tekrar/indirme)"
    }
+  },
+  {
+   "tarih": "2026-12-17T20:05:13+03:00",
+   "baslik": "Alışverişte kadın rotası projesi 23-25 Aralık'ta başlıyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/atso-destekli-alisveriste-kadin-rotasi-23-25-aralikta-basliyor/391603",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin:  \n\n → \n\n",
+     "metin:  \n\n → \n\n",
+     "metin:  \n\n → \n\n"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261217-alisveriste-kadin-rotasi-projesi-23-25-aralikta-basliyor-f5bca.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "b77dc81a01baba94",
+    "puan": 8,
+    "gerekce": "Brief'teki butik ve esnaf unsurlarını net bir şekilde yansıtıyor, proje temasına oldukça uygun.",
+    "gorunen": "Askıda kıyafetler ve butik içi görünüm",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-17T20:09:22+03:00",
+   "baslik": "Antalya'da AK Parti teşkilatlarında görev değişikliği ve istifa iddiaları",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/ak-parti-antalyada-teskilat-krizi-iddiasi-haytadan-guclendirme-aciklamasi-dosemealtinda-direnis/391598",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261217-antalyada-ak-parti-teskilatlarinda-gorev-degisikligi-ve-f2527.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-17T20:09:37+03:00",
+   "baslik": "İzin gününde soygunu önleyen polis memuruna başarı belgesi",
+   "dosya": "20261217-izin-gununde-soygunu-onleyen-polis-memuruna-basari-belgesi-3e154.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }
