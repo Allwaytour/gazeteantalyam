@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-erasmus-mesleki-egitim-projeleri-toplantisi/391527
 bekleme:
   ilk: '2026-12-17T00:53:55+03:00'
-  deneme: 0
-  sonraki: '2026-12-17T02:53:55+03:00'
+  deneme: 1
+  sonraki: '2026-12-17T06:53:55+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen Erasmus+ mesleki eğitim projeleri toplantısı
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - konferans salonu
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797455100
 ---
 Türkiye Ulusal Ajansı bünyesindeki Ulusal Mesleki Eğitim Takımı (nVET) tarafından Antalya'da düzenlenen "Erasmus+ Mesleki Eğitim Projelerinde Kurumsal Deneyim ve İyi Uygulama Paylaşımı" toplantısı, eğitim yöneticilerinin geniş katılımıyla gerçekleştirildi.
