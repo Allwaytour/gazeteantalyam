@@ -41,8 +41,8 @@ kaynak: Sözcü Gazetesi
 kaynak_url: https://www.sozcu.com.tr/aranan-rapci-antalya-da-yakalandi-p390454
 bekleme:
   ilk: '2026-12-17T14:57:01+03:00'
-  deneme: 0
-  sonraki: '2026-12-17T16:57:01+03:00'
+  deneme: 1
+  sonraki: '2026-12-17T20:57:01+03:00'
   brief:
     ana_konu: Aranan rapçi Atilla Serin'in Antalya Havalimanı'nda yakalanması
     olmasi_gereken:
@@ -62,7 +62,7 @@ bekleme:
     - polis kontrolü
     tarihi_haber: false
     hassas: true
-  son_sonuc: 'görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 11 column 7 (char 186)'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797506887
 ---
 Türkiye genelinde hakkında 30 ay kesinleşmiş hapis cezası bulunan rapçi Atilla Serin, güvenlik güçlerinin çalışmaları sonucu Antalya'da yakalandı. 'Ati242' sahne adıyla bilinen Serin, yurtdışından kente geldiği sırada havalimanında polis ekipleri tarafından durduruldu.

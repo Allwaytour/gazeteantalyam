@@ -42,8 +42,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/bahardan-osb-teknik-koleji-ornegi-antalyaya-atso-teknik-koleji-de-geliyor
 bekleme:
   ilk: '2026-12-17T11:25:43+03:00'
-  deneme: 1
-  sonraki: '2026-12-17T17:25:43+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T23:25:43+03:00'
   brief:
     ana_konu: Antalya Ticaret ve Sanayi Odası'nın yeni teknik kolej projesi açıklaması
     olmasi_gereken:

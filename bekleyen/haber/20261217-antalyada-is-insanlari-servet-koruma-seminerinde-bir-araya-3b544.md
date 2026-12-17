@@ -44,8 +44,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/patronlar-servet-koruma-seminerinde-bulustu
 bekleme:
   ilk: '2026-12-17T11:25:00+03:00'
-  deneme: 1
-  sonraki: '2026-12-17T17:25:00+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T23:25:00+03:00'
   brief:
     ana_konu: Antalya'da iş insanlarının katılımıyla gerçekleştirilen servet koruma ve yatırım semineri.
     olmasi_gereken:
