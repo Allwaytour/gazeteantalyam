@@ -40,8 +40,8 @@ kaynak: TRT Haber
 kaynak_url: https://www.trthaber.com/foto-galeri/antalyanin-sinema-hafizasi-ataturk-kultur-parkinda-yasatiliyor/79513.html
 bekleme:
   ilk: '2026-12-17T21:27:39+03:00'
-  deneme: 0
-  sonraki: '2026-12-17T23:27:39+03:00'
+  deneme: 1
+  sonraki: '2026-12-18T03:27:39+03:00'
   brief:
     ana_konu: Atatürk Kültür Parkı'ndaki sinema temalı metal heykeller ve Yıldızlar Geçidi
     olmasi_gereken:

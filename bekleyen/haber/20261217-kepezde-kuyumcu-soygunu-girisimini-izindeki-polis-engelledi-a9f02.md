@@ -42,8 +42,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/kuyumcu-dukkanini-soymaya-calisan-supheliyi-haftalik-izindeki-polis-onledi-119554989
 bekleme:
   ilk: '2026-12-17T17:26:59+03:00'
-  deneme: 1
-  sonraki: '2026-12-17T23:26:59+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T05:26:59+03:00'
   brief:
     ana_konu: Kepez'de kuyumcu soygunu girişiminin polis tarafından engellenmesi
     olmasi_gereken:
