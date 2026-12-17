@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-07T16:32:47+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.67,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-12-07T17:02:41+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6988,25 +6973,28 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-17T19:50:33+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [
+    {
+     "baslik": "Antalya Doğal Yaşam Parkı'nda kış tedbirleri hayata geçirildi",
+     "kaynak": "Tek Haber Ajansı",
+     "url": "https://tekha.com.tr/antalya-dogal-yasam-parkinda-kis-tedbirleri-hayata-gecirildi"
+    }
+   ],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T09:19:51+03:00",
-   "baslik": "Ak Parti Antalya İl Gençlik Kolları'nda görev değişimi",
-   "dosya": "20261214-ak-parti-antalya-il-genclik-kollarinda-gorev-degisimi-2e69c.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-15T09:49:54+03:00",
-   "baslik": "Antalya'da Mardan Palace'ı kuran Telman İsmailov'un Karadağ'daki villalarına baskın",
-   "dosya": "20261214-antalyada-mardan-palacei-kuran-telman-ismailovun-karadagdaki-efd1a.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-15T09:49:54+03:00",
    "baslik": "Cevdet Göç: Sahadaki oyunumuz skordan daha çok üzdü",
@@ -12266,6 +12254,48 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:26)"
+  },
+  {
+   "tarih": "2026-12-17T19:53:10+03:00",
+   "baslik": "Antalya Doğal Yaşam Parkı'nda kış tedbirleri hayata geçirildi",
+   "kaynak": "Tek Haber Ajansı",
+   "kaynak_url": "https://tekha.com.tr/antalya-dogal-yasam-parkinda-kis-tedbirleri-hayata-gecirildi",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261217-antalya-dogal-yasam-parkinda-kis-tedbirleri-hayata-gecirildi-ea407.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-17T19:55:54+03:00",
+   "baslik": "Kansai Polisan Boya bayileriyle Antalya'da buluştu",
+   "kaynak": "Turkchem.net",
+   "kaynak_url": "https://turkchem.net/tr/sektorden/boya-ve-kaplama/kansai-polisan-boya-bayileriyle-antalyada-bir-araya-gelerek-buyume-stratejilerini-paylasti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Kansaı → Kansai",
+     "metin: Kansaı → Kansai",
+     "metin: Kansaı → Kansai"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261217-kansai-polisan-boya-bayileriyle-antalyada-bulustu-e33ba.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
   }
  ]
 }
