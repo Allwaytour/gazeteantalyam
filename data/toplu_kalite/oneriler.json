@@ -259517,20 +259517,84 @@
    "degisiklik_var": true,
    "grup": "toplu",
    "grup_nedeni": []
+  },
+  "20261217-manavgatli-ogrencilerin-cevre-projesi-birinci-oldu-8a34e.md": {
+   "surum": "t2",
+   "tarih": "2026-12-17T13:28:45+03:00",
+   "baslik": "Manavgatlı öğrencilerin çevre projesi birinci oldu",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/4bc744648efcc0f5.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Haberin konusu olan deniz kaplumbağasını açıkça gösteriyor ancak öğrencilerin projesini doğrudan yansıtmıyor.",
+     "gorunen": "Denizde yüzen bir deniz kaplumbağası.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Denizde yüzen bir deniz kaplumbağası."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261217-antalyada-gunesli-hava-beklenirken-firtina-ve-sis-uyarisi-429a3.md": {
+   "surum": "t2",
+   "tarih": "2026-12-17T13:28:45+03:00",
+   "baslik": "Antalya'da güneşli hava beklenirken fırtına ve sis uyarısı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/1ece2caac4530c11.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Antalya'yı genel olarak gösteriyor ancak fırtına ve sis uyarısı içeren metinle hava koşulları açısından çelişiyor.",
+     "gorunen": "Antalya marina ve liman görünümü, masmavi deniz ve tekneler.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    }
+   },
+   "bekliyor": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-17T11:24:20+03:00",
-  "islenen": 2116,
-  "toplu_grup": 315,
+  "guncelleme": "2026-12-17T13:30:18+03:00",
+  "islenen": 2118,
+  "toplu_grup": 316,
   "tek_tek_grup": 1801,
-  "degisiklik_yok": 0,
+  "degisiklik_yok": 1,
   "gorsel_yenilenen": 732,
   "yayindan_kaldirilacak": 1016,
-  "gorsel_korunan": 368,
+  "gorsel_korunan": 369,
   "karantina_onerisi": 20,
   "adres_degisen": 457,
-  "bekleyen": 0,
+  "bekleyen": 1,
   "uygulanan": 1
  }
 }
