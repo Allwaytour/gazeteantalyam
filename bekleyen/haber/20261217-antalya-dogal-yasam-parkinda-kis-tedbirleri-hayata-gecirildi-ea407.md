@@ -43,8 +43,8 @@ kaynak: Tek Haber Ajansı
 kaynak_url: https://tekha.com.tr/antalya-dogal-yasam-parkinda-kis-tedbirleri-hayata-gecirildi
 bekleme:
   ilk: '2026-12-17T19:53:59+03:00'
-  deneme: 0
-  sonraki: '2026-12-17T21:53:59+03:00'
+  deneme: 1
+  sonraki: '2026-12-18T01:53:59+03:00'
   brief:
     ana_konu: Antalya Doğal Yaşam Parkı'ndaki hayvanlar için alınan kış tedbirleri
     olmasi_gereken:

@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-07T20:09:03+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-12-07T20:33:07+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6997,92 +6984,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.25,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-17T21:55:13+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T13:24:09+03:00",
-   "baslik": "Antalya iş gücü piyasasında açık iş sayısı iş arayanları geride bıraktı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyada-iskura-kayitli-85-bin-kisi-is-ariyor-93-bin-acik-is-bulunuyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261215-antalya-is-gucu-piyasasinda-acik-is-sayisi-is-arayanlari-92d8f.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "240593c1ecd438a2",
-    "puan": 8,
-    "gerekce": "İş görüşmesi ve başvuru sürecini açıkça gösterdiği için haberle doğrudan uyumludur.",
-    "gorunen": "Ofis masasında CV inceleyen insan kaynakları yetkilisi ve aday.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-15T13:24:28+03:00",
-   "baslik": "Akseki Belediyesi mühendis alacak: Başvurular aralık ayında başlıyor",
-   "dosya": "20261215-akseki-belediyesi-muhendis-alacak-basvurular-aralik-ayinda-2821b.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-15T13:24:28+03:00",
-   "baslik": "Antalya'da seralarda plastik ip yerine pamuk ipi dönemi başlatılıyor",
-   "dosya": "20261215-antalyada-seralarda-plastik-ip-yerine-pamuk-ipi-donemi-5625d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:21)"
-  },
-  {
-   "tarih": "2026-12-15T13:51:13+03:00",
-   "baslik": "Alanya'daki yabancı yatırımcıları ilgilendiren vatandaşlık soruşturması",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/binlerce-yabancinin-turk-vatandasligi-iptal-olacak-alanyadan-kac-kisi-var",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261215-alanyadaki-yabanci-yatirimcilari-ilgilendiren-vatandaslik-39c3d.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "e9806a7f8b1a19d4",
-    "puan": 9,
-    "gerekce": "Haberin konusu olan Alanya'daki konut projelerini ve mekanı doğrudan ve başarılı şekilde gösteriyor.",
-    "gorunen": "Alanya'da deniz kenarındaki kayalıklar üzerine kurulu konutlar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-15T13:53:04+03:00",
-   "baslik": "Alanya'da milyonluk muz bahçesi icradan satışa çıkarılıyor",
-   "kaynak": "www.mansetalanya.com",
-   "kaynak_url": "https://www.mansetalanya.com/alanyada-627-milyon-tllik-muz-bahcesi-satisa-cikiyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261215-alanyada-milyonluk-muz-bahcesi-icradan-satisa-cikariliyor-e51a5.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
   {
    "tarih": "2026-12-15T13:54:28+03:00",
    "baslik": "Alanya, 2027 iskandinav turizm pazarında yüzde 68,7 payla ilk sırada yer aldı",
@@ -12290,6 +12209,93 @@
    "deneme": 1,
    "sonuc": "seçildi (7/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-17T21:55:27+03:00",
+   "baslik": "Antalya'da NATO soruşturmasında tutuklu yargılanan Mesut Sivuk tahliye edildi",
+   "kaynak": "Sendika.Org",
+   "kaynak_url": "https://www.sendika.org/2026/12/antalyadaki-son-nato-tutsagi-mesut-sivuka-tahliye-emperyalizmi-ve-isbirlikcilerini-kovana-kadar-mucadelemiz-surecek-758320/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin:  \n\n → \n\n"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261217-antalyada-nato-sorusturmasinda-tutuklu-yargilanan-mesut-2e6a9.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-17T21:55:54+03:00",
+   "baslik": "Antalya ilk kez Auto Show fuarına ev sahipliği yapmaya hazırlanıyor",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-ilk-auto-show-icin-geri-sayim-baskan-alkandan-antalyaya-davet",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261217-antalya-ilk-kez-auto-show-fuarina-ev-sahipligi-yapmaya-f0e32.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "11929699a9eeb4be",
+    "puan": 8,
+    "gerekce": "Modern bir fuar veya sergi alanındaki otomobili başarıyla göstermektedir, habere oldukça uygundur.",
+    "gorunen": "Kapalı bir sergi alanında sergilenen mor spor otomobil",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-17T21:56:14+03:00",
+   "baslik": "Zeytin üreticilerinin sorunları meclis gündemine taşındı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/zeytin-ureticisine-acil-destek-cagrisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Zeytin üreticilerinin sorunları Meclis gündemine taşındı → Zeytin üreticilerinin sorunları meclis gündemine taşındı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261217-zeytin-ureticilerinin-sorunlari-meclis-gundemine-tasindi-8d79e.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "c0e6fb375800322b",
+    "puan": 8,
+    "gerekce": "Zeytin üreticileri haberi için yeşil ve siyah zeytinleri net şekilde gösteriyor, konuyu doğrudan destekliyor.",
+    "gorunen": "Tezgahlarda sergilenen yeşil ve siyah zeytin çeşitleri",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-17T21:57:10+03:00",
+   "baslik": "Antalya Doğal Yaşam Parkı'nda kış tedbirleri hayata geçirildi",
+   "dosya": "20261217-antalya-dogal-yasam-parkinda-kis-tedbirleri-hayata-gecirildi-ea407.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:53)"
+  },
+  {
+   "tarih": "2026-12-17T21:57:10+03:00",
+   "baslik": "Kansai Polisan Boya bayileriyle Antalya'da buluştu",
+   "dosya": "20261217-kansai-polisan-boya-bayileriyle-antalyada-bulustu-e33ba.md",
+   "deneme": 1,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "bekliyor (sonraki deneme 01:56)"
   }
  ]
 }
