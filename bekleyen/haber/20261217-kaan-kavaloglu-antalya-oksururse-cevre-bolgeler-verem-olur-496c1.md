@@ -44,8 +44,8 @@ kaynak: DHA | Demirören Haber Ajansı
 kaynak_url: https://www.dha.com.tr/yerel-haberler/antalya/kavaloglu-antalya-oksururse-kibris-ege-ve-bat-3002274
 bekleme:
   ilk: '2026-12-17T11:56:43+03:00'
-  deneme: 1
-  sonraki: '2026-12-17T17:56:43+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T23:56:43+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen turizm vizyonu toplantısı ve sektör değerlendirmesi
     olmasi_gereken:
