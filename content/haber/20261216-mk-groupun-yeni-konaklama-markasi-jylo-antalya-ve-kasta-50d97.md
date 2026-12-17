@@ -2,8 +2,6 @@
 title: MK Group'un yeni konaklama markası JYLO Antalya ve Kaş'ta açılıyor
 date: '2026-12-16T23:53:33+03:00'
 ozet: MK Group'un Akdeniz merkezli yeni markası JYLO, 2027 yaz sezonunda Antalya ve Kaş'ta hizmet vermeye başlayacak.
-gorsel: /images/kategori/turizm.png
-gorsel_kredi: ''
 kategoriler:
 - Turizm
 ilceler:
@@ -15,24 +13,31 @@ gorsel_sinif: konut
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Modern mimariye sahip bir tatil tesisi binası ve bahçesi.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Brief''teki modern tatil tesisi tanımına uygun, temiz ve profesyonel bir mimari görsel.'
+  surum: b2
   konu_imza: c556248670dd
-  gorsel_url: /images/kategori/turizm.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/9d141338fac3577e.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Brief'teki modern tatil tesisi tanımına uygun, temiz ve profesyonel bir mimari görsel.
+    tarih: '2026-12-17T03:25:27+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,31 +45,9 @@ otomatik: true
 yz: true
 kaynak: Turizm Aktüel
 kaynak_url: https://www.turizmaktuel.com/haber/jylo-2027-yazinda-antalya-ve-kas-ta-aciliyor
-bekleme:
-  ilk: '2026-12-17T00:54:10+03:00'
-  deneme: 0
-  sonraki: '2026-12-17T02:54:10+03:00'
-  brief:
-    ana_konu: JYLO markasının Antalya ve Kaş'ta açılacak olması
-    olmasi_gereken:
-    - modern otel veya tatil tesisi binası
-    varliklar:
-    - ad: JYLO
-      tur: kurum
-    kacinilacaklar:
-    - insan
-    - kalabalık
-    - inşaat alanı
-    sorgular_en:
-    - modern luxury resort exterior
-    - boutique hotel architecture
-    sorgular_tr:
-    - modern otel binası
-    - lüks tatil tesisi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
-  kaynak_ts: 1797454413
+gorsel: /images/haber-gorsel/9d141338fac3577e.jpg
+gorsel_kredi: ''
+gorsel_konum: 60% 50%
 ---
 MK Group, Akdeniz bölgesinden doğan yeni konaklama markası JYLO'yu 2027 yaz sezonunda hayata geçirmeye hazırlanıyor. Marka, Antalya merkezde JYLO Stay Antalya ve Kaş Yarımadası'nda JYLO Horizon Kaş olmak üzere iki farklı noktada misafirlerini ağırlayacak.
 

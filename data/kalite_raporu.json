@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-07T01:01:04+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-07T01:31:17+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6996,68 +6983,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-17T03:23:12+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 2,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-14T23:49:30+03:00",
-   "baslik": "Manavgat'ta katı atık ücretlerine yargı engeli",
-   "kaynak": "Nehir Haber",
-   "kaynak_url": "https://www.nehir.net/siyaset/mhp-den-manavgat-ta-kati-atik-ucretine-iptal-davasi-27248897",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261214-manavgatta-kati-atik-ucretlerine-yargi-engeli-2f1eb.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-14T23:49:52+03:00",
-   "baslik": "Ak Parti Antalya İl Gençlik Kolları'nda görev değişimi",
-   "dosya": "20261214-ak-parti-antalya-il-genclik-kollarinda-gorev-degisimi-2e69c.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 03:19)"
-  },
-  {
-   "tarih": "2026-12-14T23:49:52+03:00",
-   "baslik": "Antalya Burdurlular Derneği'nden tarhana etkinliği",
-   "dosya": "20261214-antalya-burdurlular-derneginden-tarhana-etkinligi-a4a3e.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-14T23:49:52+03:00",
-   "baslik": "Antalya Doğal Yaşam Parkı'nda öğrencilere maymunlar tanıtıldı",
-   "dosya": "20261214-antalya-dogal-yasam-parkinda-ogrencilere-maymunlar-tanitildi-7e9a9.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-14T23:49:52+03:00",
-   "baslik": "Antalya Ticaret Borsasından su anayasası ve ortak planlama çağrısı",
-   "dosya": "20261214-antalya-ticaret-borsasindan-su-anayasasi-ve-ortak-planlama-d8694.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-14T23:49:52+03:00",
-   "baslik": "Antalya'da 14 Aralık'ta asayiş, ekonomi ve belediye meclisi gündemi",
-   "dosya": "20261214-antalyada-14-aralikta-asayis-ekonomi-ve-belediye-meclisi-84265.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:49)"
-  },
   {
    "tarih": "2026-12-14T23:49:52+03:00",
    "baslik": "Antalya'da Mardan Palace'ı kuran Telman İsmailov'un Karadağ'daki villalarına baskın",
@@ -11986,6 +11929,54 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 08:23)"
+  },
+  {
+   "tarih": "2026-12-17T03:23:26+03:00",
+   "baslik": "Antalyaspor maçının biletleri satışa sunuldu",
+   "dosya": "20261216-antalyaspor-macinin-biletleri-satisa-sunuldu-f6354.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-17T03:23:26+03:00",
+   "baslik": "ATSO'dan Manavgat TSO'ya hayırlı olsun ziyareti",
+   "dosya": "20261216-atsodan-manavgat-tsoya-hayirli-olsun-ziyareti-6a033.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 09:23)"
+  },
+  {
+   "tarih": "2026-12-17T03:23:26+03:00",
+   "baslik": "BİK Bölge Müdürü uluçamlıbel'den Jandarma Komutanı Bekmez'e ziyaret",
+   "dosya": "20261216-bik-bolge-muduru-ulucamlibelden-jandarma-komutani-bekmeze-646bd.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-17T03:23:26+03:00",
+   "baslik": "Kemer Belediyesi geçici personel alımı yapacak",
+   "dosya": "20261216-kemer-belediyesi-gecici-personel-alimi-yapacak-cc91f.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:53)"
+  },
+  {
+   "tarih": "2026-12-17T03:23:26+03:00",
+   "baslik": "MK Group'un yeni konaklama markası JYLO Antalya ve Kaş'ta açılıyor",
+   "dosya": "20261216-mk-groupun-yeni-konaklama-markasi-jylo-antalya-ve-kasta-50d97.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-17T03:23:26+03:00",
+   "baslik": "Sağlık-Sen Antalya Şubesi'nden naklen tayin ilanına itiraz",
+   "dosya": "20261216-saglik-sen-antalya-subesinden-naklen-tayin-ilanina-itiraz-53001.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 09:23)"
   }
  ]
 }

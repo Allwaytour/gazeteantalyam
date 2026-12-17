@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/saglik-sen-antalya-subesinden-il-saglik-mudurlugune-naklen-tayin-basvurusu/391533
 bekleme:
   ilk: '2026-12-16T21:23:05+03:00'
-  deneme: 1
-  sonraki: '2026-12-17T03:23:05+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T09:23:05+03:00'
   brief:
     ana_konu: Sağlık-Sen Antalya Şubesi'nin naklen tayin ilanına yaptığı itiraz başvurusu.
     olmasi_gereken:

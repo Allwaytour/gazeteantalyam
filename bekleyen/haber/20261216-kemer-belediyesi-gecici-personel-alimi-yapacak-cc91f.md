@@ -42,8 +42,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/kemer-belediyesine-6-ay-sureli-gecici-isci-alinacak
 bekleme:
   ilk: '2026-12-16T20:53:39+03:00'
-  deneme: 1
-  sonraki: '2026-12-17T02:53:39+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T08:53:39+03:00'
   brief:
     ana_konu: Kemer Belediyesi personel alım ilanı
     olmasi_gereken:

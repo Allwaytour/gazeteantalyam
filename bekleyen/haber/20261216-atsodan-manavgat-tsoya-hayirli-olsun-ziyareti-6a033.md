@@ -44,8 +44,8 @@ kaynak: Son Dakika
 kaynak_url: https://www.sondakika.com/ekonomi/haber-atso-heyeti-manavgat-tso-baskani-gok-e-hayirli-20532504/
 bekleme:
   ilk: '2026-12-16T21:23:16+03:00'
-  deneme: 1
-  sonraki: '2026-12-17T03:23:16+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T09:23:16+03:00'
   brief:
     ana_konu: ATSO heyetinin Manavgat TSO'ya yaptığı ziyaret
     olmasi_gereken:
