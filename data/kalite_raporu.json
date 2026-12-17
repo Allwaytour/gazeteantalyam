@@ -1,27 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-07T11:32:12+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [
-    {
-     "baslik": "Dünyaca ünlü hentbolcü Katrine Lunde Kepez'de genç sporcularla buluştu",
-     "kaynak": "DHA | Demirören Haber Ajansı",
-     "url": "https://www.dha.com.tr/yerel-haberler/antalya/dunya-hentbolunun-yildiz-ismi-kepezde-agirland-2995803"
-    }
-   ],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-07T12:02:16+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7008,41 +6987,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-17T13:54:28+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T04:19:22+03:00",
-   "baslik": "Antalya COP31 sonrası rejeneratif turizmde oyun kurucu olmalı",
-   "dosya": "20261214-antalya-cop31-sonrasi-rejeneratif-turizmde-oyun-kurucu-07ffe.md",
-   "deneme": 3,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-15T04:19:22+03:00",
-   "baslik": "Antalya'da Mardan Palace'ı kuran Telman İsmailov'un Karadağ'daki villalarına baskın",
-   "dosya": "20261214-antalyada-mardan-palacei-kuran-telman-ismailovun-karadagdaki-efd1a.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 09:49)"
-  },
-  {
-   "tarih": "2026-12-15T04:19:22+03:00",
-   "baslik": "Kaş'ta denizden uyuşturucu sevkiyatına jandarma baskını: 11 gözaltı",
-   "dosya": "20261214-kasta-denizden-uyusturucu-sevkiyatina-jandarma-baskini-11-a78fe.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-15T04:19:22+03:00",
-   "baslik": "Konyaaltı Belediyesi'nin SGK takas teklifi Büyükşehir Meclisi'nden geçti",
-   "dosya": "20261214-konyaalti-belediyesinin-sgk-takas-teklifi-buyuksehir-cf238.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-15T04:19:22+03:00",
    "baslik": "Nüfus ve Vatandaşlık İşleri'nden kimlik kartı yenileme uyarısı",
@@ -12058,6 +12020,70 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 17:25)"
+  },
+  {
+   "tarih": "2026-12-17T13:54:47+03:00",
+   "baslik": "Demre'deki antik tesisi su baskınından korumak için savak açıldı",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/tarihi-yapidaki-suyun-tahliyesi-icin-yeni-savak/579534/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261217-demredeki-antik-tesisi-su-baskinindan-korumak-icin-savak-9bd0f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a116edac72789dc2",
+    "puan": 7,
+    "gerekce": "Tarihi kalıntıları ve kazı alanını yansıtan genel bir antik kent görüntüsüdür.",
+    "gorunen": "Antik kalıntılar ve mermer sütunlar",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-17T13:55:58+03:00",
+   "baslik": "Ekdağ şirketinde yönetim değişikliği",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/ekdagda-yeni-yonetim-belli-oldu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261217-ekdag-sirketinde-yonetim-degisikligi-89464.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "dd814ea13a937081",
+    "puan": 8,
+    "gerekce": "Yönetim değişikliği ve kurumsal toplantı brief'ine çok uygun, profesyonel bir ofis ortamı sunuyor.",
+    "gorunen": "Boş kurumsal yönetim kurulu toplantı salonu",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-17T13:57:22+03:00",
+   "baslik": "Antalyaspor ve Beşiktaş mücadelesinden geriye kalanlar",
+   "dosya": "20261216-antalyaspor-ve-besiktas-mucadelesinden-geriye-kalanlar-54477.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-17T13:57:22+03:00",
+   "baslik": "Kaan Kavaloğlu: Antalya öksürürse çevre bölgeler verem olur",
+   "dosya": "20261217-kaan-kavaloglu-antalya-oksururse-cevre-bolgeler-verem-olur-496c1.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:56)"
   }
  ]
 }
