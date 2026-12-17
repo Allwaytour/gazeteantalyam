@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/izin-gununde-soygunu-onledi-polis-memuru-kemal-cetine-basari-belgesi/391595
 bekleme:
   ilk: '2026-12-17T17:57:29+03:00'
-  deneme: 1
-  sonraki: '2026-12-17T23:57:29+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T05:57:29+03:00'
   brief:
     ana_konu: İzin gününde soygunu önleyen polis memuruna başarı belgesi verilmesi
     olmasi_gereken:
