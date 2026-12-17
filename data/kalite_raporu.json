@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-07T21:33:18+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 1,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-12-07T22:03:17+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6999,131 +6984,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-17T23:25:19+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 3,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T14:51:54+03:00",
-   "baslik": "Kemer'de düzenlenen festivalde farklı ülkelerin kültürleri tanıtıldı",
-   "kaynak": "Hürriyet",
-   "kaynak_url": "https://www.hurriyet.com.tr/yerel-haberler/antalya/kemer/kemerde-bana-ulkeni-tanit-festivali-43415061",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "etiketler: Türkçe karakteri eksik kelimeler: Saygan"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261215-kemerde-duzenlenen-festivalde-farkli-ulkelerin-kulturleri-c2571.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-15T15:20:41+03:00",
-   "baslik": "Antalya'da turist vergisi Avrupa'nın gerisinde kaldı",
-   "kaynak": "Turizm Gazetesi",
-   "kaynak_url": "https://www.turizmgazetesi.com/haber/avrupa-da-turist-vergisi-antalya-nin-13-katini-asti-2027-de-yeni-artislar-kapida/96261",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261215-antalyada-turist-vergisi-avrupanin-gerisinde-kaldi-9dc60.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "7bf4f5a7c64be5b4",
-    "puan": 8,
-    "gerekce": "Konaklama vergisi haberine uygun bir otel odası görseli sunuyor ancak Antalya'ya özgü bir detay içermiyor.",
-    "gorunen": "Lüks bir otel odasında çift kişilik yatak ve komodinler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-15T15:21:38+03:00",
-   "baslik": "Alanya ve Antalya'da alışverişte kimlik numarası uyarısı",
-   "dosya": "20261215-alanya-ve-antalyada-alisveriste-kimlik-numarasi-uyarisi-2a70c.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-15T15:52:14+03:00",
-   "baslik": "Alanya'daki tropikal meyve üreticileri için ithalat düzenlemesi çağrısı",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyadan-getirip-gundeme-tasidi-muz-ve-avokado-cagrisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261215-alanyadaki-tropikal-meyve-ureticileri-icin-ithalat-d15d0.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "265315fffc844854",
-    "puan": 8,
-    "gerekce": "Brief'te istenen avokado ve muzu açıkça gösteriyor, tropikal meyve üretimi haberine görsel olarak çok uygun.",
-    "gorunen": "Tezgahta sergilenen avokado, muz ve çeşitli taze meyveler.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-15T15:52:34+03:00",
-   "baslik": "Antalya'daki maden ve GES projeleri Türkiye Büyük Millet Meclisi'ne taşındı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyanin-dogasi-icin-alarm-maden-ve-ges-projeleri-tbmmde/391445",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261215-antalyadaki-maden-ve-ges-projeleri-turkiye-buyuk-millet-c397a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "512bc06f1c97a816",
-    "puan": 8,
-    "gerekce": "Antalya'nın doğa ve orman yapısını net şekilde yansıtıyor, maden projelerinin tartışıldığı bölgeyi temsil edebilir.",
-    "gorunen": "Antalya sahil şeridi, ormanlık tepeler ve deniz manzarası",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-15T16:20:30+03:00",
-   "baslik": "Antalya'da TIR'ın çarptığı yaya şoförün uyarılmasıyla kurtuldu",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/tirin-carptigi-kisi-soforun-uyarilmasi-uzerine-ezilmekten-kurtuldu-119552784",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261215-antalyada-tirin-carptigi-yaya-soforun-uyarilmasiyla-kurtuldu-13c9d.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "eda7867dd4560fce",
-    "puan": 7,
-    "gerekce": "Brief'teki cadde görünümü kriterini karşılıyor, genel trafik ortamını yansıtıyor.",
-    "gorunen": "Ağaçlıklı cadde ve trafikteki araçlar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-15T16:21:31+03:00",
    "baslik": "Alanya'daki küçük oteller artan maliyetler ve düzenlemelerle zorlanıyor",
@@ -12273,6 +12149,76 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 02:28)"
+  },
+  {
+   "tarih": "2026-12-17T23:25:53+03:00",
+   "baslik": "Antalya'da düzenlenecek Auto World Expo 2027 için davet çağrısı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-soforler-odasi-baskani-alkandan-auto-world-expo-2027ye-davet/391610",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261217-antalyada-duzenlenecek-auto-world-expo-2027-icin-davet-6dd43.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-17T23:26:14+03:00",
+   "baslik": "Hilmi Durgun'dan Antalya için hızlı tren ve GES yatırımı çağrısı",
+   "kaynak": "Bengü Türk",
+   "kaynak_url": "https://www.benguturk.com/gundem/mhpli-hilmi-durgundan-antalya-icin-demiryolu-ve-ges-cikisi-2027-yatirim-293201h",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261217-hilmi-durgundan-antalya-icin-hizli-tren-ve-ges-yatirimi-dea71.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-17T23:27:36+03:00",
+   "baslik": "Antalya'da asgari ücret bütçesi açıklandı",
+   "dosya": "20261217-antalyada-asgari-ucret-butcesi-aciklandi-6d3c6.md",
+   "deneme": 3,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-17T23:27:36+03:00",
+   "baslik": "Antalya'da iş insanları servet koruma seminerinde bir araya geldi",
+   "dosya": "20261217-antalyada-is-insanlari-servet-koruma-seminerinde-bir-araya-3b544.md",
+   "deneme": 3,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-17T23:27:36+03:00",
+   "baslik": "Antalya'ya ATSO Teknik Koleji geliyor",
+   "dosya": "20261217-antalyaya-atso-teknik-koleji-geliyor-e6c2f.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-17T23:27:36+03:00",
+   "baslik": "Kepez'de kuyumcu soygunu girişimini izindeki polis engelledi",
+   "dosya": "20261217-kepezde-kuyumcu-soygunu-girisimini-izindeki-polis-engelledi-a9f02.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }
