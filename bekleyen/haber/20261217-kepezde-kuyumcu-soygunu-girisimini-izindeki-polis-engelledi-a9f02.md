@@ -42,8 +42,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/kuyumcu-dukkanini-soymaya-calisan-supheliyi-haftalik-izindeki-polis-onledi-119554989
 bekleme:
   ilk: '2026-12-17T17:26:59+03:00'
-  deneme: 0
-  sonraki: '2026-12-17T19:26:59+03:00'
+  deneme: 1
+  sonraki: '2026-12-17T23:26:59+03:00'
   brief:
     ana_konu: Kepez'de kuyumcu soygunu girişiminin polis tarafından engellenmesi
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - kuyumcu dükkanı
     tarihi_haber: false
     hassas: true
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797516483
 ---
 Antalya'nın Kepez ilçesinde bir kuyumcu dükkanında meydana gelen soygun girişimi, izinli bir polisin zamanında müdahalesiyle önlendi. Yeşiltepe Mahallesi Mithatpaşa Caddesi'ndeki bir kuyumcuya gelen şüpheli, iş yerindeki çalışana biber gazı sıkarak darp etmeye başladı ve iş yerini soyma girişiminde bulundu.

@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-07T16:02:34+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.33,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-07T16:32:47+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -6988,25 +6973,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-17T19:25:20+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T08:49:34+03:00",
-   "baslik": "Antalyaspor maçının skorunu tahmin edenler ödül kazanıyor",
-   "dosya": "20261214-antalyaspor-macinin-skorunu-tahmin-edenler-odul-kazaniyor-62ce9.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-15T08:49:34+03:00",
-   "baslik": "İl Millî Eğitim Müdürü Eriş'ten okul ziyareti",
-   "dosya": "20261214-il-milli-egitim-muduru-eristen-okul-ziyareti-c71bc.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-15T09:19:51+03:00",
    "baslik": "Ak Parti Antalya İl Gençlik Kolları'nda görev değişimi",
@@ -12250,6 +12234,38 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 00:55)"
+  },
+  {
+   "tarih": "2026-12-17T19:30:02+03:00",
+   "baslik": "Antalya karşılıksız çek tutarında dördüncü sırada yer aldı",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/karsiliksiz-cekler-yuzde-57-artti-antalya-en-yuksek-dorduncu-il",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261217-antalya-karsiliksiz-cek-tutarinda-dorduncu-sirada-yer-aldi-05850.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "df523ccc732ec92a",
+    "puan": 9,
+    "gerekce": "Banka çeki ve kalem unsurlarını doğrudan gösterdiği, habere çok uygun bir görsel olduğu için yüksek puan aldı.",
+    "gorunen": "Bir kişi elinde tükenmez kalemle boş bir banka çekini dolduruyor.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-17T19:31:03+03:00",
+   "baslik": "Kepez'de kuyumcu soygunu girişimini izindeki polis engelledi",
+   "dosya": "20261217-kepezde-kuyumcu-soygunu-girisimini-izindeki-polis-engelledi-a9f02.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:26)"
   }
  ]
 }
