@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-osbde-yesil-donusum-zirvesi/391537
 bekleme:
   ilk: '2026-12-16T22:24:11+03:00'
-  deneme: 1
-  sonraki: '2026-12-17T04:24:11+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T10:24:11+03:00'
   brief:
     ana_konu: Antalya Organize Sanayi Bölgesi'nde düzenlenen yeşil dönüşüm ve su verimliliği konulu bilgilendirme toplantısı.
     olmasi_gereken:
