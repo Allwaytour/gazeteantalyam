@@ -43,8 +43,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/aksunun-yeni-kultur-merkezi-sekilleniyor-119554549
 bekleme:
   ilk: '2026-12-17T12:56:40+03:00'
-  deneme: 0
-  sonraki: '2026-12-17T14:56:40+03:00'
+  deneme: 1
+  sonraki: '2026-12-17T18:56:40+03:00'
   brief:
     ana_konu: Aksu'da yapımı süren yeni kültür merkezi inşaatının incelenmesi
     olmasi_gereken:

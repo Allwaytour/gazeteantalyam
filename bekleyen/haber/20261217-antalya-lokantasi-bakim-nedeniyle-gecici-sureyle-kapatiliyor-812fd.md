@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/muratpasa/antalya-lokantasi-icin-kapanis-tarihi-aciklandi/391563
 bekleme:
   ilk: '2026-12-17T12:55:47+03:00'
-  deneme: 0
-  sonraki: '2026-12-17T14:55:47+03:00'
+  deneme: 1
+  sonraki: '2026-12-17T18:55:47+03:00'
   brief:
     ana_konu: Antalya Lokantası'nın geçici olarak bakıma alınması
     olmasi_gereken:
