@@ -41,8 +41,8 @@ kaynak: Sözcü Gazetesi
 kaynak_url: https://www.sozcu.com.tr/aranan-rapci-antalya-da-yakalandi-p390454
 bekleme:
   ilk: '2026-12-17T14:57:01+03:00'
-  deneme: 1
-  sonraki: '2026-12-17T20:57:01+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T02:57:01+03:00'
   brief:
     ana_konu: Aranan rapçi Atilla Serin'in Antalya Havalimanı'nda yakalanması
     olmasi_gereken:
