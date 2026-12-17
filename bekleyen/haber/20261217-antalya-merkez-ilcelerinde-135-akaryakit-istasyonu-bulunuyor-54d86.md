@@ -42,8 +42,8 @@ kaynak: Haber Antalya
 kaynak_url: https://www.haberantalya.com/antalya-merkezde-135-akaryakit-istasyonu-var-yenileri-de-mi-geliyor/535223
 bekleme:
   ilk: '2026-12-17T22:58:08+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T00:58:08+03:00'
+  deneme: 1
+  sonraki: '2026-12-18T04:58:08+03:00'
   brief:
     ana_konu: Antalya merkez ilçelerindeki akaryakıt istasyonu sayıları ve güncel yakıt fiyatları
     olmasi_gereken:

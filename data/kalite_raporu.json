@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T00:03:16+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-08T00:33:19+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6995,44 +6980,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-18T01:25:39+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T17:25:44+03:00",
-   "baslik": "Akseki Belediyesi mühendis alacak: Başvurular aralık ayında başlıyor",
-   "dosya": "20261215-akseki-belediyesi-muhendis-alacak-basvurular-aralik-ayinda-2821b.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:23)"
-  },
-  {
-   "tarih": "2026-12-15T17:25:44+03:00",
-   "baslik": "Antalya'da seralarda plastik ip yerine pamuk ipi dönemi başlatılıyor",
-   "dosya": "20261215-antalyada-seralarda-plastik-ip-yerine-pamuk-ipi-donemi-5625d.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:21)"
-  },
-  {
-   "tarih": "2026-12-15T17:50:59+03:00",
-   "baslik": "Antalya'da polis şiddeti davasında iddianame kabul edildi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-emre-cakilin-olumune-iliskin-iddianame-kabul-edildi-polise-vurma-diye-yalvarmis/391457",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261215-antalyada-polis-siddeti-davasinda-iddianame-kabul-edildi-dfdf6.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-15T17:51:23+03:00",
    "baslik": "Kemer'de düzenlenen Dünya Askeri Kick Boks Şampiyonası açılış töreniyle başladı",
@@ -12170,6 +12133,30 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 04:56)"
+  },
+  {
+   "tarih": "2026-12-18T01:25:47+03:00",
+   "baslik": "Aksu Belediyesi yeni kültür merkezi projesinde çalışmalar sürüyor",
+   "dosya": "20261217-aksu-belediyesi-yeni-kultur-merkezi-projesinde-calismalar-89117.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-18T01:25:47+03:00",
+   "baslik": "Antalya merkez ilçelerinde 135 akaryakıt istasyonu bulunuyor",
+   "dosya": "20261217-antalya-merkez-ilcelerinde-135-akaryakit-istasyonu-bulunuyor-54d86.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:58)"
+  },
+  {
+   "tarih": "2026-12-18T01:25:47+03:00",
+   "baslik": "Manavgat'ta yeni yıl pazarı Side Antik Liman Meydanı'nda kuruluyor",
+   "dosya": "20261217-manavgatta-yeni-yil-pazari-side-antik-liman-meydaninda-d7950.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 06:57)"
   }
  ]
 }

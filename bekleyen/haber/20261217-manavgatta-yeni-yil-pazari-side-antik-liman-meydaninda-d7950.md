@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/manavgat/manavgatta-yeni-yil-pazari-icin-geri-sayim-basladi-sidede-3-gun-surecek/391566
 bekleme:
   ilk: '2026-12-17T18:57:23+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T00:57:23+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T06:57:23+03:00'
   brief:
     ana_konu: Manavgat'ta Side Antik Liman Meydanı'nda yeni yıl pazarı kurulması.
     olmasi_gereken:
