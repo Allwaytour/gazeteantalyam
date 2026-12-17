@@ -42,8 +42,8 @@ kaynak: Gündem Beşiktaş
 kaynak_url: https://gundembesiktas.com/grafik/hafta/2010-11-23
 bekleme:
   ilk: '2026-12-17T01:53:42+03:00'
-  deneme: 1
-  sonraki: '2026-12-17T07:53:42+03:00'
+  deneme: 2
+  sonraki: '2026-12-17T13:53:42+03:00'
   brief:
     ana_konu: 2010-2011 sezonunda oynanan Antalyaspor-Beşiktaş maçı
     olmasi_gereken:
