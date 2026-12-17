@@ -1,14 +1,5 @@
 [
  {
-  "tarih": "2026-12-14T17:27:46+03:00",
-  "haber": "20261214-antalya-nostalji-tramvayi-icin-ihale-tarihi-aciklandi-ef6f7.md",
-  "baslik": "Antalya nostalji tramvayı için ihale tarihi açıklandı",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": []
- },
- {
   "tarih": "2026-12-14T17:28:46+03:00",
   "haber": "20261214-dr-burhanettin-onat-vefatinin-50-yilinda-antalyada-anilacak-1f5fc.md",
   "baslik": "Dr. Burhanettin Onat vefatının 50. yılında Antalya'da anılacak",
@@ -33639,6 +33630,21 @@
     "id": "d96363de6a199be2",
     "puan": 4,
     "neden": "puan 4 < 7; kesin ret: yabanci_polis"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-18T00:05:27+03:00",
+  "haber": "20261217-izin-gununde-soygunu-onleyen-polis-memuruna-basari-belgesi-3e154.md",
+  "baslik": "İzin gününde soygunu önleyen polis memuruna başarı belgesi",
+  "sonuc": "görüntü puanlaması yapılamadı: Expecting ',' delimiter: line 67 column 44 (char 2126)",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "7292d2eebf08e343",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261110-alanyasporda-teknik-direktorluk)"
    }
   ]
  }
