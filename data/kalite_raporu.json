@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-07T23:33:16+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-08T00:03:16+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6995,62 +6982,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-18T00:55:33+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T16:52:52+03:00",
-   "baslik": "Antalya emniyetinin haftalık asayiş bilançosu açıklandı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/antalyada-1-haftada-261-kisi-tutuklandi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
-   },
-   "dosya": "karantina/haber/20261215-antalya-emniyetinin-haftalik-asayis-bilancosu-aciklandi-21d12.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-15T16:53:01+03:00",
-   "baslik": "Alanya'da Esila bebek için zaman daralıyor",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-yasayanlar-dikkat-esila-bebek-icin-kritik-zaman",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261215-alanyada-esila-bebek-icin-zaman-daraliyor-52748.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-15T16:54:33+03:00",
-   "baslik": "Alanya'da milyonluk muz bahçesi icradan satışa çıkarılıyor",
-   "dosya": "20261215-alanyada-milyonluk-muz-bahcesi-icradan-satisa-cikariliyor-e51a5.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 19:54)"
-  },
-  {
-   "tarih": "2026-12-15T16:54:33+03:00",
-   "baslik": "Antalya'da örtü altı tarımına öncülük eden dr. Ünal'dan sektöre katkı",
-   "dosya": "20261215-antalyada-ortu-alti-tarimina-onculuk-eden-dr-unaldan-sektore-d31e7.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:22)"
-  },
   {
    "tarih": "2026-12-15T17:25:44+03:00",
    "baslik": "Akseki Belediyesi mühendis alacak: Başvurular aralık ayında başlıyor",
@@ -12191,6 +12138,38 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 05:57)"
+  },
+  {
+   "tarih": "2026-12-18T00:56:28+03:00",
+   "baslik": "Antalya Lokantası bakım nedeniyle geçici süreyle kapatılıyor",
+   "dosya": "20261217-antalya-lokantasi-bakim-nedeniyle-gecici-sureyle-kapatiliyor-812fd.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-18T00:56:28+03:00",
+   "baslik": "Antalyaspor'un 19. hafta maçını yönetecek hakem açıklandı",
+   "dosya": "20261217-antalyasporun-19-hafta-macini-yonetecek-hakem-aciklandi-79ab5.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 06:55)"
+  },
+  {
+   "tarih": "2026-12-18T00:56:28+03:00",
+   "baslik": "Manavgat'ta oto serviste kalp krizi geçiren kişi yaşamını yitirdi",
+   "dosya": "20261217-manavgatta-oto-serviste-kalp-krizi-geciren-kisi-yasamini-65788.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:55)"
+  },
+  {
+   "tarih": "2026-12-18T00:56:28+03:00",
+   "baslik": "Yeşilay Manavgat Şubesinde görev değişimi gerçekleşti",
+   "dosya": "20261217-yesilay-manavgat-subesinde-gorev-degisimi-gerceklesti-dc855.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:56)"
   }
  ]
 }

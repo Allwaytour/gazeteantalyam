@@ -42,8 +42,8 @@ kaynak: Sabah
 kaynak_url: https://www.sabah.com.tr/spor/futbol/2026/12/17/1-ligde-19-hafta-maclarini-yonetecek-hakemler-belli-oldu
 bekleme:
   ilk: '2026-12-17T18:55:52+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T00:55:52+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T06:55:52+03:00'
   brief:
     ana_konu: Trendyol 1. Lig 19. hafta maçlarını yönetecek hakemlerin açıklanması
     olmasi_gereken:

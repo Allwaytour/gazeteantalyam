@@ -41,8 +41,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-kalp-krizi-geciren-kisinin-yere-yigildigi-anlar-guvenlik-kamerasinda-119555152
 bekleme:
   ilk: '2026-12-17T22:55:51+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T00:55:51+03:00'
+  deneme: 1
+  sonraki: '2026-12-18T04:55:51+03:00'
   brief:
     ana_konu: Manavgat ta oto serviste kalp krizi geçiren kişi yaşamını yitirdi
     olmasi_gereken:
@@ -61,7 +61,7 @@ bekleme:
     - Manavgat Devlet Hastanesi
     tarihi_haber: false
     hassas: true
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797535993
 ---
 Manavgat ilçesindeki Sanayi Mahallesi'nde bulunan bir oto servise, aracındaki eksiklikleri gidermek ve muayene hazırlığı yaptırmak için gelen Atilla Berber, iş yerinden çıktığı sırada fenalaşarak yere yığıldı.

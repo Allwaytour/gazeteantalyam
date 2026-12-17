@@ -43,8 +43,8 @@ kaynak: Nehir Haber
 kaynak_url: https://www.nehir.net/manavgat-son-dakika-haberleri/yesilay-manavgat-ta-batuhan-sen-donemi-bashekim-deniz-den-tebrik-27248963
 bekleme:
   ilk: '2026-12-17T22:56:11+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T00:56:11+03:00'
+  deneme: 1
+  sonraki: '2026-12-18T04:56:11+03:00'
   brief:
     ana_konu: Yeşilay Manavgat Şubesinde gerçekleşen görev değişimi
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - makam odası görüşme
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797528282
 ---
 Yeşilay Manavgat Şubesinde bayrak değişimi yaşandı. Gerçekleştirilen devir teslim töreniyle birlikte şube başkanlığı görevi yeni isme geçti.
