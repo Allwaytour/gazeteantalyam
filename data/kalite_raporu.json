@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-07T12:32:12+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 4,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-07T13:02:17+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6990,25 +6977,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-17T15:24:35+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T05:19:24+03:00",
-   "baslik": "Antalya'da 15 katlı yapılaşma talebine meclisten onay çıkmadı",
-   "dosya": "20261214-antalyada-15-katli-yapilasma-talebine-meclisten-onay-cikmadi-eb939.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-15T05:19:24+03:00",
-   "baslik": "Sadık Acar'dan bütçe tepkisi: Eğitim bütçesi eriyor",
-   "dosya": "20261214-sadik-acardan-butce-tepkisi-egitim-butcesi-eriyor-e5dcb.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-15T05:49:25+03:00",
    "baslik": "İbradı'da çeyrek asırdır atıl duran otel turizme açılıyor",
@@ -12099,6 +12085,57 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 18:55)"
+  },
+  {
+   "tarih": "2026-12-17T15:24:54+03:00",
+   "baslik": "Alman tur operatöründen Antalya'ya özel yeni eğitim programı",
+   "kaynak": "Turizm Gazetesi",
+   "kaynak_url": "https://www.turizmgazetesi.com/haber/schauinsland-reisen-den-antalya-icin-yeni-egitim-programi/96312",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261217-alman-tur-operatorunden-antalyaya-ozel-yeni-egitim-programi-a2f4e.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "2ad5d819fb838d43",
+    "puan": 8,
+    "gerekce": "Brief'teki plaj ve tatil beldesi unsurlarını karşılıyor, okuru yanıltmıyor.",
+    "gorunen": "Çakıllı plaj ve dalgalı mavi deniz",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-17T15:25:22+03:00",
+   "baslik": "Milyarlık buğday skandalından Antalya'dan tepki",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/tmoda-27-milyar-liralik-bugday-skandalina-antalyadan-tepki",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: skandalına → skandalından",
+     "etiket: Tarim ve Orman Bakanlığı → Tarım ve Orman Bakanlığı"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261217-milyarlik-bugday-skandalindan-antalyadan-tepki-13160.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "017a96b04df25819",
+    "puan": 10,
+    "gerekce": "Haberin ana konusu olan lisanslı buğday depolarını ve tahıl silolarını kusursuz şekilde temsil ediyor.",
+    "gorunen": "Tarım arazisinde sıralanmış büyük metal tahıl siloları ve mavi gökyüzü",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
