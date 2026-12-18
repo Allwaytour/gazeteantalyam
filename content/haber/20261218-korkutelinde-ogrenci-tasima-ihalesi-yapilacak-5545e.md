@@ -2,8 +2,6 @@
 title: Korkuteli'nde öğrenci taşıma ihalesi yapılacak
 date: '2026-12-18T00:00:00+03:00'
 ozet: Korkuteli İlçe Milli Eğitim Müdürlüğü, 2026-2027 eğitim ve öğretim yılı için ilköğretim taşıma hizmeti alımı ihalesine çıkıyor.
-gorsel: /images/kategori/egitim.png
-gorsel_kredi: ''
 kategoriler:
 - Eğitim
 ilceler:
@@ -15,24 +13,31 @@ gorsel_sinif: okul
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Sırt çantalı öğrenciler sabah sisinde sarı okul otobüsüne biniyor.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 9/10: Öğrenci taşıma hizmeti ihalesi haberi için öğrencilerin servise binişini anlatan en uygun ve canlı sahne.'
+  surum: b2
   konu_imza: 931b894211da
-  gorsel_url: /images/kategori/egitim.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/9a41c2b96198d6ca.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 9
+    esik: 7
+    gerekce: Öğrenci taşıma hizmeti ihalesi haberi için öğrencilerin servise binişini anlatan en uygun ve canlı sahne.
+    tarih: '2026-12-18T15:31:59+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,30 +45,9 @@ otomatik: true
 yz: true
 kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/ogrenci-tasima-hizmeti-alinacaktir-1
-bekleme:
-  ilk: '2026-12-18T03:25:47+03:00'
-  deneme: 2
-  sonraki: '2026-12-18T15:25:47+03:00'
-  brief:
-    ana_konu: Korkuteli'nde yapılacak öğrenci taşıma ihalesi
-    olmasi_gereken:
-    - okul servisi
-    varliklar:
-    - ad: Korkuteli İlçe Milli Eğitim Müdürlüğü
-      tur: kurum
-    kacinilacaklar:
-    - kaza görüntüsü
-    - trafik kazası
-    sorgular_en:
-    - school bus
-    - yellow school bus
-    sorgular_tr:
-    - okul servisi
-    - öğrenci servisi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797541200
+gorsel: /images/haber-gorsel/9a41c2b96198d6ca.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya'nın Korkuteli ilçesinde eğitim faaliyetlerinin aksamaması adına yeni bir adım atıldı. İlçe Milli Eğitim Müdürlüğü, 2026-2027 eğitim ve öğretim yılı dönemini kapsayan ilköğretim öğrencileri için taşıma hizmeti alımı gerçekleştirecek. Söz konusu hizmet alımı, 4734 sayılı Kamu İhale Kanunu'nun 19. maddesi gereğince açık ihale usulü ile yapılacak.
 

@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-icin-mecliste-2027-yatirim-cagrisi/391644
 bekleme:
   ilk: '2026-12-18T13:27:52+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T15:27:52+03:00'
+  deneme: 1
+  sonraki: '2026-12-18T19:27:52+03:00'
   brief:
     ana_konu: Antalya'nın yatırımları için TBMM'de yapılan bütçe konuşması
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - Meclis kürsüsü
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797589376
 ---
 Antalya'nın tarım, ulaşım ve enerji altyapısına yönelik beklentileri Türkiye Büyük Millet Meclisi Genel Kurulunda ele alındı. Kentin kalkınması adına tarımsal sulama, sigorta kapsamı, organize sanayi bölgesi, hızlı tren hatları ve elektrik şebekesinin güçlendirilmesi yönünde çağrıda bulunuldu.
