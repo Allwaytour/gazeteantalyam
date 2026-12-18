@@ -45,8 +45,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyanin-ekonomisi-icin-ortak-projeler-gundemde/391636
 bekleme:
   ilk: '2026-12-18T20:53:36+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T22:53:36+03:00'
+  deneme: 1
+  sonraki: '2026-12-19T02:53:36+03:00'
   brief:
     ana_konu: Antalya Büyükşehir Belediyesi'nde gerçekleştirilen ekonomik iş birliği ve protokol toplantısı
     olmasi_gereken:
@@ -72,7 +72,7 @@ bekleme:
     - protokol görüşmesi
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797584153
 ---
 Antalya Büyükşehir Belediyesi Başkan Vekili Büşra Özdemir, kentin üretim, ticaret ve sanayi alanındaki potansiyelini artırmaya yönelik temaslarına devam ediyor. Bu kapsamda gerçekleştirilen ilk görüşmede Özdemir, Antalya Ticaret ve Sanayi Odası (ATSO) Yönetim Kurulu Başkanı Berkay Bahar, Yönetim Kurulu Üyesi Recep Mavi ve Başkan Danışmanı Ercan Mutlu'yu ağırladı. Ziyarette, yerel yönetimin yürüttüğü çalışmalar ile iş dünyasının talepleri masaya yatırıldı.

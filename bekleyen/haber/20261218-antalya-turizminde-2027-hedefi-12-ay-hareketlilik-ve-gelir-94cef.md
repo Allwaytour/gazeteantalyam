@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-turizm-sezonu-hic-bitmeyebilir-mi-akincidan-2027-degerlendirmesi/391640
 bekleme:
   ilk: '2026-12-18T20:32:32+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T22:32:32+03:00'
+  deneme: 1
+  sonraki: '2026-12-19T02:32:32+03:00'
   brief:
     ana_konu: Antalya'da turizm sezonunun 12 aya yayılması ve EXPO alanının kongre merkezine dönüştürülmesi açıklaması.
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - antalya expo alanı
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797587647
 ---
 Antalya turizmi 2027 yılına yeni beklentilerle hazırlanırken, kentte kış sezonunun da ekonomik hareketliliğe katkı sağlaması hedefleniyor. Artan maliyetler, gelir-gider dengesi ve sezonluk istihdam sektörün önündeki başlıklar arasında yer alırken, turizmde yalnızca ziyaretçi sayısına odaklanılmaması gerektiği ifade ediliyor. Kentin mevcut potansiyelini daha yüksek gelire dönüştürmesinin önemine dikkat çekiliyor.

@@ -42,8 +42,8 @@ kaynak: Haber 500
 kaynak_url: https://www.haber500.com/aesin-itiraz-ettigi-uyarma-cezasi-antalya-3-idare-mahkemesi-tarafindan-iptal-edildi
 bekleme:
   ilk: '2026-12-18T16:30:10+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T22:30:10+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T04:30:10+03:00'
   brief:
     ana_konu: Antalya 3. İdare Mahkemesi'nin disiplin cezasını iptal etmesi
     olmasi_gereken:

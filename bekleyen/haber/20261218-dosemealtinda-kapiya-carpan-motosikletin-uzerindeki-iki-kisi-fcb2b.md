@@ -40,8 +40,8 @@ kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/aracin-kapisina-carpan-motosikletteki-2-kisi-kazayi-yara-almadan-atlatti/579595/
 bekleme:
   ilk: '2026-12-18T16:28:29+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T22:28:29+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T04:28:29+03:00'
   brief:
     ana_konu: Döşemealtı'nda park halindeki aracın kapısına çarpan motosikletin kazası
     olmasi_gereken:
