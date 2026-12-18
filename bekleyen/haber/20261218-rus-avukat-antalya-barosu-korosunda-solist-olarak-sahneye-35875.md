@@ -41,8 +41,8 @@ kaynak: Son Dakika
 kaynak_url: https://www.sondakika.com/yerel/haber-antalya-barosu-korosunun-son-konserinde-rus-avukat-20538142/
 bekleme:
   ilk: '2026-12-18T11:57:11+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T17:57:11+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T23:57:11+03:00'
   brief:
     ana_konu: Rus avukatın Antalya Barosu Türk Sanat Müziği Korosu'ndaki solistlik performansı
     olmasi_gereken:
