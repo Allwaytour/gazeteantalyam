@@ -42,8 +42,8 @@ kaynak: Sendika.Org
 kaynak_url: https://www.sendika.org/2026/12/antalyadaki-son-nato-tutsagi-mesut-sivuka-tahliye-emperyalizmi-ve-isbirlikcilerini-kovana-kadar-mucadelemiz-surecek-758320/
 bekleme:
   ilk: '2026-12-17T21:55:41+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T03:55:41+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T09:55:41+03:00'
   brief:
     ana_konu: Antalya'da NATO soruşturmasında tutuklu sanığın tahliye edilmesi
     olmasi_gereken:
