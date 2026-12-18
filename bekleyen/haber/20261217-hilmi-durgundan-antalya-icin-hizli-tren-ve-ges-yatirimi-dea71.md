@@ -42,8 +42,8 @@ kaynak: Bengü Türk
 kaynak_url: https://www.benguturk.com/gundem/mhpli-hilmi-durgundan-antalya-icin-demiryolu-ve-ges-cikisi-2027-yatirim-293201h
 bekleme:
   ilk: '2026-12-17T23:27:23+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T05:27:23+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T11:27:23+03:00'
   brief:
     ana_konu: MHP Antalya Milletvekili Hilmi Durgun'un TBMM'deki bütçe konuşması
     olmasi_gereken:

@@ -44,8 +44,8 @@ kaynak: Nehir Haber
 kaynak_url: https://www.nehir.net/manavgat-son-dakika-haberleri/kemal-kayiran-dan-manavgat-isletme-mudurlugu-teknik-ekibine-tesekkur-27248981
 bekleme:
   ilk: '2026-12-18T03:32:38+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T05:32:38+03:00'
+  deneme: 1
+  sonraki: '2026-12-18T09:32:38+03:00'
   brief:
     ana_konu: Antalya Orman Bölge Müdürü'nün Manavgat'taki ormancılık tesislerini ve bakım sahalarını incelemesi.
     olmasi_gereken:
