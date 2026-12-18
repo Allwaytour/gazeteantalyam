@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T06:33:58+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-08T07:03:59+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6999,17 +6986,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-18T08:25:42+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T20:52:17+03:00",
-   "baslik": "Yeni Parti Antalya il örgütü 19 ilçede saha çalışması gerçekleştirdi",
-   "dosya": "20261215-yeni-parti-antalya-il-orgutu-19-ilcede-saha-calismasi-3b507.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:29)"
-  },
   {
    "tarih": "2026-12-15T21:20:57+03:00",
    "baslik": "Muratpaşa'daki Kızılarık Mahallesi'nde mülkiyet sorunu çözüldü",
@@ -11949,6 +11941,25 @@
    "deneme": 3,
    "sonuc": "adayların hepsi elendi (tekrar/indirme)",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-18T08:25:59+03:00",
+   "baslik": "Antalyasporlu Samet Karakoç eski takımına karşı sahaya çıkıyor",
+   "kaynak": "Batman Pusula Gazetesi",
+   "kaynak_url": "https://www.batmanpusula.com/samet-karakoc-eski-takimina-karsi-oynayacak-batman-petrolspordan-neden-ayrildi-kac-paraya-gitti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-antalyasporlu-samet-karakoc-eski-takimina-karsi-sahaya-fd2c7.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
