@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T11:34:19+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 4,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 4,
-   "kaynak": {
-    "pixabay": 4
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.75,
-   "islenen": 9
-  },
-  {
    "tarih": "2026-12-08T12:04:43+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7007,49 +6992,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-18T13:26:13+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T22:52:37+03:00",
-   "baslik": "Maydanoz alırken dikkat: Zehirli otlar sofralara karışabiliyor",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/birkac-yapragi-bile-tehlikeli-olabilir-maydanoz-demetlerine-dikkat/579426/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261215-maydanoz-alirken-dikkat-zehirli-otlar-sofralara-13226.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "cc612ad368fb6a9f",
-    "puan": 9,
-    "gerekce": "Haberin ana konusu olan taze maydanoz demetini net ve sade bir şekilde gösteriyor. Brief ile tam uyumlu.",
-    "gorunen": "Beyaz arka plan üzerinde taze kıvırcık maydanoz demeti.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-15T22:53:01+03:00",
-   "baslik": "Alexandra Stan yeni yıl galası için Antalya'ya geliyor",
-   "dosya": "20261215-alexandra-stan-yeni-yil-galasi-icin-antalyaya-geliyor-2885c.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:51)"
-  },
-  {
-   "tarih": "2026-12-15T22:53:01+03:00",
-   "baslik": "Antalya'da 400 hanenin üç yıllık tapu mücadelesinde mutlu son",
-   "dosya": "20261215-antalyada-400-hanenin-uc-yillik-tapu-mucadelesinde-mutlu-son-620ac.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:51)"
-  },
   {
    "tarih": "2026-12-15T22:53:01+03:00",
    "baslik": "Antalyaspor ilk devrenin son maçında Petrolspor'a konuk olacak",
@@ -11871,6 +11831,57 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-18T13:26:46+03:00",
+   "baslik": "Antalya için mecliste 2027 yatırım ve altyapı çağrısı yapıldı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-icin-mecliste-2027-yatirim-cagrisi/391644",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-antalya-icin-mecliste-2027-yatirim-ve-altyapi-cagrisi-b765b.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-18T13:30:05+03:00",
+   "baslik": "Antalya'da trafik ve ulaşım sorunu için yeni çözüm önerileri",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/otobusculerden-trafik-kontrolu-koridor-sart-denetim-sikilasmali",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261218-antalyada-trafik-ve-ulasim-sorunu-icin-yeni-cozum-onerileri-5c7a7.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "9d9eac22f187764a",
+    "puan": 7,
+    "gerekce": "Trafik sorununu başarılı şekilde yansıtıyor, ancak özel araç yoğunluğu briçteki kaçınılacaklar kuralına kısmen temas ediyor.",
+    "gorunen": "Gün batımında şehir içindeki yolda oluşan yoğun araç trafiği",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-18T13:30:23+03:00",
+   "baslik": "Antalya'da ticari işletmelerde zorlu süreç: 21 iflas ve 55 konkordato dosyası",
+   "dosya": "20261218-antalyada-ticari-isletmelerde-zorlu-surec-21-iflas-ve-55-a57de.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 19:26)"
   }
  ]
 }

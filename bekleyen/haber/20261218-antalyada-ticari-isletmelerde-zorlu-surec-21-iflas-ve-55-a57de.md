@@ -41,8 +41,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyada-sirketleri-sarsan-tablo-21-iflas-55-kritik-dosya
 bekleme:
   ilk: '2026-12-18T07:26:41+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T13:26:41+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T19:26:41+03:00'
   brief:
     ana_konu: Antalya'daki ticari işletmelerin yaşadığı iflas ve konkordato süreçleri.
     olmasi_gereken:
