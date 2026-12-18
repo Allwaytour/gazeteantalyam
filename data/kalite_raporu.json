@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T20:35:17+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-08T21:05:10+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7002,25 +6989,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-18T21:57:10+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T09:21:51+03:00",
-   "baslik": "Alanya'da bir profesör hakkında görevden uzaklaştırma kararı",
-   "dosya": "20261215-alanyada-bir-profesor-hakkinda-gorevden-uzaklastirma-karari-2c3c7.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-16T09:21:51+03:00",
-   "baslik": "Muratpaşa'daki Kızılarık Mahallesi'nde mülkiyet sorunu çözüldü",
-   "dosya": "20261215-muratpasadaki-kizilarik-mahallesinde-mulkiyet-sorunu-cozuldu-7bd1d.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-16T09:21:51+03:00",
    "baslik": "Serik'te iki ayrı acı olay: Yangın ve dere faciası",
@@ -12278,6 +12262,48 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 03:30)"
+  },
+  {
+   "tarih": "2026-12-18T21:58:02+03:00",
+   "baslik": "Milletvekili Coşar'dan meclis'te dikkat çeken hukuk çıkışı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/milletvekili-cosardan-mecliste-dikkat-ceken-hukuk-cikisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik:   → '"
+    ],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Milletvekili Coşar'dan Meclis'te dikkat çeken hukuk çıkışı → Milletvekili Coşar'dan meclis'te dikkat çeken hukuk çıkışı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-milletvekili-cosardan-mecliste-dikkat-ceken-hukuk-cikisi-3e2f4.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-18T21:59:44+03:00",
+   "baslik": "Kemerli miniklerden çevre ve hayvan sevgisi ziyareti",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/kemer/kemerde-minik-ogrencilerden-cevre-ve-hayvan-sevgisi-ziyareti/391624",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-kemerli-miniklerden-cevre-ve-hayvan-sevgisi-ziyareti-7f2a1.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
