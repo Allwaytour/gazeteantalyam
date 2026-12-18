@@ -42,8 +42,8 @@ kaynak: Son Dakika
 kaynak_url: https://www.sondakika.com/guncel/haber-antalya-3-idare-mahkemesi-kepez-deki-aes-uyesinin-20539268/
 bekleme:
   ilk: '2026-12-18T16:29:18+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T18:29:18+03:00'
+  deneme: 1
+  sonraki: '2026-12-18T22:29:18+03:00'
   brief:
     ana_konu: Antalya'da mahkemenin eğitimciye verilen cezayı iptal etmesi
     olmasi_gereken:

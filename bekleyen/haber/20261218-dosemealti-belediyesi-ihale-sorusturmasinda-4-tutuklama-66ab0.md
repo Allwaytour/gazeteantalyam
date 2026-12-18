@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalya-dosemealti-belediyesine-operasyon
 bekleme:
   ilk: '2026-12-18T15:30:31+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T17:30:31+03:00'
+  deneme: 1
+  sonraki: '2026-12-18T21:30:31+03:00'
   brief:
     ana_konu: Belediye ihale soruşturmasında adliye süreci
     olmasi_gereken:
