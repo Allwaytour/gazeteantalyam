@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T19:05:11+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-12-08T19:35:17+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7002,33 +6989,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-18T20:49:42+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T07:21:56+03:00",
-   "baslik": "Antalya'da kış tedbirleri ve sahipsiz hayvanlar için koordinasyon toplantısı",
-   "dosya": "20261215-antalyada-kis-tedbirleri-ve-sahipsiz-hayvanlar-icin-a63e8.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-16T07:51:54+03:00",
-   "baslik": "Alanya'da yakalanan eski rus bürokratın rüşvet dosyası gün yüzüne çıktı",
-   "dosya": "20261215-alanyada-yakalanan-eski-rus-burokratin-rusvet-dosyasi-gun-24699.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-16T07:51:54+03:00",
-   "baslik": "Antalya turizminde ödül heyecanı: Fun&Sun Golden Awards başlıyor",
-   "dosya": "20261215-antalya-turizminde-odul-heyecani-fun-sun-golden-awards-d3ce5.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-16T07:51:54+03:00",
    "baslik": "Antalya'da NATO soruşturması kapsamında tutuklu bulunan öğrenci tahliye edildi",
@@ -12234,6 +12210,52 @@
    "deneme": 1,
    "sonuc": "seçildi (9/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-18T20:52:35+03:00",
+   "baslik": "Antalya ekonomisini güçlendirecek ortak projeler masaya yatırıldı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyanin-ekonomisi-icin-ortak-projeler-gundemde/391636",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-antalya-ekonomisini-guclendirecek-ortak-projeler-masaya-a220d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-18T20:55:44+03:00",
+   "baslik": "Rus hakimlikten Antalya'da avukatlığa uzanan yaşam öyküsü",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-rus-avukatin-iki-ulkeyi-bulusturan-hikyesi/391635",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-rus-hakimlikten-antalyada-avukatliga-uzanan-yasam-oykusu-41aab.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-18T20:57:22+03:00",
+   "baslik": "TFF yöneticisi Tahir Ediz Kıray hakkında gözaltı kararı",
+   "dosya": "20261218-tff-yoneticisi-tahir-ediz-kiray-hakkinda-gozalti-karari-c6a15.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
