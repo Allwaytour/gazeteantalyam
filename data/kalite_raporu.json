@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T03:33:50+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-08T04:03:59+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6995,30 +6982,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-18T04:25:30+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T19:21:57+03:00",
-   "baslik": "Antalya'da NATO soruşturması kapsamında tutuklu bulunan öğrenci tahliye edildi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/nato-tutuklusu-akdeniz-universitesi-ogrencisi-deniz-tahliye-edildi/391463",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: , → 'in"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261215-antalyada-nato-sorusturmasi-kapsaminda-tutuklu-bulunan-2c784.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-15T19:22:17+03:00",
    "baslik": "Antalya turizminde ödül heyecanı: Fun&Sun Golden Awards başlıyor",
@@ -12080,6 +12059,25 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 09:55)"
+  },
+  {
+   "tarih": "2026-12-18T04:25:58+03:00",
+   "baslik": "Antalya'da Ibsen rüzgarı: Halk Düşmanı prömiyeri ayakta alkışlandı",
+   "kaynak": "Kemer Gözcü",
+   "kaynak_url": "https://www.kemergozcu.com/haber/antalyada-ibsen-gecesi-halk-dusmani-ayakta-alkislandi-33323.html",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-antalyada-ibsen-ruzgari-halk-dusmani-promiyeri-ayakta-4f18e.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
