@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T02:33:28+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-08T03:03:46+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6995,25 +6982,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-18T03:32:16+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T18:56:07+03:00",
-   "baslik": "Alanya'da Esila bebek için zaman daralıyor",
-   "dosya": "20261215-alanyada-esila-bebek-icin-zaman-daraliyor-52748.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-15T18:56:07+03:00",
-   "baslik": "Alexandra Stan yeni yıl galası için Antalya'ya geliyor",
-   "dosya": "20261215-alexandra-stan-yeni-yil-galasi-icin-antalyaya-geliyor-2885c.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:51)"
-  },
   {
    "tarih": "2026-12-15T19:21:24+03:00",
    "baslik": "Antalya'da kış tedbirleri ve sahipsiz hayvanlar için koordinasyon toplantısı",
@@ -12080,6 +12064,33 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-18T03:32:28+03:00",
+   "baslik": "Antalya Orman Bölge Müdürü Kayıran'dan Manavgat'taki çalışmalara inceleme",
+   "kaynak": "Nehir Haber",
+   "kaynak_url": "https://www.nehir.net/manavgat-son-dakika-haberleri/kemal-kayiran-dan-manavgat-isletme-mudurlugu-teknik-ekibine-tesekkur-27248981",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261217-antalya-orman-bolge-muduru-kayirandan-manavgattaki-a7cb8.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-18T03:32:44+03:00",
+   "baslik": "Antalya'nın sinema hafızası Atatürk Kültür Parkı'nda yaşatılıyor",
+   "dosya": "20261217-antalyanin-sinema-hafizasi-ataturk-kultur-parkinda-42d1d.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 09:27)"
   }
  ]
 }
