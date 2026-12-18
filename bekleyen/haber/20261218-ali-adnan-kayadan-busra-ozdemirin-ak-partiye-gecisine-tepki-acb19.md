@@ -45,8 +45,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/antalya/iyi-parti-antalya-il-baskani-ali-adnan-kayadan-busra-ozdemire-eds-ve-transfer-tepkisi-500-bin-oydan-kac-kisiye-sordun/391665
 bekleme:
   ilk: '2026-12-18T17:01:21+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T19:01:21+03:00'
+  deneme: 1
+  sonraki: '2026-12-18T23:01:21+03:00'
   brief:
     ana_konu: Ali Adnan Kaya'nın siyasi değerlendirmeleri ve açıklamaları
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - Ali Adnan Kaya
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797599340
 ---
 Antalya'da bir televizyon programına katılan İYİ Parti Antalya İl Başkanı Ali Adnan Kaya, Antalya Büyükşehir Belediye Başkan Vekili Büşra Özdemir'in AK Parti'ye geçiş sürecini ve bu geçişin ardından yaşanan gelişmeleri değerlendirdi. Kaya, yerel yönetimlere yönelik kaynak ve izin dağılımında siyasi ayrımcılık yapıldığını öne sürdü.

@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T18:04:59+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-08T18:35:07+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6998,65 +6985,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.33,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-18T19:56:53+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T04:51:29+03:00",
-   "baslik": "Antalya'da ulaşım tartışması: Sadece otobüs alımı sorunu çözmüyor",
-   "dosya": "20261215-antalyada-ulasim-tartismasi-sadece-otobus-alimi-sorunu-eecad.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:22)"
-  },
-  {
-   "tarih": "2026-12-16T04:51:29+03:00",
-   "baslik": "Antalyaspor ilk devrenin son maçında Petrolspor'a konuk olacak",
-   "dosya": "20261215-antalyaspor-ilk-devrenin-son-macinda-petrolspora-konuk-462a2.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-16T04:51:29+03:00",
-   "baslik": "İnşaat mühendisleri için 15 yeni tip sözleşme yayımlandı",
-   "dosya": "20261215-insaat-muhendisleri-icin-15-yeni-tip-sozlesme-yayimlandi-98ce0.md",
-   "deneme": 2,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-16T04:51:29+03:00",
-   "baslik": "Milletvekili Durgun'dan Antalya tarımı için acil çözüm çağrısı",
-   "dosya": "20261215-milletvekili-durgundan-antalya-tarimi-icin-acil-cozum-706d8.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:22)"
-  },
-  {
-   "tarih": "2026-12-16T05:21:29+03:00",
-   "baslik": "Akseki'de hafif şiddetli deprem",
-   "dosya": "20261215-aksekide-hafif-siddetli-deprem-6e1d8.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:52)"
-  },
-  {
-   "tarih": "2026-12-16T05:21:29+03:00",
-   "baslik": "Alexandra Stan yeni yıl galası için Antalya'ya geliyor",
-   "dosya": "20261215-alexandra-stan-yeni-yil-galasi-icin-antalyaya-geliyor-2885c.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-16T05:21:29+03:00",
-   "baslik": "Antalya'da tırın altında kalan kişi itfaiye ekiplerince kurtarıldı",
-   "dosya": "20261215-antalyada-tirin-altinda-kalan-kisi-itfaiye-ekiplerince-2c6cf.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:52)"
-  },
   {
    "tarih": "2026-12-16T05:51:46+03:00",
    "baslik": "Antalya'da 25 ressamdan Türkan Saylan'a sanatla vefa",
@@ -12118,6 +12064,120 @@
    "deneme": 1,
    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-18T19:58:12+03:00",
+   "baslik": "Uzaklaştırma kararına rağmen saldıran sanık hakim karşısında",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/gazipasa/gazipasada-uzaklastirma-kararlarina-ragmen-saldiriya-ugradi-adalet-istiyorum/391687",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261218-uzaklastirma-kararina-ragmen-saldiran-sanik-hakim-karsisinda-10df4.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-18T19:58:19+03:00",
+   "baslik": "Antalya'nın simge ismi Fenerci Teyze hayatını kaybetti",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyanin-isigi-sondu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261218-antalyanin-simge-ismi-fenerci-teyze-hayatini-kaybetti-70ec6.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "32957f9c8c1725ee",
+    "puan": 9,
+    "gerekce": "Haberin konusu olan Antalya Kaleiçi Yat Limanı'nı ve limandaki feneri doğrudan ve net biçimde gösteriyor.",
+    "gorunen": "Antalya Kaleiçi Yat Limanı ve sahil görünümü",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-18T19:59:01+03:00",
+   "baslik": "İklim zirveleri iki kenti nasıl değiştirdi",
+   "kaynak": "Bianet",
+   "kaynak_url": "https://bianet.org/yazi/coplar-antalya-ve-bakuyu-nasil-degistirdi-326471",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261218-iklim-zirveleri-iki-kenti-nasil-degistirdi-71e68.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "25a1c7cf8bbce855",
+    "puan": 8,
+    "gerekce": "Elektrikli belediye otobüsü ve şehir içi ulaşım altyapısı kriterlerini başarılı ve net bir şekilde karşılıyor.",
+    "gorunen": "Ağaçlar ve evlerin bulunduğu sokakta ilerleyen yeşil elektrikli otobüs",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-18T20:00:28+03:00",
+   "baslik": "Serik öğrenci yurdu voleybol takımlarından Yurtlig'de çifte kupa",
+   "kaynak": "Serik Postası Gazetesi",
+   "kaynak_url": "https://serikpostasi.com/haber/serik-ogrenci-yurdundan-yurtligde-cifte-kupa-basarisi-9509",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Öğrenci → öğrenci",
+     "baslik: Yurdu → yurdu"
+    ],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Serik öğrenci yurdu voleybol takımlarından YURTLİG'de çifte kupa → Serik öğrenci yurdu voleybol takımlarından Yurtlig'de çifte kupa"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-serik-ogrenci-yurdu-voleybol-takimlarindan-yurtligde-cifte-afd19.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-18T20:01:52+03:00",
+   "baslik": "Ali Adnan Kaya'dan Büşra Özdemir'in AK Parti'ye geçişine tepki",
+   "dosya": "20261218-ali-adnan-kayadan-busra-ozdemirin-ak-partiye-gecisine-tepki-acb19.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:01)"
+  },
+  {
+   "tarih": "2026-12-18T20:01:52+03:00",
+   "baslik": "Millî takım yüzme seçmeleri Antalya'da başladı",
+   "dosya": "20261218-milli-takim-yuzme-secmeleri-antalyada-basladi-b3e7a.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-18T20:01:52+03:00",
+   "baslik": "Saadet Partisi Antalya'dan bakım merkezleri için denetim çağrısı",
+   "dosya": "20261218-saadet-partisi-antalyadan-bakim-merkezleri-icin-denetim-63827.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:58)"
   }
  ]
 }

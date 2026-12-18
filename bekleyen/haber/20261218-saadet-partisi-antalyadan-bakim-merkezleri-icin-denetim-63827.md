@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/siyaset/saadet-partisi-antalyadan-bakim-merkezlerine-sert-tepki-denetim-sart/391678
 bekleme:
   ilk: '2026-12-18T17:58:41+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T19:58:41+03:00'
+  deneme: 1
+  sonraki: '2026-12-18T23:58:41+03:00'
   brief:
     ana_konu: Saadet Partisi Antalya İl Başkanlığı'nın bakım merkezleri denetimi hakkındaki basın açıklaması
     olmasi_gereken:
