@@ -44,8 +44,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/iki-belediye-baskanindan-ak-partiye-gecis-iddialarina-yanit
 bekleme:
   ilk: '2026-12-18T15:20:30+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T21:20:30+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T03:20:30+03:00'
   brief:
     ana_konu: Antalya'da belediye başkanlarının parti değişimi iddialarına yanıt vermesi
     olmasi_gereken:
