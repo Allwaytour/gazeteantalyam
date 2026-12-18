@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-09T01:35:34+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-09T02:05:34+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7005,33 +6992,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-19T02:27:47+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T13:26:01+03:00",
-   "baslik": "Döşemealtı'nda sağlık ve hasta nakil hizmetleri kesintisiz sürüyor",
-   "dosya": "20261216-dosemealtinda-saglik-ve-hasta-nakil-hizmetleri-kesintisiz-69f92.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:22)"
-  },
-  {
-   "tarih": "2026-12-16T13:26:01+03:00",
-   "baslik": "Kumluca'da hırdavat dükkanında başlayan üretim 4 ülkeye ulaştı",
-   "dosya": "20261216-kumlucada-hirdavat-dukkaninda-baslayan-uretim-4-ulkeye-b7f83.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-16T13:54:51+03:00",
-   "baslik": "Gazipaşa Belediyespor'dan hakem tepkisi",
-   "dosya": "20261216-gazipasa-belediyespordan-hakem-tepkisi-62942.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:53)"
-  },
   {
    "tarih": "2026-12-16T13:54:51+03:00",
    "baslik": "Kumluca'da hırdavat dükkanında başlayan üretim 4 ülkeye ulaştı",
@@ -12238,6 +12214,41 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 07:00)"
+  },
+  {
+   "tarih": "2026-12-19T02:28:02+03:00",
+   "baslik": "Antalya tarımda liderliğini korumayı hedefliyor",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalya-tarimda-zirveyi-birakmiyor-31-urunde-lider-15-urunde-hedef-zirve",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261219-antalya-tarimda-liderligini-korumayi-hedefliyor-c0607.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-19T02:28:17+03:00",
+   "baslik": "Serik öğrenci yurdu voleybol takımlarından Yurtlig'de çifte kupa",
+   "dosya": "20261218-serik-ogrenci-yurdu-voleybol-takimlarindan-yurtligde-cifte-afd19.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:00)"
+  },
+  {
+   "tarih": "2026-12-19T02:28:17+03:00",
+   "baslik": "Uluslararası İklim Adaleti Forumu'ndan ortak mücadele çağrısı",
+   "dosya": "20261219-uluslararasi-iklim-adaleti-forumundan-ortak-mucadele-cagrisi-b7679.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 06:27)"
   }
  ]
 }

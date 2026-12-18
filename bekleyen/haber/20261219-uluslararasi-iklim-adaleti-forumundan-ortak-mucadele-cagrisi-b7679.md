@@ -41,8 +41,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/iklim-adaleti-forumundan-ortak-mucadele-cagrisi
 bekleme:
   ilk: '2026-12-19T00:27:59+03:00'
-  deneme: 0
-  sonraki: '2026-12-19T02:27:59+03:00'
+  deneme: 1
+  sonraki: '2026-12-19T06:27:59+03:00'
   brief:
     ana_konu: Uluslararası İklim Adaleti Forumu'nun sonuç bildirgesinin açıklanması
     olmasi_gereken:
