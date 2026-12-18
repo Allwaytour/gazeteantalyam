@@ -40,8 +40,8 @@ kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/tff-yoneticisi-tahir-ediz-kiray-gozaltinda/579550/
 bekleme:
   ilk: '2026-12-18T08:48:29+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T14:48:29+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T20:48:29+03:00'
   brief:
     ana_konu: TFF yöneticisinin gözaltına alınması
     olmasi_gereken:

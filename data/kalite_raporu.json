@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T13:04:37+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-08T13:34:37+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7004,52 +6991,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-18T14:56:50+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T23:21:50+03:00",
-   "baslik": "Antalyaspor'da 58 milyon liralık haciz şoku",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyasporda-58-milyonluk-haciz-krizi-60-eski-yoneticiye-borc-faturasi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261215-antalyasporda-58-milyon-liralik-haciz-soku-e1650.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-15T23:22:08+03:00",
-   "baslik": "Antalya'da yanlış teşhis davasında hastaneye tazminat cezası",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/kalp-krizi-geciren-hastayi-taburcu-eden-hastaneye-tazminat-cezasi/579411/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261215-antalyada-yanlis-teshis-davasinda-hastaneye-tazminat-cezasi-823ee.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "4f9bab9eafe6b72e",
-    "puan": 7,
-    "gerekce": "Hastaneyi temsil eden uygun bir görsel ancak dış görünüş değil iç mekan koridorudur. Brief'teki 'hastane binası' beklentisini kısmen karşılar.",
-    "gorunen": "Modern bir hastane koridoru.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-15T23:22:20+03:00",
    "baslik": "Antalyaspor sezonun ilk yarısını Batman'da kapatıyor",
@@ -11877,6 +11836,38 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 20:26)"
+  },
+  {
+   "tarih": "2026-12-18T14:57:07+03:00",
+   "baslik": "1207 Antalyaspor deplasmanda puan arayacak",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/1207-antalyaspor-fenerbahce-deplasmaninda-puan-arayacak",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261218-1207-antalyaspor-deplasmanda-puan-arayacak-1afed.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "6ef001130f08e057",
+    "puan": 9,
+    "gerekce": "Kadın futbol maçını ve oyuncuları açıkça gösteriyor, habere çok uygun.",
+    "gorunen": "Yeşil sahada mücadele eden kadın futbolcular",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-18T14:57:53+03:00",
+   "baslik": "TFF yöneticisi Tahir Ediz Kıray hakkında gözaltı kararı",
+   "dosya": "20261218-tff-yoneticisi-tahir-ediz-kiray-hakkinda-gozalti-karari-c6a15.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:48)"
   }
  ]
 }
