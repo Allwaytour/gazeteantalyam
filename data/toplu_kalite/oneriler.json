@@ -261496,9 +261496,6 @@
     "once": {
      "url": "/images/kurum/9237b8a4cb70bed5.jpg",
      "tur": "gercek",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 9,
      "gerekce": "Görsel, haberin konusu olan yeni yıl çarşısındaki çocuk etkinliklerini ve atölyelerini doğrudan başarıyla yansıtıyor.",
      "gorunen": "Yeni yıl çarşısında masa başında etkinlik ve atölye çalışması yapan çocuklar",
@@ -261528,9 +261525,6 @@
     "once": {
      "url": "/images/haber-gorsel/048fcbd19b16cbfd.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Asgari ücret ve geçim konusunu simgeleyen Türk lirası banknotları kullanılmış, ekonomi haberi için uygun.",
      "gorunen": "Türk lirası banknotları yakın plan çekim",
@@ -261583,9 +261577,6 @@
     "once": {
      "url": "/images/haber-gorsel/9a41c2b96198d6ca.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Öğrenci taşıma ihalesi haberi için genel bir okul taşıtı görseli seçilmiş ancak araç Amerikan tipidir.",
      "gorunen": "Sarı okul otobüsüne binen öğrenciler",
@@ -261614,14 +261605,6 @@
       "kara yolu kazası",
       "trafik sıkışıklığı"
      ],
-     "sorgular_en": [
-      "school bus students",
-      "yellow school bus waiting"
-     ],
-     "sorgular_tr": [
-      "okul servisi",
-      "öğrenci servis minibüsü"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -261629,7 +261612,6 @@
      {
       "id": "e0f123e0ce966ed9",
       "url": "https://pixabay.com/get/g082ab7f5a083e4bab2ec77c09df3b65c516a1f1918e6e360ef880ab330a377ce0c46d10c23b962ee5f36fa1d209b774c26bbc80fc27a1bc63cc4c2bd66a8cc0e_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Haberin konusunu doğrudan yansıtan bir okul otobüsü görseli, okuru yanıltmıyor.",
       "neden": "daha yüksek puanlı aday seçildi"
@@ -261637,7 +261619,6 @@
      {
       "id": "dda92f12e430c1e8",
       "url": "https://pixabay.com/get/g809857903bbf01d1f5911817e91e9e8f8f88895b8ffa1fc669f7d89984a37b51a5b0c99f41eaec831d450a0a7c50c94848626cda929533217b9672f95a5e37ac_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "İhale ve toplu taşıma bağlamına uygun ancak genel bir otobüs parkı görüntüsü.",
       "neden": "puan 6 < 7"
@@ -261645,7 +261626,6 @@
      {
       "id": "4c448b38c869e143",
       "url": "https://pixabay.com/get/gbb79681a66132df409a0c705caa37c8a71363b2d7cc541694a7e23b836bd9f2fac3524cc332f06448ebc3d7b3ea805e2ded71e85b77a0358ec41a94ecdd41e94_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Genel taşıma temasına uygun, dolaylı olarak haberi destekleyen bir kare.",
       "neden": "puan 6 < 7"
@@ -261653,7 +261633,6 @@
      {
       "id": "1828c2b9b59ec531",
       "url": "https://pixabay.com/get/gaedf744e3950c05f53e77f7808590995268820237a074590d940abd3629399c9348ad303be87a5ef8de9e7273bd5c78d891cbe9a400bf7bbde8fa1a5e429c182_640.png",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Görsel kalitesiz ve montajlanmış duruyor, haber için uygun değil.",
       "neden": "puan 2 < 7; kesin ret: yazi_logo"
@@ -261661,21 +261640,15 @@
      {
       "id": "636bb363fc804906",
       "url": "https://pixabay.com/get/gc37bfc62e64e72bbf166be717a5b613c2fee73b9fb3197c886c2c0d61dbd446a7f24a70e38b8385d60284061bf9a5e948c5f6434d438bff3824a4082f69d4857_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Taşıma hizmetini temsil eden genel bir otobüs fotoğrafı.",
       "neden": "puan 6 < 7"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons 'Korkuteli': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "9a41c2b96198d6ca",
      "yerel_url": "/images/haber-gorsel/9a41c2b96198d6ca.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Öğrenci taşıma ihalesi haberi için uygun ve destekleyici bir servis aracı sahnesi.",
      "gorunen": "Öğrencilerin bindiği sarı bir okul otobüsü.",
@@ -261731,9 +261704,6 @@
     "once": {
      "url": "/images/haber-gorsel/6ac16be97b33a93d.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 9,
      "gerekce": "Golf turnuvası haberinin konusunu ve atmosferini doğrudan ve net bir şekilde temsil ediyor.",
      "gorunen": "Golf sahasında delik kenarında duran golf topu",
@@ -261763,9 +261733,6 @@
     "once": {
      "url": "/images/haber-gorsel/53f2a20ace5baca6.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Adli bir soruşturma ve hakemle ilgili haber için genel hukuk kitapları görseli kullanılmış, dolaylı ilgili.",
      "gorunen": "Ceza hukuku ve mevzuat kitapları",
@@ -261794,14 +261761,6 @@
       "futbol maçı sevinci",
       "kupa töreni"
      ],
-     "sorgular_en": [
-      "courthouse building",
-      "police station exterior"
-     ],
-     "sorgular_tr": [
-      "adliye binası",
-      "istanbul adliyesi"
-     ],
      "tarihi_haber": false,
      "hassas": true
     },
@@ -261809,7 +261768,6 @@
      {
       "id": "25959fffabcb08de",
       "url": "https://pixabay.com/get/gd4c0f04559ca2304d6ebc99261ed5ee03ac1dbce4ed8bba48b4492b0cf30cd4bb3d289cbb13cd374f98b671f9a1438fef99d6bb627de8c0d081ef2d1cfde9533_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Adliye binasını gösteriyor ancak yabancı bir kurum ve bayrak içerdiği için Türkiye haberi bağlamında puanı düşüktür.",
       "neden": "puan 4 < 7; kesin ret: yabanci_kurum, yabanci_bayrak; kesin ret: baska_sehir (munich, munih)"
@@ -261817,7 +261775,6 @@
      {
       "id": "5fce47f71fec6d2b",
       "url": "https://pixabay.com/get/gcfdc3bd1bd793b7628af210aafd89642b96a043f9da96a0c96306b9d61d6c5f249d9d5d7a032aa14bfb734a330f9fded9907fca6015df914f223f494567f7cf4_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Polis ile ilgili ancak yabancı dilde tabela içerdiği için Türkiye'deki asayiş haberi için uygun değildir.",
       "neden": "puan 4 < 7; kesin ret: yabanci_polis"
@@ -261825,7 +261782,6 @@
      {
       "id": "f5a8c87e9fbaf642",
       "url": "https://pixabay.com/get/g309de9494b6ab2a91a03e460abf2d1b5d980629ceea1087bab2982368e740e4a0432d9d7e0a1497bd6bcdf9f07c96ebaf84966b028451508077d7af53f1e212d_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Mahkeme binasını gösteriyor fakat Almanya'da olduğu için Türkiye haberi için dolaylı kalmaktadır.",
       "neden": "puan 4 < 7; kesin ret: yabanci_kurum"
@@ -261833,7 +261789,6 @@
      {
       "id": "e545b5cae7249dec",
       "url": "https://pixabay.com/get/g7efb0c815e8b39ad1ec0c36d5e63091857f8b083dbe5a8dc84785a53f3ddd9d6ad8998fa4a400395c9d068f638576fc8ed217df1f03c36068c485fa27d710818_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Karakol binası temasına uygun fakat yabancı bir ülkeye ait olduğu için habere tam uymaz.",
       "neden": "puan 4 < 7; kesin ret: yabanci_polis"
@@ -261841,7 +261796,6 @@
      {
       "id": "7a9cbedeb5d8f7df",
       "url": "https://pixabay.com/get/gc329ab238b2008b4831c014c91822e01843587708f19db2b3ae99ee3a5b6068cd8bf80c5db63549f9577ab97ba31adcc2179b2158d061d04cd564f279fdcbdbb_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Adliye veya resmi kurum mimarisini andırıyor ancak yabancı bir yapı olduğu için genel düzeyde kalıyor.",
       "neden": "puan 5 < 7; kesin ret: yabanci_kurum"
@@ -261849,7 +261803,6 @@
      {
       "id": "d3c1abafade0f163",
       "url": "https://pixabay.com/get/g181d86d1c531f0fb6823500e32530bce40cce5ce6f43bcd1475f15ffe7383c72b2f28ef7cfceda35305bf8ec83bf7722_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Karargah binasını gösterse de ABD'ye ait olması nedeniyle Türkiye'deki bir operasyon haberi için uygunsuzdur.",
       "neden": "puan 4 < 7; kesin ret: yabanci_kurum, yabanci_bayrak"
@@ -261857,7 +261810,6 @@
      {
       "id": "a8703977a4249901",
       "url": "https://pixabay.com/get/ge5b981210cf53e5bc62c8a8c482dd598f78371205aa523d694b26df0c03f7f1e8cd567d5ce94c1e72652f09d94c64beda6457a599ac0a633abe0dd630f076b96_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Adalet sarayı mimarisini yansıtıyor ancak yabancı bir mekân olduğu için dolaylı olarak ilgilidir.",
       "neden": "puan 5 < 7; kesin ret: yabanci_kurum; kesin ret: baska_sehir (brussels, bruksel)"
@@ -261865,7 +261817,6 @@
      {
       "id": "d4d29fc2dba9b886",
       "url": "https://pixabay.com/get/g3355653fc8a0b30e86dcaab3f7594e9ee9ba6b97d8bbdecab92e56ca4b88d01e9dc78d82f2be8ec4f244f961597fcc1f_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Polis temalı bir detay sunuyor fakat yabancı bir kurum ve ülkeye ait olduğu için puanı düşüktür.",
       "neden": "puan 4 < 7; kesin ret: yabanci_polis; kesin ret: logo (dosya adı/etiketlerde logo, amblem)"
@@ -261873,7 +261824,6 @@
      {
       "id": "e49506fe56f6d1ea",
       "url": "https://pixabay.com/get/g4341ab8372675dd274d74c6512c96425545109991b6716496e1abd83e7d736668ec1ab3cdc2b0aeeece30646b97ce102c5490e21add0307bbaa413348ffca420_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Adliye binası konseptine uygun lakin ABD'de yer aldığı için Türkiye haberiyle uyuşmamaktadır.",
       "neden": "puan 4 < 7; kesin ret: yabanci_kurum, yabanci_bayrak"
@@ -261881,14 +261831,10 @@
      {
       "id": "56a561c8a72b4567",
       "url": "https://pixabay.com/get/g4146126ba41b87e167a7ebfbedc69cbfb47b6df0c5d14ec625236c60bfacc827e6937503b164943d0652476b357cd86d2e2fbc743f12a00021aa0164d711ac62_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Polis merkezini simgeleyen tabela var ancak yabancı dilde ve ülkede olduğu için dolaylı kalır.",
       "neden": "puan 4 < 7; kesin ret: yabanci_polis"
      }
-    ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -261915,9 +261861,6 @@
     "once": {
      "url": "/images/haber-gorsel/d126a857dab59ef9.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Geçim sıkıntısı ve alım gücü haberini destekleyen Türk lirası banknotları görseli uygun.",
      "gorunen": "Yakın plan Türk lirası banknotları",
@@ -261947,9 +261890,6 @@
     "once": {
      "url": "/images/haber-gorsel/86c21fb08d940e0a.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Haber Antalya AK Parti teşkilatıyla ilgili ancak genel merkez ve lider görseli parti haberlerinde doğrudan uygundur.",
      "gorunen": "Türk bayrağı fonunda el sallayan AK Parti genel başkanı ve cumhurbaşkanı Recep Tayyip Erdoğan.",
@@ -261981,9 +261921,6 @@
     "once": {
      "url": "/images/haber-gorsel/6ef001130f08e057.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Kadın futbol maçı haberi için genel bir kadın futbolu görseli kullanılmış, doğrudan 1207 Antalyaspor veya Fenerbahçe oyuncuları değildir.",
      "gorunen": "Futbol sahasında top kapma mücadelesi veren iki kadın futbolcu.",
@@ -262012,14 +261949,6 @@
       "erkek futbol maçı",
       "basketbol maçı"
      ],
-     "sorgular_en": [
-      "womens football match",
-      "female soccer players on pitch"
-     ],
-     "sorgular_tr": [
-      "kadın futbol takımı",
-      "kadın futbol maçı"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -262027,43 +261956,36 @@
      {
       "id": "62268fec2ff34440",
       "url": "https://pixabay.com/get/ga3be9231554eac63a94aae26a5e530ef6eea7efbfaa145c737fc95e49bc37d29626a24b794a0b6f0e3667fdb63eaf6b71a98ea0253358cc2f6ab5fedc5f7676d_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261101-antalya-deniz-sk-sezona-maglubi)"
      },
      {
       "id": "a1019a08867dd2a2",
       "url": "https://pixabay.com/get/g57ebdb73c569ed24248fe6625ac5b8f71792c49b9f4feacc2b602af6ffd128f854fd418e12042e46369e87e04cb6b73018d99d83ed473ff7d30a4bfd14644832_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyasporda-juergen-elitim-an)"
      },
      {
       "id": "4f6113750b60c0d6",
       "url": "https://pixabay.com/get/gf86aeaf6b27f85fe86fb4438d0c88bcc814c3a948d6949e752e6440a6ecf7c974d7eb94f1554696df501491a343cb820012b3e860fd96fc3832ee12807532bd3_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261128-manavgat-belediyespor-deplasman)"
      },
      {
       "id": "863aaabaf6ac615e",
       "url": "https://pixabay.com/get/gb436a485be632c82a4f7c82c69248c4a4045e3093ee854bf5e3f75ed08a02dfeed19b5b3927eb3f59280cfd29a6c73e50cfe664550bf788b55dd12232bcb2225_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261127-istanbul-karmasi-uefa-regions-c)"
      },
      {
       "id": "4d199707537267b7",
       "url": "https://pixabay.com/get/gc9156d72138a8f60eb90b38495651797a7380ad0142b9d31fcd507d0053a0e9b6ed4bc85fd3f30c52eb39f5fda9c786f3911bad1d9f58edec4ec8ee442be9b4a_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261119-antalyaspor-erokspor-deplasmani)"
      },
      {
       "id": "830dd293f12a2aa5",
       "url": "https://pixabay.com/get/g496279902738405e6872aea885e92da92be6137179454db5031db711d45b09cbbdd596210f91fb92787f1caa3e8bffd5eb718f015c2d4bc9ec6770202acb3a85_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261129-galatasarayda-besiktas-derbisi-)"
      },
      {
       "id": "b3eacc57b293b95b",
       "url": "https://pixabay.com/get/g835d6b868075daa279967b76196edb074d525220d53d169a7178a3369752e34909f2ac1882108cd6198d1cac7948bb05fb6fef73c03a77fa1f8e08cf2e2f615f_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Kadın futbolunu ve futbol topunu gösteriyor ancak yüz ve üst gövde görünmüyor.",
       "neden": "daha yüksek puanlı aday seçildi"
@@ -262071,7 +261993,6 @@
      {
       "id": "6e2978cd45b3e53a",
       "url": "https://pixabay.com/get/g4571f22ad89d2ef808f795a6e91bc71f151b602f382d001e57839bdb1997feece21efa8525b93d82524165a8043283b46cf258a89137983f40899cc6e40689d0_640.jpg",
-      "kaynak": "pixabay",
       "puan": 8,
       "gerekce": "Kadın futbol takımını ve stadyum atmosferini başarılı bir şekilde yansıtıyor.",
       "neden": "daha yüksek puanlı aday seçildi"
@@ -262079,21 +262000,15 @@
      {
       "id": "8d765377a4b335c8",
       "url": "https://pixabay.com/get/g9e1f90fb72fada5b2742621f600b34732cd68dc47498d4e72025342a5ee79d651e0ec97adf718e2ee914367213e0f64794a9039397180154da2cca9b3c7dcfdc_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Kadın futbol maçını ve sahayı gösteriyor ancak genel plan ve kalabalık odak noktasını zayıflatıyor.",
       "neden": "daha yüksek puanlı aday seçildi"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons '1207 Antalyaspor': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "6ef001130f08e057",
      "yerel_url": "/images/haber-gorsel/6ef001130f08e057.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Kadın futbol maçını ve sahadaki mücadeleyi net şekilde gösteriyor, habere tamamen uygun.",
      "gorunen": "Stadyumda top süren iki kadın futbolcu ve mücadele anı.",
@@ -262132,17 +262047,49 @@
    "grup_nedeni": [
     "görsel değişiyor"
    ]
+  },
+  "20261218-antalyada-emekli-askerin-hesabindan-bilgisi-disinda-harcama-3c4bd.md": {
+   "surum": "t2",
+   "tarih": "2026-12-18T17:56:42+03:00",
+   "baslik": "Antalya'da emekli askerin hesabından bilgisi dışında harcama yapıldı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/a07e20e40c6dbae3.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Görsel, banka kartı ve harcama konusunu net bir şekilde temsil ediyor, okuru yanıltmıyor.",
+     "gorunen": "Mavi renkli kredi kartı tutan bir kişinin eli",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Mavi renkli kredi kartı tutan bir kişinin eli"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-18T16:21:26+03:00",
-  "islenen": 2152,
-  "toplu_grup": 335,
+  "guncelleme": "2026-12-18T17:56:52+03:00",
+  "islenen": 2153,
+  "toplu_grup": 336,
   "tek_tek_grup": 1817,
   "degisiklik_yok": 0,
   "gorsel_yenilenen": 741,
   "yayindan_kaldirilacak": 1019,
-  "gorsel_korunan": 392,
+  "gorsel_korunan": 393,
   "karantina_onerisi": 20,
   "adres_degisen": 457,
   "bekleyen": 0,
