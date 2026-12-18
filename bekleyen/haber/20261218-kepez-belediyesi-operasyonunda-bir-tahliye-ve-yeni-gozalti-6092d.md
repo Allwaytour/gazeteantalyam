@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/kepez-belediyesinde-bir-serbest-bir-gozalti
 bekleme:
   ilk: '2026-12-18T19:00:51+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T21:00:51+03:00'
+  deneme: 1
+  sonraki: '2026-12-19T01:00:51+03:00'
   brief:
     ana_konu: Kepez Belediyesi rüşvet ve yolsuzluk soruşturması kapsamında yeni gelişmeler yaşandı.
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - polis aracı
     tarihi_haber: false
     hassas: true
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797603600
 ---
 Antalya'da Kepez Belediyesi'ne yönelik yürütülen rüşvet ve yolsuzluk soruşturmasında adli süreç devam ediyor. Geçtiğimiz günlerde düzenlenen operasyonlarda çok sayıda kişi gözaltına alınmış ve adliyeye sevk edilen şüphelilerden bir bölümü tutuklanmıştı.

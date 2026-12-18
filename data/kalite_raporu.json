@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T19:35:17+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-08T20:05:04+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7002,25 +6989,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-18T21:02:57+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T07:51:54+03:00",
-   "baslik": "Antalya'da NATO soruşturması kapsamında tutuklu bulunan öğrenci tahliye edildi",
-   "dosya": "20261215-antalyada-nato-sorusturmasi-kapsaminda-tutuklu-bulunan-2c784.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-16T08:21:49+03:00",
-   "baslik": "Antalya turizm dünyasını buluşturacak ödül töreni için geri sayım başladı",
-   "dosya": "20261215-antalya-turizm-dunyasini-bulusturacak-odul-toreni-icin-geri-1a020.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-16T08:21:49+03:00",
    "baslik": "Aykut Kaya'dan tarım ve su yönetimi için acil çözüm çağrısı",
@@ -12256,6 +12240,33 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-18T21:08:11+03:00",
+   "baslik": "Serik Belediyesi'nden taksi durağı ve dükkanlar için kiralama ihalesi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/serik/taksi-duragindan-cay-bahcesine-serikte-14-ihale/391631",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-serik-belediyesinden-taksi-duragi-ve-dukkanlar-icin-kiralama-aba23.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-18T21:08:51+03:00",
+   "baslik": "Kepez Belediyesi operasyonunda bir tahliye ve yeni gözaltı",
+   "dosya": "20261218-kepez-belediyesi-operasyonunda-bir-tahliye-ve-yeni-gozalti-6092d.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:00)"
   }
  ]
 }
