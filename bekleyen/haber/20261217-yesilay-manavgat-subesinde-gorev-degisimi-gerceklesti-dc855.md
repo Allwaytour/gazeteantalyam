@@ -43,8 +43,8 @@ kaynak: Nehir Haber
 kaynak_url: https://www.nehir.net/manavgat-son-dakika-haberleri/yesilay-manavgat-ta-batuhan-sen-donemi-bashekim-deniz-den-tebrik-27248963
 bekleme:
   ilk: '2026-12-17T22:56:11+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T04:56:11+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T10:56:11+03:00'
   brief:
     ana_konu: Yeşilay Manavgat Şubesinde gerçekleşen görev değişimi
     olmasi_gereken:
