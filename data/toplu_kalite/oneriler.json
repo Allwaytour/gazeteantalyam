@@ -260293,9 +260293,6 @@
     "once": {
      "url": "/images/haber-gorsel/c0e6fb375800322b.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Zeytin üreticileri haberini doğrudan zeytin görselleriyle destekliyor, okuru yanıltmıyor.",
      "gorunen": "Tezgahlarda sergilenen yeşil ve siyah zeytin çeşitleri",
@@ -260325,9 +260322,6 @@
     "once": {
      "url": "/images/haber-gorsel/04d594cfd48b8944.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Taze süt projesini doğrudan şişelenmiş süt görseliyle başarıyla temsil ediyor.",
      "gorunen": "Ahşap masa üzerinde cam şişelerde taze süt ve pipetli bardak",
@@ -260357,9 +260351,6 @@
     "once": {
      "url": "/images/haber-gorsel/8b4d9549a3f3aaf7.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "ATM ihalesi haberi için sokak ve araba görseli oldukça dolaylı ve zayıf kalmış.",
      "gorunen": "Cadde üzerinde park etmiş kırmızı klasik otomobil",
@@ -260384,14 +260375,6 @@
       "boş arazi",
       "kapalı bina içi"
      ],
-     "sorgular_en": [
-      "ATM machine on street",
-      "bank automated teller machine exterior"
-     ],
-     "sorgular_tr": [
-      "ATM",
-      "bankamatik"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -260399,19 +260382,16 @@
      {
       "id": "61327d7cdd762896",
       "url": "https://pixabay.com/get/g55852055601ec5e1bedd216d5c7809e09154c6f9ce4c6387921d3dc5a313e69a509185f88c7d55a45d34bf48c695b8de247b65036b4aacc80e8145bdfefd6c20_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261102-alanyada-atmde-unutulan-4-bin-9)"
      },
      {
       "id": "0b8d2ee8d4a615e8",
       "url": "https://pixabay.com/get/gd04f4eb0fd36655bed803381b260e72ee9476d0126d581ba10fe8f47c8342ed5bdee77ffa480f17c7f9a21cfcff5ec32f728c3f55b84648638ddc147d91919b0_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261205-aralik-ayi-yasli-ve-engelli-ayl)"
      },
      {
       "id": "70ee8cc204f9b505",
       "url": "https://pixabay.com/get/ga23ab1420fa6d7ec8e656e27d469043e4ab437b6c958a04a0fb54b814e33a22cab37063f781f1596ff537e7fd71c707deaaf9c784db3e8cc2f43d09cd5bab07f_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Görsel bir ATM gösterse de bu bir cupcake otomatıdır, haberdeki banka ATM'leriyle doğrudan ilişkili değildir.",
       "neden": "puan 4 < 7"
@@ -260419,7 +260399,6 @@
      {
       "id": "1e13db94f22a3a82",
       "url": "https://pixabay.com/get/gb5672e5ed639f3392e83c2a92ead06bcc327862c3ec84d6bbbada4420a07b0b505d8cd21ae3f2976dabc21d7c200dd88df5fc253ed3c0a49bee89364c17f3dcf_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Genel olarak bir ATM detayını gösterse de yabancı para birimi (Polonya Zlotisi) içermektedir.",
       "neden": "puan 6 < 7; kesin ret: yabanci_para"
@@ -260427,7 +260406,6 @@
      {
       "id": "d3f6b551adf0a6d2",
       "url": "https://pixabay.com/get/gb93ab9d3195323937db02c05146a7f0d35a7bf214c88a076c288d00cac45493bfd8b24e51048ed88b1f86c6ab92018153e96ad2f6576f273952f933166b87739_640.png",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Haberin konusu olan ATM ve belediye ihalesiyle tamamen ilgisiz bir robot görselidir.",
       "neden": "puan 0 < 7"
@@ -260435,7 +260413,6 @@
      {
       "id": "4e817a874ab531aa",
       "url": "https://pixabay.com/get/gf8b0805dbf5d58a0901e831e0da114a33c79d72d496344a57f75651f73b519f8d72cbc39ccdfa6345fa005cbf97c05a976869d8c0112f785fa33b292c95e2d9c_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Sokak üzerindeki bir ATM'yi açıkça göstermekte olup haberi ve brief'teki unsurları başarıyla desteklemektedir.",
       "neden": "kesin ret: baska_sehir (rome)"
@@ -260443,7 +260420,6 @@
      {
       "id": "95187bcede8fcd97",
       "url": "https://pixabay.com/get/g97840ac653df163f34f79a2a4c5470386f53b26e9155307e9962c2bf4efa56bede41a9eff36d69fcc78a03d252ae6b29652982dc3d5c10513607298c043c15c4_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Ön planda çamaşır makineleri yer aldığından haberin odak noktası olan ATM'yi doğrudan yansıtmaz.",
       "neden": "puan 4 < 7"
@@ -260451,7 +260427,6 @@
      {
       "id": "235a0e34a027f5b6",
       "url": "https://pixabay.com/get/g79a0d347e805e1ca14eee5411ce820ea7534ae4d219d5b7535c75d3a467d9cc9aa9c525a2c5d8d3166d3053a9f9537eec650536c6fdfac273b62792faaebbde6_640.jpg",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Haberle ilgisiz bir otomat ve gece sahnesidir, banka ATM ihalesiyle uyuşmamaktadır.",
       "neden": "puan 3 < 7"
@@ -260459,7 +260434,6 @@
      {
       "id": "769cba22ec63ec1d",
       "url": "https://pixabay.com/get/g62b2ab677dbcdaefc00a3c4dec61482d6bcad36caa356ac737e395a00d0d75bdc00e8cdc3e20ebda79aaab02504e20f8c60e12b58ab27bfc9c65087ec2f5edc2_640.jpg",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Ekonomi kategorisindeki ATM ihale haberiyle tamamen ilgisiz bir doğa manzara fotoğrafıdır.",
       "neden": "puan 0 < 7"
@@ -260467,7 +260441,6 @@
      {
       "id": "1042843355c016b2",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/%E6%96%B0%E6%9C%AD%E5%BC%95%E3%81%8D%E5%87%BA%E3%81%97ATM.jpg/500px-%E6%96%B0%E6%9C%AD%E5%BC%95%E3%81%8D%E5%87%BA%E3%81%97ATM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "kaynak": "commons",
       "puan": 4,
       "gerekce": "Kapalı bina içi olması ve yabancı yazılı tabela içermesi nedeniyle brief'e ve habere uygun değildir.",
       "neden": "puan 4 < 7; kesin ret: yazi_logo"
@@ -260475,7 +260448,6 @@
      {
       "id": "43f540888d723f41",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/%E6%96%B0%E6%9C%AD%E5%BC%95%E3%81%8D%E5%87%BA%E3%81%97ATM_2.jpg/500px-%E6%96%B0%E6%9C%AD%E5%BC%95%E3%81%8D%E5%87%BA%E3%81%97ATM_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "kaynak": "commons",
       "puan": 4,
       "gerekce": "Kapalı bina içinde yer alan ATM'leri göstermesi brief'teki kaçınılacak unsurlarla çelişmektedir.",
       "neden": "puan 4 < 7; kesin ret: yazi_logo"
@@ -260483,15 +260455,10 @@
      {
       "id": "abdda42aaff4ea4b",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%E6%96%B0%E6%9C%AD%E5%BC%95%E3%81%8D%E5%87%BA%E3%81%97ATM_3.jpg/500px-%E6%96%B0%E6%9C%AD%E5%BC%95%E3%81%8D%E5%87%BA%E3%81%97ATM_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "kaynak": "commons",
       "puan": 4,
       "gerekce": "Kapalı mekân içinde yer alması ve yabancı yazılar içermesi nedeniyle haber için uygun değildir.",
       "neden": "puan 4 < 7; kesin ret: yazi_logo"
      }
-    ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons 'bankamatik': 2 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -260518,9 +260485,6 @@
     "once": {
      "url": "/images/haber-gorsel/96694c027d00f925.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Yeni açılan kreş haberini, mekânı net şekilde gösteren uygun bir iç mekan fotoğrafıyla yansıtıyor.",
      "gorunen": "Renkli masa ve sandalyelerle döşenmiş kreş içi oyun alanı",
@@ -260552,9 +260516,6 @@
     "once": {
      "url": "/images/haber-gorsel/f0cce89da6814676.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Nardugan Bayramı kutlamalarını sembolize eden çam ve süsler habere uygun.",
      "gorunen": "Çam ağacı dalına asılmış kırmızı yılbaşı/kutlama süsleri",
@@ -260584,9 +260545,6 @@
     "once": {
      "url": "/images/kurum/10f6993650ccd72f.jpg",
      "tur": "gercek",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 9,
      "gerekce": "İl Hayvanları Koruma Kurulu toplantısını kurum içinde gerçeğe uygun şekilde tam olarak gösteriyor.",
      "gorunen": "Antalya Emniyet Müdürlüğü salonunda toplanmış kurul üyeleri",
@@ -260616,9 +260574,6 @@
     "once": {
      "url": "/images/haber-gorsel/338d75103255edec.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Görsel kadın alışveriş rotası temasını genel olarak yansıtıyor ancak Antalya ile doğrudan bir bağı bulunmuyor.",
      "gorunen": "Dükkan önünde asılı kıyafetler ve el yapımı çantalar",
@@ -260655,14 +260610,6 @@
       "erkek kalabalık",
       "kapalı fabrika"
      ],
-     "sorgular_en": [
-      "women market shopping street",
-      "female entrepreneurs bazaar"
-     ],
-     "sorgular_tr": [
-      "Antalya ticaret",
-      "kadın girişimci pazar"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -260670,19 +260617,16 @@
      {
       "id": "743555536d599085",
       "url": "https://pixabay.com/get/g2e7c814fbb671fd84fba1d6bbe0e834e7e6ec85eab160cacee56cdb48e2b807e8a15164135085174b96cf5214f5e6e6ab9e2b623740ffda1bf3c5375a2ff4b11_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261204-gazipasada-filistin-yararina-da)"
      },
      {
       "id": "3fdd60c24e627032",
       "url": "https://pixabay.com/get/g4d2c8f5fce00711a616ea19d62c773922bd1bfbb712ca6c3f12184c07cb24261d3554186f759b0af0305c18e49577929ffca2581da5522413f4f8453f255e4a0_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261201-manavgatta-duzenlenen-yardim-ke)"
      },
      {
       "id": "895ca236be44c209",
       "url": "https://pixabay.com/get/gc37378fe94c633b534080b746f73d044f1b6733386f9441dd82695773facd2d17af32bd111170c625185d207ea665fcb_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Haber kadın girişimciler ve alışveriş rotasıyla ilgili; fotoğraftaki erkek figür konuyla uyuşmuyor.",
       "neden": "puan 2 < 7"
@@ -260690,7 +260634,6 @@
      {
       "id": "d45a5aa57e74c0b9",
       "url": "https://pixabay.com/get/g9f5491ca4646e74dd14b801a2ea2edce17de2c81998396594f29f6435e8a40d0357a47844ca2e168403ea815114008e3052ae8bd1069cb519632ec1823243ec9_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Genel bir alışveriş mekanı sunuyor ancak Antalya veya kadın girişimci teması belirsiz.",
       "neden": "puan 4 < 7"
@@ -260698,7 +260641,6 @@
      {
       "id": "7bc296d563f2c488",
       "url": "https://pixabay.com/get/g86019a28af633198974c328cb34519dd4980ba144a2d925d7b991bcf8486c46de91375384c0f12dddef2658c33ad35976984c41c47d4b07c81934c48dc7c2e20_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Yeni yıl ve alışveriş rotası havası verse de insan unsuru ve somut pazar ortamı eksik.",
       "neden": "puan 5 < 7"
@@ -260706,7 +260648,6 @@
      {
       "id": "c5eadd5677c1dbb8",
       "url": "https://pixabay.com/get/gc7c54d3b50b4f39beb45b71c09b8244b86bfdcfb9b5c411c2c60b2c31c5b9984b4b240f8518d8f42a6ec60b621ec075a8894d833bca9832c36c26fcdbfeb4b3c_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Pazar ortamını gösterse de erkek figür öne çıkıyor ve yerel doku Antalya'dan uzak.",
       "neden": "puan 4 < 7; kesin ret: baska_sehir (dubai)"
@@ -260714,7 +260655,6 @@
      {
       "id": "9ac94a191d29ce06",
       "url": "https://pixabay.com/get/gfa5d25f03429672d8fd890ddc594ea0a114a8e5d5b8ae7742b04ca5228dfe2e38ffd1cb8a57c50fd6960a05e717eb519d7cc77fa78b27beb4dcb6a6dd4e278e1_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Sokak alışverişi ortamı hissettirse de Uzak Doğu mimarisi Antalya ile uyuşmuyor.",
       "neden": "puan 4 < 7; kesin ret: baska_sehir (tokyo)"
@@ -260722,7 +260662,6 @@
      {
       "id": "64b98b6dfed3a54e",
       "url": "https://pixabay.com/get/gf7a20ce9c37cb4e4939ac9269d17469dfc99a6331e351dcad74c608ed1376c38850bfca2059e22ad22d03067057031a8f8aaae7cbb5dcf9f8344de2a67990aea_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Hediyelik eşya ve yeni yıl süslemesi hissi veriyor ancak tezgah ve insan figürü yok.",
       "neden": "puan 5 < 7; kesin ret: baska_sehir (cairo)"
@@ -260730,22 +260669,15 @@
      {
       "id": "0675247ee148047d",
       "url": "https://pixabay.com/get/g4c566c934898dce716947ce6240bf4da49d38201f52d644fad8afb63407315a65c284275e4b3755c161b16055c388ebb_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Ofis çalışmasını gösteriyor; Antalya'daki kadın alışveriş rotası haberiyle tamamen ilgisiz.",
       "neden": "puan 2 < 7"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons 'Antalya Ticaret ve Sanayi Odası': 7 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
-     "Commons 'Antalya ticaret': 7 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "3b07040d09911f24",
      "yerel_url": "/images/haber-gorsel/3b07040d09911f24.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Kadın girişimci/alışveriş temasını ve hediyelik eşya tezgahını başarıyla yansıtıyor, okuru yanıltmıyor.",
      "gorunen": "Hediyelik eşya dükkanında raflardaki ürünleri inceleyen sarışın bir kadın.",
@@ -260802,9 +260734,6 @@
     "once": {
      "url": "/images/haber-gorsel/11929699a9eeb4be.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Otomobil fuarını genel hatlarıyla temsil ediyor ancak haberdeki Antalya'ya ait spesifik fuar alanını göstermiyor.",
      "gorunen": "Fuarda sergilenen mor spor otomobil ve kalabalık",
@@ -260837,14 +260766,6 @@
       "trafik sıkışıklığı",
       "eski hurda araçlar"
      ],
-     "sorgular_en": [
-      "auto show exhibition cars",
-      "car motor show convention center"
-     ],
-     "sorgular_tr": [
-      "Anfaş Fuar Merkezi",
-      "otomobil fuarı"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -260852,7 +260773,6 @@
      {
       "id": "67002169f114b43c",
       "url": "https://pixabay.com/get/g1cb329d93c1c16d958ea0a55bb89c9750c21cdb0ea67062d2c8de454ea3fa03c2cbe152245a946a5d8374261d938cca897fc234f0b34b59ec254cfad00252cc4_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Klasik ve eski araçlar içerdiği için kaçınılacaklar listesine giriyor, fuar ortamını yansıtıyor.",
       "neden": "puan 6 < 7; kesin ret: kacinilacak; güncel haberde eski/arşiv fotoğrafı"
@@ -260860,7 +260780,6 @@
      {
       "id": "320a2cc27f6ca55f",
       "url": "https://pixabay.com/get/gfaee25e07d2f38c2a0b32bfc8e83afbb02a57bd8d2b72624561d4a931ea498384d564567b206973c78e4bea1fa788adbd01e941b2f2f7ff3854c52e061807314_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Otomobil fuarı ortamını ve sergilenen modern arabaları gösteriyor, haberle doğrudan ilgili.",
       "neden": "daha yüksek puanlı aday seçildi"
@@ -260868,7 +260787,6 @@
      {
       "id": "4c300870e04a43b2",
       "url": "https://pixabay.com/get/g2e250544ad4bb94aa12a9d1fe9b286c6f2d1fa109b6a085f63b913b4d375b66790ec88e1cf9a4629f042c750f507184b3fb07feddd2cc754d9031f48980ca3df_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Eski araç içerdiği için kaçınılacaklar kuralına takılıyor, güncel fuar haberi için uygun değil.",
       "neden": "puan 5 < 7; kesin ret: kacinilacak; güncel haberde eski/arşiv fotoğrafı"
@@ -260876,7 +260794,6 @@
      {
       "id": "f46d31ea2e6c81f8",
       "url": "https://pixabay.com/get/ge368ea5d253191ca78870432f7c940db902f80e190b04e7319187bc2705a2f8d2c97161a4795225a4c536bb3abc85004b1cc3d926df3c75c68df8cb634a29ad7_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Fuar atmosferini ve sergilenen aracı başarılı şekilde gösteriyor.",
       "neden": "daha yüksek puanlı aday seçildi"
@@ -260884,7 +260801,6 @@
      {
       "id": "84fbcf6104aa3970",
       "url": "https://pixabay.com/get/g430aa0d284cc46701c1a48f4ebe6868c84f188c28c5d1c0523869d67578c533338d9af2f0048745414b15c37e71b482d98ee475eaa141cd614113e7e8339e58d_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Klasik/eski araç barındırdığından kaçınılacaklar listesine giriyor.",
       "neden": "puan 6 < 7; kesin ret: kacinilacak"
@@ -260892,7 +260808,6 @@
      {
       "id": "4ec64d70d1c87dd4",
       "url": "https://pixabay.com/get/g04e1a1437496ae3028558cd4ece11b8a17e14027adc0da7d630c49617e96c59b13e10d179cb33aada24f56cf255191e7_640.jpg",
-      "kaynak": "pixabay",
       "puan": 8,
       "gerekce": "Otomobil fuarını ve sergilenen lüks aracı net biçimde gösteriyor.",
       "neden": "daha yüksek puanlı aday seçildi"
@@ -260900,7 +260815,6 @@
      {
       "id": "32d21cf2b9253b09",
       "url": "https://pixabay.com/get/g3da7d88fcfb153e58d17b07325e89f439b01f2f39ef381a65812f454487a469428cad542ba2e99be0d0c396d0d945354_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Genel bir araba görseli, fuar ortamını yansıtmıyor ancak habere dolaylı uyuyor.",
       "neden": "puan 6 < 7"
@@ -260908,7 +260822,6 @@
      {
       "id": "26cbbc48299f8ced",
       "url": "https://pixabay.com/get/g02f62d55fd57ba01a22f7cab2e6e6c1d583e2f1c0981401c3d8e04182fd2edccde12205e2ce978e1b763c9b7b90414472a5f67f74b1ddc02d562d84fe216fa29_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Fuar atmosferini ve sergilenen aracı estetik bir açıyla yansıtıyor.",
       "neden": "daha yüksek puanlı aday seçildi"
@@ -260916,21 +260829,15 @@
      {
       "id": "e1a366ff6c947b8b",
       "url": "https://pixabay.com/get/g3a516686db59aedf145e1b51e431a6a87716694ba10f557b8009a76d5a45912e494489fd1d529b0d2ae41d91bd86545cbb133dcec5e44105b4b8468f2cfa5586_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Sadece jant detayı gösterildiği için fuar veya genel otomobil haberi için çok dar kalıyor.",
       "neden": "puan 5 < 7"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons 'otomobil fuarı': 14 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "11929699a9eeb4be",
      "yerel_url": "/images/haber-gorsel/11929699a9eeb4be.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Otomobil fuarını ve modern spor aracı net bir şekilde yansıtıyor, okuru yanıltmıyor.",
      "gorunen": "Fuar alanında sergilenen mor spor otomobil ve kalabalık",
@@ -260986,9 +260893,6 @@
     "once": {
      "url": "/images/haber-gorsel/07eb4313a554cb5b.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "ABD'deki siyasi süreci ve Kongre'yi doğrudan gösteriyor, haber metniyle uyumlu.",
      "gorunen": "Washington DC'de bulunan ABD Kongre binasının havadan görünümü",
@@ -261001,17 +260905,49 @@
    "degisiklik_var": true,
    "grup": "toplu",
    "grup_nedeni": []
+  },
+  "20261218-elmali-belediyesi-park-malzemeleri-satin-alacak-0fc6d.md": {
+   "surum": "t2",
+   "tarih": "2026-12-18T03:55:46+03:00",
+   "baslik": "Elmalı Belediyesi park malzemeleri satın alacak",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/ac8f97e4fc571fd5.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Görsel, haberde bahsedilen park malzemelerini ve oyun grubunu net şekilde göstermektedir, okuru yanıltmıyor.",
+     "gorunen": "Ağaçlık alanda yer alan çocuk parkı ve oyun grubu",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Ağaçlık alanda yer alan çocuk parkı ve oyun grubu"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-18T01:26:57+03:00",
-  "islenen": 2137,
-  "toplu_grup": 328,
+  "guncelleme": "2026-12-18T03:55:55+03:00",
+  "islenen": 2138,
+  "toplu_grup": 329,
   "tek_tek_grup": 1809,
   "degisiklik_yok": 0,
   "gorsel_yenilenen": 737,
   "yayindan_kaldirilacak": 1017,
-  "gorsel_korunan": 383,
+  "gorsel_korunan": 384,
   "karantina_onerisi": 20,
   "adres_degisen": 457,
   "bekleyen": 0,
