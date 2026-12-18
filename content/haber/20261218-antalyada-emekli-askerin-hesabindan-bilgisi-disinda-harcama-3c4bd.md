@@ -2,8 +2,6 @@
 title: Antalya'da emekli askerin hesabından bilgisi dışında harcama yapıldı
 date: '2026-12-18T14:35:00+03:00'
 ozet: Antalya'da yaşayan bir emekli asker, uzun süredir kullanmadığı banka hesabından bilgisi dışında harcama yapıldığını iddia ederek savcılığa başvurdu.
-gorsel: /images/kategori/asayis.png
-gorsel_kredi: ''
 kategoriler:
 - Asayiş
 ilceler:
@@ -15,24 +13,31 @@ gorsel_sinif: atm
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Elinde mavi banka kartı tutan kişi
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Banka kartı ve harcama temasına doğrudan uygun, net bir stok görsel.'
+  surum: b2
   konu_imza: a027fa71e3b0
-  gorsel_url: /images/kategori/asayis.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/a07e20e40c6dbae3.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Banka kartı ve harcama temasına doğrudan uygun, net bir stok görsel.
+    tarih: '2026-12-18T17:31:37+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,31 +45,9 @@ otomatik: true
 yz: true
 kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/antalyada-akilalmaz-dolandiricilik-iddiasi-haberi-olmadan-160-bin-tl-harcandi
-bekleme:
-  ilk: '2026-12-18T15:21:53+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T17:21:53+03:00'
-  brief:
-    ana_konu: Banka hesabı dolandırıcılığı mağduriyeti
-    olmasi_gereken:
-    - ATM
-    - banka kartı
-    varliklar:
-    - ad: Orhan Coşkun
-      tur: kisi
-    kacinilacaklar:
-    - şüpheli yüzleri
-    - polis operasyonu
-    sorgular_en:
-    - ATM machine
-    - credit card
-    sorgular_tr:
-    - ATM
-    - banka şubesi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: 'görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 21 column 7 (char 480)'
-  kaynak_ts: 1797593700
+gorsel: /images/haber-gorsel/a07e20e40c6dbae3.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya'da ikamet eden emekli asker Orhan Coşkun, uzun süredir aktif olarak kullanmadığı banka hesabının dolandırıcıların hedefi olduğunu öne sürdü. Hesabına bilgisi dışında farklı bir telefonun güvenilir cihaz olarak kaydedildiğini ve adına sanal kredi kartı çıkarıldığını belirten Coşkun, durumdan bankanın aramasıyla haberdar olduğunu ifade etti.
 

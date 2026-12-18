@@ -1,22 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T15:58:38+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 4,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3,
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.25,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-08T16:16:16+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7002,33 +6986,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-18T17:26:27+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T01:21:24+03:00",
-   "baslik": "Eurodesk 2026 yılı ikinci değerlendirme toplantısı Antalya'da yapıldı",
-   "dosya": "20261215-eurodesk-2026-yili-ikinci-degerlendirme-toplantisi-antalyada-ef9c0.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 06:56)"
-  },
-  {
-   "tarih": "2026-12-16T01:51:30+03:00",
-   "baslik": "Antalya turizminde ödül heyecanı: Fun&Sun Golden Awards başlıyor",
-   "dosya": "20261215-antalya-turizminde-odul-heyecani-fun-sun-golden-awards-d3ce5.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:22)"
-  },
-  {
-   "tarih": "2026-12-16T01:51:30+03:00",
-   "baslik": "Antalya'da 25 ressamdan Türkan Saylan'a sanatla vefa",
-   "dosya": "20261215-antalyada-25-ressamdan-turkan-saylana-sanatla-vefa-be738.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 05:21)"
-  },
   {
    "tarih": "2026-12-16T01:51:30+03:00",
    "baslik": "Antalya'da kış tedbirleri ve sahipsiz hayvanlar için koordinasyon toplantısı",
@@ -12060,6 +12035,44 @@
    "gorsel": {
     "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
    }
+  },
+  {
+   "tarih": "2026-12-18T17:28:20+03:00",
+   "baslik": "Antalya Emniyet Vefa ve Dayanışma Derneğinden ilk genel kurul",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalya-emniyet-vefa-ve-dayanisma-derneginin-1-olagan-genel-kurulu-yapildi-119555998",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Derneğinin → Derneği'nin",
+     "metin: milli → millî"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-antalya-emniyet-vefa-ve-dayanisma-derneginden-ilk-genel-075d4.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-18T17:29:46+03:00",
+   "baslik": "Antalya'da belediye başkanlarından parti değişimi iddialarına yanıt",
+   "dosya": "20261218-antalyada-belediye-baskanlarindan-parti-degisimi-iddialarina-0f03a.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 21:20)"
+  },
+  {
+   "tarih": "2026-12-18T17:29:46+03:00",
+   "baslik": "Antalya'da emekli askerin hesabından bilgisi dışında harcama yapıldı",
+   "dosya": "20261218-antalyada-emekli-askerin-hesabindan-bilgisi-disinda-harcama-3c4bd.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }
