@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/mehmet-savastan-antalyada-atama-tepkisi-liyakat-nerede/391569
 bekleme:
   ilk: '2026-12-17T20:57:33+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T02:57:33+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T08:57:33+03:00'
   brief:
     ana_konu: Antalya İl Sağlık Müdürlüğünün atama ilanına yönelik sendika açıklaması ve tepkiler
     olmasi_gereken:

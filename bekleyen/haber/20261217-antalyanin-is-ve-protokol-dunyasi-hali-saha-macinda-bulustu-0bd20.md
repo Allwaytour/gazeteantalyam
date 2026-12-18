@@ -42,8 +42,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalyanin-onde-gelen-isimleri-sahada-bulustu
 bekleme:
   ilk: '2026-12-17T20:56:47+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T02:56:47+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T08:56:47+03:00'
   brief:
     ana_konu: Antalya'da iş insanları ve bürokratların katıldığı halı saha buluşması
     olmasi_gereken:

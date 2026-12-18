@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T02:03:41+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-08T02:33:28+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6995,63 +6982,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-18T03:25:27+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T18:29:37+03:00",
-   "baslik": "Yeni Parti Antalya il örgütü 19 ilçede saha çalışması gerçekleştirdi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/yeni-parti-antalya-il-orgutu-19-ilcede-sahaya-cikti/391458",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261215-yeni-parti-antalya-il-orgutu-19-ilcede-saha-calismasi-3b507.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-15T18:31:22+03:00",
-   "baslik": "Antalyaspor ilk devrenin son maçında Petrolspor'a konuk olacak",
-   "dosya": "20261215-antalyaspor-ilk-devrenin-son-macinda-petrolspora-konuk-462a2.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 22:26)"
-  },
-  {
-   "tarih": "2026-12-15T18:31:22+03:00",
-   "baslik": "Turizmin görünmeyen kahramanları Antalya'da zirvede buluşuyor",
-   "dosya": "20261215-turizmin-gorunmeyen-kahramanlari-antalyada-zirvede-bulusuyor-34a50.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 00:21)"
-  },
-  {
-   "tarih": "2026-12-15T18:55:45+03:00",
-   "baslik": "Eurodesk 2026 yılı ikinci değerlendirme toplantısı Antalya'da yapıldı",
-   "kaynak": "Medya Midas",
-   "kaynak_url": "https://www.medyamidas.com/egitim/eurodesk-2026-yili-2-degerlendirme-toplantisi-gerceklestirildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261215-eurodesk-2026-yili-ikinci-degerlendirme-toplantisi-antalyada-ef9c0.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-15T18:56:07+03:00",
    "baslik": "Alanya'da Esila bebek için zaman daralıyor",
@@ -12089,6 +12035,51 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 08:28)"
+  },
+  {
+   "tarih": "2026-12-18T03:25:42+03:00",
+   "baslik": "Korkuteli'nde öğrenci taşıma ihalesi yapılacak",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/ogrenci-tasima-hizmeti-alinacaktir-1",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: kısmı → kısmi"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-korkutelinde-ogrenci-tasima-ihalesi-yapilacak-5545e.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-18T03:25:55+03:00",
+   "baslik": "Antalya'da sağlık çalışanlarından naklen atama ilanına tepki",
+   "dosya": "20261217-antalyada-saglik-calisanlarindan-naklen-atama-ilanina-tepki-7a6c4.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:57)"
+  },
+  {
+   "tarih": "2026-12-18T03:25:55+03:00",
+   "baslik": "Antalya'nın iş ve protokol dünyası halı saha maçında buluştu",
+   "dosya": "20261217-antalyanin-is-ve-protokol-dunyasi-hali-saha-macinda-bulustu-0bd20.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:56)"
+  },
+  {
+   "tarih": "2026-12-18T03:25:55+03:00",
+   "baslik": "Aranan rapçi Atilla Serin Antalya'da gözaltına alındı",
+   "dosya": "20261217-aranan-rapci-atilla-serin-antalyada-gozaltina-alindi-6840c.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
