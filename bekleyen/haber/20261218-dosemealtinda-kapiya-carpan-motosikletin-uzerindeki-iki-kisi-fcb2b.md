@@ -40,8 +40,8 @@ kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/aracin-kapisina-carpan-motosikletteki-2-kisi-kazayi-yara-almadan-atlatti/579595/
 bekleme:
   ilk: '2026-12-18T16:28:29+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T18:28:29+03:00'
+  deneme: 1
+  sonraki: '2026-12-18T22:28:29+03:00'
   brief:
     ana_konu: Döşemealtı'nda park halindeki aracın kapısına çarpan motosikletin kazası
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - şehir içi trafik
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797599880
 ---
 Bahçeyaka Mahallesi Kırkgöz Caddesi üzerinde 17 Aralık Perşembe günü bir kaza yaşandı. Cadde üzerinde ilerleyen ve üzerinde sürücü ile bir yolcunun bulunduğu motosiklet, park halindeki bir otomobilin ani açılan kapısına çarptı. Çarpmanın etkisiyle motosiklettekiler yola savruldu.
