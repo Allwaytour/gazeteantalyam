@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/kepez-belediyesinde-bir-serbest-bir-gozalti
 bekleme:
   ilk: '2026-12-18T19:00:51+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T01:00:51+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T07:00:51+03:00'
   brief:
     ana_konu: Kepez Belediyesi rüşvet ve yolsuzluk soruşturması kapsamında yeni gelişmeler yaşandı.
     olmasi_gereken:
