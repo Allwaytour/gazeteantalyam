@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T12:34:32+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-08T13:04:37+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7004,62 +6989,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-18T14:26:38+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T22:53:01+03:00",
-   "baslik": "Serik'te iki ayrı acı olay: Yangın ve dere faciası",
-   "dosya": "20261215-serikte-iki-ayri-aci-olay-yangin-ve-dere-faciasi-345c6.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:52)"
-  },
-  {
-   "tarih": "2026-12-15T23:21:13+03:00",
-   "baslik": "Alanya'da üreticiler maliyet artışları nedeniyle zor günler geçiriyor",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyada-uretici-darbogazda-ciftci-uretimden-cekiliyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261215-alanyada-ureticiler-maliyet-artislari-nedeniyle-zor-gunler-6109b.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "f348d87747989594",
-    "puan": 8,
-    "gerekce": "Üretim ve hasat sürecini yansıttığı için haberle oldukça uyumlu ve somut bir görsel.",
-    "gorunen": "Ahşap kasalarda hasat edilmiş avokadolar.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-15T23:21:33+03:00",
-   "baslik": "Antalya'da 25 ressamdan Türkan Saylan'a sanatla vefa",
-   "kaynak": "Antalya3T",
-   "kaynak_url": "https://www.antalyabihaber.com/25-ressamdan-turkan-saylana-sanatla-vefa",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: yağlıboya → yağlı boya"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261215-antalyada-25-ressamdan-turkan-saylana-sanatla-vefa-be738.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-15T23:21:50+03:00",
    "baslik": "Antalyaspor'da 58 milyon liralık haciz şoku",
@@ -11879,6 +11826,57 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 17:57)"
+  },
+  {
+   "tarih": "2026-12-18T14:27:50+03:00",
+   "baslik": "Antalya'da emeklilerden geçim sıkıntısına karşı eylem",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/emekliler-eylem-yapti-1",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-antalyada-emeklilerden-gecim-sikintisina-karsi-eylem-00903.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-18T14:29:46+03:00",
+   "baslik": "Antalya turizminde yeni otel yerine verimlilik ve sürdürülebilirlik vurgusu",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/yeni-otel-yerine-verimlilik-vurgusu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261218-antalya-turizminde-yeni-otel-yerine-verimlilik-ve-d62b5.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "aa9cff6e5998a00b",
+    "puan": 8,
+    "gerekce": "Akdeniz iklimine ve turistik tesis görünümüne son derece uygun, haberi başarıyla destekliyor.",
+    "gorunen": "Sarı cepheli lüks tatil köyü binası, palmiye ağaçları ve önünde park etmiş bisiklet.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-18T14:32:01+03:00",
+   "baslik": "Antalyasporlu Samet Karakoç eski takımına karşı sahaya çıkıyor",
+   "dosya": "20261218-antalyasporlu-samet-karakoc-eski-takimina-karsi-sahaya-fd2c7.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:26)"
   }
  ]
 }

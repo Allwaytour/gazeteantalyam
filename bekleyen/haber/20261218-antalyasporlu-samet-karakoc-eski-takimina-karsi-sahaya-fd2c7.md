@@ -43,8 +43,8 @@ kaynak: Batman Pusula Gazetesi
 kaynak_url: https://www.batmanpusula.com/samet-karakoc-eski-takimina-karsi-oynayacak-batman-petrolspordan-neden-ayrildi-kac-paraya-gitti
 bekleme:
   ilk: '2026-12-18T08:26:04+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T14:26:04+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T20:26:04+03:00'
   brief:
     ana_konu: Samet Karakoç'un futbol maçı hazırlığı.
     olmasi_gereken:
