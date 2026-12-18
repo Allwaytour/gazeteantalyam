@@ -2,8 +2,6 @@
 title: Manavgat'ta olta balıkçısının yakaladığı köpek balığı yeniden denizde
 date: '2026-12-18T15:56:36+03:00'
 ozet: Antalya'nın Manavgat ilçesinde sportif olta balıkçılığı yapan bir kişi, oltasına takılan dev köpek balığını zarar vermeden suya bıraktı.
-gorsel: /images/kategori/yasam.png
-gorsel_kredi: ''
 kategoriler:
 - Yaşam
 ilceler:
@@ -13,24 +11,31 @@ gorsel_sinif: balik
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Denizde yüzen bir köpek balığının yakın plan çekimi
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Köpek balığını ve denizi gösteriyor ancak balıkçı unsuru eksik.'
+  surum: b2
   konu_imza: 6139216af2ab
-  gorsel_url: /images/kategori/yasam.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/08fa1e4fee8c71cc.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Köpek balığını ve denizi gösteriyor ancak balıkçı unsuru eksik.
+    tarih: '2026-12-18T19:34:53+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -38,32 +43,9 @@ otomatik: true
 yz: true
 kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/antalyali-balikci-yakaladigi-1-5-metrelik-kum-kopek-baligini-denize-birakti-119555922
-bekleme:
-  ilk: '2026-12-18T16:33:24+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T18:33:24+03:00'
-  brief:
-    ana_konu: Olta balıkçısının yakaladığı kum köpek balığını yeniden denize bırakması
-    olmasi_gereken:
-    - balıkçı
-    - köpek balığı
-    - deniz kıyısı
-    varliklar:
-    - ad: Manavgat
-      tur: mekan
-    kacinilacaklar:
-    - akvaryum
-    - balık pazarı
-    sorgular_en:
-    - fisherman releasing shark
-    - sandbar shark sea
-    sorgular_tr:
-    - olta balıkçısı
-    - köpek balığı denizde
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-  kaynak_ts: 1797598596
+gorsel: /images/haber-gorsel/08fa1e4fee8c71cc.jpg
+gorsel_kredi: ''
+gorsel_konum: 60% 45%
 ---
 Antalya'nın Manavgat ilçesinde lüfer avlamak amacıyla mendirek bölgesinde olta atan Furkan Tığlıoğlu, beklenmedik bir sürprizle karşılaştı. Oltasına yaklaşık 1,5 metre uzunluğunda bir kum köpek balığı takılan Tığlıoğlu, yaklaşık yarım saat süren zorlu bir mücadelenin ardından arkadaşının da desteğiyle balığı kıyıya yanaştırdı.
 

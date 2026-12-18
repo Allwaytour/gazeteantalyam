@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-icin-mecliste-2027-yatirim-cagrisi/391644
 bekleme:
   ilk: '2026-12-18T13:27:52+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T19:27:52+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T01:27:52+03:00'
   brief:
     ana_konu: Antalya'nın yatırımları için TBMM'de yapılan bütçe konuşması
     olmasi_gereken:

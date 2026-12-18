@@ -41,8 +41,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/antalya-emniyet-vefa-ve-dayanisma-derneginin-1-olagan-genel-kurulu-yapildi-119555998
 bekleme:
   ilk: '2026-12-18T17:28:34+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T19:28:34+03:00'
+  deneme: 1
+  sonraki: '2026-12-18T23:28:34+03:00'
   brief:
     ana_konu: Antalya Emniyet Vefa ve Dayanışma Derneğinin 1. Olağan Genel Kurulu
     olmasi_gereken:

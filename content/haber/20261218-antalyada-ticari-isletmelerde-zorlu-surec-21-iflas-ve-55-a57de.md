@@ -2,8 +2,6 @@
 title: 'Antalya''da ticari işletmelerde zorlu süreç: 21 iflas ve 55 konkordato dosyası'
 date: '2026-12-18T06:25:00+03:00'
 ozet: Antalya'da ekonomik darboğaz yaşayan firmaların hukuki süreçleri devam ediyor. Kentteki mahkemeler 2026 yılı içerisinde 21 işletme için iflas kararı verirken, 55 firma için ise konkordato süreci sürüyor.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler: []
@@ -14,24 +12,31 @@ gorsel_sinif: borsa
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Klasik mimaride devasa sütunlar ve pencereler
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Adliye ve resmi kurum mimarisini başarıyla yansıtıyor, okuru yanıltmıyor.'
+  surum: b2
   konu_imza: 68a211e6bdc2
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/7a9cbedeb5d8f7df.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Adliye ve resmi kurum mimarisini başarıyla yansıtıyor, okuru yanıltmıyor.
+    tarih: '2026-12-18T19:34:27+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,31 +44,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyada-sirketleri-sarsan-tablo-21-iflas-55-kritik-dosya
-bekleme:
-  ilk: '2026-12-18T07:26:41+03:00'
-  deneme: 2
-  sonraki: '2026-12-18T19:26:41+03:00'
-  brief:
-    ana_konu: Antalya'daki ticari işletmelerin yaşadığı iflas ve konkordato süreçleri.
-    olmasi_gereken:
-    - ticari bir iş merkezi veya genel bir adliye binası görseli
-    varliklar:
-    - ad: Antalya Ticaret ve Sanayi Odası
-      tur: kurum
-    kacinilacaklar:
-    - üzgün insan figürleri
-    - kapanmış dükkan görselleri
-    - iflas yazılı tabelalar
-    sorgular_en:
-    - modern business district
-    - courthouse building
-    sorgular_tr:
-    - Antalya iş merkezi
-    - adliye binası
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797564300
+gorsel: /images/haber-gorsel/7a9cbedeb5d8f7df.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya iş dünyasında son dönemde yaşanan ekonomik zorluklar, mahkeme kayıtlarına yansıyan verilerle gün yüzüne çıktı. Antalya Ticaret ve Sanayi Odası (ATSO) ve Antalya Asliye Ticaret Mahkemeleri'nin verilerine göre, birçok firma finansal darboğazı aşamayarak hukuki süreçlerle karşı karşıya kaldı.
 
