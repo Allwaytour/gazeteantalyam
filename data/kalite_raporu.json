@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T07:03:59+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-08T07:34:00+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6999,55 +6986,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-18T08:48:08+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 2,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T21:20:57+03:00",
-   "baslik": "Muratpaşa'daki Kızılarık Mahallesi'nde mülkiyet sorunu çözüldü",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-kizilarikta-3-yillik-direnis-kazandi-halk-davul-zurnayla-kutladi/391469",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261215-muratpasadaki-kizilarik-mahallesinde-mulkiyet-sorunu-cozuldu-7bd1d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
-   }
-  },
-  {
-   "tarih": "2026-12-15T21:21:09+03:00",
-   "baslik": "Alanya'da bir profesör hakkında görevden uzaklaştırma kararı",
-   "kaynak": "Manşet Alanya",
-   "kaynak_url": "https://www.mansetalanya.com/alanyada-mhrs-iddialari-sonrasi-profesore-3-aylik-gorevden-uzaklastirma",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261215-alanyada-bir-profesor-hakkinda-gorevden-uzaklastirma-karari-2c3c7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
-   }
-  },
-  {
-   "tarih": "2026-12-15T21:21:28+03:00",
-   "baslik": "Eurodesk 2026 yılı ikinci değerlendirme toplantısı Antalya'da yapıldı",
-   "dosya": "20261215-eurodesk-2026-yili-ikinci-degerlendirme-toplantisi-antalyada-ef9c0.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 00:56)"
-  },
   {
    "tarih": "2026-12-15T21:51:01+03:00",
    "baslik": "Antalya merkezli 7 ilde yasa dışı bahis operasyonu",
@@ -11960,6 +11914,41 @@
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
    }
+  },
+  {
+   "tarih": "2026-12-18T08:48:23+03:00",
+   "baslik": "TFF yöneticisi Tahir Ediz Kıray hakkında gözaltı kararı",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/tff-yoneticisi-tahir-ediz-kiray-gozaltinda/579550/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-tff-yoneticisi-tahir-ediz-kiray-hakkinda-gozalti-karari-c6a15.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-18T08:48:44+03:00",
+   "baslik": "Antalya'da bir şirketin konkordato davasında 1 yıl kesin mühlet kararı",
+   "dosya": "20261217-antalyada-bir-sirketin-konkordato-davasinda-1-yil-kesin-0adbc.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-18T08:48:44+03:00",
+   "baslik": "Muratpaşa Belediyesi'nden yeni yıl konseri ve çarşı daveti",
+   "dosya": "20261217-muratpasa-belediyesinden-yeni-yil-konseri-ve-carsi-daveti-14f5e.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
