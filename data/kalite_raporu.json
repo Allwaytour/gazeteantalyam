@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T21:05:10+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-08T21:35:15+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7002,25 +6989,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-18T22:26:53+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T09:21:51+03:00",
-   "baslik": "Serik'te iki ayrı acı olay: Yangın ve dere faciası",
-   "dosya": "20261215-serikte-iki-ayri-aci-olay-yangin-ve-dere-faciasi-345c6.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-16T10:22:01+03:00",
-   "baslik": "Antalya merkezli 7 ilde yasa dışı bahis operasyonu",
-   "dosya": "20261215-antalya-merkezli-7-ilde-yasa-disi-bahis-operasyonu-fdb8c.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-16T10:22:01+03:00",
    "baslik": "Antalya'da darp sonucu ölüme neden olduğu iddia edilen polise 18 yıl hapis istemi",
@@ -12304,6 +12288,33 @@
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
    }
+  },
+  {
+   "tarih": "2026-12-18T22:27:20+03:00",
+   "baslik": "Bireysel kredi ve kredi kartı borçlarına yapılandırma imkanı geldi",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/borc-yapilandirmasinda-yeni-donem-bddk-kararini-acikladi/579546/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-bireysel-kredi-ve-kredi-karti-borclarina-yapilandirma-imkani-5c221.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-18T22:27:33+03:00",
+   "baslik": "Serik öğrenci yurdu voleybol takımlarından Yurtlig'de çifte kupa",
+   "dosya": "20261218-serik-ogrenci-yurdu-voleybol-takimlarindan-yurtligde-cifte-afd19.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:00)"
   }
  ]
 }
