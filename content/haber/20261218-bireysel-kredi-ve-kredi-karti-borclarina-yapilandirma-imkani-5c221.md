@@ -2,8 +2,6 @@
 title: Bireysel kredi ve kredi kartı borçlarına yapılandırma imkanı geldi
 date: '2026-12-18T08:33:00+03:00'
 ozet: Bankacılık Düzenleme ve Denetleme Kurumu, kredi kartı ve ihtiyaç kredisi borçları için 48 aya kadar yapılandırma kararı aldı.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler: []
@@ -13,24 +11,31 @@ gorsel_sinif: para
 onem: 5
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Üst üste dizilmiş çeşitli kredi kartları ve buruşuk kağıt para.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Kredi kartı görseli haberle doğrudan ilgili. Kağıt para içerdiği için puan kırıldı.'
+  surum: b2
   konu_imza: ed593914dc2c
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/9d469d1cca3a405a.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Kredi kartı görseli haberle doğrudan ilgili. Kağıt para içerdiği için puan kırıldı.
+    tarih: '2026-12-19T00:29:08+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -38,30 +43,9 @@ otomatik: true
 yz: true
 kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/borc-yapilandirmasinda-yeni-donem-bddk-kararini-acikladi/579546/
-bekleme:
-  ilk: '2026-12-18T22:27:26+03:00'
-  deneme: 0
-  sonraki: '2026-12-19T00:27:26+03:00'
-  brief:
-    ana_konu: BDDK'nın kredi ve kredi kartı borç yapılandırma kararı
-    olmasi_gereken:
-    - kredi kartı
-    varliklar:
-    - ad: Bankacılık Düzenleme ve Denetleme Kurumu
-      tur: kurum
-    kacinilacaklar:
-    - insan yüzü
-    - kâğıt para
-    sorgular_en:
-    - credit card
-    - banking finance
-    sorgular_tr:
-    - kredi kartı
-    - banka
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797571980
+gorsel: /images/haber-gorsel/9d469d1cca3a405a.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), bireysel borç yükünü hafifletmeye yönelik yeni düzenlemelerini duyurdu. Alınan karara göre, dönem borcunun tamamı veya bir kısmı ödenmeyen kredi kartları ile 30 günden fazla gecikmeye düşmüş ihtiyaç kredileri için yeniden yapılandırma dönemi başlıyor. Borçlular, yapılandırma tarihindeki güncel bakiyeleri üzerinden talepte bulunmaları halinde, borçlarını azami 48 ay vade ile taksitlendirebilecekler. Söz konusu yapılandırma imkanından yararlanmak isteyen vatandaşların, kararın yürürlüğe girdiği tarihten itibaren 3 ay içinde başvuru yapmaları gerekiyor.
 
