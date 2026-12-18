@@ -42,8 +42,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/ogrenci-tasima-hizmeti-alinacaktir-1
 bekleme:
   ilk: '2026-12-18T03:25:47+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T09:25:47+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T15:25:47+03:00'
   brief:
     ana_konu: Korkuteli'nde yapılacak öğrenci taşıma ihalesi
     olmasi_gereken:
