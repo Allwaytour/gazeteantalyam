@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/emekliler-eylem-yapti-1
 bekleme:
   ilk: '2026-12-18T14:28:51+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T20:28:51+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T02:28:51+03:00'
   brief:
     ana_konu: Emeklilerin ekonomik talepler için düzenlediği basın açıklaması
     olmasi_gereken:
