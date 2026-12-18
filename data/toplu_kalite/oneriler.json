@@ -262079,7 +262079,7 @@
   },
   "20261218-manavgatta-olta-balikcisinin-yakaladigi-kopek-baligi-yeniden-2969c.md": {
    "surum": "t2",
-   "tarih": "2026-12-18T23:00:42+03:00",
+   "tarih": "2026-12-18T23:27:26+03:00",
    "baslik": "Manavgat'ta olta balıkçısının yakaladığı köpek balığı yeniden denizde",
    "durum": "bekliyor",
    "metin": {},
@@ -262095,17 +262095,23 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Haberde geçen köpekbalığı unsurunu net bir şekilde gösteriyor, okuru yanıltmıyor.",
+     "gorunen": "Sualtında yüzen bir köpekbalığı.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Sualtında yüzen bir köpekbalığı."
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "toplu",
    "grup_nedeni": []
   },
   "20261218-iklim-zirveleri-iki-kenti-nasil-degistirdi-71e68.md": {
    "surum": "t2",
-   "tarih": "2026-12-18T23:00:42+03:00",
+   "tarih": "2026-12-18T23:27:26+03:00",
    "baslik": "İklim zirveleri iki kenti nasıl değiştirdi",
    "durum": "bekliyor",
    "metin": {},
@@ -262121,17 +262127,23 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "İklim zirvelerinin şehir içi ulaşıma etkisini genel olarak temsil ediyor ancak metindeki şehirlere özel değil.",
+     "gorunen": "Sokakta seyreden yeşil renkli toplu taşıma otobüsü.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
   },
   "20261218-antalyaspor-batmanda-soguk-hava-ve-saat-sokuyla-karsilasacak-30d0f.md": {
    "surum": "t2",
-   "tarih": "2026-12-18T23:00:42+03:00",
+   "tarih": "2026-12-18T23:27:26+03:00",
    "baslik": "Antalyaspor Batman'da soğuk hava ve saat şokuyla karşılaşacak",
    "durum": "bekliyor",
    "metin": {},
@@ -262147,17 +262159,23 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Soğuk hava ve futbol maçını somut nesnelerle destekliyor ancak maçın kendisine ait değil.",
+     "gorunen": "Karlı zemin üzerindeki futbol kalesi ve top.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Karlı zemin üzerindeki futbol kalesi ve top."
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "toplu",
    "grup_nedeni": []
   },
   "20261218-antalyanin-simge-ismi-fenerci-teyze-hayatini-kaybetti-70ec6.md": {
    "surum": "t2",
-   "tarih": "2026-12-18T23:00:42+03:00",
+   "tarih": "2026-12-18T23:27:26+03:00",
    "baslik": "Antalya'nın simge ismi Fenerci Teyze hayatını kaybetti",
    "durum": "bekliyor",
    "metin": {},
@@ -262173,13 +262191,149 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Haberde adı geçen Kaleiçi Yat Limanı'nı gösteriyor ancak vefat eden kişinin fotoğrafı olmadığı için dolaylı.",
+     "gorunen": "Kaleiçi Yat Limanı genel görünümü.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 6 < 7"
+    },
+    "brief": {
+     "ana_konu": "Antalya Kaleiçi Yat Limanı'nda uzun yıllar fenerlerin bakımını yapan Fenerci Teyze lakaplı Fatma Doman'ın hayatını kaybetmesi.",
+     "olmasi_gereken": [
+      "tarihi deniz feneri",
+      "liman",
+      "sahil"
+     ],
+     "varliklar": [
+      {
+       "ad": "Kaleiçi Yat Limanı",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Antalya",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Fatma Doman",
+       "tur": "kisi"
+      },
+      {
+       "ad": "Antalya Büyükşehir Belediyesi",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "modern gökdelenler",
+      "askeri gemi"
+     ],
+     "sorgular_en": [
+      "historic lighthouse by the sea",
+      "old marina harbor boats"
+     ],
+     "sorgular_tr": [
+      "Kaleiçi Yat Limanı",
+      "Antalya deniz feneri"
+     ],
+     "tarihi_haber": true,
+     "hassas": true
+    },
+    "reddedilen": [
+     {
+      "id": "93fda97a94cedbe8",
+      "url": "https://pixabay.com/get/gbc12cc4af3842c060904d491653a9b7fcac76bc6f04defe5c121b3f691e82630aed69bb60f272a3360f45781f1a30ec56411fb4abbd95cc7e9ea999eeb6c6b32_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Deniz feneri ve sahil içeriyor ancak Marsilya'daki bir kaleyi gösterdiği için yanlış şehir ihlali var.",
+      "neden": "puan 4 < 7; kesin ret: baska_sehir"
+     },
+     {
+      "id": "1bd7f4ee6661eac6",
+      "url": "https://pixabay.com/get/g8381db19d9a81b682443c2badb14ee48ba4e64b36a92444137ba1fe93b2d14c9cc619ed3c2f685c2d54fc976cc1fbe8e95d25985a80e140d48687aafc8c3b050_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Liman ve tekneler temaya uygun ama Hollanda'da çekildiği için başka şehir ihlali içeriyor.",
+      "neden": "puan 5 < 7; kesin ret: baska_sehir"
+     },
+     {
+      "id": "a936702fa5acc4ef",
+      "url": "https://pixabay.com/get/g21d425d3bb8e1e5f06f77d3fc79b36cc0011f269126640ca16c145feb9f1d72b8bb6fe42a3e313563987152aadc81ddb7ed32fa8876ad1fe48ba4536dc5168a1_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Fener ve deniz temasına uygun olsa da İstanbul'un simgesi Kız Kulesi Antalya haberi için yanlış.",
+      "neden": "puan 4 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (kiz kulesi, istanbul)"
+     },
+     {
+      "id": "020a8a5c0b2d84cb",
+      "url": "https://pixabay.com/get/g47f6a920920b961eedc67cb20793b00e1cdc5b2327f08cb47754f34303b68b1d80f07df27a35edc468913035d1ac27556e7ba31fa81d3de031f420977c84e8f5_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Liman ve sahil atmosferi var fakat Fransa'da çekilmiş olması nedeniyle başka şehir ihlali bulunuyor.",
+      "neden": "puan 5 < 7; kesin ret: baska_sehir"
+     },
+     {
+      "id": "10f6f4464c2076a3",
+      "url": "https://pixabay.com/get/gde7393958e3dd7598d75c44a4f72827b948460c23fa6a8365329bd479bf0f78a3f73608f014262e9457997b38919bf501ea22a2b25f1aa8e31ba60384274a6ef_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Deniz feneri öğesini karşılıyor ancak genel bir stok görsel olup Antalya Kaleiçi ile ilgisi yok.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "4a35176972336a98",
+      "url": "https://pixabay.com/get/gf4400b6ebf4062ebe4396ab7d041681b2b211ca34e3f1d863c408a27ce85df8fb268897e1df555aecda7888aecdc319babead5b7b5a0905292c1a428d5d40ee3_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Kıbrıs Girne limanı görünümünde, liman ve sahil konseptine uygun ancak Antalya yerine başka şehri gösteriyor.",
+      "neden": "puan 6 < 7; kesin ret: baska_sehir"
+     },
+     {
+      "id": "36fd4bc62a438d79",
+      "url": "https://pixabay.com/get/gb9307147fade292e345173472f7a193f8460707d2f157a1f9b4d7b5dfcbc2aa594e959557e3c4e62922713177734212f2dc296b3d1d61cb6dfed02f04ac4b696_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Deniz feneri unsurunu barındırıyor fakat genel stok görsel niteliğinde ve mekân bilgisi belirsiz.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "c01d0f0bfed9fad6",
+      "url": "https://pixabay.com/get/g8c992875941bbc5436296eddc70d14fcf42d5dc3d50e0ec5eb8f79148ae1b140406a2a097f4e72f721d1de097996046031d41d712f761e81069bc97dca08e9d5_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Liman ve yelkenli tekneler içeriyor ancak Fransa'nın Marsilya kentinde çekildiği için başka şehir ihlali var.",
+      "neden": "puan 5 < 7; kesin ret: baska_sehir"
+     },
+     {
+      "id": "2387fee007f11bf2",
+      "url": "https://pixabay.com/get/gadead3951fcefacc0c989d65d5c0e463f05864804c771b4d8599710c860592b0cd00657ab0fa89a2cc350972d3aa2a386a2c402d5a27b718de579da4ca997ab5_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Deniz feneri ve sahil temasına kısmen uyuyor ancak Antalya ile doğrudan bir bağı bulunmuyor.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "e8541140ccda8a7a",
+      "url": "https://pixabay.com/get/g55145ce6066e1aacb82717b125d2cecb5d15bc3308ea4642d8fea3cc82d79e48131711ea8640daa4668223708317df78100cfdabe158e5d34d9de13902ecb16f_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Liman ve sahil ortamını yansıtıyor ancak Fransa'da yer aldığı için Antalya haberi bağlamında geçersiz.",
+      "neden": "puan 5 < 7; kesin ret: baska_sehir"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Antalya': 14 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'Kaleiçi Yat Limanı': 2 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
+     "Commons 'Antalya deniz feneri': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "tek",
    "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)",
     "ölüm/suç/intihar/çocuk haberi"
    ]
   },
@@ -262199,9 +262353,6 @@
     "once": {
      "url": "/images/haber-gorsel/7a9cbedeb5d8f7df.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Mahkeme ve konkordato süreçlerini simgeleyen klasik mimarili adliye binası cephesi, haberle uyumlu ve açıklayıcı.",
      "gorunen": "Klasik sütunlu ve pencereli büyük bir adliye veya resmî kurum binasının dış cephesi",
@@ -262217,7 +262368,7 @@
   },
   "20261218-milli-takim-yuzme-secmeleri-antalyada-basladi-b3e7a.md": {
    "surum": "t2",
-   "tarih": "2026-12-18T23:00:42+03:00",
+   "tarih": "2026-12-18T23:27:26+03:00",
    "baslik": "Millî takım yüzme seçmeleri Antalya'da başladı",
    "durum": "bekliyor",
    "metin": {},
@@ -262233,17 +262384,23 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 9,
+     "gerekce": "Millî takım yüzme seçmelerini ve yüzme eylemini doğrudan ve başarılı bir şekilde yansıtıyor.",
+     "gorunen": "Havuzda yarışan yüzücüler.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Havuzda yarışan yüzücüler."
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "toplu",
    "grup_nedeni": []
   },
   "20261218-kepezde-kuyumcuya-silahli-ve-biber-gazli-soygun-girisimi-e68ca.md": {
    "surum": "t2",
-   "tarih": "2026-12-18T23:00:42+03:00",
+   "tarih": "2026-12-18T23:27:26+03:00",
    "baslik": "Kepez'de kuyumcuya silahlı ve biber gazlı soygun girişimi kamerada",
    "durum": "bekliyor",
    "metin": {},
@@ -262259,13 +262416,143 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Olayın güvenlik kamerasına yansıdığını belirtiyor ancak doğrudan kuyumcu soygunu anını göstermiyor, dolaylı.",
+     "gorunen": "Güvenlik kamerası ve ekranda güvenlik görüntüsü.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Antalya'nın Kepez ilçesinde bir kuyumcuda meydana gelen silahlı ve biber gazlı soygun girişimi ve şüphelinin tutuklanması.",
+     "olmasi_gereken": [
+      "kuyumcu dükkanı",
+      "güvenlik kamerası",
+      "polis ekibi"
+     ],
+     "varliklar": [
+      {
+       "ad": "Kepez",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Antalya",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "huzurlu alışveriş sahnesi",
+      "eski tarihli nostaljik altın görseli"
+     ],
+     "sorgular_en": [
+      "jewelry store interior security camera",
+      "police station handcuffs arrest"
+     ],
+     "sorgular_tr": [
+      "kuyumcu dükkanı",
+      "polis arabası adliye"
+     ],
+     "tarihi_haber": false,
+     "hassas": true
+    },
+    "reddedilen": [
+     {
+      "id": "40a48c54f42569bf",
+      "url": "https://pixabay.com/get/gee28f45d3c31fd0792e0a0247357f8e5d787e0e7525fb999aeee8368aa828675c1c9d3de832a649636a0c982fec619b39c3e0458abe1abaafd33bf9f40f658ef_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261129-muratpasada-siparis-tartismasin)"
+     },
+     {
+      "id": "c8bb635c9693ac16",
+      "url": "https://pixabay.com/get/gbd9ef07e6c6e5e2f203be45304ebcecfc71dae7e1307bf380b445c9fbc20355f2a33e52b72224ee60d3d362dd726e48dd4f46ffa8529dcd60862d849524ea292_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261202-antalyada-gecim-tablosu-yoksull)"
+     },
+     {
+      "id": "7eb38353fb14c3d5",
+      "url": "https://pixabay.com/get/g19a5cbd5e222cfae6601e5866efeca84ce31f102f34ff432256d70e0ed8150b422b398beca080379281dc818fa422f3f_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Genel alışveriş ortamı gösteriyor ancak doğrudan kuyumcu soygunuyla ilgili değil.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "34654efce7347004",
+      "url": "https://pixabay.com/get/gc29c831e273aaa6264b9cdd631b5f1d7684e88a6b7b3325c59cce83b135c49407219a2548cbd21616b2486e17b67e303d621961d2ff3bbdf16ae0da516c8e3d4_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Asayiş ve tutuklama temasına dolaylı olarak uyuyor ancak illüstrasyon.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "fa0998f1bbb441b0",
+      "url": "https://pixabay.com/get/g0c651a7aa7e5cfdb968ff066f0cd4619b3bce84d7387bee3acf16bea9cd7eec472f85e3514ec316b55b7173f828298ef7e60ce36074e15ee502b390ac8500acc_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Tutuklama sahnesini yansıtıyor ancak yabancı polis aracı detay içeriyor.",
+      "neden": "puan 6 < 7; kesin ret: yabanci_polis"
+     },
+     {
+      "id": "c18ec63bd1ec2704",
+      "url": "https://pixabay.com/get/gd32d58665adc32c99925ac2fd3e2dcf75c669c8696c49c550e40d16c12c92d45c19bd8de8c9236d5c5b530f8232468700bd899b06b575e89d9e5af369f623c15_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Kuyumcu/mağaza ortamını gösteriyor ancak huzurlu alışveriş sahnesi içerdiği için kaçınılacaklar arasında.",
+      "neden": "kesin ret: kacinilacak"
+     },
+     {
+      "id": "06a75fddb6eeb5ef",
+      "url": "https://pixabay.com/get/gaac0817ecbc009fd299c96aeee26c5d7ca5001f2bfb43eea3247088b36978aec3b12f9e4d65c9a3bf8d936dd6aee85240702ddb86bb59c0986d5f5ab7d469afe_640.png",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Tutuklama ve gözaltı kavramını simgeleyen genel bir nesne görseli.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "d324f3db6703a989",
+      "url": "https://pixabay.com/get/g8a66538c6672fc1d8ae7fe2c9bb703f0e34937d85f00af6c09f57eae84c827a98a85a946d5facf1b0409ddda69f82c157641b387201154b68ae74f51645d4572_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Bir iç mekan gösterse de kuyumcu veya soygunla ilgisi yok.",
+      "neden": "puan 3 < 7"
+     },
+     {
+      "id": "b74aa4b39f20eb62",
+      "url": "https://pixabay.com/get/g4dd5cbd36a23ca01b6ec627d9e0143f22dee1c26f80f98856b5111406567a31fc39ddbbde69f2b43a474b80c450bf859bf342b9d8268b2496efed6df6090214d_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Asayiş temalı ancak oyuncak figürler haber için yetersiz.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "1286c5fa4a6ee299",
+      "url": "https://pixabay.com/get/g2752a4cbf945d91b2ca791472f80ee44ae268e657390dcaf26da4fcd49bad1c201ee4debde94baea34a2dd650ef5f873884aa1f60fbf89546b17afe7a8403983_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Tutuklamayı simgeleyen net bir nesne görseli.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "1ab49cc6133a7645",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%C3%87anakkale_Kepez_Panoramio_06.01.2025.jpg/500px-%C3%87anakkale_Kepez_Panoramio_06.01.2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "kaynak": "commons",
+      "puan": 2,
+      "gerekce": "Haber Antalya Kepez'de geçiyor ancak fotoğraf Çanakkale Kepez'e ait, bu yüzden yanıltıcı.",
+      "neden": "puan 2 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (canakkale)"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Kepez': 13 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "tek",
    "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)",
     "ölüm/suç/intihar/çocuk haberi"
    ]
   },
@@ -262285,9 +262572,6 @@
     "once": {
      "url": "/images/haber-gorsel/df29c3ed982e401a.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Kasım ayı yağışları ve kuraklık haberini destekleyen, doğadan yağmur ve sonbahar temalı genel bir görsel.",
      "gorunen": "Sonbahar yaprakları ve dallar üzerinde su damlacıkları",
@@ -262303,17 +262587,17 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-18T23:01:47+03:00",
+  "guncelleme": "2026-12-18T23:29:42+03:00",
   "islenen": 2161,
-  "toplu_grup": 338,
-  "tek_tek_grup": 1817,
-  "degisiklik_yok": 6,
+  "toplu_grup": 341,
+  "tek_tek_grup": 1819,
+  "degisiklik_yok": 1,
   "gorsel_yenilenen": 741,
-  "yayindan_kaldirilacak": 1019,
-  "gorsel_korunan": 395,
+  "yayindan_kaldirilacak": 1021,
+  "gorsel_korunan": 398,
   "karantina_onerisi": 20,
   "adres_degisen": 457,
-  "bekleyen": 6,
+  "bekleyen": 1,
   "uygulanan": 1
  }
 }
