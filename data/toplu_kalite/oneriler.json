@@ -262093,9 +262093,6 @@
     "once": {
      "url": "/images/haber-gorsel/08fa1e4fee8c71cc.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Haberde geçen köpekbalığı unsurunu net bir şekilde gösteriyor, okuru yanıltmıyor.",
      "gorunen": "Sualtında yüzen bir köpekbalığı.",
@@ -262111,7 +262108,7 @@
   },
   "20261218-iklim-zirveleri-iki-kenti-nasil-degistirdi-71e68.md": {
    "surum": "t2",
-   "tarih": "2026-12-18T23:27:26+03:00",
+   "tarih": "2026-12-19T01:58:08+03:00",
    "baslik": "İklim zirveleri iki kenti nasıl değiştirdi",
    "durum": "bekliyor",
    "metin": {},
@@ -262129,8 +262126,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
-     "gerekce": "İklim zirvelerinin şehir içi ulaşıma etkisini genel olarak temsil ediyor ancak metindeki şehirlere özel değil.",
-     "gorunen": "Sokakta seyreden yeşil renkli toplu taşıma otobüsü.",
+     "gerekce": "İklim zirveleri ve ulaşım vurgusu için otobüs uygun olsa da, yabancı bir şehir ve sokak dokusunu gösteriyor.",
+     "gorunen": "Sokakta seyir halinde yeşil renkli toplu taşıma otobüsü",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 4 < 7"
@@ -262157,9 +262154,6 @@
     "once": {
      "url": "/images/haber-gorsel/f6af21e15826dc43.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Soğuk hava ve futbol maçını somut nesnelerle destekliyor ancak maçın kendisine ait değil.",
      "gorunen": "Karlı zemin üzerindeki futbol kalesi ve top.",
@@ -262189,9 +262183,6 @@
     "once": {
      "url": "/images/haber-gorsel/32957f9c8c1725ee.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Haberde adı geçen Kaleiçi Yat Limanı'nı gösteriyor ancak vefat eden kişinin fotoğrafı olmadığı için dolaylı.",
      "gorunen": "Kaleiçi Yat Limanı genel görünümü.",
@@ -262228,14 +262219,6 @@
       "modern gökdelenler",
       "askeri gemi"
      ],
-     "sorgular_en": [
-      "historic lighthouse by the sea",
-      "old marina harbor boats"
-     ],
-     "sorgular_tr": [
-      "Kaleiçi Yat Limanı",
-      "Antalya deniz feneri"
-     ],
      "tarihi_haber": true,
      "hassas": true
     },
@@ -262243,7 +262226,6 @@
      {
       "id": "93fda97a94cedbe8",
       "url": "https://pixabay.com/get/gbc12cc4af3842c060904d491653a9b7fcac76bc6f04defe5c121b3f691e82630aed69bb60f272a3360f45781f1a30ec56411fb4abbd95cc7e9ea999eeb6c6b32_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Deniz feneri ve sahil içeriyor ancak Marsilya'daki bir kaleyi gösterdiği için yanlış şehir ihlali var.",
       "neden": "puan 4 < 7; kesin ret: baska_sehir"
@@ -262251,7 +262233,6 @@
      {
       "id": "1bd7f4ee6661eac6",
       "url": "https://pixabay.com/get/g8381db19d9a81b682443c2badb14ee48ba4e64b36a92444137ba1fe93b2d14c9cc619ed3c2f685c2d54fc976cc1fbe8e95d25985a80e140d48687aafc8c3b050_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Liman ve tekneler temaya uygun ama Hollanda'da çekildiği için başka şehir ihlali içeriyor.",
       "neden": "puan 5 < 7; kesin ret: baska_sehir"
@@ -262259,7 +262240,6 @@
      {
       "id": "a936702fa5acc4ef",
       "url": "https://pixabay.com/get/g21d425d3bb8e1e5f06f77d3fc79b36cc0011f269126640ca16c145feb9f1d72b8bb6fe42a3e313563987152aadc81ddb7ed32fa8876ad1fe48ba4536dc5168a1_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Fener ve deniz temasına uygun olsa da İstanbul'un simgesi Kız Kulesi Antalya haberi için yanlış.",
       "neden": "puan 4 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (kiz kulesi, istanbul)"
@@ -262267,7 +262247,6 @@
      {
       "id": "020a8a5c0b2d84cb",
       "url": "https://pixabay.com/get/g47f6a920920b961eedc67cb20793b00e1cdc5b2327f08cb47754f34303b68b1d80f07df27a35edc468913035d1ac27556e7ba31fa81d3de031f420977c84e8f5_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Liman ve sahil atmosferi var fakat Fransa'da çekilmiş olması nedeniyle başka şehir ihlali bulunuyor.",
       "neden": "puan 5 < 7; kesin ret: baska_sehir"
@@ -262275,7 +262254,6 @@
      {
       "id": "10f6f4464c2076a3",
       "url": "https://pixabay.com/get/gde7393958e3dd7598d75c44a4f72827b948460c23fa6a8365329bd479bf0f78a3f73608f014262e9457997b38919bf501ea22a2b25f1aa8e31ba60384274a6ef_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Deniz feneri öğesini karşılıyor ancak genel bir stok görsel olup Antalya Kaleiçi ile ilgisi yok.",
       "neden": "puan 5 < 7"
@@ -262283,7 +262261,6 @@
      {
       "id": "4a35176972336a98",
       "url": "https://pixabay.com/get/gf4400b6ebf4062ebe4396ab7d041681b2b211ca34e3f1d863c408a27ce85df8fb268897e1df555aecda7888aecdc319babead5b7b5a0905292c1a428d5d40ee3_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Kıbrıs Girne limanı görünümünde, liman ve sahil konseptine uygun ancak Antalya yerine başka şehri gösteriyor.",
       "neden": "puan 6 < 7; kesin ret: baska_sehir"
@@ -262291,7 +262268,6 @@
      {
       "id": "36fd4bc62a438d79",
       "url": "https://pixabay.com/get/gb9307147fade292e345173472f7a193f8460707d2f157a1f9b4d7b5dfcbc2aa594e959557e3c4e62922713177734212f2dc296b3d1d61cb6dfed02f04ac4b696_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Deniz feneri unsurunu barındırıyor fakat genel stok görsel niteliğinde ve mekân bilgisi belirsiz.",
       "neden": "puan 5 < 7"
@@ -262299,7 +262275,6 @@
      {
       "id": "c01d0f0bfed9fad6",
       "url": "https://pixabay.com/get/g8c992875941bbc5436296eddc70d14fcf42d5dc3d50e0ec5eb8f79148ae1b140406a2a097f4e72f721d1de097996046031d41d712f761e81069bc97dca08e9d5_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Liman ve yelkenli tekneler içeriyor ancak Fransa'nın Marsilya kentinde çekildiği için başka şehir ihlali var.",
       "neden": "puan 5 < 7; kesin ret: baska_sehir"
@@ -262307,7 +262282,6 @@
      {
       "id": "2387fee007f11bf2",
       "url": "https://pixabay.com/get/gadead3951fcefacc0c989d65d5c0e463f05864804c771b4d8599710c860592b0cd00657ab0fa89a2cc350972d3aa2a386a2c402d5a27b718de579da4ca997ab5_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Deniz feneri ve sahil temasına kısmen uyuyor ancak Antalya ile doğrudan bir bağı bulunmuyor.",
       "neden": "puan 5 < 7"
@@ -262315,17 +262289,10 @@
      {
       "id": "e8541140ccda8a7a",
       "url": "https://pixabay.com/get/g55145ce6066e1aacb82717b125d2cecb5d15bc3308ea4642d8fea3cc82d79e48131711ea8640daa4668223708317df78100cfdabe158e5d34d9de13902ecb16f_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Liman ve sahil ortamını yansıtıyor ancak Fransa'da yer aldığı için Antalya haberi bağlamında geçersiz.",
       "neden": "puan 5 < 7; kesin ret: baska_sehir"
      }
-    ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons 'Antalya': 14 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
-     "Commons 'Kaleiçi Yat Limanı': 2 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
-     "Commons 'Antalya deniz feneri': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -262382,9 +262349,6 @@
     "once": {
      "url": "/images/haber-gorsel/8e1272d52a88482b.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 9,
      "gerekce": "Millî takım yüzme seçmelerini ve yüzme eylemini doğrudan ve başarılı bir şekilde yansıtıyor.",
      "gorunen": "Havuzda yarışan yüzücüler.",
@@ -262414,9 +262378,6 @@
     "once": {
      "url": "/images/haber-gorsel/3ce0d8155064a713.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Olayın güvenlik kamerasına yansıdığını belirtiyor ancak doğrudan kuyumcu soygunu anını göstermiyor, dolaylı.",
      "gorunen": "Güvenlik kamerası ve ekranda güvenlik görüntüsü.",
@@ -262445,14 +262406,6 @@
       "huzurlu alışveriş sahnesi",
       "eski tarihli nostaljik altın görseli"
      ],
-     "sorgular_en": [
-      "jewelry store interior security camera",
-      "police station handcuffs arrest"
-     ],
-     "sorgular_tr": [
-      "kuyumcu dükkanı",
-      "polis arabası adliye"
-     ],
      "tarihi_haber": false,
      "hassas": true
     },
@@ -262460,19 +262413,16 @@
      {
       "id": "40a48c54f42569bf",
       "url": "https://pixabay.com/get/gee28f45d3c31fd0792e0a0247357f8e5d787e0e7525fb999aeee8368aa828675c1c9d3de832a649636a0c982fec619b39c3e0458abe1abaafd33bf9f40f658ef_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261129-muratpasada-siparis-tartismasin)"
      },
      {
       "id": "c8bb635c9693ac16",
       "url": "https://pixabay.com/get/gbd9ef07e6c6e5e2f203be45304ebcecfc71dae7e1307bf380b445c9fbc20355f2a33e52b72224ee60d3d362dd726e48dd4f46ffa8529dcd60862d849524ea292_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261202-antalyada-gecim-tablosu-yoksull)"
      },
      {
       "id": "7eb38353fb14c3d5",
       "url": "https://pixabay.com/get/g19a5cbd5e222cfae6601e5866efeca84ce31f102f34ff432256d70e0ed8150b422b398beca080379281dc818fa422f3f_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Genel alışveriş ortamı gösteriyor ancak doğrudan kuyumcu soygunuyla ilgili değil.",
       "neden": "puan 4 < 7"
@@ -262480,7 +262430,6 @@
      {
       "id": "34654efce7347004",
       "url": "https://pixabay.com/get/gc29c831e273aaa6264b9cdd631b5f1d7684e88a6b7b3325c59cce83b135c49407219a2548cbd21616b2486e17b67e303d621961d2ff3bbdf16ae0da516c8e3d4_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Asayiş ve tutuklama temasına dolaylı olarak uyuyor ancak illüstrasyon.",
       "neden": "puan 5 < 7"
@@ -262488,7 +262437,6 @@
      {
       "id": "fa0998f1bbb441b0",
       "url": "https://pixabay.com/get/g0c651a7aa7e5cfdb968ff066f0cd4619b3bce84d7387bee3acf16bea9cd7eec472f85e3514ec316b55b7173f828298ef7e60ce36074e15ee502b390ac8500acc_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Tutuklama sahnesini yansıtıyor ancak yabancı polis aracı detay içeriyor.",
       "neden": "puan 6 < 7; kesin ret: yabanci_polis"
@@ -262496,7 +262444,6 @@
      {
       "id": "c18ec63bd1ec2704",
       "url": "https://pixabay.com/get/gd32d58665adc32c99925ac2fd3e2dcf75c669c8696c49c550e40d16c12c92d45c19bd8de8c9236d5c5b530f8232468700bd899b06b575e89d9e5af369f623c15_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Kuyumcu/mağaza ortamını gösteriyor ancak huzurlu alışveriş sahnesi içerdiği için kaçınılacaklar arasında.",
       "neden": "kesin ret: kacinilacak"
@@ -262504,7 +262451,6 @@
      {
       "id": "06a75fddb6eeb5ef",
       "url": "https://pixabay.com/get/gaac0817ecbc009fd299c96aeee26c5d7ca5001f2bfb43eea3247088b36978aec3b12f9e4d65c9a3bf8d936dd6aee85240702ddb86bb59c0986d5f5ab7d469afe_640.png",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Tutuklama ve gözaltı kavramını simgeleyen genel bir nesne görseli.",
       "neden": "puan 5 < 7"
@@ -262512,7 +262458,6 @@
      {
       "id": "d324f3db6703a989",
       "url": "https://pixabay.com/get/g8a66538c6672fc1d8ae7fe2c9bb703f0e34937d85f00af6c09f57eae84c827a98a85a946d5facf1b0409ddda69f82c157641b387201154b68ae74f51645d4572_640.jpg",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Bir iç mekan gösterse de kuyumcu veya soygunla ilgisi yok.",
       "neden": "puan 3 < 7"
@@ -262520,7 +262465,6 @@
      {
       "id": "b74aa4b39f20eb62",
       "url": "https://pixabay.com/get/g4dd5cbd36a23ca01b6ec627d9e0143f22dee1c26f80f98856b5111406567a31fc39ddbbde69f2b43a474b80c450bf859bf342b9d8268b2496efed6df6090214d_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Asayiş temalı ancak oyuncak figürler haber için yetersiz.",
       "neden": "puan 4 < 7"
@@ -262528,7 +262472,6 @@
      {
       "id": "1286c5fa4a6ee299",
       "url": "https://pixabay.com/get/g2752a4cbf945d91b2ca791472f80ee44ae268e657390dcaf26da4fcd49bad1c201ee4debde94baea34a2dd650ef5f873884aa1f60fbf89546b17afe7a8403983_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Tutuklamayı simgeleyen net bir nesne görseli.",
       "neden": "puan 5 < 7"
@@ -262536,15 +262479,10 @@
      {
       "id": "1ab49cc6133a7645",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%C3%87anakkale_Kepez_Panoramio_06.01.2025.jpg/500px-%C3%87anakkale_Kepez_Panoramio_06.01.2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "kaynak": "commons",
       "puan": 2,
       "gerekce": "Haber Antalya Kepez'de geçiyor ancak fotoğraf Çanakkale Kepez'e ait, bu yüzden yanıltıcı.",
       "neden": "puan 2 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (canakkale)"
      }
-    ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons 'Kepez': 13 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -262584,17 +262522,715 @@
    "degisiklik_var": true,
    "grup": "toplu",
    "grup_nedeni": []
+  },
+  "20261219-antalyada-hayvanseverlerden-veteriner-hekimlere-tepki-6be28.md": {
+   "surum": "t2",
+   "tarih": "2026-12-19T01:58:08+03:00",
+   "baslik": "Antalya'da hayvanseverlerden veteriner hekimlere tepki",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/c60f61bbaf3defc0.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Haber Antalya'daki bir protesto ile ilgili ancak görseldeki polis üniformaları yabancı, bu nedenle uyumsuz.",
+     "gorunen": "Kalabalık bir grup insan ve \"Vegan For The Animals\" pankartı taşıyan eylemciler",
+     "ihlaller": [
+      "yabanci_polis"
+     ],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7; kesin ret: yabanci_polis"
+    },
+    "brief": {
+     "ana_konu": "Antalya'da hayvan hakları savunucuları, evlerde bakılabilecek hayvan sayısına sınır getirilmesi önerisine tepki gösterdi.",
+     "olmasi_gereken": [
+      "evcil hayvan",
+      "kedi veya köpekle oturan hayvanseverler",
+      "basın açıklaması"
+     ],
+     "varliklar": [
+      {
+       "ad": "Antalya Veteriner Hekimleri Odası",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Hayvan Hakları Platformu Türkiye",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "veteriner ameliyatı",
+      "hastane odası"
+     ],
+     "sorgular_en": [
+      "animal rights protest demonstration",
+      "dog cat pet lovers gathering"
+     ],
+     "sorgular_tr": [
+      "hayvan hakları eylem",
+      "sokak hayvanları protesto"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "38ed187eeff26b5b",
+      "url": "https://pixabay.com/get/g3d16423c222b4f1eb0bf98c7504552951f85b0d5c4ce549ca0fecc3d3aa959eb77735f79df87fc06192ba0baf7c110a74f801aa14852eced0d3d4189c2462fde_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261123-antalyada-hayvanseverlerden-ort)"
+     },
+     {
+      "id": "28d0742f8cfa465f",
+      "url": "https://pixabay.com/get/g6e559da495311f937d83649d7006883bfb1889820a641f123492c08157e0c6a7050189005a1cf8b3683003316fda38ed29644b1bc97f5751d90c4c003b255139_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261101-antalyada-hayvan-haklari-savunu)"
+     },
+     {
+      "id": "e0560aedc54a01b2",
+      "url": "https://pixabay.com/get/gbcbb4b0144cb5d2eba7a6cd94f205eea8d318083f12eba1ea887bbc3b97dec48eb8af44b882a9099cb7365c50c4874ce0c0e60963311ab1f83c9c4c41309318a_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Evcil hayvanları gösteriyor ancak haberdeki protesto ve tartışma ortamını yansıtmıyor, stüdyo pozu.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "6fce2e8a9a135ac3",
+      "url": "https://pixabay.com/get/g8c21575a01c13d4b558f6c3a4b5affdfb7a6174a1a6e15834d0d5c8832c33295207eb009d02f1046fac1ac06d569b4631a93c3781ae9bab753ea0a064ef0f6ce_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Evcil hayvanları temsil ediyor ancak haberin ana teması olan yasal düzenleme tepkisini yansıtmaktan uzak.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "c60f61bbaf3defc0",
+      "url": "https://pixabay.com/get/gf3b8f2e3e3414bd539cca0b3e604e7ec08252fc157753450f6087404cf3549ed9a0c39d4b9baa952887b94cc5425739ca5f64cfd5fc8f547b6fb39dfae948b78_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Genel bir eylem görüntüsü sunsa da içeriği veganlık odaklı ve Türkiye'deki veteriner/hayvan sayısı tartışmasıyla doğrudan uyuşmuyor.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "0f608cbbe32ec81d",
+      "url": "https://pixabay.com/get/gd9682debea9362ae7a0acba73c928d80a889c9d827fc42492b89dd632c9ad21ea8be748b9b730b01ea07117ded8d1920679b7b118804f72ed76b174ea118721d_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Çoklu evcil hayvan varlığını simgeliyor ancak haberdeki hak savunuculuğu ve basın açıklaması bağlamından uzak.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "508c2f9645f360b0",
+      "url": "https://pixabay.com/get/gb16ded330e0fef3140e8040d8620d51ef4e7100c9f3a862d31911c6f3f0e2e25987f7178308912e6e56d144eba278608695e4de8fca4b20a9bfa5c0951269015_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Genel bir eylem karesi olsa da hayvan haklarıyla ve haberin konusuyla doğrudan bir bağı bulunmuyor.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "c0d954d01a226c6d",
+      "url": "https://pixabay.com/get/gff9a0fcf52f44eb41d72fb10cb776b854f6e8ff948aca60cadfa91823db1c6d5effd2cedcc09b95a559ed95e9550494ddffb9e290e4236af9b969b32e93e6bf9_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Kedi ve köpeği bir arada gösteriyor ancak haberin kentsel alandaki evcil hayvan sınırı tartışmasıyla ilgisi zayıf.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "f5a470214e53f100",
+      "url": "https://pixabay.com/get/g9c2ba122d2d0295f0de9eb26bc5700de59db42fa6ab976311d8a474a3a970c6b8a42ec2d6068cc4ff8bfce69992f4c7144178bd9a3a12824688387e2438e4695_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Eylem görüntüsü sunsa da LGBTİ+ onur yürüyüşü ve yabancı bayraklar içerdiği için Antalya'daki hayvan hakları haberiyle alakasız.",
+      "neden": "puan 3 < 7; kesin ret: yabanci_bayrak"
+     },
+     {
+      "id": "015e98aad0bdffcc",
+      "url": "https://pixabay.com/get/g5acccd3ecb70d82c81645f2c3c6e18efc261679590a0ad4043b9f079fa9269c8773064b31f26aba0fe17201f63cbb6191e8aa67a1668bacb4371b09f0e18f8d0_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Evcil hayvanları gösteriyor ancak haberin içeriğindeki sınır getirme tepkisini ve basın açıklamasını yansıtmıyor.",
+      "neden": "puan 5 < 7"
+     }
+    ],
+    "notlar": [
+     "Alanya Belediyesi sayfası aynı haber değil (benzerlik %31)"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
+   ]
+  },
+  "20261219-antalyada-hafta-sonu-kultur-ve-sanat-dolu-gececek-4425e.md": {
+   "surum": "t2",
+   "tarih": "2026-12-19T01:58:08+03:00",
+   "baslik": "Antalya'da hafta sonu kültür ve sanat dolu geçecek",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": true,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/9ebbb4d59879fa2b.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Kültür sanat ve etkinlikler için genel bir bale görseli, ancak Antalya ile doğrudan bir bağı yok.",
+     "gorunen": "Tarihi ve ihtişamlı bir salonda dans eden balet ve balerin",
+     "ihlaller": [],
+     "taninir_yuz": true,
+     "neden": "puan 6 < 7; hassas haberde tanınabilir kişi; güncel haberde eski/arşiv fotoğrafı"
+    },
+    "brief": {
+     "ana_konu": "Antalya'da hafta sonu tiyatro, konser ve bale gibi birçok kültür ve sanat etkinliği gerçekleşecek.",
+     "olmasi_gereken": [
+      "tiyatro sahnesi",
+      "bale dansçısı",
+      "konser salonu"
+     ],
+     "varliklar": [
+      {
+       "ad": "Haşim İşcan Kültür Merkezi",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Antalya Devlet Opera ve Balesi",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "futbol maçı",
+      "siyasi miting"
+     ],
+     "sorgular_en": [
+      "ballet performance stage",
+      "concert hall audience"
+     ],
+     "sorgular_tr": [
+      "Antalya Devlet Opera ve Balesi",
+      "sahne sanatları bale tiyatro"
+     ],
+     "tarihi_haber": false,
+     "hassas": true
+    },
+    "reddedilen": [
+     {
+      "id": "04f3d5785c9f2a64",
+      "url": "https://pixabay.com/get/g5b2475946e402818bf395aa82960f79a3145790f1e5b44ae49c3e5c9eb1940988615433c2c48241cc40405bd382139910bdc6c0db425ce17ba7e70525efd8679_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-antalyada-findikkiran-balesi-ye)"
+     },
+     {
+      "id": "80fab035067e4655",
+      "url": "https://pixabay.com/get/gab382e3723dec7d1d575ec2521bd6f97783c6bb4775e3737e4664719f70219651af0728b3eed7383790a6efcbff581d2dd0f28d000f4828d8c1b4d7bfdf7a49e_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261109-antalyada-ataturk-hasret-progra)"
+     },
+     {
+      "id": "8f2b2a9b40dd5d04",
+      "url": "https://pixabay.com/get/g2ac5ba783ce389e18818daad71bb4ce5d66297bac1c4f75d86f10598813651206a88afa92bed247376685d242bb76503788943ba42085dcc3f374baba35334e4_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261202-genc-piyanistler-antalyada-sana)"
+     },
+     {
+      "id": "e4e952cbf415f93b",
+      "url": "https://pixabay.com/get/g625926ed9274bc999bf96144e9ea6bfc58976bb02046034b13cd650c98256fed23eb1e51956f64b6ea14a9de6704555bb58cc067f4dbf0b371fa5059114d1218_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261206-antalyada-hafta-sonu-kultur-ve-)"
+     },
+     {
+      "id": "0b754c57e4cc6311",
+      "url": "https://pixabay.com/get/g0a99af44e0b1d9d9b30c3e8cd9c0eab3db1adcd8917527a5cf10e56ea8e37645b32f2d5c89d5e28d3a4bbef7e5c3b00c877f28e0cfaa41b48e27093cf67f9d88_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261210-antalya-dobdan-carmina-burana-h)"
+     },
+     {
+      "id": "8ff34372e0032e14",
+      "url": "https://pixabay.com/get/g347cf386e4d006822512195919963246f7383a5796e4ef2dc6b06c0637e9e7ed0cc5eb0d973db08383ba55b5f213882c5ed061ac9ed9c14afc507e5ad8926ba6_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Kültür ve sanat etkinliklerinin yapılacağı salon atmosferini başarıyla yansıtıyor.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "0ef436547111d609",
+      "url": "https://pixabay.com/get/g87e700c30cc47d4c721abca0d80fbe8a59ecb79e4d1c11d04940edd5596fe53fdac92853a0772edf467ba46a9844b31c13cc4a4e56c50e6a8e684c546692fa70_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Bale ve dans etkinliklerine doğrudan gönderme yapan etkileyici bir detay.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "e5f4eec33d6caff3",
+      "url": "https://pixabay.com/get/gb66ff2a70226206a54901a66400b49d324e4d0dda6ed5c04f6c0bde1352d4f1190bd09aa72aee68b5448cdb435ac26818c499d82e43858c9bd110d37dbec4c8d_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Hafta sonu gerçekleşecek konser ve etkinlikler için uygun bir atmosfer sunuyor.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "63cc12bcd12f4bbb",
+      "url": "https://pixabay.com/get/gd873c403216a1f882baeb0d4292cdfafca8a3d037678e8e2cf8254ed093383f412214513332c86a7493747491be743b0_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Konuyla ilgili ancak siyah-beyaz ve eski dönemli arşiv görüntüsü olduğu için güncel haberde puanı düşüktür.",
+      "neden": "puan 6 < 7; güncel haberde eski/arşiv fotoğrafı"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "9ebbb4d59879fa2b",
+     "yerel_url": "/images/haber-gorsel/9ebbb4d59879fa2b.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Bale gösterisi ve sahne sanatları temasına çok uygun, estetik bir görsel.",
+     "gorunen": "Tarihi bir salonda bale figürü sergileyen dansçılar",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "onizleme": "https://pixabay.com/get/g57221be85f3adb184b489e4d6a4447bdb8bc63380e43daa49238635f85e4789dd513d9760935628a259c57f25d637aa6352e4ec417da4a7a958262a85902848c_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/9ebbb4d59879fa2b.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Tarihi bir salonda bale figürü sergileyen dansçılar",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Bale gösterisi ve sahne sanatları temasına çok uygun, estetik bir görsel.",
+     "hat": "b2",
+     "surum": "b2",
+     "konu_imza": "9d50a92d26e4",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Bale gösterisi ve sahne sanatları temasına çok uygun, estetik bir görsel.",
+      "tarih": "2026-12-19T01:59:11+03:00"
+     },
+     "kimlik": "9ebbb4d59879fa2b",
+     "phash": "c1ed9236cf493e48",
+     "konum": "65% 35%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor",
+    "ölüm/suç/intihar/çocuk haberi"
+   ]
+  },
+  "20261218-osym-destek-personeli-atama-tercihleri-icin-surec-devam-51f23.md": {
+   "surum": "t2",
+   "tarih": "2026-12-19T01:58:08+03:00",
+   "baslik": "ÖSYM destek personeli atama tercihleri için süreç devam ediyor",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/1adfec04cf86aaa9.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "ÖSYM atama tercihleri ve başvuru sürecini temsil eden uygun ve net bir illüstrasyon.",
+     "gorunen": "Dizüstü bilgisayar ekranında açık başvuru formu ve etrafta istihdam formları",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Dizüstü bilgisayar ekranında açık başvuru formu ve etrafta istihdam formları"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261218-bireysel-kredi-ve-kredi-karti-borclarina-yapilandirma-imkani-5c221.md": {
+   "surum": "t2",
+   "tarih": "2026-12-19T01:58:08+03:00",
+   "baslik": "Bireysel kredi ve kredi kartı borçlarına yapılandırma imkanı geldi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/9d469d1cca3a405a.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Kredi kartı borçları için uygun olsa da, görselde yabancı para birimi (dolar) bulunduğu için ret kuralına takılıyor.",
+     "gorunen": "Çeşitli kredi kartları ve buruşturulmuş yabancı banknotlar",
+     "ihlaller": [
+      "yabanci_para"
+     ],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7; kesin ret: yabanci_para"
+    },
+    "brief": {
+     "ana_konu": "BDDK, bireysel kredi kartı ve ihtiyaç kredisi borçları için 48 aya kadar yapılandırma imkanı getirdi.",
+     "olmasi_gereken": [
+      "kredi kartı",
+      "banka binası",
+      "hesap makinesi ve evrak"
+     ],
+     "varliklar": [
+      {
+       "ad": "Bankacılık Düzenleme ve Denetleme Kurumu",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "bozuk para kumbarası",
+      "alışveriş sepeti"
+     ],
+     "sorgular_en": [
+      "credit card debt restructuring bank",
+      "personal loan financial document"
+     ],
+     "sorgular_tr": [
+      "kredi kartı borcu yapılandırma",
+      "banka finans hesap"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "f7a359135336d3cc",
+      "url": "https://pixabay.com/get/g1269f26a4aab72c67377e50a02114db33d5599927db07dbfa95f63ef560b97ccd20bc266a97ec65e547561967d349bc347bc2c9ba19351de8ec5150492ace501_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanyada-gayrimenkul-alim-satim)"
+     },
+     {
+      "id": "d8f4a8fd24c18d5a",
+      "url": "https://pixabay.com/get/g70d01ae13627a80c501f73a8a0f7e1ec9c94a9280dae68b86982eb96d5fd5d55eb258e9a27a5ddab45875283d1f7e434f5d28954fe2b9e8a255cc7ccd3db3985_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261215-antalyada-emekliler-ve-isciler-)"
+     },
+     {
+      "id": "52ad01a8ecc65bd5",
+      "url": "https://pixabay.com/get/g2c6143b104eb791b29532f7dbe7ef82bc1171fd250a7a48683106e29ff720dcc9b1c5bbcb2bd3eb9241f038e11713046b069c73e150549c81b0a19fce4de3eab_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261103-alanya-esnafinin-kredi-yuku-art)"
+     },
+     {
+      "id": "fccaf955f9d76504",
+      "url": "https://pixabay.com/get/gab0f78cc5b7ceca8052aea6d0bfa00dbed8ee4457dfa371effb1f510f36e614e55aedb72aa1d141d4e120830781b7b68fd7e72d097789da84a351aff8e8e1f31_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261205-bireysel-kredi-karti-harcamalar)"
+     },
+     {
+      "id": "9d469d1cca3a405a",
+      "url": "https://pixabay.com/get/g0481791d3a8aa3941021897c4f34f75199f40657c76d8b0613c733313e3fb3a8267f29a9f2db5fd5121a41152b726a1348f0b5df12bc84c02c3b8a6c45d7403d_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Kredi kartı borç yapılandırması konusunu doğrudan temsil ediyor ancak yabancı para birimi içeriyor.",
+      "neden": "kesin ret: yabanci_para"
+     },
+     {
+      "id": "2aaca47aa6350084",
+      "url": "https://pixabay.com/get/g497e56c8d0ba7dd3207c6e5c7debacfd2815ec9ff69712592839ecd0e5703b25844fb9eb037c171c018def9116df7d99_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Finansal hesap ve borç yönetimi bağlamına uygun bir stok görsel.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "20d6202e7aa0ab9f",
+      "url": "https://pixabay.com/get/g105dcd76d364cfa825ebae0714c267d9312cd6bceee17acae3ea33e5fa5b5eeb55d96f666b8da6ee1780a522321c9017cdad60b9c1224cd7904efc4cd2a15340_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Kart iptalini simgelediği için haberdeki borç yapılandırma konusuyla doğrudan uyuşmuyor.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "d6fea022f4954756",
+      "url": "https://pixabay.com/get/g28170154c6e1db292786d1772ccfb2d7195dd593a5ae932102548cd1900132d53ae5795314300f2987b9b15281b3429a17dc457c331fbbb0d9db201b0b9d635c_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Konut kredisi ve emlak mortgage süreçlerini andırıyor ancak genel ihtiyaç kredisi ve kart yapılandırması için fazla özel.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "305f0080ee681f02",
+      "url": "https://pixabay.com/get/g9b733a8b4d610276c0a31a763b0ebf434f7220a934ffa9e3e91dff858c8d00d5a5ec993397c35c03b6dd3c232c3fedc0a5cb9ab70f9506f9ece47f36f378cad6_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Kredi sözleşmesi imzalama sürecini simgelesede konut kredisine daha yakın duruyor.",
+      "neden": "puan 5 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Bankacılık Düzenleme ve Denetleme Kurumu': 1 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "627b6373a8e55eab",
+     "yerel_url": "/images/haber-gorsel/627b6373a8e55eab.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Bireysel kredi kartı borçları haberi için doğrudan kartları gösteren başarılı bir görsel.",
+     "gorunen": "Kahverengi deri cüzdanın gözlerine yerleştirilmiş çok sayıda kredi ve banka kartı",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "onizleme": "https://pixabay.com/get/g831886488ddcc8952755aee27d58afca3457fa4aa25fda91f9f081a17de82efda3e3ecd9a46e05d36a50d3be006bcc46_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/627b6373a8e55eab.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Kahverengi deri cüzdanın gözlerine yerleştirilmiş çok sayıda kredi ve banka kartı",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Bireysel kredi kartı borçları haberi için doğrudan kartları gösteren başarılı bir görsel.",
+     "hat": "b2",
+     "surum": "b2",
+     "konu_imza": "ed593914dc2c",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Bireysel kredi kartı borçları haberi için doğrudan kartları gösteren başarılı bir görsel.",
+      "tarih": "2026-12-19T02:00:23+03:00"
+     },
+     "kimlik": "627b6373a8e55eab",
+     "phash": "c1d925951f353c9c",
+     "konum": "50% 50%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
+  },
+  "20261218-antalyada-kisin-en-sert-donemi-olan-zemheri-icin-geri-sayim-315f4.md": {
+   "surum": "t2",
+   "tarih": "2026-12-19T01:58:08+03:00",
+   "baslik": "Antalya'da kışın en sert dönemi olan zemheri için geri sayım başladı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/fde7a8ad61347b0e.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 3,
+     "gerekce": "Kış mevsimini ve soğukları simgelese de, palmiyeleriyle bilinen Antalya'nın iklimi ve coğrafyasıyla tamamen çelişiyor.",
+     "gorunen": "Karla kaplı doğa manzarası, nehir kenarındaki ağaçlar ve gün batımı",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 3 < 7"
+    },
+    "brief": {
+     "ana_konu": "Halk takvimine göre kışın en sert dönemi olan zemheri, 22 Aralık'ta başlayacak.",
+     "olmasi_gereken": [
+      "kış manzarası",
+      "soğuk hava",
+      "kar"
+     ],
+     "varliklar": [
+      {
+       "ad": "Antalya",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "plaj",
+      "güneşli deniz"
+     ],
+     "sorgular_en": [
+      "winter cold snow weather",
+      "frosty winter landscape tree"
+     ],
+     "sorgular_tr": [
+      "kış mevsimi kar soğuk",
+      "kar manzarası kış"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "59faaf10956cb408",
+      "url": "https://pixabay.com/get/gd2b640080606bcb30ba5d5280a27e1f9ae992cbd90e8f9270801761952a971b3b225cde677158c7f2f7c98c5b089ba1bb208fb55ee7003d3f2ada6b2cc931d41_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Haberin konusuyla sadece kısmen ilgili; kış teması var ancak genel bir portre fotoğrafı niteliğinde.",
+      "neden": "puan 3 < 7"
+     },
+     {
+      "id": "55ea24424d5b9508",
+      "url": "https://pixabay.com/get/g3e1b2963040859009b4fc0bf4ba487341382ca005991da786a7468f92f4fc034323eb343a8f1feb133ffc3a6464820d23c5fb71764def65f45c7962583b12780_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Soğuk hava ve kış mevsimini estetik ve net bir şekilde simgeliyor.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "51726b67d6c400f4",
+      "url": "https://pixabay.com/get/g2ff58babd45269d353857051c2175bb8087f869d890058a2303b2a84cfd5b7cd99fea879d86352d836ba6df83cc28f66b671f0305cdc4b436f68bb80171774da_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Kış ve soğuk hava temasını çok net yansıtıyor, okuru doğrudan kış manzarasıyla buluşturuyor.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "7fc59e4b4f44ccdd",
+      "url": "https://pixabay.com/get/g3504cc3536b0fb614634d669facf3e00e6ccda03d6c36b574168e42c667dae59b1d5ee5224942edee6d94a9804c22d83a67724fba10f2f688cd45a39e4cf2feb_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Soğuk hava ve kış temasını yansıtıyor ancak yüzün net görünmemesi ve stok görsel hissi puanı düşürüyor.",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "1cc9573960e50927",
+      "url": "https://pixabay.com/get/g50d0eb584695a2d68de1ecf11d234a22d863575d9a794afb75b89686a00108cca25061b6c3e24c7e58dabcef59111d4f99fc4870e8144a77066f9a69077c3fbf_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Kış ve kar temasına uygun, sakin ve başarılı bir doğa görseli.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "c77d3553dbbb2831",
+      "url": "https://pixabay.com/get/g92957a35118e650a48f17964acb52a16cbc30e4d3344fdbd6b3417b7d61319c9119f0ffa6fba788c4294e5f95802acd25d071f240cb2c556629e788a98310fda_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Kar yağışını ve soğuğu farklı bir detayla gösteriyor ancak ana konudan biraz uzak.",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "e5eaae790542c62b",
+      "url": "https://pixabay.com/get/ge9af4e17c0281671cc7bcbec343f6e79c92a0d910edf14c13a16803d43816a095b9645a1a43d7365688da6fda1222262d79f8c5faed8f721def0cec6b3cf5d06_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Kışın çetin şartlarını ve kar yağışını en iyi anlatan güçlü karelerden biri.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "d209b301ce66f3fe",
+      "url": "https://pixabay.com/get/ga0a208631d28255fc7d37aadac09b7821afb493d6c102b35241e95aee98ee538bffff5eeaba5d156820c790f85e1f08ed92f1a354ca66925f2df29873f882019_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Kar ve kış temasını simgesel ve dikkat çekici bir şekilde yansıtıyor.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "4a6478b8f3789281",
+      "url": "https://pixabay.com/get/g3008a2e705079211856b4415c13d147872d5c26fb4db1ffbd48ac9f6d004d1ac6b172c9b3d177b6579cdbb11a3dbc65b545c264a7825597f9053b5fb4c0da40b_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Soğuk havayı ve sabah ayazını sezdiriyor ancak tam anlamıyla bir kar manzarası değil.",
+      "neden": "puan 5 < 7"
+     }
+    ],
+    "notlar": [
+     "Antalya Valiliği sayfası aynı haber değil (benzerlik %29)",
+     "Commons 'Antalya': 14 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "26013688dbfc038b",
+     "yerel_url": "/images/haber-gorsel/26013688dbfc038b.jpg",
+     "kaynak": "pixabay",
+     "puan": 9,
+     "gerekce": "Zemheri ve çetin kış şartlarını temsil eden mükemmel bir kış manzarası sunuyor.",
+     "gorunen": "Uçsuz bucaksız karlı bir arazi ve orman manzarası.",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "onizleme": "https://pixabay.com/get/gb706ff77ed5f98587a5fc960bcbfc2c5c5142681e39b9c8be8fd9b5519545b7e9548f27b3c643258855fff7fb23497190388155fb4be2f2a0b58570de4541c9b_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/26013688dbfc038b.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Uçsuz bucaksız karlı bir arazi ve orman manzarası.",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 9/10: Zemheri ve çetin kış şartlarını temsil eden mükemmel bir kış manzarası sunuyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "konu_imza": "3cf18d533d5b",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 9,
+      "esik": 7,
+      "gerekce": "Zemheri ve çetin kış şartlarını temsil eden mükemmel bir kış manzarası sunuyor.",
+      "tarih": "2026-12-19T02:00:49+03:00"
+     },
+     "kimlik": "26013688dbfc038b",
+     "phash": "8226e55032fdcf53",
+     "konum": "50% 60%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-18T23:29:42+03:00",
-  "islenen": 2161,
-  "toplu_grup": 341,
-  "tek_tek_grup": 1819,
+  "guncelleme": "2026-12-19T02:00:56+03:00",
+  "islenen": 2166,
+  "toplu_grup": 342,
+  "tek_tek_grup": 1823,
   "degisiklik_yok": 1,
-  "gorsel_yenilenen": 741,
-  "yayindan_kaldirilacak": 1021,
-  "gorsel_korunan": 398,
+  "gorsel_yenilenen": 744,
+  "yayindan_kaldirilacak": 1022,
+  "gorsel_korunan": 399,
   "karantina_onerisi": 20,
   "adres_degisen": 457,
   "bekleyen": 1,
