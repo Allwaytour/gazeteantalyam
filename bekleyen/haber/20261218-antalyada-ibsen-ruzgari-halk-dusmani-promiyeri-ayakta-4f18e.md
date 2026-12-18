@@ -44,8 +44,8 @@ kaynak: Kemer Gözcü
 kaynak_url: https://www.kemergozcu.com/haber/antalyada-ibsen-gecesi-halk-dusmani-ayakta-alkislandi-33323.html
 bekleme:
   ilk: '2026-12-18T04:26:06+03:00'
-  deneme: 0
-  sonraki: '2026-12-18T06:26:06+03:00'
+  deneme: 1
+  sonraki: '2026-12-18T10:26:06+03:00'
   brief:
     ana_konu: Karısına Göre Bir Halk Düşmanı oyununun prömiyeri
     olmasi_gereken:

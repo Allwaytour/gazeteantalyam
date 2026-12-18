@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T05:03:47+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-08T05:33:55+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6995,44 +6982,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-18T06:25:36+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T19:55:46+03:00",
-   "baslik": "Alanya'da milyonluk muz bahçesi icradan satışa çıkarılıyor",
-   "dosya": "20261215-alanyada-milyonluk-muz-bahcesi-icradan-satisa-cikariliyor-e51a5.md",
-   "deneme": 2,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-15T19:55:46+03:00",
-   "baslik": "Antalya'da polis şiddeti davasında iddianame kabul edildi",
-   "dosya": "20261215-antalyada-polis-siddeti-davasinda-iddianame-kabul-edildi-dfdf6.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:51)"
-  },
-  {
-   "tarih": "2026-12-15T20:21:06+03:00",
-   "baslik": "Antalya turizm dünyasını buluşturacak ödül töreni için geri sayım başladı",
-   "kaynak": "Turizm Aktüel",
-   "kaynak_url": "https://www.turizmaktuel.com/haber/geleneksel-fun-sun-golden-awards-odul-toreni-antalya-da-yapilacak",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261215-antalya-turizm-dunyasini-bulusturacak-odul-toreni-icin-geri-1a020.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
-   }
-  },
   {
    "tarih": "2026-12-15T20:21:59+03:00",
    "baslik": "Antalya'da Türkiye-Norveç ortak yapımı tiyatro sahneleniyor",
@@ -11966,6 +11933,46 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 09:25)"
+  },
+  {
+   "tarih": "2026-12-18T06:25:53+03:00",
+   "baslik": "Antalya Toptancı Hali'nde güncel fiyatlar açıklandı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-hal-fiyatlari-degisti-bazi-urunler-cep-yakiyor/391599",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261218-antalya-toptanci-halinde-guncel-fiyatlar-aciklandi-766be.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "abdd094689561318",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan sebze-meyve fiyatlarını temsil eden, temiz ve dikkat dağıtmayan bir görsel. Brief'teki kaçınılacak unsurları içermiyor.",
+    "gorunen": "Yakın plan taze domatesler.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-18T06:26:10+03:00",
+   "baslik": "İzin gününde soygunu önleyen polis memuruna başarı belgesi",
+   "dosya": "20261217-izin-gununde-soygunu-onleyen-polis-memuruna-basari-belgesi-3e154.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-18T06:26:10+03:00",
+   "baslik": "Antalya'da Ibsen rüzgarı: Halk Düşmanı prömiyeri ayakta alkışlandı",
+   "dosya": "20261218-antalyada-ibsen-ruzgari-halk-dusmani-promiyeri-ayakta-4f18e.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:26)"
   }
  ]
 }
