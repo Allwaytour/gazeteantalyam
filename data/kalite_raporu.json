@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T14:34:50+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-08T15:04:45+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7006,41 +6991,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.67,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-18T15:56:29+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {
+    "kurum": 1,
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T00:21:08+03:00",
-   "baslik": "Antalya'da darp sonucu ölüme neden olduğu iddia edilen polise 18 yıl hapis istemi",
-   "dosya": "20261215-antalyada-darp-sonucu-olume-neden-oldugu-iddia-edilen-polise-c6f23.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 03:53)"
-  },
-  {
-   "tarih": "2026-12-16T00:21:08+03:00",
-   "baslik": "Antalya'da polis şiddeti davasında iddianame kabul edildi",
-   "dosya": "20261215-antalyada-polis-siddeti-davasinda-iddianame-kabul-edildi-dfdf6.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 05:51)"
-  },
-  {
-   "tarih": "2026-12-16T00:21:08+03:00",
-   "baslik": "Manavgat Devlet Hastanesi'nde idari kadroda sözleşme yenilendi",
-   "dosya": "20261215-manavgat-devlet-hastanesinde-idari-kadroda-sozlesme-b2bca.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:52)"
-  },
-  {
-   "tarih": "2026-12-16T00:21:08+03:00",
-   "baslik": "Ümit Kadın Milli Hokey Takımı hazırlık kampı için Alanya'da",
-   "dosya": "20261215-umit-kadin-milli-hokey-takimi-hazirlik-kampi-icin-alanyada-6ef4c.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:54)"
-  },
   {
    "tarih": "2026-12-16T00:50:59+03:00",
    "baslik": "Antalya'da ulaşım tartışması: Sadece otobüs alımı sorunu çözmüyor",
@@ -11938,6 +11907,94 @@
    "deneme": 3,
    "sonuc": "seçildi (9/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-18T15:56:49+03:00",
+   "baslik": "Muratpaşa yeni yıl çarşısı renkli etkinliklerle devam ediyor",
+   "kaynak": "www.antalyabihaber.com",
+   "kaynak_url": "https://www.antalyabihaber.com/muratpasa-yeni-yil-carsisinda-renkli-etkinlikler",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Yeni → yeni",
+     "baslik: Yıl → yıl",
+     "baslik: Çarşısı → çarşısı"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261218-muratpasa-yeni-yil-carsisi-renkli-etkinliklerle-devam-ediyor-f76a3.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "9fa9441ef4756e6e",
+    "puan": 10,
+    "gerekce": "Muratpaşa'daki gerçek etkinlikten çekilmiş, yılbaşı süslemeleri, stantlar ve ziyaretçileri eksiksiz gösteren resmi haber fotoğrafı.",
+    "gorunen": "Yeni yıl çarşısında masa başında etkinlik yapan çocuklar ve aileler",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-18T15:57:14+03:00",
+   "baslik": "Belek'te Fikret Öztürk Kulüpler Arası Golf Turnuvası başladı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/fikret-ozturk-kulupler-arasi-golf-turnuvasi-basladi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261218-belekte-fikret-ozturk-kulupler-arasi-golf-turnuvasi-basladi-8dc6a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "6ac16be97b33a93d",
+    "puan": 8,
+    "gerekce": "Golf turnuvası haberi için uygun, delik ve topu net şekilde gösteren başarılı bir stok fotoğraf.",
+    "gorunen": "Golf sahasında delik kenarında duran golf topu ve bayrak direği",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-18T15:57:44+03:00",
+   "baslik": "Milletvekili Erdem'den geçim uyarısı: Asgari ücret 50 bin 500 TL olmalı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/mustafa-erdemden-gecim-uyarisi-2027de-asgari-ucret-50-bin-500-tl-olmali/391650",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "spot: YENİ → Yeni",
+     "metin: YENİ → Yeni",
+     "etiket: YENİ Parti → Yeni Parti"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261218-milletvekili-erdemden-gecim-uyarisi-asgari-ucret-50-bin-500-326fc.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "048fcbd19b16cbfd",
+    "puan": 9,
+    "gerekce": "Brief'te istenen Türk Lirası banknotları kriterini birebir ve net bir şekilde karşılıyor.",
+    "gorunen": "Yakın plan çekilmiş yirmilik Türk lirası banknotları.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-18T15:58:06+03:00",
+   "baslik": "Antalya Orman Bölge Müdürü Kayıran'dan Manavgat'taki çalışmalara inceleme",
+   "dosya": "20261217-antalya-orman-bolge-muduru-kayirandan-manavgattaki-a7cb8.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
