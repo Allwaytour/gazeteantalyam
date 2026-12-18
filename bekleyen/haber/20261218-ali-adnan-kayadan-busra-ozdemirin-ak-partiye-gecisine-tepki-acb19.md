@@ -45,8 +45,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/antalya/iyi-parti-antalya-il-baskani-ali-adnan-kayadan-busra-ozdemire-eds-ve-transfer-tepkisi-500-bin-oydan-kac-kisiye-sordun/391665
 bekleme:
   ilk: '2026-12-18T17:01:21+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T23:01:21+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T05:01:21+03:00'
   brief:
     ana_konu: Ali Adnan Kaya'nın siyasi değerlendirmeleri ve açıklamaları
     olmasi_gereken:
