@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T15:04:45+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-08T15:34:37+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -7007,57 +6992,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-18T16:26:47+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 4,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T00:50:59+03:00",
-   "baslik": "Antalya'da ulaşım tartışması: Sadece otobüs alımı sorunu çözmüyor",
-   "dosya": "20261215-antalyada-ulasim-tartismasi-sadece-otobus-alimi-sorunu-eecad.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:22)"
-  },
-  {
-   "tarih": "2026-12-16T00:50:59+03:00",
-   "baslik": "İnşaat mühendisleri için 15 yeni tip sözleşme yayımlandı",
-   "dosya": "20261215-insaat-muhendisleri-icin-15-yeni-tip-sozlesme-yayimlandi-98ce0.md",
-   "deneme": 1,
-   "sonuc": "seçilen görsel indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g1b596c33bc01bf8c668e3e11b017083ffd93d3f427a4182868546dd707fe89dc466925a1548f394cd76d7ceb896cccc73f1bf",
-   "durum": "bekliyor (sonraki deneme 04:21)"
-  },
-  {
-   "tarih": "2026-12-16T00:50:59+03:00",
-   "baslik": "Milletvekili Durgun'dan Antalya tarımı için acil çözüm çağrısı",
-   "dosya": "20261215-milletvekili-durgundan-antalya-tarimi-icin-acil-cozum-706d8.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 04:22)"
-  },
-  {
-   "tarih": "2026-12-16T00:50:59+03:00",
-   "baslik": "Milletvekili Kılıç'tan tarım sektöründe liyakat çağrısı",
-   "dosya": "20261215-milletvekili-kilictan-tarim-sektorunde-liyakat-cagrisi-8746d.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 04:21)"
-  },
-  {
-   "tarih": "2026-12-16T00:50:59+03:00",
-   "baslik": "Turizmin görünmeyen kahramanları Antalya'da zirvede buluşuyor",
-   "dosya": "20261215-turizmin-gorunmeyen-kahramanlari-antalyada-zirvede-bulusuyor-34a50.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-16T00:50:59+03:00",
-   "baslik": "Yeni Parti Antalya il örgütü 19 ilçede saha çalışması gerçekleştirdi",
-   "dosya": "20261215-yeni-parti-antalya-il-orgutu-19-ilcede-saha-calismasi-3b507.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 06:29)"
-  },
   {
    "tarih": "2026-12-16T01:21:24+03:00",
    "baslik": "Akseki'de hafif şiddetli deprem",
@@ -11992,6 +11942,98 @@
    "tarih": "2026-12-18T15:58:06+03:00",
    "baslik": "Antalya Orman Bölge Müdürü Kayıran'dan Manavgat'taki çalışmalara inceleme",
    "dosya": "20261217-antalya-orman-bolge-muduru-kayirandan-manavgattaki-a7cb8.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-18T16:27:29+03:00",
+   "baslik": "Döşemealtı'nda kapıya çarpan motosikletin üzerindeki iki kişi yara almadı",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/aracin-kapisina-carpan-motosikletteki-2-kisi-kazayi-yara-almadan-atlatti/579595/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-dosemealtinda-kapiya-carpan-motosikletin-uzerindeki-iki-kisi-fcb2b.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-18T16:28:52+03:00",
+   "baslik": "Antalya 3. İdare Mahkemesi'nden eğitimciye verilen cezaya iptal kararı",
+   "kaynak": "Son Dakika",
+   "kaynak_url": "https://www.sondakika.com/guncel/haber-antalya-3-idare-mahkemesi-kepez-deki-aes-uyesinin-20539268/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-antalya-3-idare-mahkemesinden-egitimciye-verilen-cezaya-e13fd.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-18T16:29:49+03:00",
+   "baslik": "Antalya'da verilen disiplin cezası mahkeme tarafından iptal edildi",
+   "kaynak": "Haber 500",
+   "kaynak_url": "https://www.haber500.com/aesin-itiraz-ettigi-uyarma-cezasi-antalya-3-idare-mahkemesi-tarafindan-iptal-edildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-antalyada-verilen-disiplin-cezasi-mahkeme-tarafindan-iptal-bceb4.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-18T16:31:26+03:00",
+   "baslik": "Manavgat'ta olta balıkçısının yakaladığı köpek balığı yeniden denizde",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalyali-balikci-yakaladigi-1-5-metrelik-kum-kopek-baligini-denize-birakti-119555922",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261218-manavgatta-olta-balikcisinin-yakaladigi-kopek-baligi-yeniden-2969c.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-18T16:33:30+03:00",
+   "baslik": "Antalya'da emeklilerden geçim sıkıntısına karşı eylem",
+   "dosya": "20261218-antalyada-emeklilerden-gecim-sikintisina-karsi-eylem-00903.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:28)"
+  },
+  {
+   "tarih": "2026-12-18T16:33:30+03:00",
+   "baslik": "Antalya'da Ibsen rüzgarı: Halk Düşmanı prömiyeri ayakta alkışlandı",
+   "dosya": "20261218-antalyada-ibsen-ruzgari-halk-dusmani-promiyeri-ayakta-4f18e.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
