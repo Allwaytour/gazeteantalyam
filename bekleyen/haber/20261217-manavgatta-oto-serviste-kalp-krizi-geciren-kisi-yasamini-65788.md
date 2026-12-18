@@ -41,8 +41,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-kalp-krizi-geciren-kisinin-yere-yigildigi-anlar-guvenlik-kamerasinda-119555152
 bekleme:
   ilk: '2026-12-17T22:55:51+03:00'
-  deneme: 1
-  sonraki: '2026-12-18T04:55:51+03:00'
+  deneme: 2
+  sonraki: '2026-12-18T10:55:51+03:00'
   brief:
     ana_konu: Manavgat ta oto serviste kalp krizi geçiren kişi yaşamını yitirdi
     olmasi_gereken:
