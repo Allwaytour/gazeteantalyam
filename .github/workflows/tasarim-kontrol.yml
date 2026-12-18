@@ -1,0 +1,28 @@
+name: Tasarım dalı • Hugo kontrolü
+on:
+  push:
+    branches: [codex/antalya-yeni-tasarim]
+permissions:
+  contents: read
+concurrency:
+  group: antalya-tasarim-kontrol
+  cancel-in-progress: true
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.140.2"
+          extended: true
+      - run: hugo --minify --printPathWarnings
+      - name: Sayfaları denetle
+        run: |
+          test -s public/index.html
+          test -s public/haber-sitemap.xml
+          test -s public/index.json
+          if test -f tasarim/kontrol.py; then python3 tasarim/kontrol.py; fi
