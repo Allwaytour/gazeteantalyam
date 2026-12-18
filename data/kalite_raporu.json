@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-08T11:04:13+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 3,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.67,
-   "islenen": 9
-  },
-  {
    "tarih": "2026-12-08T11:34:19+03:00",
    "surum": "k1/b2",
    "yayinlanan": 4,
@@ -7007,33 +6992,24 @@
    ],
    "ort_gorsel_puani": 8.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-18T12:56:25+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-15T22:52:15+03:00",
-   "baslik": "Antalya'da tırın altında kalan kişi itfaiye ekiplerince kurtarıldı",
-   "kaynak": "Haber Antalya",
-   "kaynak_url": "https://www.haberantalya.com/antalyada-tirin-altinda-kalan-adam-hava-yastigiyla-kurtarildi/535118",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Elcin → Elçin",
-     "metin: Elcin → Elçin",
-     "metin: Elcin → Elçin",
-     "metin: Elcin → Elçin"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261215-antalyada-tirin-altinda-kalan-kisi-itfaiye-ekiplerince-2c6cf.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-15T22:52:37+03:00",
    "baslik": "Maydanoz alırken dikkat: Zehirli otlar sofralara karışabiliyor",
@@ -11871,6 +11847,30 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-18T12:56:49+03:00",
+   "baslik": "Turizm çalışanları için kış desteği ve istihdam çağrısı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/turizm-calisanlarina-kis-destegi-cagrisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261218-turizm-calisanlari-icin-kis-destegi-ve-istihdam-cagrisi-a4bfd.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "689a385fe62e6069",
+    "puan": 8,
+    "gerekce": "Turizm çalışanlarını ve otel ortamını doğrudan yansıtıyor, konuya uygun.",
+    "gorunen": "Otel resepsiyozunda çalışan görevliler",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
