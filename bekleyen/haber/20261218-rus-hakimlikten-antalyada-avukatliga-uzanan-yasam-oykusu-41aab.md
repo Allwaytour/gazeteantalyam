@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-rus-avukatin-iki-ulkeyi-bulusturan-hikyesi/391635
 bekleme:
   ilk: '2026-12-18T20:56:19+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T02:56:19+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T08:56:19+03:00'
   brief:
     ana_konu: Antalya'da yaşayan Rus avukat Anastasia Kolpashchikova'nın yaşamı ve müzik çalışmaları.
     olmasi_gereken:

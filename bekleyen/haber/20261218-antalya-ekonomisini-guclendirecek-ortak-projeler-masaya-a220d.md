@@ -45,8 +45,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyanin-ekonomisi-icin-ortak-projeler-gundemde/391636
 bekleme:
   ilk: '2026-12-18T20:53:36+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T02:53:36+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T08:53:36+03:00'
   brief:
     ana_konu: Antalya Büyükşehir Belediyesi'nde gerçekleştirilen ekonomik iş birliği ve protokol toplantısı
     olmasi_gereken:

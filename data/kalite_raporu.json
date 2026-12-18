@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-09T02:05:34+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-09T02:35:33+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7005,89 +6992,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-19T02:57:40+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T13:54:51+03:00",
-   "baslik": "Kumluca'da hırdavat dükkanında başlayan üretim 4 ülkeye ulaştı",
-   "dosya": "20261216-kumlucada-hirdavat-dukkaninda-baslayan-uretim-4-ulkeye-b7f83.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:22)"
-  },
-  {
-   "tarih": "2026-12-16T13:54:51+03:00",
-   "baslik": "Manavgat Belediyespor'dan taraftara kritik maç daveti",
-   "dosya": "20261216-manavgat-belediyespordan-taraftara-kritik-mac-daveti-fecee.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-16T14:22:36+03:00",
-   "baslik": "Antalya Ticaret ve Sanayi Odası başkanı Bahar'dan kent planlaması uyarısı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/antalya-her-yil-bir-korkuteli-yutuyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Başkanı → başkanı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261216-antalya-ticaret-ve-sanayi-odasi-baskani-bahardan-kent-95894.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-16T14:22:57+03:00",
-   "baslik": "Manisa FK gözünü Sarıyer maçına çevirdi",
-   "kaynak": "Ege Telgraf",
-   "kaynak_url": "https://www.egetelgraf.com/manisa-fk-ates-hattindan-uzaklasmak-istiyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261216-manisa-fk-gozunu-sariyer-macina-cevirdi-1af8b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-16T14:23:16+03:00",
-   "baslik": "Antalya'da bilişsel fonksiyonlara yönelik yeni ürün tanıtıldı",
-   "kaynak": "Sözcü Gazetesi",
-   "kaynak_url": "https://www.sozcu.com.tr/odaklanma-ve-hafiza-sorunlarina-yonelik-menaphenol-antalya-da-tanitildi-p390128",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261216-antalyada-bilissel-fonksiyonlara-yonelik-yeni-urun-tanitildi-e919c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "6a7444df9c3104a8",
-    "puan": 7,
-    "gerekce": "Toplantı salonu ve sunum ortamını yansıtıyor, sağlık tanıtımı haberi için uygun bir görsel.",
-    "gorunen": "Beyaz önlüklü kadın bir konuşmacı salondakilere sunum yapıyor, arkasında projeksiyon ekranı var.",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-16T14:24:04+03:00",
    "baslik": "Kepez Vakfı çölyak hastaları ve glutensiz beslenenler için çeşit sunuyor",
@@ -12249,6 +12169,46 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 06:27)"
+  },
+  {
+   "tarih": "2026-12-19T02:57:48+03:00",
+   "baslik": "Antalya ekonomisini güçlendirecek ortak projeler masaya yatırıldı",
+   "dosya": "20261218-antalya-ekonomisini-guclendirecek-ortak-projeler-masaya-a220d.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:53)"
+  },
+  {
+   "tarih": "2026-12-19T02:57:48+03:00",
+   "baslik": "Antalya turizminde 2027 hedefi: 12 ay hareketlilik ve gelir artışı",
+   "dosya": "20261218-antalya-turizminde-2027-hedefi-12-ay-hareketlilik-ve-gelir-94cef.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:32)"
+  },
+  {
+   "tarih": "2026-12-19T02:57:48+03:00",
+   "baslik": "Antalya'da emeklilerden geçim sıkıntısına karşı eylem",
+   "dosya": "20261218-antalyada-emeklilerden-gecim-sikintisina-karsi-eylem-00903.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-19T02:57:48+03:00",
+   "baslik": "CHP Muratpaşa İlçe Başkanlığı Şirinyalı Pazarı'nda vatandaşla buluşacak",
+   "dosya": "20261218-chp-muratpasa-ilce-baskanligi-sirinyali-pazarinda-vatandasla-3b0a1.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:31)"
+  },
+  {
+   "tarih": "2026-12-19T02:57:48+03:00",
+   "baslik": "Rus hakimlikten Antalya'da avukatlığa uzanan yaşam öyküsü",
+   "dosya": "20261218-rus-hakimlikten-antalyada-avukatliga-uzanan-yasam-oykusu-41aab.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:56)"
   }
  ]
 }

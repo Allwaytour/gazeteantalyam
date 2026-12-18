@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-turizm-sezonu-hic-bitmeyebilir-mi-akincidan-2027-degerlendirmesi/391640
 bekleme:
   ilk: '2026-12-18T20:32:32+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T02:32:32+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T08:32:32+03:00'
   brief:
     ana_konu: Antalya'da turizm sezonunun 12 aya yayılması ve EXPO alanının kongre merkezine dönüştürülmesi açıklaması.
     olmasi_gereken:

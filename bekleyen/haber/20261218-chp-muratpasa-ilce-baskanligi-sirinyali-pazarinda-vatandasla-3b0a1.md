@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/chp-muratpasa-sirinyali-pazarinda-vatandaslarla-bulusacak
 bekleme:
   ilk: '2026-12-18T20:31:02+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T02:31:02+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T08:31:02+03:00'
   brief:
     ana_konu: CHP Muratpaşa İlçe Başkanlığı'nın Şirinyalı Semt Pazarı ziyareti
     olmasi_gereken:
