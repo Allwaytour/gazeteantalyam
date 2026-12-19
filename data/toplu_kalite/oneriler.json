@@ -262122,9 +262122,6 @@
     "once": {
      "url": "/images/haber-gorsel/25a1c7cf8bbce855.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
      "gerekce": "Haber ulaşım ve altyapı değişimini konu alıyor, ancak görsel yabancı bir şehir ve para birimi içerdiği için düşük puan aldı.",
      "gorunen": "Sokakta seyreden yeşil renkli toplu taşıma otobüsü",
@@ -262157,16 +262154,6 @@
       "plaj",
       "turistik tatil görselleri"
      ],
-     "sorgular_en": [
-      "Baku city street public transport",
-      "Antalya city traffic bus",
-      "urban public transportation electric bus"
-     ],
-     "sorgular_tr": [
-      "Bakü şehir içi ulaşım",
-      "Antalya otobüsleri",
-      "kent ulaşımı"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -262174,13 +262161,11 @@
      {
       "id": "9d9eac22f187764a",
       "url": "https://pixabay.com/get/ge148cd08504c5be3d205816d21151e2dbbf794c3c3ef40c5d6febff6b0299bdce3a5539e450e1f167398b27faebbd0b9786b93f1f90d75d3f624b65b92a8eb90_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261218-antalyada-trafik-ve-ulasim-soru)"
      },
      {
       "id": "d136ecf258424ec6",
       "url": "https://pixabay.com/get/g83a372cd2dbcd64dc9a103caaaa9a87565ba447e5a9b455bbc69b7e94bc3526b76473d246b72eb802af1c67cb1c826fe4ece2107c7963b934a5bd11cc8083b16_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "İklim zirvesi bağlamına uygun kent içi toplu taşıma ve raylı sistem temasını yansıtıyor.",
       "neden": "kesin ret: baska_sehir (milan)"
@@ -262188,7 +262173,6 @@
      {
       "id": "9536e24f9518a134",
       "url": "https://pixabay.com/get/g7a1e2a1a32294b6b03d251d91131df0721e0e3f6f69be3e6fa3e4e7c95c802ac5dc0ed4131d48ef1b5e3318451982e84ad613092fe1322c42a25cb0ff6ead018_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Genel bir şehir içi trafik ve toplu taşıma manzarası sunuyor, konuya dolaylı uyumlu.",
       "neden": "puan 6 < 7"
@@ -262196,7 +262180,6 @@
      {
       "id": "ea100bc310766c94",
       "url": "https://pixabay.com/get/g7e8640e363e8311c4d8eee71c728bba88c4d0630aa93c31cdb2320d42bdf8cce7366410518f3fe425f982a020290caf7df5897792d10893f5848f5cca4fa9da3_640.jpg",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Turistik ve kalabalık Asya sokağı havası veriyor, brief'teki iklim/ulaşım odağından uzak.",
       "neden": "puan 3 < 7; kesin ret: baska_sehir (hong kong)"
@@ -262204,7 +262187,6 @@
      {
       "id": "dd779e9e30eb10f7",
       "url": "https://pixabay.com/get/g8f2cd3cbb8c0f12dfd1a7965af0384c5b02029a19d4c76cb2fc6947f4b2587c75ce6f8778668eb4b31cdbb91a6ff2d1c164c5b20d076faf2ea282e53a708b9ee_640.jpg",
-      "kaynak": "pixabay",
       "puan": 8,
       "gerekce": "Şehir içi ulaşım altyapısını ve otobüsleri net bir şekilde gösteriyor.",
       "neden": "daha yüksek puanlı aday seçildi"
@@ -262212,7 +262194,6 @@
      {
       "id": "978a05ae0cafada6",
       "url": "https://pixabay.com/get/gef42ef5ff7ff6918151cb50d10df15ec1e45651064084fd52957480ff9eef37eba2649e301891a441b18f69072ab3d6df9bbab1351033c15688607217cd89e20_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Ulaşım temasına değiniyor ancak soyut bir kompozisyon sunuyor.",
       "neden": "puan 5 < 7"
@@ -262220,7 +262201,6 @@
      {
       "id": "8820614a52bd4d38",
       "url": "https://pixabay.com/get/gda675cc29d3073cf87414e9df31dcbd3580db636d27f8660f403290b1c7c4371132d745117db23f707291436e26480a07514bb879f1383e6c4e13b9a27796a07_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Toplu taşımayı vurguluyor ancak hareket bulanıklığı ve Londra tarzı görünüm dikkat çekiyor.",
       "neden": "puan 5 < 7; kesin ret: baska_sehir (london, londra)"
@@ -262228,7 +262208,6 @@
      {
       "id": "f5fbf2d61d882354",
       "url": "https://pixabay.com/get/gfe5d2b46ce898e689a1be2541a0a0082071479bf6514a1a9c80fd98df0eb0e910e65cd248f9f413bc2ee874096ebc7ac6975f0a470e5ed9ae1560cfd14e4ecb0_640.jpg",
-      "kaynak": "pixabay",
       "puan": 8,
       "gerekce": "Şehir içi ulaşım ve altyapı konusunu başarılı şekilde görselleştiriyor.",
       "neden": "daha yüksek puanlı aday seçildi"
@@ -262236,7 +262215,6 @@
      {
       "id": "4b092495b70b2f42",
       "url": "https://pixabay.com/get/g55170d58d58e03e9e76c48fa4b1620f10b27c8c7d9a96c0cfe9bc9a16d04257742fe7d778cfdfb72717aa16d3a58fb532f709bd240c4a4af5557110ccf88da7d_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Gece şehir içi raylı ulaşım atmosferini başarıyla yansıtıyor.",
       "neden": "daha yüksek puanlı aday seçildi"
@@ -262244,24 +262222,15 @@
      {
       "id": "3ff3519a941b251a",
       "url": "https://pixabay.com/get/g8609d2b10e0c45cb911a2f088c5873cfa99551475cdeff50917b7c33ddfc1ba5c0326302eb63e761dde62d096aff6a1e6859498ea5c6c0b4daa40b66fb62604e_640.jpg",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Turistik tatil ve gezi görsellerinden kaçınılması kuralını ihlal ediyor.",
       "neden": "puan 3 < 7; kesin ret: kacinilacak"
      }
     ],
-    "notlar": [
-     "kurum fotoğrafı araması yapılamadı: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-     "kurum fotoğrafı araması yapılamadı: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-     "kurum fotoğrafı araması yapılamadı: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-     "kurum fotoğrafı araması yapılamadı: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-     "Commons 'Bakü': 9 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "0ce402c293d7e338",
      "yerel_url": "/images/haber-gorsel/0ce402c293d7e338.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "İklim ve ulaşım ilişkisini doğrudan yansıtan modern elektrikli otobüsleri net biçimde gösteriyor.",
      "gorunen": "Şarj istasyonunda duran elektrikli otobüsler.",
@@ -263285,7 +263254,7 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-19T03:54:40+03:00",
+  "guncelleme": "2026-12-19T04:58:11+03:00",
   "islenen": 2166,
   "toplu_grup": 342,
   "tek_tek_grup": 1824,
