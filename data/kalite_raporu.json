@@ -1,28 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-09T11:06:20+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 5,
-   "kaynak": {
-    "pixabay": 2,
-    "kurum": 1
-   },
-   "ajans_kaynakli": [
-    {
-     "baslik": "Antalya Doğal Yaşam Parkı'nda hayvanlar için kış tedbirleri alındı",
-     "kaynak": "Anka Haber",
-     "url": "https://ankahaber.net/haber/antalya-buyuksehir-belediyesi-dogal-yasam-parki-nda-soguk-havaya-karsi-ozel-onlem-74f4100c"
-    }
-   ],
-   "ort_gorsel_puani": 8.67,
-   "islenen": 10
-  },
-  {
    "tarih": "2026-12-09T11:36:28+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -7011,25 +6989,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-19T11:28:21+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T18:31:47+03:00",
-   "baslik": "Atso başkanı Bahar'dan Altıntaş ve hal yasası açıklaması",
-   "dosya": "20261216-atso-baskani-bahardan-altintas-ve-hal-yasasi-aciklamasi-1a49b.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:22)"
-  },
-  {
-   "tarih": "2026-12-16T18:31:47+03:00",
-   "baslik": "Gazipaşa Belediyespor'dan hakem tepkisi",
-   "dosya": "20261216-gazipasa-belediyespordan-hakem-tepkisi-62942.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:53)"
-  },
   {
    "tarih": "2026-12-16T18:31:47+03:00",
    "baslik": "Kekova'daki 4 bin 700 yıllık batık Türkiye'nin en önemli ikinci keşfi seçildi",
@@ -12059,6 +12036,49 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 16:58)"
+  },
+  {
+   "tarih": "2026-12-19T11:28:50+03:00",
+   "baslik": "Manavgat'ta hastane bahçesinde kaza yapan sürücü not bıraktı",
+   "kaynak": "Saray Medya",
+   "kaynak_url": "https://www.saraymedya.com/haber/manavgat-ta-araca-carpan-surucu-notla-iletisim-birakti_336053/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261219-manavgatta-hastane-bahcesinde-kaza-yapan-surucu-not-birakti-58761.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "2f6e08b636fc2726",
+    "puan": 8,
+    "gerekce": "Otoparkta hafif temas/kaza ihtimalini ve araçları net şekilde gösteriyor, haberi iyi yansıtıyor.",
+    "gorunen": "Kapalı otoparkta birbirine çok yakın park etmiş iki otomobil",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-19T11:29:08+03:00",
+   "baslik": "Antalya'da doktor kardeşin şehit annesine yazdığı not duygulandırdı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/sehit-ogretmenin-doktor-kardesinden-sehit-annesine-duygulandiran-not-119556425",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261219-antalyada-doktor-kardesin-sehit-annesine-yazdigi-not-5d8bf.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
