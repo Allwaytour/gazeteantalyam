@@ -19,6 +19,7 @@ jobs:
         with:
           hugo-version: "0.140.2"
           extended: true
+      - run: pip install -q PyYAML playwright && python scripts/terimler.py
       - run: hugo --minify --printPathWarnings
       - name: Sayfaları denetle
         run: |
@@ -26,6 +27,9 @@ jobs:
           test -s public/haber-sitemap.xml
           test -s public/index.json
           if test -f tasarim/kontrol.py; then python3 tasarim/kontrol.py; fi
+      - name: Mobil ve masaüstü işlevlerini sına
+        if: always() && hashFiles('public/index.html') != ''
+        run: python3 tasarim/ekran_kontrol.py
       - name: Ana sayfa ve örnek haber için sıkıştırılmış HTML önizlemesi
         if: always() && hashFiles('public/index.html') != ''
         run: |
@@ -36,4 +40,7 @@ jobs:
           for num, path in enumerate(pages):
               for row in textwrap.wrap(base64.b64encode(gzip.compress(path.read_bytes())).decode(), 1200):
                   print("HUGO_PAGE_%d " % num + row)
+          for file in pathlib.Path(".").glob("*-[0-9]*.jpg"):
+              for row in textwrap.wrap(base64.b64encode(file.read_bytes()).decode(), 1200):
+                  print("HUGO_VIEW_%s " % file.stem + row)
           PY

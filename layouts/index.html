@@ -68,7 +68,7 @@
   <section class="ga-son" aria-label="Son Haberler">
     <header><h2><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>Son Haberler</h2><a href="{{ "haber/" | relURL }}">Tümü <span aria-hidden="true">↗</span></a></header>
     <ol>{{ range $akis }}
-      <li><a href="{{ .link }}"><time datetime="{{ .iso }}">{{ if eq (substr .iso 0 10) (now.Format "2006-01-02") }}{{ substr .iso 11 5 }}{{ else }}{{ substr .iso 8 2 }}.{{ substr .iso 5 2 }}{{ end }}</time><span>{{ .baslik }}</span></a></li>
+      <li><a href="{{ .link }}"><time datetime="{{ .iso }}">{{ substr .iso 11 5 }}{{ if ne (substr .iso 0 10) (now.Format "2006-01-02") }}<small>{{ substr .iso 8 2 }}.{{ substr .iso 5 2 }}</small>{{ end }}</time><span>{{ .baslik }}</span></a></li>
     {{ end }}</ol>
   </section>
 </div>
