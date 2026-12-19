@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-09T04:35:46+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-09T05:05:57+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7005,35 +6992,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-19T05:27:58+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T15:23:11+03:00",
-   "baslik": "Manavgat'taki güneş enerjisi santrali projesine tepki",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/manavgatta-628-milyonluk-projeye-tepki",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: artırın → artıran"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261216-manavgattaki-gunes-enerjisi-santrali-projesine-tepki-706b2.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "6a6377c73c339c98",
-    "puan": 8,
-    "gerekce": "Tarım arazileri üzerindeki güneş panellerini gösterdiği için haberin çevre ve arazi tartışması bağlamına çok uygun.",
-    "gorunen": "Yeşil arazi ve tarım alanları arasına kurulmuş güneş paneli tarlası",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-16T15:52:32+03:00",
    "baslik": "Yeni Parti Manavgat Kadın Kolları yönetimi tanıtıldı",
@@ -12120,6 +12094,14 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 08:28)"
+  },
+  {
+   "tarih": "2026-12-19T05:28:04+03:00",
+   "baslik": "Ali Adnan Kaya'dan Büşra Özdemir'in AK Parti'ye geçişine tepki",
+   "dosya": "20261218-ali-adnan-kayadan-busra-ozdemirin-ak-partiye-gecisine-tepki-acb19.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
