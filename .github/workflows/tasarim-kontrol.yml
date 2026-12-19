@@ -26,3 +26,14 @@ jobs:
           test -s public/haber-sitemap.xml
           test -s public/index.json
           if test -f tasarim/kontrol.py; then python3 tasarim/kontrol.py; fi
+      - name: Ana sayfa ve örnek haber için sıkıştırılmış HTML önizlemesi
+        if: always() && hashFiles('public/index.html') != ''
+        run: |
+          python3 - <<'PY'
+          import gzip, base64, pathlib, textwrap
+          root = pathlib.Path("public")
+          pages = [root / "index.html"] + list(root.glob("haber/20261218-milli-takim-yuzme-secmeleri-*/index.html"))
+          for num, path in enumerate(pages):
+              for row in textwrap.wrap(base64.b64encode(gzip.compress(path.read_bytes())).decode(), 1200):
+                  print("HUGO_PAGE_%d " % num + row)
+          PY

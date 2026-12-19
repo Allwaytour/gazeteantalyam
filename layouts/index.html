@@ -10,14 +10,15 @@
      spot boyutunda kompakt bir "öne çıkan" kutusunda yer alır (dev boş panel yok). */}}
 {{ $son := where $hepsi "ts" "ge" $sinir }}{{ if lt (len $son) 14 }}{{ $son = first 20 $hepsi }}{{ end }}
 {{ $sirali := slice }}
-{{ range $p := seq 51 -1 10 }}{{ range $son }}{{ if eq (add (mul .onem 10) (cond (ne .manset_duzen "") 1 0)) $p }}{{ $sirali = $sirali | append . }}{{ end }}{{ end }}{{ end }}
+{{/* Eşit önemde önce daha iyi eşleşen görsel, sonra yayın tarihi. */}}
+{{ $sirali = sort $son "manset_sira" "desc" }}
 {{/* Ana sayfada aynı fotoğraf iki kez görünmez: farklı habere aynı kare düşmüşse ikinci haberin kartında aynı konunun başka bir
      doğrulanmış karesi (alt) gösterilir; o da yoksa haberin tipografik görseli. */}}
 {{ $gg := slice }}
 {{ $slayt := slice }}{{ $mmetin := slice }}
 {{/* Manşette ve slaytta yalnızca fotoğraflı haberler yer alır (logo ya da başlık kartı fotoğraf sayılmaz); fotoğrafsız önemli haber
      manşet bloğunun altındaki "öne çıkan" metin kutusuna girer. */}}
-{{ range $sirali }}{{ if lt (len $slayt) 7 }}{{ $h := . }}
+{{ range $sirali }}{{ if lt (len $slayt) 5 }}{{ $h := . }}
   {{ if and $h.manset_duzen (not (in $gg (partial "gorsel-anahtar.html" $h.gorsel))) }}{{ $slayt = $slayt | append $h }}{{ $gg = $gg | append (partial "gorsel-anahtar.html" $h.gorsel) }}
   {{ else if and (lt (len $mmetin) 2) (ge .onem 4) (not $h.manset_duzen) }}{{ $mmetin = $mmetin | append . }}{{ end }}
 {{ end }}{{ end }}
@@ -25,8 +26,10 @@
 {{/* Slayt için son 6 saatte fotoğraflı haber yoksa son fotoğraflı haberler kullanılır */}}
 {{ if not $slayt }}{{ range $hepsi }}{{ if and (lt (len $slayt) 5) .manset_duzen (not (in $gg (partial "gorsel-anahtar.html" .gorsel))) }}{{ $slayt = $slayt | append . }}{{ $gg = $gg | append (partial "gorsel-anahtar.html" .gorsel) }}{{ end }}{{ end }}{{ end }}
 {{ range $slayt | append $mmetin }}{{ $kullanilan = $kullanilan | append .link }}{{ end }}
-{{ $yan := slice }}{{ range $sirali | append $hepsi }}{{ if and (lt (len $yan) 3) .yan_foto (not (in $kullanilan .link)) (not (in $gg (partial "gorsel-anahtar.html" .gorsel))) }}{{ $yan = $yan | append . }}{{ $kullanilan = $kullanilan | append .link }}{{ $gg = $gg | append (partial "gorsel-anahtar.html" .gorsel) }}{{ end }}{{ end }}
-{{ $one := slice }}{{ range $sirali | append $hepsi }}{{ if and (lt (len $one) 8) (not (in $kullanilan .link)) }}{{ $one = $one | append . }}{{ $kullanilan = $kullanilan | append .link }}{{ end }}{{ end }}
+{{/* Manşettekiler hariç en yeni altı başlık, güncelden eskiye. */}}
+{{ $akis := first 6 (where $hepsi "link" "not in" $kullanilan) }}
+{{ range $akis }}{{ $kullanilan = $kullanilan | append .link }}{{ end }}
+{{ $one := slice }}{{ range $sirali | append $hepsi }}{{ if and (lt (len $one) 4) (not (in $kullanilan .link)) }}{{ $one = $one | append . }}{{ $kullanilan = $kullanilan | append .link }}{{ end }}{{ end }}
 
 {{/* ===== BÖLÜMLER (her haber ana sayfada yalnızca bir kez) ===== */}}
 {{ $merkez := slice "Muratpaşa" "Kepez" "Konyaaltı" }}
@@ -39,47 +42,55 @@
 
 <h1 class="gizli">{{ site.Title }} – Antalya ve ilçelerinden son dakika haberleri</h1>
 
-{{ if $slayt }}<section class="ust-blok" aria-label="Manşet">
-  <div class="manset" data-slayt>
-    <div class="slayt-pencere">
-      <div class="slayt-ic">
-        {{ range $slayt }}{{ $h := . }}
-        {{ if eq $h.manset_duzen "kaplama" }}
-        <article class="slayt slayt-foto">
-          <a href="{{ $h.link }}">
-            {{ partial "gorsel.html" (merge $h (dict "buyuk" true "odak" $h.o_md "odak_m" $h.o_mm)) }}
-            <span class="slayt-yazi{{ if $h.tipo }} gizli{{ end }}"><span class="slayt-b">{{ $h.baslik }}</span></span>
-          </a>
-        </article>
-        {{ else }}
-        <article class="slayt slayt-yan">
-          <a href="{{ $h.link }}">
-            <span class="slayt-yazi">
-              <span class="hk-ust"><b>{{ $h.kategori }}</b>{{ with $h.ilce }}<span>{{ . }}</span>{{ end }}<time datetime="{{ $h.iso }}" data-zaman></time></span>
-              <span class="slayt-b">{{ $h.baslik }}</span>
-              {{ with $h.ozet }}<span class="slayt-o">{{ . | plainify | truncate 200 }}</span>{{ end }}
-            </span>
-            <span class="slayt-yan-g">{{ partial "gorsel.html" (merge $h (dict "buyuk" true "odak" $h.o_myd "odak_m" $h.o_mym)) }}</span>
-          </a>
-        </article>
-        {{ end }}
-        {{ end }}
-      </div>
-      <button class="slayt-ok sol" type="button" aria-label="Önceki manşet"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m15 5-7 7 7 7"/></svg></button>
-      <button class="slayt-ok sag" type="button" aria-label="Sonraki manşet"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m9 5 7 7-7 7"/></svg></button>
+{{ with $slayt }}
+<div class="ga-ust">
+  <section class="ga-manset" data-dizi aria-label="Manşetler" tabindex="0">
+    <div class="ga-sahneler" aria-live="polite">
+    {{ range $i, $h := . }}
+      <article class="ga-sahne{{ if eq .manset_duzen "yan" }} ga-portre{{ end }}" data-sayfa {{ if $i }}hidden{{ end }}>
+        <a href="{{ .link }}">
+          {{ partial "gorsel.html" (merge . (dict "buyuk" true "odak" (.o_md | default .o_myd) "odak_m" (.o_mm | default .o_mym) "yukle" (cond (eq $i 0) "eager" "lazy"))) }}
+          <div class="ga-ana">
+            <div class="ga-etiket"><b>{{ .kategori }}</b>{{ with .ilce }}<span>{{ . }}</span>{{ end }}<time datetime="{{ .iso }}" data-zaman>{{ substr .iso 11 5 }}</time></div>
+            <h2>{{ .baslik }}</h2>
+          </div>
+        </a>
+      </article>
+    {{ end }}
     </div>
-    <div class="slayt-nok">{{ range $i, $_ := $slayt }}<button type="button" aria-label="{{ add $i 1 }}. manşet">{{ add $i 1 }}</button>{{ end }}</div>
-  </div>
-  <div class="manset-yan">{{ range $yan }}{{ partial "yan-kart.html" . }}{{ end }}</div>
-</section>{{ end }}
-{{/* Reklam: manşet bloğunun altında, sabit oranlı alan (sayfa kaymaz) */}}
-{{ partial "reklam-banner.html" "ana" }}
+    {{ if gt (len .) 1 }}
+    <div class="ga-idare">
+      <div class="ga-cizgiler">{{ range $i, $h := . }}<button type="button" data-sec="{{ $i }}" aria-label="{{ add $i 1 }}. manşet" aria-pressed="{{ if $i }}false{{ else }}true{{ end }}"></button>{{ end }}</div>
+      <div class="ga-oklar">{{ partial "ga-oklar.html" . }}</div>
+    </div>
+    {{ end }}
+  </section>
+  <section class="ga-son" aria-label="Son Haberler">
+    <header><h2><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>Son Haberler</h2><a href="{{ "haber/" | relURL }}">Tümü <span aria-hidden="true">↗</span></a></header>
+    <ol>{{ range $akis }}
+      <li><a href="{{ .link }}"><time datetime="{{ .iso }}">{{ if eq (substr .iso 0 10) (now.Format "2006-01-02") }}{{ substr .iso 11 5 }}{{ else }}{{ substr .iso 8 2 }}.{{ substr .iso 5 2 }}{{ end }}</time><span>{{ .baslik }}</span></a></li>
+    {{ end }}</ol>
+  </section>
+</div>
+{{ end }}
 {{ with $mmetin }}
 <section class="one-metin" aria-label="Öne çıkan haberler">{{ range . }}
   <a class="one-metin-k" href="{{ .link }}"><span class="hk-ust"><b>{{ .kategori }}</b>{{ with .ilce }}<span>{{ . }}</span>{{ end }}<time datetime="{{ .iso }}" data-zaman></time></span>
     <span class="one-metin-b">{{ .baslik }}</span>{{ with .ozet }}<span class="one-metin-o">{{ . | plainify | truncate 200 }}</span>{{ end }}</a>{{ end }}
 </section>
 {{ end }}
+
+{{ partial "yazarlar-serit.html" . }}
+<section class="ga-kent" aria-labelledby="ga-kent-bas">
+  <h2 id="ga-kent-bas">Antalya’da bugün</h2>
+  <nav aria-label="Kent hizmetleri">
+    <a href="https://www.antalyaeo.org.tr/tr/nobetci-eczaneler" target="_blank" rel="noopener">Nöbetçi eczaneler</a>
+    <a href="https://www.asat.gov.tr/tr/kesintiler" target="_blank" rel="noopener">Su kesintileri</a>
+    <a href="https://kesinti.akdenizedas.com.tr/" target="_blank" rel="noopener">Elektrik kesintileri</a>
+    <a href="https://www.google.com/maps/@36.8969,30.7133,12z/data=!5m1!1e1" target="_blank" rel="noopener">Trafik haritası</a>
+    {{ with site.Data.site.instagram }}<a href="{{ strings.TrimSuffix "/" . }}/reels/" target="_blank" rel="noopener">{{ partial "ig-ikon.html" 16 }} Video haberler</a>{{ end }}
+  </nav>
+</section>
 
 {{/* Piyasalar + hava durumu */}}
 <section class="bilgi-sira" aria-label="Piyasalar ve hava durumu">
@@ -95,8 +106,8 @@
   </div>
 </section>
 
-{{ with $one }}<section class="izgara-4" aria-label="Öne çıkanlar">{{ range . }}{{ $h := . }}{{ if or .foto .foto_p }}{{ if in $gg (partial "gorsel-anahtar.html" .gorsel) }}{{ $a := "" }}{{ range .alt }}{{ if and (not $a) (not (in $gg (partial "gorsel-anahtar.html" .))) }}{{ $a = . }}{{ end }}{{ end }}{{ if $a }}{{ $h = merge . (dict "gorsel" $a "foto" true "foto_p" false "o_kart" "50% 50%") }}{{ $gg = $gg | append (partial "gorsel-anahtar.html" $a) }}{{ else }}{{ $h = merge . (dict "foto" false "foto_p" false) }}{{ end }}{{ else }}{{ $gg = $gg | append (partial "gorsel-anahtar.html" .gorsel) }}{{ end }}{{ end }}{{ partial "hk.html" (merge $h (dict "tip" "kart")) }}{{ end }}</section>{{ end }}
-
+{{ with $one }}<section class="bolum"><header class="bolum-bas"><h2>Öne Çıkanlar</h2></header><div class="izgara-4">{{ range . }}{{ $h := . }}{{ if or .foto .foto_p }}{{ if in $gg (partial "gorsel-anahtar.html" .gorsel) }}{{ $a := "" }}{{ range .alt }}{{ if and (not $a) (not (in $gg (partial "gorsel-anahtar.html" .))) }}{{ $a = . }}{{ end }}{{ end }}{{ if $a }}{{ $h = merge . (dict "gorsel" $a "foto" true "foto_p" false "o_kart" "50% 50%") }}{{ $gg = $gg | append (partial "gorsel-anahtar.html" $a) }}{{ else }}{{ $h = merge . (dict "foto" false "foto_p" false) }}{{ end }}{{ else }}{{ $gg = $gg | append (partial "gorsel-anahtar.html" .gorsel) }}{{ end }}{{ end }}{{ partial "hk.html" (merge $h (dict "tip" "kart")) }}{{ end }}</div></section>{{ end }}
+{{ partial "reklam-banner.html" "ana" }}
 
 {{/* Antalya Gündemi + kenar */}}
 <div class="duzen">
@@ -144,7 +155,7 @@
 </section>
 {{ end }}
 
-{{ partial "yazarlar-serit.html" . }}
+
 
 {{ partial "vitrin.html" "vitrin-genis" }}
 
@@ -152,7 +163,7 @@
 {{ $diger := slice }}{{ range $hepsi }}{{ if not (in $kullanilan .link) }}{{ $diger = $diger | append . }}{{ end }}{{ end }}
 {{ with $diger }}
 <section class="bolum" aria-labelledby="b-diger">
-  <header class="bolum-bas"><h2 id="b-diger">Son Haberler</h2></header>
+  <header class="bolum-bas"><h2 id="b-diger">Haber Arşivi</h2></header>
   <div class="saatli" data-sayfala="20">{{ range first 80 . }}<a class="liste-oge saatli-oge" href="{{ .link }}"><time datetime="{{ .iso }}" data-saat></time><span>{{ .baslik }}</span></a>{{ end }}</div>
   <button class="daha" type="button" data-daha hidden>Daha fazla haber</button>
 </section>

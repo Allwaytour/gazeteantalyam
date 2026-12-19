@@ -10,11 +10,18 @@
       <div class="meta">
         <span class="kaynak">{{ .Params.yazar | default site.Title }}</span>
         <span><time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}" data-tam>{{ .Date.Format "02.01.2006 15:04" }}</time></span>
+        <span>{{ .ReadingTime }} dk okuma</span>
         {{/* Son güncelleme: en yeni düzeltme notunun tarihi (Düzeltme Politikası) ya da ön bilgideki lastmod */}}
         {{ $guncel := .Lastmod }}{{ range .Params.duzeltmeler }}{{ with .tarih }}{{ $t := time . }}{{ if gt $t $guncel }}{{ $guncel = $t }}{{ end }}{{ end }}{{ end }}
         {{ if gt $guncel .Date }}<span>Son güncelleme: <time datetime="{{ $guncel.Format "2006-01-02T15:04:05Z07:00" }}" data-tam>{{ $guncel.Format "02.01.2006 15:04" }}</time></span>{{ end }}
       </div>
-      {{ partial "paylas.html" . }}
+      <div class="ga-islem">
+        <div class="ga-boy" role="group" aria-label="Yazı boyutu">
+          <button type="button" data-boy="-1" aria-label="Yazıyı küçült">A−</button>
+          <button type="button" data-boy="1" aria-label="Yazıyı büyüt">A+</button>
+        </div>
+        {{ partial "paylas.html" . }}
+      </div>
     </div>
   </div>
   <div class="izgara haber-izgara">
@@ -30,7 +37,7 @@
       {{/* Reklam ilk paragraftan sonra (başlıktan önce değil); etiketler yazının sonunda */}}
       {{ $ic := .Content }}{{ $rk := partial "reklam-banner.html" "haber" }}
       {{ if and $rk (in $ic "</p>") }}{{ $p := split $ic "</p>" }}{{ $ic = printf "%s</p>%s%s" (index $p 0) $rk (delimit (after 1 $p) "</p>") }}{{ else if $rk }}{{ $ic = printf "%s%s" $ic $rk }}{{ end }}
-      <div class="icerik">{{ $ic | safeHTML }}</div>
+      <div class="icerik" id="haber-metni">{{ $ic | safeHTML }}</div>
       {{ with .GetTerms "etiketler" }}<p class="haber-etiketler haber-etiketler-son"><span>Etiketler</span>{{ range . }}<a href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>{{ end }}</p>{{ end }}
       {{ with .Params.duzeltmeler }}<aside class="duzeltmeler" aria-label="Düzeltmeler">
         {{ range sort . "tarih" }}<p><b>Düzeltme{{ with .tarih }} (<time datetime="{{ (time .).Format "2006-01-02T15:04:05Z07:00" }}">{{ (time .).Format "02.01.2006" }}</time>){{ end }}:</b> {{ .not }}</p>{{ end }}
@@ -45,7 +52,7 @@
       {{ range where (where $hepsi "kategori" $kat) "link" "!=" .RelPermalink }}{{ if and (lt (len $yakin) 4) (not (in $gorulen .link)) }}{{ $yakin = $yakin | append . }}{{ $gorulen = $gorulen | append .link }}{{ end }}{{ end }}
       {{ with $yakin }}
       <section>
-        <h2 class="bolum-kucuk">{{ $kat }} haberleri</h2>
+        <h2 class="bolum-kucuk">İlgili Haberler</h2>
         <div class="kenar-kartlar">{{ range . }}{{ partial "hk.html" (merge . (dict "tip" "kart")) }}{{ end }}</div>
       </section>
       {{ end }}
