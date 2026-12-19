@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyanin-altin-portakalina-rakip-olmak-istiyor-trabzonda-altin-taka-odulleri-verildi/391745
 bekleme:
   ilk: '2026-12-19T16:07:04+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T22:07:04+03:00'
+  deneme: 2
+  sonraki: '2026-12-20T04:07:04+03:00'
   brief:
     ana_konu: Trabzon'da düzenlenen film festivalinin ödül töreni
     olmasi_gereken:
