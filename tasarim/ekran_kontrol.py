@@ -76,6 +76,46 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
         assert page.locator("[role=tabpanel]:visible").count() == 1
         page.goto(base)
         print("Etkileşimler doğrulandı", width)
+    page.set_viewport_size({"width":390,"height":880})
+    assert page.locator('.ga-sahne:visible img[fetchpriority=high]').count() == 1
+    assert not page.locator('#ig-galeri iframe').count()
+    page.locator('[data-galeri]').click()
+    assert page.locator('#ig-galeri iframe').count()
+    page.locator('[data-galeri]').click()
+    assert not page.locator('#ig-galeri iframe').count()
+    page.locator('[data-tema-sec]').click()
+    page.reload()
+    assert page.locator('html').get_attribute("data-tema") == "gece"
+    page.screenshot(path="gece-390.jpg",quality=80)
+    page.locator(".ga-sahne:visible a").click()
+    assert page.locator('[data-tema-sec]').get_attribute("aria-pressed") == "true"
+    page.locator('[data-tema-sec]').click()
+    article = page.locator("[data-kaydir]")
+    direct = "sol" if article.locator("[data-yon=sol]").count() else "sag"
+    url = article.locator("[data-yon="+direct+"]").get_attribute("href")
+    gesture = """(el, pos) => {
+        const fire = (name,x,y) => {
+            const t = new Touch({identifier:1,target:el,clientX:x,clientY:y});
+            el.dispatchEvent(new TouchEvent(name,{touches:name==='touchstart'?[t]:[],changedTouches:[t],bubbles:true}));
+        };
+        fire('touchstart',190,320);
+        fire('touchend',pos[0],pos[1]);
+    }"""
+    old = page.url
+    end = 55 if direct == "sol" else 330
+    article.evaluate(gesture,[end,610])
+    assert page.url == old
+    article.evaluate(gesture,[end,322])
+    page.wait_for_url("**"+url)
+    print("Gece modu, galeri ve haber kaydırma doğrulandı")
+    for path,selector in (("ilceler/konyaalti/",".ga-yerler"),("yazarlar/musa-simsek/",".yazar-profil"),("yazarlar/",".yazar-izgara")):
+        for width in (320,390,820,1280):
+            page.set_viewport_size({"width":width,"height":900})
+            page.goto(base+path)
+            page.locator(selector).wait_for()
+            assert page.evaluate("document.documentElement.scrollWidth") <= width, (path,width)
+            if width==390:
+                page.screenshot(path=path.strip("/").split("/")[-1]+"-390.jpg",quality=78)
     browser.close()
     server.shutdown()
     assert not errors, errors

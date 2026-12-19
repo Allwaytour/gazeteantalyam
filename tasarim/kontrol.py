@@ -34,7 +34,21 @@ assert 1 <= len(ana.sinif("ga-sahne")) <= 5
 assert len(ana.sinif("yazar-kart")) > 0
 assert json.loads(Path("public/index.json").read_text())
 haberler = [a["href"] for t,a in ana.tags if t=="a" and a.get("href","").startswith("/haber/") and a["href"]!="/haber/"]
-ornek = list(dict.fromkeys(haberler))[:14]
+ilceler = {a["href"] for t,a in ana.tags if t=="a" and a.get("href","").startswith("/ilceler/") and a["href"]!="/ilceler/"}
+assert len(ilceler) == 19, ilceler
+for link in ilceler:
+    sayfa = Sayfa(Path("public") / unquote(link.strip("/")) / "index.html")
+    sayfa.denetle()
+    assert sayfa.sinif("ga-yerler"), link
+print("İlçe sayfaları", len(ilceler))
+ornek = list(dict.fromkeys(haberler))
+for yol in sorted(Path("public/haber").glob("*/index.html"), reverse=True):
+    if len(ornek) >= 100:
+        break
+    if yol.parent.name.startswith("20") and ("ga-boy" in yol.read_text(encoding="utf-8")):
+        ornek.append("/haber/"+yol.parent.name+"/")
+        ornek = list(dict.fromkeys(unquote(x) for x in ornek))
+assert len(ornek) >= 100
 for link in ornek:
     sayfa = Sayfa(Path("public") / unquote(link.strip("/")) / "index.html")
     sayfa.denetle()

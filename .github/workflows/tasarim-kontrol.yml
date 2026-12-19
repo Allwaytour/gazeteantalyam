@@ -26,6 +26,11 @@ jobs:
           hugo-version: "0.140.2"
           extended: true
       - run: pip install -q PyYAML playwright && python scripts/terimler.py
+      - uses: actions/cache@v4
+        with:
+          path: resources/_gen/images
+          key: ga-hugo-01402-${{ github.run_id }}
+          restore-keys: ga-hugo-01402-
       - run: hugo --minify --printPathWarnings
       - name: Sayfaları denetle
         run: |
@@ -36,3 +41,19 @@ jobs:
       - name: Mobil ve masaüstü işlevlerini sına
         if: always() && hashFiles('public/index.html') != ''
         run: python3 tasarim/ekran_kontrol.py
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('*-*.jpg') != ''
+        with:
+          name: gazete-antalya-onizleme
+          path: "*-*.jpg"
+          retention-days: 14
+      - name: Önizleme karelerini denetle
+        if: always()
+        run: |
+          python - <<'PY'
+          import base64, pathlib, textwrap
+          for f in pathlib.Path('.').glob('*-[0-9]*.jpg'):
+              if f.stem in ('ana-390','gece-390','konyaalti-390','musa-simsek-390','ana-1280'):
+                  for line in textwrap.wrap(base64.b64encode(f.read_bytes()).decode(), 1100):
+                      print("GA_VIEW_"+f.stem+" "+line)
+          PY

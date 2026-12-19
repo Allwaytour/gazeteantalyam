@@ -26,7 +26,7 @@ def envanter():
         resim = v.get("gorsel") or ""
         if resim.startswith(g.WEB) and Path("static" + resim).is_file():
             if not yerel:
-                print("Alanlar", sorted(v), "Seçim", sec)
+                print("Alanlar", sorted(v))
             yerel.add(resim)
             durum[(sec.get("surum"), sec.get("durum"), sec.get("tur"))] += 1
     print("Yerel dosya", len(yerel), "durum", durum, "Reels", sorted(reels)[:20])
@@ -34,19 +34,20 @@ def envanter():
 def tara():
     # Ön eleme. Eşleşme anında tam lisans şablonları ve görüntü tekrar incelenir.
     sonuc = {}
+    sorun = 0
     with requests.Session() as oturum:
         oturum.headers["User-Agent"] = g.UA
-        for bolge in ["Antalya", "Alanya", "Manavgat", "Kaleiçi", "Konyaaltı", "Kaş Antalya",
+        for bolge in ["Alanya", "Manavgat", "Kaleiçi", "Konyaaltı", "Kaş Antalya",
                       "Kemer Antalya", "Perge", "Aspendos", "Demre", "Side Antalya",
                       "Patara", "Finike", "Kumluca", "Gazipaşa", "Serik Antalya", "Elmalı Antalya",
                       "Antalya Airport", "Devlet Bahçeli", "Hakan Fidan", "Mansur Yavaş", "Ümit Özdağ",
-                      "Muhittin Böcek", "Ümit Uysal", "Antalya Büyükşehir Belediyesi"]:
+                      "Muhittin Böcek", "Ümit Uysal", "Antalya Büyükşehir Belediyesi", "Antalya"]:
             for sayfa in range(5 if bolge == "Antalya" else 1):
                 q = dict(action="query", generator="search", gsrnamespace=6, gsrlimit=50,
                          gsroffset=sayfa*50, gsrsearch=bolge+" filetype:bitmap hastemplate:cc-zero",
                          prop="imageinfo", iiprop="size|mime|sha1|extmetadata",
                          iiextmetadatafilter="LicenseShortName|AttributionRequired")
-                time.sleep(1.5)
+                time.sleep(2.5)
                 try:
                     j = g._cm(oturum, q)
                     if j.get("error", {}).get("code") == "cirrussearch-too-busy-error":
@@ -54,7 +55,10 @@ def tara():
                         j = g._cm(oturum, q)
                     if "error" in j:
                         print("API", j["error"].get("code"))
-                        return sonuc
+                        sorun += 1
+                        if sorun >= 3:
+                            return sonuc
+                        break
                 except (requests.RequestException, ValueError) as hata:
                     print("Tarama durdu", type(hata).__name__)
                     return sonuc
