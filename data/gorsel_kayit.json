@@ -1,80 +1,5 @@
 [
  {
-  "tarih": "2026-12-15T13:53:04+03:00",
-  "haber": "20261215-alanyada-milyonluk-muz-bahcesi-icradan-satisa-cikariliyor-e51a5.md",
-  "baslik": "Alanya'da milyonluk muz bahçesi icradan satışa çıkarılıyor",
-  "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "e46b5d59b0f77b38",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-manavgattaki-ureticilerden-itha)"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-15T13:54:28+03:00",
-  "haber": "20261215-alanya-2027-iskandinav-turizm-pazarinda-yuzde-68-7-payla-ilk-a9697.md",
-  "baslik": "Alanya, 2027 iskandinav turizm pazarında yüzde 68,7 payla ilk sırada yer aldı",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "232a1f67f003ec39",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-dertour-2027-yaz-sezonunda-alan)"
-   },
-   {
-    "id": "83af9f6ac75b27e8",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261208-manavgata-yeni-otel-projesi-ici)"
-   },
-   {
-    "id": "eba16475d16bff7a",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanya-belediyesi-yerel-el-sana)"
-   },
-   {
-    "id": "7010d5d3972d1984",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261123-antalyada-uc-otel-kapasitesini-)"
-   },
-   {
-    "id": "3ca707a5542e2358",
-    "puan": 4,
-    "neden": "puan 4 < 7; kesin ret: baska_sehir"
-   },
-   {
-    "id": "ccda38def9e66c1f",
-    "puan": 3,
-    "neden": "puan 3 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (santorini)"
-   },
-   {
-    "id": "ac236e59681449c1",
-    "puan": 2,
-    "neden": "puan 2 < 7"
-   },
-   {
-    "id": "51a7ca703e68e250",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: baska_sehir (istanbul, galata)"
-   },
-   {
-    "id": "0754983b30ba662e",
-    "puan": 0,
-    "neden": "puan 0 < 7; kesin ret: kacinilacak"
-   },
-   {
-    "id": "efe942e250423c75",
-    "puan": 2,
-    "neden": "puan 2 < 7"
-   }
-  ]
- },
- {
   "tarih": "2026-12-15T13:54:46+03:00",
   "haber": "20261215-akseki-belediyesi-muhendis-alacak-basvurular-aralik-ayinda-2821b.md",
   "baslik": "Akseki Belediyesi mühendis alacak: Başvurular aralık ayında başlıyor",
@@ -32885,6 +32810,121 @@
     "id": "8b85e62e66b9ce7a",
     "puan": 2,
     "neden": "puan 2 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-19T07:28:19+03:00",
+  "haber": "20261218-kepez-belediyesi-operasyonunda-bir-tahliye-ve-yeni-gozalti-6092d.md",
+  "baslik": "Kepez Belediyesi operasyonunda bir tahliye ve yeni gözaltı",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "f0e21a2648a34ec5",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: kacinilacak"
+   },
+   {
+    "id": "88a82716d41ccccb",
+    "puan": 4,
+    "neden": "puan 4 < 7; kesin ret: baska_sehir (istanbul)"
+   },
+   {
+    "id": "4aba22b8ade06a15",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: yabanci_polis"
+   },
+   {
+    "id": "7a2758a938494870",
+    "puan": 0,
+    "neden": "puan 0 < 7"
+   },
+   {
+    "id": "5e6fe1e7b16558a1",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: kacinilacak"
+   },
+   {
+    "id": "5b0ff9742e1d9c1b",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: baska_sehir (istanbul)"
+   },
+   {
+    "id": "094c816142e4a599",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: yabanci_polis"
+   },
+   {
+    "id": "5128112befd160ad",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: baska_sehir (istanbul)"
+   },
+   {
+    "id": "8154e0cb39d86e09",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: yabanci_polis; güncel haberde eski/arşiv fotoğrafı"
+   },
+   {
+    "id": "c4ce3c853c128ec0",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: baska_sehir (istanbul)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-19T07:28:25+03:00",
+  "haber": "20261219-rusyadaki-hakimlik-gorevini-birakip-antalyada-avukat-ve-ef25c.md",
+  "baslik": "Rusya'daki hakimlik görevini bırakıp Antalya'da avukat ve solist oldu",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 9,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "9edb7ab9007f7e83",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261130-magnesia-acapella-korosu-antaly)"
+   },
+   {
+    "id": "8b8c5e0dd0b05342",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-demre-noel-baba-festivali-arali)"
+   },
+   {
+    "id": "5f8aa3c09ed8304a",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "6d8d9ccc17016e30",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "28642d7bea18c31f",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "e9dc76d1d6574088",
+    "puan": 3,
+    "neden": "puan 3 < 7; kesin ret: celiski"
+   },
+   {
+    "id": "4648a83226d95544",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "d4bfcf0610f0ad1b",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "c37856df940f7478",
+    "puan": 0,
+    "neden": "puan 0 < 7"
    }
   ]
  }

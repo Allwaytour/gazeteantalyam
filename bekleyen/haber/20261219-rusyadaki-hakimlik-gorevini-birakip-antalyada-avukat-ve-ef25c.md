@@ -42,8 +42,8 @@ kaynak: Akdeniz Gazetesi
 kaynak_url: https://www.akdenizgazetesi.com/rusyada-hakimdi-antalyada-solist-oldu
 bekleme:
   ilk: '2026-12-19T04:58:21+03:00'
-  deneme: 0
-  sonraki: '2026-12-19T06:58:21+03:00'
+  deneme: 1
+  sonraki: '2026-12-19T10:58:21+03:00'
   brief:
     ana_konu: Avukat Anastasia Kolpashchikova'nın Türk sanat müziği korosunda solistlik yapması
     olmasi_gereken:
