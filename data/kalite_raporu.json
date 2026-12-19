@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-09T16:37:01+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-09T17:07:04+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6985,33 +6970,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-19T17:29:05+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T22:24:19+03:00",
-   "baslik": "Antalya kış turizminde 10 ay hedefi için ortak kampanya çağrısı",
-   "dosya": "20261216-antalya-kis-turizminde-10-ay-hedefi-icin-ortak-kampanya-57214.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:23)"
-  },
-  {
-   "tarih": "2026-12-16T22:24:19+03:00",
-   "baslik": "Konyaaltı'nda Yörük kültürünü yaşatan müze kapılarını açtı",
-   "dosya": "20261216-konyaaltinda-yoruk-kulturunu-yasatan-muze-kapilarini-acti-d6027.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:22)"
-  },
-  {
-   "tarih": "2026-12-16T22:24:19+03:00",
-   "baslik": "Manisa Futbol Kulübü yeni yıla galibiyetle girmeyi hedefliyor",
-   "dosya": "20261216-manisa-futbol-kulubu-yeni-yila-galibiyetle-girmeyi-d1bb5.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:23)"
-  },
   {
    "tarih": "2026-12-16T22:53:02+03:00",
    "baslik": "Antalya'nın unutulmayan sokak lezzeti: Tirmis",
@@ -12040,6 +12016,41 @@
    "baslik": "Rusya'daki hakimlik görevini bırakıp Antalya'da avukat ve solist oldu",
    "dosya": "20261219-rusyadaki-hakimlik-gorevini-birakip-antalyada-avukat-ve-ef25c.md",
    "deneme": 3,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-19T17:29:21+03:00",
+   "baslik": "Manavgat'ta kurulan yeni yıl pazarı renkli görüntülerle açıldı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/manavgat/manavgat-yeni-yil-pazari-kapilarini-acti-sidede-renkli-goruntuler/391755",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261219-manavgatta-kurulan-yeni-yil-pazari-renkli-goruntulerle-2c0e2.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-19T17:29:48+03:00",
+   "baslik": "Antalya'da doktor kardeşin şehit annesine yazdığı not duygulandırdı",
+   "dosya": "20261219-antalyada-doktor-kardesin-sehit-annesine-yazdigi-not-5d8bf.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:29)"
+  },
+  {
+   "tarih": "2026-12-19T17:29:48+03:00",
+   "baslik": "Kemer Belediyesi Kent Orkestrası üyeleri motivasyon yemeğinde buluştu",
+   "dosya": "20261219-kemer-belediyesi-kent-orkestrasi-uyeleri-motivasyon-85a2b.md",
+   "deneme": 1,
    "sonuc": "seçildi (7/10, pixabay)",
    "durum": "yayinlandi"
   }

@@ -41,8 +41,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/sehit-ogretmenin-doktor-kardesinden-sehit-annesine-duygulandiran-not-119556425
 bekleme:
   ilk: '2026-12-19T11:29:13+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T17:29:13+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T23:29:13+03:00'
   brief:
     ana_konu: Antalya'da bir doktorun şehit annesi için hasta kaydına yazdığı notun duyulması.
     olmasi_gereken:
