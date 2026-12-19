@@ -1,65 +1,5 @@
 [
  {
-  "tarih": "2026-12-16T00:51:12+03:00",
-  "haber": "20261215-milletvekili-kilictan-tarim-sektorunde-liyakat-cagrisi-8746d.md",
-  "baslik": "Milletvekili Kılıç'tan tarım sektöründe liyakat çağrısı",
-  "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "916e01d2c0f74f45",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261117-antalyada-duzenlenen-cop31de-ik)"
-   },
-   {
-    "id": "42d6864bdc0b7d1e",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/ga6a751e0351a506bd7a4b9680f60da111f1c"
-   },
-   {
-    "id": "28c77a79dd500316",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g992bfd3a38ab6a2f3e82e6f66271679a4c01"
-   },
-   {
-    "id": "d56a8a660bc1c86d",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g21da1c288681971f0729807014e75f31a53c"
-   },
-   {
-    "id": "098a2063e03c0a6f",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gbf90dfbd5e90c21b747ba6c12a6f49514e36"
-   },
-   {
-    "id": "fcb0f724413cf6c7",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gc9c0e46aa78a2394c44cbe51068365206d02"
-   },
-   {
-    "id": "184c4979623233fa",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gd423fd962495abd13526146b27b82db41315"
-   },
-   {
-    "id": "746f180dc9d156de",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g77d466bdb9cc61ff81a10c1c01c86f1ba1f8"
-   },
-   {
-    "id": "1ac93c6e959767d2",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gccc0487ae07e3ee20995336eaeebc19cd734"
-   },
-   {
-    "id": "fe51d4753cf9ca8d",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g9fc990d2a1a2ef019d1b1febb5a415f24aef"
-   }
-  ]
- },
- {
   "tarih": "2026-12-16T00:51:15+03:00",
   "haber": "20261215-turizmin-gorunmeyen-kahramanlari-antalyada-zirvede-bulusuyor-34a50.md",
   "baslik": "Turizmin görünmeyen kahramanları Antalya'da zirvede buluşuyor",
@@ -32722,6 +32662,66 @@
     "id": "5c89839002fdfcc5",
     "puan": null,
     "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gbed159b4050f71c196f3938d492dffd1d7ed"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-20T01:59:48+03:00",
+  "haber": "20261219-milletvekili-aridan-esnafin-vergi-yuku-tepkisi-d7665.md",
+  "baslik": "Milletvekili Arı'dan esnafın vergi yükü tepkisi",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "86c21fb08d940e0a",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261218-antalya-ak-partide-hareketli-gu)"
+   },
+   {
+    "id": "28c77a79dd500316",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: yanlis_kisi, yabanci_bayrak; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "42d6864bdc0b7d1e",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: baska_sehir, yabanci_kurum; kesin ret: baska_sehir (budapeste, budapest)"
+   },
+   {
+    "id": "098a2063e03c0a6f",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: yanlis_kisi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "d56a8a660bc1c86d",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: baska_sehir, yabanci_kurum; kesin ret: baska_sehir (budapeste, budapest)"
+   },
+   {
+    "id": "4f054a799fb68b78",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: yanlis_kisi, yabanci_bayrak, yabanci_kurum; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "fcb0f724413cf6c7",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: baska_sehir, yabanci_kurum; kesin ret: baska_sehir (budapeste)"
+   },
+   {
+    "id": "746f180dc9d156de",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: baska_sehir, yabanci_kurum; kesin ret: baska_sehir (budapest)"
+   },
+   {
+    "id": "c775575e347d041f",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: yanlis_kisi, yabanci_kurum; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "41ea778249769ca1",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: baska_sehir, yabanci_kurum; kesin ret: baska_sehir (budapest)"
    }
   ]
  }
