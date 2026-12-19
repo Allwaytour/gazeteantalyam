@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/ak-parti-muratpasada-perde-arkasi-ortaya-cikti-tuncay-hayta-sureci-anlatti/391725
 bekleme:
   ilk: '2026-12-19T13:05:26+03:00'
-  deneme: 0
-  sonraki: '2026-12-19T15:05:26+03:00'
+  deneme: 1
+  sonraki: '2026-12-19T19:05:26+03:00'
   brief:
     ana_konu: AK Parti Muratpaşa İlçe Başkanı Tuncay Hayta'nın parti içi yönetim süreciyle ilgili açıklamaları.
     olmasi_gereken:

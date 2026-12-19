@@ -2,8 +2,6 @@
 title: Antalya kruvaziyer turizminde ivme kazandı
 date: '2026-12-19T12:53:28+03:00'
 ozet: Türkiye genelinde kruvaziyer turizmi daralırken Antalya limanlarındaki yolcu sayısı önemli bir artış kaydetti.
-gorsel: /images/kategori/turizm.png
-gorsel_kredi: ''
 kategoriler:
 - Turizm
 ilceler: []
@@ -12,24 +10,31 @@ gorsel_sinif: kruvaziyer
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Kuşadası limanında demirli büyük bir kruvaziyer gemisi ve sahil.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Türkiye''de bir limanda kruvaziyer gemisini net şekilde gösteriyor, genel turizm bağlamına uygun.'
+  surum: b2
   konu_imza: 84af2d6763b7
-  gorsel_url: /images/kategori/turizm.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/0fcb75f611665711.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Türkiye'de bir limanda kruvaziyer gemisini net şekilde gösteriyor, genel turizm bağlamına uygun.
+    tarih: '2026-12-19T15:31:20+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -37,31 +42,9 @@ otomatik: true
 yz: true
 kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/kruvaziyerde-kusadasi-ve-istanbul-kaybetti-antalya-zirveye-kostu/391728
-bekleme:
-  ilk: '2026-12-19T13:00:25+03:00'
-  deneme: 0
-  sonraki: '2026-12-19T15:00:25+03:00'
-  brief:
-    ana_konu: Antalya limanlarında kruvaziyer turizminin yükselişe geçmesi
-    olmasi_gereken:
-    - kruvaziyer gemisi
-    - liman
-    varliklar:
-    - ad: Antalya
-      tur: mekan
-    kacinilacaklar:
-    - kapalı alan
-    - ilgisiz taşıtlar
-    sorgular_en:
-    - cruise ship port Antalya
-    - cruise tourism Turkey
-    sorgular_tr:
-    - kruvaziyer gemisi liman
-    - Antalya limanı kruvaziyer
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-  kaynak_ts: 1797674008
+gorsel: /images/haber-gorsel/0fcb75f611665711.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Türkiye genelinde kruvaziyer turizminde genel bir düşüş görülürken, Antalya limanları hareketli bir dönem geçirdi. Ülkenin en büyük 7. kruvaziyer limanı konumundaki Antalya'da, yılın ilk 11 aylık döneminde yolcu sayısı geçen yıla kıyasla yüzde 112,8 oranında artış göstererek 42 bin 644 kişiye ulaştı.
 
