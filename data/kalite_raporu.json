@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-09T04:05:47+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-09T04:35:46+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7005,112 +6992,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-19T04:57:47+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 3,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T14:54:21+03:00",
-   "baslik": "Gazipaşa'da yeni yıl pazarı heyecanı başlıyor",
-   "kaynak": "www.alanyagazetesi.com.tr",
-   "kaynak_url": "https://www.alanyagazetesi.com.tr/foto-galeri/gazipasa-da-yeni-yil-coskusu-basliyor_123",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261216-gazipasada-yeni-yil-pazari-heyecani-basliyor-7517e.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "7dce1d7586883881",
-    "puan": 8,
-    "gerekce": "Yeni yıl pazarı kalabalığını ve stantları başarılı şekilde gösteriyor.",
-    "gorunen": "Kabalık yeni yıl pazarı ve aydınlatmalar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-16T14:54:56+03:00",
-   "baslik": "BİK Bölge Müdürü uluçamlıbel'den Jandarma Komutanı Bekmez'e ziyaret",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/bik-bolge-muduru-ulucamlibelden-jandarma-komutani-bekmeze-ziyaret",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi",
-     "başlık cümle düzenine getirildi: BİK Bölge Müdürü Uluçamlıbel'den Jandarma Komutanı Bekmez'e ziyaret → BİK Bölge Müdürü uluçamlıbel'den Jandarma Komutanı Bekmez'e ziyaret"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261216-bik-bolge-muduru-ulucamlibelden-jandarma-komutani-bekmeze-646bd.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-16T14:56:45+03:00",
-   "baslik": "Anex, Rusya'nın 14 şehrinden Antalya'ya turist getirecek",
-   "kaynak": "Turizm Aktüel",
-   "kaynak_url": "https://www.turizmaktuel.com/haber/anex-rusya-nin-14-sehrinden-antalya-ya-turist-getirecek",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: ANEX → Anex",
-     "spot: ANEX → Anex",
-     "metin: ANEX → Anex",
-     "metin: ANEX → Anex",
-     "etiket: ANEX → Anex"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261216-anex-rusyanin-14-sehrinden-antalyaya-turist-getirecek-b73d7.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "6d2fd2077a057978",
-    "puan": 8,
-    "gerekce": "Uçak ve havalimanı brief şartlarını net şekilde karşılar, turizm ve uçuş programı haberine uygundur.",
-    "gorunen": "Gece vakti havalimanı pistinde duran büyük bir kargo uçağı",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-16T14:57:03+03:00",
-   "baslik": "Antalyaspor'da kulübe ihtarname gönderen futbolcu sayısı 15'e ulaştı",
-   "dosya": "20261216-antalyasporda-kulube-ihtarname-gonderen-futbolcu-sayisi-15e-4dc1f.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:52)"
-  },
-  {
-   "tarih": "2026-12-16T15:22:25+03:00",
-   "baslik": "Antalyaspor maçının biletleri satışa sunuldu",
-   "kaynak": "Batman Rehber Gazetesi",
-   "kaynak_url": "https://batmanrehbergazetesi.com/batman-petrolspor-antalyaspor-macinin-biletleri-satisa-cikti-iste-fiyatlar",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261216-antalyaspor-macinin-biletleri-satisa-sunuldu-f6354.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-16T15:23:11+03:00",
    "baslik": "Manavgat'taki güneş enerjisi santrali projesine tepki",
@@ -12172,6 +12069,57 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 09:58)"
+  },
+  {
+   "tarih": "2026-12-19T04:58:06+03:00",
+   "baslik": "Rusya'daki hakimlik görevini bırakıp Antalya'da avukat ve solist oldu",
+   "kaynak": "Akdeniz Gazetesi",
+   "kaynak_url": "https://www.akdenizgazetesi.com/rusyada-hakimdi-antalyada-solist-oldu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261219-rusyadaki-hakimlik-gorevini-birakip-antalyada-avukat-ve-ef25c.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-19T04:58:32+03:00",
+   "baslik": "Antalya 3. İdare Mahkemesi'nden eğitimciye verilen cezaya iptal kararı",
+   "dosya": "20261218-antalya-3-idare-mahkemesinden-egitimciye-verilen-cezaya-e13fd.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-19T04:58:32+03:00",
+   "baslik": "Antalya'da verilen disiplin cezası mahkeme tarafından iptal edildi",
+   "dosya": "20261218-antalyada-verilen-disiplin-cezasi-mahkeme-tarafindan-iptal-bceb4.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-19T04:58:32+03:00",
+   "baslik": "Döşemealtı'nda kapıya çarpan motosikletin üzerindeki iki kişi yara almadı",
+   "dosya": "20261218-dosemealtinda-kapiya-carpan-motosikletin-uzerindeki-iki-kisi-fcb2b.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-19T04:58:32+03:00",
+   "baslik": "Antalya tarımda liderliğini korumayı hedefliyor",
+   "dosya": "20261219-antalya-tarimda-liderligini-korumayi-hedefliyor-c0607.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:28)"
   }
  ]
 }
