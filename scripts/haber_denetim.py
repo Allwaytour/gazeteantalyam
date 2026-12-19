@@ -13,7 +13,7 @@ from pathlib import Path
 import yaml
 
 from gorsel_yerel import ILCELER, duz, gecer
-from haber_dili import atif, bicim, iyilestir, kalem_kontrol, konu_notu
+from haber_dili import KONUSAN, atif, bicim, iyilestir, kalem_kontrol, konu_notu
 
 AYLAR = "ocak şubat mart nisan mayıs haziran temmuz ağustos eylül ekim kasım aralık".split()
 AY = "|".join(AYLAR)
@@ -107,9 +107,13 @@ def normal(s):
             return m.group()
         return f"{d} {AYLAR[a-1]} {y}"
     s = re.sub(r"\b(\d{1,2})[./-](\d{1,2})[./-]((?:19|20)\d{2})\b", tarih, s)
+    # 17–20 Aralık 2026 hem 17 Aralık hem de 20 Aralık için kanıttır.
+    s = re.sub(rf"\b(\d{{1,2}})\s*[-–—]\s*(\d{{1,2}})\s+((?:{AY})\b(?:\s+(?:19|20)\d{{2}}\b)?)",
+               r"\1 \3 - \2 \3", s)
     s = re.sub(r"\b(\d{1,2})[.:](\d{2})\b", r"\1:\2", s)
     s = re.sub(r"(?<=\d)\.(?=\d{3}(?:\D|$))", "", s)
     s = re.sub(r"\byüzde\s*", "%", s)
+    s = re.sub(r"\ben az yarısı(?:nın|na|nı|nda|ndan)?\b", "en az %50", s)
     s = re.sub(r"\s+", " ", s)
     return SAYISAL.sub(_katla_sayi, s)
 
@@ -153,6 +157,7 @@ def denetle(alanlar, kaynak, ilce="", esler=None):
             break
     kd = duz(kaynak)
     for ad in ILCELER:
+        # Yalnız sınıflandırma etiketinde geçen ilçe, metinden bağımsız ele alınır.
         bulunan = ilce_var(ad, kaynak, esler)
         if not bulunan and (duz(ad) == duz(ilce) or
                 re.search(r"\b"+re.escape(ad)+r"(?:['’](?:da|de|ta|te|dan|den|nın|nin)| ilçesi)", metin)):
@@ -184,10 +189,26 @@ def benzer_metin(a, b):
     x, y = diziler(a), diziler(b)
     return min(len(x),len(y)) >= 15 and len(x & y)/len(x | y) >= .69
 
+def oneri_imza(giris):
+    """Farklı başlıklarla sunulan aynı tutarlı öneri. Yeni kararlar ayrıdır."""
+    metin = duz(giris)
+    if not re.search(r"\b(?:onerd\w*|oneris\w*|istedi|talep etti|cagrisinda|olmali\w*|olmasi gerektig\w*)\b",metin):
+        return None
+    if re.search(r"\b(?:onay\w*|aciklandi|kabul\w*|yururlu\w*|redd\w*|kararlastir\w*|tepki\w*|uygula\w*|yanit\w*|cevap\w*)\b",metin):
+        return None
+    kisiler = {duz(m[1]) for m in KONUSAN.finditer(giris)}
+    para = {(n,b) for n,b in birimler(normal(giris)) if b in {"tl","usd","eur"}}
+    konu = {k for k in ("asgari ucret","emekli aylig","kira desteg","ulasim ucret","taksi tarif",
+                         "ogrenci burs","ithalat vergi","ek vergi") if k in metin}
+    if len(kisiler)==len(para)==len(konu)==1:
+        return (next(iter(kisiler)),next(iter(para)),next(iter(konu)))
+
+
 def tekrar(v, govde, klasorler):
     gun = date.fromisoformat(str(v["date"])[:10])
     sinir = (gun - timedelta(days=3)).strftime("%Y%m%d")
     bas = v["title"] + " " + str(v.get("ozet") or "")
+    imza = oneri_imza(bas)
     for klasor in klasorler:
         for yol in Path(klasor).glob("*.md"):
             if yol.name[:8] < sinir:
@@ -200,6 +221,8 @@ def tekrar(v, govde, klasorler):
                 once = eski["title"] + " " + str(eski.get("ozet") or "")
             except (OSError, KeyError, ValueError, TypeError, AttributeError, yaml.YAMLError):
                 continue
+            if imza and str(eski["date"])[:10]==gun.isoformat() and oneri_imza(once)==imza:
+                return True
             if (v.get("kaynak_url") and v["kaynak_url"] == eski.get("kaynak_url") and not yeniden(bas,once)
                     and duz(eski["title"]) == duz(v["title"])) or benzer_metin(govde,yazi):
                 return True

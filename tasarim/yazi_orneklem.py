@@ -30,6 +30,18 @@ UA = "GazeteAntalyaBot/1.0 (+https://www.gazeteantalyam.com/)"
 def temiz(v, metin):
     return dict(baslik=v["title"], spot=v.get("ozet", ""), metin=metin)
 
+def ornekler():
+    s = Path(__file__).with_name("yazi_ornekleri.md").read_text(encoding="utf-8")
+    out = {}
+    for parca in s.split("\n## ")[1:]:
+        b,spot,govde = parca.strip().split("\n\n", 2)
+        metin, son = govde.rsplit("\n\n", 1)
+        url = son.split("](",1)[1].rstrip(")")
+        out[url] = dict(baslik=b.strip(), spot=spot.strip("*"), metin=metin)
+    assert len(out)==3
+    return out
+
+
 def incele(veriler):
     genel = Counter()
     tekrarlanan = Counter()
@@ -53,6 +65,11 @@ def incele(veriler):
         uyari.update(set(say))
         if say:
             print("YAZI",ad," | ".join(say)[:155])
+    imzalar = [(ad,hd.oneri_imza(v["title"]+" "+v.get("ozet",""))) for ad,v,_ in veriler]
+    for i, (ad, imza) in enumerate(imzalar):
+        for diger, oneri in imzalar[:i]:
+            if ad[:8]==diger[:8] and imza and imza==oneri:
+                print("AYNI ÖNERİ",ad,diger)
     print("Arşiv",len(veriler),veriler[-1][1]["date"],veriler[0][1]["date"])
     print("Gözlemler",dict(genel))
     print("Dil uyarıları",dict(uyari))
@@ -77,6 +94,7 @@ def karsilastir(veriler):
     import trafilatura
     # Üç bilinen yazı karşılaştırılabilir örnek kümesinde kalsın.
     veriler=sorted(veriler,key=lambda x:0 if x[0].endswith(("d15d0.md","f94ce.md","b3e7a.md")) else 1)
+    ornek = ornekler()
     ziyaret = Counter()
     sonuc = Counter()
     with requests.Session() as s:
@@ -100,7 +118,7 @@ def karsilastir(veriler):
                 veri = trafilatura.bare_extraction(ham, include_comments=False,include_tables=False,
                                                  with_metadata=True, favor_precision=True)
                 baslik = (getattr(veri,"title","") or "")[:250]
-                govde = (getattr(veri,"text","") or "")[:7000]
+                govde = h.kaynak_ayikla(ham)
                 if len(govde)<400 or len(h.kelimeler(metin)&h.kelimeler(govde))<7:
                     raise ValueError("gövde yetersiz")
             except (requests.RequestException,ValueError) as e:
@@ -114,6 +132,11 @@ def karsilastir(veriler):
             if u:
                 sonuc["uyarı içeren"]+=1
             print("KONTROL",ad,len(govde),u)
+            if url in ornek:
+                y = hd.denetle(ornek[url],kaynak)
+                print("ÖRNEK",ad, y)
+                sonuc["örnek karşılaştırma"]+=1
+                sonuc["uyarısız örnek"]+=int(not y)
             yeni, notlar=hd.iyilestir(a)
             ilce=(v.get("ilceler") or [""])[0]
             if ilce and not hd.ilce_var(ilce,kaynak,h.ILCE_ESLER):

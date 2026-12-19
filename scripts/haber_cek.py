@@ -204,6 +204,26 @@ def gercek_url(h):
     return ""
 
 
+def kaynak_ayikla(sayfa):
+    """Bazı sitelerde konuşanın tam adı yalnız üst özette bulunuyor.
+
+    Yeterli gövde şartını koru. Habere ait olduğu anlaşılan sayfa özetini ekle.
+    Kaynağın menüsünü, etiketlerini veya diğer haberleri taslağa taşıma.
+    """
+    import trafilatura
+    belge = trafilatura.bare_extraction(sayfa, include_comments=False, include_tables=False,
+                                         with_metadata=True, favor_precision=True)
+    govde = (getattr(belge, "text", "") or "").strip()
+    if len(govde) <= 400:
+        return govde
+    spot = re.sub(r"\s+", " ", getattr(belge, "description", "") or "").strip()
+    if (45 <= len(spot) <= 560 and not re.search(r"<[^>]+>|https?://",spot)
+            and len(kelimeler(spot) & kelimeler(govde)) >= 3
+            and spot not in re.sub(r"\s+", " ",govde)):
+        govde = spot + "\n\n" + govde
+    return govde[:7000]
+
+
 def sayfa_oku(url):
     """Kaynağın metnini ve paylaşım görselini döndürür."""
     if not url:
@@ -226,8 +246,7 @@ def sayfa_oku(url):
             gorsel = ""
     metin = ""
     try:
-        import trafilatura
-        metin = trafilatura.extract(sayfa, include_comments=False, include_tables=False, favor_precision=True) or ""
+        metin = kaynak_ayikla(sayfa)
     except Exception as e:
         print("   Metin çıkarılamadı:", e)
     return metin.strip()[:7000], gorsel

@@ -162,6 +162,12 @@ def atif(a, kaynak):
             break
     if re.search(r"\byetkililer(?:in|den|e)?\b",_kucult(ALINTI.sub("",tum))) and not re.search(r"\byetkililer\w*",_kucult(kaynak)):
         sorun.append("kaynakta kimliği belirsiz yetkiliye atıf yok")
+    # Açıklama yapan kişiyi yalnız soyadıyla anan spot. Tam ad kaynakta da
+    # eksikse uydurmak yerine insan denetimine bırak.
+    for es in re.finditer(rf"\b(?:belirten|aktaran|söyleyen|savunan|konuşan|kaydeden|dile getiren|çeken) ({ISIM}),", spot):
+        if not re.search(rf"\b{ISIM} {re.escape(es[1])}\b", spot[:es.end()]):
+            sorun.append("açıklama yapan kişinin kimliği spotta eksik")
+            break
     for es in KONUSAN.finditer(kaynak):
         ad = es[1]
         soyad = ad.split()[-1]
