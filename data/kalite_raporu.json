@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-09T19:37:09+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-09T20:07:09+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6987,17 +6972,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-19T20:29:33+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T00:54:16+03:00",
-   "baslik": "Gazipaşa'da kontrolden çıkan araç cami duvarına çarptı",
-   "dosya": "20261216-gazipasada-kontrolden-cikan-arac-cami-duvarina-carpti-db76b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:23)"
-  },
   {
    "tarih": "2026-12-17T00:54:16+03:00",
    "baslik": "Rusya'dan Antalya'ya uçuş kotalarında 2027 yaz sezonu için kısıtlama kararı",
@@ -12133,6 +12123,14 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 01:59)"
+  },
+  {
+   "tarih": "2026-12-19T20:29:39+03:00",
+   "baslik": "Antalyaspor Teknik Direktörü Osman Özköylü'den kadro belirsizliği açıklaması",
+   "dosya": "20261219-antalyaspor-teknik-direktoru-osman-ozkoyluden-kadro-acfe5.md",
+   "deneme": 1,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "bekliyor (sonraki deneme 00:29)"
   }
  ]
 }

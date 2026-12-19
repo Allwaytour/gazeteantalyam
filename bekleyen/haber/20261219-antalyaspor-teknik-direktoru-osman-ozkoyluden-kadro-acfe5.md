@@ -43,8 +43,8 @@ kaynak: Antalyam.com
 kaynak_url: https://antalyam.com/detay/osman-ozkoylu-elimizde-kac-oyuncu-kalacak
 bekleme:
   ilk: '2026-12-19T18:29:29+03:00'
-  deneme: 0
-  sonraki: '2026-12-19T20:29:29+03:00'
+  deneme: 1
+  sonraki: '2026-12-20T00:29:29+03:00'
   brief:
     ana_konu: Antalyaspor Teknik Direktörü Osman Özköylü'nün açıklamaları ve takımın durumu
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - futbol maçı
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797693087
 ---
 Antalyaspor, 1. Lig kapsamında Batman Petrolspor'a konuk olduğu mücadeleden mağlubiyetle ayrıldı. Karşılaşmada öne geçmesine rağmen skoru koruyamayarak sahadan puansız ayrılan kırmızı-beyazlı ekipte maç sonu değerlendirmelerde bulunan Teknik Direktör Osman Özköylü, takımın içinde bulunduğu duruma dikkat çekti.
