@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/milletvekili-cosardan-mecliste-dikkat-ceken-hukuk-cikisi
 bekleme:
   ilk: '2026-12-18T21:58:35+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T03:58:35+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T09:58:35+03:00'
   brief:
     ana_konu: Yeni Parti Antalya Milletvekili Aliye Coşar'ın Meclis'teki bütçe görüşmelerinde yaptığı konuşma
     olmasi_gereken:

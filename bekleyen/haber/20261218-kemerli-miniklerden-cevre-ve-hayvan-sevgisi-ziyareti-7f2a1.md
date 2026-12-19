@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/kemer/kemerde-minik-ogrencilerden-cevre-ve-hayvan-sevgisi-ziyareti/391624
 bekleme:
   ilk: '2026-12-18T21:59:55+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T03:59:55+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T09:59:55+03:00'
   brief:
     ana_konu: Anaokulu öğrencilerinin belediye tesislerine yaptığı çevre ve hayvan sevgisi ziyareti.
     olmasi_gereken:
