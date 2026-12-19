@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalya-milletvekili-kilic-avrupaya-bagimliligi-elestirdi
 bekleme:
   ilk: '2026-12-19T22:02:08+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T00:02:08+03:00'
+  deneme: 1
+  sonraki: '2026-12-20T04:02:08+03:00'
   brief:
     ana_konu: Bir milletvekilinin Meclis kürsüsünde yaptığı basın açıklaması
     olmasi_gereken:

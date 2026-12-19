@@ -41,8 +41,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalya-barosu-hayata-donus-operasyonunu-gundeme-tasidi
 bekleme:
   ilk: '2026-12-19T22:02:21+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T00:02:21+03:00'
+  deneme: 1
+  sonraki: '2026-12-20T04:02:21+03:00'
   brief:
     ana_konu: Antalya Barosu'nun Hayata Dönüş Operasyonu ve cezaevi koşulları hakkındaki basın açıklaması.
     olmasi_gereken:
