@@ -74,6 +74,14 @@ class GorselTest(unittest.TestCase):
         self.assertTrue(y.yanlis_ilce(gaz, "Antalya airport terminal"))
         self.assertEqual(y.dosyalar({"baslik": "Antalya Havalimanı uçuşları"}), ["Aéroport d'Antalya.jpg"])
 
+    def test_ayni_dosyanin_izinli_sunucusu(self):
+        asil = "https://upload.wikimedia.org/wikipedia/commons/a/ab/test.jpg"
+        harici = "https://example.org/photo.jpg"
+        self.assertEqual(g._commons_adres({"thumburl": harici, "url": asil}), asil)
+        self.assertEqual(g._commons_adres({"thumburl": harici, "url": harici}), "")
+        self.assertEqual(g._commons_adres({"thumburl": asil[6:]}), asil)
+        self.assertFalse(g._commons_adres({"url":"https://commons.wikimedia.org/other"}))
+
     def test_arsiv_lisans_yeniden_denetlenir(self):
         a = {"title": "File:Kaleiçi.jpg", "templates": [{"title": "Template:Cc-zero"}],
              "imageinfo": [{"mime": "image/jpeg", "width": 1800, "height": 1050, "extmetadata": {"LicenseShortName":{"value":"CC0"}},

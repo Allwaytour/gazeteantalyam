@@ -416,6 +416,22 @@ def _sablonlar(oturum, basliklar):
     raise ValueError("Commons şablonları eksik")
 
 
+def _commons_adres(ii):
+    # API bir küçük resim adresi döndürmediyse veya adres beklenen sunucuya
+    # ait değilse aynı dosyanın orijinalini, aynı boyut sınırlarıyla dene.
+    for alan in ("thumburl", "url"):
+        url = ii.get(alan) or ""
+        if url.startswith("//"):
+            url = "https:" + url
+        parca = urlsplit(url)
+        if parca.scheme == "https" and parca.hostname == "upload.wikimedia.org":
+            return url
+        if (parca.scheme == "https" and parca.hostname == "commons.wikimedia.org"
+                and parca.path == "/w/thumb.php"):
+            return url
+    return ""
+
+
 def commons_ara(oturum, sorgu, notlar, adet=4, ad_sart="", dosyalar=None, cc0=False):
     # Eleme sırası önemli. Önce genel dosya bilgisi, sonra yalnızca haberle
     # ve kullanım kurallarıyla eşleşen küçük grupların tam şablon listesi.
@@ -440,7 +456,7 @@ def commons_ara(oturum, sorgu, notlar, adet=4, ad_sart="", dosyalar=None, cc0=Fa
         ii = (p.get("imageinfo") or [{}])[0]
         md = ii.get("extmetadata") or {}
         if (ii.get("mime") not in ("image/jpeg", "image/png", "image/webp") or (ii.get("width") or 0) < 800
-                or (ii.get("height") or 0) < 450 or not 1.05 <= ii["width"] / ii["height"] <= 2.75
+                or (ii.get("height") or 0) < 450 or not 1 <= ii["width"] / ii["height"] <= 2.75
                 or COMMONS_DISLA.search(p.get("title", ""))):
             if dosyalar:
                 notlar.append(f"{p.get('title')}: teknik filtre {ii.get('width')}x{ii.get('height')} {ii.get('mime')}")
@@ -455,10 +471,11 @@ def commons_ara(oturum, sorgu, notlar, adet=4, ad_sart="", dosyalar=None, cc0=Fa
         metin = katla(f"{p.get('title', '')} {temiz((md.get('ImageDescription') or {}).get('value'), 500)}")
         if ad_k and not all(re.search(rf"\b{re.escape(w)}", metin) for w in ad_k):
             continue
-        url = ii.get("thumburl") or ii.get("url")
-        if not url or urlsplit(url).hostname != "upload.wikimedia.org":
+        url = _commons_adres(ii)
+        if not url:
             if dosyalar:
-                notlar.append(f"{p.get('title')}: beklenen dosya sunucusu yok")
+                hosts = [urlsplit(ii.get(k) or "").hostname for k in ("thumburl", "url")]
+                notlar.append(f"{p.get('title')}: beklenen dosya sunucusu yok {hosts}")
             continue
         uygun.append((p["title"], ii, md, url, lisans))
     # Geniş aramada istek sayısını sınırla. Yerel dizin taramasında tümü kontrol edilir.
@@ -601,7 +618,7 @@ def _incele(veri, tam):
     alt_w, alt_h = (800, 450) if tam else (300, 170)
     if w < alt_w or h < alt_h:
         raise TeknikRet("çözünürlük yetersiz")
-    if not 1.05 <= w / h <= 2.75:
+    if not 1 <= w / h <= 2.75:
         raise TeknikRet("yatay haber kadrajına uygun değil")
     olcum = ImageStat.Stat(foto.convert("L").resize((128, 80)))
     if olcum.stddev[0] < 9 or not 12 <= olcum.mean[0] <= 247:
