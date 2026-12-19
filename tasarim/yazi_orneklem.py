@@ -1,0 +1,128 @@
+"""Son 100 yazı üzerinde tekrarlanabilen dil taraması. Model çağrısı yok.
+
+--kaynak seçeneği arşivde kayıtlı, bilinen yayıncılardan sınırlı örnek alır.
+Metinleri diske veya günlüğe yazmaz. Erişilemeyen kaynakları başarı saymaz.
+"""
+import re
+import sys
+import time
+from collections import Counter
+from pathlib import Path
+from urllib.parse import urlsplit
+from urllib.robotparser import RobotFileParser
+
+import requests
+from gorsel_yuz_haber import haberler
+import haber_denetim as hd
+import haber_cek as h
+
+YAYINCI = {
+    "www.akdenizgercek.com.tr", "www.antalyagundem.com.tr", "www.gazetealanya.com",
+    "www.antalyabihaber.com", "www.antalyakorfez.com", "www.antalyaekspres.com.tr",
+    "www.antalyahakkinda.com", "www.antalyahurses.com", "www.trthaber.com",
+    "www.antalyabugun.com", "www.alanyapostasi.com.tr", "www.gazetebir.com.tr",
+    "www.lidergazete.com", "www.mygazete.com", "www.yenialanya.com", "www.hurriyet.com.tr",
+    "www.dha.com.tr", "www.aa.com.tr", "www.iha.com.tr", "www.manavgathaber.com",
+}
+UA = "GazeteAntalyaBot/1.0 (+https://www.gazeteantalyam.com/)"
+
+def temiz(v, metin):
+    return dict(baslik=v["title"], spot=v.get("ozet", ""), metin=metin)
+
+def incele(veriler):
+    genel = Counter()
+    tekrarlanan = Counter()
+    uyari = Counter()
+    for ad, v, metin in veriler:
+        a = temiz(v, metin)
+        t = a["baslik"]+"\n"+a["spot"]+"\n"+metin
+        genel["90 üzeri başlık"] += len(a["baslik"])>90
+        genel["soru ekiyle biten başlık"] += bool(re.search(r"\s(?:mı|mi|mu|mü)$",a["baslik"]))
+        genel["35 sözcüğü aşan spot"] += len(a["spot"].split())>35
+        genel["40 sözcüğü aşan cümle"] += any(len(s.split())>40 for s in re.split(r"(?<=[.!?])\s+",metin))
+        genel["yetkililer"] += bool(re.search(r"\byetkililer\b",metin,re.I))
+        genel["girişte başlık tekrarı"] += hd.duz(a["baslik"]) in hd.duz(a["spot"])
+        for x in re.split(r"(?<=[.!?])\s+",metin):
+            tekrarlanan[" ".join(hd.duz(x).split()[-4:])] += 1
+        say = hd.dil(t)
+        if hasattr(hd,"bicim"):
+            say += hd.bicim(a)
+        uyari.update(set(say))
+        if say:
+            print("YAZI",ad," | ".join(say)[:155])
+    print("Arşiv",len(veriler),veriler[-1][1]["date"],veriler[0][1]["date"])
+    print("Gözlemler",dict(genel))
+    print("Dil uyarıları",dict(uyari))
+    print("Yinelenen sonlar",[i for i in tekrarlanan.most_common(15) if i[1]>1])
+    print("Yayıncı dağılımı",Counter(urlsplit(v.get("kaynak_url","")).hostname for _,v,_ in veriler).most_common(22))
+
+def indir(s, url):
+    with s.get(url, allow_redirects=False, timeout=(4,7),stream=True) as r:
+        if r.status_code == 404 and url.endswith("/robots.txt"):
+            return ""
+        if r.status_code!=200:
+            raise ValueError("HTTP "+str(r.status_code))
+        parcalar=bytearray()
+        for block in r.iter_content(65536):
+            parcalar.extend(block)
+            if len(parcalar)>4000000:
+                raise ValueError("boyut")
+        return parcalar.decode("utf-8",errors="replace")
+
+def karsilastir(veriler):
+    import trafilatura
+    ziyaret = Counter()
+    sonuc = Counter()
+    with requests.Session() as s:
+        s.headers.update({"User-Agent":UA, "Accept-Language":"tr-TR,tr"})
+        for ad,v,metin in veriler:
+            if sum(ziyaret.values())>=16:
+                break
+            url = v.get("kaynak_url","")
+            p = urlsplit(url)
+            host = p.netloc
+            if p.scheme!="https" or host not in YAYINCI or ziyaret[host] or p.query:
+                continue
+            ziyaret[host]+=1
+            try:
+                robot = RobotFileParser()
+                robot.parse(indir(s,"https://"+host+"/robots.txt").splitlines())
+                if not robot.can_fetch(UA,url) or (robot.crawl_delay(UA) or 0)>3:
+                    raise ValueError("tarama dışı")
+                time.sleep(max(1,robot.crawl_delay(UA) or 0))
+                ham = indir(s,url)
+                veri = trafilatura.bare_extraction(ham, include_comments=False,include_tables=False,
+                                                 with_metadata=True, favor_precision=True)
+                baslik = (getattr(veri,"title","") or "")[:250]
+                govde = (getattr(veri,"text","") or "")[:7000]
+                if len(govde)<400 or len(h.kelimeler(metin)&h.kelimeler(govde))<7:
+                    raise ValueError("gövde yetersiz")
+            except (requests.RequestException,ValueError) as e:
+                sonuc["erişim yok"]+=1
+                print("ATLA",host,str(e)[:35] if isinstance(e,ValueError) else type(e).__name__)
+                continue
+            a = temiz(v,metin)
+            kaynak = baslik+"\n"+govde
+            u = hd.denetle(a,kaynak,(v.get("ilceler") or [""])[0],h.ILCE_ESLER)
+            sonuc["kaynak incelendi"]+=1
+            if u:
+                sonuc["uyarı içeren"]+=1
+            print("KONTROL",ad,len(govde),u)
+            if hasattr(hd,"iyilestir"):
+                yeni, notlar=hd.iyilestir(a,kaynak)
+                son=hd.denetle(yeni,kaynak,(v.get("ilceler") or [""])[0],h.ILCE_ESLER)
+                if notlar:
+                    print("DÜZELTME",ad,notlar,son)
+                sonuc["düzenlemeli"]+=bool(notlar)
+                sonuc["düzenleme sonrası uyarılı"]+=bool(son)
+    print("KAYNAK ÖZETİ", dict(sonuc))
+    if not sonuc["kaynak incelendi"]:
+        print("::warning::Gerçek kaynak gövdesine ulaşılamadı")
+
+if __name__=="__main__":
+    veriler=haberler()
+    assert len(veriler)==100
+    if "--kaynak" in sys.argv:
+        karsilastir(veriler)
+    else:
+        incele(veriler)
