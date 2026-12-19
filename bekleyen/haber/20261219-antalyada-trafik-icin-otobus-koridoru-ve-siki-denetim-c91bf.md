@@ -44,8 +44,8 @@ kaynak: Haber Antalya
 kaynak_url: https://www.haberantalya.com/antalya-trafigi-icin-otobus-koridoru-ve-siki-denetim-cagrisi/535291
 bekleme:
   ilk: '2026-12-19T14:30:22+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T20:30:22+03:00'
+  deneme: 2
+  sonraki: '2026-12-20T02:30:22+03:00'
   brief:
     ana_konu: Antalya'da toplu taşıma ve trafik düzenlemeleri hakkında yapılan açıklamalar
     olmasi_gereken:

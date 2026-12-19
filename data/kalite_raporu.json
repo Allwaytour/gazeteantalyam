@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-09T20:07:09+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-12-09T20:37:18+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6985,41 +6970,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-19T20:36:49+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T00:54:16+03:00",
-   "baslik": "Rusya'dan Antalya'ya uçuş kotalarında 2027 yaz sezonu için kısıtlama kararı",
-   "dosya": "20261216-rusyadan-antalyaya-ucus-kotalarinda-2027-yaz-sezonu-icin-6513a.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:23)"
-  },
-  {
-   "tarih": "2026-12-17T01:23:20+03:00",
-   "baslik": "Antalya'dan çıkan tarihi batık dünya rekorlar listesine girdi",
-   "kaynak": "Kemer Gözcü",
-   "kaynak_url": "https://www.kemergozcu.com/haber/turkiyenin-tarihine-isik-tutan-10-kesif-antalyadan-dunya-rekoru-33320.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261216-antalyadan-cikan-tarihi-batik-dunya-rekorlar-listesine-girdi-e1eb9.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "5710168525ac1ba5",
-    "puan": 8,
-    "gerekce": "Haberdeki batıkla doğrudan ilişkili olan amforaları net bir şekilde gösteriyor. Arkeolojik bağlamı doğru yansıtıyor.",
-    "gorunen": "Bir müzede sergilenen çok sayıda antik kil amfora.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-17T01:23:37+03:00",
    "baslik": "Kepez'de 68 mahalle için kapsamlı temizlik seferberliği",
@@ -12131,6 +12097,22 @@
    "deneme": 1,
    "sonuc": "adayların hepsi elendi (tekrar/indirme)",
    "durum": "bekliyor (sonraki deneme 00:29)"
+  },
+  {
+   "tarih": "2026-12-19T20:36:57+03:00",
+   "baslik": "Antalya'da trafik için otobüs koridoru ve sıkı denetim çağrısı",
+   "dosya": "20261219-antalyada-trafik-icin-otobus-koridoru-ve-siki-denetim-c91bf.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:30)"
+  },
+  {
+   "tarih": "2026-12-19T20:36:57+03:00",
+   "baslik": "Kepezspor ve Bigaspor lig mücadelesinde karşı karşıya geliyor",
+   "dosya": "20261219-kepezspor-ve-bigaspor-lig-mucadelesinde-karsi-karsiya-c628b.md",
+   "deneme": 2,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "bekliyor (sonraki deneme 02:29)"
   }
  ]
 }
