@@ -40,8 +40,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-apartman-catisinda-korkutan-yangin/391729
 bekleme:
   ilk: '2026-12-19T13:59:55+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T19:59:55+03:00'
+  deneme: 2
+  sonraki: '2026-12-20T01:59:55+03:00'
   brief:
     ana_konu: Antalya Kepez'de apartman çatısındaki elektrik panosunda çıkan yangın
     olmasi_gereken:

@@ -43,8 +43,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/milletvekili-ari-esnaf-vergi-yuku-altinda-eziliyor
 bekleme:
   ilk: '2026-12-19T13:59:36+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T19:59:36+03:00'
+  deneme: 2
+  sonraki: '2026-12-20T01:59:36+03:00'
   brief:
     ana_konu: Milletvekili Cavit Arı'nın mecliste esnafın vergi sorunlarını anlattığı açıklama
     olmasi_gereken:
