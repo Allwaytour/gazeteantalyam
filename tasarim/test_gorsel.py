@@ -76,7 +76,7 @@ class GorselTest(unittest.TestCase):
 
     def test_arsiv_lisans_yeniden_denetlenir(self):
         a = {"title": "File:Kaleiçi.jpg", "templates": [{"title": "Template:Cc-zero"}],
-             "imageinfo": [{"mime": "image/jpeg", "width": 1800, "height": 1050,
+             "imageinfo": [{"mime": "image/jpeg", "width": 1800, "height": 1050, "extmetadata": {"LicenseShortName":{"value":"CC0"}},
                             "thumburl": "https://upload.wikimedia.org/test.jpg"}]}
         with patch.object(g, "_cm", return_value={"query": {"pages": [a]}}) as cm:
             args = (None, "Antalya", [])
@@ -89,6 +89,18 @@ class GorselTest(unittest.TestCase):
             self.assertFalse(g.commons_ara(*args))
         for sablonlar in ([], ["Cc-by-4.0"], ["PD-US"], ["Cc-zero", "Cc-by-sa-4.0"]):
             self.assertFalse(g.commons_lisans(sablonlar)[0])
+
+    def test_lisans_devami_reddi(self):
+        ad = "File:Deneme.jpg"
+        def sayfa(k):
+            return {"query": {"pages": [{"title":ad, "templates":[{"title":k}]}]}}
+        ilk = dict(sayfa("Template:Cc-zero"), **{"continue":{"tlcontinue":"devam","continue":"||"}})
+        with patch.object(g, "_cm", side_effect=[ilk, sayfa("Template:Cc-by-sa-4.0")]) as cm:
+            self.assertFalse(g.commons_lisans(g._sablonlar(None,[ad])[ad])[0])
+            self.assertEqual(cm.call_args.args[1]["tlcontinue"], "devam")
+        with patch.object(g, "_cm", return_value=ilk):
+            with self.assertRaises(ValueError):
+                g._sablonlar(None,[ad])
 
     def test_donusum_ve_ikinci_bes(self):
         haber = {"baslik": "Kaleiçi'nde ulaşım", "ilce": "Muratpaşa", "deneme": 1}

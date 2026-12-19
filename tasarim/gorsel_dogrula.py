@@ -1,8 +1,8 @@
 """Depodaki bekleyen haberlerle yayın yapmadan arama ve kuyruk sınaması.
 
 Aday sayısı, görüntü onayı veya yayın sayısı değildir. Pixabay ve görsel
-puanlayıcıya istek atılmaz. İsteğe bağlı Commons denetimi tek bir metadata
-sorgusudur. Kullanım: python tasarim/gorsel_dogrula.py [--commons]
+puanlayıcıya istek atılmaz. İsteğe bağlı Commons denetimi dosya bilgilerini ve örnek
+bir görseli denetler. Kullanım: python tasarim/gorsel_dogrula.py [--commons]
 """
 import json
 import sys
@@ -105,6 +105,13 @@ def arsiv_sina():
         eslesen = {a["id"].removeprefix("commons:").replace("_", " ") for a in sonuc}
         print("Commons ön kontrolünden geçen dosya:", len(eslesen))
         print("Ön kontrolden geçmeyenler:", sorted(set(adlar)-eslesen))
+        if sonuc:
+            ornek = next((a for a in sonuc if "Konyaaltı" in a["id"]), sonuc[0])
+            try:
+                kucuk, _ = g.kucuk_indir(oturum, ornek)
+                print("Teknik kontrolden geçen örnek:", ornek["id"], len(kucuk), "bayt küçük kopya")
+            except (requests.RequestException, ValueError, OSError) as e:
+                print("::warning::Örnek dosya kontrolü", type(e).__name__, getattr(getattr(e, "response", None), "status_code", ""))
 
 
 if __name__ == "__main__":

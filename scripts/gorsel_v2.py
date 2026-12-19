@@ -395,9 +395,32 @@ def _cm(oturum, params):
     return r.json()
 
 
+def _sablonlar(oturum, basliklar):
+    """Bir dosyanın şablonları birkaç yanıta yayılabilir. Yarım kayda güvenme."""
+    params = {"action": "query", "titles": "|".join(basliklar), "prop": "templates",
+              "tlnamespace": 10, "tllimit": "max"}
+    adlar = {t: [] for t in basliklar}
+    devam = {}
+    for _ in range(6):
+        j = _cm(oturum, dict(params, **devam))
+        if j.get("error"):
+            raise ValueError("Commons lisans sorunu")
+        for p in (j.get("query") or {}).get("pages", []):
+            if p.get("title") in adlar:
+                adlar[p["title"]].extend(x.get("title", "") for x in p.get("templates", []))
+        devam = j.get("continue") or {}
+        if not devam:
+            return adlar
+        if "tlcontinue" not in devam:
+            break
+    raise ValueError("Commons şablonları eksik")
+
+
 def commons_ara(oturum, sorgu, notlar, adet=4, ad_sart="", dosyalar=None, cc0=False):
-    params = {"action": "query", "prop": "imageinfo|templates", "iiprop": "url|extmetadata|size|mime",
-              "iiurlwidth": 1280, "tlnamespace": 10, "tllimit": "max"}
+    # Eleme sırası önemli. Önce genel dosya bilgisi, sonra yalnızca haberle
+    # ve kullanım kurallarıyla eşleşen küçük grupların tam şablon listesi.
+    params = {"action": "query", "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime",
+              "iiurlwidth": 1280, "iiextmetadatafilter": "ImageDescription|DateTimeOriginal|Artist|LicenseShortName|AttributionRequired"}
     if dosyalar:
         params["titles"] = "|".join("File:" + d for d in dosyalar)
     else:
@@ -410,7 +433,7 @@ def commons_ara(oturum, sorgu, notlar, adet=4, ad_sart="", dosyalar=None, cc0=Fa
     if j.get("error"):
         raise ValueError("Commons API: " + str(j["error"].get("code", ""))[:40])
     ad_k = [w for w in re.findall(r"\w+", katla(ad_sart)) if len(w) >= 3 and w not in ("ve", "ile", "the", "of")]
-    out, red = [], 0
+    uygun, out, red = [], [], 0
     for p in sorted((j.get("query") or {}).get("pages") or [], key=lambda x: x.get("index", 99)):
         ii = (p.get("imageinfo") or [{}])[0]
         md = ii.get("extmetadata") or {}
@@ -418,31 +441,44 @@ def commons_ara(oturum, sorgu, notlar, adet=4, ad_sart="", dosyalar=None, cc0=Fa
                 or (ii.get("height") or 0) < 450 or not 1.05 <= ii["width"] / ii["height"] <= 2.75
                 or COMMONS_DISLA.search(p.get("title", ""))):
             continue
-        ok, neden = commons_lisans([t.get("title", "") for t in p.get("templates") or []])
         lisans = temiz((md.get("LicenseShortName") or {}).get("value"), 60)
-        if (not ok or (lisans and not re.match(r"(?i)^(cc[ -]?0|public domain|pd)(?:\b|$)", lisans))
+        if (not re.match(r"(?i)^(cc[ -]?0|public domain|pd)(?:\b|$)", lisans)
                 or str((md.get("AttributionRequired") or {}).get("value", "")).lower() in ("true", "1")):
             red += 1
             continue
         metin = katla(f"{p.get('title', '')} {temiz((md.get('ImageDescription') or {}).get('value'), 500)}")
         if ad_k and not all(re.search(rf"\b{re.escape(w)}", metin) for w in ad_k):
             continue
-        tarih = temiz((md.get("DateTimeOriginal") or {}).get("value"), 40)
-        yil = (re.search(r"(1[89]\d\d|20\d\d)", tarih) or re.search(r"(.*)", "")).group(1)
         url = ii.get("thumburl") or ii.get("url")
         if not url or urlsplit(url).hostname != "upload.wikimedia.org":
             continue
-        out.append({"kaynak": "commons", "yerel_esleme": bool(dosyalar), "id": "commons:" + p["title"].split(":", 1)[-1].replace(" ", "_"), "url": url,
-                    "kucuk": url, "sayfa": ii.get("descriptionurl", ""),
-                    "sahip": temiz((md.get("Artist") or {}).get("value"), 80) or "Wikimedia Commons",
-                    "lisans": temiz((md.get("LicenseShortName") or {}).get("value"), 60) or "Kamu malı", "lisans_kaniti": neden,
-                    "orijinal": ii.get("url", ""), "aciklama": temiz(f"{p.get('title', '')} — {(md.get('ImageDescription') or {}).get('value', '')}", 250),
-                    "cekim_yili": yil, "sorgu": f"Commons: {sorgu}"})
+        uygun.append((p["title"], ii, md, url, lisans))
+    # Geniş aramada istek sayısını sınırla. Yerel dizin taramasında tümü kontrol edilir.
+    if not dosyalar:
+        uygun = uygun[:max(adet, 4)]
+    for i in range(0, len(uygun), 4):
+        grup = uygun[i:i+4]
+        sablonlar = _sablonlar(oturum, [x[0] for x in grup])
+        for baslik, ii, md, url, lisans in grup:
+            ok, neden = commons_lisans(sablonlar[baslik])
+            if not ok:
+                red += 1
+                continue
+            tarih = temiz((md.get("DateTimeOriginal") or {}).get("value"), 40)
+            yil = re.search(r"(1[89]\d\d|20\d\d)", tarih)
+            out.append({"kaynak": "commons", "yerel_esleme": bool(dosyalar),
+                        "id": "commons:" + baslik.split(":", 1)[-1].replace(" ", "_"), "url": url,
+                        "kucuk": url, "sayfa": ii.get("descriptionurl", ""),
+                        "sahip": temiz((md.get("Artist") or {}).get("value"), 80) or "Wikimedia Commons",
+                        "lisans": lisans, "lisans_kaniti": neden,
+                        "orijinal": ii.get("url", ""),
+                        "aciklama": temiz(f"{baslik} — {(md.get('ImageDescription') or {}).get('value', '')}", 250),
+                        "cekim_yili": yil.group(1) if yil else "", "sorgu": f"Commons: {sorgu}"})
         if len(out) >= adet:
             break
     if red:
-        notlar.append(f"Commons '{sorgu}': {red} dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)")
-    return out
+        notlar.append(f"Commons '{sorgu}': {red} dosya izin filtresinde elendi")
+    return out[:adet]
 
 
 # Aynı turdaki tüm haberler ve tekrarlar kaynak başına tek bekleme süresini paylaşır.
@@ -492,6 +528,8 @@ def adaylari_topla(oturum, hb, brief, notlar, onbellek, aksama=None):
         try:
             return fn(oturum, *args, **kwargs)
         except Exception as e:
+            if kaynak == "commons" and isinstance(e, ValueError):
+                aksama.add(kaynak)
             kod = _aksama(kaynak, e, aksama)
             notlar.append(f"{kaynak} arama hatası ({kod})")
             return []
