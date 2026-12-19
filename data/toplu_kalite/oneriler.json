@@ -263602,9 +263602,6 @@
     "once": {
      "url": "/images/haber-gorsel/4648a83226d95544.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Solistlik yapmaya başlayan eski hakimin müzik kariyerini başarıyla ve doğrudan yansıtıyor.",
      "gorunen": "Sahne önünde mikrofonla şarkı söyleyen solist ve renkli duman efektleri.",
@@ -263634,9 +263631,6 @@
     "once": {
      "url": "/images/haber-gorsel/94b07303c2ed7de2.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 9,
      "gerekce": "Şampiyonanın atmosferini ve sporcuları birebir ve net şekilde gösteriyor.",
      "gorunen": "Kask ve eldiven takmış kick boks sporcusu müsabaka sırasında.",
@@ -263666,9 +263660,6 @@
     "once": {
      "url": "/images/haber-gorsel/24438eae9b124de4.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Motivasyon yemeğini temsil ediyor ancak orkestra üyelerini özel olarak göstermiyor.",
      "gorunen": "Masada renkli kokteyl bardaklarıyla kadeh tokuşturan insanlar.",
@@ -263698,9 +263689,6 @@
     "once": {
      "url": "/images/haber-gorsel/fa0998f1bbb441b0.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 3,
      "gerekce": "Haber Tayland'da yakalanan firariyle ilgili ancak görselde yabancı polis aracı ve amblemi yer alıyor.",
      "gorunen": "Arkadan elleri kelepçelenmiş bir kişi ve yabancı polis aracı.",
@@ -263733,16 +263721,6 @@
       "şüpheli yüzü net",
       "kan lekesi"
      ],
-     "sorgular_en": [
-      "police operation arrest",
-      "interpol red notice",
-      "court building exterior"
-     ],
-     "sorgular_tr": [
-      "polis operasyonu",
-      "adliye binası",
-      "kırmızı bülten"
-     ],
      "tarihi_haber": false,
      "hassas": true
     },
@@ -263750,7 +263728,6 @@
      {
       "id": "fa0998f1bbb441b0",
       "url": "https://pixabay.com/get/g80910dde194ab52bb99022d4f998d345e4c50a3afcc26142f1279390cc18d4b6173ad2f8a2ea5c7ee48bec07253b82edebdc1e14ceba234da43e2902e20ad7e9_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Operasyon ve kelepçe temasını iyi yansıtıyor ancak polis aracı detayında yabancı polis unsuru bulunuyor.",
       "neden": "kesin ret: yabanci_polis"
@@ -263758,7 +263735,6 @@
      {
       "id": "a99a59918e05ea0c",
       "url": "https://pixabay.com/get/gdc5c193c9c3b2703fca72d09b16fdedc46c4c80bbe0ccff887e484dbb5115c74ebb775068554ce0eaec1abb228984f2bb7e3d1f53ba401d3719389461e3ceb9b_640.jpg",
-      "kaynak": "pixabay",
       "puan": 1,
       "gerekce": "Haberin konusuyla tamamen alakasız bir stok görsel.",
       "neden": "puan 1 < 7"
@@ -263766,7 +263742,6 @@
      {
       "id": "25959fffabcb08de",
       "url": "https://pixabay.com/get/g532e907a9504946ed136f853fc6a72b4bc0e48f541731e145d226702ae6f30a40050ede193a73ee41924356535ad01d656fa1c13d2de061ba3dafa27ea1f5ba7_640.jpg",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Adliye binası temasına uygun olsa da Almanya'da çekilmiş olması ve yabancı bayrak barındırması uygun değil.",
       "neden": "puan 3 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (munich, munih)"
@@ -263774,7 +263749,6 @@
      {
       "id": "06a75fddb6eeb5ef",
       "url": "https://pixabay.com/get/g849d9a9479e811074c03539f907a00fbe4a3da74394125e62351421efceddd75c20e7749e1c09a268b319278c1f1fcdd9608b508eb994893480cb23f3e725afc_640.png",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Kelepçe ve yakalama temasını simgeleyen soyut bir görsel, ancak insan unsuru içermiyor.",
       "neden": "puan 6 < 7"
@@ -263782,7 +263756,6 @@
      {
       "id": "480e51824d7e976e",
       "url": "https://pixabay.com/get/g2ce55345e0dd3313c758dccd496f67ea143d1553b4c56c8af835873f20badf1a4e828f7a515d04c8d19df53021d55b4ebbbb62b06da2a6c197fc84925b77952b_640.jpg",
-      "kaynak": "pixabay",
       "puan": 1,
       "gerekce": "Haberle hiçbir ilgisi olmayan genel bir tasarım görseli.",
       "neden": "puan 1 < 7"
@@ -263790,7 +263763,6 @@
      {
       "id": "382108974b5c656a",
       "url": "https://pixabay.com/get/g041248f5c25ae79d3a50505016a1348cb7fe79232f0fb08eb4f001c1080957aea8fdfeb6c4357c9ed1be190d1acee5e4599c9953de9e18e10fbfb9b197bca4f4_640.jpg",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Adliye binasını temsil ediyor ancak ABD'ye ait spesifik bir kamu binası olması Türkiye haberi için uygun değil.",
       "neden": "puan 3 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (washington)"
@@ -263798,7 +263770,6 @@
      {
       "id": "1286c5fa4a6ee299",
       "url": "https://pixabay.com/get/gd6bd8f092153c6bbc704624e24954867866a4132fc7811960f846020d7328492f1d0d8cf7e3544875090b90ea1e5c19ba7a53303879c2de9218c0f8b4c80f5aa_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Yakalama ve gözaltı kararını simgeleyen temiz bir objektivite görseli.",
       "neden": "puan 6 < 7"
@@ -263806,7 +263777,6 @@
      {
       "id": "d370c4315b85fdd1",
       "url": "https://pixabay.com/get/g44c179a2b6e708775c1a9a733f54c72ddb6f49c407bb5bf8a3bb8dc26db31c8cd81dbb6391636fa212bfbe27c09081a268f1c362fa6923ca3121eb0be06cb37d_640.jpg",
-      "kaynak": "pixabay",
       "puan": 1,
       "gerekce": "İş ilanı temalı bu görsel haberin asayiş içeriğiyle tamamen alakasız.",
       "neden": "puan 1 < 7"
@@ -263814,7 +263784,6 @@
      {
       "id": "9a177010f5ef2aaa",
       "url": "https://pixabay.com/get/g694c9daff45e3f72a5b2929d4b2d2b036241e8784ac4cb10ed851360cbdaa6e428e3622d12bbe2b99da466d5ba15603b5834efd9f9e075f3d0723b8ea507b2c0_640.jpg",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Adliye binasını gösterse de yabancı bir ülkenin resmî kurumu olması nedeniyle uygunsuz.",
       "neden": "puan 3 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (washington)"
@@ -263822,14 +263791,10 @@
      {
       "id": "c9833fe4e0a9cc75",
       "url": "https://pixabay.com/get/gaa16db4f03a0ada18d64b185b066bd2f4c933458b31aee2af998f1381431414506322f28806ea7f22dcaec4af103dfc61a1278d88c7e36043d076529221eb890_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Haberin konusunu çok iyi yansıtıyor ancak yüzün kısmen görünmesi hassas ihlaline yol açıyor.",
       "neden": "puan 5 < 7; kesin ret: hassas"
      }
-    ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -263843,7 +263808,7 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-19T18:10:35+03:00",
+  "guncelleme": "2026-12-19T18:29:22+03:00",
   "islenen": 2177,
   "toplu_grup": 351,
   "tek_tek_grup": 1826,
