@@ -263297,9 +263297,6 @@
     "once": {
      "url": "/images/haber-gorsel/e2e7ca79ec632b03.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Atıcılık sporunu ve antrenman anını net şekilde yansıtıyor, okuru yanıltmıyor.",
      "gorunen": "Atış poligonunda tüfekle nişan alan sporcu ve antrenörü.",
@@ -263329,9 +263326,6 @@
     "once": {
      "url": "/images/haber-gorsel/833c565a41bb193c.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Voleybol branşını doğrudan simgeliyor ancak özel turnuva veya okulu göstermiyor.",
      "gorunen": "Salon zemininde duran resmi voleybol topu ve arka planda tribünler.",
@@ -263361,9 +263355,6 @@
     "once": {
      "url": "/images/haber-gorsel/a01095049e44e0dd.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Çiftlik faaliyetlerini ve hayvancılığı somut biçimde gösteriyor.",
      "gorunen": "Açık alanda çiftlikte dolaşan hindi sürüsü.",
@@ -263393,9 +263384,6 @@
     "once": {
      "url": "/images/haber-gorsel/c740f7176c8e2759.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Dijital ve basılı medya geçişini genel olarak temsil ediyor ancak doğrudan yönetmeliği göstermiyor.",
      "gorunen": "Masada duran dizüstü bilgisayar ve yanında katlanmış gazete.",
@@ -263424,16 +263412,6 @@
       "eski tip matbaa makineleri",
       "kâğıt gazete yığınları"
      ],
-     "sorgular_en": [
-      "official gazette newspaper",
-      "digital news website computer",
-      "news reading on tablet"
-     ],
-     "sorgular_tr": [
-      "Resmi Gazete",
-      "internet haber sitesi",
-      "dijital medya"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -263441,13 +263419,11 @@
      {
       "id": "e871ff0e5f93717b",
       "url": "https://pixabay.com/get/g9688cee326e7dbbee7d79d7a2d32ab3cef47c7884cc5dfec9d073c4e8b9fda179a188a79cc46778bda6a7d6a0fcff0f65d691eae05edf529737ba0edb247b319_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261206-esila-bebek-icin-zaman-daraliyo)"
      },
      {
       "id": "82a02b081692e51c",
       "url": "https://pixabay.com/get/gde7d1888c8e4055d00fad219a19c916a5547c10bfe594d3a1871f48502f34753b109b75883a0a21a7491a24eefe78be6a129d2b2046745ccbf2efe4d90c8714b_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Dijital yayıncılıkla dolaylı olarak ilgili ancak haberin öznesi olan Resmi İlan ve Reklam Yönetmeliği'ni yansıtmıyor.",
       "neden": "puan 4 < 7"
@@ -263455,7 +263431,6 @@
      {
       "id": "cfbb9872b77d4e51",
       "url": "https://pixabay.com/get/gef2da114bca1d3cd2f3bf5c4164bb0aea0d2cf30cedebacc26ac978d978eec15db47b151e4878403f57497afb4a5470a_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Dijital medya okuryazarlığını simgeleyen tablet var ancak net bir haber sitesi ekranı veya Resmi Gazete görünmüyor.",
       "neden": "puan 6 < 7"
@@ -263463,7 +263438,6 @@
      {
       "id": "f6f0e87f73a282cf",
       "url": "https://pixabay.com/get/ge0a2a8a4dccdebacc0faca7ac7d5ec36f4f187bfc47edc6e960fea7d35ce3bad7915fd14f14af8c74240e717d1d1472e594c144999505ecf37e20f5c6a60517b_640.jpg",
-      "kaynak": "pixabay",
       "puan": 1,
       "gerekce": "Haberin konusuyla tamamen alakasız, ürkütücü ve uygunsuz bir stok fotoğraf.",
       "neden": "puan 1 < 7; kesin ret: hassas"
@@ -263471,7 +263445,6 @@
      {
       "id": "d75a52066a204170",
       "url": "https://pixabay.com/get/gbba0be4983d5b72c5f69419dd0a7533359a94723772bb8f5e1c6e7313b124852912ae9cb8f965270f16e79081dd1281d_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Dijital mecralarda içerik tüketimini ve haberciliği doğrudan temsil eden başarılı bir görsel.",
       "neden": "daha yüksek puanlı aday seçildi"
@@ -263479,7 +263452,6 @@
      {
       "id": "f03eac2cc21412e1",
       "url": "https://pixabay.com/get/ge1598d819af368191ebf35b78d5af4afb55cc4f2595dcee1fb9c147a5b86945891b3361141afbe21a9c4c238e6be5c2d_640.jpg",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Basın İlan Kurumu yönetmeliğiyle hiçbir ilgisi olmayan askerî tören fotoğrafı.",
       "neden": "puan 0 < 7; kesin ret: kacinilacak"
@@ -263487,7 +263459,6 @@
      {
       "id": "25f30207462c424d",
       "url": "https://pixabay.com/get/gfd0c1baa294a1df198a45d633553a3217489b14974887e5c505c227f47640c931ca814a670f40474b2060beffd0f3508_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Dijital içerik üretimi ve web sitelerini yönetme sürecini iyi yansıtan bir görsel.",
       "neden": "daha yüksek puanlı aday seçildi"
@@ -263495,7 +263466,6 @@
      {
       "id": "9288c717b0dcafa9",
       "url": "https://pixabay.com/get/gf80194bb1ebfb0cd9b00403acf16502d381495a17ad6a345a9404d0197e76b50d257fc278c5c5248eeb37d6f8415e8684f5ed00b03b5259a7a3d43fe62659931_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Dijital yayın okuma eylemini destekliyor ancak doğrudan Resmi Gazete veya BİK temasını vermiyor.",
       "neden": "puan 6 < 7"
@@ -263503,7 +263473,6 @@
      {
       "id": "ae16908797d9b667",
       "url": "https://pixabay.com/get/g0d2229d46037ac361c86fab5126e8fe57164f0e1cc750ce86a613a5e82e6bdd2e017a24b769a15aa0b622723c979d730_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Brief'te kaçınılması istenen 'kağıt gazete yığınları' ve eski matbaa unsurlarını içeriyor.",
       "neden": "puan 2 < 7; kesin ret: kacinilacak; güncel haberde eski/arşiv fotoğrafı"
@@ -263511,22 +263480,15 @@
      {
       "id": "e1033e3d276ae5f8",
       "url": "https://pixabay.com/get/g725ba374532518214f2e723d11c980fbe136124465c2f7ae82edc6db2bb43e2d5baf9c0c72406b3c6f44ef1a5f4613eda1f211bebadef535d7d7c5fc4c5b322f_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Genel bir tasarım ofisi masası, haberin konusu olan BİK düzenlemesiyle dolaylı olarak ilgili.",
       "neden": "puan 4 < 7"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons 'Resmi Gazete': 13 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
-     "Commons 'internet haber sitesi': 2 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "0b7f01130708fd8d",
      "yerel_url": "/images/haber-gorsel/0b7f01130708fd8d.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "İnternet haber sitesi ve dijital medya temasına uygun, temiz bir masaüstü çalışma ortamı sunuyor.",
      "gorunen": "Açık dizüstü bilgisayar, akıllı telefon ve kahve fincanı.",
@@ -263582,9 +263544,6 @@
     "once": {
      "url": "/images/haber-gorsel/92b0299c9b87cafb.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Havalı tabanca disiplinini ve nişan alma anını başarılı şekilde yansıtıyor.",
      "gorunen": "Havalı tabanca ile atış yapan sporcunun eli ve silah.",
@@ -263614,9 +263573,6 @@
     "once": {
      "url": "/images/haber-gorsel/0fcb75f611665711.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Kruvaziyer turizmini ve liman hareketliliğini görselleştiriyor.",
      "gorunen": "Limanın açıklarında demirleyen büyük yolcu gemisi ve sahil şeridi.",
@@ -263629,17 +263585,272 @@
    "degisiklik_var": true,
    "grup": "toplu",
    "grup_nedeni": []
+  },
+  "20261219-rusyadaki-hakimlik-gorevini-birakip-antalyada-avukat-ve-ef25c.md": {
+   "surum": "t2",
+   "tarih": "2026-12-19T18:09:57+03:00",
+   "baslik": "Rusya'daki hakimlik görevini bırakıp Antalya'da avukat ve solist oldu",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/4648a83226d95544.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Solistlik yapmaya başlayan eski hakimin müzik kariyerini başarıyla ve doğrudan yansıtıyor.",
+     "gorunen": "Sahne önünde mikrofonla şarkı söyleyen solist ve renkli duman efektleri.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Sahne önünde mikrofonla şarkı söyleyen solist ve renkli duman efektleri."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261219-kemerde-duzenlenen-dunya-askeri-kick-boks-sampiyonasi-c9542.md": {
+   "surum": "t2",
+   "tarih": "2026-12-19T18:09:57+03:00",
+   "baslik": "Kemer'de düzenlenen Dünya Askeri Kick Boks Şampiyonası tamamlandı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/94b07303c2ed7de2.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 9,
+     "gerekce": "Şampiyonanın atmosferini ve sporcuları birebir ve net şekilde gösteriyor.",
+     "gorunen": "Kask ve eldiven takmış kick boks sporcusu müsabaka sırasında.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Kask ve eldiven takmış kick boks sporcusu müsabaka sırasında."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261219-kemer-belediyesi-kent-orkestrasi-uyeleri-motivasyon-85a2b.md": {
+   "surum": "t2",
+   "tarih": "2026-12-19T18:09:59+03:00",
+   "baslik": "Kemer Belediyesi Kent Orkestrası üyeleri motivasyon yemeğinde buluştu",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/24438eae9b124de4.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Motivasyon yemeğini temsil ediyor ancak orkestra üyelerini özel olarak göstermiyor.",
+     "gorunen": "Masada renkli kokteyl bardaklarıyla kadeh tokuşturan insanlar.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Masada renkli kokteyl bardaklarıyla kadeh tokuşturan insanlar."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261219-antalyada-cinayetten-hapis-cezasi-alan-firari-taylandda-6f34e.md": {
+   "surum": "t2",
+   "tarih": "2026-12-19T18:09:59+03:00",
+   "baslik": "Antalya'da cinayetten hapis cezası alan firari Tayland'da yakalandı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": true,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/fa0998f1bbb441b0.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 3,
+     "gerekce": "Haber Tayland'da yakalanan firariyle ilgili ancak görselde yabancı polis aracı ve amblemi yer alıyor.",
+     "gorunen": "Arkadan elleri kelepçelenmiş bir kişi ve yabancı polis aracı.",
+     "ihlaller": [
+      "yabanci_polis",
+      "hassas"
+     ],
+     "taninir_yuz": false,
+     "neden": "puan 3 < 7; kesin ret: yabanci_polis, hassas"
+    },
+    "brief": {
+     "ana_konu": "Antalya'da cinayet suçundan hapis cezası alan kırmızı bültenle aranan firari Tayland'da yakalandı.",
+     "olmasi_gereken": [
+      "polis operasyonu",
+      "adliye binası",
+      "pasaport kontrolü"
+     ],
+     "varliklar": [
+      {
+       "ad": "Antalya",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Tayland",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "mağdur fotoğrafı",
+      "şüpheli yüzü net",
+      "kan lekesi"
+     ],
+     "sorgular_en": [
+      "police operation arrest",
+      "interpol red notice",
+      "court building exterior"
+     ],
+     "sorgular_tr": [
+      "polis operasyonu",
+      "adliye binası",
+      "kırmızı bülten"
+     ],
+     "tarihi_haber": false,
+     "hassas": true
+    },
+    "reddedilen": [
+     {
+      "id": "fa0998f1bbb441b0",
+      "url": "https://pixabay.com/get/g80910dde194ab52bb99022d4f998d345e4c50a3afcc26142f1279390cc18d4b6173ad2f8a2ea5c7ee48bec07253b82edebdc1e14ceba234da43e2902e20ad7e9_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Operasyon ve kelepçe temasını iyi yansıtıyor ancak polis aracı detayında yabancı polis unsuru bulunuyor.",
+      "neden": "kesin ret: yabanci_polis"
+     },
+     {
+      "id": "a99a59918e05ea0c",
+      "url": "https://pixabay.com/get/gdc5c193c9c3b2703fca72d09b16fdedc46c4c80bbe0ccff887e484dbb5115c74ebb775068554ce0eaec1abb228984f2bb7e3d1f53ba401d3719389461e3ceb9b_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberin konusuyla tamamen alakasız bir stok görsel.",
+      "neden": "puan 1 < 7"
+     },
+     {
+      "id": "25959fffabcb08de",
+      "url": "https://pixabay.com/get/g532e907a9504946ed136f853fc6a72b4bc0e48f541731e145d226702ae6f30a40050ede193a73ee41924356535ad01d656fa1c13d2de061ba3dafa27ea1f5ba7_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Adliye binası temasına uygun olsa da Almanya'da çekilmiş olması ve yabancı bayrak barındırması uygun değil.",
+      "neden": "puan 3 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (munich, munih)"
+     },
+     {
+      "id": "06a75fddb6eeb5ef",
+      "url": "https://pixabay.com/get/g849d9a9479e811074c03539f907a00fbe4a3da74394125e62351421efceddd75c20e7749e1c09a268b319278c1f1fcdd9608b508eb994893480cb23f3e725afc_640.png",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Kelepçe ve yakalama temasını simgeleyen soyut bir görsel, ancak insan unsuru içermiyor.",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "480e51824d7e976e",
+      "url": "https://pixabay.com/get/g2ce55345e0dd3313c758dccd496f67ea143d1553b4c56c8af835873f20badf1a4e828f7a515d04c8d19df53021d55b4ebbbb62b06da2a6c197fc84925b77952b_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberle hiçbir ilgisi olmayan genel bir tasarım görseli.",
+      "neden": "puan 1 < 7"
+     },
+     {
+      "id": "382108974b5c656a",
+      "url": "https://pixabay.com/get/g041248f5c25ae79d3a50505016a1348cb7fe79232f0fb08eb4f001c1080957aea8fdfeb6c4357c9ed1be190d1acee5e4599c9953de9e18e10fbfb9b197bca4f4_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Adliye binasını temsil ediyor ancak ABD'ye ait spesifik bir kamu binası olması Türkiye haberi için uygun değil.",
+      "neden": "puan 3 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (washington)"
+     },
+     {
+      "id": "1286c5fa4a6ee299",
+      "url": "https://pixabay.com/get/gd6bd8f092153c6bbc704624e24954867866a4132fc7811960f846020d7328492f1d0d8cf7e3544875090b90ea1e5c19ba7a53303879c2de9218c0f8b4c80f5aa_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Yakalama ve gözaltı kararını simgeleyen temiz bir objektivite görseli.",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "d370c4315b85fdd1",
+      "url": "https://pixabay.com/get/g44c179a2b6e708775c1a9a733f54c72ddb6f49c407bb5bf8a3bb8dc26db31c8cd81dbb6391636fa212bfbe27c09081a268f1c362fa6923ca3121eb0be06cb37d_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "İş ilanı temalı bu görsel haberin asayiş içeriğiyle tamamen alakasız.",
+      "neden": "puan 1 < 7"
+     },
+     {
+      "id": "9a177010f5ef2aaa",
+      "url": "https://pixabay.com/get/g694c9daff45e3f72a5b2929d4b2d2b036241e8784ac4cb10ed851360cbdaa6e428e3622d12bbe2b99da466d5ba15603b5834efd9f9e075f3d0723b8ea507b2c0_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Adliye binasını gösterse de yabancı bir ülkenin resmî kurumu olması nedeniyle uygunsuz.",
+      "neden": "puan 3 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (washington)"
+     },
+     {
+      "id": "c9833fe4e0a9cc75",
+      "url": "https://pixabay.com/get/gaa16db4f03a0ada18d64b185b066bd2f4c933458b31aee2af998f1381431414506322f28806ea7f22dcaec4af103dfc61a1278d88c7e36043d076529221eb890_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Haberin konusunu çok iyi yansıtıyor ancak yüzün kısmen görünmesi hassas ihlaline yol açıyor.",
+      "neden": "puan 5 < 7; kesin ret: hassas"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)",
+    "ölüm/suç/intihar/çocuk haberi"
+   ]
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-19T15:59:15+03:00",
-  "islenen": 2173,
-  "toplu_grup": 348,
-  "tek_tek_grup": 1825,
+  "guncelleme": "2026-12-19T18:10:35+03:00",
+  "islenen": 2177,
+  "toplu_grup": 351,
+  "tek_tek_grup": 1826,
   "degisiklik_yok": 0,
   "gorsel_yenilenen": 746,
-  "yayindan_kaldirilacak": 1022,
-  "gorsel_korunan": 405,
+  "yayindan_kaldirilacak": 1023,
+  "gorsel_korunan": 408,
   "karantina_onerisi": 20,
   "adres_degisen": 457,
   "bekleyen": 0,
