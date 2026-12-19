@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-09T08:06:06+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-09T08:36:09+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7011,52 +6998,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-19T08:58:24+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 4,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T17:54:10+03:00",
-   "baslik": "Dağcı ve fotoğrafçı Gülşen Antalya'da doğa hikayelerini paylaştı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/daglarin-fatihi-antalyada-fotograf-hikayelerini-paylasti/391520",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261216-dagci-ve-fotografci-gulsen-antalyada-doga-hikayelerini-c586b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-12-16T17:58:14+03:00",
-   "baslik": "Antalyaspor maçının biletleri satışa sunuldu",
-   "dosya": "20261216-antalyaspor-macinin-biletleri-satisa-sunuldu-f6354.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:22)"
-  },
-  {
-   "tarih": "2026-12-16T17:58:14+03:00",
-   "baslik": "Gazipaşa Belediyespor'dan hakem tepkisi",
-   "dosya": "20261216-gazipasa-belediyespordan-hakem-tepkisi-62942.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-16T17:58:14+03:00",
-   "baslik": "Manavgat Belediyespor'dan taraftara kritik maç daveti",
-   "dosya": "20261216-manavgat-belediyespordan-taraftara-kritik-mac-daveti-fecee.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-16T17:58:14+03:00",
    "baslik": "Yeni Parti Manavgat Kadın Kolları yönetimi tanıtıldı",
@@ -12086,6 +12043,38 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 12:28)"
+  },
+  {
+   "tarih": "2026-12-19T08:58:42+03:00",
+   "baslik": "Antalya ekonomisini güçlendirecek ortak projeler masaya yatırıldı",
+   "dosya": "20261218-antalya-ekonomisini-guclendirecek-ortak-projeler-masaya-a220d.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-19T08:58:42+03:00",
+   "baslik": "Antalya turizminde 2027 hedefi: 12 ay hareketlilik ve gelir artışı",
+   "dosya": "20261218-antalya-turizminde-2027-hedefi-12-ay-hareketlilik-ve-gelir-94cef.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-19T08:58:42+03:00",
+   "baslik": "CHP Muratpaşa İlçe Başkanlığı Şirinyalı Pazarı'nda vatandaşla buluşacak",
+   "dosya": "20261218-chp-muratpasa-ilce-baskanligi-sirinyali-pazarinda-vatandasla-3b0a1.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-19T08:58:42+03:00",
+   "baslik": "Rus hakimlikten Antalya'da avukatlığa uzanan yaşam öyküsü",
+   "dosya": "20261218-rus-hakimlikten-antalyada-avukatliga-uzanan-yasam-oykusu-41aab.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
