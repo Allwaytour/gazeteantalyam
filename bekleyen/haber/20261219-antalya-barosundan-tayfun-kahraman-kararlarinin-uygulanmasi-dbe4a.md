@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-barosundan-tayfun-kahraman-tepkisi-ulkemiz-anayasasizliga-terk-edilemez/391765
 bekleme:
   ilk: '2026-12-19T20:00:11+03:00'
-  deneme: 0
-  sonraki: '2026-12-19T22:00:11+03:00'
+  deneme: 1
+  sonraki: '2026-12-20T02:00:11+03:00'
   brief:
     ana_konu: Antalya Barosu'nun Tayfun Kahraman kararlarına yönelik basın açıklaması
     olmasi_gereken:
