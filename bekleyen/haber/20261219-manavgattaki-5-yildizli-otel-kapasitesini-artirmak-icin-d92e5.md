@@ -43,8 +43,8 @@ kaynak: Turizm Güncel
 kaynak_url: https://www.turizmguncel.com/haber/antalyadaki-5-yildizli-luks-otelin-oda-sayisi-artacak
 bekleme:
   ilk: '2026-12-19T16:59:25+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T22:59:25+03:00'
+  deneme: 2
+  sonraki: '2026-12-20T04:59:25+03:00'
   brief:
     ana_konu: Manavgat'taki otelin kapasite artışı için ÇED sürecinin başlaması
     olmasi_gereken:

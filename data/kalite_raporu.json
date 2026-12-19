@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-09T22:37:20+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 4,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-12-09T23:07:28+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6979,41 +6964,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-19T22:59:19+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T02:23:08+03:00",
-   "baslik": "Manavgat'ta dernekler için kapasite geliştirme toplantısı düzenlendi",
-   "dosya": "20261216-manavgatta-dernekler-icin-kapasite-gelistirme-toplantisi-25da2.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:54)"
-  },
-  {
-   "tarih": "2026-12-17T02:23:08+03:00",
-   "baslik": "Manisa FK gözünü Sarıyer maçına çevirdi",
-   "dosya": "20261216-manisa-fk-gozunu-sariyer-macina-cevirdi-1af8b.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-17T02:53:25+03:00",
-   "baslik": "Antalya'da çiftçilerden ve tarım esnafından 72 ay yapılandırma talebi",
-   "dosya": "20261216-antalyada-ciftcilerden-ve-tarim-esnafindan-72-ay-d9ee7.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-17T02:53:25+03:00",
-   "baslik": "Aydın Gülmez'den Antalyaspor maçı öncesi birlik çağrısı",
-   "dosya": "20261216-aydin-gulmezden-antalyaspor-maci-oncesi-birlik-cagrisi-22e68.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 08:24)"
-  },
   {
    "tarih": "2026-12-17T02:53:25+03:00",
    "baslik": "Manisa Futbol Kulübü yeni yıla galibiyetle girmeyi hedefliyor",
@@ -12104,6 +12072,54 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 04:07)"
+  },
+  {
+   "tarih": "2026-12-19T22:59:37+03:00",
+   "baslik": "Elektrik Mühendisleri Odası Antalya Şubesi'nden onur gecesi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/emo-antalyada-onur-gecesi-saban-tattan-25ten-60-yila-mesleki-vefa/391770",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261219-elektrik-muhendisleri-odasi-antalya-subesinden-onur-gecesi-5fe97.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "6ae082eae3ee753a",
+    "puan": 7,
+    "gerekce": "Gecenin düzenlendiği kapalı salonu ve davet masalarını gösteriyor, ancak doğrudan ödül törenini yansıtmıyor.",
+    "gorunen": "Işıklandırmalı ahşap tavanlı uzun yemek masalarının yer aldığı kapalı salon",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-19T22:59:52+03:00",
+   "baslik": "Antalya'daki otellerin ilave yatak kapasitesine katılım payı geliyor",
+   "dosya": "20261219-antalyadaki-otellerin-ilave-yatak-kapasitesine-katilim-payi-c8ea7.md",
+   "deneme": 2,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-19T22:59:52+03:00",
+   "baslik": "Çorum FK devre arası kampı için Antalya'yı seçecek",
+   "dosya": "20261219-corum-fk-devre-arasi-kampi-icin-antalyayi-sececek-a2299.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 18 column 7 (char 409)",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-19T22:59:52+03:00",
+   "baslik": "Manavgat'taki 5 yıldızlı otel kapasitesini artırmak için harekete geçti",
+   "dosya": "20261219-manavgattaki-5-yildizli-otel-kapasitesini-artirmak-icin-d92e5.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:59)"
   }
  ]
 }
