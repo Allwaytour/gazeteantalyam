@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-09T12:36:23+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 2,
-   "iptal": 3,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 8
-  },
-  {
    "tarih": "2026-12-09T13:06:42+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -7000,25 +6985,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-19T12:58:37+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T18:58:22+03:00",
-   "baslik": "Kültür ve Turizm Bakanı Ersoy'dan Serik'teki yangın için taziye",
-   "dosya": "20261216-kultur-ve-turizm-bakani-ersoydan-serikteki-yangin-icin-ff0e9.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-16T19:26:55+03:00",
-   "baslik": "Kekova'daki 4 bin 700 yıllık batık Türkiye'nin en önemli ikinci keşfi seçildi",
-   "dosya": "20261216-kekovadaki-4-bin-700-yillik-batik-turkiyenin-en-onemli-42b70.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:22)"
-  },
   {
    "tarih": "2026-12-16T19:26:55+03:00",
    "baslik": "Kültür ve Turizm Bakanı Ersoy'dan Serik'teki yangın için taziye",
@@ -12101,6 +12083,44 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-19T12:59:27+03:00",
+   "baslik": "Antalya kruvaziyer turizminde ivme kazandı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/kruvaziyerde-kusadasi-ve-istanbul-kaybetti-antalya-zirveye-kostu/391728",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261219-antalya-kruvaziyer-turizminde-ivme-kazandi-1d6a0.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-19T13:03:33+03:00",
+   "baslik": "AK Parti Muratpaşa ilçe yönetiminde istifa ve atama sürecinin perde arkası",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/ak-parti-muratpasada-perde-arkasi-ortaya-cikti-tuncay-hayta-sureci-anlatti/391725",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261219-ak-parti-muratpasa-ilce-yonetiminde-istifa-ve-atama-3067d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
