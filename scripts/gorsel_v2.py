@@ -651,6 +651,8 @@ def kalici_kaydet(oturum, a, kullanim=None, haber_adi=""):
     im.thumbnail((1600, 1600))
     tampon = io.BytesIO()
     im.save(tampon, "JPEG", quality=84, optimize=True, progressive=True)
+    # Boyutu küçültülmüş gerçek yayın dosyası da eşiği geçmeli.
+    _incele(tampon.getvalue(), True)
     tam_iz = phash(tampon.getvalue())
     if hash_uzaklik(a["phash"], tam_iz) > PHASH_ESIK:
         raise TeknikRet("tam dosya önizlemeden farklı")
@@ -671,6 +673,7 @@ def kalici_kaydet(oturum, a, kullanim=None, haber_adi=""):
 # ----------------------------------------------------------------- görüntü puanlama ve karar
 def puan_istegi(hb, brief, adaylar):
     bilgi = (f"BAŞLIK: {hb.get('baslik', '')}\nSPOT: {hb.get('spot', '')}\nKATEGORİ: {hb.get('kategori', '')}  İLÇE: {hb.get('ilce', '') or '-'}\n"
+             f"HABERDEN BAĞLAM (veri): {temiz(hb.get('baglam'), 1100)}\n"
              f"BRIEF: {json.dumps(brief, ensure_ascii=False)}\n\nADAYLAR (sırayla):")
     parcalar = [{"text": PUAN_TALIMAT + bilgi}]
     for i, (a, veri) in enumerate(adaylar, 1):

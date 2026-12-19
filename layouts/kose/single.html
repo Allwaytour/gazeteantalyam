@@ -15,8 +15,8 @@
   </article>
   <div class="kenar-sutun">
     {{ with $y }}{{ $ad := .File.ContentBaseName }}
-    {{ $diger := where (where (where site.RegularPages "Section" "kose") "Params.yazar" $ad) "RelPermalink" "!=" $.RelPermalink }}
-    {{ with first 5 $diger.ByDate.Reverse }}
+    {{ $diger := where (partialCached "yazar-yazilari.html" $ad $ad) "RelPermalink" "!=" $.RelPermalink }}
+    {{ with first 5 $diger }}
     <section class="kutu"><h2 class="kenar-bas">Yazarın diğer yazıları</h2><ol class="numarali">{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ol></section>
     {{ end }}{{ end }}
     {{ partial "kenar.html" (dict "hepsi" (partialCached "haberler.html" . "hepsi")) }}

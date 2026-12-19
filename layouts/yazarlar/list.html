@@ -4,7 +4,7 @@
 <div class="yazar-izgara">
   {{ range . }}
     {{ $ad := .File.ContentBaseName }}
-    {{ $yazilar := (where (where (where site.RegularPages "Section" "kose") "Params.yazar" $ad) "Params.kaldirildi" "ne" true).ByDate.Reverse }}
+    {{ $yazilar := partialCached "yazar-yazilari.html" $ad $ad }}
     <a class="yazar-kutu" href="{{ .RelPermalink }}">
       {{ partial "yazar-foto.html" . }}
       <b>{{ .Title }}</b>

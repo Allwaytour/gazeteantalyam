@@ -6,7 +6,7 @@
   <div class="yazar-serit">
     {{ range $y := . }}
       {{ $ad := $y.File.ContentBaseName }}
-      {{ $son := index (where (where site.RegularPages "Section" "kose") "Params.yazar" $ad).ByDate.Reverse 0 }}
+      {{ $son := index (partialCached "yazar-yazilari.html" $ad $ad) 0 }}
       <a class="yazar-kart" href="{{ with $son }}{{ .RelPermalink }}{{ else }}{{ $y.RelPermalink }}{{ end }}">
         <span class="yk-portre">{{ partial "yazar-foto.html" $y }}</span>
         <span class="yk-metin">

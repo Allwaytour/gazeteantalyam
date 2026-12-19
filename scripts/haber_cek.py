@@ -803,7 +803,8 @@ def kalite_v2_isle(h, yz, kaynak_metin, url, kullanim, tur, onbellek):
     duz = son
     kimza = gs.konu_imzasi(duz["baslik"], duz["spot"], kat)
     tarih = datetime.fromtimestamp(h["ts"], TR).date()
-    hb = {"baslik": duz["baslik"], "spot": duz["spot"], "kategori": kat, "ilce": ilce, "tarih": tarih}
+    hb = {"baslik": duz["baslik"], "spot": duz["spot"], "kategori": kat, "ilce": ilce, "tarih": tarih,
+          "baglam": govde[:3600]}
     ajans = bool(AJANS_KAYNAK.search(f"{url} {h.get('kaynak', '')}"))
     kayit = {"tarih": datetime.now(TR).isoformat(timespec="seconds"), "baslik": duz["baslik"], "kaynak": h.get("kaynak", ""), "kaynak_url": url,
              "ajans_kaynakli": ajans,
@@ -863,6 +864,7 @@ def bekleyenleri_isle(kullanim, tur, onbellek, sinir=6):
         tarih = datetime.fromisoformat(str(v.get("date"))).date()
         kat = (v.get("kategoriler") or ["Gündem"])[0]
         hb = {"baslik": v.get("title", ""), "spot": v.get("ozet", ""), "kategori": kat, "ilce": (v.get("ilceler") or [""])[0], "tarih": tarih}
+        hb["baglam"] = govde[:3600]
         hb["deneme"] = int(b.get("deneme") or 0) + 1
         if hd.tekrar(v, govde, [HABER_KLASOR]):
             rapor = {"engeller": ["beklerken aynı haber yayımlandı"]}

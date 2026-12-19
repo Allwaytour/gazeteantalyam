@@ -272,8 +272,11 @@ def kaydet(gorsel_url, sayfa_url):
     if not r.headers.get("Content-Type", "image/").startswith("image/") or len(r.content) > 25_000_000:
         raise ValueError("görsel değil ya da çok büyük")
     im = Image.open(io.BytesIO(r.content))
-    im = im.convert("RGB")
-    if im.width < 600 or im.width < im.height * 0.9:
+    if im.width * im.height > 36_000_000:
+        raise ValueError("görsel çok büyük")
+    from PIL import ImageOps
+    im = ImageOps.exif_transpose(im).convert("RGB")
+    if im.width < 800 or im.height < 450 or not 1 <= im.width / im.height <= 2.75:
         raise ValueError(f"yatay ve yeterli boyutta değil ({im.width}x{im.height})")
     im.thumbnail((1280, 1280))
     cikti = io.BytesIO()

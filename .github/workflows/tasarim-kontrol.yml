@@ -25,7 +25,7 @@ jobs:
         with:
           hugo-version: "0.140.2"
           extended: true
-      - run: pip install -q PyYAML playwright && python scripts/terimler.py
+      - run: pip install -q PyYAML playwright beautifulsoup4 && python scripts/terimler.py
       - uses: actions/cache@v4
         with:
           path: resources/_gen/images
@@ -47,13 +47,10 @@ jobs:
           name: gazete-antalya-onizleme
           path: "*-*.jpg"
           retention-days: 14
-      - name: Önizleme karelerini denetle
-        if: always()
-        run: |
-          python - <<'PY'
-          import base64, pathlib, textwrap
-          for f in pathlib.Path('.').glob('*-[0-9]*.jpg'):
-              if f.stem in ('ana-390','gece-390','konyaalti-390','musa-simsek-390','ana-1280'):
-                  for line in textwrap.wrap(base64.b64encode(f.read_bytes()).decode(), 1100):
-                      print("GA_VIEW_"+f.stem+" "+line)
-          PY
+      - name: İndirilebilir önizleme paketini denetle
+        run: python tasarim/onizleme.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GazeteAntalya-Onizleme
+          path: onizleme/
+          retention-days: 30

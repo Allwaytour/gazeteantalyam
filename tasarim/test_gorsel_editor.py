@@ -46,6 +46,8 @@ class Editor(unittest.TestCase):
             puan,red = g.karar({"kaynak":"pixabay"},{"puan":10,"gorunen":gosterilen}, {}, {"baslik":konu})
             self.assertTrue(red,konu)
         self.assertFalse(g.yerel.ikinci_kontrol({"baslik":"COP31 otobüs hatları"},"Otobüs durağı"))
+        self.assertFalse(g.yerel.ikinci_kontrol({"baslik":"İklim zirvesinin etkileri",
+            "baglam":"Elektrikli otobüs alındı. Otobüs filosu yenilendi."},"Elektrikli otobüs"))
 
     def test_kurum_kaniti(self):
         br = {"varliklar":[{"ad":"Ayşe Yılmaz","tur":"kisi"}]}

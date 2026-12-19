@@ -50,6 +50,7 @@ def dene():
         sec = v.get("gorsel_secim") or {}
         gorunen = sec.get("gosterilen") or ""
         say["görüntü tarifi mevcut"] += int(bool(gorunen))
+        hb["baglam"] = metin[:3600]
         uyum = g.yerel.ikinci_kontrol(hb, gorunen) or g.yerel.yanlis_ilce(hb,gorunen)
         if uyum:
             print("Görsel uyarısı", ad, uyum, gorunen[:120])
@@ -64,13 +65,14 @@ def dene():
             continue
         dosyalar.add(dosya)
         veri = dosya.read_bytes()
+        izler[ad] = g.phash(veri)
         try:
             g._incele(veri, True)
         except (ValueError,OSError) as err:
             say["teknik ret"] += 1
             print("Teknik uyarı", ad, str(err)[:100])
             continue
-        izler[ad] = g.phash(veri)
+        say["teknik geçti"] += 1
     for a,b in combinations(veriler,2):
         if hd.benzer_metin(a[2], b[2]):
             say["benzer metin çifti"] += 1
@@ -80,7 +82,7 @@ def dene():
             if fark <= g.PHASH_ESIK:
                 say["benzer kare çifti"] += 1
                 print("Yakın görsel", fark, a[0], b[0])
-    print("GERÇEK HABER",len(veriler),"Farklı yerel dosya", len(dosyalar), "Teknik kontrolden geçti",len(izler))
+    print("GERÇEK HABER",len(veriler),"Farklı yerel dosya", len(dosyalar), "Teknik kontrolden geçti",say["teknik geçti"])
     print("Metin ve fotoğraf bulguları",dict(say))
     print("Yakın kare",say["benzer kare çifti"],"Benzer metin",say["benzer metin çifti"])
     print("Kaynak doğruluğu ölçülmedi. Eklenen sayı ve özdeş metin deneyleri yapaydır.")

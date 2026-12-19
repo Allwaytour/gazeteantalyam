@@ -166,6 +166,12 @@ def ikinci_kontrol(hb, gorunen):
     kare = duz(gorunen)
     if not konu or not kare:
         return ""
+    # Toplu taşımanın nasıl değiştiği haberin konularından biriyse,
+    # konferans haberindeki otobüs fotoğrafı doğrudan ilgili olabilir.
+    baglam = duz(hb.get("baglam"))
+    if re.search(r"\b(?:cop ?31|iklim zirve|iklim konferans)", konu) and "otobus" in kare:
+        if "otobus" in duz(hb.get("spot")) or len(re.findall(r"\botobus\w*", baglam)) >= 2:
+            return ""
     for ana, yan, kanit in KARSIT:
         if re.search(ana, konu) and re.search(yan, kare) and not re.search(kanit, kare) and not re.search(yan, konu):
             return "ana konu ile görüntüde anlatılan nesne çelişiyor"

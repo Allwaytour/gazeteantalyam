@@ -108,12 +108,19 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
     article.evaluate(gesture,[end,322])
     page.wait_for_url("**"+url)
     print("Gece modu, galeri ve haber kaydırma doğrulandı")
+    page.goto(base)
+    son_yazi = page.locator(".yazar-kart").filter(has_text="Musa Şimşek").first.get_attribute("href")
     for path,selector in (("ilceler/konyaalti/",".ga-yerler"),("yazarlar/musa-simsek/",".yazar-profil"),("yazarlar/",".yazar-izgara")):
         for width in (320,390,820,1280):
             page.set_viewport_size({"width":width,"height":900})
             page.goto(base+path)
             page.locator(selector).wait_for()
             assert page.evaluate("document.documentElement.scrollWidth") <= width, (path,width)
+            if selector == ".yazar-profil":
+                assert page.locator(".ga-son-yazi").get_attribute("href")==son_yazi
+            if selector == ".ga-yerler" and page.locator(".ga-yerel img").count():
+                ratio = page.locator(".ga-yerel img").evaluate("el => el.clientWidth/el.clientHeight")
+                assert 1.55 < ratio < 1.82, (width,ratio)
             if width==390:
                 page.screenshot(path=path.strip("/").split("/")[-1]+"-390.jpg",quality=78)
     browser.close()
