@@ -40,8 +40,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalyanin-geliri-turkiyeyi-asti
 bekleme:
   ilk: '2026-12-19T13:29:20+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T19:29:20+03:00'
+  deneme: 2
+  sonraki: '2026-12-20T01:29:20+03:00'
   brief:
     ana_konu: Antalya'da kişi başına düşen milli gelirin Türkiye ortalamasını aşması.
     olmasi_gereken:
