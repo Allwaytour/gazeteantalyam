@@ -44,8 +44,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyada-minik-kasiflerin-yeni-adresi-3-ayda-bin-ogrenci
 bekleme:
   ilk: '2026-12-19T06:28:20+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T12:28:20+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T18:28:20+03:00'
   brief:
     ana_konu: Orman Okulu'nda doğa eğitimi alan çocuklar
     olmasi_gereken:
