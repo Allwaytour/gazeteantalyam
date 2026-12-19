@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/gazipasa/gazipasada-emeklilerin-taleplerine-yeni-partiden-destek/391690
 bekleme:
   ilk: '2026-12-18T21:30:04+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T03:30:04+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T09:30:04+03:00'
   brief:
     ana_konu: Gazipaşa'da emeklilerin hak talepleri için düzenlenen basın açıklaması
     olmasi_gereken:
