@@ -342,7 +342,7 @@ Kurallar:
 - Anlamı, olguları, sayıları, tarihleri, adları ve cümle yapısını DEĞİŞTİRME; yeni bilgi ekleme, cümle silme, yeniden yazma.
 - Kaynakta Türkçe karakterler eksik olabilir: tüm ç, ğ, ı, İ, ö, ş, ü harflerini doğru kullan (Universitesi → Üniversitesi, Ayse → Ayşe, aldi → aldı).
 - Bitişik yazılmış kelimeleri ayır (Baziulkelerde → Bazı ülkelerde), bozuk kelimeleri düzelt (ulaşırmışken → ulaşırken).
-- Özel adlara gelen ekleri kesme işaretiyle ayır (Çetin den → Çetin'den). Kesme işareti olarak yalnızca ' kullan.
+- Tam yazılan kurum adlarına gelen ekleri ayırma (Antalya Büyükşehir Belediyesinin). Kişi ve yer adlarında, kısaltmalarda gereken kesmeyi kullan (Çetin'den, Antalya'nın, TBMM'de). Kesme işareti ' olsun.
 - Ek ünlü uyumunu düzelt (Antalya'nin → Antalya'nın).
 - Başlık cümle düzeninde olsun: yalnızca ilk harf ve özel adlar büyük; tamamı büyük harf yasak.
 - Etiketler kişi/kurum/yer adlarıdır: yalnızca Türkçe karakterlerini ve yazımını düzelt.

@@ -22,7 +22,8 @@ YAYINCI = {
     "www.antalyahakkinda.com", "www.antalyahurses.com", "www.trthaber.com",
     "www.antalyabugun.com", "www.alanyapostasi.com.tr", "www.gazetebir.com.tr",
     "www.lidergazete.com", "www.mygazete.com", "www.yenialanya.com", "www.hurriyet.com.tr",
-    "www.dha.com.tr", "www.aa.com.tr", "www.iha.com.tr", "www.manavgathaber.com",
+    "www.akdenizmanset.com.tr", "www.gunhaber.com.tr", "www.alanyaturk.com",
+    "www.alanyagazetesi.com.tr", "www.kemergozcu.com", "www.dha.com.tr", "www.aa.com.tr", "www.iha.com.tr", "www.manavgathaber.com",
 }
 UA = "GazeteAntalyaBot/1.0 (+https://www.gazeteantalyam.com/)"
 
@@ -33,6 +34,7 @@ def incele(veriler):
     genel = Counter()
     tekrarlanan = Counter()
     uyari = Counter()
+    duzenlenen = Counter()
     for ad, v, metin in veriler:
         a = temiz(v, metin)
         t = a["baslik"]+"\n"+a["spot"]+"\n"+metin
@@ -45,14 +47,16 @@ def incele(veriler):
         for x in re.split(r"(?<=[.!?])\s+",metin):
             tekrarlanan[" ".join(hd.duz(x).split()[-4:])] += 1
         say = hd.dil(t)
-        if hasattr(hd,"bicim"):
-            say += hd.bicim(a)
+        say += hd.bicim(a)
+        _, duzen = hd.iyilestir(a)
+        duzenlenen.update(duzen)
         uyari.update(set(say))
         if say:
             print("YAZI",ad," | ".join(say)[:155])
     print("Arşiv",len(veriler),veriler[-1][1]["date"],veriler[0][1]["date"])
     print("Gözlemler",dict(genel))
     print("Dil uyarıları",dict(uyari))
+    print("Uygulanan düzeltmeler (kopyada)",dict(duzenlenen))
     print("Yinelenen sonlar",[i for i in tekrarlanan.most_common(15) if i[1]>1])
     print("Yayıncı dağılımı",Counter(urlsplit(v.get("kaynak_url","")).hostname for _,v,_ in veriler).most_common(22))
 
@@ -71,6 +75,8 @@ def indir(s, url):
 
 def karsilastir(veriler):
     import trafilatura
+    # Üç bilinen yazı karşılaştırılabilir örnek kümesinde kalsın.
+    veriler=sorted(veriler,key=lambda x:0 if x[0].endswith(("d15d0.md","f94ce.md","b3e7a.md")) else 1)
     ziyaret = Counter()
     sonuc = Counter()
     with requests.Session() as s:
@@ -108,13 +114,16 @@ def karsilastir(veriler):
             if u:
                 sonuc["uyarı içeren"]+=1
             print("KONTROL",ad,len(govde),u)
-            if hasattr(hd,"iyilestir"):
-                yeni, notlar=hd.iyilestir(a,kaynak)
-                son=hd.denetle(yeni,kaynak,(v.get("ilceler") or [""])[0],h.ILCE_ESLER)
-                if notlar:
-                    print("DÜZELTME",ad,notlar,son)
-                sonuc["düzenlemeli"]+=bool(notlar)
-                sonuc["düzenleme sonrası uyarılı"]+=bool(son)
+            yeni, notlar=hd.iyilestir(a)
+            ilce=(v.get("ilceler") or [""])[0]
+            if ilce and not hd.ilce_var(ilce,kaynak,h.ILCE_ESLER):
+                ilce=""
+                notlar.append("etiket kaldırıldı")
+            son=hd.denetle(yeni,kaynak,ilce,h.ILCE_ESLER)
+            if notlar:
+                print("DÜZELTME",ad,notlar,son)
+            sonuc["düzenlemeli"]+=bool(notlar)
+            sonuc["düzenleme sonrası uyarılı"]+=bool(son)
     print("KAYNAK ÖZETİ", dict(sonuc))
     if not sonuc["kaynak incelendi"]:
         print("::warning::Gerçek kaynak gövdesine ulaşılamadı")
