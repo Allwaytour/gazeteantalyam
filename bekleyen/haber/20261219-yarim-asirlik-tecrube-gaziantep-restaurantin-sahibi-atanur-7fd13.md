@@ -41,8 +41,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/patron-is-basinda
 bekleme:
   ilk: '2026-12-19T23:29:41+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T01:29:41+03:00'
+  deneme: 1
+  sonraki: '2026-12-20T05:29:41+03:00'
   brief:
     ana_konu: Gaziantep Restaurant sahibi Atanur Yılmaz'ın mutfaktaki çalışması
     olmasi_gereken:
