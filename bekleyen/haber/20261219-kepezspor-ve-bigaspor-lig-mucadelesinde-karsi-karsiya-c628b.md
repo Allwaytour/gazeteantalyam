@@ -43,8 +43,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/kepezspor-ile-bigaspor-bugun-saat-1300te-sahaya-cikiyor
 bekleme:
   ilk: '2026-12-19T14:29:44+03:00'
-  deneme: 0
-  sonraki: '2026-12-19T16:29:44+03:00'
+  deneme: 1
+  sonraki: '2026-12-19T20:29:44+03:00'
   brief:
     ana_konu: Kepezspor ve Bigaspor futbol karşılaşması
     olmasi_gereken:
