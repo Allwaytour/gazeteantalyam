@@ -2,8 +2,6 @@
 title: Ipard 3 programı 13'üncü başvuru çağrı ilanı yayımlandı
 date: '2026-12-19T12:08:00+03:00'
 ozet: Çiftlik faaliyetlerinin çeşitlendirilmesi ve iş geliştirme tedbiri kapsamında 52 milyon avro hibe desteği sağlanacağı duyuruldu.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler: []
@@ -16,24 +14,31 @@ gorsel_sinif: tarim
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Çiftlikte serbest gezen hindiler ve tavuklar
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
-  konu_imza: 9f2efbb762cf
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gerekce: 'Görsel puanı 7/10: Çiftlik faaliyetleri ve kırsal üretimi doğrudan gösteren, haberin konusuna uygun bir çiftlik görseli.'
+  surum: b2
+  konu_imza: e62a0d2a0e98
+  gorsel_url: /images/haber-gorsel/a01095049e44e0dd.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Çiftlik faaliyetleri ve kırsal üretimi doğrudan gösteren, haberin konusuna uygun bir çiftlik görseli.
+    tarih: '2026-12-19T14:59:56+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,32 +46,9 @@ otomatik: true
 yz: true
 kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/ipard-3-programi-13uncu-basvuru-cagri-ilani-yayimlandi
-bekleme:
-  ilk: '2026-12-19T12:30:55+03:00'
-  deneme: 0
-  sonraki: '2026-12-19T14:30:55+03:00'
-  brief:
-    ana_konu: IPARD 3 Programı kapsamında tarımsal hibe desteği verilmesi
-    olmasi_gereken:
-    - tarım arazisi
-    - çiftlik
-    - üretici
-    varliklar:
-    - ad: Tarım ve Kırsal Kalkınmayı Destekleme Kurumu
-      tur: kurum
-    kacinilacaklar:
-    - şehir merkezi
-    - kapalı alan
-    sorgular_en:
-    - agriculture farm Turkey
-    - rural development
-    sorgular_tr:
-    - tarım arazisi
-    - çiftlik
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797671280
+gorsel: /images/haber-gorsel/a01095049e44e0dd.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Tarım ve Orman Bakanı İbrahim Yumaklı, sanal medya hesabı üzerinden yaptığı açıklamada, söz verdikleri gibi yıl bitmeden ilana çıkıldığını belirtti. IPARD 3 Programı 13'üncü Başvuru Çağrı İlanı'nın yayımlandığı, Çiftlik Faaliyetlerinin Çeşitlendirilmesi ve İş Geliştirme Tedbiri kapsamında 52 milyon avro hibe desteği sağlanacağı ifade edildi. Kırsalın bereketinin, üreticinin emeğinin ve girişimciliğinin büyütülmeye devam edileceği vurgulandı.
 

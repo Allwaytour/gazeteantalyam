@@ -42,8 +42,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalya-milletvekili-turkiye-ikincisi
 bekleme:
   ilk: '2026-12-19T12:32:21+03:00'
-  deneme: 0
-  sonraki: '2026-12-19T14:32:21+03:00'
+  deneme: 1
+  sonraki: '2026-12-19T18:32:21+03:00'
   brief:
     ana_konu: Antalya Milletvekili Aykut Kaya'nın başarı sıralamasında ikinci olması
     olmasi_gereken:
