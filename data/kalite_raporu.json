@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-09T02:35:33+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-09T03:00:06+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7005,52 +6992,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-19T03:27:37+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T14:24:04+03:00",
-   "baslik": "Kepez Vakfı çölyak hastaları ve glutensiz beslenenler için çeşit sunuyor",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/kepez-vakfi-ile-glutensiz-yasama-erisilebilir-destek/579474/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261216-kepez-vakfi-colyak-hastalari-ve-glutensiz-beslenenler-icin-2d44e.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "14e076e340ac69c8",
-    "puan": 8,
-    "gerekce": "Haberin kurumsal kaynağına ait, doğrudan üretimi ve yetkilileri gösteren uygun bir haber fotoğrafı.",
-    "gorunen": "Kepez Vakfı tesisinde üretim inceleyen yetkililer",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-16T14:24:37+03:00",
-   "baslik": "Antalya'da çiftçilerden ve tarım esnafından 72 ay yapılandırma talebi",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/ciftciye-72-ay-yapilandirma-talebi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261216-antalyada-ciftcilerden-ve-tarim-esnafindan-72-ay-d9ee7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 12 column 7 (char 228)"
-   }
-  },
   {
    "tarih": "2026-12-16T14:24:49+03:00",
    "baslik": "Atso başkanı Bahar'dan Altıntaş ve hal yasası açıklaması",
@@ -12209,6 +12166,22 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 08:56)"
+  },
+  {
+   "tarih": "2026-12-19T03:28:02+03:00",
+   "baslik": "Antalya'da belediye başkanlarından parti değişimi iddialarına yanıt",
+   "dosya": "20261218-antalyada-belediye-baskanlarindan-parti-degisimi-iddialarina-0f03a.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-19T03:28:02+03:00",
+   "baslik": "Serik Belediyesi'nden taksi durağı ve dükkanlar için kiralama ihalesi",
+   "dosya": "20261218-serik-belediyesinden-taksi-duragi-ve-dukkanlar-icin-kiralama-aba23.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 09:08)"
   }
  ]
 }

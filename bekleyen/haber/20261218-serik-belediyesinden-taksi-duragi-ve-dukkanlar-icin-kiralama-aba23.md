@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/serik/taksi-duragindan-cay-bahcesine-serikte-14-ihale/391631
 bekleme:
   ilk: '2026-12-18T21:08:43+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T03:08:43+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T09:08:43+03:00'
   brief:
     ana_konu: Serik Belediyesi'nin taşınmaz kiralama ihaleleri
     olmasi_gereken:
