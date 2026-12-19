@@ -18,6 +18,7 @@
 .ga-bas{position:relative;z-index:50;background:white}
 .ga-kunye,.ga-sol,.ga-sag,.ga-ihbar,.ga-btn,.ga-nav nav,.ga-nav a,.ga-nav button,.ga-oklar,.ga-oklar button,.ga-islem,.ga-boy{display:flex;align-items:center}
 .ga-kunye{display:grid;grid-template-columns:1fr auto 1fr;height:91px}
+.ga-kunye .logo{position:static;transform:none}
 .ga-kunye .logo img{height:76px}
 .ga-sol,.ga-sag{gap:20px}
 .ga-sag{justify-content:flex-end}
@@ -105,7 +106,7 @@
 .gazete .bolum-bas:after{background:transparent}
 .gazete .bolum-bas>a:hover,.ga-kent a:hover{color:var(--turuncu-koyu)}
 .gazete .bolum-bas .ga-oklar{order:3}
-.gazete .yazarlar-bolum{margin:30px 0}
+.gazete .yazarlar-bolum{margin:30px 0;padding:0}
 .gazete .yazarlar-bolum .bolum-bas{padding:0;border:0}
 .gazete .yazarlar-bolum .bolum-bas:after{background:var(--cizgi)}
 .gazete .yazar-serit{grid-auto-columns:calc((100% - 48px)/3);gap:24px;scrollbar-width:none}
