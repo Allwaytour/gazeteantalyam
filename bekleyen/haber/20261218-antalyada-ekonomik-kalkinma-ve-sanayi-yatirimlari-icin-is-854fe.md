@@ -45,8 +45,8 @@ kaynak: Anka Haber
 kaynak_url: https://ankahaber.net/haber/antalya-da-kentin-ekonomik-potansiyeli-ele-alindi-56968441
 bekleme:
   ilk: '2026-12-19T05:58:38+03:00'
-  deneme: 0
-  sonraki: '2026-12-19T07:58:38+03:00'
+  deneme: 1
+  sonraki: '2026-12-19T11:58:38+03:00'
   brief:
     ana_konu: Antalya'da ekonomik iş birliği toplantısı
     olmasi_gereken:

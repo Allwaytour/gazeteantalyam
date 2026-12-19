@@ -41,8 +41,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalya-tarimda-zirveyi-birakmiyor-31-urunde-lider-15-urunde-hedef-zirve
 bekleme:
   ilk: '2026-12-19T02:28:09+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T08:28:09+03:00'
+  deneme: 2
+  sonraki: '2026-12-19T14:28:09+03:00'
   brief:
     ana_konu: Antalya'nın tarımsal üretim gücü
     olmasi_gereken:
