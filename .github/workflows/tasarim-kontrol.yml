@@ -30,17 +30,3 @@ jobs:
       - name: Mobil ve masaüstü işlevlerini sına
         if: always() && hashFiles('public/index.html') != ''
         run: python3 tasarim/ekran_kontrol.py
-      - name: Ana sayfa ve örnek haber için sıkıştırılmış HTML önizlemesi
-        if: always() && hashFiles('public/index.html') != ''
-        run: |
-          python3 - <<'PY'
-          import gzip, base64, pathlib, textwrap
-          root = pathlib.Path("public")
-          pages = [root / "index.html"] + list(root.glob("haber/20261218-milli-takim-yuzme-secmeleri-*/index.html"))
-          for num, path in enumerate(pages):
-              for row in textwrap.wrap(base64.b64encode(gzip.compress(path.read_bytes())).decode(), 1200):
-                  print("HUGO_PAGE_%d " % num + row)
-          for file in pathlib.Path(".").glob("*-[0-9]*.jpg"):
-              for row in textwrap.wrap(base64.b64encode(file.read_bytes()).decode(), 1200):
-                  print("HUGO_VIEW_%s " % file.stem + row)
-          PY
