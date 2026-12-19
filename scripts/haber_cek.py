@@ -840,6 +840,7 @@ def bekleyenleri_isle(kullanim, tur, onbellek, sinir=6):
         tarih = datetime.fromisoformat(str(v.get("date"))).date()
         kat = (v.get("kategoriler") or ["Gündem"])[0]
         hb = {"baslik": v.get("title", ""), "spot": v.get("ozet", ""), "kategori": kat, "ilce": (v.get("ilceler") or [""])[0], "tarih": tarih}
+        hb["deneme"] = int(b.get("deneme") or 0) + 1
         brief = gorsel_v2.brief_duzelt(b.get("brief"), hb)
         secim, gk = gorsel_bul(hb, brief, kullanim, ad, tur, onbellek)
         deneme = int(b.get("deneme") or 0) + 1
@@ -855,7 +856,13 @@ def bekleyenleri_isle(kullanim, tur, onbellek, sinir=6):
             k["durum"] = "yayinlandi"
             print(f"Bekleyen haber yayımlandı ({deneme}. yeniden deneme): {ad}")
         elif gk.get("hata"):
-            k["durum"] = "hata; sonraki turda yeniden"
+            # Altyapı hatası bir görsel reddi değildir. Deneme sayısını tüketme,
+            # arka arkaya başarısız olan dosyalar diğer haberleri engellemesin.
+            b.update(sonraki=(simdi_ + timedelta(minutes=45)).isoformat(timespec="seconds"),
+                     son_sonuc=gk.get("sonuc", "")[:180])
+            v["bekleme"] = b
+            gs.md_yaz(yol, v, govde)
+            k["durum"] = "hata; 45 dakika sonra yeniden"
         elif deneme >= len(BEKLEME_SAAT):
             os.remove(yol)
             tur["iptal"] += 1
