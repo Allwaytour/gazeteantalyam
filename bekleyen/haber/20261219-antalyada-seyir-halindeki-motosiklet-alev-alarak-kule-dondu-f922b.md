@@ -41,8 +41,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/seyir-halindeki-motosiklet-yanginda-kule-dondu-119556530
 bekleme:
   ilk: '2026-12-19T12:30:00+03:00'
-  deneme: 0
-  sonraki: '2026-12-19T14:30:00+03:00'
+  deneme: 1
+  sonraki: '2026-12-19T18:30:00+03:00'
   brief:
     ana_konu: Seyir halindeyken yanan motosikletin söndürülmesi
     olmasi_gereken:
