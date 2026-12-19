@@ -38,15 +38,20 @@ def tara():
         oturum.headers["User-Agent"] = g.UA
         for bolge in ["Antalya", "Alanya", "Manavgat", "Kaleiçi", "Konyaaltı", "Kaş Antalya",
                       "Kemer Antalya", "Perge", "Aspendos", "Demre", "Side Antalya",
-                      "Patara", "Finike", "Kumluca", "Gazipaşa", "Serik Antalya", "Elmalı Antalya"]:
+                      "Patara", "Finike", "Kumluca", "Gazipaşa", "Serik Antalya", "Elmalı Antalya",
+                      "Antalya Airport", "Devlet Bahçeli", "Hakan Fidan", "Mansur Yavaş", "Ümit Özdağ",
+                      "Muhittin Böcek", "Ümit Uysal", "Antalya Büyükşehir Belediyesi"]:
             for sayfa in range(5 if bolge == "Antalya" else 1):
                 q = dict(action="query", generator="search", gsrnamespace=6, gsrlimit=50,
-                         gsroffset=sayfa*50, gsrsearch=bolge+" filetype:bitmap filelicense:unrestricted",
+                         gsroffset=sayfa*50, gsrsearch=bolge+" filetype:bitmap hastemplate:cc-zero",
                          prop="imageinfo", iiprop="size|mime|sha1|extmetadata",
                          iiextmetadatafilter="LicenseShortName|AttributionRequired")
                 time.sleep(1.5)
                 try:
                     j = g._cm(oturum, q)
+                    if j.get("error", {}).get("code") == "cirrussearch-too-busy-error":
+                        time.sleep(12)
+                        j = g._cm(oturum, q)
                     if "error" in j:
                         print("API", j["error"].get("code"))
                         return sonuc
@@ -64,7 +69,7 @@ def tara():
                             and ii.get("mime") in ("image/jpeg", "image/png", "image/webp")
                             and not g.COMMONS_DISLA.search(ad)
                             and re.fullmatch(r"CC[ -]?0|Public domain|PD", lis, re.I)
-                            and str(md.get("AttributionRequired", {}).get("value")).lower() == "false"):
+                            and str(md.get("AttributionRequired", {}).get("value")).lower() in ("false", "none", "0")):
                         sonuc.setdefault(ii["sha1"], (ad, lis, bolge))
                 print(bolge, "sayfa", sayfa, len(pages), "toplam aday", len(sonuc))
                 if len(pages) < 50:

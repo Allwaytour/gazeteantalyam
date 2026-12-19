@@ -12,6 +12,8 @@
     let pos = 0;
     function show(i) {
       pos = (i + items.length) % items.length;
+      const counter = root.querySelector("[data-sira]");
+      if (counter) counter.textContent = String(pos + 1).padStart(2,"0");
       items.forEach((item, n) => { item.hidden = n !== pos; });
       dots.forEach((button, n) => button.setAttribute('aria-pressed', String(n === pos)));
     }

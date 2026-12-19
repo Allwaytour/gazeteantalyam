@@ -53,6 +53,7 @@
           <div class="ga-ana">
             <div class="ga-etiket"><b>{{ .kategori }}</b>{{ with .ilce }}<span>{{ . }}</span>{{ end }}<time datetime="{{ .iso }}" data-zaman>{{ substr .iso 11 5 }}</time></div>
             <h2>{{ .baslik }}</h2>
+            {{ if and (lt (strings.RuneCount .baslik) 75) (ne .manset_duzen "yan") }}{{ with .ozet }}<p class="ga-spot">{{ . | plainify | truncate 135 }}</p>{{ end }}{{ end }}
           </div>
         </a>
       </article>
@@ -60,7 +61,7 @@
     </div>
     {{ if gt (len .) 1 }}
     <div class="ga-idare">
-      <div class="ga-cizgiler">{{ range $i, $h := . }}<button type="button" data-sec="{{ $i }}" aria-label="{{ add $i 1 }}. manşet" aria-pressed="{{ if $i }}false{{ else }}true{{ end }}"></button>{{ end }}</div>
+      <div class="ga-cizgiler"><span class="ga-sayac" aria-hidden="true"><b data-sira>01</b> / {{ printf "%02d" (len .) }}</span>{{ range $i, $h := . }}<button type="button" data-sec="{{ $i }}" aria-label="{{ add $i 1 }}. manşet" aria-pressed="{{ if $i }}false{{ else }}true{{ end }}"></button>{{ end }}</div>
       <div class="ga-oklar">{{ partial "ga-oklar.html" . }}</div>
     </div>
     {{ end }}
@@ -119,6 +120,8 @@
     {{ if site.Data.site.dikey_reklam }}{{ partial "vitrin-dikey.html" . }}{{ end }}
   </aside>
 </div>
+
+{{ partial "videolar.html" . }}
 
 {{/* İlçelerden */}}
 {{ with $ilceden }}

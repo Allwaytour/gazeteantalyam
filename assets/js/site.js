@@ -30,7 +30,7 @@
   // Döviz ve altın (ücretsiz açık kaynak kur servisi; yedek: Avrupa Merkez Bankası)
   var sayi = new Intl.NumberFormat("tr-TR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   function kurYaz(oran) { $$("[data-kur]").forEach(function (b) { var x = oran[b.getAttribute("data-kur")]; b.textContent = x ? sayi.format(x) : "–"; }); }
-  fetch("https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/try.json")
+  if ($("[data-kur]")) fetch("https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/try.json")
     .then(function (r) { return r.json(); })
     .then(function (v) { var t = v["try"]; kurYaz({ USD: 1 / t.usd, EUR: 1 / t.eur, GBP: 1 / t.gbp, ALTIN: t.xau ? 1 / t.xau / 31.1035 : 0 }); })
     .catch(function () {

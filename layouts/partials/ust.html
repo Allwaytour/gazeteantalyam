@@ -8,6 +8,10 @@
     </div>
     <a class="logo" href="{{ "/" | relURL }}" aria-label="{{ site.Title }} ana sayfa"><img src="{{ "images/logo.png" | relURL }}" alt="{{ site.Title }}" width="640" height="471"></a>
     <div class="ga-sag">
+      <button class="ga-btn ga-tema" data-tema-sec type="button" aria-label="Gece modu" aria-pressed="false">
+        <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14.5A9 9 0 0 1 9.5 3.2a9 9 0 1 0 11.3 11.3Z"/></svg>
+        <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
       <button class="ga-btn" type="button" data-ac="arama-panel" aria-controls="arama-panel" aria-label="Haberlerde ara" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l6 6"/></svg><span>Ara</span></button>
       {{ with site.Data.site.whatsapp }}<a class="ga-ihbar" href="https://wa.me/{{ . }}" target="_blank" rel="noopener">{{ partial "wa-ikon.html" 18 }} İhbar Hattı</a>{{ end }}
     </div>
@@ -57,20 +61,7 @@
 
 
 </header>
-{{ $hepsi := partialCached "haberler.html" . "hepsi" }}
-{{ $acil := first 1 (where (where $hepsi "son_dakika" true) "ts" "ge" (sub now.Unix 43200)) }}
-{{ if $hepsi }}
-<section class="ga-bant{{ if $acil }} ga-acil{{ end }}" aria-label="Haber akışı" data-dizi>
-  <div class="kap">
-    <strong>{{ if $acil }}Son dakika{{ else }}Son gelişmeler{{ end }}</strong>
-    <div class="ga-bant-liste" aria-live="polite">
-      {{ $dizi := first 8 $hepsi }}{{ if $acil }}{{ $dizi = $acil | append (first 7 (where $hepsi "link" "!=" (index $acil 0).link)) }}{{ end }}
-      {{ range $i,$h := $dizi }}<a href="{{ .link }}" data-sayfa {{ if $i }}hidden{{ end }}><time datetime="{{ .iso }}" data-saat>{{ substr .iso 11 5 }}</time><span>{{ .baslik }}</span></a>{{ end }}
-    </div>
-    <div class="ga-oklar">{{ partial "ga-oklar.html" . }}</div>
-  </div>
-</section>
-{{ end }}
+{{ partialCached "akis-bandi.html" . }}
 {{/* Üst reklam: ana sayfada manşet bloğunun altında, haber sayfasında ilk paragraftan sonra gösterilir; öteki sayfalarda burada.
      Görselin oranında sabit yer ayrılır (içerik kaymaz). */}}
 {{ if not (or .IsHome (and .IsPage (in (slice "haber" "kose") .Section))) }}<div class="ust-reklam"><div class="kap">{{ partial "reklam-banner.html" "ust" }}</div></div>{{ end }}

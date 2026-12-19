@@ -16,16 +16,13 @@
         {{ if gt $guncel .Date }}<span>Son güncelleme: <time datetime="{{ $guncel.Format "2006-01-02T15:04:05Z07:00" }}" data-tam>{{ $guncel.Format "02.01.2006 15:04" }}</time></span>{{ end }}
       </div>
       <div class="ga-islem">
-        <div class="ga-boy" role="group" aria-label="Yazı boyutu">
-          <button type="button" data-boy="-1" aria-label="Yazıyı küçült">A−</button>
-          <button type="button" data-boy="1" aria-label="Yazıyı büyüt">A+</button>
-        </div>
+        {{ partial "okuma-boy.html" . }}
         {{ partial "paylas.html" . }}
       </div>
     </div>
   </div>
   <div class="izgara haber-izgara">
-    <article class="haber">
+    <article class="haber" data-kaydir>
       {{ with .Params.ozet }}<p class="spot">{{ . }}</p>{{ end }}
       {{ with .Params.gorsel }}{{ $tur := partial "gorsel-tur.html" $ }}{{ $s := partial "gorsel-secim.html" $ }}{{ $konum := cond (or $s (not $.Params.gorsel_secim)) ($.Params.gorsel_konum | default "") "" }}{{ if and (ne $tur "kategori") (not (in . "/images/kategori/")) (not (in . "/haber-gorsel/logo-")) (ne ($.Params.gorsel_tur | default "") "tipografik") }}
       {{ $y := dict }}{{ with $.Params.gorsel_yerlesim }}{{ if eq .url ($.Params.gorsel | default "") }}{{ $y = . }}{{ end }}{{ end }}
@@ -43,13 +40,15 @@
         {{ range sort . "tarih" }}<p><b>Düzeltme{{ with .tarih }} (<time datetime="{{ (time .).Format "2006-01-02T15:04:05Z07:00" }}">{{ (time .).Format "02.01.2006" }}</time>){{ end }}:</b> {{ .not }}</p>{{ end }}
         <p class="duzeltmeler-bag"><a href="{{ "duzeltme-politikasi/" | relURL }}">Düzeltme Politikamız</a></p>
       </aside>{{ end }}
+      {{ partial "sira.html" . }}
       {{ partial "ihbar.html" . }}
       {{ partial "yorumlar.html" . }}
     </article>
     {{ $hepsi := partialCached "haberler.html" . "hepsi" }}
     <aside class="kenar">
       {{ $yakin := slice }}{{ $gorulen := slice .RelPermalink }}
-      {{ range where (where $hepsi "kategori" $kat) "link" "!=" .RelPermalink }}{{ if and (lt (len $yakin) 4) (not (in $gorulen .link)) }}{{ $yakin = $yakin | append . }}{{ $gorulen = $gorulen | append .link }}{{ end }}{{ end }}
+      {{ $aday := partialCached "ilgili.html" (dict "hepsi" $hepsi "kat" $kat) $kat }}
+      {{ range where $aday "link" "!=" .RelPermalink }}{{ if and (lt (len $yakin) 4) (not (in $gorulen .link)) }}{{ $yakin = $yakin | append . }}{{ $gorulen = $gorulen | append .link }}{{ end }}{{ end }}
       {{ with $yakin }}
       <section>
         <h2 class="bolum-kucuk">İlgili Haberler</h2>
@@ -60,7 +59,7 @@
     </aside>
   </div>
 </div>
-{{ $devam := slice }}{{ range $hepsi }}{{ if and (lt (len $devam) 8) (not (in $gorulen .link)) }}{{ $devam = $devam | append . }}{{ end }}{{ end }}
+{{ $devam := slice }}{{ range first 13 $hepsi }}{{ if and (lt (len $devam) 8) (not (in $gorulen .link)) }}{{ $devam = $devam | append . }}{{ end }}{{ end }}
 <section class="bolum" aria-labelledby="b-devam">
   <header class="bolum-bas"><h2 id="b-devam">Son Haberler</h2></header>
   <div class="izgara-4">{{ range $devam }}{{ partial "hk.html" (merge . (dict "tip" "kart")) }}{{ end }}</div>
