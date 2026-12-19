@@ -64,6 +64,31 @@ class Editor(unittest.TestCase):
         self.assertTrue(set(g.yerel.dosyalar(dict(h1,deneme=1))) - set(g.yerel.dosyalar(h1)))
         self.assertTrue(g.yerel.dosyalar({"ilce":"Alanya","baslik":"Kleopatra Plajı’nda yaz"}))
 
+    def test_yayin_oncesi(self):
+        """Gerçek editör birleştirmesi ve dosya yazımı. Model ve fotoğraf ağı kapalı."""
+        h1 = {"baslik":"Antalya'da yüzme yarışları başladı", "kategori":"Spor", "ilce":"Konyaaltı",
+              "ts":1797580800,"link":"https://example.org/haber","kaynak":"Deneme","ozet":""}
+        yz = {"baslik":h1["baslik"],"spot":"Yüzücüler Konyaaltı'nda bir araya geldi.",
+              "metin":"Konyaaltı'nda düzenlenen yüzme yarışlarına 12 sporcu katıldı. Yarışlar pazar günü sona erecek."}
+        kaynak = yz["spot"] + " " + yz["metin"]
+        for neden, adet, beklenen in (([],12,"gorsel_bekliyor"), (["iddia"],12,"karantina"),
+                                       ([],11,"karantina"), (None,12,"karantina")):
+            with self.subTest(neden=neden,adet=adet), TemporaryDirectory() as td:
+                tur = {"karantina":0,"gorsel_yok":0}
+                root = Path(td)
+                with patch.multiple(h, HABER_KLASOR=str(root/"haber"), BEKLEYEN=str(root/"bekleyen")), \
+                     patch.object(h.kalite,"KARANTINA",str(root/"karantina")), \
+                     patch.object(h,"gemini_json",return_value=dict(yz, kaynak_kontrol=neden)) as model, \
+                     patch.object(h,"gorsel_bul",return_value=(None,{"sonuc":"örnek"})) as gorsel:
+                    ham = kaynak.replace("12",str(adet))
+                    cikti = h.kalite_v2_isle(h1,yz,ham,h1["link"],None,tur,{})
+                    self.assertEqual(cikti["durum"],beklenen,cikti.get("kalite"))
+                    self.assertIn(ham,model.call_args.args[0])
+                    self.assertEqual(model.call_count,1)
+                    self.assertEqual(gorsel.call_count,int(beklenen=="gorsel_bekliyor"))
+                    self.assertFalse((root/"haber").exists())
+                    self.assertEqual(len(list(root.rglob("*.md"))),1)
+
     def test_karantina(self):
         with TemporaryDirectory() as td:
             dosya = Path(td)
