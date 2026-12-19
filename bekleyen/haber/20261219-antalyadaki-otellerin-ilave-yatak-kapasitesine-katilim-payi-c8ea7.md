@@ -42,8 +42,8 @@ kaynak: Haber Antalya
 kaynak_url: https://www.haberantalya.com/antalyadaki-otellere-ilave-yatak-basina-512-bin-tl-pay/535298
 bekleme:
   ilk: '2026-12-19T16:30:16+03:00'
-  deneme: 0
-  sonraki: '2026-12-19T18:30:16+03:00'
+  deneme: 1
+  sonraki: '2026-12-19T22:30:16+03:00'
   brief:
     ana_konu: Antalya'daki otellerin kapasite artışı için yatak başına katılım payı ödemesini öngören düzenleme
     olmasi_gereken:

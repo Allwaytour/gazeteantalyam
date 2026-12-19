@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-09T17:37:09+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-09T18:07:20+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6987,65 +6972,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-19T18:29:08+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T22:53:13+03:00",
-   "baslik": "Kültür ve Turizm Bakanı Ersoy'dan Serik'teki yangın için taziye",
-   "dosya": "20261216-kultur-ve-turizm-bakani-ersoydan-serikteki-yangin-icin-ff0e9.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:25)"
-  },
-  {
-   "tarih": "2026-12-16T23:22:59+03:00",
-   "baslik": "Döşemealtı'nda sağlık ve hasta nakil hizmetleri kesintisiz sürüyor",
-   "dosya": "20261216-dosemealtinda-saglik-ve-hasta-nakil-hizmetleri-kesintisiz-69f92.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-16T23:22:59+03:00",
-   "baslik": "Kemer Belediyesi geçici personel alımı yapacak",
-   "dosya": "20261216-kemer-belediyesi-gecici-personel-alimi-yapacak-cc91f.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:53)"
-  },
-  {
-   "tarih": "2026-12-16T23:22:59+03:00",
-   "baslik": "Kumluca'da hırdavat dükkanında başlayan üretim 4 ülkeye ulaştı",
-   "dosya": "20261216-kumlucada-hirdavat-dukkaninda-baslayan-uretim-4-ulkeye-b7f83.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-16T23:53:09+03:00",
-   "baslik": "Akaryakıt ürünlerinde ÖTV tutarları yeniden düzenlendi",
-   "dosya": "20261216-akaryakit-urunlerinde-otv-tutarlari-yeniden-duzenlendi-bbc67.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:23)"
-  },
-  {
-   "tarih": "2026-12-16T23:53:09+03:00",
-   "baslik": "ATSO'dan Manavgat TSO'ya hayırlı olsun ziyareti",
-   "dosya": "20261216-atsodan-manavgat-tsoya-hayirli-olsun-ziyareti-6a033.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:23)"
-  },
-  {
-   "tarih": "2026-12-16T23:53:09+03:00",
-   "baslik": "Manavgat Belediyespor'dan taraftara kritik maç daveti",
-   "dosya": "20261216-manavgat-belediyespordan-taraftara-kritik-mac-daveti-fecee.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-16T23:53:09+03:00",
    "baslik": "Sağlık-Sen Antalya Şubesi'nden naklen tayin ilanına itiraz",
@@ -12061,6 +12005,92 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-19T18:29:23+03:00",
+   "baslik": "Antalyaspor Teknik Direktörü Osman Özköylü'den kadro belirsizliği açıklaması",
+   "kaynak": "Antalyam.com",
+   "kaynak_url": "https://antalyam.com/detay/osman-ozkoylu-elimizde-kac-oyuncu-kalacak",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: teknik → Teknik",
+     "baslik: direktörü → Direktörü"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261219-antalyaspor-teknik-direktoru-osman-ozkoyluden-kadro-acfe5.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-19T18:30:32+03:00",
+   "baslik": "Antalya'da vakıf arazisi için 429 milyon liralık ihale düzenlenecek",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/muratpasada-429-milyon-tl-bedelli-vakif-arazisi-ihalesi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261219-antalyada-vakif-arazisi-icin-429-milyon-liralik-ihale-54c54.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "c97649e83c04f883",
+    "puan": 7,
+    "gerekce": "Çim ve arsa/arazi konseptini simgesel olarak destekler, okuru yanıltmaz.",
+    "gorunen": "Yeşil çimler üzerinde ahşap oyuncak ev maketi.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-19T18:30:49+03:00",
+   "baslik": "Antalya'da seyir halindeki motosiklet alev alarak küle döndü",
+   "dosya": "20261219-antalyada-seyir-halindeki-motosiklet-alev-alarak-kule-dondu-f922b.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:30)"
+  },
+  {
+   "tarih": "2026-12-19T18:30:49+03:00",
+   "baslik": "Antalya'daki Orman Okulu'nda 3 ayda bin öğrenci ağırlandı",
+   "dosya": "20261219-antalyadaki-orman-okulunda-3-ayda-bin-ogrenci-agirlandi-ad958.md",
+   "deneme": 3,
+   "sonuc": "seçildi (9/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-19T18:30:49+03:00",
+   "baslik": "Antalya'daki otellerin ilave yatak kapasitesine katılım payı geliyor",
+   "dosya": "20261219-antalyadaki-otellerin-ilave-yatak-kapasitesine-katilim-payi-c8ea7.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:30)"
+  },
+  {
+   "tarih": "2026-12-19T18:30:49+03:00",
+   "baslik": "Çorum FK devre arası kampı için Antalya'yı seçecek",
+   "dosya": "20261219-corum-fk-devre-arasi-kampi-icin-antalyayi-sececek-a2299.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 25 column 7 (char 620)",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-19T18:30:49+03:00",
+   "baslik": "Trabzon'daki film festivalinde Altın Portakal örneği verildi",
+   "dosya": "20261219-trabzondaki-film-festivalinde-altin-portakal-ornegi-verildi-2529e.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:07)"
   }
  ]
 }
