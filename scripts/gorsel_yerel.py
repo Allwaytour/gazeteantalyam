@@ -70,7 +70,13 @@ def eslesen(hb):
 
 
 def dosyalar(hb):
-    return list(dict.fromkeys(ad for yer in eslesen(hb) for ad in yer["dosyalar"]))[:8]
+    # Sonraki denemelerde aynı ilk sekiz dosyada kalma.
+    yerler = sorted(eslesen(hb), key=lambda y: -len(y["konu"][0]))
+    adlar = list(dict.fromkeys(ad for yer in yerler for ad in yer["dosyalar"]))
+    if len(adlar) > 8:
+        i = int(hb.get("deneme") or 0)*8 % len(adlar)
+        adlar = adlar[i:] + adlar[:i]
+    return adlar[:8]
 
 
 def yanlis_ilce(hb, gorunen):
@@ -134,3 +140,42 @@ def motif(aciklama):
         if re.search(desen, s):
             return k
     return ""
+
+# İlk puandan bağımsız ikinci kontrol. Gerekçe, anahtar kelime ve dosya
+# adından değil, sadece görüntüde görüldüğü bildirilen ayrıntılardan hareket et.
+KARSIT = (
+    (r"\b(?:kira|konut|barinma)\w*", r"\b(?:banknot|lira|para|doviz|madeni)\w*",
+     r"\b(?:ev|konut|bina|anahtar|site|daire|apartman|kira|tapu|emlak)\w*"),
+    (r"\b(?:cop ?31|iklim zirve|iklim konferans)\w*", r"\b(?:otobus|durak|taksi|tramvay)\w*",
+     r"\b(?:iklim|cop ?31|konferans|zirve|ulasim|servis)\w*"),
+    (r"\b(?:taksi|taksici)\w*", r"\b(?:otobus|tramvay|metrobus)\w*", r"\btaksi\w*"),
+    (r"\b(?:yuzme|yuzucu)\w*", r"\b(?:futbol|basketbol|voleybol|banknot|apartman)\w*",
+     r"\b(?:kulvar|havuz|yuzucu|yuzme)\w*"),
+    (r"\b(?:antalyaspor|alanyaspor)\w*", r"\b(?:galatasaray|fenerbahce|besiktas|trabzonspor)\w*",
+     r"\b(?:antalyaspor|alanyaspor)\w*"),
+    (r"\b(?:orman yangin|ormanlik alan\w* yangin)\w*", r"\b(?:apartman|fabrika|bina|daire)\w*",
+     r"\b(?:agac|orman|calilik)\w*"),
+    (r"\b(?:elektrik kesint|elektrik hat)\w*", r"\b(?:musluk|su boru|su sayac)\w*",
+     r"\b(?:elektrik|trafo|kablo)\w*"),
+    (r"\b(?:su kesint|icme suyu)\w*", r"\b(?:trafo|elektrik direg|elektrik hat)\w*",
+     r"\b(?:su|boru|musluk)\w*"),
+)
+
+def ikinci_kontrol(hb, gorunen):
+    konu = duz(hb.get("baslik"))
+    kare = duz(gorunen)
+    if not konu or not kare:
+        return ""
+    for ana, yan, kanit in KARSIT:
+        if re.search(ana, konu) and re.search(yan, kare) and not re.search(kanit, kare) and not re.search(yan, konu):
+            return "ana konu ile görüntüde anlatılan nesne çelişiyor"
+    for takim, diger in (("antalyaspor", "alanyaspor"), ("alanyaspor", "antalyaspor")):
+        if takim in konu and diger not in konu and diger in kare and takim not in kare:
+            return "farklı takım"
+    return ""
+
+def kisi_kaniti(hb, brief, sayfa, fotograf):
+    """Kimlik tahmini yapılmaz. Kurumun seçili kareye ait açıklaması aranır."""
+    metin, _ = metin_ve_ilce(hb)
+    kisiler = {duz(v["ad"]) for v in brief.get("varliklar", []) if v.get("tur") == "kisi"}
+    return any(len(ad.split()) >= 2 and all(gecer(ad, duz(s)) for s in (metin, sayfa, fotograf)) for ad in kisiler)

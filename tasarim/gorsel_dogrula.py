@@ -99,12 +99,15 @@ def arsiv_sina():
         oturum.headers["User-Agent"] = g.UA
         try:
             notlar = []
-            sonuc = g.commons_ara(oturum, "Dizin kontrolü", notlar, adet=len(adlar), dosyalar=adlar)
+            sonuc = []
+            for i in range(0, len(adlar), 35):
+                sonuc.extend(g.commons_ara(oturum, "Dizin kontrolü", notlar, adet=35, dosyalar=adlar[i:i+35]))
         except (requests.RequestException, ValueError) as e:
             print("::warning::Commons ağ doğrulaması tamamlanamadı", type(e).__name__)
             return
         eslesen = {a["id"].removeprefix("commons:").replace("_", " ") for a in sonuc}
         print("Commons ön kontrolünden geçen dosya:", len(eslesen))
+        print("Dizinde ön kontrolü geçmeyenler:", sorted(set(adlar) - eslesen))
         for not_ in notlar:
             print("Dosya ön kontrolü", not_)
         if sonuc:

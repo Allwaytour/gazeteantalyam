@@ -172,6 +172,7 @@ class GorselTest(unittest.TestCase):
         self.assertIn("404", k["reddedilen"][0]["neden"])
 
     def test_esit_puanda_ayni_motif_geri_alinir(self):
+        self.hb = {"baslik":"Kira ve banknot gündemi"}
         self.k.motifler.append("para")
         a, _ = self.sec([aday(1), aday(2)], [puan(1, gorunen="Türk lirası banknotları"),
                                             puan(2, gorunen="apartmanlar")])

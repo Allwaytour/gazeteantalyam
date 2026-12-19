@@ -25,6 +25,8 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install -q requests pyyaml feedparser pillow imagehash
       - run: python tasarim/test_gorsel.py -v
+      - run: python tasarim/test_gorsel_editor.py -v
+      - run: python tasarim/gorsel_yuz_haber.py
       - run: python tasarim/gorsel_dogrula.py --commons
       - name: Haber ve görsel arşivi değişmeden kalmalı
         run: git diff --exit-code --stat -- content bekleyen data static

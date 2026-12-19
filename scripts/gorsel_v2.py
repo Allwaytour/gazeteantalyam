@@ -36,7 +36,7 @@ import requests
 import gorsel_yerel as yerel
 
 SURUM = "b2"
-ARAMA_SURUM = "antalya-1"
+ARAMA_SURUM = "antalya-2"
 ESIK = 7
 TR = timezone(timedelta(hours=3))
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -307,7 +307,7 @@ def kurum_adaylari(hb, brief, notlar, onbellek):
     hedef = [{"ad": v["ad"]} for v in brief.get("varliklar", []) if v["tur"] in ("kurum", "takim", "mekan")]
     try:
         l, n = kf.kurum_adaylari({"baslik": hb.get("baslik", ""), "spot": hb.get("spot", ""), "tarih": hb.get("tarih")},
-                                 {"hedefler": hedef}, onbellek)
+                                 {"hedefler": hedef, "varliklar": brief.get("varliklar", [])}, onbellek)
     except Exception as e:
         notlar.append(f"kurum fotoğrafı araması hatası: {e}"[:160])
         return []
@@ -316,7 +316,7 @@ def kurum_adaylari(hb, brief, notlar, onbellek):
     for a in l:
         yol = os.path.join(KOK, "static", a["url"].lstrip("/"))
         out.append({"kaynak": "kurum", "id": "kurum:" + a["url"], "url": a["url"], "yerel": yol, "sayfa": a.get("sayfa", ""),
-                    "sahip": a.get("kurum", ""), "lisans": "Kurumun kendi resmî yayını (data/gorsel_izinleri.yml kaydı)",
+                    "sahip": a.get("kurum", ""), "kisi_kaniti": a.get("kisi_kaniti") is True, "lisans": "Kurumun kendi resmî yayını (data/gorsel_izinleri.yml kaydı)",
                     "orijinal": a.get("kaynak_gorsel", ""), "aciklama": f"{a.get('kurum', '')} sayfasındaki haber fotoğrafı",
                     "sorgu": "kurum sitesi", "lisans_kaniti": a.get("kendi_fotografi", "")})
     return out
@@ -642,7 +642,7 @@ def kucuk_indir(oturum, a):
     return b.getvalue(), exif
 
 
-def kalici_kaydet(oturum, a):
+def kalici_kaydet(oturum, a, kullanim=None, haber_adi=""):
     """Önizlemeyle aynı kare olduğu doğrulanan tam dosyayı yerel olarak kaydet."""
     if a["kaynak"] == "kurum":
         return a["url"]
@@ -651,8 +651,14 @@ def kalici_kaydet(oturum, a):
     im.thumbnail((1600, 1600))
     tampon = io.BytesIO()
     im.save(tampon, "JPEG", quality=84, optimize=True, progressive=True)
-    if hash_uzaklik(a["phash"], phash(tampon.getvalue())) > PHASH_ESIK:
+    tam_iz = phash(tampon.getvalue())
+    if hash_uzaklik(a["phash"], tam_iz) > PHASH_ESIK:
         raise TeknikRet("tam dosya önizlemeden farklı")
+    if kullanim:
+        engel = kullanim.tekrar_mi(a["id"], tam_iz, haber_adi)
+        if engel:
+            raise TeknikRet(engel)
+    a["phash"] = tam_iz
     ad = iz(a["id"]) + ".jpg"
     os.makedirs(CIKTI, exist_ok=True)
     yol = os.path.join(CIKTI, ad)
@@ -732,8 +738,12 @@ def karar(a, p, brief, hb):
         nedenler.append("kesin ret: baska_sehir (" + ", ".join(yer) + ")")
     if (brief.get("hassas") or HASSAS_RE.search(f"{hb.get('baslik', '')} {hb.get('spot', '')}")) and p.get("taninir_yuz"):
         nedenler.append("hassas haberde tanınabilir kişi")
-    if a.get("kaynak") != "kurum" and p.get("taninir_yuz") and any(v["tur"] == "kisi" for v in brief.get("varliklar", [])):
-        nedenler.append("kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)")
+    if p.get("taninir_yuz") and any(v["tur"] == "kisi" for v in brief.get("varliklar", [])):
+        if a.get("kaynak") != "kurum" or not a.get("kisi_kaniti"):
+            nedenler.append("kişi haberinde kurumun fotoğraf açıklaması ile tam ad doğrulanamadı")
+    uyum = yerel.ikinci_kontrol(hb, p.get("gorunen"))
+    if uyum:
+        nedenler.append("kesin ret: " + uyum)
     eski = str(p.get("donem", "")).lower().startswith("eski") or (a.get("cekim_yili") and a["cekim_yili"] < str(simdi().year - 15))
     if eski and not brief.get("tarihi_haber"):
         nedenler.append("güncel haberde eski/arşiv fotoğrafı")
@@ -850,7 +860,7 @@ def sec(hb, brief, gemini_fn, kullanim, haber_adi="", oturum=None, onbellek=None
             aksama.add(a["kaynak"])
             continue
         try:
-            a["yerel_url"] = kalici_kaydet(oturum, a)
+            a["yerel_url"] = kalici_kaydet(oturum, a, kullanim, haber_adi)
         except TeknikRet as e:
             ret(a, "tam dosya reddedildi: " + str(e))
             continue
