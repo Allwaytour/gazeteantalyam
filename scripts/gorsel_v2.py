@@ -434,23 +434,31 @@ def commons_ara(oturum, sorgu, notlar, adet=4, ad_sart="", dosyalar=None, cc0=Fa
         raise ValueError("Commons API: " + str(j["error"].get("code", ""))[:40])
     ad_k = [w for w in re.findall(r"\w+", katla(ad_sart)) if len(w) >= 3 and w not in ("ve", "ile", "the", "of")]
     uygun, out, red = [], [], 0
+    if dosyalar:
+        notlar.append(f"Yerel dizin: {len(dosyalar)} başlık, {len((j.get('query') or {}).get('pages') or [])} sayfa")
     for p in sorted((j.get("query") or {}).get("pages") or [], key=lambda x: x.get("index", 99)):
         ii = (p.get("imageinfo") or [{}])[0]
         md = ii.get("extmetadata") or {}
         if (ii.get("mime") not in ("image/jpeg", "image/png", "image/webp") or (ii.get("width") or 0) < 800
                 or (ii.get("height") or 0) < 450 or not 1.05 <= ii["width"] / ii["height"] <= 2.75
                 or COMMONS_DISLA.search(p.get("title", ""))):
+            if dosyalar:
+                notlar.append(f"{p.get('title')}: teknik filtre {ii.get('width')}x{ii.get('height')} {ii.get('mime')}")
             continue
         lisans = temiz((md.get("LicenseShortName") or {}).get("value"), 60)
         if (not re.match(r"(?i)^(cc[ -]?0|public domain|pd)(?:\b|$)", lisans)
                 or str((md.get("AttributionRequired") or {}).get("value", "")).lower() in ("true", "1")):
             red += 1
+            if dosyalar:
+                notlar.append(f"{p.get('title')}: lisans metaverisi {lisans!r}, atıf: {(md.get('AttributionRequired') or {}).get('value')}")
             continue
         metin = katla(f"{p.get('title', '')} {temiz((md.get('ImageDescription') or {}).get('value'), 500)}")
         if ad_k and not all(re.search(rf"\b{re.escape(w)}", metin) for w in ad_k):
             continue
         url = ii.get("thumburl") or ii.get("url")
         if not url or urlsplit(url).hostname != "upload.wikimedia.org":
+            if dosyalar:
+                notlar.append(f"{p.get('title')}: beklenen dosya sunucusu yok")
             continue
         uygun.append((p["title"], ii, md, url, lisans))
     # Geniş aramada istek sayısını sınırla. Yerel dizin taramasında tümü kontrol edilir.
@@ -463,6 +471,8 @@ def commons_ara(oturum, sorgu, notlar, adet=4, ad_sart="", dosyalar=None, cc0=Fa
             ok, neden = commons_lisans(sablonlar[baslik])
             if not ok:
                 red += 1
+                if dosyalar:
+                    notlar.append(f"{baslik}: {neden} ({len(sablonlar[baslik])} şablon)")
                 continue
             tarih = temiz((md.get("DateTimeOriginal") or {}).get("value"), 40)
             yil = re.search(r"(1[89]\d\d|20\d\d)", tarih)
