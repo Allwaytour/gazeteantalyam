@@ -43,8 +43,8 @@ kaynak: Çorum Hakimiyet
 kaynak_url: https://www.corumhakimiyet.net/devre-arasi-kampi-antalyada
 bekleme:
   ilk: '2026-12-19T16:29:27+03:00'
-  deneme: 0
-  sonraki: '2026-12-19T18:29:27+03:00'
+  deneme: 1
+  sonraki: '2026-12-19T22:29:27+03:00'
   brief:
     ana_konu: Çorum FK takımının Antalya'daki devre arası kampı hazırlıkları
     olmasi_gereken:

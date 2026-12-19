@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-09T18:07:20+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-09T18:37:07+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6987,41 +6972,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-19T18:59:01+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T23:53:09+03:00",
-   "baslik": "Sağlık-Sen Antalya Şubesi'nden naklen tayin ilanına itiraz",
-   "dosya": "20261216-saglik-sen-antalya-subesinden-naklen-tayin-ilanina-itiraz-53001.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:23)"
-  },
-  {
-   "tarih": "2026-12-17T00:23:31+03:00",
-   "baslik": "Antalya turizm verilerinde turist ile ziyaretçi ayrımı tartışılıyor",
-   "dosya": "20261216-antalya-turizm-verilerinde-turist-ile-ziyaretci-ayrimi-b90c6.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 03:53)"
-  },
-  {
-   "tarih": "2026-12-17T00:23:31+03:00",
-   "baslik": "Antalyaspor Başkanı Ergün'den mali tablo ve transfer süreci açıklaması",
-   "dosya": "20261216-antalyaspor-baskani-ergunden-mali-tablo-ve-transfer-sureci-e762c.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:54)"
-  },
-  {
-   "tarih": "2026-12-17T00:23:31+03:00",
-   "baslik": "Atso başkanı Bahar'dan Altıntaş ve hal yasası açıklaması",
-   "dosya": "20261216-atso-baskani-bahardan-altintas-ve-hal-yasasi-aciklamasi-1a49b.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-17T00:23:31+03:00",
    "baslik": "Dağcı ve fotoğrafçı Gülşen Antalya'da doğa hikayelerini paylaştı",
@@ -12091,6 +12059,64 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 22:07)"
+  },
+  {
+   "tarih": "2026-12-19T18:59:18+03:00",
+   "baslik": "Eurorepar Car Service 400'üncü şubesini Antalya'da açtı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://www.haberturk.com/ekonomi/eurorepar-car-service-400uncu-servis-noktasini-antalyada-acti-3936296",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik:   → '",
+     "baslik:   → '",
+     "spot:   → '",
+     "spot:   → '",
+     "spot:   → '",
+     "metin:   → '",
+     "metin:   → '",
+     "metin:   → '",
+     "metin:   → '"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261219-eurorepar-car-service-400uncu-subesini-antalyada-acti-64a1e.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "cfa21e0a5e0498d5",
+    "puan": 8,
+    "gerekce": "Oto bakım ve onarım hizmetini ve servis ortamını net bir şekilde başarıyla yansıtıyor.",
+    "gorunen": "Oto serviste bir aracın motor bakımını yapan teknisyen",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-19T18:59:43+03:00",
+   "baslik": "Antalya milletvekili Türkiye ikincisi oldu",
+   "dosya": "20261219-antalya-milletvekili-turkiye-ikincisi-oldu-488b5.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:32)"
+  },
+  {
+   "tarih": "2026-12-19T18:59:43+03:00",
+   "baslik": "Çorum FK devre arası kampı için Antalya'yı seçecek",
+   "dosya": "20261219-corum-fk-devre-arasi-kampi-icin-antalyayi-sececek-a2299.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:29)"
+  },
+  {
+   "tarih": "2026-12-19T18:59:43+03:00",
+   "baslik": "Manavgat'taki 5 yıldızlı otel kapasitesini artırmak için harekete geçti",
+   "dosya": "20261219-manavgattaki-5-yildizli-otel-kapasitesini-artirmak-icin-d92e5.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:59)"
   }
  ]
 }
