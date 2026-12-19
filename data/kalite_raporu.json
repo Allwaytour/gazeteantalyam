@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-09T16:07:12+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-09T16:37:01+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6983,68 +6970,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-19T16:58:42+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 2,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T22:23:11+03:00",
-   "baslik": "Rusya'dan Antalya'ya uçuş kotalarında 2027 yaz sezonu için kısıtlama kararı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/rusyadan-gelen-ucus-kotalarinda-sok-dusus-antalyaya-gelecek-turist-sayisinda-sert-dusus-kapida-mi/391538",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: tur → Tur"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261216-rusyadan-antalyaya-ucus-kotalarinda-2027-yaz-sezonu-icin-6513a.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-16T22:23:30+03:00",
-   "baslik": "Gazipaşa'da kontrolden çıkan araç cami duvarına çarptı",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/100-metre-boyunca-onune-geleni-yikti-cami-duvarina-carparak-durabildi-119554070",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261216-gazipasada-kontrolden-cikan-arac-cami-duvarina-carpti-db76b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-16T22:23:59+03:00",
-   "baslik": "Antalya OSB'de yeşil dönüşüm ve su verimliliği zirvesi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-osbde-yesil-donusum-zirvesi/391537",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261216-antalya-osbde-yesil-donusum-ve-su-verimliligi-zirvesi-93519.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-16T22:24:19+03:00",
    "baslik": "Antalya kış turizminde 10 ay hedefi için ortak kampanya çağrısı",
@@ -12064,6 +12007,41 @@
    "deneme": 1,
    "sonuc": "adayların hepsi elendi (tekrar/indirme)",
    "durum": "bekliyor (sonraki deneme 20:29)"
+  },
+  {
+   "tarih": "2026-12-19T16:59:14+03:00",
+   "baslik": "Manavgat'taki 5 yıldızlı otel kapasitesini artırmak için harekete geçti",
+   "kaynak": "Turizm Güncel",
+   "kaynak_url": "https://www.turizmguncel.com/haber/antalyadaki-5-yildizli-luks-otelin-oda-sayisi-artacak",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261219-manavgattaki-5-yildizli-otel-kapasitesini-artirmak-icin-d92e5.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-19T16:59:41+03:00",
+   "baslik": "Antalya'da cinayetten hapis cezası alan firari Tayland'da yakalandı",
+   "dosya": "20261219-antalyada-cinayetten-hapis-cezasi-alan-firari-taylandda-6f34e.md",
+   "deneme": 1,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-19T16:59:41+03:00",
+   "baslik": "Rusya'daki hakimlik görevini bırakıp Antalya'da avukat ve solist oldu",
+   "dosya": "20261219-rusyadaki-hakimlik-gorevini-birakip-antalyada-avukat-ve-ef25c.md",
+   "deneme": 3,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }

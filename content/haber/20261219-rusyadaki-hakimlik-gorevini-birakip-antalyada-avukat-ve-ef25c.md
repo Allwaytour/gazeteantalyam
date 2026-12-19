@@ -2,8 +2,6 @@
 title: Rusya'daki hakimlik görevini bırakıp Antalya'da avukat ve solist oldu
 date: '2026-12-19T04:30:00+03:00'
 ozet: Rusya'da ticaret mahkemesinde hakimlik yapan Anastasia Kolpashchikova, yerleştiği Antalya'da avukatlık mesleğini sürdürürken Türk sanat müziğine olan tutkusuyla sahnelerin yeni ismi oldu.
-gorsel: /images/kategori/yasam.png
-gorsel_kredi: ''
 kategoriler:
 - Yaşam
 ilceler:
@@ -15,24 +13,31 @@ gorsel_sinif: tiyatro
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Sahne üzerinde ışıklar ve duman efektleri arasında şarkı söyleyen kişi
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Sahne ve konser ortamını başarılı şekilde yansıtıyor ancak koro detayını tam olarak vermiyor.'
+  surum: b2
   konu_imza: 0b770fc26a26
-  gorsel_url: /images/kategori/yasam.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/4648a83226d95544.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Sahne ve konser ortamını başarılı şekilde yansıtıyor ancak koro detayını tam olarak vermiyor.
+    tarih: '2026-12-19T17:00:11+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,31 +45,9 @@ otomatik: true
 yz: true
 kaynak: Akdeniz Gazetesi
 kaynak_url: https://www.akdenizgazetesi.com/rusyada-hakimdi-antalyada-solist-oldu
-bekleme:
-  ilk: '2026-12-19T04:58:21+03:00'
-  deneme: 2
-  sonraki: '2026-12-19T16:58:21+03:00'
-  brief:
-    ana_konu: Avukat Anastasia Kolpashchikova'nın Türk sanat müziği korosunda solistlik yapması
-    olmasi_gereken:
-    - koro
-    - sahne
-    varliklar:
-    - ad: Antalya Barosu Türk Sanat Müziği Korosu
-      tur: etkinlik
-    kacinilacaklar:
-    - mahkeme
-    - avukatlık cübbesi
-    sorgular_en:
-    - Turkish classical music choir
-    - choir performance on stage
-    sorgular_tr:
-    - Türk sanat müziği korosu
-    - koro konseri
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797643800
+gorsel: /images/haber-gorsel/4648a83226d95544.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Rusya'nın Ekaterinburg kentinde hukuk eğitimi alan ve üç yıl boyunca ticaret mahkemesinde hakimlik görevini yürüten Anastasia Kolpashchikova, hayatının rotasını Antalya'ya çevirdi. Çocukluk yıllarında ailesiyle birlikte tatil için geldiği kente duyduğu sevgi nedeniyle Türkiye'ye yerleşme kararı alan Kolpashchikova, burada yeni bir kariyere adım attı.
 
