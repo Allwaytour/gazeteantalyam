@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-09T09:06:12+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-09T09:36:26+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -7011,33 +6998,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-19T09:50:11+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-16T18:15:06+03:00",
-   "baslik": "Antalya'da köklü gübre firması konkordato ilan etti",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyanin-45-yillik-firmasindan-kotu-haber-antalya-osb-baskaninin-firmasi-konkordato-ilan-etti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261216-antalyada-koklu-gubre-firmasi-konkordato-ilan-etti-08ca6.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "9094776b041fa43e",
-    "puan": 7,
-    "gerekce": "Sanayi tesisi ve fabrika binası kriterini karşılıyor, anonim bir tesis olduğu için haberde kullanılabilir.",
-    "gorunen": "Sarı siyah uyarı çizgili kolonları olan büyük ve boş fabrika binası.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-16T18:17:23+03:00",
    "baslik": "Gazipaşa Belediyespor'dan hakem tepkisi",
@@ -12072,6 +12048,14 @@
    "tarih": "2026-12-19T09:28:39+03:00",
    "baslik": "Serik Belediyesi'nden taksi durağı ve dükkanlar için kiralama ihalesi",
    "dosya": "20261218-serik-belediyesinden-taksi-duragi-ve-dukkanlar-icin-kiralama-aba23.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-19T09:50:26+03:00",
+   "baslik": "Gazipaşa'da emeklilerin taleplerine siyasi partiden destek",
+   "dosya": "20261218-gazipasada-emeklilerin-taleplerine-siyasi-partiden-destek-44ec3.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
