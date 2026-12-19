@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/manavgat/manavgat-yeni-yil-pazari-kapilarini-acti-sidede-renkli-goruntuler/391755
 bekleme:
   ilk: '2026-12-19T17:29:29+03:00'
-  deneme: 1
-  sonraki: '2026-12-19T23:29:29+03:00'
+  deneme: 2
+  sonraki: '2026-12-20T05:29:29+03:00'
   brief:
     ana_konu: Manavgat'ta düzenlenen Yeni Yıl Pazarı'nın açılışı ve stantlar
     olmasi_gereken:
