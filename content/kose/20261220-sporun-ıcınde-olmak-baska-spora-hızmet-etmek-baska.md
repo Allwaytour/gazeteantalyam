@@ -5,6 +5,9 @@ date: 2026-12-20T12:02:00+03:00
 ozet: Spor dünyasında herkesin bir unvanı, bir görevi, bir makamı olabilir. Ancak asıl mesele, o makamın hakkını verebilmektir.
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261220-sporun-icinde-olmak-baska-spora-hizmet-etmek-baska/
+aliases:
+- '/kose/20261220-sporun-ıcınde-olmak-baska-spora-hızmet-etmek-baska/'
 ---
 
 SPORUN İÇİNDE OLMAK BAŞKA, SPORA HİZMET ETMEK BAŞKA!
