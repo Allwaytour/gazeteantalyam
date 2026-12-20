@@ -43,8 +43,8 @@ kaynak: Arkeoloji Haber
 kaynak_url: https://www.arkeolojikhaber.com/haber-antalya-ve-cevresinde-muzelerin-uzun-sessizligi-44698/
 bekleme:
   ilk: '2026-12-20T01:00:09+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T03:00:09+03:00'
+  deneme: 1
+  sonraki: '2026-12-20T07:00:09+03:00'
   brief:
     ana_konu: Antalya ve çevresindeki müzelerin uzun süredir kapalı olması ve inşaat süreçlerindeki belirsizlikler
     olmasi_gereken:
@@ -61,7 +61,7 @@ bekleme:
     - Antalya Müzesi binası
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797707040
 ---
 Antalya ve çevresindeki müzeler birer birer kapanırken, arkeolojik mirasa erişim giderek daralıyor. Antalya Müzesi'nin yıkımının ardından yeni müze binasının tamamlanma takvimi belirsizliğini korurken; Anamur, Isparta, Fethiye, Muğla, Konya Ereğli ve Yalvaç müzeleri de farklı gerekçelerle uzun süredir ziyarete kapalı tutuluyor. İhale bilgilerine erişimdeki kısıtlamalar ve çalışmaların ilerleyişine ilişkin açıklama eksikliği, kamusal kültür kurumlarının geleceği konusunda soru işaretlerini artırıyor.

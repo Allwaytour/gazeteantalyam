@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T03:07:52+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 3,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-10T03:37:51+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6981,57 +6968,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-20T03:07:22+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 2,
+   "kaynak": {
+    "kurum": 1,
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T06:07:14+03:00",
-   "baslik": "Dağcı ve fotoğrafçı Gülşen Antalya'da doğa hikayelerini paylaştı",
-   "dosya": "20261216-dagci-ve-fotografci-gulsen-antalyada-doga-hikayelerini-c586b.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-17T06:54:12+03:00",
-   "baslik": "Antalya'da Erasmus+ mesleki eğitim projeleri değerlendirildi",
-   "dosya": "20261217-antalyada-erasmus-mesleki-egitim-projeleri-degerlendirildi-aafdc.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 12:53)"
-  },
-  {
-   "tarih": "2026-12-17T07:54:22+03:00",
-   "baslik": "Antalyaspor ve Beşiktaş mücadelesinden geriye kalanlar",
-   "dosya": "20261216-antalyaspor-ve-besiktas-mucadelesinden-geriye-kalanlar-54477.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 13:53)"
-  },
-  {
-   "tarih": "2026-12-17T07:54:22+03:00",
-   "baslik": "Manavgat'ta dernekler için kapasite geliştirme toplantısı düzenlendi",
-   "dosya": "20261216-manavgatta-dernekler-icin-kapasite-gelistirme-toplantisi-25da2.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-17T08:24:05+03:00",
-   "baslik": "Konyaaltı'nda Yörük kültürünü yaşatan müze kapılarını açtı",
-   "dosya": "20261216-konyaaltinda-yoruk-kulturunu-yasatan-muze-kapilarini-acti-d6027.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-17T08:24:05+03:00",
-   "baslik": "Manisa Futbol Kulübü yeni yıla galibiyetle girmeyi hedefliyor",
-   "dosya": "20261216-manisa-futbol-kulubu-yeni-yila-galibiyetle-girmeyi-d1bb5.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-17T08:54:21+03:00",
    "baslik": "Aydın Gülmez'den Antalyaspor maçı öncesi birlik çağrısı",
@@ -12189,6 +12144,70 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-20T03:07:36+03:00",
+   "baslik": "Antalya'da altyapı projeleri sürüyor",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyanin-ilcelerinde-buyuk-donusum-iste-calisma-yapilacak-ilceler",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-antalyada-altyapi-projeleri-suruyor-a8131.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "cb54fc3773fd06ac",
+    "puan": 10,
+    "gerekce": "Haberin konusunu ve mekânını birebir yansıtan, şantiye ortamını net gösteren orijinal kurum fotoğrafı.",
+    "gorunen": "Antalya'da sürdürülen altyapı çalışmalarında boru döşeyen işçiler ve iş makinesi",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T03:08:19+03:00",
+   "baslik": "Akdeniz'de Fethiye açıkları merkez üssü olan deprem kaydedildi",
+   "dosya": "20261219-akdenizde-fethiye-aciklari-merkez-ussu-olan-deprem-d9d45.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 06:31)"
+  },
+  {
+   "tarih": "2026-12-20T03:08:19+03:00",
+   "baslik": "Antalya ve çevresindeki müzelerin uzun sessizliği",
+   "dosya": "20261219-antalya-ve-cevresindeki-muzelerin-uzun-sessizligi-56cc6.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 07:00)"
+  },
+  {
+   "tarih": "2026-12-20T03:08:19+03:00",
+   "baslik": "Antalya'da trafik için otobüs koridoru ve sıkı denetim çağrısı",
+   "dosya": "20261219-antalyada-trafik-icin-otobus-koridoru-ve-siki-denetim-c91bf.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-20T03:08:19+03:00",
+   "baslik": "Kepezspor ve Bigaspor lig mücadelesinde karşı karşıya geliyor",
+   "dosya": "20261219-kepezspor-ve-bigaspor-lig-mucadelesinde-karsi-karsiya-c628b.md",
+   "deneme": 3,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-20T03:08:19+03:00",
+   "baslik": "Antalya'da gece sıcaklığın düşmesiyle camlar ve tarım ürünleri buz tuttu",
+   "dosya": "20261220-antalyada-gece-sicakligin-dusmesiyle-camlar-ve-tarim-032f3.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }

@@ -41,8 +41,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/son-dakika-akdenizde-fethiye-aciklarinda-deprem-meydana-geldi
 bekleme:
   ilk: '2026-12-20T00:31:51+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T02:31:51+03:00'
+  deneme: 1
+  sonraki: '2026-12-20T06:31:51+03:00'
   brief:
     ana_konu: Akdeniz'de Fethiye açıkları merkez üssü olan deprem kaydedildi.
     olmasi_gereken:

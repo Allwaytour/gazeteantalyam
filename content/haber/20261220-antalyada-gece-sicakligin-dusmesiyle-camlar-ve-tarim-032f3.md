@@ -2,8 +2,6 @@
 title: Antalya'da gece sıcaklığın düşmesiyle camlar ve tarım ürünleri buz tuttu
 date: '2026-12-20T00:30:00+03:00'
 ozet: Antalya'da gece saatlerinde düşən hava sıcaklığı günlük yaşamı ve tarım alanlarını etkiledi. Sabah saatlerinde sürücüler araçlarındaki buz tabakasını temizlerken, tarlalardaki ürünlerde kırağı oluştu.
-gorsel: /images/kategori/yasam.png
-gorsel_kredi: ''
 kategoriler:
 - Yaşam
 ilceler: []
@@ -12,24 +10,31 @@ gorsel_sinif: soguk
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Karda kalmış yeşil yapraklı bitkiler
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Haberin konusunu oluşturan soğuk hava ve bitki örtüsü ilişkisini yansıtıyor ancak tam buzlanma detayı net değil.'
+  surum: b2
   konu_imza: 5c79ef513d78
-  gorsel_url: /images/kategori/yasam.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/e7977664bec124b8.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Haberin konusunu oluşturan soğuk hava ve bitki örtüsü ilişkisini yansıtıyor ancak tam buzlanma detayı net değil.
+    tarih: '2026-12-20T03:10:54+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -37,31 +42,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/video/camlari-dondu-lahanalar-buz-kesti
-bekleme:
-  ilk: '2026-12-20T00:59:57+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T02:59:57+03:00'
-  brief:
-    ana_konu: Antalya'da gece sıcaklığın düşmesiyle araç camlarının ve tarladaki lahanaların buz tutması
-    olmasi_gereken:
-    - buzlanmış araç camı
-    - donmuş bitki yaprakları
-    varliklar:
-    - ad: Antalya
-      tur: mekan
-    kacinilacaklar:
-    - yoğun kar yağışı
-    - kış tatili manzarası
-    sorgular_en:
-    - frost on car windshield
-    - frozen cabbage field
-    sorgular_tr:
-    - buz tutmuş araç camı
-    - donmuş lahana tarlası
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
-  kaynak_ts: 1797715800
+gorsel: /images/haber-gorsel/e7977664bec124b8.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Kent genelinde gece saatlerinde hava sıcaklıklarının düşmesiyle birlikte soğuk hava etkisini artırdı. Sabah saatlerinde işe ve günlük işlerine gitmek üzere araçlarının yanına gelen vatandaşlar, camların ve aynaların tamamen buzla kaplandığını fark etti.
 
