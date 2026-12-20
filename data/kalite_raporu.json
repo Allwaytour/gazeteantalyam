@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T04:37:57+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-10T04:43:06+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6984,49 +6971,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-20T04:29:39+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 2,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 10.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T08:54:21+03:00",
-   "baslik": "Aydın Gülmez'den Antalyaspor maçı öncesi birlik çağrısı",
-   "dosya": "20261216-aydin-gulmezden-antalyaspor-maci-oncesi-birlik-cagrisi-22e68.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-17T08:54:21+03:00",
-   "baslik": "Kemer Belediyesi geçici personel alımı yapacak",
-   "dosya": "20261216-kemer-belediyesi-gecici-personel-alimi-yapacak-cc91f.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-17T09:24:23+03:00",
-   "baslik": "Akaryakıt ürünlerinde ÖTV tutarları yeniden düzenlendi",
-   "dosya": "20261216-akaryakit-urunlerinde-otv-tutarlari-yeniden-duzenlendi-bbc67.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-17T09:24:23+03:00",
-   "baslik": "ATSO'dan Manavgat TSO'ya hayırlı olsun ziyareti",
-   "dosya": "20261216-atsodan-manavgat-tsoya-hayirli-olsun-ziyareti-6a033.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-17T09:24:23+03:00",
-   "baslik": "Sağlık-Sen Antalya Şubesi'nden naklen tayin ilanına itiraz",
-   "dosya": "20261216-saglik-sen-antalya-subesinden-naklen-tayin-ilanina-itiraz-53001.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-17T09:54:21+03:00",
    "baslik": "Antalya turizm verilerinde turist ile ziyaretçi ayrımı tartışılıyor",
@@ -12208,6 +12170,62 @@
    "deneme": 1,
    "sonuc": "seçildi (8/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-20T04:29:50+03:00",
+   "baslik": "Finikeli üreticiden narenciye için kamu alımı önerisi",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/meyve-var-alici-yok-antalyadan-devlete-ilginc-oneri",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-finikeli-ureticiden-narenciye-icin-kamu-alimi-onerisi-06a95.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "de9858051c589996",
+    "puan": 10,
+    "gerekce": "Brief'te istenen narenciye ve portakal/mandalina ağacı kriterine tam uyarak haberi doğrudan görselleştirir.",
+    "gorunen": "Ağacın dalında asılı olgunlaşmakta olan narenciye meyvesi",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T04:30:46+03:00",
+   "baslik": "Antalya Barosu'ndan Hayata Dönüş Operasyonu açıklaması",
+   "dosya": "20261219-antalya-barosundan-hayata-donus-operasyonu-aciklamasi-ad2fb.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:02)"
+  },
+  {
+   "tarih": "2026-12-20T04:30:46+03:00",
+   "baslik": "Çorum FK devre arası kampı için Antalya'yı seçecek",
+   "dosya": "20261219-corum-fk-devre-arasi-kampi-icin-antalyayi-sececek-a2299.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-20T04:30:46+03:00",
+   "baslik": "Milletvekili Kılıç'tan dış politika ve D-8 eleştirisi",
+   "dosya": "20261219-milletvekili-kilictan-dis-politika-ve-d-8-elestirisi-b7b91.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:02)"
+  },
+  {
+   "tarih": "2026-12-20T04:30:46+03:00",
+   "baslik": "Trabzon'daki film festivalinde Altın Portakal örneği verildi",
+   "dosya": "20261219-trabzondaki-film-festivalinde-altin-portakal-ornegi-verildi-2529e.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
