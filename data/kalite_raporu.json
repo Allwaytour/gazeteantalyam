@@ -1,27 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T16:39:06+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [
-    {
-     "baslik": "Akra Meze Festivali sekizinci kez gastronomi tutkunlarıyla buluşuyor",
-     "kaynak": "DHA | Demirören Haber Ajansı",
-     "url": "https://www.dha.com.tr/yerel-haberler/antalya/akra-meze-festivali-gastronomi-tutkunlariyla-bu-2998376"
-    }
-   ],
-   "ort_gorsel_puani": 8.5,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-10T17:09:05+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6993,106 +6972,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-20T16:31:03+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T20:09:37+03:00",
-   "baslik": "İzin gününde soygunu önleyen polis memuruna başarı belgesi",
-   "dosya": "20261217-izin-gununde-soygunu-onleyen-polis-memuruna-basari-belgesi-3e154.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-17T20:25:56+03:00",
-   "baslik": "Antalya'da 2027 turizm sezonu hazırlıkları erken rezervasyonla başladı",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/rusyadan-antalyaya-78-ucus-2027-sezonu-fiyatlari-belli-oldu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261217-antalyada-2027-turizm-sezonu-hazirliklari-erken-6cb49.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "dc9c01c7366856d0",
-    "puan": 8,
-    "gerekce": "Uçuş planlamaları ve turizm sezonu vurgusunu destekleyen başarılı bir uçak içi seyahat karesi.",
-    "gorunen": "Uçak penceresinden bulutların ve denizin görünümü",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-17T20:27:18+03:00",
-   "baslik": "Muratpaşa Belediyesi'nden yeni yıl konseri ve çarşı daveti",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-yeni-yil-soleni-muratpasa-belediyesinden-konser-daveti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261217-muratpasa-belediyesinden-yeni-yil-konseri-ve-carsi-daveti-14f5e.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-17T20:28:19+03:00",
-   "baslik": "Antalya'da bir şirketin konkordato davasında 1 yıl kesin mühlet kararı",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/antalyada-nemx-tarima-1-yil-kesin-muhlet-verildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261217-antalyada-bir-sirketin-konkordato-davasinda-1-yil-kesin-0adbc.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-17T20:31:38+03:00",
-   "baslik": "İzin gününde soygunu önleyen polis memuruna başarı belgesi",
-   "dosya": "20261217-izin-gununde-soygunu-onleyen-polis-memuruna-basari-belgesi-3e154.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:57)"
-  },
-  {
-   "tarih": "2026-12-17T20:56:21+03:00",
-   "baslik": "Antalya'nın iş ve protokol dünyası halı saha maçında buluştu",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyanin-onde-gelen-isimleri-sahada-bulustu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261217-antalyanin-is-ve-protokol-dunyasi-hali-saha-macinda-bulustu-0bd20.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-17T20:57:22+03:00",
    "baslik": "Antalya'da sağlık çalışanlarından naklen atama ilanına tepki",
@@ -12331,6 +12228,118 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 19:41)"
+  },
+  {
+   "tarih": "2026-12-20T16:31:17+03:00",
+   "baslik": "Manavgat'ta çocuklar için atölye etkinlikleri başlıyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/manavgat/manavgatta-cocuklara-ozel-workshop-etkinlikleri-basliyor-ucreti-belli-oldu/391829",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-manavgatta-cocuklar-icin-atolye-etkinlikleri-basliyor-8a332.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "fadc6669556fa075",
+    "puan": 8,
+    "gerekce": "Çocuk ve boyama etkinliğini doğrudan yansıtıyor, haberi başarıyla destekliyor.",
+    "gorunen": "Masada resim kağıdına kalemle boyama yapan bir çocuğun eli",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T16:31:59+03:00",
+   "baslik": "İletişim Başkanı Duran'dan şehit Piyade Er Topuz için taziye mesajı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/iletisim-baskani-durandan-sehidimiz-icin-taziye-mesaji",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-iletisim-baskani-durandan-sehit-piyade-er-topuz-icin-taziye-c6297.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "7196a0f4fae92666",
+    "puan": 8,
+    "gerekce": "Şehit taziye mesajı için uygun ve estetik bir Türk bayrağı görseli.",
+    "gorunen": "Dalgalanan saten Türk bayrağı.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T16:32:24+03:00",
+   "baslik": "Suriye askeri kick boks takımı Antalya'daki şampiyonada 11 madalya kazandı",
+   "kaynak": "سانا",
+   "kaynak_url": "https://sana.sy/tr/sport/2340680/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Askeri → askeri",
+     "baslik: Kick → kick",
+     "baslik: Boks → boks",
+     "baslik: Takımı → takımı"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-suriye-askeri-kick-boks-takimi-antalyadaki-sampiyonada-11-1b845.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "26afc6b15c9bcf20",
+    "puan": 8,
+    "gerekce": "Kick boks branşına özgü mücadele ve tekme atma anını doğrudan gösterdiği için yüksek puan aldı.",
+    "gorunen": "Ringde hamle yapan kick boks sporcuları.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T16:32:48+03:00",
+   "baslik": "Antalya İl Müftüsü Yığman'dan yılbaşı ve Noel kutlamalarına tepki",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/muftu-yigmandan-yilbasi-ve-noel-tepkisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-antalya-il-muftusu-yigmandan-yilbasi-ve-noel-kutlamalarina-ac810.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-20T16:33:13+03:00",
+   "baslik": "Antalya Zeytinköy'e yeni polis karakolu ve lojman inşaatı başladı",
+   "dosya": "20261220-antalya-zeytinkoye-yeni-polis-karakolu-ve-lojman-insaati-827ed.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:00)"
+  },
+  {
+   "tarih": "2026-12-20T16:33:13+03:00",
+   "baslik": "Antalya'da genç dansçılar ormanın muhafızları için sahneye çıkıyor",
+   "dosya": "20261220-antalyada-genc-danscilar-ormanin-muhafizlari-icin-sahneye-fbb72.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:32)"
   }
  ]
 }

@@ -44,8 +44,8 @@ kaynak: Haberci TV
 kaynak_url: https://www.habercitv.com.tr/antalya-zeytinkoye-karakol-ve-27-polis-lojmani-yapiliyor
 bekleme:
   ilk: '2026-12-20T10:00:43+03:00'
-  deneme: 1
-  sonraki: '2026-12-20T16:00:43+03:00'
+  deneme: 2
+  sonraki: '2026-12-20T22:00:43+03:00'
   brief:
     ana_konu: Antalya Zeytinköy'de yeni polis karakolu ve lojman inşaatının başlaması
     olmasi_gereken:
