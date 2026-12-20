@@ -43,8 +43,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyada-90-cocuk-ve-genc-dansci-ormanin-muhafizlari-icin-sahnede
 bekleme:
   ilk: '2026-12-20T14:32:12+03:00'
-  deneme: 1
-  sonraki: '2026-12-20T20:32:12+03:00'
+  deneme: 2
+  sonraki: '2026-12-21T02:32:12+03:00'
   brief:
     ana_konu: Antalya'da çocuk ve gençlerin yer aldığı halk dansları gösterisi sahnelenecek.
     olmasi_gereken:

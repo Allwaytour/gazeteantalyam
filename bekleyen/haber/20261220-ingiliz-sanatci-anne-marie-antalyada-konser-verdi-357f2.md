@@ -42,8 +42,8 @@ kaynak: Haber 7
 kaynak_url: https://m.haber7.com/guncel/haber/2671643-ingiliz-sanatci-anne-marie-antalyada-konser-verdi
 bekleme:
   ilk: '2026-12-20T18:02:41+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T20:02:41+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T00:02:41+03:00'
   brief:
     ana_konu: İngiliz sanatçı Anne Marie'nin Antalya'daki konser etkinliği
     olmasi_gereken:

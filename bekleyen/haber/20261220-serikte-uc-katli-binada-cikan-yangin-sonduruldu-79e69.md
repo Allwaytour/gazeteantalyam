@@ -41,8 +41,8 @@ kaynak: Saray Medya
 kaynak_url: https://www.saraymedya.com/haber/serik-te-yangin-sonduruldu-kimse-yaralanmadi_336423/
 bekleme:
   ilk: '2026-12-20T13:41:31+03:00'
-  deneme: 1
-  sonraki: '2026-12-20T19:41:31+03:00'
+  deneme: 2
+  sonraki: '2026-12-21T01:41:31+03:00'
   brief:
     ana_konu: Serik'te bir binada çıkan yangının itfaiye ekiplerince söndürülmesi.
     olmasi_gereken:
