@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-ekolojik-mimarlik-yarismasinda-genc-mimarlar-ucuncu-oldu/391841
 bekleme:
   ilk: '2026-12-20T17:32:50+03:00'
-  deneme: 1
-  sonraki: '2026-12-20T23:32:50+03:00'
+  deneme: 2
+  sonraki: '2026-12-21T05:32:50+03:00'
   brief:
     ana_konu: Akdeniz Üniversitesi öğrencisi Kaan Kaya ve ekibinin ekolojik mimarlık yarışmasında ödül alması.
     olmasi_gereken:

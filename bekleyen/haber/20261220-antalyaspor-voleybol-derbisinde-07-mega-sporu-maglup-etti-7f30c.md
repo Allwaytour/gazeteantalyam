@@ -42,8 +42,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/antalya-derbisinde-antalyaspor-07-mega-spordan-rovansi-aldi
 bekleme:
   ilk: '2026-12-20T21:31:45+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T23:31:45+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T03:31:45+03:00'
   brief:
     ana_konu: Antalyaspor ile 07 Mega Spor kadınlar voleybol maçı karşılaşması
     olmasi_gereken:

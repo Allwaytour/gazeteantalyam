@@ -44,8 +44,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/2027-turizminde-gozler-kent-ekonomisinde
 bekleme:
   ilk: '2026-12-20T17:34:57+03:00'
-  deneme: 1
-  sonraki: '2026-12-20T23:34:57+03:00'
+  deneme: 2
+  sonraki: '2026-12-21T05:34:57+03:00'
   brief:
     ana_konu: Antalya'da turizm sezonu ve şehir ekonomisi değerlendirmesi
     olmasi_gereken:
