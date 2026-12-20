@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T18:09:34+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-10T18:39:07+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6983,96 +6968,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-20T18:00:59+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T21:27:44+03:00",
-   "baslik": "Manavgat Belediyesi 29 ATM alanını kiralamak için ihaleye çıkıyor",
-   "dosya": "20261217-manavgat-belediyesi-29-atm-alanini-kiralamak-icin-ihaleye-c0882.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-17T21:55:27+03:00",
-   "baslik": "Antalya'da NATO soruşturmasında tutuklu yargılanan Mesut Sivuk tahliye edildi",
-   "kaynak": "Sendika.Org",
-   "kaynak_url": "https://www.sendika.org/2026/12/antalyadaki-son-nato-tutsagi-mesut-sivuka-tahliye-emperyalizmi-ve-isbirlikcilerini-kovana-kadar-mucadelemiz-surecek-758320/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin:  \n\n → \n\n"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261217-antalyada-nato-sorusturmasinda-tutuklu-yargilanan-mesut-2e6a9.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-17T21:55:54+03:00",
-   "baslik": "Antalya ilk kez Auto Show fuarına ev sahipliği yapmaya hazırlanıyor",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-ilk-auto-show-icin-geri-sayim-baskan-alkandan-antalyaya-davet",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261217-antalya-ilk-kez-auto-show-fuarina-ev-sahipligi-yapmaya-f0e32.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "11929699a9eeb4be",
-    "puan": 8,
-    "gerekce": "Modern bir fuar veya sergi alanındaki otomobili başarıyla göstermektedir, habere oldukça uygundur.",
-    "gorunen": "Kapalı bir sergi alanında sergilenen mor spor otomobil",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-17T21:56:14+03:00",
-   "baslik": "Zeytin üreticilerinin sorunları meclis gündemine taşındı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/zeytin-ureticisine-acil-destek-cagrisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Zeytin üreticilerinin sorunları Meclis gündemine taşındı → Zeytin üreticilerinin sorunları meclis gündemine taşındı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261217-zeytin-ureticilerinin-sorunlari-meclis-gundemine-tasindi-8d79e.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "c0e6fb375800322b",
-    "puan": 8,
-    "gerekce": "Zeytin üreticileri haberi için yeşil ve siyah zeytinleri net şekilde gösteriyor, konuyu doğrudan destekliyor.",
-    "gorunen": "Tezgahlarda sergilenen yeşil ve siyah zeytin çeşitleri",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-17T21:57:10+03:00",
-   "baslik": "Antalya Doğal Yaşam Parkı'nda kış tedbirleri hayata geçirildi",
-   "dosya": "20261217-antalya-dogal-yasam-parkinda-kis-tedbirleri-hayata-gecirildi-ea407.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:53)"
-  },
   {
    "tarih": "2026-12-17T21:57:10+03:00",
    "baslik": "Kansai Polisan Boya bayileriyle Antalya'da buluştu",
@@ -12348,6 +12261,89 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 21:31)"
+  },
+  {
+   "tarih": "2026-12-20T18:01:13+03:00",
+   "baslik": "Turizm mezunları Belek'teki geleneksel gecede bir araya geldi",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/turizm-mezunlari-belekte-geleneksel-gecede-bulustu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-turizm-mezunlari-belekteki-geleneksel-gecede-bir-araya-geldi-ecb6a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "78c2dc5bd9ae6fec",
+    "puan": 9,
+    "gerekce": "Brief'teki kapalı etkinlik salonu ve masa düzeni kriterlerine tam uyuyor, turizm mezunları gecesi için uygun.",
+    "gorunen": "Otel balo salonunda şık masa düzeni ve gala hazırlığı",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T18:01:54+03:00",
+   "baslik": "Aksu'da düzenlenen etkinlikte mantar meraklılarına zehirli türler anlatıldı",
+   "kaynak": "Yeşil Afşin Gazetesi",
+   "kaynak_url": "https://www.yesilafsin.com/antalya-aksuda-mantar-meraklilari-uzman-esliginde-mantar-topladi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-aksuda-duzenlenen-etkinlikte-mantar-meraklilarina-zehirli-cd8ac.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "1895bd7c63f42719",
+    "puan": 7,
+    "gerekce": "Brief'teki orman ve mantar unsurlarını karşılıyor, haberin konusuyla uyumlu.",
+    "gorunen": "Orman zemininde yosunlu bir kütük üzerinde biten mantarlar",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T18:02:07+03:00",
+   "baslik": "İngiliz sanatçı Anne Marie Antalya'da konser verdi",
+   "kaynak": "Haber 7",
+   "kaynak_url": "https://m.haber7.com/guncel/haber/2671643-ingiliz-sanatci-anne-marie-antalyada-konser-verdi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-ingiliz-sanatci-anne-marie-antalyada-konser-verdi-357f2.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-20T18:02:49+03:00",
+   "baslik": "Kamu-İş Antalya İl Başkanı Sadık Acar'dan Ankara'da hakça bütçe çağrısı",
+   "dosya": "20261220-kamu-is-antalya-il-baskani-sadik-acardan-ankarada-hakca-3efe8.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:01)"
+  },
+  {
+   "tarih": "2026-12-20T18:02:49+03:00",
+   "baslik": "Manavgat Belediyespor ile Gazipaşa Belediyespor bugün karşılaşıyor",
+   "dosya": "20261220-manavgat-belediyespor-ile-gazipasa-belediyespor-bugun-4e1ac.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:01)"
   }
  ]
 }

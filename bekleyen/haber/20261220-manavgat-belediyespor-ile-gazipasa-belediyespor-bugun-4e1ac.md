@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/spor/manavgat-belediyespor-gazipasa-belediyespor-maci-bugun/391793
 bekleme:
   ilk: '2026-12-20T12:01:29+03:00'
-  deneme: 1
-  sonraki: '2026-12-20T18:01:29+03:00'
+  deneme: 2
+  sonraki: '2026-12-21T00:01:29+03:00'
   brief:
     ana_konu: Manavgat Belediyespor ile Gazipaşa Belediyespor futbol maçı
     olmasi_gereken:
