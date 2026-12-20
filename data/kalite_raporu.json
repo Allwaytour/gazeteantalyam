@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T05:38:01+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-10T06:08:03+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6988,25 +6975,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-20T05:59:55+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T10:24:31+03:00",
-   "baslik": "Gazipaşa'da kontrolden çıkan araç cami duvarına çarptı",
-   "dosya": "20261216-gazipasada-kontrolden-cikan-arac-cami-duvarina-carpti-db76b.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-17T10:24:31+03:00",
-   "baslik": "Rusya'dan Antalya'ya uçuş kotalarında 2027 yaz sezonu için kısıtlama kararı",
-   "dosya": "20261216-rusyadan-antalyaya-ucus-kotalarinda-2027-yaz-sezonu-icin-6513a.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-17T11:24:52+03:00",
    "baslik": "Antalya'da iş insanları servet koruma seminerinde bir araya geldi",
@@ -12228,6 +12214,54 @@
    "deneme": 2,
    "sonuc": "seçildi (8/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-20T06:00:06+03:00",
+   "baslik": "Antalya hava durumu: 17 derece ve çok bulutlu bekleniyor",
+   "kaynak": "Canlı Gaste",
+   "kaynak_url": "https://www.canligaste.com/antalya-hava-tahmini-17-11-derece-bekleniyor-20-12-2026/975839/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-antalya-hava-durumu-17-derece-ve-cok-bulutlu-bekleniyor-aeb1f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "31b5254b94067e62",
+    "puan": 10,
+    "gerekce": "Antalya'yı ve bulutlu gökyüzünü birebir ve doğru şekilde gösteriyor.",
+    "gorunen": "Antalya sahil şeridi, park ve dağ manzarası",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T06:01:54+03:00",
+   "baslik": "Manavgat sahilinde gönüllü temizlik: Atıkları topluyor",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/manavgat-sahillerinin-gonullu-temizlikcisi-topladigi-atiklarla-hem-dogayi-hem-butcesini-koruyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261219-manavgat-sahilinde-gonullu-temizlik-atiklari-topluyor-994a5.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "e301f14d17a05302",
+    "puan": 8,
+    "gerekce": "Sahilde çöp toplama eylemini ve torbasını net olarak yansıtıyor, habere çok uygun.",
+    "gorunen": "Sahilde çöp torbasına plastik atık toplayan gönüllü",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
