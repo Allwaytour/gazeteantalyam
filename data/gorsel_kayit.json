@@ -1,65 +1,5 @@
 [
  {
-  "tarih": "2026-12-16T04:21:41+03:00",
-  "haber": "20261215-antalya-merkezli-7-ilde-yasa-disi-bahis-operasyonu-fdb8c.md",
-  "baslik": "Antalya merkezli 7 ilde yasa dışı bahis operasyonu",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "576f493826de2f8a",
-    "puan": 1,
-    "neden": "puan 1 < 7; kesin ret: kacinilacak"
-   },
-   {
-    "id": "fa0998f1bbb441b0",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: yabanci_polis, kacinilacak"
-   },
-   {
-    "id": "a6d7c2e2e764326c",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: yabanci_polis, kacinilacak"
-   },
-   {
-    "id": "e710a1cb6be6fc57",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: yabanci_polis, kacinilacak"
-   },
-   {
-    "id": "3677e4eede781fb4",
-    "puan": 1,
-    "neden": "puan 1 < 7; kesin ret: kacinilacak"
-   },
-   {
-    "id": "76b3446ddcf430c0",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: yabanci_polis, kacinilacak"
-   },
-   {
-    "id": "4aba22b8ade06a15",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: yabanci_polis, kacinilacak"
-   },
-   {
-    "id": "c8e9839317c90146",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: yabanci_polis, kacinilacak; kesin ret: baska_sehir (munich)"
-   },
-   {
-    "id": "b74aa4b39f20eb62",
-    "puan": 1,
-    "neden": "puan 1 < 7; kesin ret: kacinilacak"
-   },
-   {
-    "id": "cb4008335184f7c9",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: yabanci_polis, kacinilacak"
-   }
-  ]
- },
- {
   "tarih": "2026-12-16T04:24:19+03:00",
   "haber": "20261215-antalyada-darp-sonucu-olume-neden-oldugu-iddia-edilen-polise-c6f23.md",
   "baslik": "Antalya'da darp sonucu ölüme neden olduğu iddia edilen polise 18 yıl hapis istemi",
@@ -32733,6 +32673,68 @@
     "id": "a7dee21e214f0302",
     "puan": 5,
     "neden": "puan 5 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-20T07:30:25+03:00",
+  "haber": "20261220-antalyada-buyuksehir-yasasiyla-yuzlerce-koy-ve-belde-77033.md",
+  "baslik": "Antalya'da büyükşehir yasasıyla yüzlerce köy ve belde mahalleye dönüştü",
+  "sonuc": "seçildi (7/10, pixabay)",
+  "aday_sayisi": 10,
+  "secilen": {
+   "id": "f17033c9c87d7700",
+   "puan": 7,
+   "gerekce": "Antalya'da çekilmiş olup yerel kurum ibaresi taşıması mahalle ve yerleşim yapısı bağlamına uygundur.",
+   "gorunen": "Antalya Kaleiçi'nde tarihi ahşap kapılar ve Antalya İtfaiyesi yangın dolabı.",
+   "taninir_yuz": false,
+   "cekim_yili": ""
+  },
+  "reddedilen": [
+   {
+    "id": "e453bdd9ff2d7d55",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261206-antalyada-hava-bugun-cok-bulutl)"
+   },
+   {
+    "id": "282f37f59bdfa36c",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "5b0ff9742e1d9c1b",
+    "puan": 3,
+    "neden": "puan 3 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (istanbul)"
+   },
+   {
+    "id": "c4ce3c853c128ec0",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "1643881483966a8e",
+    "puan": 2,
+    "neden": "puan 2 < 7"
+   },
+   {
+    "id": "bf3bb3c94130dfe3",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "a21e5fd6dc18f82b",
+    "puan": 2,
+    "neden": "puan 2 < 7"
+   },
+   {
+    "id": "edf46365c269234b",
+    "puan": 3,
+    "neden": "puan 3 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (ankara)"
+   },
+   {
+    "id": "89b53c9250685536",
+    "puan": 6,
+    "neden": "puan 6 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (istanbul)"
    }
   ]
  }
