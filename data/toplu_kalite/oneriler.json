@@ -265993,9 +265993,6 @@
     "once": {
      "url": "/images/kurum/ea9b11634fc2bc9d.jpg",
      "tur": "gercek",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 10,
      "gerekce": "Fotoğraf, Kepez'deki göz sağlığı taraması haberini ve belediye ekiplerinin çalışmasını birebir ve net şekilde yansıtıyor.",
      "gorunen": "Kepez Belediyesi ekipleri öğrencilere göz sağlığı taraması yapıyor.",
@@ -266025,9 +266022,6 @@
     "once": {
      "url": "/images/haber-gorsel/564612262e879ff3.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Haber fıtık riskleri ve korunma yolları hakkında; doktor muayene görseli konuya uygun ve açıklayıcı.",
      "gorunen": "Doktor hastasıyla görüşüyor.",
@@ -266057,9 +266051,6 @@
     "once": {
      "url": "/images/haber-gorsel/2777a60175343a47.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Antalya'nın su krizi riskini işleyen haber için genel bir su ve doğa manzarası kullanılmış, dolaylı olarak uygun.",
      "gorunen": "Dağ manzaralı bir su kaynağı veya göl kıyısı.",
@@ -266089,14 +266080,6 @@
       "sel",
       "yeşil sulak orman"
      ],
-     "sorgular_en": [
-      "drought cracked earth water crisis",
-      "dry lake bed climate change"
-     ],
-     "sorgular_tr": [
-      "kurak toprak",
-      "susuzluk tarım"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -266104,19 +266087,16 @@
      {
       "id": "ef3c0d4ccf2a6851",
       "url": "https://pixabay.com/get/g8e5a7ab700b8bf76a680f87f2d2c6fa9c9421bd0ed49c4dcfecdf49604b313ad300956b8030998a45f299895239fc267013f26dc094ae7ba31c04c16b92a0d48_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261118-antalyadan-dunyaya-uygulama-oda)"
      },
      {
       "id": "badf8ab727d4c776",
       "url": "https://pixabay.com/get/gb1c146bf1c119ed651c75ca123e554babf5f474b6210694fc33e510439e1f7e496ad89ec45418067045a9f2c251123d99ebce31777e870d3efbf76d139bbd100_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261109-antalyada-iklim-uyarisi-asiri-s)"
      },
      {
       "id": "a5c1035ebd6ecfbc",
       "url": "https://pixabay.com/get/gd2d03d25d6a7f89a97d71987b4db8ca0dce0b454a5a62f4af6d60a4ab22bb18b73cc502e5cf7394a8b410294255cfd91f731a419b4fb522b82720cd8e564ba26_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Su krizini sembolize eden dijital manipülasyon bir görsel, haber içeriğini dolaylı olarak yansıtıyor.",
       "neden": "puan 6 < 7"
@@ -266124,7 +266104,6 @@
      {
       "id": "c6932abf5e1cf443",
       "url": "https://pixabay.com/get/g765723ba316362cae15dac4f2cb9b79e464670e68dc921c352504e0bbd1eadf117b269b6d30cd59fb174a28f105448ce6ce76423adcd0805636231bce9efb51f_640.jpg",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Fantastik ögeler içeren illüstrasyon tarzı bir görsel olduğu için haber ciddiyetine uymuyor.",
       "neden": "puan 3 < 7"
@@ -266132,7 +266111,6 @@
      {
       "id": "dcf97470948aacb8",
       "url": "https://pixabay.com/get/g53240c6cd80a0487913937a7caed0781d51508e5102b18189c377148094a1d4c7d26fa93d00727d7395a4c950265e02bcef9714c07d198951d28ec0888624909_640.jpg",
-      "kaynak": "pixabay",
       "puan": 8,
       "gerekce": "Kurak toprak ve su krizi temasına birebir uyan net bir doku fotoğrafı.",
       "neden": "daha yüksek puanlı aday seçildi"
@@ -266140,7 +266118,6 @@
      {
       "id": "9abd4eeb49b2c54a",
       "url": "https://pixabay.com/get/g8c2775e1009f4e44bd6e3ab549fdb41065e0282866c90004f9f52921aae70c03f0ba5e78fee3907ce83652563f2609eb390d9223b87b801ab7e39c6cfe69856e_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Kavramsal bir illüstrasyon, su krizini anlatmak için biraz yapay kalıyor.",
       "neden": "puan 5 < 7"
@@ -266148,7 +266125,6 @@
      {
       "id": "979524fc7f1e5955",
       "url": "https://pixabay.com/get/g4d9286bcadf0aea5b0052cc0879a9c4ca81d418dd16748ab2b215961e963a5844903bd32a839e440d618ba9f8042ea60b3a01cdad8e09102f858a87c57e63a1a_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "İnsan unsuru içeriyor ancak yüzü görünmüyor, kuraklık temasını dolaylı yansıtıyor.",
       "neden": "puan 5 < 7"
@@ -266156,7 +266132,6 @@
      {
       "id": "b1118c15b068d315",
       "url": "https://pixabay.com/get/gd756c3421169837dc8df1cd1ccaea3c348ab07af1a2bfa11183760fdec41fba42086360e77d013a2b2989b938dd1a3432ed2e23427be9dfbea13f47f26417a75_640.jpg",
-      "kaynak": "pixabay",
       "puan": 8,
       "gerekce": "Su krizini ve kuraklığı doğrudan gösteren etkili bir genel plan fotoğrafı.",
       "neden": "daha yüksek puanlı aday seçildi"
@@ -266164,21 +266139,15 @@
      {
       "id": "1280af4c5968a626",
       "url": "https://pixabay.com/get/g4bcc9b3a9941221c19e2e7fdcb373f0ccc942ae7136ed78b9252092823fb6f3abe78778c5cddc4681afb56841e2126c39c8a4f544210cd1bdc28474f856732d4_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Siyah-beyaz tercih edilmesi nedeniyle estetik dursa da konuyu başarılı biçimde özetliyor.",
       "neden": "daha yüksek puanlı aday seçildi"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons 'kurak toprak': 1 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "66546d1b0e4e7569",
      "yerel_url": "/images/haber-gorsel/66546d1b0e4e7569.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "İklim değişikliği ve kuraklık temasına uygun, haberin gereksinimlerini doğrudan karşılayan gerçekçi bir manzara.",
      "gorunen": "Kurumuş ve çatlamış göl tabanı ve uzakta sararmış kamışlar",
@@ -266234,9 +266203,6 @@
     "once": {
      "url": "/images/haber-gorsel/e894f05435d9ee43.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Fıtık riski ve uzman uyarıları haberine uygun bir doktor-hasta iletişim görseli sunulmuş.",
      "gorunen": "Doktor hastanın elini tutarak muayene ediyor.",
@@ -266266,9 +266232,6 @@
     "once": {
      "url": "/images/haber-gorsel/fb127b13c1581e3f.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Kış gündönümü ve gece-gündüz süreleri haberine genel atmosferik bir manzara fotoğrafı eşlik ediyor.",
      "gorunen": "Gün doğumu veya gün batımında sisli bir manzara.",
@@ -266298,14 +266261,6 @@
       "plaj",
       "denize giren insanlar"
      ],
-     "sorgular_en": [
-      "winter solstice night city lights",
-      "longest night sunset city"
-     ],
-     "sorgular_tr": [
-      "Antalya gece manzarası",
-      "kış gündönümü"
-     ],
      "tarihi_haber": true,
      "hassas": false
     },
@@ -266313,13 +266268,11 @@
      {
       "id": "7dce1d7586883881",
       "url": "https://pixabay.com/get/gea63ead1a45f815aef0c201e21ca04df19c96500c3377cb8247cadf989b2068136337a5679dbeb449aad39282bec0830a41500c433e0ce16c6c2f2087d5301f3_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261216-gazipasada-yeni-yil-pazari-heye)"
      },
      {
       "id": "922b8373db08b6fe",
       "url": "https://pixabay.com/get/g93159c0044c7b07ff96f98762dbdfca5e8db52bc886b429cd898bb4929d23713e6d279a945d6c13104d420c19a4545b7eaf5409062e788a207236fcc50640168_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Gece ve ışık temasına uyuyor ancak Antalya şehriyle doğrudan bir bağı bulunmuyor, dolaylı bir görsel.",
       "neden": "puan 4 < 7"
@@ -266327,7 +266280,6 @@
      {
       "id": "4212c74d2a92fff2",
       "url": "https://pixabay.com/get/g5a64f68caef43c9bc51e4f018b1929ae67281ad05fb0cf2fd3e289b17992f1b0c89e511c6b351e7001246c767a8492d8643a81b5dcbaa89310bc0470545adb64_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Haber Antalya ile ilgili ancak görselde Tokyo şehri yer alıyor, bu nedenle coğrafi olarak yanıltıcı.",
       "neden": "puan 2 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (tokyo)"
@@ -266335,7 +266287,6 @@
      {
       "id": "6c177e83ddfd5f03",
       "url": "https://pixabay.com/get/g008e244f9be21939c2c48080239301984fcb5c85d18d02bb39f73c091586207c56883c3ae1bebddec4c5ba6bc16514284c4ddd4fe36c00cb024b7552c5b71670_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Kış ve gece ışıklandırması temasına uygun olsa da belirli bir şehri yansıtmıyor ve stok duruşunda.",
       "neden": "puan 5 < 7"
@@ -266343,7 +266294,6 @@
      {
       "id": "53037258bd497d94",
       "url": "https://pixabay.com/get/g65c0483f0a021b9e5092d10e35ee56c7c2b87549ebfdc495efaef83ef950bd3a3f4460eb2e67130711637d011fe8dce61ab9401faa4ab1b19b6a810e3fac592b_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Gün batımı ve şehir ışıkları konseptine uyuyor ancak yabancı bir şehre ait olması puanını düşürüyor.",
       "neden": "puan 6 < 7"
@@ -266351,7 +266301,6 @@
      {
       "id": "da4b0e9d0fb07164",
       "url": "https://pixabay.com/get/gdddac1ceb3e56434cea5f8db03804cde5d98c87e8365af3ee90700f7c4bbb48ec1baf6368119cdf2aa5e940c8b06c5c40a061f8653ce8aca31aade6b3141bf94_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Noel pazarı konsepti ve gece ışıkları var fakat Türkiye veya Antalya haberi için uygun bir atmosfer değil.",
       "neden": "puan 4 < 7"
@@ -266359,7 +266308,6 @@
      {
       "id": "9597bd6b321b03d0",
       "url": "https://pixabay.com/get/gcdfe6bf00b1f090206d262e3346350fd638bb791962bb15316e014fdfae611e48a2d639985bac125f8e52f44cc784153e946ec4e0997beec6b3f7d18352d8b13_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "San Francisco'ya ait tanınır bir şehir silueti olduğundan Antalya haberi için kesinlikle kullanılmaz.",
       "neden": "puan 2 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (san francisco)"
@@ -266367,7 +266315,6 @@
      {
       "id": "7c80a147c78798db",
       "url": "https://pixabay.com/get/g61452e4b3b1164308e389827c46c79b58d8267fb75fd1b878d6e8cf3f391d262f79534b81dc06f31ef11b8f2f54368acfcf86672107b3c2113ed35419e742704_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Kış ve gece temasına uyuyor ancak model odaklı bir stok fotoğraf olduğu için haberle doğrudan bağ kurmuyor.",
       "neden": "puan 4 < 7"
@@ -266375,7 +266322,6 @@
      {
       "id": "b61606a93b7629ef",
       "url": "https://pixabay.com/get/g7d335d8883c71c6a61f3488b2f3057ff01512798b2d2b1457edadd07c564ddb80d3ce54b026a87850624bdb2792eb2c5ea02b039cd768b87dbfb1f8555bb4a2a_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "New York şehrini gösterdiği için Antalya haberiyle tamamen çelişmektedir.",
       "neden": "puan 2 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (manhattan, new york)"
@@ -266383,7 +266329,6 @@
      {
       "id": "dfaef0bd3247f23d",
       "url": "https://pixabay.com/get/g7cd9fa647ef8ec08aa480f3589621a79abe3f87dbad60f0c04548967c8d8e3e33406ced7262675f58d4d1f1830a2caf2ff9bf60cbb9267c81363173b29a014c9_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Londra'yı gösteren bu hava fotoğrafı Antalya konulu bir haber için uygun değildir.",
       "neden": "puan 2 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (london, londra)"
@@ -266391,15 +266336,10 @@
      {
       "id": "a51a1b3361c23836",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Metropolitian_Istanbul_-_Landscapes_of_Turkey_12.jpg/500px-Metropolitian_Istanbul_-_Landscapes_of_Turkey_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "kaynak": "commons",
       "puan": 6,
       "gerekce": "Brief'te İstanbul da geçtiği ve genel Türkiye metropol havası verdiği için kısmen uygun ancak Antalya özelinde değil.",
       "neden": "puan 6 < 7"
      }
-    ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons 'İstanbul': 5 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -266409,17 +266349,49 @@
    "grup_nedeni": [
     "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
    ]
+  },
+  "20261220-unidesin-8-donem-basvurulari-basladi-f6506.md": {
+   "surum": "t2",
+   "tarih": "2026-12-20T16:30:55+03:00",
+   "baslik": "Ünides'in 8. dönem başvuruları başladı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/73ccbccec451b39b.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Üniversite destek programı haberi için genel bir kampüs/bina görseli kullanılmış, konuyu temsil ediyor.",
+     "gorunen": "Üniversite yerleşkesinde sarmaşıklarla kaplı tarihi eğitim binası ve önündeki yeşil alan.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Üniversite yerleşkesinde sarmaşıklarla kaplı tarihi eğitim binası ve önündeki yeşil alan."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-20T15:50:13+03:00",
-  "islenen": 2213,
-  "toplu_grup": 373,
+  "guncelleme": "2026-12-20T16:31:02+03:00",
+  "islenen": 2214,
+  "toplu_grup": 374,
   "tek_tek_grup": 1840,
   "degisiklik_yok": 0,
   "gorsel_yenilenen": 756,
   "yayindan_kaldirilacak": 1026,
-  "gorsel_korunan": 431,
+  "gorsel_korunan": 432,
   "karantina_onerisi": 20,
   "adres_degisen": 457,
   "bekleyen": 0,
