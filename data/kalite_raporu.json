@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T12:08:32+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-10T12:38:36+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6990,73 +6975,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.5,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-20T12:00:41+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T13:54:47+03:00",
-   "baslik": "Demre'deki antik tesisi su baskınından korumak için savak açıldı",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/tarihi-yapidaki-suyun-tahliyesi-icin-yeni-savak/579534/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261217-demredeki-antik-tesisi-su-baskinindan-korumak-icin-savak-9bd0f.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "a116edac72789dc2",
-    "puan": 7,
-    "gerekce": "Tarihi kalıntıları ve kazı alanını yansıtan genel bir antik kent görüntüsüdür.",
-    "gorunen": "Antik kalıntılar ve mermer sütunlar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-17T13:55:58+03:00",
-   "baslik": "Ekdağ şirketinde yönetim değişikliği",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/ekdagda-yeni-yonetim-belli-oldu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261217-ekdag-sirketinde-yonetim-degisikligi-89464.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "dd814ea13a937081",
-    "puan": 8,
-    "gerekce": "Yönetim değişikliği ve kurumsal toplantı brief'ine çok uygun, profesyonel bir ofis ortamı sunuyor.",
-    "gorunen": "Boş kurumsal yönetim kurulu toplantı salonu",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-17T13:57:22+03:00",
-   "baslik": "Antalyaspor ve Beşiktaş mücadelesinden geriye kalanlar",
-   "dosya": "20261216-antalyaspor-ve-besiktas-mucadelesinden-geriye-kalanlar-54477.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-17T13:57:22+03:00",
-   "baslik": "Kaan Kavaloğlu: Antalya öksürürse çevre bölgeler verem olur",
-   "dosya": "20261217-kaan-kavaloglu-antalya-oksururse-cevre-bolgeler-verem-olur-496c1.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:56)"
-  },
   {
    "tarih": "2026-12-17T14:55:57+03:00",
    "baslik": "Antalya ekonomisinde 2027 yılı için dayanma ve değeri koruma dönemi uyarısı",
@@ -12271,6 +12207,83 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-20T12:00:55+03:00",
+   "baslik": "Gazipaşa'da tezgahta bırakılan not üreticiyi duygulandırdı",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/gazipasada-dort-portakallik-insanlik-dersi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-gazipasada-tezgahta-birakilan-not-ureticiyi-duygulandirdi-3ec1c.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "287a2d4c32a4dd92",
+    "puan": 7,
+    "gerekce": "Portakalları net bir şekilde gösteriyor ancak tezgah ortamı eksik.",
+    "gorunen": "Bütün ve kesilmiş taze portakallar",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T12:01:17+03:00",
+   "baslik": "Manavgat Belediyespor ile Gazipaşa Belediyespor bugün karşılaşıyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/spor/manavgat-belediyespor-gazipasa-belediyespor-maci-bugun/391793",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: resmi → resmî"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-manavgat-belediyespor-ile-gazipasa-belediyespor-bugun-4e1ac.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-20T12:01:43+03:00",
+   "baslik": "Kızılay'dan düzenli kan bağışı çağrısı",
+   "kaynak": "Milliyet",
+   "kaynak_url": "https://www.milliyet.com.tr/yerel-haberler/antalya/kan-bagisinda-mevsimsel-dususe-karsi-duzenli-ba-7725526",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-kizilaydan-duzenli-kan-bagisi-cagrisi-6a196.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "6c0c593181572991",
+    "puan": 7,
+    "gerekce": "Kan bağışı ve hastane ihtiyaçları haberinin konusunu somut şekilde yansıtır, ancak Kızılay unsuru eksiktir.",
+    "gorunen": "Tıbbi saklama alanında asılı duran çok sayıda kan torbası.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T12:01:57+03:00",
+   "baslik": "Antalya Zeytinköy'e yeni polis karakolu ve lojman inşaatı başladı",
+   "dosya": "20261220-antalya-zeytinkoye-yeni-polis-karakolu-ve-lojman-insaati-827ed.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 16:00)"
   }
  ]
 }
