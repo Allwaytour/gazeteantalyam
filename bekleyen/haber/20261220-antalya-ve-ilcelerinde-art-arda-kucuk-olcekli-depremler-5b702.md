@@ -42,8 +42,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/antalya-kepezde-deprem-mi-oldu-afad-ve-kandilli-verileri-aciklandi
 bekleme:
   ilk: '2026-12-20T18:31:17+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T20:31:17+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T00:31:17+03:00'
   brief:
     ana_konu: Antalya'da meydana gelen küçük ölçekli depremlerin resmi kurumlarca kaydedilmesi
     olmasi_gereken:

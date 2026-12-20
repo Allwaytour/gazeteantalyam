@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T21:09:32+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 10.0,
-   "islenen": 8
-  },
-  {
    "tarih": "2026-12-10T21:39:35+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6983,25 +6968,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-20T21:01:21+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T00:25:40+03:00",
-   "baslik": "İzin gününde soygunu önleyen polis memuruna başarı belgesi",
-   "dosya": "20261217-izin-gununde-soygunu-onleyen-polis-memuruna-basari-belgesi-3e154.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:57)"
-  },
-  {
-   "tarih": "2026-12-18T00:56:28+03:00",
-   "baslik": "Antalya Lokantası bakım nedeniyle geçici süreyle kapatılıyor",
-   "dosya": "20261217-antalya-lokantasi-bakim-nedeniyle-gecici-sureyle-kapatiliyor-812fd.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-18T00:56:28+03:00",
    "baslik": "Antalyaspor'un 19. hafta maçını yönetecek hakem açıklandı",
@@ -12317,6 +12299,33 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 01:41)"
+  },
+  {
+   "tarih": "2026-12-20T21:01:39+03:00",
+   "baslik": "Antalya sağlık turizminde yabancı hastaların gözdesi oldu",
+   "kaynak": "Haber Antalya",
+   "kaynak_url": "https://www.haberantalya.com/antalyaya-bu-kez-deniz-icin-degil-saglik-icin-geliyorlar/535322",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-antalya-saglik-turizminde-yabanci-hastalarin-gozdesi-oldu-720ac.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-20T21:04:01+03:00",
+   "baslik": "Antalya ve ilçelerinde art arda küçük ölçekli depremler kaydedildi",
+   "dosya": "20261220-antalya-ve-ilcelerinde-art-arda-kucuk-olcekli-depremler-5b702.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:31)"
   }
  ]
 }
