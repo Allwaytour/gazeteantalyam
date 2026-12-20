@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/kamu-is-antalya-il-baskani-sadik-acardan-ankarada-hakca-butce-cagrisi/391827
 bekleme:
   ilk: '2026-12-20T16:01:30+03:00'
-  deneme: 1
-  sonraki: '2026-12-20T22:01:30+03:00'
+  deneme: 2
+  sonraki: '2026-12-21T04:01:30+03:00'
   brief:
     ana_konu: Kamu-İş Antalya İl Başkanı Sadık Acar'ın Ankara'daki bütçe protestosuna katılması
     olmasi_gereken:
