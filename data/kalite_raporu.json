@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T19:37:23+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-10T19:48:55+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6983,17 +6970,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-20T19:13:43+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T22:58:17+03:00",
-   "baslik": "Muratpaşa Belediyesi'nden yeni yıl konseri ve çarşı daveti",
-   "dosya": "20261217-muratpasa-belediyesinden-yeni-yil-konseri-ve-carsi-daveti-14f5e.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:28)"
-  },
   {
    "tarih": "2026-12-17T23:25:53+03:00",
    "baslik": "Antalya'da düzenlenecek Auto World Expo 2027 için davet çağrısı",
@@ -12336,6 +12328,27 @@
    "deneme": 1,
    "sonuc": "adayların hepsi elendi (tekrar/indirme)",
    "durum": "bekliyor (sonraki deneme 23:01)"
+  },
+  {
+   "tarih": "2026-12-20T19:14:37+03:00",
+   "baslik": "Antayder yeni yönetiminde görev dağılımı yapıldı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/antayder-gorev-dagilimini-belirledi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: resmi → resmî"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-antayder-yeni-yonetiminde-gorev-dagilimi-yapildi-b131c.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
   }
  ]
 }
