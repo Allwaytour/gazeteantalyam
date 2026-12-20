@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T10:08:30+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-10T10:38:29+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6994,52 +6981,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-20T10:00:13+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T11:56:50+03:00",
-   "baslik": "Manavgatlı öğrencilerin çevre projesi birinci oldu",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/manavgatli-ogrenciler-cevre-koruma-projesiyle-birincilik-kazandi-119554467",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261217-manavgatli-ogrencilerin-cevre-projesi-birinci-oldu-8a34e.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "4bc744648efcc0f5",
-    "puan": 7,
-    "gerekce": "Haberin odak noktası olan caretta carettaları doğrudan gösteriyor fakat proje temasını ve öğrencileri yansıtmıyor.",
-    "gorunen": "Denizde yüzen caretta caretta deniz kaplumbağası",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-17T12:54:59+03:00",
-   "baslik": "Antalya Lokantası bakım nedeniyle geçici süreyle kapatılıyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/muratpasa/antalya-lokantasi-icin-kapanis-tarihi-aciklandi/391563",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261217-antalya-lokantasi-bakim-nedeniyle-gecici-sureyle-kapatiliyor-812fd.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-17T12:56:31+03:00",
    "baslik": "Aksu Belediyesi yeni kültür merkezi projesinde çalışmalar sürüyor",
@@ -12235,6 +12194,49 @@
     "puan": 7,
     "gerekce": "Antalya'da çekilmiş olup yerel kurum ibaresi taşıması mahalle ve yerleşim yapısı bağlamına uygundur.",
     "gorunen": "Antalya Kaleiçi'nde tarihi ahşap kapılar ve Antalya İtfaiyesi yangın dolabı.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T10:00:33+03:00",
+   "baslik": "Antalya Zeytinköy'e yeni polis karakolu ve lojman inşaatı başladı",
+   "kaynak": "Haberci TV",
+   "kaynak_url": "https://www.habercitv.com.tr/antalya-zeytinkoye-karakol-ve-27-polis-lojmani-yapiliyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-antalya-zeytinkoye-yeni-polis-karakolu-ve-lojman-insaati-827ed.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-20T10:00:54+03:00",
+   "baslik": "Kaleiçi Yat Limanı'nda fareler kediler için bırakılan mamaları yedi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-fareler-mamasini-yedi-kedi-seyretti/391779",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-kaleici-yat-limaninda-fareler-kediler-icin-birakilan-38dc7.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "646afefbaf7669e8",
+    "puan": 8,
+    "gerekce": "Haberin mekânı olan Kaleiçi surlarını ve limanı net şekilde yansıtıyor.",
+    "gorunen": "Kaleiçi Yat Limanı ve tarihi surlar",
     "taninir_yuz": false,
     "cekim_yili": ""
    }
