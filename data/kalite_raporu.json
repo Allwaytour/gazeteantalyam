@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T15:39:19+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-10T16:09:08+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6992,49 +6977,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.5,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-20T15:30:46+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "kurum": 1,
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T18:59:48+03:00",
-   "baslik": "Aksu Belediyesi yeni kültür merkezi projesinde çalışmalar sürüyor",
-   "dosya": "20261217-aksu-belediyesi-yeni-kultur-merkezi-projesinde-calismalar-89117.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:56)"
-  },
-  {
-   "tarih": "2026-12-17T18:59:48+03:00",
-   "baslik": "Antalya Lokantası bakım nedeniyle geçici süreyle kapatılıyor",
-   "dosya": "20261217-antalya-lokantasi-bakim-nedeniyle-gecici-sureyle-kapatiliyor-812fd.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:55)"
-  },
-  {
-   "tarih": "2026-12-17T19:30:02+03:00",
-   "baslik": "Antalya karşılıksız çek tutarında dördüncü sırada yer aldı",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/karsiliksiz-cekler-yuzde-57-artti-antalya-en-yuksek-dorduncu-il",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261217-antalya-karsiliksiz-cek-tutarinda-dorduncu-sirada-yer-aldi-05850.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "df523ccc732ec92a",
-    "puan": 9,
-    "gerekce": "Banka çeki ve kalem unsurlarını doğrudan gösterdiği, habere çok uygun bir görsel olduğu için yüksek puan aldı.",
-    "gorunen": "Bir kişi elinde tükenmez kalemle boş bir banka çekini dolduruyor.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-17T19:31:03+03:00",
    "baslik": "Kepez'de kuyumcu soygunu girişimini izindeki polis engelledi",
@@ -12327,6 +12288,73 @@
     "puan": 9,
     "gerekce": "Brief'teki tıbbi muayene ortamı ve doktor kriterini birebir karşılıyor, haber için çok uygun.",
     "gorunen": "Doktor masada hastasıyla konuşuyor, muayene odası.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T15:31:04+03:00",
+   "baslik": "Antalya Mimarlar Odası'ndan meslektaşları buluşturan yılbaşı gecesi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-mimarlar-odasinin-yilbasi-gecesinde-surpriz-hediye-heyecani/391825",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-antalya-mimarlar-odasindan-meslektaslari-bulusturan-yilbasi-6e430.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-20T15:31:21+03:00",
+   "baslik": "Kepez'de yüzlerce öğrenci göz sağlığı taramasından geçti",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/kepezde-619-ogrencinin-goz-sagligi-kontrol-edildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-kepezde-yuzlerce-ogrenci-goz-sagligi-taramasindan-gecti-3e95d.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "118328ad84c769b7",
+    "puan": 10,
+    "gerekce": "Haberin gerçek olayından ve ilgili kurumun resmî arşivinden alınmıştır, birebir eşleşmektedir.",
+    "gorunen": "Belediye sağlık ekibi okulda öğrenciye göz muayenesi yapıyor",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T15:32:07+03:00",
+   "baslik": "Antalya'yı gelecekte su krizi bekleyebilir",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyayi-su-krizi-bekliyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-antalyayi-gelecekte-su-krizi-bekleyebilir-7103f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "2777a60175343a47",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan su kaynakları ve gölet/rezerv kavramını doğrudan ve başarılı şekilde görselleştiriyor.",
+    "gorunen": "Dağlar arasında geniş bir su rezervi ve göl kıyısı manzarası",
     "taninir_yuz": false,
     "cekim_yili": ""
    }
