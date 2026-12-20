@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T17:39:07+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-10T18:09:34+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6985,116 +6970,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-20T17:30:58+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 5,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T20:57:44+03:00",
-   "baslik": "Aranan rapçi Atilla Serin Antalya'da gözaltına alındı",
-   "dosya": "20261217-aranan-rapci-atilla-serin-antalyada-gozaltina-alindi-6840c.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:57)"
-  },
-  {
-   "tarih": "2026-12-17T20:57:44+03:00",
-   "baslik": "Manavgat'ta yeni yıl pazarı Side Antik Liman Meydanı'nda kuruluyor",
-   "dosya": "20261217-manavgatta-yeni-yil-pazari-side-antik-liman-meydaninda-d7950.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:57)"
-  },
-  {
-   "tarih": "2026-12-17T21:25:17+03:00",
-   "baslik": "Antalya'da kadın emeğine destek için yeni yıl alışveriş rotası oluşturuluyor",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-ezber-bozan-alisveris-projesi-bu-kez-rotada-kadin-emegi-var",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261217-antalyada-kadin-emegine-destek-icin-yeni-yil-alisveris-c961c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "338d75103255edec",
-    "puan": 8,
-    "gerekce": "Kadın girişimci ve esnaf vitrini tanımına ve brief'teki butik dükkân kriterine oldukça uygun bir sokak görseli.",
-    "gorunen": "Askılarda kıyafetler ve hasır çantaların sergilendiği butik dükkân vitrini",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-17T21:25:57+03:00",
-   "baslik": "Kepez Belediyesi Göksu Mahallesi'nde yeni kreş açtı",
-   "kaynak": "Antalya3T",
-   "kaynak_url": "https://www.antalyabihaber.com/kepezin-goksu-mahallesine-yeni-kres",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261217-kepez-belediyesi-goksu-mahallesinde-yeni-kres-acti-b6742.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "96694c027d00f925",
-    "puan": 8,
-    "gerekce": "Kreş sınıfı ve çocuk mobilyalarını açıkça gösteriyor, haberle doğrudan ilgili.",
-    "gorunen": "Renkli masa ve sandalyelerle döşenmiş kreş sınıfı ve oyuncak rafları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-17T21:26:25+03:00",
-   "baslik": "Antalya'da sahipsiz hayvanlar için yeni adımlar masaya yatırıldı",
-   "kaynak": "Haber Antalya",
-   "kaynak_url": "https://www.haberantalya.com/antalyada-sahipsiz-hayvanlar-icin-yeni-adimlar-ele-alindi/535199",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261217-antalyada-sahipsiz-hayvanlar-icin-yeni-adimlar-masaya-63f16.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "32d54b3728cf7969",
-    "puan": 10,
-    "gerekce": "Haberin konusu olan İl Hayvanları Koruma Kurulu toplantısını ve katılımcıları doğrudan göstermektedir.",
-    "gorunen": "Antalya'da düzenlenen İl Hayvanları Koruma Kurulu toplantısına katılan yetkililer",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-17T21:27:30+03:00",
-   "baslik": "Antalya'nın sinema hafızası Atatürk Kültür Parkı'nda yaşatılıyor",
-   "kaynak": "TRT Haber",
-   "kaynak_url": "https://www.trthaber.com/foto-galeri/antalyanin-sinema-hafizasi-ataturk-kultur-parkinda-yasatiliyor/79513.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261217-antalyanin-sinema-hafizasi-ataturk-kultur-parkinda-42d1d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-17T21:27:44+03:00",
    "baslik": "Manavgat Belediyesi 29 ATM alanını kiralamak için ihaleye çıkıyor",
@@ -12352,6 +12243,111 @@
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
    }
+  },
+  {
+   "tarih": "2026-12-20T17:31:12+03:00",
+   "baslik": "Antalya'da düzenlenen ekolojik mimarlık yarışmasında gençlerden derece",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-ekolojik-mimarlik-yarismasinda-genc-mimarlar-ucuncu-oldu/391841",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-antalyada-duzenlenen-ekolojik-mimarlik-yarismasinda-20934.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-20T17:33:16+03:00",
+   "baslik": "Antalya'da son 5 günde 4 firmaya konkordato ve iflas kararı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-5-gunde-4-firmaya-konkordato-karari-1-iflas-3-muhlet/391840",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-antalyada-son-5-gunde-4-firmaya-konkordato-ve-iflas-karari-8fb4a.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-20T17:33:29+03:00",
+   "baslik": "Muhittin Böcek'ten cezaevinden taziye mesajı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/muhittin-bocekten-10-gun-sonra-mesaj-dikkat-ceken-sessizligini-taziye-ile-bozdu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-muhittin-bocekten-cezaevinden-taziye-mesaji-065b8.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-20T17:33:59+03:00",
+   "baslik": "Antalyaspor kadın voleybol takımı sahadan galibiyetle ayrıldı",
+   "kaynak": "Antalya Körfez Gazetesi",
+   "kaynak_url": "https://www.antalyakorfez.com/antalyasporun-yuzunu-voleybol-guldurdu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-antalyaspor-kadin-voleybol-takimi-sahadan-galibiyetle-51d8e.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-20T17:34:46+03:00",
+   "baslik": "Antalya turizminde şehir ekonomisi ve kârlılık vurgusu",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/2027-turizminde-gozler-kent-ekonomisinde",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: aktarıldı → aktarıldى"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-antalya-turizminde-sehir-ekonomisi-ve-karlilik-vurgusu-1c818.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-20T17:35:05+03:00",
+   "baslik": "Antalya Mimarlar Odası'ndan meslektaşları buluşturan yılbaşı gecesi",
+   "dosya": "20261220-antalya-mimarlar-odasindan-meslektaslari-bulusturan-yilbasi-6e430.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 21:31)"
   }
  ]
 }

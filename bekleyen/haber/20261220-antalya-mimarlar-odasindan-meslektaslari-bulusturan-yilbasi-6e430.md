@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-mimarlar-odasinin-yilbasi-gecesinde-surpriz-hediye-heyecani/391825
 bekleme:
   ilk: '2026-12-20T15:31:13+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T17:31:13+03:00'
+  deneme: 1
+  sonraki: '2026-12-20T21:31:13+03:00'
   brief:
     ana_konu: Antalya Mimarlar Odası'nın üyeleriyle gerçekleştirdiği yeni yıl buluşması.
     olmasi_gereken:
