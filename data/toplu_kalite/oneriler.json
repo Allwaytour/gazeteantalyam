@@ -265004,9 +265004,6 @@
     "once": {
      "url": "/images/haber-gorsel/646afefbaf7669e8.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Haberin geçtiği mekânı ve yat limanını doğru şekilde gösteriyor ancak doğrudan fareler ve mamalar görünmüyor.",
      "gorunen": "Antalya Kaleiçi Yat Limanı ve surların genel görünümü",
@@ -265019,17 +265016,1120 @@
    "degisiklik_var": true,
    "grup": "toplu",
    "grup_nedeni": []
+  },
+  "20261220-serikte-serada-don-nobeti-kokteyl-domateste-ilk-hasat-6fc5a.md": {
+   "surum": "t2",
+   "tarih": "2026-12-20T14:01:21+03:00",
+   "baslik": "Serik'te serada don nöbeti: Kokteyl domateste ilk hasat başladı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/506eb6fc70ae491d.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Kokteyl domates hasadını gösteriyor, haberle doğrudan ilgili.",
+     "gorunen": "Dallarda olgunlaşmaya başlayan yeşil ve kırmızı kokteyl domatesler.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Dallarda olgunlaşmaya başlayan yeşil ve kırmızı kokteyl domatesler."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261220-serikte-kokteyl-domates-hasadi-basladi-ureticiler-don-c11bb.md": {
+   "surum": "t2",
+   "tarih": "2026-12-20T14:01:21+03:00",
+   "baslik": "Serik'te kokteyl domates hasadı başladı, üreticiler don mücadelesinde",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/e3a9cea3fab0a029.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Hasat edilen kokteyl domatesleri net şekilde yansıtıyor.",
+     "gorunen": "Salkım üzerindeki taze kırmızı ve yeşil kokteyl domatesler.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Salkım üzerindeki taze kırmızı ve yeşil kokteyl domatesler."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261220-serikte-ev-yangini-itfaiye-ekipleri-tarafindan-sonduruldu-931f2.md": {
+   "surum": "t2",
+   "tarih": "2026-12-20T14:01:21+03:00",
+   "baslik": "Serik'te ev yangını itfaiye ekipleri tarafından söndürüldü",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/1a02f8a5d3af2c3f.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 2,
+     "gerekce": "Antalya Serik'teki bir yangın haberi için yabancı (Alman) itfaiye araçları ve tabelası kullanılmış.",
+     "gorunen": "Avrupa tarzı itfaiye araçları ve dumanlar içindeki binalar önünde çalışan itfaiyeciler.",
+     "ihlaller": [
+      "yabanci_polis"
+     ],
+     "taninir_yuz": false,
+     "neden": "puan 2 < 7; kesin ret: yabanci_polis"
+    },
+    "brief": {
+     "ana_konu": "Antalya'nın Serik ilçesinde bir evde çıkan yangın itfaiye ekipleri tarafından söndürüldü.",
+     "olmasi_gereken": [
+      "itfaiye aracı",
+      "itfaiye eri",
+      "yanmış bina dış cephesi"
+     ],
+     "varliklar": [
+      {
+       "ad": "Serik",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Adnan Akıl",
+       "tur": "kisi"
+      }
+     ],
+     "kacinilacaklar": [
+      "orman yangını",
+      "büyük gökdelen yangını"
+     ],
+     "sorgular_en": [
+      "firefighter extinguishing house fire",
+      "fire engine at apartment building"
+     ],
+     "sorgular_tr": [
+      "itfaiye ekibi yangın söndürme",
+      "Serik bina yangını"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "ab48590305229259",
+      "url": "https://pixabay.com/get/g5e1fa2e8cc4f418223571902f0c9fe6e8fb5af8e5990312df9f746e449b6287849f41f5c888a0dabf10ab023852efe7504b2e4c99958819c7cd271592ec59e79_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261205-kepezde-pastanede-yangin-cikti-)"
+     },
+     {
+      "id": "49b3c689112ab5d7",
+      "url": "https://pixabay.com/get/g1c83ad1910767ee8cdf043bdd6f897acf425ed54ec62874163b59483343edff4c14a4f94e9e06091670e354bc8e701c7769b2e3615ac298b9a644cac9bcfa3ce_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261121-alanya-kestelde-daire-yangini-c)"
+     },
+     {
+      "id": "92f0a72ce06bf66e",
+      "url": "https://pixabay.com/get/g06dfc4753215032330bbd0458121bb5c70e740ddae3241d4d186bbfcac0ca3d3f04bc465d776103bb97cd11ac4218fbd116e791fb2e69a33cd1758e211dde1c4_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261211-manavgattaki-otel-lojmaninda-du)"
+     },
+     {
+      "id": "dafdbcb26456f7cb",
+      "url": "https://pixabay.com/get/gac02595a5963b79fe05d0f1bea42f3599d395f88aaefc8927f30026fbf08545445e6f404d067b818c8aec4d16e305083882077845292250ed65ac036ec4a4a60_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261130-antalyada-yanginda-yasamini-yit)"
+     },
+     {
+      "id": "1a02f8a5d3af2c3f",
+      "url": "https://pixabay.com/get/g0b6132483002edabc17401e338fe08d8577183edb86c9ac02b6a2036a0daf33b509bd5bb7f21f72caff144689ee16d85246682d666c3f8fa4a0e849e77f894c5_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "İtfaiye ve ev yangını konseptine uygun ancak yabancı (Almanca) yazı ve unsurlar içeriyor.",
+      "neden": "kesin ret: yabanci_polis"
+     },
+     {
+      "id": "809b64283c7fdcbc",
+      "url": "https://pixabay.com/get/g407d4cb40d5ec2c04d0277845bcb15ace1d00bbfc3028ae7a9fb512541dc17860b2d37adc76a0792c2826575559167147fd1e65522fffc08b53757bcf31cae1b_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberdeki yangın ve itfaiye olayıyla ilgisiz, sadece soyut bir apartman cephesi.",
+      "neden": "puan 0 < 7"
+     },
+     {
+      "id": "3b5a1f6c27d3dbeb",
+      "url": "https://pixabay.com/get/gf77493a1809cee080688fbd0c4e1edaeabc432f70de76c19a3868d2f6a032b0e88d544d7700b2598cbb814b6b49344497313828a8cb9c376eac64452b246307a_640.png",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Güncel bir asayiş yangın haberi için tarihi ve izole bir itfaiye aracı uygun değil.",
+      "neden": "puan 2 < 7; güncel haberde eski/arşiv fotoğrafı"
+     },
+     {
+      "id": "14e95f01076a2957",
+      "url": "https://pixabay.com/get/g390d76e611bb286217c2b4e05960e9012681533170ef747d33891108c6497f216d87b7c025dfb47efb2ff65a51ccd730_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Yangın müdahale sahnesini yansıtıyor ancak yabancı üniforma detayları barındırıyor.",
+      "neden": "kesin ret: yabanci_polis"
+     },
+     {
+      "id": "518f44e95f9a0a05",
+      "url": "https://pixabay.com/get/g91b1fc0f023083533e0aa4eee57819b1c9333e00b2d89335d1e17f7d1999c37045d4a7eba223d21f3f520e50daaa647d608db50879957af05e8f2075cf0f2f04_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Gerçek bir haber fotoğrafı yerine oyuncak maket gösterdiği için tamamen yanıltıcı.",
+      "neden": "puan 1 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Serik': 11 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "64599fb3ea8689e7",
+     "yerel_url": "/images/haber-gorsel/64599fb3ea8689e7.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Yangın ve itfaiye müdahalesini net gösteriyor, haberle doğrudan ilgili.",
+     "gorunen": "Çatısından yoğun duman yükselen eve merdivenli itfaiye aracıyla müdahale ediliyor.",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "onizleme": "https://pixabay.com/get/g4b5286148118738b8f83f37fa7e2fad7e2f26d02d501711bc3a2067edfeeb5f2f535d8ae8f74b4c14ccb6cc8de087cd2b6ff8455f19471d3396c6b08dc6f1fc5_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/64599fb3ea8689e7.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Çatısından yoğun duman yükselen eve merdivenli itfaiye aracıyla müdahale ediliyor.",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Yangın ve itfaiye müdahalesini net gösteriyor, haberle doğrudan ilgili.",
+     "hat": "b2",
+     "surum": "b2",
+     "konu_imza": "6906940b8dc3",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Yangın ve itfaiye müdahalesini net gösteriyor, haberle doğrudan ilgili.",
+      "tarih": "2026-12-20T14:01:52+03:00"
+     },
+     "kimlik": "64599fb3ea8689e7",
+     "phash": "d2ed3e430fbac094",
+     "konum": "60% 40%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
+  },
+  "20261220-serikli-ureticilerden-soguk-havaya-karsi-don-nobeti-656aa.md": {
+   "surum": "t2",
+   "tarih": "2026-12-20T14:01:21+03:00",
+   "baslik": "Serikli üreticilerden soğuk havaya karşı don nöbeti",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/e0a9f5e4a7fc3aca.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Üretim ve hasat konusunu başarıyla temsil ediyor.",
+     "gorunen": "Dallarda asılı duran taze domatesler.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Dallarda asılı duran taze domatesler."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261220-muratpasanin-turunc-agaclari-kadin-emegiyle-recele-donusuyor-66700.md": {
+   "surum": "t2",
+   "tarih": "2026-12-20T14:01:21+03:00",
+   "baslik": "Muratpaşa'nın turunç ağaçları kadın emeğiyle reçele dönüşüyor",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/e2e004aa102ddcd7.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Antalya'daki turunç ağaçları ve meyvelerini doğrudan gösteriyor.",
+     "gorunen": "Ağaç dalında henüz olgunlaşmamış yeşil turunç meyveleri.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Ağaç dalında henüz olgunlaşmamış yeşil turunç meyveleri."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261220-manavgatta-yeni-yil-konseri-yogun-ilgi-gordu-ce6a5.md": {
+   "surum": "t2",
+   "tarih": "2026-12-20T14:01:24+03:00",
+   "baslik": "Manavgat'ta yeni yıl konseri yoğun ilgi gördü",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/9ee2175511fb854f.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Yeni yıl konserini ve sahne atmosferini başarılı şekilde yansıtıyor.",
+     "gorunen": "Sahnede enstrüman çalan orkestra üyeleri ve kontrbaslar.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Sahnede enstrüman çalan orkestra üyeleri ve kontrbaslar."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261220-kuresel-turizmde-yavaslama-gozler-2027-sezonuna-cevrildi-f7fad.md": {
+   "surum": "t2",
+   "tarih": "2026-12-20T14:01:24+03:00",
+   "baslik": "Küresel turizmde yavaşlama: Gözler 2027 sezonuna çevrildi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/0b0ab12f7c702cad.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Görsel küresel turizm temasına genel olarak uygun ancak belirli bir somut olay veya mekânı yansıtmıyor.",
+     "gorunen": "Dağ manzaralı tatil köyündeki ahşap bungalov evler",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 6 < 7"
+    },
+    "brief": {
+     "ana_konu": "Küresel turizmde büyüme oranlarının yavaşlaması ve 2027 sezonu beklentileri değerlendirildi.",
+     "olmasi_gereken": [
+      "turist oteli",
+      "tatil beldesi",
+      "sahil oteli"
+     ],
+     "varliklar": [
+      {
+       "ad": "Kaan Kaşif Kavaloğlu",
+       "tur": "kisi"
+      },
+      {
+       "ad": "Akdeniz Turistik Otelciler ve İşletmeciler Birliği",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "kapalı otopark",
+      "fabrika"
+     ],
+     "sorgular_en": [
+      "global tourism resort hotel",
+      "vacation resort tourism economy"
+     ],
+     "sorgular_tr": [
+      "turizm sektörü otel",
+      "tatil köyü sahil"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "83af9f6ac75b27e8",
+      "url": "https://pixabay.com/get/ged201d7bca946df4d57f999803ccdbb9befa9e34f5a970038395c8dde0ad7c97cc9e631c1328f1744a98b4bdd0a3874aa91774d1f7d2e2e0d8883d6d3228e5c1_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261208-manavgata-yeni-otel-projesi-ici)"
+     },
+     {
+      "id": "33be8e68da3e3a32",
+      "url": "https://pixabay.com/get/gd647dd221a5de09dae6746538d5bf07574ceec4d0ad152da709f8ef35dd53432bd1f692c5dcba52f6e267b966d5ce9d07c4622fc779d18de0784ca3e61ef9c01_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-kemerdeki-bes-yildizli-otelin-a)"
+     },
+     {
+      "id": "f8b622917bf3fe2a",
+      "url": "https://pixabay.com/get/g625bb7128cb484b93a02d37fa2c0954fc6b2ea0841e0fb3d447b14f88017657138ab942201d7edbc833819d1f4dbf2e2a1947ac8383b3324b0f87b92a9f22b6a_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalya-ile-erzurum-arasindaki-)"
+     },
+     {
+      "id": "7010d5d3972d1984",
+      "url": "https://pixabay.com/get/g6d0e144b2a567829de27835fa634d5bef6cba2f1e3a5c7d94dfd1f981caa53c2eedd5c2bd65c6be7605d9ada7b7f7298fb5708f5d289d901ef7fbae24d16608b_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261123-antalyada-uc-otel-kapasitesini-)"
+     },
+     {
+      "id": "428055adb83cad14",
+      "url": "https://pixabay.com/get/g73717911481a85026c75ae725a8b4201968d7bda9ee2f232d34ed0880c0abadca4a84d16187bb724cc771ae1adffc16d6f62e98da1202b5eab9438a01a11b769_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Genel turizm ve otel temasına uygun olsa da Las Vegas silueti haberin odak noktasıyla dolaylı olarak ilgilidir.",
+      "neden": "puan 4 < 7; kesin ret: baska_sehir (las vegas, eiffel, paris)"
+     },
+     {
+      "id": "ccda38def9e66c1f",
+      "url": "https://pixabay.com/get/g0ef04bd4ec9116e942c913d667bb1f4bf32fc11581b56917152e2ffd806bad7e2e4430b04d00afbf00d9e5a69fa5b7ea0e7419f21e8cc2be4529c3f0b533510a_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Popüler bir tatil destinasyonunu gösteriyor, turizm sektörü için uygun bir görsel.",
+      "neden": "kesin ret: baska_sehir (santorini)"
+     },
+     {
+      "id": "0754983b30ba662e",
+      "url": "https://pixabay.com/get/gc2803d3dcc5626855d8b7f032a5eb2b4811ddc41e0b8f3fe784462345e6ddb0116a7e12d7f2c6d3c0517c373719ce2a903a58e89408bc6918986ad3826dad85a_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Kış turizmi odaklı otelleri gösteriyor ancak haber genel küresel turizm büyümesini ele alıyor.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "f158204593a8b4d9",
+      "url": "https://pixabay.com/get/gbf5e98b752cef5854162e07080259d7c13f6a35da872ec9bf298234b4f6f62565c772d87fd0d4dee507bb05aaecfda51d33c5ccbdc9450c3004429a0f1253cac_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Tatil tesisi ve sahil unsurlarını barındırıyor ancak yabancı bir turistik merkez olması nedeniyle dolaylı kalıyor.",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "df4af3e724ef85fb",
+      "url": "https://pixabay.com/get/g44310583ed9e7db495b03a352b2c2db9aca096cc51498a98c945b00d1f68666bca3d9178bb8c6401eb44db9327dbd141_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Tatil ve turizm sezonu algısını güçlendiren başarılı bir detay görselidir.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Kaan Kaşif Kavaloğlu': 1 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "15c1260cbaaca56e",
+     "yerel_url": "/images/haber-gorsel/15c1260cbaaca56e.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Tatil beldesi ve sahil oteli konseptini başarılı şekilde yansıtıyor, okuru yanıltmıyor.",
+     "gorunen": "Kumsalda renkli şezlong ve plaj kabinleriyle tatil beldesi görünümü.",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "onizleme": "https://pixabay.com/get/ga7b1b8bcaaba2e00a43ff53207658f62145d3b54dc251aa2db29e34253be3c0ff54f32da705782ae1d9d9d98302b6c47ad24da766dca9c57d431d85de43be9b2_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/15c1260cbaaca56e.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Kumsalda renkli şezlong ve plaj kabinleriyle tatil beldesi görünümü.",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Tatil beldesi ve sahil oteli konseptini başarılı şekilde yansıtıyor, okuru yanıltmıyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "konu_imza": "033add1c4ade",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Tatil beldesi ve sahil oteli konseptini başarılı şekilde yansıtıyor, okuru yanıltmıyor.",
+      "tarih": "2026-12-20T14:02:03+03:00"
+     },
+     "kimlik": "15c1260cbaaca56e",
+     "phash": "a9d9a699e720f02e",
+     "konum": "50% 50%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
+  },
+  "20261220-kizilaydan-duzenli-kan-bagisi-cagrisi-6a196.md": {
+   "surum": "t2",
+   "tarih": "2026-12-20T14:01:24+03:00",
+   "baslik": "Kızılay'dan düzenli kan bağışı çağrısı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/6c0c593181572991.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Haberin konusu olan kan bağışını ve kan torbalarını açıkça ve doğru şekilde gösteriyor.",
+     "gorunen": "Askıda duran kan torbaları ve kan bağışı materyalleri",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Askıda duran kan torbaları ve kan bağışı materyalleri"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261220-kepezspor-sahasinda-kazandi-mesut-kocagoz-maci-tribunden-f780c.md": {
+   "surum": "t2",
+   "tarih": "2026-12-20T14:01:25+03:00",
+   "baslik": "Kepezspor sahasında kazandı, Mesut Kocagöz maçı tribünden izledi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/kurum/216f645c2116070e.jpg",
+     "tur": "gercek",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Futbol maçını gösteriyor ancak özel olarak Kepezspor karşılaşmasını ve başkanın tribündeki anını doğrulamıyor.",
+     "gorunen": "Futbol sahasında mücadele eden mavi ve kırmızı formalı futbolcular",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Futbol sahasında mücadele eden mavi ve kırmızı formalı futbolcular"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261220-kepezde-kacak-atik-denetimlerinde-milyonlarca-lira-ceza-3e0f5.md": {
+   "surum": "t2",
+   "tarih": "2026-12-20T14:01:25+03:00",
+   "baslik": "Kepez'de kaçak atık denetimlerinde milyonlarca lira ceza kesildi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/kurum/a4a0f8cdab522a87.jpg",
+     "tur": "gercek",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Denetim sistemlerini temsil eden genel bir güvenlik kamerası görseli, doğrudan olay anını içermiyor.",
+     "gorunen": "Mavi gökyüzü fonunda direğe monte edilmiş güvenlik ve denetim kamerası",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Kepez Belediyesi'nin çevre denetimlerinde fotokapan sistemiyle kaçak atık dökenlere ceza kesildi.",
+     "olmasi_gereken": [
+      "fotokapan kamera",
+      "belediye zabıta ekibi",
+      "moloz dökülen alan"
+     ],
+     "varliklar": [
+      {
+       "ad": "Kepez Belediyesi",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "stüdyo kamerası",
+      "trafik mobese kamerası"
+     ],
+     "sorgular_en": [
+      "wildlife camera trap forest",
+      "illegal dumping waste garbage"
+     ],
+     "sorgular_tr": [
+      "fotokapan çevre denetimi",
+      "kaçak hafriyat dökümü"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "7158f9c557a549c3",
+      "url": "/images/kurum/a4a0f8cdab522a87.jpg",
+      "kaynak": "kurum",
+      "puan": 4,
+      "gerekce": "Genel bir güvenlik kamerasını gösteriyor ancak kaçak atık konusunu doğrudan yansıtmıyor.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "27bdd0ebf5fda857",
+      "url": "https://pixabay.com/get/g089c0978079c53646dd4e46affad01f3c564d0b49ca3188a5f8fcf70ca7559ca1eff355f419d72795e877a66a2c2ccd847e849b96d3580716be25c4ab1ddf19b_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Atık ve çöp sorununu gösteriyor fakat kaçak hafriyat veya denetim temasını eksik bırakıyor.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "3fd83b52be1efa3b",
+      "url": "https://pixabay.com/get/g8af0933ee6c4144c0dcd43ebf1e939e4ddaf619569e1cd63ea441aeb2a12ca859c8dca24b0b126b22614fa726f6aa575fd8fbb55d636df299ff8827cb01ff92e_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberle hiçbir ilgisi bulunmayan doğa/böcek fotoğrafı.",
+      "neden": "puan 0 < 7"
+     },
+     {
+      "id": "7f2f74b1458da7be",
+      "url": "https://pixabay.com/get/g382d3b4195022a0e154c0719a42554b3f4c68b336962694f1a4d5205e3839891b1c2aeeb206cac7b8a3c3d95e61e98be22cac3794e7a2e1d73615d78fb6c917e_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Çevre kirliliğini ve atıkları gösteriyor ancak denetim veya fotokapan unsurunu içermiyor.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "8bd81b074e89dd32",
+      "url": "https://pixabay.com/get/g78fde289dc7bb8f7ec23bbfcf63d53dd3e2f481fd13616b7315e32c0af0dcc4c4ca796517a7a9640e0be687d7436a5df_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberin konusuyla tamamen ilgisiz bir makro doğa fotoğrafı.",
+      "neden": "puan 0 < 7"
+     },
+     {
+      "id": "85cf0f0e07c20dcd",
+      "url": "https://pixabay.com/get/g73a93b3d5d8bc46ab0b60d3b6a36d9c9887b01c387d8a442f91aa79464e691010fe95744dbd684ad10c883b00f230f61bd2d5095cdcf1b74410373b0d1c8ce36_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Kaçak dökülen moloz ve atık alanını somut şekilde gösteriyor.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "c54176fb78768909",
+      "url": "https://pixabay.com/get/g7752afddcc1f6c1034724f482e73cefd4cdc7027a8e889ee6c5fdbb10b96a3bfd27fdf6b2df6634481f9a7d2b1ee822443690f0dd6dfda45fdd8333eefdbaa50_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberle hiçbir bağı olmayan yakın plan örümcek fotoğrafı.",
+      "neden": "puan 0 < 7"
+     },
+     {
+      "id": "7e6e48ae65f9dce0",
+      "url": "https://pixabay.com/get/g3690e78573b9c1bdc0e51d7c2f74c8882f327f0398a1623a6f26e1aa8a4ebfb58b304cc391e4d007356f4f19ec4b6ecb_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Ormana atılmış atıkları gösteriyor ancak genel bir çevre kirliliği niteliğinde.",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "f6d92ef37cc21cf9",
+      "url": "https://pixabay.com/get/gc6ddeec9524cb704e714047c3e80e56d30e0a9cac9f326ee43f973d8694b55195416be65dceb885a9fbbc44eb81cebeab774d75c14a366f58ef3ea3699f21a19_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberle tamamen alakasız stüdyo bitki çekimi.",
+      "neden": "puan 0 < 7"
+     }
+    ],
+    "notlar": [],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "db98b5197fbb3191",
+     "yerel_url": "/images/haber-gorsel/db98b5197fbb3191.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Haberde geçen fotokapan sistemi unsurunu açıkça gösteriyor, konuyla doğrudan ilgili.",
+     "gorunen": "Ormanda ağaca bağlanmış fotokapan gözetleme kamerası",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "onizleme": "https://pixabay.com/get/g8b7939ce3d85abc721be10036c32de60e194e0e4d22027f92eebc90f3cddba97d7a0ef8cf130449c951af2c1e4a15ffa6422f2ecb7b127c0a9509b61e7c6d7fc_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/db98b5197fbb3191.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Ormanda ağaca bağlanmış fotokapan gözetleme kamerası",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Haberde geçen fotokapan sistemi unsurunu açıkça gösteriyor, konuyla doğrudan ilgili.",
+     "hat": "b2",
+     "surum": "b2",
+     "konu_imza": "65720e1a193d",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Haberde geçen fotokapan sistemi unsurunu açıkça gösteriyor, konuyla doğrudan ilgili.",
+      "tarih": "2026-12-20T14:02:34+03:00"
+     },
+     "kimlik": "db98b5197fbb3191",
+     "phash": "b9a90908d8e18ffe",
+     "konum": "65% 55%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
+  },
+  "20261220-gazipasada-tezgahta-birakilan-not-ureticiyi-duygulandirdi-3ec1c.md": {
+   "surum": "t2",
+   "tarih": "2026-12-20T14:01:25+03:00",
+   "baslik": "Gazipaşa'da tezgahta bırakılan not üreticiyi duygulandırdı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/287a2d4c32a4dd92.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Haberde geçen portakalları gösteriyor ancak üreticiyi ve bırakılan notu somut olarak yansıtmıyor.",
+     "gorunen": "Tahta masa üzerinde bütün ve dilimlenmiş portakallar ile turuncu çiçek",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 6 < 7"
+    },
+    "brief": {
+     "ana_konu": "Gazipaşa'da tezgahta bırakılan not ve para çiftçiyi duygulandırdı.",
+     "olmasi_gereken": [
+      "portakal tezgahı",
+      "meyve kasası",
+      "not kâğıdı"
+     ],
+     "varliklar": [
+      {
+       "ad": "Gazipaşa",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Özcan Güler",
+       "tur": "kisi"
+      }
+     ],
+     "kacinilacaklar": [
+      "süpermarket reyonu",
+      "fabrika bandı"
+     ],
+     "sorgular_en": [
+      "orange fruit stand market",
+      "fresh oranges in wooden crate"
+     ],
+     "sorgular_tr": [
+      "portakal tezgahı çiftçi",
+      "meyve satıs standı"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "116bb60002c91764",
+      "url": "https://pixabay.com/get/g8ff92942e25dca02a24065e7334f0895aa591a6d6c56d5b8864746002a93fd11e4a2cbb546fdd84715d0414f26a43b0c225efcd9610abdc1a5fef51e5c7dcd77_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-antalya-toptanci-hali-esnafinin)"
+     },
+     {
+      "id": "ac9939bf76458d5c",
+      "url": "https://pixabay.com/get/gb096d9eaeed2b17248591b6ff1fb5608c5dc8bf2c4c35e0e80cb8bf4cecc0ff48e90964bdfebd440339cf77acdad48943eb523810ceaa05b7cfc5aed5e3de95b_1280.jpg",
+      "kaynak": "pixabay",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261203-antalyanin-11-aylik-ihracati-2-)"
+     },
+     {
+      "id": "3b08272b760e0b6c",
+      "url": "https://pixabay.com/get/g03e15920e3e5fdda247852291fb3de2cfb667a095fbc45e23fee5a7878ff112a03a8f918e8492b5385bb48fee440729a6cb98a1a8e686bfd157580b7043592d6_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Ahşap kasa konseptine uygun ancak haber portakal üzerine olduğu için meyve çelişiyor.",
+      "neden": "puan 6 < 7; kesin ret: celiski"
+     },
+     {
+      "id": "ffa6f99854021962",
+      "url": "https://pixabay.com/get/g122693ee93fd4a753b072fe1033d30f410466f5e1bad48aeee9493c75048d4a84e920c2f93e0ae531131a6a3bf34549b92eefbf3546dee6b1804254b9dcf0a65_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Ahşap kasa görsel olarak uygun fakat haber portakal ile ilgili olduğu için meyve uyuşmuyor.",
+      "neden": "puan 6 < 7; kesin ret: celiski"
+     },
+     {
+      "id": "c9a2f1665fc7dc3a",
+      "url": "https://pixabay.com/get/g15e6fee16bcf3016a051fc3f5472dea2aae5fdded312fd7d7018ade2b2f8b039a081aadb24cf76f371b487275b33fb8c2d355fd963a4a046d1d6e7cdf455e277_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Satış tezgahı ve ön planda portakallar net şekilde görülüyor, haberle doğrudan uyumlu.",
+      "neden": "daha yüksek puanlı aday seçildi"
+     },
+     {
+      "id": "b63589c6970727d1",
+      "url": "https://pixabay.com/get/gb2085aa302200bad93c2e9ab74fe26a30e0003bdd321078a61415628f1e0f469149f0a5edde63395c6045a2ada7ac451ec1907d61283ed4feb12223af3dbfec6_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Ahşap kasa var ancak içerisindeki meyve elma olduğu için haberin içeriğiyle çelişiyor.",
+      "neden": "puan 6 < 7; kesin ret: celiski"
+     },
+     {
+      "id": "44a5e43522e02ce1",
+      "url": "https://pixabay.com/get/gd52ab24e45f44e0888318b51372e819e5e931ea8fa7b1d5277445cac57f73f8e4d7ca34a8016e9318c142ebe18c29be047511f38c74ffd13c1d83b25a94b716b_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Genel bir manav tezgahını gösteriyor, haberle dolaylı yoldan ilgilidir.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "d8cde97293af38b1",
+      "url": "https://pixabay.com/get/g682c91f07fb1399c41fe16d62011eff4c6fca1babbe77d9b91622ea4f15d229b57c4a8b57492e76097cb74491cd3734d_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Meyve satışı yerine çiçek gösterdiği için haberle tamamen ilgisiz ve çelişkili.",
+      "neden": "puan 0 < 7; kesin ret: celiski"
+     },
+     {
+      "id": "80e8c06b359d2453",
+      "url": "https://pixabay.com/get/g436433a6759fbb3fbbe115e470f22198f579df4d3267af626a868533b2083563cc24de93305aa3d41886143548ff6f822641c034e85abaed00923bc78eed4636_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Ahşap kasa ve tezgah ortamı var ancak meyve olarak nar yer alıyor.",
+      "neden": "puan 4 < 7; kesin ret: celiski"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Özcan Güler': 3 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "7ca36e8386147ee1",
+     "yerel_url": "/images/haber-gorsel/7ca36e8386147ee1.jpg",
+     "kaynak": "pixabay",
+     "puan": 10,
+     "gerekce": "Haberin konusu olan portakal satış standını ve taze meyveleri doğrudan ve başarılı bir şekilde gösteriyor.",
+     "gorunen": "Sokak tezgahında sergilenen taze portakallar",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "onizleme": "https://pixabay.com/get/ga17bebe98fc2fd64ab6b8a0fa3792f6443cc97b54fa024d2b72f474bcf2b03307562bc7898b5eb658aaceb6f23774d5e986f4d26364f15da527e6c784ed8da80_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/7ca36e8386147ee1.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Sokak tezgahında sergilenen taze portakallar",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 10/10: Haberin konusu olan portakal satış standını ve taze meyveleri doğrudan ve başarılı bir şekilde gösteriyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "konu_imza": "8fe6171a7b6a",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 10,
+      "esik": 7,
+      "gerekce": "Haberin konusu olan portakal satış standını ve taze meyveleri doğrudan ve başarılı bir şekilde gösteriyor.",
+      "tarih": "2026-12-20T14:02:49+03:00"
+     },
+     "kimlik": "7ca36e8386147ee1",
+     "phash": "cdad29e494ee8319",
+     "konum": "50% 50%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
+  },
+  "20261220-emeklilerden-kepezde-dayanisma-bulusmasi-e241c.md": {
+   "surum": "t2",
+   "tarih": "2026-12-20T14:01:25+03:00",
+   "baslik": "Emeklilerden Kepez'de dayanışma buluşması",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/94b59e237fd89435.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Görsel emeklilerin kahvaltı buluşması yerine basın açıklaması takip eden kameramanları gösterdiği için zayıf kalmış.",
+     "gorunen": "Basın toplantısını takip eden kameramanlar ve gazeteciler",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
+    },
+    "brief": {
+     "ana_konu": "Birleşik Emekliler Sendikası Antalya Şubesi, Kepez'de dayanışma kahvaltısı düzenledi.",
+     "olmasi_gereken": [
+      "kahvaltı masası",
+      "emekli insanlar",
+      "toplantı salonu veya kafe"
+     ],
+     "varliklar": [
+      {
+       "ad": "Birleşik Emekliler Sendikası Antalya Şubesi",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Kepez",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Ahmet Hilmi Kancı",
+       "tur": "kisi"
+      }
+     ],
+     "kacinilacaklar": [
+      "genç öğrenci grubu",
+      "silahlı protesto"
+     ],
+     "sorgular_en": [
+      "senior people having breakfast meeting",
+      "elderly association gathering"
+     ],
+     "sorgular_tr": [
+      "emekliler sendikası kahvaltı",
+      "emekli buluşması toplantı"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "b1e0d6c27965e767",
+      "url": "https://pixabay.com/get/g0f56a49cb22c1984164ffa2f6dc0fb57f0f7ec00bfee0fb115474a773aca9012a96bec52bd34499e046629702e71a4954fad0e76b7b7f4c9a213c9a01b454eb0_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Emekliler buluşması haberi için genel bir yaşlı kadın portresi, ancak toplu buluşma veya kahvaltı ortamını yansıtmıyor.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "0bfd5ff7c2b6a185",
+      "url": "https://pixabay.com/get/gbd842b100230229d6545bd62de4dcaeb5c8e68c99298d0b5b62065032e3000e5f601092e4b234cce972d66c40eb676e7c1f8e39db9d86e44be58d9a80abbd436_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Dayanışma temasını simgeliyor ancak kahvaltı ve sendika buluşması bağlamından uzak.",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "6d035bc75ecaf55a",
+      "url": "https://pixabay.com/get/gf08f65eeb76b0330741134491715760e3f671c0d08dea8784e1c075e71ea5211c38e6b31293e123741f6f160e610736ef40fc634799e0c380ec48021b50fa144_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Yaşlı insanları gösterse de sendika kahvaltı buluşması ortamını tam olarak karşılamıyor.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "da91fef216485fb9",
+      "url": "https://pixabay.com/get/g29a98778396d601e602328968a6a5dec722d53963c5a71ead4bf886085e11d1c3134f376d7342e902a14009f8e42796a_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Hindistan'da çekilmiş yerel kıyafetli bir portre olduğu için Antalya'daki sendika haberiyle tamamen ilgisiz.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "5d2d6a39c2495a8d",
+      "url": "https://pixabay.com/get/g62a36408c208700aa486602a156a1a418bb4c8101fea1848910a3abc3226a18fecd9dc1ed1874818e0823984fe74010d228eee36663467ed528ab01dbefd9db1_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Yerel ve coğrafi olarak haberle uyuşmuyor, yanıltıcı bir görsel.",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "b3bf4b3688e2e443",
+      "url": "https://pixabay.com/get/g4615af29e50b91ea513bbae9ad117efe30566db3d6cd7040d4285476dc67091e0b83d0c2574af7dd4b069c47535048b020b54fefdd5a11d6f54e6ba50a2bef21_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Emeklilerin geçim sıkıntısına dolaylı bir atıf yapıyor ancak buluşma haberi için yetersiz.",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "0ff13289f97b7389",
+      "url": "https://pixabay.com/get/g8b364bde338e99e76f71d5112fceda2ca8c886779e71dac39b0dfa520c3932d85e03ac953b961ea9f60acfea43405646_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Genel bir yaşlı insan görseli, haberin öznesi olan sendika buluşmasını yansıtmıyor.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "c01a048103d47491",
+      "url": "https://pixabay.com/get/ge46aa37f8af27d9730b105a7e62fc5cfd903e83978ab920b6f689681a6ba2536cd9ec865f226806a5c09537023f146efcfc6ad0bee6fca27c16dd8a2c39e7a12_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Yaşlı çifti gösteriyor ancak bir toplantı veya kahvaltı buluşmasıyla ilgisi yok.",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "3434786ec4063175",
+      "url": "https://pixabay.com/get/g5df0b2bc84cf795a6e00efb9467a40d48a63d68548081d0849aebd86d9eecd14346ab2469e200883dbef3240c2e5aac6023b89f67493a004fb0082bfaf69a5ba_640.jpg",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Hint kültürü kıyafetleri barındırdığı için Türkiye'deki yerel bir sendika haberiyle tamamen uyumsuz.",
+      "neden": "puan 2 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Kepez': 13 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "999c16049d4b4f38",
+     "yerel_url": "/images/haber-gorsel/999c16049d4b4f38.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Kahvaltı/çay masası ve yaşlı insan unsurlarını barındırdığı için brief'e ve habere oldukça uygun.",
+     "gorunen": "Bahçede oturup çay içen yaşlı bir çift",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "onizleme": "https://pixabay.com/get/g8128ce8706c6f0e23673afbb69cbe6ca58503ab14e658ea8bd67621f1a2ec7b1a582a556f181dfd5b3874923f192cb98f5deb5d1f370690a5926bd497c96b075_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/999c16049d4b4f38.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Bahçede oturup çay içen yaşlı bir çift",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Kahvaltı/çay masası ve yaşlı insan unsurlarını barındırdığı için brief'e ve habere oldukça uygun.",
+     "hat": "b2",
+     "surum": "b2",
+     "konu_imza": "6ce319bad037",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Kahvaltı/çay masası ve yaşlı insan unsurlarını barındırdığı için brief'e ve habere oldukça uygun.",
+      "tarih": "2026-12-20T14:03:02+03:00"
+     },
+     "kimlik": "999c16049d4b4f38",
+     "phash": "9b91f2fa96084e36",
+     "konum": "50% 60%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-20T11:00:42+03:00",
-  "islenen": 2196,
-  "toplu_grup": 363,
-  "tek_tek_grup": 1833,
+  "guncelleme": "2026-12-20T14:03:12+03:00",
+  "islenen": 2208,
+  "toplu_grup": 370,
+  "tek_tek_grup": 1838,
   "degisiklik_yok": 0,
-  "gorsel_yenilenen": 750,
+  "gorsel_yenilenen": 755,
   "yayindan_kaldirilacak": 1025,
-  "gorsel_korunan": 421,
+  "gorsel_korunan": 428,
   "karantina_onerisi": 20,
   "adres_degisen": 457,
   "bekleyen": 0,
