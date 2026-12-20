@@ -1,28 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T13:08:44+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2,
-    "kurum": 1
-   },
-   "ajans_kaynakli": [
-    {
-     "baslik": "Antalya'da yağmur suyu altyapısı güçlendiriliyor",
-     "kaynak": "DHA | Demirören Haber Ajansı",
-     "url": "https://www.dha.com.tr/yerel-haberler/antalya/asat-yagmur-suyu-altyapisini-guclendirmeye-dev-2998191"
-    }
-   ],
-   "ort_gorsel_puani": 8.33,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-10T13:38:51+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -6996,122 +6974,25 @@
    ],
    "ort_gorsel_puani": 8.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-20T13:00:23+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 2,
+   "kaynak": {
+    "pixabay": 2,
+    "kurum": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T15:25:22+03:00",
-   "baslik": "Milyarlık buğday skandalından Antalya'dan tepki",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/tmoda-27-milyar-liralik-bugday-skandalina-antalyadan-tepki",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: skandalına → skandalından",
-     "etiket: Tarim ve Orman Bakanlığı → Tarım ve Orman Bakanlığı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261217-milyarlik-bugday-skandalindan-antalyadan-tepki-13160.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "017a96b04df25819",
-    "puan": 10,
-    "gerekce": "Haberin ana konusu olan lisanslı buğday depolarını ve tahıl silolarını kusursuz şekilde temsil ediyor.",
-    "gorunen": "Tarım arazisinde sıralanmış büyük metal tahıl siloları ve mavi gökyüzü",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-17T15:55:16+03:00",
-   "baslik": "Kepez'deki inşaatta iskele çöken işçi kurtarıldı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/kepezde-insaatta-iskele-coktu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261217-kepezdeki-insaatta-iskele-coken-isci-kurtarildi-fa98b.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "1d918278603ffa8c",
-    "puan": 8,
-    "gerekce": "İnşaat alanı ve iskele ögesini açıkça gösteriyor, habere uygun bir stok görsel.",
-    "gorunen": "İnşaat sahasında çalışan işçiler ve iskele yapısı",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-17T16:26:25+03:00",
-   "baslik": "Antalyaspor'da üç futbolcunun alacakları ödendi",
-   "kaynak": "Antalya Körfez Gazetesi",
-   "kaynak_url": "https://www.antalyakorfez.com/antalyasporda-3-futbolcunun-alacaklari-odendi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261217-antalyasporda-uc-futbolcunun-alacaklari-odendi-5ba8b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-17T16:27:09+03:00",
-   "baslik": "Antalya, 2027 yılında Avrupa havacılık zirvesine ev sahipliği yapacak",
-   "kaynak": "Ekonomi Gazetesi",
-   "kaynak_url": "https://www.ekonomigazetesi.com/sehirler/avrupa-havacilik-sektoru-2027de-antalyada-toplanacak-94716",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261217-antalya-2027-yilinda-avrupa-havacilik-zirvesine-ev-sahipligi-94855.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "a335c9cb99489db5",
-    "puan": 7,
-    "gerekce": "Havalimanı dış görünümünü net biçimde yansıtıyor, zirve haberi için uygun bir mimari görsel.",
-    "gorunen": "Terminal 1 yazılı modern havalimanı binası ve bağlantı yolları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-17T17:25:39+03:00",
-   "baslik": "Kepez'de kuyumcu soygunu girişimini izindeki polis engelledi",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/kuyumcu-dukkanini-soymaya-calisan-supheliyi-haftalik-izindeki-polis-onledi-119554989",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261217-kepezde-kuyumcu-soygunu-girisimini-izindeki-polis-engelledi-a9f02.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
   {
    "tarih": "2026-12-17T17:29:25+03:00",
    "baslik": "Antalya'da asgari ücret bütçesi açıklandı",
@@ -12304,6 +12185,96 @@
    "deneme": 3,
    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 14 column 7 (char 255)",
    "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-20T13:02:15+03:00",
+   "baslik": "Serik'te serada don nöbeti: Kokteyl domateste ilk hasat başladı",
+   "kaynak": "KARAR",
+   "kaynak_url": "https://www.karar.com/guncel-haberler/son-3-gecedir-sobayla-don-nobeti-antalyada-11-eylulde-dikilen-urunde-2091458",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-serikte-serada-don-nobeti-kokteyl-domateste-ilk-hasat-6fc5a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "506eb6fc70ae491d",
+    "puan": 7,
+    "gerekce": "Sera ortamını ve bitkiyi göstermesi açısından habere uygun ancak domatesler henüz olgunlaşmamış.",
+    "gorunen": "Sera ortamında yeşil yapraklar arasında henüz olgunlaşma aşamasındaki domates salkımları.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T13:03:55+03:00",
+   "baslik": "Kepez'de kaçak atık denetimlerinde milyonlarca lira ceza kesildi",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/kepez-belediyesinde-faturanin-bedeli-agir-oldu-10-milyon-817-bin-tl-ceza-kesildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-kepezde-kacak-atik-denetimlerinde-milyonlarca-lira-ceza-3e0f5.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "7158f9c557a549c3",
+    "puan": 10,
+    "gerekce": "Haberin konusu olan güvenlik ve denetim kamerasını net bir şekilde gösteriyor, kurumsal kaynaklı ve tam uyumlu.",
+    "gorunen": "Mavi gökyüzü fonunda direğe monte edilmiş güvenlik ve denetim kamerası",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T13:04:22+03:00",
+   "baslik": "Emeklilerden Kepez'de dayanışma buluşması",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/kanci-emeklinin-kaybi-yillardir-buyuyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: meclisteki → Meclis'teki"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-emeklilerden-kepezde-dayanisma-bulusmasi-e241c.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "94b59e237fd89435",
+    "puan": 7,
+    "gerekce": "İç mekandaki bir basın toplantısı veya sendika buluşması ortamını başarıyla yansıtıyor, okuru yanıltmıyor.",
+    "gorunen": "Kapalı alanda kameralarla çekim yapan basın mensupları ve katılımcılar.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T13:05:07+03:00",
+   "baslik": "Akdeniz'de Fethiye açıkları merkez üssü olan deprem kaydedildi",
+   "dosya": "20261219-akdenizde-fethiye-aciklari-merkez-ussu-olan-deprem-d9d45.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-20T13:05:07+03:00",
+   "baslik": "Antalya ve çevresindeki müzelerin uzun sessizliği",
+   "dosya": "20261219-antalya-ve-cevresindeki-muzelerin-uzun-sessizligi-56cc6.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
