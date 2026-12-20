@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T16:09:08+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-10T16:39:06+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6993,105 +6978,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-20T16:00:52+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T19:31:03+03:00",
-   "baslik": "Kepez'de kuyumcu soygunu girişimini izindeki polis engelledi",
-   "dosya": "20261217-kepezde-kuyumcu-soygunu-girisimini-izindeki-polis-engelledi-a9f02.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:26)"
-  },
-  {
-   "tarih": "2026-12-17T19:53:10+03:00",
-   "baslik": "Antalya Doğal Yaşam Parkı'nda kış tedbirleri hayata geçirildi",
-   "kaynak": "Tek Haber Ajansı",
-   "kaynak_url": "https://tekha.com.tr/antalya-dogal-yasam-parkinda-kis-tedbirleri-hayata-gecirildi",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261217-antalya-dogal-yasam-parkinda-kis-tedbirleri-hayata-gecirildi-ea407.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-17T19:55:54+03:00",
-   "baslik": "Kansai Polisan Boya bayileriyle Antalya'da buluştu",
-   "kaynak": "Turkchem.net",
-   "kaynak_url": "https://turkchem.net/tr/sektorden/boya-ve-kaplama/kansai-polisan-boya-bayileriyle-antalyada-bir-araya-gelerek-buyume-stratejilerini-paylasti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Kansaı → Kansai",
-     "metin: Kansaı → Kansai",
-     "metin: Kansaı → Kansai"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261217-kansai-polisan-boya-bayileriyle-antalyada-bulustu-e33ba.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
-   }
-  },
-  {
-   "tarih": "2026-12-17T20:05:13+03:00",
-   "baslik": "Alışverişte kadın rotası projesi 23-25 Aralık'ta başlıyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/atso-destekli-alisveriste-kadin-rotasi-23-25-aralikta-basliyor/391603",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin:  \n\n → \n\n",
-     "metin:  \n\n → \n\n",
-     "metin:  \n\n → \n\n"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261217-alisveriste-kadin-rotasi-projesi-23-25-aralikta-basliyor-f5bca.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "b77dc81a01baba94",
-    "puan": 8,
-    "gerekce": "Brief'teki butik ve esnaf unsurlarını net bir şekilde yansıtıyor, proje temasına oldukça uygun.",
-    "gorunen": "Askıda kıyafetler ve butik içi görünüm",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-17T20:09:22+03:00",
-   "baslik": "Antalya'da AK Parti teşkilatlarında görev değişikliği ve istifa iddiaları",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/ak-parti-antalyada-teskilat-krizi-iddiasi-haytadan-guclendirme-aciklamasi-dosemealtinda-direnis/391598",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
-   },
-   "dosya": "karantina/haber/20261217-antalyada-ak-parti-teskilatlarinda-gorev-degisikligi-ve-f2527.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-12-17T20:09:37+03:00",
    "baslik": "İzin gününde soygunu önleyen polis memuruna başarı belgesi",
@@ -12358,6 +12262,75 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-20T16:01:06+03:00",
+   "baslik": "Ünides'in 8. dönem başvuruları başladı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/egitim/antalyadan-27-proje-destek-kazanmisti-unides-8-donem-basvurulari-acildi/391828",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: ÜNİDES'in 8. dönem başvuruları başladı → Ünides'in 8. dönem başvuruları başladı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-unidesin-8-donem-basvurulari-basladi-f6506.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "73ccbccec451b39b",
+    "puan": 7,
+    "gerekce": "Kampüs ortamını net bir şekilde gösteriyor ancak öğrenci unsuru eksik olduğu için puanı kırdık.",
+    "gorunen": "Üniversite yerleşkesinde sarmaşıklarla kaplı tarihi fakülte binası ve çimenlik alan.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T16:01:22+03:00",
+   "baslik": "Kamu-İş Antalya İl Başkanı Sadık Acar'dan Ankara'da hakça bütçe çağrısı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/kamu-is-antalya-il-baskani-sadik-acardan-ankarada-hakca-butce-cagrisi/391827",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-kamu-is-antalya-il-baskani-sadik-acardan-ankarada-hakca-3efe8.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-20T16:01:45+03:00",
+   "baslik": "Antalya Zeytinköy'e yeni polis karakolu ve lojman inşaatı başladı",
+   "dosya": "20261220-antalya-zeytinkoye-yeni-polis-karakolu-ve-lojman-insaati-827ed.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: Expecting value: line 66 column 18 (char 2040)",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-20T16:01:45+03:00",
+   "baslik": "Antalya'da merhum kaymakam İhsan Kara için vefa günü düzenlendi",
+   "dosya": "20261220-antalyada-merhum-kaymakam-ihsan-kara-icin-vefa-gunu-ed3f9.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 19:40)"
+  },
+  {
+   "tarih": "2026-12-20T16:01:45+03:00",
+   "baslik": "Serik'te üç katlı binada çıkan yangın söndürüldü",
+   "dosya": "20261220-serikte-uc-katli-binada-cikan-yangin-sonduruldu-79e69.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 19:41)"
   }
  ]
 }
