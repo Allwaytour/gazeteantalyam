@@ -43,8 +43,8 @@ kaynak: Haber Antalya
 kaynak_url: https://www.haberantalya.com/mhp-antalyada-yonetim-kurulu-toplandi-gundemde-teskilat-calismalari-vardi/535325
 bekleme:
   ilk: '2026-12-20T19:32:02+03:00'
-  deneme: 1
-  sonraki: '2026-12-21T01:32:02+03:00'
+  deneme: 2
+  sonraki: '2026-12-21T07:32:02+03:00'
   brief:
     ana_konu: MHP Antalya İl Yönetim Kurulu'nun il başkanlığındaki toplantısı
     olmasi_gereken:
