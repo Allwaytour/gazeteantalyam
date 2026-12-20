@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T17:09:05+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-10T17:39:07+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6987,36 +6972,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-20T17:00:54+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T20:57:22+03:00",
-   "baslik": "Antalya'da sağlık çalışanlarından naklen atama ilanına tepki",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/mehmet-savastan-antalyada-atama-tepkisi-liyakat-nerede/391569",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261217-antalyada-saglik-calisanlarindan-naklen-atama-ilanina-tepki-7a6c4.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-17T20:57:44+03:00",
-   "baslik": "Antalyaspor'un 19. hafta maçını yönetecek hakem açıklandı",
-   "dosya": "20261217-antalyasporun-19-hafta-macini-yonetecek-hakem-aciklandi-79ab5.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:55)"
-  },
   {
    "tarih": "2026-12-17T20:57:44+03:00",
    "baslik": "Aranan rapçi Atilla Serin Antalya'da gözaltına alındı",
@@ -12340,6 +12311,47 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 20:32)"
+  },
+  {
+   "tarih": "2026-12-20T17:01:10+03:00",
+   "baslik": "Kumluca Belediyespor evinde kazandı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/kumluca-belediyespor-toptassporu-1-0-yendi-119557462",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Ligi → Lig",
+     "metin: nde → de"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-kumluca-belediyespor-evinde-kazandi-966f4.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-20T17:01:30+03:00",
+   "baslik": "Antalya'nın ulaşım sorunları TBMM'de gündeme geldi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/video/antalya/1-dakikada-antalyanin-10-ulasim-sorunu-tbmmde-vekil-sordu-bakan-tarih-verdi/391832",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-antalyanin-ulasim-sorunlari-tbmmde-gundeme-geldi-a2e59.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
   }
  ]
 }
