@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T18:39:07+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-10T19:09:20+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6983,94 +6970,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-20T18:30:54+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T21:57:10+03:00",
-   "baslik": "Kansai Polisan Boya bayileriyle Antalya'da buluştu",
-   "dosya": "20261217-kansai-polisan-boya-bayileriyle-antalyada-bulustu-e33ba.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 01:56)"
-  },
-  {
-   "tarih": "2026-12-17T22:25:33+03:00",
-   "baslik": "ABD'deki Epstein oylaması Antalya başlığını yeniden gündeme getirdi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/abdde-epstein-oylamasi-dosyanin-antalya-boyutu-yeniden-mi-gundeme-gelecek/391608",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Abd → ABD",
-     "baslik: epstein → Epstein",
-     "baslik: antalya → Antalya"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261217-abddeki-epstein-oylamasi-antalya-basligini-yeniden-gundeme-08e5a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "07eb4313a554cb5b",
-    "puan": 9,
-    "gerekce": "ABD'deki oylama haberinin ana odak noktası olan Kongre binasını net bir şekilde gösteriyor.",
-    "gorunen": "Washington D.C.'de havadan çekilmiş ABD Kongre binası (US Capitol) ve çevre yapıların genel görünümü",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-17T22:55:47+03:00",
-   "baslik": "Manavgat'ta oto serviste kalp krizi geçiren kişi yaşamını yitirdi",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-kalp-krizi-geciren-kisinin-yere-yigildigi-anlar-guvenlik-kamerasinda-119555152",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik:   → '",
-     "metin:   → '"
-    ],
-    "kurallar": [
-     "spot: Antalya nın→Antalya'nın",
-     "metin: Mahallesi nde→Mahallesi'nde",
-     "metin: Berber in→Berber'in",
-     "metin: Berber in→Berber'in"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261217-manavgatta-oto-serviste-kalp-krizi-geciren-kisi-yasamini-65788.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
-   }
-  },
-  {
-   "tarih": "2026-12-17T22:56:04+03:00",
-   "baslik": "Yeşilay Manavgat Şubesinde görev değişimi gerçekleşti",
-   "kaynak": "Nehir Haber",
-   "kaynak_url": "https://www.nehir.net/manavgat-son-dakika-haberleri/yesilay-manavgat-ta-batuhan-sen-donemi-bashekim-deniz-den-tebrik-27248963",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: YardǄmcısı → Yardımcısı",
-     "metin: YardǄmcısı → Yardımcısı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261217-yesilay-manavgat-subesinde-gorev-degisimi-gerceklesti-dc855.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
-   }
-  },
   {
    "tarih": "2026-12-17T22:56:35+03:00",
    "baslik": "Antalya merkez ilçelerinde 135 akaryakıt istasyonu bulunuyor",
@@ -12344,6 +12259,62 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 00:01)"
+  },
+  {
+   "tarih": "2026-12-20T18:31:10+03:00",
+   "baslik": "Antalya ve ilçelerinde art arda küçük ölçekli depremler kaydedildi",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/antalya-kepezde-deprem-mi-oldu-afad-ve-kandilli-verileri-aciklandi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-antalya-ve-ilcelerinde-art-arda-kucuk-olcekli-depremler-5b702.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-20T18:31:27+03:00",
+   "baslik": "Muhammed Salah takımla çalıştı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/muhammed-salah-takimla-calisti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin:  \n\n → \n\n"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-muhammed-salah-takimla-calisti-d1c0f.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-20T18:32:04+03:00",
+   "baslik": "Birleşik Emekliler Sendikası Antalya'da dayanışma kahvaltısı düzenledi",
+   "dosya": "20261220-birlesik-emekliler-sendikasi-antalyada-dayanisma-kahvaltisi-33d80.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:31)"
+  },
+  {
+   "tarih": "2026-12-20T18:32:04+03:00",
+   "baslik": "Deva Partisi Antalya teşkilatı Ali Babacan'ın Denizli programına katıldı",
+   "dosya": "20261220-deva-partisi-antalya-teskilati-ali-babacanin-denizli-395cd.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:30)"
   }
  ]
 }
