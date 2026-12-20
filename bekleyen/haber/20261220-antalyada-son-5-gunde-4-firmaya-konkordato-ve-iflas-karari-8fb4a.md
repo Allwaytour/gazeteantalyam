@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-5-gunde-4-firmaya-konkordato-karari-1-iflas-3-muhlet/391840
 bekleme:
   ilk: '2026-12-20T17:33:23+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T19:33:23+03:00'
+  deneme: 1
+  sonraki: '2026-12-20T23:33:23+03:00'
   brief:
     ana_konu: Antalya'daki ticaret mahkemelerinin konkordato ve iflas kararları
     olmasi_gereken:

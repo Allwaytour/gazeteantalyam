@@ -42,8 +42,8 @@ kaynak: Antalya Körfez Gazetesi
 kaynak_url: https://www.antalyakorfez.com/antalyasporun-yuzunu-voleybol-guldurdu
 bekleme:
   ilk: '2026-12-20T17:34:10+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T19:34:10+03:00'
+  deneme: 1
+  sonraki: '2026-12-20T23:34:10+03:00'
   brief:
     ana_konu: Güral Premier Antalyaspor kadın voleybol takımının lig maçı
     olmasi_gereken:

@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/konyalilardan-merhum-kaymakama-vefa-gunu
 bekleme:
   ilk: '2026-12-20T13:40:55+03:00'
-  deneme: 1
-  sonraki: '2026-12-20T19:40:55+03:00'
+  deneme: 2
+  sonraki: '2026-12-21T01:40:55+03:00'
   brief:
     ana_konu: Merhum Muratpaşa Kaymakamı İhsan Kara için düzenlenen vefa günü anma programı.
     olmasi_gereken:
