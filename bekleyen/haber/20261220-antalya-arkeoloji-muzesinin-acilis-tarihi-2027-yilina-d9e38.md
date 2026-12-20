@@ -46,8 +46,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-muzesinde-bakanliktan-cevap-yok-erteleme-cok-once-ihale-sonra-rapor-simdi-de-mazeret/391850
 bekleme:
   ilk: '2026-12-20T20:32:03+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T22:32:03+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T02:32:03+03:00'
   brief:
     ana_konu: Antalya Arkeoloji Müzesi'nin yeniden yapım süreci ve yaşanan gecikmeler.
     olmasi_gereken:
