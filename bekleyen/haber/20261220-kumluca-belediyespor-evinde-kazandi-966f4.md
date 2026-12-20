@@ -42,8 +42,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/kumluca-belediyespor-toptassporu-1-0-yendi-119557462
 bekleme:
   ilk: '2026-12-20T17:01:16+03:00'
-  deneme: 1
-  sonraki: '2026-12-20T23:01:16+03:00'
+  deneme: 2
+  sonraki: '2026-12-21T05:01:16+03:00'
   brief:
     ana_konu: Kumluca Belediyespor ile Toptaşspor arasındaki futbol karşılaşması.
     olmasi_gereken:
