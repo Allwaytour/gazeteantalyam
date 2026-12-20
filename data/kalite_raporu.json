@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T05:08:11+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-10T05:38:01+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6986,25 +6973,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-20T05:29:56+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T09:54:21+03:00",
-   "baslik": "Antalyaspor Başkanı Ergün'den mali tablo ve transfer süreci açıklaması",
-   "dosya": "20261216-antalyaspor-baskani-ergunden-mali-tablo-ve-transfer-sureci-e762c.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-17T10:24:31+03:00",
-   "baslik": "Antalya OSB'de yeşil dönüşüm ve su verimliliği zirvesi",
-   "dosya": "20261216-antalya-osbde-yesil-donusum-ve-su-verimliligi-zirvesi-93519.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-17T10:24:31+03:00",
    "baslik": "Gazipaşa'da kontrolden çıkan araç cami duvarına çarptı",
@@ -12226,6 +12212,22 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-20T05:30:03+03:00",
+   "baslik": "Manavgat'ta kurulan yeni yıl pazarı renkli görüntülerle açıldı",
+   "dosya": "20261219-manavgatta-kurulan-yeni-yil-pazari-renkli-goruntulerle-2c0e2.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-20T05:30:03+03:00",
+   "baslik": "Yarım asırlık tecrübe: Gaziantep Restaurant'ın sahibi Atanur Yılmaz",
+   "dosya": "20261219-yarim-asirlik-tecrube-gaziantep-restaurantin-sahibi-atanur-7fd13.md",
+   "deneme": 2,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }
