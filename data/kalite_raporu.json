@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T01:40:59+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-11T02:11:04+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6977,41 +6964,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-21T01:01:29+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T05:55:41+03:00",
-   "baslik": "Korkuteli'nde öğrenci taşıma ihalesi yapılacak",
-   "dosya": "20261218-korkutelinde-ogrenci-tasima-ihalesi-yapilacak-5545e.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 09:25)"
-  },
-  {
-   "tarih": "2026-12-18T06:25:53+03:00",
-   "baslik": "Antalya Toptancı Hali'nde güncel fiyatlar açıklandı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-hal-fiyatlari-degisti-bazi-urunler-cep-yakiyor/391599",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261218-antalya-toptanci-halinde-guncel-fiyatlar-aciklandi-766be.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "abdd094689561318",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan sebze-meyve fiyatlarını temsil eden, temiz ve dikkat dağıtmayan bir görsel. Brief'teki kaçınılacak unsurları içermiyor.",
-    "gorunen": "Yakın plan taze domatesler.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-18T06:26:10+03:00",
    "baslik": "İzin gününde soygunu önleyen polis memuruna başarı belgesi",
@@ -12363,6 +12333,22 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 06:31)"
+  },
+  {
+   "tarih": "2026-12-21T01:01:36+03:00",
+   "baslik": "Konyaaltı Belediye Başkanı Kotan'dan halk oyunları ekibine ziyaret",
+   "dosya": "20261220-konyaalti-belediye-baskani-kotandan-halk-oyunlari-ekibine-a9045.md",
+   "deneme": 1,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-21T01:01:36+03:00",
+   "baslik": "Muhittin Böcek'ten cezaevinden taziye mesajı",
+   "dosya": "20261220-muhittin-bocekten-cezaevinden-taziye-mesaji-065b8.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 05:33)"
   }
  ]
 }
