@@ -41,8 +41,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/antayder-gorev-dagilimini-belirledi
 bekleme:
   ilk: '2026-12-20T19:14:54+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T21:14:54+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T01:14:54+03:00'
   brief:
     ana_konu: Dernek yönetiminin toplantı yapması
     olmasi_gereken:

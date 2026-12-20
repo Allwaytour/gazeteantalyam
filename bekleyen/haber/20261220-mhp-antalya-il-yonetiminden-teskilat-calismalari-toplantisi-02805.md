@@ -43,8 +43,8 @@ kaynak: Haber Antalya
 kaynak_url: https://www.haberantalya.com/mhp-antalyada-yonetim-kurulu-toplandi-gundemde-teskilat-calismalari-vardi/535325
 bekleme:
   ilk: '2026-12-20T19:32:02+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T21:32:02+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T01:32:02+03:00'
   brief:
     ana_konu: MHP Antalya İl Yönetim Kurulu'nun il başkanlığındaki toplantısı
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - MHP yönetim kurulu toplantısı
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797761873
 ---
 Milliyetçi Hareket Partisi Antalya İl Yönetim Kurulu, İl Başkanı Sadullah Güneş'in başkanlığında parti binasında toplandı. Gerçekleştirilen toplantıda il genelindeki teşkilat çalışmaları masaya yatırıldı ve önümüzdeki döneme yönelik hedefler ele alındı.
