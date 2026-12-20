@@ -5,6 +5,9 @@ date: 2026-12-20T12:08:00+03:00
 ozet: Antalya Müzesi sıradan bir yer değil; bu toprakların kimlik kartıdır.
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261220-antalya-muzesi-ne-zaman-uyanacak/
+aliases:
+- '/kose/20261220-antalya-muezesi-ne-zaman-uyanacak/'
 ---
 
 **Antalya Müzesi Ne Zaman Uyanacak?**
