@@ -42,8 +42,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/muftu-yigmandan-yilbasi-ve-noel-tepkisi
 bekleme:
   ilk: '2026-12-20T16:33:07+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T18:33:07+03:00'
+  deneme: 1
+  sonraki: '2026-12-20T22:33:07+03:00'
   brief:
     ana_konu: Antalya İl Müftüsü Aydın Yığman'ın açıklaması
     olmasi_gereken:

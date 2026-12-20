@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/antalya/1-dakikada-antalyanin-10-ulasim-sorunu-tbmmde-vekil-sordu-bakan-tarih-verdi/391832
 bekleme:
   ilk: '2026-12-20T17:01:39+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T19:01:39+03:00'
+  deneme: 1
+  sonraki: '2026-12-20T23:01:39+03:00'
   brief:
     ana_konu: TBMM'de Antalya'nın ulaşım sorunlarının görüşülmesi
     olmasi_gereken:
