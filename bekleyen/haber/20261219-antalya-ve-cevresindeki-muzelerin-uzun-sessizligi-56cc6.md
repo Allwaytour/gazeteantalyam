@@ -43,8 +43,8 @@ kaynak: Arkeoloji Haber
 kaynak_url: https://www.arkeolojikhaber.com/haber-antalya-ve-cevresinde-muzelerin-uzun-sessizligi-44698/
 bekleme:
   ilk: '2026-12-20T01:00:09+03:00'
-  deneme: 1
-  sonraki: '2026-12-20T07:00:09+03:00'
+  deneme: 2
+  sonraki: '2026-12-20T13:00:09+03:00'
   brief:
     ana_konu: Antalya ve çevresindeki müzelerin uzun süredir kapalı olması ve inşaat süreçlerindeki belirsizlikler
     olmasi_gereken:

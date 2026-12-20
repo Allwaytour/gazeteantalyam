@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T06:38:08+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-10T07:08:13+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6992,54 +6979,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-20T07:00:01+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T11:25:50+03:00",
-   "baslik": "Antalya'da asgari ücret bütçesi açıklandı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyadan-asgari-ucret-icin-yeni-tahmin",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: kıskaçta → kıskaçta"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261217-antalyada-asgari-ucret-butcesi-aciklandi-6d3c6.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
-   }
-  },
-  {
-   "tarih": "2026-12-17T11:54:49+03:00",
-   "baslik": "Antalya'da güneşli hava beklenirken fırtına ve sis uyarısı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-gunes-var-ama-tehlike-kapida-meteoroloji-uyardi/391556",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261217-antalyada-gunesli-hava-beklenirken-firtina-ve-sis-uyarisi-429a3.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "1ece2caac4530c11",
-    "puan": 8,
-    "gerekce": "Antalya'da güneşli ve güzel havayı mekânıyla birlikte başarılı şekilde gösteriyor.",
-    "gorunen": "Antalya Kaleiçi yat limanı ve sahil görünümü",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-17T11:55:57+03:00",
    "baslik": "Kaan Kavaloğlu: Antalya öksürürse çevre bölgeler verem olur",
@@ -12260,6 +12215,22 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-20T07:00:12+03:00",
+   "baslik": "Akdeniz'de Fethiye açıkları merkez üssü olan deprem kaydedildi",
+   "dosya": "20261219-akdenizde-fethiye-aciklari-merkez-ussu-olan-deprem-d9d45.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 12:31)"
+  },
+  {
+   "tarih": "2026-12-20T07:00:12+03:00",
+   "baslik": "Antalya ve çevresindeki müzelerin uzun sessizliği",
+   "dosya": "20261219-antalya-ve-cevresindeki-muzelerin-uzun-sessizligi-56cc6.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 13:00)"
   }
  ]
 }
