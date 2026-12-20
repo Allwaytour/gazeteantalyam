@@ -42,8 +42,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/muhammed-salah-takimla-calisti
 bekleme:
   ilk: '2026-12-20T18:31:55+03:00'
-  deneme: 1
-  sonraki: '2026-12-21T00:31:55+03:00'
+  deneme: 2
+  sonraki: '2026-12-21T06:31:55+03:00'
   brief:
     ana_konu: Futbolcu Muhammed Salah'ın antrenmanda takımla birlikte çalışması
     olmasi_gereken:
