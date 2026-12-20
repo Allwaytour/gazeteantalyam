@@ -1,65 +1,5 @@
 [
  {
-  "tarih": "2026-12-16T21:24:55+03:00",
-  "haber": "20261216-serikte-pes-pese-yasanan-olaylar-tarim-iscilerinin-beb38.md",
-  "baslik": "Serik'te peş peşe yaşanan olaylar tarım işçilerinin koşullarını gündeme getirdi",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "a849a3b68a266012",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261210-alanyada-genc-kizin-karnindan-1)"
-   },
-   {
-    "id": "29942a21e3eef28c",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gb9b26b2f693f21080721271f1111580d0d9a"
-   },
-   {
-    "id": "ce79f660729c3385",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g1fe1ddb6fa447813ca1164e76a1a3b32e902"
-   },
-   {
-    "id": "47f4e965ee2be155",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g95b1fee6ba096fd53560bc012fc7f1440a9b"
-   },
-   {
-    "id": "354bc1bde6b48611",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g92bacc362f498dd5c7757b10a2306a050c33"
-   },
-   {
-    "id": "5c6dd2d118acd232",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "e5e98d9a725b9c67",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "46058019729ee1fd",
-    "puan": 2,
-    "neden": "puan 2 < 7"
-   },
-   {
-    "id": "13eeee20cb8f3d60",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: yabanci_polis"
-   },
-   {
-    "id": "2ec1e70bbc1d3d6a",
-    "puan": 2,
-    "neden": "puan 2 < 7"
-   }
-  ]
- },
- {
   "tarih": "2026-12-16T21:53:02+03:00",
   "haber": "20261216-antalyada-yilbasi-sofralarinin-vazgecilmezi-hindi-fiyatlari-d80da.md",
   "baslik": "Antalya'da yılbaşı sofralarının vazgeçilmezi hindi fiyatları belli oldu",
@@ -33089,6 +33029,68 @@
     "id": "1a3e9bb448623066",
     "puan": 5,
     "neden": "puan 5 < 7; hassas haberde tanınabilir kişi"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-21T02:21:39+03:00",
+  "haber": "20261221-antalyali-ureticilere-b-recete-sistemi-icin-3-gun-uyarisi-56981.md",
+  "baslik": "Antalyalı üreticilere B-Reçete sistemi için 3 gün uyarısı",
+  "sonuc": "seçildi (7/10, pixabay)",
+  "aday_sayisi": 10,
+  "secilen": {
+   "id": "10224e85befe603e",
+   "puan": 7,
+   "gerekce": "Tarımsal ilaçlama konusunu ve üreticiyi doğrudan gösteriyor, haberle uyumlu.",
+   "gorunen": "Yeşil tarlada ilaçlama yapan çiftçi.",
+   "taninir_yuz": false,
+   "cekim_yili": ""
+  },
+  "reddedilen": [
+   {
+    "id": "4d6e7abe8c55b7ab",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261125-kirsalda-kadin-ureticilerin-eme)"
+   },
+   {
+    "id": "62b187d61e3e4f73",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261116-antalyada-iklim-degisikligine-k)"
+   },
+   {
+    "id": "663ee772521456c4",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261214-antalyada-zirai-don-ureticiyi-v)"
+   },
+   {
+    "id": "fe963433c157d25e",
+    "puan": 6,
+    "neden": "puan 6 < 7"
+   },
+   {
+    "id": "d67b5508f0109e8f",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "b26e50ef5aabde7d",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "ac3880381c0b73d8",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "5089d28eef620b85",
+    "puan": 6,
+    "neden": "puan 6 < 7"
+   },
+   {
+    "id": "41a5d7f0a0bad0c8",
+    "puan": 4,
+    "neden": "puan 4 < 7"
    }
   ]
  }
