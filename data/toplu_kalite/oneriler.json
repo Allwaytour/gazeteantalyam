@@ -264378,9 +264378,6 @@
     "once": {
      "url": "/images/haber-gorsel/8b1aa56bb0c05a57.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Haber araç kiralama derneği genel kuruluyla ilgili; fotoğraf doğrudan kişileri göstermiyor ancak sektörel bağlamda dolaylı olarak ilgili.",
      "gorunen": "Araba kapısını anahtarla açmaya çalışan bir kişinin eli.",
@@ -264414,14 +264411,6 @@
       "araba anahtarı",
       "kiralık araç filosu"
      ],
-     "sorgular_en": [
-      "business meeting podium",
-      "association general assembly conference"
-     ],
-     "sorgular_tr": [
-      "dernek genel kurul toplantısı",
-      "konuşma kürsüsü toplantı"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -264429,49 +264418,41 @@
      {
       "id": "8ea1b93c7ef60673",
       "url": "https://pixabay.com/get/g3be8906ac6efe740decaf477c3f5863ca930d7a8b8a8003cf570b1c241c3e289452887e8bd66ce11cf6eea67fc12af11975045e287391b59681d8e6ad0a41b18_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261126-cihat-yayci-antalyada-konustu-t)"
      },
      {
       "id": "be8c5062081591eb",
       "url": "https://pixabay.com/get/g60a782d2fcadff82d281f3aea43474143ea5e753ca141acdf55cd1adb8277dade541673d12018b4a733c507ce2cfd68d_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261124-antalya-uluslararasi-secim-foru)"
      },
      {
       "id": "1eb3ed09ea17537c",
       "url": "https://pixabay.com/get/g95c771df056ff39649163bd910c05c1c439019d9d92f02e1eeac171e8d96218f83eaa1dafed515bad1a0eb50a90f28ed41fa3b93286e172eb495303e120caabf_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyadaki-cop31-zirvesi-sonra)"
      },
      {
       "id": "64645b435d47cd7a",
       "url": "https://pixabay.com/get/gc7d39928306cbab38b35eff219ea7590fe7eccf232a7d64918d5556971d363daaec41a68ef1480535b6960fd23392177bbff3ae4c9cc753d4a22afafd951f61e_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261216-antalya-ticaret-ve-sanayi-odasi)"
      },
      {
       "id": "8419d4437caf67fe",
       "url": "https://pixabay.com/get/g01f9c356b2b72f8366d0bdf0f2820c62664fd11f858b2404f6df0e94655a75f1a0dbf2deb3424965385cd5a9dfd35feb34b26918093ff668a4b7ec4a1c4cafd8_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
      },
      {
       "id": "fa7a20ce4951310f",
       "url": "https://pixabay.com/get/gf14cfaf59c72f8ff652bdabfb08e9b5c6922f3422c0ffa3ee3950b0a7d76b4acc70a47130bae65da6482ec2bfed1178e2f4c9e87cbea92dcb2ccef92cf4af772_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261119-katar-pavilyonunda-hediye-izdih)"
      },
      {
       "id": "02d0a36cf8b15445",
       "url": "https://pixabay.com/get/g092f02cf4a0a2713cd7bce4813a96cf4128e3659fc377883053828dc065987bded34092143a9a5e42eb42fbb6ec2dd17a5cf029363e9f6986e6e8d39d9ad1a32_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
      },
      {
       "id": "51b7ed2c5d4ea333",
       "url": "https://pixabay.com/get/g87ddbed0871dff73c9f9bc7789d6bccab8a483993ffe0d8db77ea24f1e9468d723a118dc74c56efcb9cddc987020594441d925851c297d73f35b77910ee3f181_640.jpg",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Araç kiralama derneği genel kurulu haberiyle tamamen ilgisiz bir fabrika üretim ortamını göstermektedir, tamamen çelişkilidir.",
       "neden": "puan 0 < 7; kesin ret: celiski"
@@ -264479,20 +264460,15 @@
      {
       "id": "f045ee0d5a6e2497",
       "url": "https://pixabay.com/get/g82e4542c0457f13b54591ffa75e4dc2f9cc713648772e537bc56a6b0051771cbff8058240f60c348e934494199bd640021804ba9ec6e55d2964916fb227e56fb_640.jpg",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Haberde adı geçen Çiğdem Koşan yerine yabancı bir erkeğin yüzünü öne çıkardığı için yanıltıcıdır.",
       "neden": "puan 3 < 7; kesin ret: yanlis_kisi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "54bebc5119f6020f",
      "yerel_url": "/images/haber-gorsel/54bebc5119f6020f.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Dernek genel kurulu ve toplantı ortamını simgeleyen uygun bir detay görselidir, okuru yanıltmaz.",
      "gorunen": "Toplantı salonundaki mikrofon ve arka planda bulanık koltuklar",
@@ -264548,9 +264524,6 @@
     "once": {
      "url": "/images/haber-gorsel/bb3dfbc95d09d0ec.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Haber Antalya Barosu'nun hukuki açıklamasıyla ilgili. Adalet heykeli ve hukuk kitapları konuyu somut biçimde destekliyor, okuru yanıltmıyor.",
      "gorunen": "Adalet heykeli, hukuk kitapları ve bir dünya küresi.",
@@ -264563,17 +264536,113 @@
    "degisiklik_var": true,
    "grup": "toplu",
    "grup_nedeni": []
+  },
+  "20261220-finikeli-ureticiden-narenciye-icin-kamu-alimi-onerisi-06a95.md": {
+   "surum": "t2",
+   "tarih": "2026-12-20T05:30:09+03:00",
+   "baslik": "Finikeli üreticiden narenciye için kamu alımı önerisi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/de9858051c589996.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Fotoğraf narenciye üretimini doğrudan gösteriyor ancak özel olarak Ferda Tekin veya kamu alımı önerisini yansıtmıyor.",
+     "gorunen": "Dalında asılı duran ham bir narenciye meyvesi ve yeşil yapraklar",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Dalında asılı duran ham bir narenciye meyvesi ve yeşil yapraklar"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261220-antalyada-gece-sicakligin-dusmesiyle-camlar-ve-tarim-032f3.md": {
+   "surum": "t2",
+   "tarih": "2026-12-20T05:30:09+03:00",
+   "baslik": "Antalya'da gece sıcaklığın düşmesiyle camlar ve tarım ürünleri buz tuttu",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/e7977664bec124b8.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Haberdeki don ve tarım ürünlerinin buz tutması olayını somut bir şekilde başarıyla yansıtıyor.",
+     "gorunen": "Kar ve buzla kaplı tarla içerisindeki yeşil yapraklı bitkiler",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Kar ve buzla kaplı tarla içerisindeki yeşil yapraklı bitkiler"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261220-antalyada-altyapi-projeleri-suruyor-a8131.md": {
+   "surum": "t2",
+   "tarih": "2026-12-20T05:30:09+03:00",
+   "baslik": "Antalya'da altyapı projeleri sürüyor",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/kurum/759f63e080add686.jpg",
+     "tur": "gercek",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Altyapı projeleri ve kazı çalışmalarını açıkça gösteriyor, haber içeriğiyle doğrudan uyumlu.",
+     "gorunen": "Şantiye alanında çalışan iş makineleri ve boru taşıyan işçiler",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Şantiye alanında çalışan iş makineleri ve boru taşıyan işçiler"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-20T02:59:51+03:00",
-  "islenen": 2187,
-  "toplu_grup": 356,
+  "guncelleme": "2026-12-20T05:30:20+03:00",
+  "islenen": 2190,
+  "toplu_grup": 359,
   "tek_tek_grup": 1831,
   "degisiklik_yok": 0,
   "gorsel_yenilenen": 749,
   "yayindan_kaldirilacak": 1024,
-  "gorsel_korunan": 414,
+  "gorsel_korunan": 417,
   "karantina_onerisi": 20,
   "adres_degisen": 457,
   "bekleyen": 0,
