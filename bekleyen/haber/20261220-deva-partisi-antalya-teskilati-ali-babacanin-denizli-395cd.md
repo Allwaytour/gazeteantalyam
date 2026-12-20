@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/antalya/deva-partisi-antalya-ali-babacanin-programi-icin-denizlide/391798
 bekleme:
   ilk: '2026-12-20T12:30:59+03:00'
-  deneme: 0
-  sonraki: '2026-12-20T14:30:59+03:00'
+  deneme: 1
+  sonraki: '2026-12-20T18:30:59+03:00'
   brief:
     ana_konu: DEVA Partisi'nin Denizli'deki programı
     olmasi_gereken:

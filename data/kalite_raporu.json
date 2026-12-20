@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-10T14:39:13+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-10T15:09:04+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -6990,84 +6977,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-20T14:30:41+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-17T17:56:29+03:00",
-   "baslik": "İzin gününde soygunu önleyen polis memuruna başarı belgesi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/izin-gununde-soygunu-onledi-polis-memuru-kemal-cetine-basari-belgesi/391595",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin:  \n\n → \n\n",
-     "metin:  \n\n → \n\n"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261217-izin-gununde-soygunu-onleyen-polis-memuruna-basari-belgesi-3e154.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-12-17T17:59:48+03:00",
-   "baslik": "Kaan Kavaloğlu: Antalya öksürürse çevre bölgeler verem olur",
-   "dosya": "20261217-kaan-kavaloglu-antalya-oksururse-cevre-bolgeler-verem-olur-496c1.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:56)"
-  },
-  {
-   "tarih": "2026-12-17T18:31:50+03:00",
-   "baslik": "Antalya'da beton dökümünde çöken iskelenin altında kalan işçi kurtarıldı",
-   "kaynak": "Milliyet",
-   "kaynak_url": "https://www.milliyet.com.tr/yerel-haberler/antalya/antalya-beton-dokumu-sirasinda-coken-iskelenin-7723799",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
-   },
-   "dosya": "karantina/haber/20261217-antalyada-beton-dokumunde-coken-iskelenin-altinda-kalan-isci-32db0.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-17T18:32:21+03:00",
-   "baslik": "Antalyaspor'da üç futbolcunun alacakları ödendi",
-   "dosya": "20261217-antalyasporda-uc-futbolcunun-alacaklari-odendi-5ba8b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:26)"
-  },
-  {
-   "tarih": "2026-12-17T18:55:38+03:00",
-   "baslik": "Antalyaspor'un 19. hafta maçını yönetecek hakem açıklandı",
-   "kaynak": "Sabah",
-   "kaynak_url": "https://www.sabah.com.tr/spor/futbol/2026/12/17/1-ligde-19-hafta-maclarini-yonetecek-hakemler-belli-oldu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261217-antalyasporun-19-hafta-macini-yonetecek-hakem-aciklandi-79ab5.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-17T18:56:41+03:00",
    "baslik": "Manavgat'ta yeni yıl pazarı Side Antik Liman Meydanı'nda kuruluyor",
@@ -12333,6 +12260,73 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-20T14:32:06+03:00",
+   "baslik": "Antalya'da genç dansçılar ormanın muhafızları için sahneye çıkıyor",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-90-cocuk-ve-genc-dansci-ormanin-muhafizlari-icin-sahnede",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261220-antalyada-genc-danscilar-ormanin-muhafizlari-icin-sahneye-fbb72.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-20T14:32:22+03:00",
+   "baslik": "21 Aralık kış gündönümünde Antalya'da gece ve gündüz süreleri",
+   "kaynak": "Haberton",
+   "kaynak_url": "https://haberton.com/21-aralikta-en-uzun-gece-kac-saat-istanbul-ankara-izmir-ve-antalya-icin-hesap/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261220-21-aralik-kis-gundonumunde-antalyada-gece-ve-gunduz-sureleri-c3190.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "fb127b13c1581e3f",
+    "puan": 8,
+    "gerekce": "Akşamüstü gökyüzü ve gün batımı ışıklarını estetik ve doğrudan yansıtıyor.",
+    "gorunen": "Sisli kır manzarasında turuncu gün batımı ışıkları",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-20T14:32:56+03:00",
+   "baslik": "Birleşik Emekliler Sendikası Antalya'da dayanışma kahvaltısı düzenledi",
+   "dosya": "20261220-birlesik-emekliler-sendikasi-antalyada-dayanisma-kahvaltisi-33d80.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 18:31)"
+  },
+  {
+   "tarih": "2026-12-20T14:32:56+03:00",
+   "baslik": "Deva Partisi Antalya teşkilatı Ali Babacan'ın Denizli programına katıldı",
+   "dosya": "20261220-deva-partisi-antalya-teskilati-ali-babacanin-denizli-395cd.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 18:30)"
+  },
+  {
+   "tarih": "2026-12-20T14:32:56+03:00",
+   "baslik": "Manavgat Belediyespor ile Gazipaşa Belediyespor bugün karşılaşıyor",
+   "dosya": "20261220-manavgat-belediyespor-ile-gazipasa-belediyespor-bugun-4e1ac.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 18:01)"
   }
  ]
 }
