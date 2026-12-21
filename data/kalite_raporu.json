@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T21:42:29+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 10
-  },
-  {
    "tarih": "2026-12-11T22:12:43+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6984,65 +6969,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-21T20:03:43+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-19T02:57:48+03:00",
-   "baslik": "Antalya ekonomisini güçlendirecek ortak projeler masaya yatırıldı",
-   "dosya": "20261218-antalya-ekonomisini-guclendirecek-ortak-projeler-masaya-a220d.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 08:53)"
-  },
-  {
-   "tarih": "2026-12-19T02:57:48+03:00",
-   "baslik": "Antalya turizminde 2027 hedefi: 12 ay hareketlilik ve gelir artışı",
-   "dosya": "20261218-antalya-turizminde-2027-hedefi-12-ay-hareketlilik-ve-gelir-94cef.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 08:32)"
-  },
-  {
-   "tarih": "2026-12-19T02:57:48+03:00",
-   "baslik": "Antalya'da emeklilerden geçim sıkıntısına karşı eylem",
-   "dosya": "20261218-antalyada-emeklilerden-gecim-sikintisina-karsi-eylem-00903.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-19T02:57:48+03:00",
-   "baslik": "CHP Muratpaşa İlçe Başkanlığı Şirinyalı Pazarı'nda vatandaşla buluşacak",
-   "dosya": "20261218-chp-muratpasa-ilce-baskanligi-sirinyali-pazarinda-vatandasla-3b0a1.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 08:31)"
-  },
-  {
-   "tarih": "2026-12-19T02:57:48+03:00",
-   "baslik": "Rus hakimlikten Antalya'da avukatlığa uzanan yaşam öyküsü",
-   "dosya": "20261218-rus-hakimlikten-antalyada-avukatliga-uzanan-yasam-oykusu-41aab.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 08:56)"
-  },
-  {
-   "tarih": "2026-12-19T03:28:02+03:00",
-   "baslik": "Antalya'da belediye başkanlarından parti değişimi iddialarına yanıt",
-   "dosya": "20261218-antalyada-belediye-baskanlarindan-parti-degisimi-iddialarina-0f03a.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-19T03:28:02+03:00",
-   "baslik": "Serik Belediyesi'nden taksi durağı ve dükkanlar için kiralama ihalesi",
-   "dosya": "20261218-serik-belediyesinden-taksi-duragi-ve-dukkanlar-icin-kiralama-aba23.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 09:08)"
-  },
   {
    "tarih": "2026-12-19T03:58:00+03:00",
    "baslik": "Döşemealtı Belediyesi ihale soruşturmasında 4 tutuklama",
@@ -12413,6 +12355,97 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 00:35)"
+  },
+  {
+   "tarih": "2026-12-21T20:04:07+03:00",
+   "baslik": "MHP Alanya'dan Alanyaspor'a nezaket ziyareti",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/mhp-alanyadan-alanyaspora-nezaket-ziyareti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-mhp-alanyadan-alanyaspora-nezaket-ziyareti-f4261.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-21T20:06:41+03:00",
+   "baslik": "Manavgat'ta evsel katı atık bedeli için yeni karar",
+   "kaynak": "Avrupa Gazete",
+   "kaynak_url": "https://www.avrupagazete.co.uk/manavgat-belediye-baskan-vekili-av-mehmet-cicek-yalnizca-aralik-ayina-ait-evsel-kati-atik-bedeli-tahsil-edilecek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "spot: Aralık → aralık",
+     "metin: Aralık → aralık"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-manavgatta-evsel-kati-atik-bedeli-icin-yeni-karar-80378.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-21T20:08:30+03:00",
+   "baslik": "Mete Gazoz'dan 2028 Olimpiyatları için iki altın madalya hedefi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/spor/mete-gazoz-antalyada-konustu-hedefimiz-sampiyonluk/391917",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261221-mete-gazozdan-2028-olimpiyatlari-icin-iki-altin-madalya-6f343.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-21T20:08:41+03:00",
+   "baslik": "Aliye Coşar'dan COP31 ve iklim politikaları eleştirisi",
+   "dosya": "20261221-aliye-cosardan-cop31-ve-iklim-politikalari-elestirisi-2e8a8.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:07)"
+  },
+  {
+   "tarih": "2026-12-21T20:08:41+03:00",
+   "baslik": "Antalyalı hakem Batuhan Kolak FIFA kokartı sahibi oldu",
+   "dosya": "20261221-antalyali-hakem-batuhan-kolak-fifa-kokarti-sahibi-oldu-7d63f.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-21T20:08:41+03:00",
+   "baslik": "Gazeteci İbrahim Okumamış'ın aracına mermi ve tehdit notu bırakıldı",
+   "dosya": "20261221-gazeteci-ibrahim-okumamisin-aracina-mermi-ve-tehdit-notu-882ec.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:37)"
+  },
+  {
+   "tarih": "2026-12-21T20:08:41+03:00",
+   "baslik": "Kemer'de babasını öldüren sanık için yeniden rapor alınacak",
+   "dosya": "20261221-kemerde-babasini-olduren-sanik-icin-yeniden-rapor-alinacak-36ddb.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:36)"
   }
  ]
 }
