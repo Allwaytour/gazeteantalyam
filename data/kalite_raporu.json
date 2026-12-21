@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T09:41:35+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-11T10:11:31+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6981,41 +6968,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-21T08:02:05+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T13:30:05+03:00",
-   "baslik": "Antalya'da trafik ve ulaşım sorunu için yeni çözüm önerileri",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/otobusculerden-trafik-kontrolu-koridor-sart-denetim-sikilasmali",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261218-antalyada-trafik-ve-ulasim-sorunu-icin-yeni-cozum-onerileri-5c7a7.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "9d9eac22f187764a",
-    "puan": 7,
-    "gerekce": "Trafik sorununu başarılı şekilde yansıtıyor, ancak özel araç yoğunluğu briçteki kaçınılacaklar kuralına kısmen temas ediyor.",
-    "gorunen": "Gün batımında şehir içindeki yolda oluşan yoğun araç trafiği",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-18T13:30:23+03:00",
-   "baslik": "Antalya'da ticari işletmelerde zorlu süreç: 21 iflas ve 55 konkordato dosyası",
-   "dosya": "20261218-antalyada-ticari-isletmelerde-zorlu-surec-21-iflas-ve-55-a57de.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:26)"
-  },
   {
    "tarih": "2026-12-18T13:58:01+03:00",
    "baslik": "Rus avukat Antalya Barosu korosunda solist olarak sahneye çıktı",
@@ -12302,6 +12272,56 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-21T08:02:21+03:00",
+   "baslik": "Antalya'da ücretsiz FPV dron eğitimi verilecek",
+   "kaynak": "Gazete Vatan",
+   "kaynak_url": "https://www.gazetevatan.com/sehirler/antalya/antalyada-ucretsiz-dron-egitimi-firsati-katilanlar-sertifika-alacak-2478849",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-antalyada-ucretsiz-fpv-dron-egitimi-verilecek-5eda9.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "66a63fbfb1c17c09",
+    "puan": 9,
+    "gerekce": "Eğitim ve dron montajı konusunu bütünüyle gösteren en uygun görsel.",
+    "gorunen": "Atölyede elektronik cihazlarla çalışan bir kişi ve önünde montajı yapılan dron.",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T08:02:36+03:00",
+   "baslik": "Kemer'de 15. uluslararası sualtı günleri başladı",
+   "kaynak": "Haber 7",
+   "kaynak_url": "https://m.haber7.com/guncel/haber/1957716-15-uluslararasi-kemer-sualti-gunleri",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Kemer'de 15. Uluslararası Sualtı Günleri başladı → Kemer'de 15. uluslararası sualtı günleri başladı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-kemerde-15-uluslararasi-sualti-gunleri-basladi-172ff.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "b319943cdd9186f4",
+    "puan": 8,
+    "gerekce": "Sualtı günleri ve dalış temasına çok uygun, profesyonel bir dalgıç batık yanında görüntülenmiş.",
+    "gorunen": "Derin sularda batık enkazını inceleyen bir dalgıç",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
