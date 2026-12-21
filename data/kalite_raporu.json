@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T05:41:08+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-11T06:11:21+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6981,25 +6968,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-21T04:31:57+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T09:26:13+03:00",
-   "baslik": "Antalya'nın iş ve protokol dünyası halı saha maçında buluştu",
-   "dosya": "20261217-antalyanin-is-ve-protokol-dunyasi-hali-saha-macinda-bulustu-0bd20.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-18T09:26:13+03:00",
-   "baslik": "Korkuteli'nde öğrenci taşıma ihalesi yapılacak",
-   "dosya": "20261218-korkutelinde-ogrenci-tasima-ihalesi-yapilacak-5545e.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 15:25)"
-  },
   {
    "tarih": "2026-12-18T09:56:19+03:00",
    "baslik": "Antalya Orman Bölge Müdürü Kayıran'dan Manavgat'taki çalışmalara inceleme",
@@ -12336,6 +12320,33 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-21T04:32:12+03:00",
+   "baslik": "Akdeniz Üniversitesinin bıçak belgeseline İtalya'dan ödül",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/akdeniz-universitesinin-bicak-kutuphanesi-belgeseline-italyadan-kulturel-miras-odulu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-akdeniz-universitesinin-bicak-belgeseline-italyadan-odul-35186.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-21T04:32:30+03:00",
+   "baslik": "Antalya temsilcileri voleybol liginde kritik maçları geride bıraktı",
+   "dosya": "20261220-antalya-temsilcileri-voleybol-liginde-kritik-maclari-geride-d0384.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:31)"
   }
  ]
 }

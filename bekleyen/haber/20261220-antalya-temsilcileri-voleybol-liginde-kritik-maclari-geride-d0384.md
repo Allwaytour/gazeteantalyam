@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyanin-sultanlarindan-kritik-sonuclar-07-megaspor-play-off-umudunu-artirdi
 bekleme:
   ilk: '2026-12-20T22:31:56+03:00'
-  deneme: 1
-  sonraki: '2026-12-21T04:31:56+03:00'
+  deneme: 2
+  sonraki: '2026-12-21T10:31:56+03:00'
   brief:
     ana_konu: Antalya kadın voleybol takımlarının lig mücadelesi
     olmasi_gereken:
