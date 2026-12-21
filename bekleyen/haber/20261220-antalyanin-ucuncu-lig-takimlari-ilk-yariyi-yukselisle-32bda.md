@@ -43,8 +43,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyanin-3-lig-takimlari-2026ya-umutlu-veda-etti
 bekleme:
   ilk: '2026-12-20T23:06:52+03:00'
-  deneme: 1
-  sonraki: '2026-12-21T05:06:52+03:00'
+  deneme: 2
+  sonraki: '2026-12-21T11:06:52+03:00'
   brief:
     ana_konu: Antalya futbol takımlarının ligdeki mücadelesi
     olmasi_gereken:
