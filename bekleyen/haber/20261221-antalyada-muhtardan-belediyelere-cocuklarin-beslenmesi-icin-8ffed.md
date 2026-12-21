@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyada-cocuklar-icin-yeni-formul-muhtarin-onerisi-gundem-olacak
 bekleme:
   ilk: '2026-12-21T15:03:44+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T17:03:44+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T21:03:44+03:00'
   brief:
     ana_konu: Antalya'da bir mahalle muhtarının okullarda çocuklara ücretsiz sandviç dağıtılması yönündeki önerisi.
     olmasi_gereken:

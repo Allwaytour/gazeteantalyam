@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T19:16:02+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 1,
-   "gorsel_yok": 4,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-11T19:46:15+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6982,41 +6967,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-21T17:33:04+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T22:27:33+03:00",
-   "baslik": "Serik öğrenci yurdu voleybol takımlarından Yurtlig'de çifte kupa",
-   "dosya": "20261218-serik-ogrenci-yurdu-voleybol-takimlarindan-yurtligde-cifte-afd19.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:00)"
-  },
-  {
-   "tarih": "2026-12-18T22:57:35+03:00",
-   "baslik": "Antalya 3. İdare Mahkemesi'nden eğitimciye verilen cezaya iptal kararı",
-   "dosya": "20261218-antalya-3-idare-mahkemesinden-egitimciye-verilen-cezaya-e13fd.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:29)"
-  },
-  {
-   "tarih": "2026-12-18T22:57:35+03:00",
-   "baslik": "Antalya ekonomisini güçlendirecek ortak projeler masaya yatırıldı",
-   "dosya": "20261218-antalya-ekonomisini-guclendirecek-ortak-projeler-masaya-a220d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:53)"
-  },
-  {
-   "tarih": "2026-12-18T22:57:35+03:00",
-   "baslik": "Antalya turizminde 2027 hedefi: 12 ay hareketlilik ve gelir artışı",
-   "dosya": "20261218-antalya-turizminde-2027-hedefi-12-ay-hareketlilik-ve-gelir-94cef.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:32)"
-  },
   {
    "tarih": "2026-12-18T22:57:35+03:00",
    "baslik": "Antalya'da verilen disiplin cezası mahkeme tarafından iptal edildi",
@@ -12419,6 +12385,52 @@
    "dosya": "20261221-gazeteci-ibrahim-okumamisin-aracina-mermi-ve-tehdit-notu-882ec.md",
    "deneme": 1,
    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 21 column 7 (char 507)",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-21T17:35:55+03:00",
+   "baslik": "Kemer'de babasını öldüren sanık için yeniden rapor alınacak",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/babasini-olduren-sizofreni-hastasi-icin-yeniden-akil-sagligi-raporu-alinacak-119558350",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "spot: babasını → babasının",
+     "metin: babasını → babasının"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-kemerde-babasini-olduren-sanik-icin-yeniden-rapor-alinacak-36ddb.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-21T17:39:59+03:00",
+   "baslik": "Antalya'da muhtardan belediyelere çocukların beslenmesi için sandviç çağrısı",
+   "dosya": "20261221-antalyada-muhtardan-belediyelere-cocuklarin-beslenmesi-icin-8ffed.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 21:03)"
+  },
+  {
+   "tarih": "2026-12-21T17:39:59+03:00",
+   "baslik": "Gazeteci İbrahim Okumamış'ın aracına mermi ve tehdit notu bırakıldı",
+   "dosya": "20261221-gazeteci-ibrahim-okumamisin-aracina-mermi-ve-tehdit-notu-882ec.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-21T17:39:59+03:00",
+   "baslik": "Kemer Merkez İlkokulu'nda düzenlenen kermes renkli görüntülere sahne oldu",
+   "dosya": "20261221-kemer-merkez-ilkokulunda-duzenlenen-kermes-renkli-294c0.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "durum": "hata; sonraki turda yeniden"
   }
  ]
