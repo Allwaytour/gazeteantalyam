@@ -41,8 +41,8 @@ kaynak: Haber Antalya
 kaynak_url: https://www.haberantalya.com/antalyaya-bu-kez-deniz-icin-degil-saglik-icin-geliyorlar/535322
 bekleme:
   ilk: '2026-12-20T21:03:40+03:00'
-  deneme: 1
-  sonraki: '2026-12-21T03:03:40+03:00'
+  deneme: 2
+  sonraki: '2026-12-21T09:03:40+03:00'
   brief:
     ana_konu: Antalya'nın sağlık turizmindeki konumu ve hastane hizmetleri
     olmasi_gereken:
