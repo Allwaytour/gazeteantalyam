@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T18:12:20+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-11T18:42:21+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6982,125 +6967,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 10.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-21T16:33:00+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.67,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T20:33:15+03:00",
-   "baslik": "Antalya'da emeklilerden geçim sıkıntısına karşı eylem",
-   "dosya": "20261218-antalyada-emeklilerden-gecim-sikintisina-karsi-eylem-00903.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:28)"
-  },
-  {
-   "tarih": "2026-12-18T20:33:15+03:00",
-   "baslik": "Antalyasporlu Samet Karakoç eski takımına karşı sahaya çıkıyor",
-   "dosya": "20261218-antalyasporlu-samet-karakoc-eski-takimina-karsi-sahaya-fd2c7.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-18T20:33:15+03:00",
-   "baslik": "Millî takım yüzme seçmeleri Antalya'da başladı",
-   "dosya": "20261218-milli-takim-yuzme-secmeleri-antalyada-basladi-b3e7a.md",
-   "deneme": 1,
-   "sonuc": "seçildi (9/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-18T20:52:35+03:00",
-   "baslik": "Antalya ekonomisini güçlendirecek ortak projeler masaya yatırıldı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyanin-ekonomisi-icin-ortak-projeler-gundemde/391636",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261218-antalya-ekonomisini-guclendirecek-ortak-projeler-masaya-a220d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-12-18T20:55:44+03:00",
-   "baslik": "Rus hakimlikten Antalya'da avukatlığa uzanan yaşam öyküsü",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-rus-avukatin-iki-ulkeyi-bulusturan-hikyesi/391635",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261218-rus-hakimlikten-antalyada-avukatliga-uzanan-yasam-oykusu-41aab.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-18T20:57:22+03:00",
-   "baslik": "TFF yöneticisi Tahir Ediz Kıray hakkında gözaltı kararı",
-   "dosya": "20261218-tff-yoneticisi-tahir-ediz-kiray-hakkinda-gozalti-karari-c6a15.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-18T21:08:11+03:00",
-   "baslik": "Serik Belediyesi'nden taksi durağı ve dükkanlar için kiralama ihalesi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/serik/taksi-duragindan-cay-bahcesine-serikte-14-ihale/391631",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261218-serik-belediyesinden-taksi-duragi-ve-dukkanlar-icin-kiralama-aba23.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-18T21:08:51+03:00",
-   "baslik": "Kepez Belediyesi operasyonunda bir tahliye ve yeni gözaltı",
-   "dosya": "20261218-kepez-belediyesi-operasyonunda-bir-tahliye-ve-yeni-gozalti-6092d.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:00)"
-  },
-  {
-   "tarih": "2026-12-18T21:28:55+03:00",
-   "baslik": "Gazipaşa'da emeklilerin taleplerine siyasi partiden destek",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/gazipasa/gazipasada-emeklilerin-taleplerine-yeni-partiden-destek/391690",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261218-gazipasada-emeklilerin-taleplerine-siyasi-partiden-destek-44ec3.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
   {
    "tarih": "2026-12-18T21:31:08+03:00",
    "baslik": "Antalya'da belediye başkanlarından parti değişimi iddialarına yanıt",
@@ -12416,6 +12300,140 @@
    "dosya": "20261221-gazeteci-ibrahim-okumamisin-aracina-mermi-ve-tehdit-notu-882ec.md",
    "deneme": 1,
    "sonuc": "görüntü puanlaması yapılamadı: Expecting value: line 1 column 1716 (char 1715)",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-21T16:33:36+03:00",
+   "baslik": "Zemheri dönemi 22 Aralık'ta başlıyor",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/turkiye-yi-40-gun-etkisi-altina-alacak/579692/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-zemheri-donemi-22-aralikta-basliyor-1a74f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "e5eaae790542c62b",
+    "puan": 8,
+    "gerekce": "Zemheri ve soğuk hava temasına son derece uygun, net bir kış doğa manzarası sunuyor.",
+    "gorunen": "Yoğun kar yağışı altında karlı orman ve ağaçlar.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T16:35:23+03:00",
+   "baslik": "Serik'ten yola çıkan arkadaşlar yolda dolanan Türk bayrağını düzeltti",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/ipe-dolanmis-turk-bayragini-duzeltip-yollarina-devam-ettiler/579691/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "spot: rüzgar → rüzgâr",
+     "metin: rüzgarın → rüzgârın"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-serikten-yola-cikan-arkadaslar-yolda-dolanan-turk-bayragini-1050f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "bb38fa85fa6b1abd",
+    "puan": 7,
+    "gerekce": "Brief'te istenen ağaç ve Türk bayrağı unsurlarını içerdiği için habere oldukça yakın ve uyumlu bir görsel.",
+    "gorunen": "Ağaç dalının hemen üzerinde direğe asılı rüzgârda dalgalanan Türk bayrağı.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T16:35:45+03:00",
+   "baslik": "Manavgat'taki güneş enerjisi santrali projesinde ÇED raporu askıya çıktı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/manavgat/manavgatta-3091-hektarlik-ges-projesi-halkin-gorusune-acildi/391910",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-manavgattaki-gunes-enerjisi-santrali-projesinde-ced-raporu-55bcb.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "f38306903bafe028",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan güneş enerjisi santralini ve arazi üzerindeki panelleri başarılı bir şekilde temsil ediyor.",
+    "gorunen": "Geniş bir araziye kurulmuş mavi güneş enerjisi panelleri dizisi.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T16:36:56+03:00",
+   "baslik": "Kemer'de düzenlenen okul kermesine katılan Başkan Topaloğlu öğrencilerle buluştu",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/baskan-topaloglu-kermese-katildi-1",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-kemerde-duzenlenen-okul-kermesine-katilan-baskan-topaloglu-b2d01.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-21T16:37:16+03:00",
+   "baslik": "Akdeniz Üniversitesinin bıçak belgeseline İtalya'dan ödül",
+   "dosya": "20261221-akdeniz-universitesinin-bicak-belgeseline-italyadan-odul-35186.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-21T16:37:16+03:00",
+   "baslik": "Aliye Coşar'dan COP31 ve iklim politikaları eleştirisi",
+   "dosya": "20261221-aliye-cosardan-cop31-ve-iklim-politikalari-elestirisi-2e8a8.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:07)"
+  },
+  {
+   "tarih": "2026-12-21T16:37:16+03:00",
+   "baslik": "Antalya'da sinek tartışması: Kaya'dan Çetin'e yanıt",
+   "dosya": "20261221-antalyada-sinek-tartismasi-kayadan-cetine-yanit-54c06.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:33)"
+  },
+  {
+   "tarih": "2026-12-21T16:37:16+03:00",
+   "baslik": "Antalyalı hakem Batuhan Kolak FIFA kokartı sahibi oldu",
+   "dosya": "20261221-antalyali-hakem-batuhan-kolak-fifa-kokarti-sahibi-oldu-7d63f.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:06)"
+  },
+  {
+   "tarih": "2026-12-21T16:37:16+03:00",
+   "baslik": "Gazeteci İbrahim Okumamış'ın aracına mermi ve tehdit notu bırakıldı",
+   "dosya": "20261221-gazeteci-ibrahim-okumamisin-aracina-mermi-ve-tehdit-notu-882ec.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "durum": "hata; sonraki turda yeniden"
   }
  ]

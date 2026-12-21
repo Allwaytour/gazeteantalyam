@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/siyaset/antalyada-sinek-tartismasi-buyuyor-kayadan-cetine-yanit/391898
 bekleme:
   ilk: '2026-12-21T14:33:54+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T16:33:54+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T20:33:54+03:00'
   brief:
     ana_konu: Antalya'da siyasi parti temsilcilerinin sivrisinek sorunu üzerine yaptığı tartışma.
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - Antalya siyaset
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 77 column 7 (char 2085)'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797851525
 ---
 Antalya'da sivrisinek sorunu nedeniyle başlayan siyasi tartışmalara İYİ Parti Antalya İl Başkanı Ali Adnan Kaya da dahil oldu. Kaya, yaptığı yazılı açıklamada, AKP Antalya İl Başkanı Ali Çetin'in geçmişte yerel yönetimin sinekle mücadele çalışmalarına yönelik eleştirilerini hatırlatarak bugünkü durumu değerlendirdi. 

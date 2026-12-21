@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/yeni-partili-cosar-cop31-sponsorlari-uzerinden-iktidara-yuklendi
 bekleme:
   ilk: '2026-12-21T14:07:09+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T16:07:09+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T20:07:09+03:00'
   brief:
     ana_konu: Yeni Parti Antalya Milletvekili Aliye Coşar'ın çevre politikalarına yönelik eleştirileri
     olmasi_gereken:
