@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-tramvay-cilesi-yolcular-uzun-sure-bekledi/391915
 bekleme:
   ilk: '2026-12-21T20:38:12+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T22:38:12+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T02:38:12+03:00'
   brief:
     ana_konu: Antalya'da tramvay hattında yaşanan arıza ve yolcu mağduriyeti.
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - tramvay durağı
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797861967
 ---
 Antalya'da tramvay hattında yaşanan teknik bir aksama, toplu taşıma kullanan vatandaşların tepkisine neden oldu. Sosyal medyaya yansıyan görüntülerde, tramvayların hareket etmemesi sebebiyle duraklarda yoğunluk oluştuğu ve yolcuların uzun süre beklemek zorunda kaldığı görüldü. Vatmanların, öndeki bir tramvayda meydana gelen arızayı gerekçe göstererek bekleyişin nedenini açıkladığı ifade edildi.

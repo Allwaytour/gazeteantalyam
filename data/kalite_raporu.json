@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T00:42:55+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-12T01:12:56+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6988,49 +6975,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-21T22:53:43+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-19T12:30:43+03:00",
-   "baslik": "İpard 3 programı 13'üncü başvuru çağrı ilanı yayımlandı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/ipard-3-programi-13uncu-basvuru-cagri-ilani-yayimlandi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: 13üncü → 13'üncü"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261219-ipard-3-programi-13uncu-basvuru-cagri-ilani-yayimlandi-6c5bd.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-19T12:31:19+03:00",
-   "baslik": "Antalya milletvekili Türkiye ikincisi oldu",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/antalya-milletvekili-turkiye-ikincisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261219-antalya-milletvekili-turkiye-ikincisi-oldu-488b5.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-19T12:32:34+03:00",
    "baslik": "Antalya'daki Orman Okulu'nda 3 ayda bin öğrenci ağırlandı",
@@ -12536,6 +12496,32 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 04:37)"
+  },
+  {
+   "tarih": "2026-12-21T22:54:04+03:00",
+   "baslik": "Antalyaspor ligin ilk yarısını Batman deplasmanında tamamladı",
+   "kaynak": "Canlı Gaste",
+   "kaynak_url": "https://www.canligaste.com/futbol-trendyol-1-lig-de-gorunum/977023/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "spot: metin Türkçe karaktersiz"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261221-antalyaspor-ligin-ilk-yarisini-batman-deplasmaninda-38275.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-21T22:54:19+03:00",
+   "baslik": "Antalya'da tramvay hattındaki arıza yolcuları mağdur etti",
+   "dosya": "20261221-antalyada-tramvay-hattindaki-ariza-yolculari-magdur-etti-64b3f.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:38)"
   }
  ]
 }

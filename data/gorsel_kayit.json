@@ -1,65 +1,5 @@
 [
  {
-  "tarih": "2026-12-18T00:56:28+03:00",
-  "haber": "20261217-antalya-lokantasi-bakim-nedeniyle-gecici-sureyle-kapatiliyor-812fd.md",
-  "baslik": "Antalya Lokantası bakım nedeniyle geçici süreyle kapatılıyor",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "7a2a38858deb3455",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "dbdb32cf515fccbc",
-    "puan": 6,
-    "neden": "puan 6 < 7"
-   },
-   {
-    "id": "2ff31a2c96a73b77",
-    "puan": 2,
-    "neden": "puan 2 < 7"
-   },
-   {
-    "id": "e2fce440b793ecdb",
-    "puan": 3,
-    "neden": "puan 3 < 7; kesin ret: baska_sehir (paris)"
-   },
-   {
-    "id": "450036ff442953a8",
-    "puan": 4,
-    "neden": "puan 4 < 7; kesin ret: baska_sehir (berlin)"
-   },
-   {
-    "id": "f0bc8319750e331b",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "99d834a8ce18a06d",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "e94904ffa54cf054",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "e8f8c62c27875167",
-    "puan": 3,
-    "neden": "puan 3 < 7"
-   },
-   {
-    "id": "24078da5ee0d16fa",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   }
-  ]
- },
- {
   "tarih": "2026-12-18T00:57:19+03:00",
   "haber": "20261217-antalyasporun-19-hafta-macini-yonetecek-hakem-aciklandi-79ab5.md",
   "baslik": "Antalyaspor'un 19. hafta maçını yönetecek hakem açıklandı",
@@ -32287,6 +32227,66 @@
     "id": "ca4fe60fa0d601a6",
     "puan": 1,
     "neden": "puan 1 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-21T22:54:19+03:00",
+  "haber": "20261221-antalyada-tramvay-hattindaki-ariza-yolculari-magdur-etti-64b3f.md",
+  "baslik": "Antalya'da tramvay hattındaki arıza yolcuları mağdur etti",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 10,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "43dc2208272e825b",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g2636292cf7849b5b75c9ceb84edf21704c1c"
+   },
+   {
+    "id": "11383888078449a2",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gebdbbc2421102836c8e4d93d8ca6a16c6d77"
+   },
+   {
+    "id": "34b27ee7a20a547a",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g8dc05e18643f641f6e6bd5711c7b70a32dc2"
+   },
+   {
+    "id": "5746b9773dc4b8f6",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g9e6eba578295d132ed43d130dff9b6c75c93"
+   },
+   {
+    "id": "a16d76b25b5f5177",
+    "puan": null,
+    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gb28ee88deb6e82e0e8b6cf3655614a7e9c8d"
+   },
+   {
+    "id": "971fe800b20acb02",
+    "puan": 5,
+    "neden": "puan 5 < 7"
+   },
+   {
+    "id": "510ae74c73fcb9d6",
+    "puan": 4,
+    "neden": "puan 4 < 7; kesin ret: yabanci_kurum"
+   },
+   {
+    "id": "917ee55150ba2fb9",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "f612a04f16661043",
+    "puan": 4,
+    "neden": "puan 4 < 7; kesin ret: yazi_logo"
+   },
+   {
+    "id": "0b454be389b6a767",
+    "puan": 4,
+    "neden": "puan 4 < 7"
    }
   ]
  }
