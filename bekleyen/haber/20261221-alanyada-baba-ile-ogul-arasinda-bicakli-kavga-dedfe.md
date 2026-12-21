@@ -42,8 +42,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/tartistigi-oglunu-bacagindan-bicaklayan-baba-araniyor
 bekleme:
   ilk: '2026-12-21T21:06:09+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T23:06:09+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T03:06:09+03:00'
   brief:
     ana_konu: Alanya'da yaşanan bıçaklı yaralama olayı sonrası polis ekiplerinin çalışması.
     olmasi_gereken:

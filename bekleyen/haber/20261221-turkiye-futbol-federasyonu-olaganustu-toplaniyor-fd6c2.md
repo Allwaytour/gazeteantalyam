@@ -40,8 +40,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/spor/tffden-olaganustu-toplanti-karari-gozler-yarin-rivada/391937
 bekleme:
   ilk: '2026-12-21T21:05:01+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T23:05:01+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T03:05:01+03:00'
   brief:
     ana_konu: Türkiye Futbol Federasyonu'nun olağanüstü toplantı kararı
     olmasi_gereken:
@@ -61,7 +61,7 @@ bekleme:
     - Riva Hasan Doğan Millî Takımlar Kamp ve Eğitim Merkezi
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797875400
 ---
 Türkiye Futbol Federasyonu (TFF) Yönetim Kurulu, önemli bir gündemle toplanma kararı aldı. 22 Aralık Salı günü saat 11.00'de başlayacak olan olağanüstü toplantı, futbol camiasının dikkatini Riva'ya çevirdi. Toplantının içeriğine dair henüz resmi bir detay paylaşılmadı.

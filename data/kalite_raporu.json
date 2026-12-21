@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T01:43:03+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-12T02:13:00+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6988,63 +6975,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-21T23:33:49+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-19T12:32:34+03:00",
-   "baslik": "Antalya'daki Orman Okulu'nda 3 ayda bin öğrenci ağırlandı",
-   "dosya": "20261219-antalyadaki-orman-okulunda-3-ayda-bin-ogrenci-agirlandi-ad958.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:28)"
-  },
-  {
-   "tarih": "2026-12-19T12:32:34+03:00",
-   "baslik": "Uluslararası İklim Adaleti Forumu'ndan ortak mücadele çağrısı",
-   "dosya": "20261219-uluslararasi-iklim-adaleti-forumundan-ortak-mucadele-cagrisi-b7679.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-19T12:59:27+03:00",
-   "baslik": "Antalya kruvaziyer turizminde ivme kazandı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/kruvaziyerde-kusadasi-ve-istanbul-kaybetti-antalya-zirveye-kostu/391728",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261219-antalya-kruvaziyer-turizminde-ivme-kazandi-1d6a0.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-12-19T13:03:33+03:00",
-   "baslik": "AK Parti Muratpaşa ilçe yönetiminde istifa ve atama sürecinin perde arkası",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/ak-parti-muratpasada-perde-arkasi-ortaya-cikti-tuncay-hayta-sureci-anlatti/391725",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261219-ak-parti-muratpasa-ilce-yonetiminde-istifa-ve-atama-3067d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-19T13:29:16+03:00",
    "baslik": "Antalya'da kişi başına düşen gelir Türkiye ortalamasını geride bıraktı",
@@ -12522,6 +12468,38 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 02:38)"
+  },
+  {
+   "tarih": "2026-12-21T23:34:10+03:00",
+   "baslik": "Alanya'da baba ile oğul arasında bıçaklı kavga",
+   "dosya": "20261221-alanyada-baba-ile-ogul-arasinda-bicakli-kavga-dedfe.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:06)"
+  },
+  {
+   "tarih": "2026-12-21T23:34:10+03:00",
+   "baslik": "Antalya'da 8 yıldır aranan firari metruk binada yakalandı",
+   "dosya": "20261221-antalyada-8-yildir-aranan-firari-metruk-binada-yakalandi-447f5.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 05:07)"
+  },
+  {
+   "tarih": "2026-12-21T23:34:10+03:00",
+   "baslik": "Antalya'da COP31 zirvesinin ekonomik etkileri değerlendirildi",
+   "dosya": "20261221-antalyada-cop31-zirvesinin-ekonomik-etkileri-degerlendirildi-9a6aa.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:08)"
+  },
+  {
+   "tarih": "2026-12-21T23:34:10+03:00",
+   "baslik": "Türkiye Futbol Federasyonu olağanüstü toplanıyor",
+   "dosya": "20261221-turkiye-futbol-federasyonu-olaganustu-toplaniyor-fd6c2.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:05)"
   }
  ]
 }

@@ -44,8 +44,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/cop31in-ardindan-4-zirvenin-turizme-esnafa-ve-ekonomiye-yansimalari-degerlendirildi
 bekleme:
   ilk: '2026-12-21T21:08:20+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T23:08:20+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T03:08:20+03:00'
   brief:
     ana_konu: COP31 zirvesinin Antalya'ya etkileri
     olmasi_gereken:
