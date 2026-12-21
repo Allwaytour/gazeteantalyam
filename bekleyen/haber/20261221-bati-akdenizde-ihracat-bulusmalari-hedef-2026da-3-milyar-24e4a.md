@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/baib-baskani-mehmet-ali-can-2026da-3-milyar-dolar-ihracat-hedefliyoruz/391880
 bekleme:
   ilk: '2026-12-21T12:03:57+03:00'
-  deneme: 1
-  sonraki: '2026-12-21T18:03:57+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T00:03:57+03:00'
   brief:
     ana_konu: Batı Akdeniz İhracatçılar Birliği tarafından düzenlenen İkiz Dönüşüm Sürecinde İhracat Buluşmaları
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - ihracat toplantısı
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797842760
 ---
 Avrupa İşletmeler Ağı ve KOSGEB iş birliği, Batı Akdeniz İhracatçılar Birliği ile Batı Akdeniz Kalkınma Ajansı paydaşlığında hayata geçirilen İkiz Dönüşüm Sürecinde İhracat Buluşmaları Antalya'da başladı. Antalya, Isparta ve Burdur'un Bucak ilçesini kapsayan program, geniş bir konuşmacı kadrosuyla gerçekleştiriliyor.

@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/jandarmadan-22-ilde-uyusturucu-operasyonu-137-tutuklama
 bekleme:
   ilk: '2026-12-21T12:03:26+03:00'
-  deneme: 1
-  sonraki: '2026-12-21T18:03:26+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T00:03:26+03:00'
   brief:
     ana_konu: Jandarmanın düzenlediği uyuşturucu operasyonu
     olmasi_gereken:
@@ -60,7 +60,7 @@ bekleme:
     - jandarma operasyonu
     tarihi_haber: false
     hassas: true
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797842880
 ---
 İçişleri Bakanlığı ile Cumhuriyet başsavcılıklarının koordinesinde, il jandarma komutanlıkları tarafından 22 ilde uyuşturucu ticareti ve yasa dışı kenevir ekimine yönelik operasyonlar düzenlendi. Antalya'nın yanı sıra Adana, Ankara, Aydın, Batman, Bitlis, Burdur, Diyarbakır, Elazığ, Hakkâri, İstanbul, İzmir, Kahramanmaraş, Konya, Manisa, Mardin, Sakarya, Samsun, Siirt, Şanlıurfa, Tekirdağ ve Van'da gerçekleştirilen baskınlarda çok sayıda şüpheli yakalandı.

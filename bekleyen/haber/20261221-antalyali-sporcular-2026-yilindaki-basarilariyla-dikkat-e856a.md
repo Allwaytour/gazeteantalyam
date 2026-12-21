@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/spor/antalyali-sporcular-2026ya-basarilariyla-damga-vurdu/391906
 bekleme:
   ilk: '2026-12-21T16:03:19+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T18:03:19+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T22:03:19+03:00'
   brief:
     ana_konu: Antalyalı sporcuların yıl boyunca elde ettiği sportif başarılar
     olmasi_gereken:
@@ -61,7 +61,7 @@ bekleme:
     - şampiyonluk başarısı
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'görüntü puanlaması yapılamadı: Expecting '','' delimiter: line 25 column 5 (char 745)'
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797856860
 ---
 Antalya genelinde farklı branşlarda ter döken sporcular, yıl boyunca katıldıkları ulusal ve uluslararası organizasyonlarda kazandıkları madalya ve şampiyonluklarla adlarından söz ettirdi. Yağlı güreşten ampute futbola, halterden basketbola kadar geniş bir yelpazede gelen başarılar sporseverlerin gururu oldu.
