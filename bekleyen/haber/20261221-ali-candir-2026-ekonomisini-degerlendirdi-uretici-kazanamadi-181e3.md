@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-uretici-2026da-neden-kazanamadi-ali-candir-2027-icin-beklentilerini-acikladi/391890
 bekleme:
   ilk: '2026-12-21T13:08:39+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T15:08:39+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T19:08:39+03:00'
   brief:
     ana_konu: Antalya Ticaret Borsası Başkanı Ali Çandır'ın ekonomi açıklaması
     olmasi_gereken:

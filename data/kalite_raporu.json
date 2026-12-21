@@ -1,22 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T17:12:27+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "kurum": 1,
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.5,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-11T17:42:27+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6977,57 +6961,30 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-21T15:33:01+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Antalya'da kaza yapan sürücü kaçtı, otomobilde silah ve pala bulundu",
+     "kaynak": "İhlas Haber Ajansı",
+     "url": "https://www.iha.com.tr/antalya-haberleri/antalyada-kaza-yapan-otomobilin-surucusu-kacti-aractan-pompali-tufek-ve-pala-cikti-1000017090"
+    }
+   ],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T20:01:52+03:00",
-   "baslik": "Ali Adnan Kaya'dan Büşra Özdemir'in AK Parti'ye geçişine tepki",
-   "dosya": "20261218-ali-adnan-kayadan-busra-ozdemirin-ak-partiye-gecisine-tepki-acb19.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:01)"
-  },
-  {
-   "tarih": "2026-12-18T20:01:52+03:00",
-   "baslik": "Millî takım yüzme seçmeleri Antalya'da başladı",
-   "dosya": "20261218-milli-takim-yuzme-secmeleri-antalyada-basladi-b3e7a.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-18T20:01:52+03:00",
-   "baslik": "Saadet Partisi Antalya'dan bakım merkezleri için denetim çağrısı",
-   "dosya": "20261218-saadet-partisi-antalyadan-bakim-merkezleri-icin-denetim-63827.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:58)"
-  },
-  {
-   "tarih": "2026-12-18T20:27:07+03:00",
-   "baslik": "Akdeniz'de kasım ayı yağışları yüzde 43 oranında azaldı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/akdenizde-yuzde-43-azaldi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261218-akdenizde-kasim-ayi-yagislari-yuzde-43-oraninda-azaldi-b6379.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "df29c3ed982e401a",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan yağışlar ve sonbahar dönemiyle doğrudan ilgili, estetik ve uygun bir görsel.",
-    "gorunen": "Yağmur damlalarıyla ıslanmış sonbahar yaprakları ve dallar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-18T20:30:31+03:00",
    "baslik": "CHP Muratpaşa İlçe Başkanlığı Şirinyalı Pazarı'nda vatandaşla buluşacak",
@@ -12412,6 +12369,81 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 18:35)"
+  },
+  {
+   "tarih": "2026-12-21T15:33:17+03:00",
+   "baslik": "Antalya'da aralıkta yazdan kalma günler: Turistler Konyaaltı Sahili'nde denize girdi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/video/antalya/antalyada-20-derecelik-aralik-surprizi-turistler-konyaalti-sahilinde-denize-girdi/391905",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-antalyada-aralikta-yazdan-kalma-gunler-turistler-konyaalti-8e7f8.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "cbbc167c821818a6",
+    "puan": 8,
+    "gerekce": "Mekân birebir doğru ve sahildeki insan hareketliliği uzaktan da olsa seçiliyor, haberi başarıyla destekliyor.",
+    "gorunen": "Yukarıdan çekilen Konyaaltı Sahili ve deniz manzarası",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T15:34:28+03:00",
+   "baslik": "Antalya'da kaza yapan sürücü kaçtı, otomobilde silah ve pala bulundu",
+   "kaynak": "İhlas Haber Ajansı",
+   "kaynak_url": "https://www.iha.com.tr/antalya-haberleri/antalyada-kaza-yapan-otomobilin-surucusu-kacti-aractan-pompali-tufek-ve-pala-cikti-1000017090",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-antalyada-kaza-yapan-surucu-kacti-otomobilde-silah-ve-pala-f75c8.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "6d57149b030f6e23",
+    "puan": 8,
+    "gerekce": "Kaza yapmış araç ve güvenlik görevlisini gösteriyor, haberi iyi temsil ediyor.",
+    "gorunen": "Kaza yapmış hasarlı bir otomobil ve olay yerindeki güvenlik görevlisi",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T15:34:50+03:00",
+   "baslik": "Kemer Merkez İlkokulu'nda düzenlenen kermes renkli görüntülere sahne oldu",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/kemer/kemer-merkez-ilkokulunda-kermes-heyecani/391904",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-kemer-merkez-ilkokulunda-duzenlenen-kermes-renkli-294c0.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-21T15:35:34+03:00",
+   "baslik": "Ali Çandır 2026 ekonomisini değerlendirdi: Üretici kazanamadı",
+   "dosya": "20261221-ali-candir-2026-ekonomisini-degerlendirdi-uretici-kazanamadi-181e3.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 19:08)"
   }
  ]
 }
