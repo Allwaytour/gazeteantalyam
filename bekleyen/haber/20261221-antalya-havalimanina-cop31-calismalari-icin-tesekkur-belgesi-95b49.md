@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-havalimanina-vali-sahinden-cop31-takdiri/391936
 bekleme:
   ilk: '2026-12-21T20:34:29+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T22:34:29+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T02:34:29+03:00'
   brief:
     ana_konu: Antalya Valisi Hulusi Şahin'in Fraport TAV Antalya Havalimanı Genel Müdürü Deniz Varol'a teşekkür belgesi vermesi.
     olmasi_gereken:

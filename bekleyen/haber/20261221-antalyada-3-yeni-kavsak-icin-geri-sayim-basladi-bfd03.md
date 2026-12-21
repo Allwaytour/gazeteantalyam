@@ -43,8 +43,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/ak-partili-cetinden-3-kavsak-acilisi-oncesi-govde-gosterisi
 bekleme:
   ilk: '2026-12-21T20:35:52+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T22:35:52+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T02:35:52+03:00'
   brief:
     ana_konu: Antalya'da yeni tamamlanan kavşakların açılış hazırlıkları.
     olmasi_gereken:

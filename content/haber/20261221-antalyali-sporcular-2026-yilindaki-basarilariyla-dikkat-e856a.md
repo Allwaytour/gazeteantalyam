@@ -2,8 +2,6 @@
 title: Antalyalı sporcular 2026 yılındaki başarılarıyla dikkat çekti
 date: '2026-12-21T15:41:00+03:00'
 ozet: Antalya'da farklı branşlarda mücadele eden sporcular, ulusal ve uluslararası organizasyonlarda önemli dereceler elde etti.
-gorsel: /images/kategori/spor.png
-gorsel_kredi: ''
 kategoriler:
 - Spor
 ilceler: []
@@ -14,24 +12,31 @@ gorsel_sinif: kupa
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Masa üzerinde duran bir kupa, iki futbol topu ve madalyalar.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Brief''te istenen kupa ve madalyaları bir arada gösteriyor, spor başarısı temasına oldukça uygun.'
+  surum: b2
   konu_imza: c2d0846be9aa
-  gorsel_url: /images/kategori/spor.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/5573030a7ae5cb3b.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Brief'te istenen kupa ve madalyaları bir arada gösteriyor, spor başarısı temasına oldukça uygun.
+    tarih: '2026-12-21T22:46:45+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,30 +44,9 @@ otomatik: true
 yz: true
 kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/spor/antalyali-sporcular-2026ya-basarilariyla-damga-vurdu/391906
-bekleme:
-  ilk: '2026-12-21T16:03:19+03:00'
-  deneme: 1
-  sonraki: '2026-12-21T22:03:19+03:00'
-  brief:
-    ana_konu: Antalyalı sporcuların yıl boyunca elde ettiği sportif başarılar
-    olmasi_gereken:
-    - şampiyonluk kupası
-    - madalyalar
-    varliklar:
-    - ad: Antalya Büyükşehir Belediyesi Spor Kulübü
-      tur: kurum
-    kacinilacaklar:
-    - başka kulüplerin renkleri ve logoları
-    sorgular_en:
-    - sports trophy and medals
-    - championship success
-    sorgular_tr:
-    - spor kupası ve madalyalar
-    - şampiyonluk başarısı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
-  kaynak_ts: 1797856860
+gorsel: /images/haber-gorsel/5573030a7ae5cb3b.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya genelinde farklı branşlarda ter döken sporcular, yıl boyunca katıldıkları ulusal ve uluslararası organizasyonlarda kazandıkları madalya ve şampiyonluklarla adlarından söz ettirdi. Yağlı güreşten ampute futbola, halterden basketbola kadar geniş bir yelpazede gelen başarılar sporseverlerin gururu oldu.
 

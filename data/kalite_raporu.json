@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T00:12:51+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-12T00:42:55+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6986,97 +6973,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-21T22:33:43+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-19T10:28:30+03:00",
-   "baslik": "Kemerli miniklerden çevre ve hayvan sevgisi ziyareti",
-   "dosya": "20261218-kemerli-miniklerden-cevre-ve-hayvan-sevgisi-ziyareti-7f2a1.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-19T10:58:53+03:00",
-   "baslik": "Rusya'daki hakimlik görevini bırakıp Antalya'da avukat ve solist oldu",
-   "dosya": "20261219-rusyadaki-hakimlik-gorevini-birakip-antalyada-avukat-ve-ef25c.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 16:58)"
-  },
-  {
-   "tarih": "2026-12-19T11:28:50+03:00",
-   "baslik": "Manavgat'ta hastane bahçesinde kaza yapan sürücü not bıraktı",
-   "kaynak": "Saray Medya",
-   "kaynak_url": "https://www.saraymedya.com/haber/manavgat-ta-araca-carpan-surucu-notla-iletisim-birakti_336053/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261219-manavgatta-hastane-bahcesinde-kaza-yapan-surucu-not-birakti-58761.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "2f6e08b636fc2726",
-    "puan": 8,
-    "gerekce": "Otoparkta hafif temas/kaza ihtimalini ve araçları net şekilde gösteriyor, haberi iyi yansıtıyor.",
-    "gorunen": "Kapalı otoparkta birbirine çok yakın park etmiş iki otomobil",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-19T11:29:08+03:00",
-   "baslik": "Antalya'da doktor kardeşin şehit annesine yazdığı not duygulandırdı",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/sehit-ogretmenin-doktor-kardesinden-sehit-annesine-duygulandiran-not-119556425",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261219-antalyada-doktor-kardesin-sehit-annesine-yazdigi-not-5d8bf.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-19T11:58:54+03:00",
-   "baslik": "Antalya'da ekonomik kalkınma ve sanayi yatırımları için iş birliği adımları",
-   "dosya": "20261218-antalyada-ekonomik-kalkinma-ve-sanayi-yatirimlari-icin-is-854fe.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:58)"
-  },
-  {
-   "tarih": "2026-12-19T12:29:33+03:00",
-   "baslik": "Antalya'da seyir halindeki motosiklet alev alarak küle döndü",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/seyir-halindeki-motosiklet-yanginda-kule-dondu-119556530",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: görünದೆ → görünce"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261219-antalyada-seyir-halindeki-motosiklet-alev-alarak-kule-dondu-f922b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-19T12:30:43+03:00",
    "baslik": "İpard 3 programı 13'üncü başvuru çağrı ilanı yayımlandı",
@@ -12564,6 +12478,64 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 02:05)"
+  },
+  {
+   "tarih": "2026-12-21T22:35:49+03:00",
+   "baslik": "Swiss Bar'da müzik dolu geceler",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/swisste-eglence-zirvede",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+   },
+   "dosya": "karantina/haber/20261221-swiss-barda-muzik-dolu-geceler-4083d.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-21T22:41:07+03:00",
+   "baslik": "Antalya Havalimanı'na COP31 çalışmaları için teşekkür belgesi",
+   "dosya": "20261221-antalya-havalimanina-cop31-calismalari-icin-tesekkur-belgesi-95b49.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:34)"
+  },
+  {
+   "tarih": "2026-12-21T22:41:07+03:00",
+   "baslik": "Antalya'da 3 yeni kavşak için geri sayım başladı",
+   "dosya": "20261221-antalyada-3-yeni-kavsak-icin-geri-sayim-basladi-bfd03.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:35)"
+  },
+  {
+   "tarih": "2026-12-21T22:41:07+03:00",
+   "baslik": "Antalya'da tramvay hattındaki arıza yolcuları mağdur etti",
+   "dosya": "20261221-antalyada-tramvay-hattindaki-ariza-yolculari-magdur-etti-64b3f.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-21T22:41:07+03:00",
+   "baslik": "Antalyalı sporcular 2026 yılındaki başarılarıyla dikkat çekti",
+   "dosya": "20261221-antalyali-sporcular-2026-yilindaki-basarilariyla-dikkat-e856a.md",
+   "deneme": 2,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-21T22:41:07+03:00",
+   "baslik": "Kemer'de düzenlenen okul kermesine katılan Başkan Topaloğlu öğrencilerle buluştu",
+   "dosya": "20261221-kemerde-duzenlenen-okul-kermesine-katilan-baskan-topaloglu-b2d01.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:37)"
   }
  ]
 }
