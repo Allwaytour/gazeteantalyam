@@ -43,8 +43,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/aliye-cosardan-komisyon-raporlarinin-uygulanmamasina-sert-tepki
 bekleme:
   ilk: '2026-12-21T22:07:41+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T00:07:41+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T04:07:41+03:00'
   brief:
     ana_konu: Aliye Coşar'ın Meclis'te yaptığı açıklama
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - TBMM kürsü
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'görüntü puanlaması yapılamadı: HTTPSConnectionPool(host=''generativelanguage.googleapis.com'', port=443): Read timed out. (read timeout=120)'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797877680
 ---
 Yeni Parti Antalya Milletvekili Aliye Coşar, Türkiye Büyük Millet Meclisi'nde yaptığı konuşmada, kurulan araştırma komisyonlarının çalışmalarının sonuçsuz kaldığını savundu. Hazırlanan raporların uygulamaya geçirilmediğini ifade eden Coşar, iktidarın vatandaşların yaşadığı ekonomik ve sosyal sorunlara karşı duyarsız kaldığını öne sürdü.

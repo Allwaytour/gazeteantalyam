@@ -41,8 +41,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/antalyaspor-ilk-yarida-beklentilerin-gerisinde-kaldi-19-macta-8-galibiyet-8-maglubiyet
 bekleme:
   ilk: '2026-12-21T22:08:32+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T00:08:32+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T04:08:32+03:00'
   brief:
     ana_konu: Antalyaspor'un sezonun ilk yarısındaki performansı
     olmasi_gereken:
