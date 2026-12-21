@@ -44,8 +44,8 @@ kaynak: Antalya Son Haber
 kaynak_url: https://www.antalyasonhaber.com/antalyasporlu-futbolcu-dogukan-sinik-ve-cengiz-demirden-minik-taraftara-kutlama-254995h.htm
 bekleme:
   ilk: '2026-12-21T08:33:15+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T10:33:15+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T14:33:15+03:00'
   brief:
     ana_konu: Antalyasporlu futbolcuların taraftara doğum günü sürprizi
     olmasi_gereken:

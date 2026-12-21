@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T12:12:00+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-11T12:42:05+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6976,95 +6961,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-21T11:02:28+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T15:21:29+03:00",
-   "baslik": "Antalya'da emekli askerin hesabından bilgisi dışında harcama yapıldı",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/antalyada-akilalmaz-dolandiricilik-iddiasi-haberi-olmadan-160-bin-tl-harcandi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261218-antalyada-emekli-askerin-hesabindan-bilgisi-disinda-harcama-3c4bd.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 21 column 7 (char 480)"
-   }
-  },
-  {
-   "tarih": "2026-12-18T15:30:20+03:00",
-   "baslik": "Döşemealtı Belediyesi ihale soruşturmasında 4 tutuklama",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalya-dosemealti-belediyesine-operasyon",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261218-dosemealti-belediyesi-ihale-sorusturmasinda-4-tutuklama-66ab0.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-18T15:30:40+03:00",
-   "baslik": "Bahis soruşturmasında Antalyalı eski hakem Mustafa Kamil Abitoğlu gözaltına alındı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/bahis-operasyonunda-antalyali-hakem-de-gozaltinda-abitogluna-fisleme-listesi-suclamasi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261218-bahis-sorusturmasinda-antalyali-eski-hakem-mustafa-kamil-5fa2c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "53f2a20ace5baca6",
-    "puan": 8,
-    "gerekce": "Hukuk ve ceza muhakemesi kitapları, yasal soruşturma haberini sembolize etmek için uygundur.",
-    "gorunen": "Kütüphane rafında sıralanmış ceza hukuku ve mevzuat kitapları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-18T15:31:14+03:00",
-   "baslik": "Antalya'da geçim sıkıntısı ve barınma sorunu derinleşiyor",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/yeni-parti-antalya-milletvekili-erdem-antalyanin-durumunu-gozler-onune-serdi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261218-antalyada-gecim-sikintisi-ve-barinma-sorunu-derinlesiyor-f94ce.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "d126a857dab59ef9",
-    "puan": 9,
-    "gerekce": "Haberin ana konusuyla ve brief'te istenen Türk lirası banknotları kriteriyle birebir uyuşuyor.",
-    "gorunen": "Türk lirası banknotları yakından çekim",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-18T15:31:34+03:00",
    "baslik": "Antalya için mecliste 2027 yatırım ve altyapı çağrısı yapıldı",
@@ -12267,6 +12181,70 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 16:32)"
+  },
+  {
+   "tarih": "2026-12-21T11:02:48+03:00",
+   "baslik": "Antalya'da öğrencilere gıda güvenliği ve israf eğitimi verildi",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/antalyada-gida-guvenligi-ve-tarimsal-uretim-egitimleri",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-antalyada-ogrencilere-gida-guvenligi-ve-israf-egitimi-0813c.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "150e1ea756ea7517",
+    "puan": 8,
+    "gerekce": "Antalya'daki tarımsal üretim ve üretici buluşmaları brief'ine sera ortamı ve çalışanlar açısından oldukça uygundur.",
+    "gorunen": "Sera önünde duran üç tarım işçisi",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T11:03:21+03:00",
+   "baslik": "Antalya'da imar planı değişiklikleri askıya çıkarıldı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-imar-plan-degisiklikleri-askiya-cikarildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-antalyada-imar-plani-degisiklikleri-askiya-cikarildi-e1eff.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "8be258a663ef068a",
+    "puan": 7,
+    "gerekce": "İmar planı veya harita inceleme konseptini başarıyla yansıtıyor, haberi doğrudan destekliyor.",
+    "gorunen": "Harita üzerine bırakılmış yuvarlak çerçeveli klasik gözlük",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T11:04:29+03:00",
+   "baslik": "Antalyasporlu futbolculardan minik taraftara doğum günü sürprizi",
+   "dosya": "20261221-antalyasporlu-futbolculardan-minik-taraftara-dogum-gunu-940b8.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 14:33)"
+  },
+  {
+   "tarih": "2026-12-21T11:04:29+03:00",
+   "baslik": "Antalyaspor'un hisselerinin satılacağı iddiası gündeme geldi",
+   "dosya": "20261221-antalyasporun-hisselerinin-satilacagi-iddiasi-gundeme-geldi-2a23a.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 15:03)"
   }
  ]
 }
