@@ -44,8 +44,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/mhp-alanyadan-alanyaspora-nezaket-ziyareti
 bekleme:
   ilk: '2026-12-21T20:05:42+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T22:05:42+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T02:05:42+03:00'
   brief:
     ana_konu: MHP Alanya İlçe Başkanı'nın Alanyaspor Kulübü'ne yaptığı ziyaret
     olmasi_gereken:
@@ -70,7 +70,7 @@ bekleme:
     - Hasan Çavuşoğlu
     tarihi_haber: false
     hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797866580
 ---
 Milliyetçi Hareket Partisi (MHP) Alanya İlçe Başkanı Mustafa Türkdoğan ve yönetim kurulu üyeleri, Alanyaspor Kulüp Başkanı Hasan Çavuşoğlu ile bir araya geldi. Samimi bir atmosferde gerçekleşen buluşmada, Türkdoğan tarafından Alanyaspor'un başarılı çalışmalarından dolayı Çavuşoğlu'na teşekkür şilti takdim edildi.
