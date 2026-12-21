@@ -40,8 +40,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/antalya/antalya-isparta-yolunda-turk-bayragi-hassasiyeti-kayaliga-ve-agaca-tirmandi/391926
 bekleme:
   ilk: '2026-12-21T18:37:39+03:00'
-  deneme: 1
-  sonraki: '2026-12-22T00:37:39+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T06:37:39+03:00'
   brief:
     ana_konu: Antalya-Isparta karayolunda dolanan Türk bayrağının düzeltilmesi.
     olmasi_gereken:
