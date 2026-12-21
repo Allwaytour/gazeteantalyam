@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T22:42:46+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 4,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 10
-  },
-  {
    "tarih": "2026-12-11T23:12:53+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6984,124 +6971,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 10.0,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-21T21:03:44+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 3,
+   "iptal": 2,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 11
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-19T04:58:32+03:00",
-   "baslik": "Antalya tarımda liderliğini korumayı hedefliyor",
-   "dosya": "20261219-antalya-tarimda-liderligini-korumayi-hedefliyor-c0607.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 08:28)"
-  },
-  {
-   "tarih": "2026-12-19T05:28:04+03:00",
-   "baslik": "Ali Adnan Kaya'dan Büşra Özdemir'in AK Parti'ye geçişine tepki",
-   "dosya": "20261218-ali-adnan-kayadan-busra-ozdemirin-ak-partiye-gecisine-tepki-acb19.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-19T05:58:33+03:00",
-   "baslik": "Antalya'da ekonomik kalkınma ve sanayi yatırımları için iş birliği adımları",
-   "kaynak": "Anka Haber",
-   "kaynak_url": "https://ankahaber.net/haber/antalya-da-kentin-ekonomik-potansiyeli-ele-alindi-56968441",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261218-antalyada-ekonomik-kalkinma-ve-sanayi-yatirimlari-icin-is-854fe.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-19T05:58:47+03:00",
-   "baslik": "Antalya Emniyet Vefa ve Dayanışma Derneğinden ilk genel kurul",
-   "dosya": "20261218-antalya-emniyet-vefa-ve-dayanisma-derneginden-ilk-genel-075d4.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-19T05:58:47+03:00",
-   "baslik": "Saadet Partisi Antalya'dan bakım merkezleri için denetim çağrısı",
-   "dosya": "20261218-saadet-partisi-antalyadan-bakim-merkezleri-icin-denetim-63827.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-19T06:28:12+03:00",
-   "baslik": "Antalya'daki Orman Okulu'nda 3 ayda bin öğrenci ağırlandı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-minik-kasiflerin-yeni-adresi-3-ayda-bin-ogrenci",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: kaşiflere → kâşiflere",
-     "metin: imkanı → imkânı",
-     "metin: Milli → Millî",
-     "etiket: Milli Eğitim Bakanlığı → Millî Eğitim Bakanlığı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261219-antalyadaki-orman-okulunda-3-ayda-bin-ogrenci-agirlandi-ad958.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-19T06:28:28+03:00",
-   "baslik": "Uluslararası İklim Adaleti Forumu'ndan ortak mücadele çağrısı",
-   "dosya": "20261219-uluslararasi-iklim-adaleti-forumundan-ortak-mucadele-cagrisi-b7679.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 12:27)"
-  },
-  {
-   "tarih": "2026-12-19T07:28:19+03:00",
-   "baslik": "Kepez Belediyesi operasyonunda bir tahliye ve yeni gözaltı",
-   "dosya": "20261218-kepez-belediyesi-operasyonunda-bir-tahliye-ve-yeni-gozalti-6092d.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-19T07:28:19+03:00",
-   "baslik": "Rusya'daki hakimlik görevini bırakıp Antalya'da avukat ve solist oldu",
-   "dosya": "20261219-rusyadaki-hakimlik-gorevini-birakip-antalyada-avukat-ve-ef25c.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:58)"
-  },
-  {
-   "tarih": "2026-12-19T08:28:43+03:00",
-   "baslik": "Antalya'da ekonomik kalkınma ve sanayi yatırımları için iş birliği adımları",
-   "dosya": "20261218-antalyada-ekonomik-kalkinma-ve-sanayi-yatirimlari-icin-is-854fe.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 11:58)"
-  },
-  {
-   "tarih": "2026-12-19T08:28:43+03:00",
-   "baslik": "Serik öğrenci yurdu voleybol takımlarından Yurtlig'de çifte kupa",
-   "dosya": "20261218-serik-ogrenci-yurdu-voleybol-takimlarindan-yurtligde-cifte-afd19.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-19T08:28:43+03:00",
    "baslik": "Antalya tarımda liderliğini korumayı hedefliyor",
@@ -12470,6 +12357,169 @@
    "deneme": 3,
    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
    "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-21T21:04:03+03:00",
+   "baslik": "Türkiye Futbol Federasyonu olağanüstü toplanıyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/spor/tffden-olaganustu-toplanti-karari-gozler-yarin-rivada/391937",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-turkiye-futbol-federasyonu-olaganustu-toplaniyor-fd6c2.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-21T21:05:24+03:00",
+   "baslik": "Antalya'da motorine zam beklentisi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/gece-yarisi-motorine-zam-geliyor-iste-il-il-guncel-akaryakit-fiyatlari/391932",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-antalyada-motorine-zam-beklentisi-8855f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "13ed0168d4f08975",
+    "puan": 9,
+    "gerekce": "Haberin ana konusu olan akaryakıt pompası ve dolum işlemini doğrudan ve net bir şekilde göstermektedir.",
+    "gorunen": "Bir araca yakıt dolumu yapılan akaryakıt pompası tabancası.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T21:06:01+03:00",
+   "baslik": "Alanya'da baba ile oğul arasında bıçaklı kavga",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/tartistigi-oglunu-bacagindan-bicaklayan-baba-araniyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-alanyada-baba-ile-ogul-arasinda-bicakli-kavga-dedfe.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-21T21:06:52+03:00",
+   "baslik": "Antalya Gazeteciler Cemiyeti'nden gazeteciye yönelik tehdide sert tepki",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalya-gazeteciler-cemiyeti-gazetecinin-tehdit-edilmesini-kinadi-119558301",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "baslik: metin Türkçe karaktersiz"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261221-antalya-gazeteciler-cemiyetinden-gazeteciye-yonelik-tehdide-b5daf.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-21T21:07:03+03:00",
+   "baslik": "Sağlık Bakanlığı 8 bin 939 işçi alımı için hazırlıklarını sürdürüyor",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/saglik-bakanligi-8-bin-939-isci-alacak-basvurular-ne-zaman-baslayacak",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-saglik-bakanligi-8-bin-939-isci-alimi-icin-hazirliklarini-8ee7c.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "44bf6794754622ea",
+    "puan": 8,
+    "gerekce": "İş başvurusu ve dijital süreç (İŞKUR) ile doğrudan ilgili. Brief'teki bilgisayar ekranı/başvuru formu beklentisini karşılıyor.",
+    "gorunen": "Bilgisayar klavyesi üzerinde 'APPLY ONLINE' yazılı bir buton ve imleç.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T21:07:34+03:00",
+   "baslik": "Antalya'da COP31 zirvesinin ekonomik etkileri değerlendirildi",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/cop31in-ardindan-4-zirvenin-turizme-esnafa-ve-ekonomiye-yansimalari-degerlendirildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-antalyada-cop31-zirvesinin-ekonomik-etkileri-degerlendirildi-9a6aa.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-21T21:08:29+03:00",
+   "baslik": "Antalya-Isparta yolunda duyarlı sürücülerden Türk bayrağı hassasiyeti",
+   "dosya": "20261221-antalya-isparta-yolunda-duyarli-suruculerden-turk-bayragi-98d74.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:37)"
+  },
+  {
+   "tarih": "2026-12-21T21:08:29+03:00",
+   "baslik": "Antalya'da muhtardan belediyelere çocukların beslenmesi için sandviç çağrısı",
+   "dosya": "20261221-antalyada-muhtardan-belediyelere-cocuklarin-beslenmesi-icin-8ffed.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:03)"
+  },
+  {
+   "tarih": "2026-12-21T21:08:29+03:00",
+   "baslik": "Antalyasporlu futbolculardan minik taraftara doğum günü sürprizi",
+   "dosya": "20261221-antalyasporlu-futbolculardan-minik-taraftara-dogum-gunu-940b8.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-21T21:08:29+03:00",
+   "baslik": "Antalyaspor'un hisselerinin satılacağı iddiası gündeme geldi",
+   "dosya": "20261221-antalyasporun-hisselerinin-satilacagi-iddiasi-gundeme-geldi-2a23a.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-21T21:08:29+03:00",
+   "baslik": "Manavgat'ta katı atık ücreti kararı: Boş evlerin borçları siliniyor",
+   "dosya": "20261221-manavgatta-kati-atik-ucreti-karari-bos-evlerin-borclari-623ca.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:42)"
   }
  ]
 }

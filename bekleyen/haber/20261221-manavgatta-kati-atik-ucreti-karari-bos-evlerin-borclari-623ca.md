@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/manavgat/kati-atik-ucretinde-yeni-karar-manavgatta-bos-evlerin-borcu-tarih-mi-oluyor/391919
 bekleme:
   ilk: '2026-12-21T18:42:12+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T20:42:12+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T00:42:12+03:00'
   brief:
     ana_konu: Manavgat Belediyesi'nde evsel katı atık ücretleriyle ilgili alınan kararlar ve yapılan açıklama
     olmasi_gereken:
