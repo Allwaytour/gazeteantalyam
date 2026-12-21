@@ -43,8 +43,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalya-da-bitlis-ruzgari-esti-gelenekler-ve-turkuler-yasatildi
 bekleme:
   ilk: '2026-12-21T12:48:50+03:00'
-  deneme: 1
-  sonraki: '2026-12-21T18:48:50+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T00:48:50+03:00'
   brief:
     ana_konu: Antalya'da düzenlenen Bitlis Kültür ve Dayanışma Gecesi'nde halk oyunları ve kültürel etkinlikler gerçekleştirildi.
     olmasi_gereken:

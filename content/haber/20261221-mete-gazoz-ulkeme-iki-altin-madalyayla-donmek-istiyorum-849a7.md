@@ -2,8 +2,6 @@
 title: 'Mete Gazoz: Ülkeme iki altın madalyayla dönmek istiyorum'
 date: '2026-12-21T16:57:05+03:00'
 ozet: Antalya'da düzenlenen zirvede konuşan milli okçu Mete Gazoz, 2027 Avrupa Oyunları ve 2028 Los Angeles Olimpiyatları'na ilişkin hedeflerini paylaştı.
-gorsel: /images/kategori/spor.png
-gorsel_kredi: ''
 kategoriler:
 - Spor
 ilceler:
@@ -15,24 +13,31 @@ gorsel_sinif: okculuk
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Açık havada hedefe doğru ok atan bir sporcu arkadan görülüyor.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Modern okçuluk branşını ve hedef tahtasını başarılı şekilde gösteriyor.'
+  surum: b2
   konu_imza: 166df19b4e42
-  gorsel_url: /images/kategori/spor.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/8b4a89355d97a48e.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Modern okçuluk branşını ve hedef tahtasını başarılı şekilde gösteriyor.
+    tarih: '2026-12-21T19:07:13+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,31 +45,9 @@ otomatik: true
 yz: true
 kaynak: Ankara'nın Sesi
 kaynak_url: https://www.ankaraninsesi.com/antalya-mete-gazoz-ulkeme-iki-altin-madalyayla-donmek-istiyorum/
-bekleme:
-  ilk: '2026-12-21T17:05:21+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T19:05:21+03:00'
-  brief:
-    ana_konu: Milli okçu Mete Gazoz'un olimpiyat ve Avrupa Oyunları hedefleri
-    olmasi_gereken:
-    - okçu
-    - yay
-    - okçuluk ekipmanları
-    varliklar:
-    - ad: Mete Gazoz
-      tur: kisi
-    kacinilacaklar:
-    - farklı spor branşları
-    sorgular_en:
-    - Mete Gazoz archer
-    - archery athlete bow
-    sorgular_tr:
-    - Mete Gazoz okçuluk
-    - okçu sporcu
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-  kaynak_ts: 1797861425
+gorsel: /images/haber-gorsel/8b4a89355d97a48e.jpg
+gorsel_kredi: ''
+gorsel_konum: 35% 45%
 ---
 Türkiye Milli Olimpiyat Komitesi tarafından Antalya'da düzenlenen Olimpik Sporcular Zirvesi, farklı branşlardan milli sporcuları bir araya getirdi. Program kapsamında kamp ve antrenman çalışmalarını sürdüren sporcular, aynı zamanda takım olarak vakit geçirme fırsatı buldu. Organizasyonda açıklamalarda bulunan Olimpiyat Şampiyonu milli okçu Mete Gazoz, gelecek dönemde gerçekleştirilecek büyük organizasyonlara dair değerlendirmeler yaptı.
 

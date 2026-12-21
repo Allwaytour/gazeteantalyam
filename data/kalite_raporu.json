@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T20:42:35+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-11T21:12:41+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6982,67 +6969,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 10
+  },
+  {
+   "tarih": "2026-12-21T19:03:06+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-19T00:45:09+03:00",
-   "baslik": "Antalya'da hafta sonu kültür ve sanat dolu geçecek",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/kultur-sanat/antalyada-iki-gunluk-eglence-maratonu-iste-program/391682",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Başlıklının → Başlıklı'nın"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261219-antalyada-hafta-sonu-kultur-ve-sanat-dolu-gececek-4425e.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "9ebbb4d59879fa2b",
-    "puan": 8,
-    "gerekce": "Haberin içeriği olan bale ve sahne sanatları temasını başarıyla yansıtıyor. Estetik ve konuyla doğrudan ilgili bir görsel.",
-    "gorunen": "Tarihi bir mekanda bale performansı sergileyen iki dansçı.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-19T00:45:26+03:00",
-   "baslik": "ÖSYM destek personeli atama tercihleri için süreç devam ediyor",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/osym-destek-personeli-ne-is-yapar-ve-sartlari-neler",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261218-osym-destek-personeli-atama-tercihleri-icin-surec-devam-51f23.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "1adfec04cf86aaa9",
-    "puan": 9,
-    "gerekce": "Haberin konusu olan merkezi atama tercih ve başvuru sürecini en iyi yansıtan görsel.",
-    "gorunen": "Bilgisayar ekranında başvuru formu ve önünde form kağıtları.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-19T01:28:21+03:00",
-   "baslik": "Antalya için mecliste 2027 yatırım ve altyapı çağrısı yapıldı",
-   "dosya": "20261218-antalya-icin-mecliste-2027-yatirim-ve-altyapi-cagrisi-b765b.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-19T01:28:21+03:00",
    "baslik": "Kepez Belediyesi operasyonunda bir tahliye ve yeni gözaltı",
@@ -12443,6 +12387,30 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 00:36)"
+  },
+  {
+   "tarih": "2026-12-21T19:05:54+03:00",
+   "baslik": "Antalya'da düzenlenen Bitlis kültür gecesinde yöresel değerler yaşatıldı",
+   "dosya": "20261221-antalyada-duzenlenen-bitlis-kultur-gecesinde-yoresel-dffc9.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:48)"
+  },
+  {
+   "tarih": "2026-12-21T19:05:54+03:00",
+   "baslik": "Mete Gazoz: Ülkeme iki altın madalyayla dönmek istiyorum",
+   "dosya": "20261221-mete-gazoz-ulkeme-iki-altin-madalyayla-donmek-istiyorum-849a7.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-21T19:05:54+03:00",
+   "baslik": "Şehit annesine yazdığı notla gündem olan doktora teşekkür plaketi",
+   "dosya": "20261221-sehit-annesine-yazdigi-notla-gundem-olan-doktora-tesekkur-3e5d5.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }
