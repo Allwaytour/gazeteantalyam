@@ -2,8 +2,6 @@
 title: Antalyaspor'un genç futbolcusu Ensar Buğra Tivsiz'e talip yağdı
 date: '2026-12-21T14:39:54+03:00'
 ozet: Antalyaspor'da bu sezon sergilediği performansla dikkat çeken 19 yaşındaki stoper Ensar Buğra Tivsiz'i yurt içi ve yurt dışından kulüpler kadrosuna katmak için harekete geçti.
-gorsel: /images/kategori/spor.png
-gorsel_kredi: ''
 kategoriler:
 - Spor
 ilceler:
@@ -17,24 +15,31 @@ gorsel_sinif: futbol
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Futbol sahasında file arkasından görünen kaleci ve antrenman yapan futbolcular
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Futbol antrenman ortamını ve oyuncuları net şekilde gösteriyor, haberle doğrudan ilgili.'
+  surum: b2
   konu_imza: 14cdcd80c2ce
-  gorsel_url: /images/kategori/spor.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/8cb33656cc4905b4.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Futbol antrenman ortamını ve oyuncuları net şekilde gösteriyor, haberle doğrudan ilgili.
+    tarih: '2026-12-21T17:09:13+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -42,31 +47,9 @@ otomatik: true
 yz: true
 kaynak: Ajansspor
 kaynak_url: https://ajansspor.com/haber/1-ligden-avrupaya-19-yasindaki-futbolcu-icin-iki-kulup-ilgi-mektubu-gonderdi-741475
-bekleme:
-  ilk: '2026-12-21T15:03:31+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T17:03:31+03:00'
-  brief:
-    ana_konu: Antalyaspor'un genç futbolcusu Ensar Buğra Tivsiz'in transfer gündemi
-    olmasi_gereken:
-    - futbolcu
-    - antrenman ortamı
-    varliklar:
-    - ad: Antalyaspor
-      tur: takim
-    kacinilacaklar:
-    - stadyum kalabalığı
-    - farklı kulüp armaları
-    sorgular_en:
-    - young football player training
-    - soccer player portrait
-    sorgular_tr:
-    - futbolcu antrenman
-    - genç futbolcu
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797853194
+gorsel: /images/haber-gorsel/8cb33656cc4905b4.jpg
+gorsel_kredi: ''
+gorsel_konum: 57% 55%
 ---
 Antalyaspor'un altyapısında yetişen ve bu sezon gösterdiği istikrarlı performansla adından söz ettiren Ensar Buğra Tivsiz, transfer pazarının gözde isimleri arasına girdi. Genç savunmacı, hem Türkiye'den hem de Avrupa'dan birçok kulübün radarına girmeyi başardı.
 
