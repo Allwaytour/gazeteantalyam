@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T04:13:09+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-12T04:43:18+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6988,54 +6975,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-22T02:04:29+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-19T15:29:30+03:00",
-   "baslik": "Kemer Belediyesi Kent Orkestrası üyeleri motivasyon yemeğinde buluştu",
-   "kaynak": "Antalya3T",
-   "kaynak_url": "https://www.antalyabihaber.com/kemer-kent-orkestrasina-motivasyon-bulusmasi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: yılda → yıl"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261219-kemer-belediyesi-kent-orkestrasi-uyeleri-motivasyon-85a2b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-19T15:29:43+03:00",
-   "baslik": "Manavgat okul voleybolu maçlarında şampiyonlar belli oldu",
-   "kaynak": "Yeşil Afşin Gazetesi",
-   "kaynak_url": "https://www.yesilafsin.com/manavgatta-okul-voleybolu-musabakalarinda-uc-kategorinin-de-sampiyonu-elit-koleji-oldu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261219-manavgat-okul-voleybolu-maclarinda-sampiyonlar-belli-oldu-50bd2.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "833c565a41bb193c",
-    "puan": 7,
-    "gerekce": "Kapalı spor salonu ve voleybol topunu gösteriyor ancak doğrudan okul maçını yansıtan oyuncular yer almıyor.",
-    "gorunen": "Salon zemininde duran renkli bir voleybol topu ve arka planda tribünler.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-19T15:30:04+03:00",
    "baslik": "AK Parti Muratpaşa ilçe yönetiminde istifa ve atama sürecinin perde arkası",
@@ -12378,6 +12333,22 @@
    "tarih": "2026-12-22T01:34:51+03:00",
    "baslik": "Ali Çandır 2026 ekonomisini değerlendirdi: Üretici kazanamadı",
    "dosya": "20261221-ali-candir-2026-ekonomisini-degerlendirdi-uretici-kazanamadi-181e3.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-22T02:04:45+03:00",
+   "baslik": "Alanya'da Güllerpınarı PTT şubesi hizmete kapandı",
+   "dosya": "20261221-alanyada-gullerpinari-ptt-subesi-hizmete-kapandi-005c2.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 07:34)"
+  },
+  {
+   "tarih": "2026-12-22T02:04:45+03:00",
+   "baslik": "Gazeteci İbrahim Okumamış'ın aracına mermi ve tehdit notu bırakıldı",
+   "dosya": "20261221-gazeteci-ibrahim-okumamisin-aracina-mermi-ve-tehdit-notu-882ec.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
