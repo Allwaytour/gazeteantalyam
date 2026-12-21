@@ -41,8 +41,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/alanya-gullerpinari-ptt-subesi-kapandi-islemler-merkeze-alindi
 bekleme:
   ilk: '2026-12-21T19:34:57+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T21:34:57+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T01:34:57+03:00'
   brief:
     ana_konu: Alanya'da bir PTT şubesinin kapanması ve hizmetin Pttmatik üzerinden devam etmesi.
     olmasi_gereken:

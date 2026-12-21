@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/kemer/kemer-merkez-ilkokulunda-kermes-heyecani/391904
 bekleme:
   ilk: '2026-12-21T15:35:20+03:00'
-  deneme: 1
-  sonraki: '2026-12-21T21:35:20+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T03:35:20+03:00'
   brief:
     ana_konu: Kemer Merkez İlkokulu'nda düzenlenen kermes etkinliği
     olmasi_gereken:
@@ -67,7 +67,7 @@ bekleme:
     - okul kermesi
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797855212
 ---
 Kemer Merkez İlkokulu, okul bahçesinde renkli anlara sahne olan geleneksel bir kermese ev sahipliği yaptı. Öğretmenler ile öğrencilerin yoğun katılım gösterdiği etkinlikte, okul bahçesinde kurulan stantlar katılımcılardan ilgi gördü. Kermes kapsamında hazırlanan çeşitli etkinlikler sayesinde öğrenciler keyifli vakit geçirirken, okul bahçesinde neşeli anlar yaşandı.
