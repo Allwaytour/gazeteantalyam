@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T15:12:06+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-11T15:42:11+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6977,51 +6962,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-21T13:32:36+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T18:01:55+03:00",
-   "baslik": "Rus avukat Antalya Barosu korosunda solist olarak sahneye çıktı",
-   "dosya": "20261218-rus-avukat-antalya-barosu-korosunda-solist-olarak-sahneye-35875.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:57)"
-  },
-  {
-   "tarih": "2026-12-18T18:30:46+03:00",
-   "baslik": "Antalya merkezli Tahtakale Spot İngiltere pazarında",
-   "kaynak": "Haber Antalya",
-   "kaynak_url": "https://www.haberantalya.com/antalyadan-londraya-perakende-cikarmasi-tahtakale-spot-buyuyor/535272",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
-   },
-   "dosya": "karantina/haber/20261218-antalya-merkezli-tahtakale-spot-ingiltere-pazarinda-9746f.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-18T18:30:54+03:00",
-   "baslik": "Antalya 3. İdare Mahkemesi'nden eğitimciye verilen cezaya iptal kararı",
-   "dosya": "20261218-antalya-3-idare-mahkemesinden-egitimciye-verilen-cezaya-e13fd.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:29)"
-  },
-  {
-   "tarih": "2026-12-18T18:30:54+03:00",
-   "baslik": "Antalya'da verilen disiplin cezası mahkeme tarafından iptal edildi",
-   "dosya": "20261218-antalyada-verilen-disiplin-cezasi-mahkeme-tarafindan-iptal-bceb4.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:30)"
-  },
   {
    "tarih": "2026-12-18T18:30:54+03:00",
    "baslik": "Döşemealtı Belediyesi ihale soruşturmasında 4 tutuklama",
@@ -12327,6 +12285,97 @@
    },
    "dosya": "karantina/haber/20261221-antalyada-ilk-kez-bruckner-senfonisi-seslendirildi-18923.md",
    "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-21T13:32:51+03:00",
+   "baslik": "Antalya'da kadın personel deniz tabanında temizlik yaptı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-12-kadin-denizin-10-metre-derinliginde-temizlik-yapti/391895",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "spot: Belediyesinde → Belediyesi'nde",
+     "metin: Belediyesinin → Belediyesi'nin"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-antalyada-kadin-personel-deniz-tabaninda-temizlik-yapti-98345.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "ff5c2c81c2088b77",
+    "puan": 7,
+    "gerekce": "Deniz tabanında detaylı bir dalış anını gösterdiği için haberin atmosferine oldukça yakın ve uyumlu.",
+    "gorunen": "Mercan kayalıkları arasında dalış yapan bir dalgıç ve palyaço balıkları",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T13:35:27+03:00",
+   "baslik": "Cumhuriyet Meydanı gösteri havuzu yenilenen yüzüyle açılışa hazırlanıyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/yikimindan-sonra-yeniden-yapildi-cumhuriyet-meydani-havuzu-acilisa-hazirlaniyor/391894",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-cumhuriyet-meydani-gosteri-havuzu-yenilenen-yuzuyle-acilisa-67bec.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 11 column 7 (char 186)"
+   }
+  },
+  {
+   "tarih": "2026-12-21T13:37:13+03:00",
+   "baslik": "Gazeteci İbrahim Okumamış'ın aracına mermi ve tehdit notu bırakıldı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/gazeteci-ibrahim-okumamisa-tehdit-aracina-mermi-birakildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "baslik: kesme işareti tek karaktere indirildi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-gazeteci-ibrahim-okumamisin-aracina-mermi-ve-tehdit-notu-882ec.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-21T13:38:02+03:00",
+   "baslik": "Antalya için iki kademeli destinasyon yönetimi modeli önerisi",
+   "kaynak": "Turizm Gazetesi",
+   "kaynak_url": "https://www.turizmgazetesi.com/haber/nizamettin-sen-den-antalya-icin-bolgesel-destinasyon-yonetimi-onerisi-antalya-kendi-turizmini-yonetebilmeli/96351",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-antalya-icin-iki-kademeli-destinasyon-yonetimi-modeli-baf94.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "388568203bdb0a1f",
+    "puan": 7,
+    "gerekce": "Toplantı ve sunum ortamını yansıtıyor, turizm modeli haberine genel olarak uygun.",
+    "gorunen": "Ofiste beyaz tahta üzerinde planlama yapan iş insanları.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
   }
  ]
 }
