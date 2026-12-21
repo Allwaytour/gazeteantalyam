@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T10:11:31+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 5,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-11T10:41:45+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6983,60 +6970,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.5,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-21T08:32:18+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T13:58:01+03:00",
-   "baslik": "Rus avukat Antalya Barosu korosunda solist olarak sahneye çıktı",
-   "dosya": "20261218-rus-avukat-antalya-barosu-korosunda-solist-olarak-sahneye-35875.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:57)"
-  },
-  {
-   "tarih": "2026-12-18T14:27:50+03:00",
-   "baslik": "Antalya'da emeklilerden geçim sıkıntısına karşı eylem",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/emekliler-eylem-yapti-1",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261218-antalyada-emeklilerden-gecim-sikintisina-karsi-eylem-00903.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-18T14:29:46+03:00",
-   "baslik": "Antalya turizminde yeni otel yerine verimlilik ve sürdürülebilirlik vurgusu",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/yeni-otel-yerine-verimlilik-vurgusu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261218-antalya-turizminde-yeni-otel-yerine-verimlilik-ve-d62b5.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "aa9cff6e5998a00b",
-    "puan": 8,
-    "gerekce": "Akdeniz iklimine ve turistik tesis görünümüne son derece uygun, haberi başarıyla destekliyor.",
-    "gorunen": "Sarı cepheli lüks tatil köyü binası, palmiye ağaçları ve önünde park etmiş bisiklet.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-18T14:32:01+03:00",
    "baslik": "Antalyasporlu Samet Karakoç eski takımına karşı sahaya çıkıyor",
@@ -12322,6 +12271,41 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-21T08:33:06+03:00",
+   "baslik": "Antalyasporlu futbolculardan minik taraftara doğum günü sürprizi",
+   "kaynak": "Antalya Son Haber",
+   "kaynak_url": "https://www.antalyasonhaber.com/antalyasporlu-futbolcu-dogukan-sinik-ve-cengiz-demirden-minik-taraftara-kutlama-254995h.htm",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-antalyasporlu-futbolculardan-minik-taraftara-dogum-gunu-940b8.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-21T08:33:24+03:00",
+   "baslik": "Antalya Arkeoloji Müzesi'nin açılış tarihi 2027 yılına ertelendi",
+   "dosya": "20261220-antalya-arkeoloji-muzesinin-acilis-tarihi-2027-yilina-d9e38.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-21T08:33:24+03:00",
+   "baslik": "Antalyaspor'da mali kriz: Oyuncuların geleceği belirsiz",
+   "dosya": "20261221-antalyasporda-mali-kriz-oyuncularin-gelecegi-belirsiz-d5458.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 12:32)"
   }
  ]
 }
