@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/akdeniz-universitesinin-bicak-kutuphanesi-belgeseline-italyadan-kulturel-miras-odulu
 bekleme:
   ilk: '2026-12-21T04:32:22+03:00'
-  deneme: 1
-  sonraki: '2026-12-21T10:32:22+03:00'
+  deneme: 2
+  sonraki: '2026-12-21T16:32:22+03:00'
   brief:
     ana_konu: Akdeniz Üniversitesi öğrencilerinin hazırladığı belgeselin İtalya'dan ödül alması.
     olmasi_gereken:

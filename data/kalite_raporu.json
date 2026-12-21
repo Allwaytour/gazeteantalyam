@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T11:41:55+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.67,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-11T12:12:00+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6978,52 +6963,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-21T10:32:31+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T15:19:27+03:00",
-   "baslik": "Antalya AK Parti'de hareketli günler",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/ak-partide-hareketli-gunler-ak-parti-antalyada-degisime-mi-gidiyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261218-antalya-ak-partide-hareketli-gunler-0a82c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "86c21fb08d940e0a",
-    "puan": 9,
-    "gerekce": "AK Parti ve siyaset temasına uygun lider görseli, haberle doğrudan örtüşüyor.",
-    "gorunen": "Türk bayrağı motifli arka plan önünde el kaldıran siyasetçi",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-18T15:20:04+03:00",
-   "baslik": "Antalya'da belediye başkanlarından parti değişimi iddialarına yanıt",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/iki-belediye-baskanindan-ak-partiye-gecis-iddialarina-yanit",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261218-antalyada-belediye-baskanlarindan-parti-degisimi-iddialarina-0f03a.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-18T15:21:29+03:00",
    "baslik": "Antalya'da emekli askerin hesabından bilgisi dışında harcama yapıldı",
@@ -12296,6 +12251,22 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-21T10:32:51+03:00",
+   "baslik": "Antalya temsilcileri voleybol liginde kritik maçları geride bıraktı",
+   "dosya": "20261220-antalya-temsilcileri-voleybol-liginde-kritik-maclari-geride-d0384.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-21T10:32:51+03:00",
+   "baslik": "Akdeniz Üniversitesinin bıçak belgeseline İtalya'dan ödül",
+   "dosya": "20261221-akdeniz-universitesinin-bicak-belgeseline-italyadan-odul-35186.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 16:32)"
   }
  ]
 }
