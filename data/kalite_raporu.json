@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T10:41:45+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-11T11:11:44+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -6983,41 +6970,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-21T09:02:20+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T14:32:01+03:00",
-   "baslik": "Antalyasporlu Samet Karakoç eski takımına karşı sahaya çıkıyor",
-   "dosya": "20261218-antalyasporlu-samet-karakoc-eski-takimina-karsi-sahaya-fd2c7.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:26)"
-  },
-  {
-   "tarih": "2026-12-18T14:57:07+03:00",
-   "baslik": "1207 Antalyaspor deplasmanda puan arayacak",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/1207-antalyaspor-fenerbahce-deplasmaninda-puan-arayacak",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261218-1207-antalyaspor-deplasmanda-puan-arayacak-1afed.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "6ef001130f08e057",
-    "puan": 9,
-    "gerekce": "Kadın futbol maçını ve oyuncuları açıkça gösteriyor, habere çok uygun.",
-    "gorunen": "Yeşil sahada mücadele eden kadın futbolcular",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-18T14:57:53+03:00",
    "baslik": "TFF yöneticisi Tahir Ediz Kıray hakkında gözaltı kararı",
@@ -12306,6 +12274,33 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 12:32)"
+  },
+  {
+   "tarih": "2026-12-21T09:03:31+03:00",
+   "baslik": "Antalyaspor'un hisselerinin satılacağı iddiası gündeme geldi",
+   "kaynak": "Antalyam.com",
+   "kaynak_url": "https://antalyam.com/detay/antalyaspor-icin-satis-iddiasi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-antalyasporun-hisselerinin-satilacagi-iddiasi-gundeme-geldi-2a23a.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-21T09:03:50+03:00",
+   "baslik": "Antalya sağlık turizminde yabancı hastaların gözdesi oldu",
+   "dosya": "20261220-antalya-saglik-turizminde-yabanci-hastalarin-gozdesi-oldu-720ac.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
