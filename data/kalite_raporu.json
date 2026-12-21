@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T04:11:02+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-11T04:41:08+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6981,36 +6968,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-21T03:01:47+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T07:56:02+03:00",
-   "baslik": "Kansai Polisan Boya bayileriyle Antalya'da buluştu",
-   "dosya": "20261217-kansai-polisan-boya-bayileriyle-antalyada-bulustu-e33ba.md",
-   "deneme": 3,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-18T08:25:59+03:00",
-   "baslik": "Antalyasporlu Samet Karakoç eski takımına karşı sahaya çıkıyor",
-   "kaynak": "Batman Pusula Gazetesi",
-   "kaynak_url": "https://www.batmanpusula.com/samet-karakoc-eski-takimina-karsi-oynayacak-batman-petrolspordan-neden-ayrildi-kac-paraya-gitti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261218-antalyasporlu-samet-karakoc-eski-takimina-karsi-sahaya-fd2c7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-18T08:48:23+03:00",
    "baslik": "TFF yöneticisi Tahir Ediz Kıray hakkında gözaltı kararı",
@@ -12358,6 +12331,22 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-21T03:01:55+03:00",
+   "baslik": "Antalya Arkeoloji Müzesi'nin açılış tarihi 2027 yılına ertelendi",
+   "dosya": "20261220-antalya-arkeoloji-muzesinin-acilis-tarihi-2027-yilina-d9e38.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:32)"
+  },
+  {
+   "tarih": "2026-12-21T03:01:55+03:00",
+   "baslik": "Antalya'da genç dansçılar ormanın muhafızları için sahneye çıkıyor",
+   "dosya": "20261220-antalyada-genc-danscilar-ormanin-muhafizlari-icin-sahneye-fbb72.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
