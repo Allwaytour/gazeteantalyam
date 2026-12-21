@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T16:12:09+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-11T16:42:17+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6977,49 +6962,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.5,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-21T14:32:56+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T19:29:48+03:00",
-   "baslik": "Antalyaspor Batman'da soğuk hava ve saat şokuyla karşılaşacak",
-   "kaynak": "Batman Pusula Gazetesi",
-   "kaynak_url": "https://www.batmanpusula.com/batman-petrolspor-neden-hep-1330da-oynuyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261218-antalyaspor-batmanda-soguk-hava-ve-saat-sokuyla-karsilasacak-30d0f.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "f6af21e15826dc43",
-    "puan": 8,
-    "gerekce": "Soğuk hava ve futbol maçını simgeleyen başarılı bir illüstratif stok fotoğraf.",
-    "gorunen": "Karlı zemindeki futbol kalesi ve top",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-18T19:31:10+03:00",
-   "baslik": "Ali Adnan Kaya'dan Büşra Özdemir'in AK Parti'ye geçişine tepki",
-   "dosya": "20261218-ali-adnan-kayadan-busra-ozdemirin-ak-partiye-gecisine-tepki-acb19.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-18T19:31:10+03:00",
-   "baslik": "Antalya Emniyet Vefa ve Dayanışma Derneğinden ilk genel kurul",
-   "dosya": "20261218-antalya-emniyet-vefa-ve-dayanisma-derneginden-ilk-genel-075d4.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:28)"
-  },
   {
    "tarih": "2026-12-18T19:31:10+03:00",
    "baslik": "Antalya için mecliste 2027 yatırım ve altyapı çağrısı yapıldı",
@@ -12419,6 +12379,57 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 18:03)"
+  },
+  {
+   "tarih": "2026-12-21T14:33:27+03:00",
+   "baslik": "Antalya'da sinek tartışması: Kaya'dan Çetin'e yanıt",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/siyaset/antalyada-sinek-tartismasi-buyuyor-kayadan-cetine-yanit/391898",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-antalyada-sinek-tartismasi-kayadan-cetine-yanit-54c06.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 77 column 7 (char 2085)"
+   }
+  },
+  {
+   "tarih": "2026-12-21T14:34:37+03:00",
+   "baslik": "Serik'teki golf turnuvasında Kemer Golf Kulübü şampiyon oldu",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/12-fikret-ozturk-kulupler-arasi-golf-turnuvasi-sona-erdi-119558071",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-serikteki-golf-turnuvasinda-kemer-golf-kulubu-sampiyon-oldu-82249.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "1ede7ec1acda9862",
+    "puan": 8,
+    "gerekce": "Golf sahasını ve oyunun temel unsurlarını net bir şekilde yansıtıyor, okuru yanıltmıyor.",
+    "gorunen": "Golf sahasında deliğin hemen yanında duran top.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T14:35:01+03:00",
+   "baslik": "Antalyasporlu futbolculardan minik taraftara doğum günü sürprizi",
+   "dosya": "20261221-antalyasporlu-futbolculardan-minik-taraftara-dogum-gunu-940b8.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:33)"
   }
  ]
 }
