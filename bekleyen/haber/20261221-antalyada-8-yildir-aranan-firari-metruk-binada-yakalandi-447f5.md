@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/asayis/antalyada-8-yillik-firar-metruk-binada-son-buldu/391912
 bekleme:
   ilk: '2026-12-21T17:07:37+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T19:07:37+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T23:07:37+03:00'
   brief:
     ana_konu: Antalya'da aranan firarinin yakalanması operasyonu
     olmasi_gereken:
