@@ -40,8 +40,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/baskan-topaloglu-kermese-katildi-1
 bekleme:
   ilk: '2026-12-21T16:37:07+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T18:37:07+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T22:37:07+03:00'
   brief:
     ana_konu: Başkan Topaloğlu'nun okul bahçesindeki kermesi ziyaret etmesi
     olmasi_gereken:

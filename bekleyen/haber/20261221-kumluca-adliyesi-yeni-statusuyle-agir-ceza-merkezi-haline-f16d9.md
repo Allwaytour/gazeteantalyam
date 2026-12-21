@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/kumluca/antalya-barosu-talep-etti-kumluca-adliyesi-agir-ceza-merkezi-oldu/391881
 bekleme:
   ilk: '2026-12-21T12:03:43+03:00'
-  deneme: 1
-  sonraki: '2026-12-21T18:03:43+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T00:03:43+03:00'
   brief:
     ana_konu: Kumluca Adliyesi'nin ağır ceza merkezi olması kararı.
     olmasi_gereken:

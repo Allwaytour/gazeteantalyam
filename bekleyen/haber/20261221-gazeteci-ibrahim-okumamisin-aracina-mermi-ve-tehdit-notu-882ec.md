@@ -43,8 +43,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/gazeteci-ibrahim-okumamisa-tehdit-aracina-mermi-birakildi
 bekleme:
   ilk: '2026-12-21T13:37:22+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T15:37:22+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T19:37:22+03:00'
   brief:
     ana_konu: Gazeteciye yönelik tehdit olayının ardından polisin inceleme başlatması
     olmasi_gereken:

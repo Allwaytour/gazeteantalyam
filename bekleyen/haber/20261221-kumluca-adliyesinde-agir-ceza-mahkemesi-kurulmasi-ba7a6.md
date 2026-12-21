@@ -43,8 +43,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/baro-talep-etti-bakanlik-kabul-etti
 bekleme:
   ilk: '2026-12-21T12:36:29+03:00'
-  deneme: 1
-  sonraki: '2026-12-21T18:36:29+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T00:36:29+03:00'
   brief:
     ana_konu: Kumluca Adliyesi'nde Ağır Ceza Mahkemesi kurulması kararı alındı
     olmasi_gereken:

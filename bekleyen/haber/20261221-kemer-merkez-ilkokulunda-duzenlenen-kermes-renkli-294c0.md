@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/kemer/kemer-merkez-ilkokulunda-kermes-heyecani/391904
 bekleme:
   ilk: '2026-12-21T15:35:20+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T17:35:20+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T21:35:20+03:00'
   brief:
     ana_konu: Kemer Merkez İlkokulu'nda düzenlenen kermes etkinliği
     olmasi_gereken:
