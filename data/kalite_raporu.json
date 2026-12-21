@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T14:42:08+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-11T15:12:06+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6977,44 +6962,24 @@
    ],
    "ort_gorsel_puani": 8.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-21T13:02:51+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T17:29:46+03:00",
-   "baslik": "Antalya'da emekli askerin hesabından bilgisi dışında harcama yapıldı",
-   "dosya": "20261218-antalyada-emekli-askerin-hesabindan-bilgisi-disinda-harcama-3c4bd.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-18T17:57:15+03:00",
-   "baslik": "Saadet Partisi Antalya'dan bakım merkezleri için denetim çağrısı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/siyaset/saadet-partisi-antalyadan-bakim-merkezlerine-sert-tepki-denetim-sart/391678",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261218-saadet-partisi-antalyadan-bakim-merkezleri-icin-denetim-63827.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-18T18:01:55+03:00",
-   "baslik": "Döşemealtı Belediyesi ihale soruşturmasında 4 tutuklama",
-   "dosya": "20261218-dosemealti-belediyesi-ihale-sorusturmasinda-4-tutuklama-66ab0.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-18T18:01:55+03:00",
    "baslik": "Rus avukat Antalya Barosu korosunda solist olarak sahneye çıktı",
@@ -12298,6 +12263,70 @@
    "gorsel": {
     "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
    }
+  },
+  {
+   "tarih": "2026-12-21T13:04:38+03:00",
+   "baslik": "Antalya'daki kozmetik kongresinde atıktan değer yaratan projeye ödül",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/cope-gidecekti-zirveye-oturdu-antalyada-dev-odul",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-antalyadaki-kozmetik-kongresinde-atiktan-deger-yaratan-3336c.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "c878532bce992fa7",
+    "puan": 9,
+    "gerekce": "Haberin konusu olan lavanta ve kozmetik ham maddesini (yağını) doğrudan ve estetik biçimde gösteriyor.",
+    "gorunen": "Ahşap masa üzerinde şişelerde lavanta yağları ve taze lavanta dalları",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T13:06:55+03:00",
+   "baslik": "Ali Çandır 2026 ekonomisini değerlendirdi: Üretici kazanamadı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-uretici-2026da-neden-kazanamadi-ali-candir-2027-icin-beklentilerini-acikladi/391890",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-ali-candir-2026-ekonomisini-degerlendirdi-uretici-kazanamadi-181e3.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-21T13:09:53+03:00",
+   "baslik": "Antalya'da ilk kez Bruckner senfonisi seslendirildi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-ilk-kez-bruckner-senfonisi-seslendirildi/391879",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "spot: metin Türkçe karaktersiz"
+    ],
+    "degisiklikler": [
+     "metin: \n\n → \n\n ",
+     "metin: \n\n → \n\n "
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261221-antalyada-ilk-kez-bruckner-senfonisi-seslendirildi-18923.md",
+   "durum": "karantina"
   }
  ]
 }
