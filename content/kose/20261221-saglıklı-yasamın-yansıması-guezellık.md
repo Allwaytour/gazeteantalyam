@@ -5,6 +5,9 @@ date: 2026-12-21T11:50:00+03:00
 ozet: Güzellik, yalnızca dış görünüşten ibaret değildir. Gerçek güzellik, sağlıklı bir bedenin, dengeli bir yaşamın ve kişinin kendisine gösterdiği özenin bir yansımasıdır.
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261221-saglikli-yasamin-yansimasi-guzellik/
+aliases:
+- '/kose/20261221-saglıklı-yasamın-yansıması-guezellık/'
 ---
 
 Güzellik, yalnızca dış görünüşten ibaret değildir. Gerçek güzellik, sağlıklı bir bedenin, dengeli bir yaşamın ve kişinin kendisine gösterdiği özenin bir yansımasıdır.
