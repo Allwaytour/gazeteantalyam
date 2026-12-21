@@ -1,7 +1,7 @@
 ---
 title: Antalya Trafiği Nereye Gidiyor?
-yazar: mustafa-simsek
-date: 2026-12-20T11:58:00+03:00
+yazar: musa-simsek
+date: 2026-12-21T11:53:00+03:00
 ozet: Akşam 18.00 suları... İşten çıkmışsınız, aklınızda eve gidip bir bardak çay demlemek, biraz nefes almak var
 kaldirildi: ''
 kaldirma_nedeni: ''
