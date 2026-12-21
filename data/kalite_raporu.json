@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T08:11:31+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-11T08:41:34+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6981,80 +6968,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-21T06:31:52+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 3,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T11:26:29+03:00",
-   "baslik": "Antalya merkez ilçelerinde 135 akaryakıt istasyonu bulunuyor",
-   "dosya": "20261217-antalya-merkez-ilcelerinde-135-akaryakit-istasyonu-bulunuyor-54d86.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-18T11:26:29+03:00",
-   "baslik": "Antalya'da düzenlenecek Auto World Expo 2027 için davet çağrısı",
-   "dosya": "20261217-antalyada-duzenlenecek-auto-world-expo-2027-icin-davet-6dd43.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-18T11:57:02+03:00",
-   "baslik": "Rus avukat Antalya Barosu korosunda solist olarak sahneye çıktı",
-   "kaynak": "Son Dakika",
-   "kaynak_url": "https://www.sondakika.com/yerel/haber-antalya-barosu-korosunun-son-konserinde-rus-avukat-20538142/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261218-rus-avukat-antalya-barosu-korosunda-solist-olarak-sahneye-35875.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-18T11:57:40+03:00",
-   "baslik": "Rus hâkim Antalya'da avukat oldu, Türk sanat müziğinde solistlik yapıyor",
-   "kaynak": "İhlas Haber Ajansı",
-   "kaynak_url": "https://www.iha.com.tr/antalya-haberleri/rusyada-hakimlik-yapti-antalyada-avukat-oldu-turk-sanat-muzigine-gonul-verdi-533114682",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: hakim → hâkim",
-     "metin: hakimlik → hâkimlik",
-     "metin: saneye → sahneye"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261218-rus-hakim-antalyada-avukat-oldu-turk-sanat-muziginde-50f6a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "44e767f61ac54e7a",
-    "puan": 8,
-    "gerekce": "Haberdeki müzik korosu ve sahne ortamını açıkça gösteriyor, okuru yanıltmıyor.",
-    "gorunen": "Konser salonunda sahnedeki koroyu yöneten şef ve koro",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-18T11:58:13+03:00",
-   "baslik": "Hilmi Durgun'dan Antalya için hızlı tren ve GES yatırımı çağrısı",
-   "dosya": "20261217-hilmi-durgundan-antalya-icin-hizli-tren-ve-ges-yatirimi-dea71.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-18T12:56:49+03:00",
    "baslik": "Turizm çalışanları için kış desteği ve istihdam çağrısı",
@@ -12347,6 +12276,59 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-21T06:32:08+03:00",
+   "baslik": "Antalyaspor'da mali kriz: Oyuncuların geleceği belirsiz",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyasporda-yasanan-krizin-bilinmeyenleri-bazi-futbolcular-1-maasa-da-razi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "spot: fedakarlığa → fedakârlığa"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-antalyasporda-mali-kriz-oyuncularin-gelecegi-belirsiz-d5458.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-21T06:32:46+03:00",
+   "baslik": "Antalya ve ilçelerinde art arda küçük ölçekli depremler kaydedildi",
+   "dosya": "20261220-antalya-ve-ilcelerinde-art-arda-kucuk-olcekli-depremler-5b702.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-21T06:32:46+03:00",
+   "baslik": "İngiliz sanatçı Anne Marie Antalya'da konser verdi",
+   "dosya": "20261220-ingiliz-sanatci-anne-marie-antalyada-konser-verdi-357f2.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-21T06:32:46+03:00",
+   "baslik": "Muhammed Salah takımla çalıştı",
+   "dosya": "20261220-muhammed-salah-takimla-calisti-d1c0f.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-21T06:32:46+03:00",
+   "baslik": "Akdeniz Üniversitesinin bıçak belgeseline İtalya'dan ödül",
+   "dosya": "20261221-akdeniz-universitesinin-bicak-belgeseline-italyadan-odul-35186.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:32)"
   }
  ]
 }
