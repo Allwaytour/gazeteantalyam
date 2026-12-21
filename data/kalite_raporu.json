@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T15:42:11+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-11T16:12:09+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6977,76 +6962,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-21T14:02:53+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T18:30:54+03:00",
-   "baslik": "Döşemealtı Belediyesi ihale soruşturmasında 4 tutuklama",
-   "dosya": "20261218-dosemealti-belediyesi-ihale-sorusturmasinda-4-tutuklama-66ab0.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:30)"
-  },
-  {
-   "tarih": "2026-12-18T18:30:54+03:00",
-   "baslik": "Döşemealtı'nda kapıya çarpan motosikletin üzerindeki iki kişi yara almadı",
-   "dosya": "20261218-dosemealtinda-kapiya-carpan-motosikletin-uzerindeki-iki-kisi-fcb2b.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-18T18:59:51+03:00",
-   "baslik": "Kepez Belediyesi operasyonunda bir tahliye ve yeni gözaltı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/kepez-belediyesinde-bir-serbest-bir-gozalti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261218-kepez-belediyesi-operasyonunda-bir-tahliye-ve-yeni-gozalti-6092d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-12-18T19:02:20+03:00",
-   "baslik": "Ali Adnan Kaya'dan Büşra Özdemir'in AK Parti'ye geçişine tepki",
-   "dosya": "20261218-ali-adnan-kayadan-busra-ozdemirin-ak-partiye-gecisine-tepki-acb19.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-18T19:02:20+03:00",
-   "baslik": "Döşemealtı'nda kapıya çarpan motosikletin üzerindeki iki kişi yara almadı",
-   "dosya": "20261218-dosemealtinda-kapiya-carpan-motosikletin-uzerindeki-iki-kisi-fcb2b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:28)"
-  },
-  {
-   "tarih": "2026-12-18T19:02:20+03:00",
-   "baslik": "Manavgat'ta olta balıkçısının yakaladığı köpek balığı yeniden denizde",
-   "dosya": "20261218-manavgatta-olta-balikcisinin-yakaladigi-kopek-baligi-yeniden-2969c.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-18T19:02:20+03:00",
-   "baslik": "Millî takım yüzme seçmeleri Antalya'da başladı",
-   "dosya": "20261218-milli-takim-yuzme-secmeleri-antalyada-basladi-b3e7a.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-18T19:29:48+03:00",
    "baslik": "Antalyaspor Batman'da soğuk hava ve saat şokuyla karşılaşacak",
@@ -12376,6 +12309,116 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-21T14:03:17+03:00",
+   "baslik": "Antalya'da hayvanseverlerden şeffaflık ve denetim çağrısı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/hayvanseverler-seffaflik-istiyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-antalyada-hayvanseverlerden-seffaflik-ve-denetim-cagrisi-6c2cc.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "37e4b91dee7d9fe4",
+    "puan": 7,
+    "gerekce": "Hayvan barınakları ve sokak hayvanlarının durumu haberinin içeriğini ve taleplerini başarılı şekilde destekliyor.",
+    "gorunen": "Tel örgü arkasından bakan hüzünlü yüz ifadeli bir köpek.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T14:06:16+03:00",
+   "baslik": "Antalyalı hakem Batuhan Kolak FIFA kokartı sahibi oldu",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyali-hakem-batuhan-kolaka-fifa-kokarti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-antalyali-hakem-batuhan-kolak-fifa-kokarti-sahibi-oldu-7d63f.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-21T14:07:00+03:00",
+   "baslik": "Aliye Coşar'dan COP31 ve iklim politikaları eleştirisi",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/yeni-partili-cosar-cop31-sponsorlari-uzerinden-iktidara-yuklendi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261221-aliye-cosardan-cop31-ve-iklim-politikalari-elestirisi-2e8a8.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-21T14:07:29+03:00",
+   "baslik": "Antalya'da otobüs ve tramvaylarda ücretsiz aktarma kuralları açıklandı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-otobus-ve-tramvaylarda-ucretsiz-aktarma-donemi-hatirlatmasi/391897",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-antalyada-otobus-ve-tramvaylarda-ucretsiz-aktarma-kurallari-06d0b.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "d109da47f26c8f74",
+    "puan": 10,
+    "gerekce": "Antalya'daki nostaljik tramvayı ve şehir dokusunu birebir gösteren kusursuz bir haber görseli.",
+    "gorunen": "Antalya'da caddede ilerleyen mavi nostaljik tramvay ve palmiye ağaçları.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T14:07:49+03:00",
+   "baslik": "Antalya'nın da aralarında olduğu 22 ilde uyuşturucu operasyonu",
+   "dosya": "20261221-antalyanin-da-aralarinda-oldugu-22-ilde-uyusturucu-c1031.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 18:03)"
+  },
+  {
+   "tarih": "2026-12-21T14:07:49+03:00",
+   "baslik": "Batı Akdeniz'de ihracat buluşmaları: Hedef 2026'da 3 milyar dolar",
+   "dosya": "20261221-bati-akdenizde-ihracat-bulusmalari-hedef-2026da-3-milyar-24e4a.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 18:03)"
+  },
+  {
+   "tarih": "2026-12-21T14:07:49+03:00",
+   "baslik": "Kumluca Adliyesi yeni statüsüyle ağır ceza merkezi haline geldi",
+   "dosya": "20261221-kumluca-adliyesi-yeni-statusuyle-agir-ceza-merkezi-haline-f16d9.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 18:03)"
   }
  ]
 }

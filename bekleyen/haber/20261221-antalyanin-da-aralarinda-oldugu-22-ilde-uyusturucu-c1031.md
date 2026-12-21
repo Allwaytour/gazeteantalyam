@@ -41,8 +41,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/jandarmadan-22-ilde-uyusturucu-operasyonu-137-tutuklama
 bekleme:
   ilk: '2026-12-21T12:03:26+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T14:03:26+03:00'
+  deneme: 1
+  sonraki: '2026-12-21T18:03:26+03:00'
   brief:
     ana_konu: Jandarmanın düzenlediği uyuşturucu operasyonu
     olmasi_gereken:
