@@ -43,8 +43,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/babasini-olduren-sizofreni-hastasi-icin-yeniden-akil-sagligi-raporu-alinacak-119558350
 bekleme:
   ilk: '2026-12-21T17:36:32+03:00'
-  deneme: 1
-  sonraki: '2026-12-21T23:36:32+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T05:36:32+03:00'
   brief:
     ana_konu: Kemer'deki cinayet davasında sanık için yeniden adli tıp raporu istenmesi
     olmasi_gereken:
