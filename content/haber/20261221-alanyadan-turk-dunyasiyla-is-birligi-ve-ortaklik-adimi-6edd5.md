@@ -2,8 +2,6 @@
 title: Alanya'dan Türk dünyasıyla iş birliği ve ortaklık adımı
 date: '2026-12-21T17:55:00+03:00'
 ozet: Alanya'da düzenlenen toplantıda Türk dünyasıyla ilişkilerin geliştirilmesi ve kurumlar arası iş birliği imkanları ele alındı.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler:
@@ -17,24 +15,31 @@ gorsel_sinif: protokol
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: gercek
 gorsel_secim:
-  tur: kategori
+  tur: gercek
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Alanya Hükümet Konağı önünde bir araya gelen protokol üyeleri.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 10/10: Haberin gerçekleştiği mekânı ve katılımcıları doğrudan gösteren, kurum tarafından sağlanan güncel ve uygun bir görsel.'
+  surum: b2
   konu_imza: 91eb32773bef
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/kurum/777ef6a7a1592119.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 10
+    esik: 7
+    gerekce: Haberin gerçekleştiği mekânı ve katılımcıları doğrudan gösteren, kurum tarafından sağlanan güncel ve uygun bir görsel.
+    tarih: '2026-12-21T20:39:05+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -42,32 +47,9 @@ otomatik: true
 yz: true
 kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyadan-turk-dunyasina-is-birligi-adimi
-bekleme:
-  ilk: '2026-12-21T18:35:43+03:00'
-  deneme: 0
-  sonraki: '2026-12-21T20:35:43+03:00'
-  brief:
-    ana_konu: Alanya'da Türk dünyası iş birliği programı toplantısı gerçekleştirildi.
-    olmasi_gereken:
-    - toplantı masası
-    - katılımcılar
-    - konferans salonu
-    varliklar:
-    - ad: Alanya Kaymakamlığı
-      tur: kurum
-    kacinilacaklar:
-    - spor salonu
-    - sokak
-    sorgular_en:
-    - official meeting table
-    - delegation conference room
-    sorgular_tr:
-    - protokol toplantısı
-    - kurum toplantısı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797864900
+gorsel: /images/kurum/777ef6a7a1592119.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Alanya Kaymakamlığı öncülüğünde hazırlanan Alanya-Türk Dünyası İş Birliği Programı kapsamında geniş katılımlı bir toplantı gerçekleştirildi. Toplantıya Alanya Belediye Başkanı Osman Tarık Özçelik, Alanya Üniversitesi Rektörü Prof. Dr. Turan Sağer, Alanya Alaaddin Keykubat Üniversitesi Rektör Yardımcısı Prof. Dr. Mehmet Kılıç, Alanya Ticaret ve Sanayi Odası Başkanı Mustafa Tuna, Alanya Turistik İşletmeciler Derneği Başkanı Cem Özcan, Alanya Ziraat Odası Başkanı Tahir Göktepe, Kaymakamlık Proje Koordinatörü Erhan Torun ve Yeni Alanyalılar Platformu Başkanı Yasin Kınay katılım sağladı. Türk Devletleri Teşkilatı Genel Sekreter Yardımcısı Dr. Ömer Kocaman ise oturuma video konferans aracılığıyla iştirak etti.
 

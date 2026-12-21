@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/siyaset/antalyada-sinek-tartismasi-buyuyor-kayadan-cetine-yanit/391898
 bekleme:
   ilk: '2026-12-21T14:33:54+03:00'
-  deneme: 1
-  sonraki: '2026-12-21T20:33:54+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T02:33:54+03:00'
   brief:
     ana_konu: Antalya'da siyasi parti temsilcilerinin sivrisinek sorunu üzerine yaptığı tartışma.
     olmasi_gereken:

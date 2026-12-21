@@ -42,8 +42,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/antalyali-hakem-batuhan-kolaka-fifa-kokarti
 bekleme:
   ilk: '2026-12-21T14:06:48+03:00'
-  deneme: 1
-  sonraki: '2026-12-21T20:06:48+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T02:06:48+03:00'
   brief:
     ana_konu: Antalyalı hakem Batuhan Kolak'ın FIFA kokartı alması ve Antalya'nın uluslararası hakemleri
     olmasi_gereken:
