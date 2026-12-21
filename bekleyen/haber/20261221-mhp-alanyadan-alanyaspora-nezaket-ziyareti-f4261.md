@@ -44,8 +44,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/mhp-alanyadan-alanyaspora-nezaket-ziyareti
 bekleme:
   ilk: '2026-12-21T20:05:42+03:00'
-  deneme: 1
-  sonraki: '2026-12-22T02:05:42+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T08:05:42+03:00'
   brief:
     ana_konu: MHP Alanya İlçe Başkanı'nın Alanyaspor Kulübü'ne yaptığı ziyaret
     olmasi_gereken:

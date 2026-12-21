@@ -43,8 +43,8 @@ kaynak: Avrupa Gazete
 kaynak_url: https://www.avrupagazete.co.uk/manavgat-belediye-baskan-vekili-av-mehmet-cicek-yalnizca-aralik-ayina-ait-evsel-kati-atik-bedeli-tahsil-edilecek
 bekleme:
   ilk: '2026-12-21T20:07:27+03:00'
-  deneme: 1
-  sonraki: '2026-12-22T02:07:27+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T08:07:27+03:00'
   brief:
     ana_konu: Manavgat Belediyesi'nin evsel katı atık bedeli düzenlemesi açıklaması
     olmasi_gereken:
