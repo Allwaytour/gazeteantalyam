@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-11T12:42:05+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-11T13:12:10+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6976,105 +6961,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-21T11:32:30+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 4,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 3,
+    "kurum": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-18T15:31:34+03:00",
-   "baslik": "Antalya için mecliste 2027 yatırım ve altyapı çağrısı yapıldı",
-   "dosya": "20261218-antalya-icin-mecliste-2027-yatirim-ve-altyapi-cagrisi-b765b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:27)"
-  },
-  {
-   "tarih": "2026-12-18T15:31:34+03:00",
-   "baslik": "Korkuteli'nde öğrenci taşıma ihalesi yapılacak",
-   "dosya": "20261218-korkutelinde-ogrenci-tasima-ihalesi-yapilacak-5545e.md",
-   "deneme": 3,
-   "sonuc": "seçildi (9/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-18T15:56:49+03:00",
-   "baslik": "Muratpaşa yeni yıl çarşısı renkli etkinliklerle devam ediyor",
-   "kaynak": "www.antalyabihaber.com",
-   "kaynak_url": "https://www.antalyabihaber.com/muratpasa-yeni-yil-carsisinda-renkli-etkinlikler",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Yeni → yeni",
-     "baslik: Yıl → yıl",
-     "baslik: Çarşısı → çarşısı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261218-muratpasa-yeni-yil-carsisi-renkli-etkinliklerle-devam-ediyor-f76a3.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "9fa9441ef4756e6e",
-    "puan": 10,
-    "gerekce": "Muratpaşa'daki gerçek etkinlikten çekilmiş, yılbaşı süslemeleri, stantlar ve ziyaretçileri eksiksiz gösteren resmi haber fotoğrafı.",
-    "gorunen": "Yeni yıl çarşısında masa başında etkinlik yapan çocuklar ve aileler",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-18T15:57:14+03:00",
-   "baslik": "Belek'te Fikret Öztürk Kulüpler Arası Golf Turnuvası başladı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/fikret-ozturk-kulupler-arasi-golf-turnuvasi-basladi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261218-belekte-fikret-ozturk-kulupler-arasi-golf-turnuvasi-basladi-8dc6a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "6ac16be97b33a93d",
-    "puan": 8,
-    "gerekce": "Golf turnuvası haberi için uygun, delik ve topu net şekilde gösteren başarılı bir stok fotoğraf.",
-    "gorunen": "Golf sahasında delik kenarında duran golf topu ve bayrak direği",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-18T15:57:44+03:00",
-   "baslik": "Milletvekili Erdem'den geçim uyarısı: Asgari ücret 50 bin 500 TL olmalı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/mustafa-erdemden-gecim-uyarisi-2027de-asgari-ucret-50-bin-500-tl-olmali/391650",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: YENİ → Yeni",
-     "metin: YENİ → Yeni",
-     "etiket: YENİ Parti → Yeni Parti"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261218-milletvekili-erdemden-gecim-uyarisi-asgari-ucret-50-bin-500-326fc.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "048fcbd19b16cbfd",
-    "puan": 9,
-    "gerekce": "Brief'te istenen Türk Lirası banknotları kriterini birebir ve net bir şekilde karşılıyor.",
-    "gorunen": "Yakın plan çekilmiş yirmilik Türk lirası banknotları.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-18T15:58:06+03:00",
    "baslik": "Antalya Orman Bölge Müdürü Kayıran'dan Manavgat'taki çalışmalara inceleme",
@@ -12245,6 +12150,110 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 15:03)"
+  },
+  {
+   "tarih": "2026-12-21T11:32:53+03:00",
+   "baslik": "Demre'deki Simena Antik Kenti'nde bulunan tarihi mezarlar çöple doldu",
+   "kaynak": "Sözcü Gazetesi",
+   "kaynak_url": "https://www.sozcu.com.tr/antalya-da-utandiran-manzara-2-bin-400-yillik-tarihe-buyuk-saygisizlik-p392413?utm_source=haberdetay_1&utm_medium=free&utm_campaign=oneriHaber",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-demredeki-simena-antik-kentinde-bulunan-tarihi-mezarlar-c3c3a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "fbd491f26a07225c",
+    "puan": 9,
+    "gerekce": "Haberin konusu olan Simena Antik Kenti'ndeki lahit kalıntılarını ve tarihi yapıyı doğrudan göstermektedir.",
+    "gorunen": "Simena antik kalıntıları ve lahit kabartmaları",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T11:33:58+03:00",
+   "baslik": "Muratpaşa'daki yeni yıl çarşısında vatandaşlarla bir araya gelen Başkan Uysal'dan kutlama mesajı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/baskan-uysal-2027nin-muhtesem-bir-yil-olmasini-diliyorum-119557872",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-muratpasadaki-yeni-yil-carsisinda-vatandaslarla-bir-araya-bcb59.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "4143ccb69cec1e52",
+    "puan": 10,
+    "gerekce": "Haberde adı geçen Başkan Ümit Uysal'ı doğrudan ve güncel olarak gösteriyor.",
+    "gorunen": "Başkan Ümit Uysal sahne üzerinde çiçek takdimi sırasında gülümserken görünüyor.",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T11:34:35+03:00",
+   "baslik": "Kepez Belediye Başkanı Mesut Kocagöz'e sosyal belediyecilik ödülü",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/kepez-belediye-baskani-mesut-kocagoze-belediyecilik-odulu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-kepez-belediye-baskani-mesut-kocagoze-sosyal-belediyecilik-3d455.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "024a4689490e3c45",
+    "puan": 7,
+    "gerekce": "Ödül töreni haberini doğrudan simgeleyen genel ödül heykelleri görselidir.",
+    "gorunen": "Parlak altın rengi ödül heykelleri",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T11:34:53+03:00",
+   "baslik": "Çin heyetinden Antalya'da narenciye ve paketleme tesisi incelemesi",
+   "kaynak": "Ekonomi Gazetesi",
+   "kaynak_url": "https://www.ekonomigazetesi.com/sehirler/cine-portakal-ve-narenciye-ihracat-umudu-94913",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261221-cin-heyetinden-antalyada-narenciye-ve-paketleme-tesisi-807ad.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "d2c8b4ff5725a5e6",
+    "puan": 8,
+    "gerekce": "Meyve paketleme tesisi ve bant üzerinde meyve ayıklama sürecini net bir şekilde gösteriyor, habere çok uygun.",
+    "gorunen": "Bir meyve işleme ve paketleme tesisinde çalışan işçi ve konveyör bantta taşınan meyveler",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-21T11:35:52+03:00",
+   "baslik": "Antalya'nın üçüncü lig takımları ilk yarıyı yükselişle tamamladı",
+   "dosya": "20261220-antalyanin-ucuncu-lig-takimlari-ilk-yariyi-yukselisle-32bda.md",
+   "deneme": 3,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "iptal"
   }
  ]
 }
