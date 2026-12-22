@@ -44,8 +44,8 @@ kaynak: Akdeniz Gazetesi
 kaynak_url: https://www.akdenizgazetesi.com/antalyada-gazeteciye-mermili-tehdit-girisimine-sorusturma
 bekleme:
   ilk: '2026-12-21T22:04:28+03:00'
-  deneme: 1
-  sonraki: '2026-12-22T04:04:28+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T10:04:28+03:00'
   brief:
     ana_konu: Gazeteciye yönelik tehdit girişimi sonrası polis incelemesi
     olmasi_gereken:
