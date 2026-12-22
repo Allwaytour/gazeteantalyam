@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T15:14:08+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-12T15:44:13+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6969,28 +6956,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-22T12:35:48+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-19T23:29:40+03:00",
-   "baslik": "Yarım asırlık tecrübe: Gaziantep Restaurant'ın sahibi Atanur Yılmaz",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/patron-is-basinda",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261219-yarim-asirlik-tecrube-gaziantep-restaurantin-sahibi-atanur-7fd13.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
-   }
-  },
   {
    "tarih": "2026-12-19T23:29:49+03:00",
    "baslik": "Antalya'da doktor kardeşin şehit annesine yazdığı not duygulandırdı",
@@ -12281,6 +12262,24 @@
     "taninir_yuz": false,
     "cekim_yili": ""
    }
+  },
+  {
+   "tarih": "2026-12-22T12:37:42+03:00",
+   "baslik": "Antalya'da devam eden TOKİ inşaatı tepki çekiyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/davalar-surerken-tokide-katlar-yukseliyor-karancidan-kamu-zarari-sorusu/391970",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261222-antalyada-devam-eden-toki-insaati-tepki-cekiyor-18428.md",
+   "durum": "karantina"
   }
  ]
 }
