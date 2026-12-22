@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T23:14:33+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-12T23:44:36+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6970,65 +6957,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-22T20:36:08+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-20T16:01:45+03:00",
-   "baslik": "Serik'te üç katlı binada çıkan yangın söndürüldü",
-   "dosya": "20261220-serikte-uc-katli-binada-cikan-yangin-sonduruldu-79e69.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:41)"
-  },
-  {
-   "tarih": "2026-12-20T16:31:17+03:00",
-   "baslik": "Manavgat'ta çocuklar için atölye etkinlikleri başlıyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/manavgat/manavgatta-cocuklara-ozel-workshop-etkinlikleri-basliyor-ucreti-belli-oldu/391829",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-manavgatta-cocuklar-icin-atolye-etkinlikleri-basliyor-8a332.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "fadc6669556fa075",
-    "puan": 8,
-    "gerekce": "Çocuk ve boyama etkinliğini doğrudan yansıtıyor, haberi başarıyla destekliyor.",
-    "gorunen": "Masada resim kağıdına kalemle boyama yapan bir çocuğun eli",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T16:31:59+03:00",
-   "baslik": "İletişim Başkanı Duran'dan şehit Piyade Er Topuz için taziye mesajı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/iletisim-baskani-durandan-sehidimiz-icin-taziye-mesaji",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-iletisim-baskani-durandan-sehit-piyade-er-topuz-icin-taziye-c6297.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "7196a0f4fae92666",
-    "puan": 8,
-    "gerekce": "Şehit taziye mesajı için uygun ve estetik bir Türk bayrağı görseli.",
-    "gorunen": "Dalgalanan saten Türk bayrağı.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-20T16:32:24+03:00",
    "baslik": "Suriye askeri kick boks takımı Antalya'daki şampiyonada 11 madalya kazandı",
@@ -12316,6 +12260,41 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 02:07)"
+  },
+  {
+   "tarih": "2026-12-22T20:36:41+03:00",
+   "baslik": "Alanya yabancıya konut satışında Türkiye birincisi oldu",
+   "kaynak": "Manşet Alanya",
+   "kaynak_url": "https://www.mansetalanya.com/konutun-pasaportu-sorulsa-cevap-alanya",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-alanya-yabanciya-konut-satisinda-turkiye-birincisi-oldu-47686.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "seçilen görsel indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g40da6b6ce2af6e9928a7f8207b5eb73385ba51e73c7bbc6d8e5c69b3f9006ac1482300fefe49639726695865c066795784ace"
+   }
+  },
+  {
+   "tarih": "2026-12-22T20:36:57+03:00",
+   "baslik": "Alanya muhtarlarından Ankara çıkarması: Talepler iletildi",
+   "dosya": "20261222-alanya-muhtarlarindan-ankara-cikarmasi-talepler-iletildi-1c752.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:08)"
+  },
+  {
+   "tarih": "2026-12-22T20:36:57+03:00",
+   "baslik": "Serik'te mühürlenen apartmanda yaşayan 8 aile çadırda nöbet tutuyor",
+   "dosya": "20261222-serikte-muhurlenen-apartmanda-yasayan-8-aile-cadirda-nobet-c1f36.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 02:36)"
   }
  ]
 }

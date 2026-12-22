@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/serik/serikte-muhurlu-binanin-bahcesinde-cadir-nobeti-olmemizi-mi-bekliyorlar/391985
 bekleme:
   ilk: '2026-12-22T14:36:26+03:00'
-  deneme: 1
-  sonraki: '2026-12-22T20:36:26+03:00'
+  deneme: 2
+  sonraki: '2026-12-23T02:36:26+03:00'
   brief:
     ana_konu: Serik'te zemin kayması nedeniyle mühürlenen apartmanda yaşayan vatandaşların çadırda nöbet tutması
     olmasi_gereken:

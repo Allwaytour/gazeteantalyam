@@ -44,8 +44,8 @@ kaynak: www.mansetalanya.com
 kaynak_url: https://www.mansetalanya.com/ankarada-alanya-mesaisi-muhtarlar-talepleri-siraladi-simdi-gozler-cozumde
 bekleme:
   ilk: '2026-12-22T18:08:50+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T20:08:50+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T00:08:50+03:00'
   brief:
     ana_konu: Alanyalı muhtarlar ve AK Parti Alanya İlçe Başkanlığı'nın Ankara'daki temasları
     olmasi_gereken:
