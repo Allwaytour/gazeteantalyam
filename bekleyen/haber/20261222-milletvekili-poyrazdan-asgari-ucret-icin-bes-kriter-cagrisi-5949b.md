@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/milletvekili-poyrazdan-asgari-ucret-icin-5-kriter-cagrisi
 bekleme:
   ilk: '2026-12-22T20:07:03+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T22:07:03+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T02:07:03+03:00'
   brief:
     ana_konu: İYİ Parti Milletvekili Uğur Poyraz'ın Meclis'teki basın açıklaması.
     olmasi_gereken:
