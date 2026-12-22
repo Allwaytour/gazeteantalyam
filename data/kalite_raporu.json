@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T14:43:54+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 4,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 4
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.25,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-12T15:14:08+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6969,33 +6954,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-22T12:05:31+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-19T22:59:52+03:00",
-   "baslik": "Antalya'daki otellerin ilave yatak kapasitesine katılım payı geliyor",
-   "dosya": "20261219-antalyadaki-otellerin-ilave-yatak-kapasitesine-katilim-payi-c8ea7.md",
-   "deneme": 2,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-19T22:59:52+03:00",
-   "baslik": "Çorum FK devre arası kampı için Antalya'yı seçecek",
-   "dosya": "20261219-corum-fk-devre-arasi-kampi-icin-antalyayi-sececek-a2299.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 18 column 7 (char 409)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-19T22:59:52+03:00",
-   "baslik": "Manavgat'taki 5 yıldızlı otel kapasitesini artırmak için harekete geçti",
-   "dosya": "20261219-manavgattaki-5-yildizli-otel-kapasitesini-artirmak-icin-d92e5.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:59)"
-  },
   {
    "tarih": "2026-12-19T23:29:40+03:00",
    "baslik": "Yarım asırlık tecrübe: Gaziantep Restaurant'ın sahibi Atanur Yılmaz",
@@ -12235,6 +12211,73 @@
     "puan": 7,
     "gerekce": "Yılbaşı çarşısı konseptini ve dekorasyonunu net bir şekilde gösteriyor, açık hava etkinlik alanına uygun.",
     "gorunen": "Işıklandırmalı ahşap yılbaşı çarşısı kulübesi ve atlıkarınca",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T12:06:01+03:00",
+   "baslik": "Manavgat'ta kardeşinin otomobilini kundaklayan şüpheli tutuklandı",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/antalya-da-pes-dedirten-olay-kardesinin-otomobilini-yakti/579721/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-manavgatta-kardesinin-otomobilini-kundaklayan-supheli-78379.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "58f8c1e8aa9ceb66",
+    "puan": 7,
+    "gerekce": "Haberde geçen yanmış araç konusunu doğrudan ve net şekilde temsil eder, okuru yanıltmaz.",
+    "gorunen": "Çimenlik alanda park halinde yanmış otomobil enkazı",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T12:06:21+03:00",
+   "baslik": "Emlak sektöründe yeni dönem: Tek yetkili ofis modeli gündemde",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/emlak-sektorunde-kurallar-degisiyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-emlak-sektorunde-yeni-donem-tek-yetkili-ofis-modeli-gundemde-cb7af.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-22T12:10:31+03:00",
+   "baslik": "Antalya seralarından dünyaya yılbaşı çiçeği ihracatı",
+   "kaynak": "Sözcü Gazetesi",
+   "kaynak_url": "https://www.sozcu.com.tr/avrupa-nin-yeni-yili-icin-ucaklar-yola-cikti-antalya-dan-hollanda-ya-siparis-yagdi-p392681",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-antalya-seralarindan-dunyaya-yilbasi-cicegi-ihracati-2471f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "470797a680153805",
+    "puan": 7,
+    "gerekce": "Haberin konusu olan kesme çiçekleri somut bir şekilde gösteriyor.",
+    "gorunen": "Ahşap bank üzerinde pembe kesme çiçekler ve yapraklar",
     "taninir_yuz": false,
     "cekim_yili": ""
    }
