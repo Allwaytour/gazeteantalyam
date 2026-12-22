@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T07:13:23+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-12T07:43:23+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6988,31 +6975,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-22T05:09:26+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-19T18:29:23+03:00",
-   "baslik": "Antalyaspor Teknik Direktörü Osman Özköylü'den kadro belirsizliği açıklaması",
-   "kaynak": "Antalyam.com",
-   "kaynak_url": "https://antalyam.com/detay/osman-ozkoylu-elimizde-kac-oyuncu-kalacak",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: teknik → Teknik",
-     "baslik: direktörü → Direktörü"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261219-antalyaspor-teknik-direktoru-osman-ozkoyluden-kadro-acfe5.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-19T18:30:32+03:00",
    "baslik": "Antalya'da vakıf arazisi için 429 milyon liralık ihale düzenlenecek",
@@ -12276,6 +12254,14 @@
    "tarih": "2026-12-22T05:00:57+03:00",
    "baslik": "Kemer'de düzenlenen okul kermesine katılan Başkan Topaloğlu öğrencilerle buluştu",
    "dosya": "20261221-kemerde-duzenlenen-okul-kermesine-katilan-baskan-topaloglu-b2d01.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-22T05:09:43+03:00",
+   "baslik": "Antalya'da 8 yıldır aranan firari metruk binada yakalandı",
+   "dosya": "20261221-antalyada-8-yildir-aranan-firari-metruk-binada-yakalandi-447f5.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
