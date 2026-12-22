@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T19:43:28+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-12T19:48:16+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6962,60 +6949,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-22T17:05:47+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-20T10:00:33+03:00",
-   "baslik": "Antalya Zeytinköy'e yeni polis karakolu ve lojman inşaatı başladı",
-   "kaynak": "Haberci TV",
-   "kaynak_url": "https://www.habercitv.com.tr/antalya-zeytinkoye-karakol-ve-27-polis-lojmani-yapiliyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261220-antalya-zeytinkoye-yeni-polis-karakolu-ve-lojman-insaati-827ed.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-20T10:00:54+03:00",
-   "baslik": "Kaleiçi Yat Limanı'nda fareler kediler için bırakılan mamaları yedi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-fareler-mamasini-yedi-kedi-seyretti/391779",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-kaleici-yat-limaninda-fareler-kediler-icin-birakilan-38dc7.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "646afefbaf7669e8",
-    "puan": 8,
-    "gerekce": "Haberin mekânı olan Kaleiçi surlarını ve limanı net şekilde yansıtıyor.",
-    "gorunen": "Kaleiçi Yat Limanı ve tarihi surlar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T10:30:48+03:00",
-   "baslik": "Antalya Barosu'ndan Hayata Dönüş Operasyonu açıklaması",
-   "dosya": "20261219-antalya-barosundan-hayata-donus-operasyonu-aciklamasi-ad2fb.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-20T10:30:48+03:00",
    "baslik": "Milletvekili Kılıç'tan dış politika ve D-8 eleştirisi",
@@ -12416,6 +12367,62 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 20:36)"
+  },
+  {
+   "tarih": "2026-12-22T17:06:39+03:00",
+   "baslik": "Alanya'daki otel yönetiminden sahipsiz hayvanlara destek",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/tb-hotelsten-alanyanin-can-dostlarina-destek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-alanyadaki-otel-yonetiminden-sahipsiz-hayvanlara-destek-b3a25.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "bcc7c1505f7e0855",
+    "puan": 8,
+    "gerekce": "Köpek ve barınak öğesini net şekilde gösteriyor, haberi iyi temsil ediyor.",
+    "gorunen": "Ahşap kulübesine sığınmış bir sokak köpeği.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T17:07:41+03:00",
+   "baslik": "Antalya Gençlik Spor Pizza Bulls deplasmanda kaybetti",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/antalya-genclik-spor-pizza-bulls-karatay-belediyespora-88-83-maglup-oldu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-antalya-genclik-spor-pizza-bulls-deplasmanda-kaybetti-043d7.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "43b08cdf5688d0bb",
+    "puan": 7,
+    "gerekce": "Salon ve basketbol temasına uygun ancak takımlar tam olarak uyuşmuyor.",
+    "gorunen": "Kapalı salonda basketbol maçı oynayan sporcular",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T17:08:46+03:00",
+   "baslik": "Döşemealtı'nda kontrolsüz kavşak isyanı",
+   "dosya": "20261222-dosemealtinda-kontrolsuz-kavsak-isyani-a301b.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:07)"
   }
  ]
 }
