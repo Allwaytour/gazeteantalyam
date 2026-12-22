@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T20:14:16+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-12T20:44:34+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6966,138 +6953,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-22T18:06:02+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "kurum": 1,
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-20T12:01:43+03:00",
-   "baslik": "Kızılay'dan düzenli kan bağışı çağrısı",
-   "kaynak": "Milliyet",
-   "kaynak_url": "https://www.milliyet.com.tr/yerel-haberler/antalya/kan-bagisinda-mevsimsel-dususe-karsi-duzenli-ba-7725526",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-kizilaydan-duzenli-kan-bagisi-cagrisi-6a196.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "6c0c593181572991",
-    "puan": 7,
-    "gerekce": "Kan bağışı ve hastane ihtiyaçları haberinin konusunu somut şekilde yansıtır, ancak Kızılay unsuru eksiktir.",
-    "gorunen": "Tıbbi saklama alanında asılı duran çok sayıda kan torbası.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T12:01:57+03:00",
-   "baslik": "Antalya Zeytinköy'e yeni polis karakolu ve lojman inşaatı başladı",
-   "dosya": "20261220-antalya-zeytinkoye-yeni-polis-karakolu-ve-lojman-insaati-827ed.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 16:00)"
-  },
-  {
-   "tarih": "2026-12-20T12:30:48+03:00",
-   "baslik": "Deva Partisi Antalya teşkilatı Ali Babacan'ın Denizli programına katıldı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/video/antalya/deva-partisi-antalya-ali-babacanin-programi-icin-denizlide/391798",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: in → ın",
-     "baslik: katildi → katıldı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261220-deva-partisi-antalya-teskilati-ali-babacanin-denizli-395cd.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-20T12:31:09+03:00",
-   "baslik": "Birleşik Emekliler Sendikası Antalya'da dayanışma kahvaltısı düzenledi",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/bes-emekliler-5-6-yildir-magdur",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261220-birlesik-emekliler-sendikasi-antalyada-dayanisma-kahvaltisi-33d80.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-20T12:31:23+03:00",
-   "baslik": "Serik'te kokteyl domates hasadı başladı, üreticiler don mücadelesinde",
-   "kaynak": "Son Dakika",
-   "kaynak_url": "https://www.sondakika.com/ekonomi/haber-serik-te-11-eylul-dikimli-domateslerin-ilk-20543596/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-serikte-kokteyl-domates-hasadi-basladi-ureticiler-don-c11bb.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "e3a9cea3fab0a029",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan kokteyl domatesleri ve bitkisini net bir şekilde gösteriyor, okuru yanıltmıyor.",
-    "gorunen": "Dalında olgunlaşan kırmızı kokteyl domatesler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T12:31:53+03:00",
-   "baslik": "Serikli üreticilerden soğuk havaya karşı don nöbeti",
-   "kaynak": "İhlas Haber Ajansı",
-   "kaynak_url": "https://www.iha.com.tr/antalya-haberleri/antalyada-ureticinin-zorlu-kis-mesaisi-geceleri-sobayla-donmaktan-koruyup-gunduz-hasat-yapiyorlar-1000016188",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-serikli-ureticilerden-soguk-havaya-karsi-don-nobeti-656aa.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "e0a9f5e4a7fc3aca",
-    "puan": 8,
-    "gerekce": "Domates bitkisini ve hasat konusunu çok net ve estetik bir şekilde temsil ediyor.",
-    "gorunen": "Asmada duran taze, olgun kırmızı ve yeşil domates salkımları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T12:32:14+03:00",
-   "baslik": "Akdeniz'de Fethiye açıkları merkez üssü olan deprem kaydedildi",
-   "dosya": "20261219-akdenizde-fethiye-aciklari-merkez-ussu-olan-deprem-d9d45.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 14 column 7 (char 255)",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-20T13:02:15+03:00",
    "baslik": "Serik'te serada don nöbeti: Kokteyl domateste ilk hasat başladı",
@@ -12388,6 +12262,115 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:40)"
+  },
+  {
+   "tarih": "2026-12-22T18:06:15+03:00",
+   "baslik": "Alanya'daki yardım kampanyasında Esila bebek için 165 bin lira toplandı",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-esila-bebek-icin-165-bin-lira-toplandi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-alanyadaki-yardim-kampanyasinda-esila-bebek-icin-165-bin-8c002.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "0617db8f65ddae2d",
+    "puan": 10,
+    "gerekce": "Haberin birebir olay yeri olan Alanya'daki dayanışma etkinliğini ve kalabalığı doğrudan gösteriyor.",
+    "gorunen": "Alanya'daki bir etkinlikte kalabalık ve ışıklandırmalı büyük yılbaşı ağacı",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T18:08:39+03:00",
+   "baslik": "Alanya muhtarlarından Ankara çıkarması: Talepler iletildi",
+   "kaynak": "www.mansetalanya.com",
+   "kaynak_url": "https://www.mansetalanya.com/ankarada-alanya-mesaisi-muhtarlar-talepleri-siraladi-simdi-gozler-cozumde",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-alanya-muhtarlarindan-ankara-cikarmasi-talepler-iletildi-1c752.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-22T18:10:39+03:00",
+   "baslik": "Kuzey Kıbrıs'tan yüzücüler Antalya'daki şampiyonada madalya için suya girecek",
+   "kaynak": "Kibris Gerçek",
+   "kaynak_url": "https://www.kibrisgercek.com/kktcli-yuzuculer-antalyada-madalya-icin-yarisacak",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261222-kuzey-kibristan-yuzuculer-antalyadaki-sampiyonada-madalya-46125.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-22T18:10:50+03:00",
+   "baslik": "Maden ocağındaki göçükte yaralanan işçi Antalya'da toprağa verildi",
+   "kaynak": "Son Dakika",
+   "kaynak_url": "https://www.sondakika.com/guncel/haber-amasra-daki-maden-ocaginda-gocukte-yaralanan-20551052/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-maden-ocagindaki-gocukte-yaralanan-isci-antalyada-topraga-0b012.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "b151819ea4d21b9f",
+    "puan": 7,
+    "gerekce": "Cenaze töreni ve tabut olgusunu net şekilde yansıtıyor, doğrudan cenaze havası veriyor.",
+    "gorunen": "Cenaze arabası içinde beyaz çiçeklerle süslenmiş bir tabut.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T18:11:30+03:00",
+   "baslik": "Antalya'da orman yangınlarıyla mücadele için şeflere kapsamlı eğitim",
+   "dosya": "20261222-antalyada-orman-yanginlariyla-mucadele-icin-seflere-kapsamli-669b7.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:08)"
+  },
+  {
+   "tarih": "2026-12-22T18:11:30+03:00",
+   "baslik": "Diriöz'den Alanya Diplomasi Platformu'na destek",
+   "dosya": "20261222-diriozden-alanya-diplomasi-platformuna-destek-603a8.md",
+   "deneme": 1,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "bekliyor (sonraki deneme 22:07)"
+  },
+  {
+   "tarih": "2026-12-22T18:11:30+03:00",
+   "baslik": "Kepez'de 30 milyon liralık asfalt yatırımı",
+   "dosya": "20261222-kepezde-30-milyon-liralik-asfalt-yatirimi-3e151.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:07)"
   }
  ]
 }

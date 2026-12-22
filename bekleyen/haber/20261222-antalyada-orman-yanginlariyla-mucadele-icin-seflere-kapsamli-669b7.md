@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-621-isletme-sefi-orman-yanginlariyla-mucadelede-egitim-aldi/391989
 bekleme:
   ilk: '2026-12-22T16:08:13+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T18:08:13+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T22:08:13+03:00'
   brief:
     ana_konu: Antalya'da işletme şeflerine yönelik düzenlenen orman yangınlarıyla mücadele eğitimi.
     olmasi_gereken:
@@ -70,7 +70,7 @@ bekleme:
     - ormancılık eğitim merkezi
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797942989
 ---
 Orman yangınlarına müdahale kapasitesini artırmak amacıyla Antalya Uluslararası Ormancılık Eğitim Merkezi Müdürlüğünde gerçekleştirilen Orman Yangınlarıyla Mücadele Teknikleri Eğitimi sona erdi. Türkiye genelindeki 30 Orman Bölge Müdürlüğünden gelen 621 işletme şefinin katıldığı program, 20 hafta sürdü. Katılımcılara orman yangınlarının özellikleri, müdahale taktikleri, yangın organizasyonu ve kriz yönetimi gibi konularda teorik ve uygulamalı bilgiler verildi.
