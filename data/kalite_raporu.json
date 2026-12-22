@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T12:44:05+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-12T13:13:58+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6970,63 +6955,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-22T10:35:20+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-19T20:00:20+03:00",
-   "baslik": "Antalya'da fidan dikim etkinliği gerçekleştirildi",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/ak-parti-antalyadan-gelecege-nefes",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261219-antalyada-fidan-dikim-etkinligi-gerceklestirildi-7ff35.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "6f6ca3afb7ce59f7",
-    "puan": 8,
-    "gerekce": "Brief'teki fidan dikme eylemini somut ve doğru şekilde yansıtıyor, okuru yanıltmıyor.",
-    "gorunen": "Toprağa fidan diken kişilerin elleri.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-19T20:00:52+03:00",
-   "baslik": "Serik Ziraat Odası delege seçimleri başladı",
-   "kaynak": "Serik Postası Gazetesi",
-   "kaynak_url": "https://serikpostasi.com/haber/serikte-ziraat-odasi-delege-secimi-basladi-9516",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: secimi → seçimi",
-     "metin: secimi → seçimi",
-     "metin: secimi → seçimi",
-     "metin: Idari → İdari",
-     "metin: secim → seçim"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261219-serik-ziraat-odasi-delege-secimleri-basladi-e3094.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "16c82557e5b8fc22",
-    "puan": 7,
-    "gerekce": "Haberin ana unsuru olan oy sandığını net şekilde gösteriyor ancak ziraat odası vurgusu eksik.",
-    "gorunen": "Üzerinde asma kilit bulunan metal oy sandığı.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-19T20:01:14+03:00",
    "baslik": "Antalya'da bir apartmanın çatısındaki elektrik panosunda yangın çıktı",
@@ -12191,6 +12135,22 @@
    "tarih": "2026-12-22T10:05:26+03:00",
    "baslik": "Antalya'da gazeteciye yönelik tehdit girişimine soruşturma",
    "dosya": "20261221-antalyada-gazeteciye-yonelik-tehdit-girisimine-sorusturma-b8a8b.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-22T10:35:42+03:00",
+   "baslik": "Aliye Coşar'dan komisyon raporlarının uygulanmamasına tepki",
+   "dosya": "20261221-aliye-cosardan-komisyon-raporlarinin-uygulanmamasina-tepki-7210e.md",
+   "deneme": 3,
+   "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-22T10:35:42+03:00",
+   "baslik": "Antalyaspor'da sezonun ilk yarısı beklentilerin uzağında geçti",
+   "dosya": "20261221-antalyasporda-sezonun-ilk-yarisi-beklentilerin-uzaginda-34374.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
