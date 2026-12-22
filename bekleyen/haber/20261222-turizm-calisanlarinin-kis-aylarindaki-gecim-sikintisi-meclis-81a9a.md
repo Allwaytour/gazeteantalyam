@@ -43,8 +43,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanya-ve-antalyada-turizm-calisanlari-icin-destek-cagrisi
 bekleme:
   ilk: '2026-12-22T13:06:00+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T15:06:00+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T19:06:00+03:00'
   brief:
     ana_konu: Turizm çalışanlarının kış aylarındaki sorunları ve destek talepleri Meclis'te dile getirildi.
     olmasi_gereken: []
