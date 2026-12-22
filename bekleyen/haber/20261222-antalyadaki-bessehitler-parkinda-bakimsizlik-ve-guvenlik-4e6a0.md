@@ -40,8 +40,8 @@ kaynak: Gazete Vatan
 kaynak_url: https://www.gazetevatan.com/sehirler/antalya/5-sehidin-adi-yasatilacakti-antalyadaki-parkin-son-hali-uzdu-2479415
 bekleme:
   ilk: '2026-12-22T13:38:22+03:00'
-  deneme: 1
-  sonraki: '2026-12-22T19:38:22+03:00'
+  deneme: 2
+  sonraki: '2026-12-23T01:38:22+03:00'
   brief:
     ana_konu: Antalya Muratpaşa'daki Beşşehitler Parkı'nın genel görünümü
     olmasi_gereken:

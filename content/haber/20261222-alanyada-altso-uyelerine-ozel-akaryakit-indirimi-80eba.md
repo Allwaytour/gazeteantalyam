@@ -2,8 +2,6 @@
 title: Alanya'da ALTSO üyelerine özel akaryakıt indirimi protokolleri imzalandı
 date: '2026-12-22T17:00:00+03:00'
 ozet: Alanya Ticaret ve Sanayi Odası, üyelerinin işletme maliyetlerini düşürmek amacıyla üç firmayla akaryakıt ve otogaz indirim protokolü imzaladı.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -15,24 +13,31 @@ gorsel_sinif: akaryakit
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Gece vakti aydınlatılmış modern bir benzin istasyonu ve pompalar.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Modern bir benzin istasyonunu net şekilde gösteriyor, akaryakıt indirimi haberi için oldukça uygun.'
+  surum: b2
   konu_imza: 7549c2df07da
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/73d7ec188a99b9df.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Modern bir benzin istasyonunu net şekilde gösteriyor, akaryakıt indirimi haberi için oldukça uygun.
+    tarih: '2026-12-22T19:49:00+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,31 +45,9 @@ otomatik: true
 yz: true
 kaynak: Mersin Haber
 kaynak_url: https://www.mersinhaber.com/haber-alanyada-altso-uyelerine-ozel-akaryakit-indirimi-protokolleri-imzalandi/879432
-bekleme:
-  ilk: '2026-12-22T17:40:57+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T19:40:57+03:00'
-  brief:
-    ana_konu: Alanya'da ALTSO üyelerine yönelik akaryakıt indirim protokolü imzalandı.
-    olmasi_gereken:
-    - akaryakıt pompası
-    - benzin istasyonu
-    varliklar:
-    - ad: Alanya Ticaret ve Sanayi Odası
-      tur: kurum
-    kacinilacaklar:
-    - kaza
-    - yangın
-    sorgular_en:
-    - fuel pump
-    - gas station dispenser
-    sorgular_tr:
-    - akaryakıt pompası
-    - benzin istasyonu
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-  kaynak_ts: 1797948000
+gorsel: /images/haber-gorsel/73d7ec188a99b9df.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Alanya'da faaliyet gösteren Ticaret ve Sanayi Odası, üyelerine yönelik yeni bir ekonomik destek adımını hayata geçirdi. Oda başkanı, gerçekleştirilen haftalık yönetim kurulu toplantısında üyelerine özel olarak üç ayrı firmayla akaryakıt ve otogaz indirim protokolü imzalandığını duyurdu. Yapılan anlaşmalar neticesinde, üyeler ilçedeki beş akaryakıt istasyonunda çeşitli indirim oranlarından faydalanabilecekler.
 

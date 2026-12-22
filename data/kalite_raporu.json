@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T22:14:34+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-12T22:44:38+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6972,84 +6957,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-22T19:44:39+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 1,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-20T14:32:56+03:00",
-   "baslik": "Manavgat Belediyespor ile Gazipaşa Belediyespor bugün karşılaşıyor",
-   "dosya": "20261220-manavgat-belediyespor-ile-gazipasa-belediyespor-bugun-4e1ac.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:01)"
-  },
-  {
-   "tarih": "2026-12-20T15:00:54+03:00",
-   "baslik": "Antalya'da uzman isimden fıtık riskine karşı 8 kritik uyarı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-doktordan-8-maddelik-fitik-uyarisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-antalyada-uzman-isimden-fitik-riskine-karsi-8-kritik-uyari-21889.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "e894f05435d9ee43",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan doktor muayene ve danışma ortamını çok iyi yansıtıyor, okuru yanıltmıyor ve kaçınılacak unsurları içermiyor.",
-    "gorunen": "Doktor muayene masasında hastanın elini tutarak destek oluyor.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T15:01:35+03:00",
-   "baslik": "Fıtık riskini artıran faktörler neler ve nasıl korunulur?",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/fitiktan-korunmanin-8-onemli-noktasi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-fitik-riskini-artiran-faktorler-neler-ve-nasil-korunulur-cd9be.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "564612262e879ff3",
-    "puan": 9,
-    "gerekce": "Brief'teki tıbbi muayene ortamı ve doktor kriterini birebir karşılıyor, haber için çok uygun.",
-    "gorunen": "Doktor masada hastasıyla konuşuyor, muayene odası.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T15:31:04+03:00",
-   "baslik": "Antalya Mimarlar Odası'ndan meslektaşları buluşturan yılbaşı gecesi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-mimarlar-odasinin-yilbasi-gecesinde-surpriz-hediye-heyecani/391825",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261220-antalya-mimarlar-odasindan-meslektaslari-bulusturan-yilbasi-6e430.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-20T15:31:21+03:00",
    "baslik": "Kepez'de yüzlerce öğrenci göz sağlığı taramasından geçti",
@@ -12363,6 +12288,64 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:37)"
+  },
+  {
+   "tarih": "2026-12-22T19:47:08+03:00",
+   "baslik": "Alanya'da Hüseyin Özçelik son yolculuğuna uğurlandı",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/avsallarin-kupuc-efesi-huseyin-ozcelik-son-yolculuguna-ugurlandi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261222-alanyada-huseyin-ozcelik-son-yolculuguna-ugurlandi-ae7c3.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-22T19:47:48+03:00",
+   "baslik": "Alanya'da öğrenciler sıfır atık bilincini uygulamalı öğrendi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/alanya/alanyada-miniklerden-sifir-atik-icin-anlamli-adim/391984",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-alanyada-ogrenciler-sifir-atik-bilincini-uygulamali-ogrendi-c4991.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "175f695cfa793604",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan organik atıklar ve kompost sürecini çok net gösteriyor, ancak öğrenciler eksik.",
+    "gorunen": "Organik sebze artıkları ve evsel atıklardan oluşan kompost yığını",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T19:48:42+03:00",
+   "baslik": "Alanya'da ALTSO üyelerine özel akaryakıt indirimi protokolleri imzalandı",
+   "dosya": "20261222-alanyada-altso-uyelerine-ozel-akaryakit-indirimi-80eba.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-22T19:48:42+03:00",
+   "baslik": "Antalya'daki Beşşehitler Parkı'nda bakımsızlık ve güvenlik endişesi",
+   "dosya": "20261222-antalyadaki-bessehitler-parkinda-bakimsizlik-ve-guvenlik-4e6a0.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:38)"
   }
  ]
 }
