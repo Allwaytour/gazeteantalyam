@@ -41,8 +41,8 @@ kaynak: Tek Referans
 kaynak_url: https://tekreferans.com/haber/antalya-milletvekili-kilic-tan-kademeli-emeklilik-ve-staj-magduriyeti-cagrisi
 bekleme:
   ilk: '2026-12-22T16:39:20+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T18:39:20+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T22:39:20+03:00'
   brief:
     ana_konu: Milletvekili Şerafettin Kılıç'ın Meclis'teki açıklaması
     olmasi_gereken:

@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T20:44:34+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-12T21:14:29+03:00",
    "surum": "k1/b2",
    "yayinlanan": 4,
@@ -6969,125 +6956,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.5,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-22T18:36:26+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.67,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-20T13:02:15+03:00",
-   "baslik": "Serik'te serada don nöbeti: Kokteyl domateste ilk hasat başladı",
-   "kaynak": "KARAR",
-   "kaynak_url": "https://www.karar.com/guncel-haberler/son-3-gecedir-sobayla-don-nobeti-antalyada-11-eylulde-dikilen-urunde-2091458",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-serikte-serada-don-nobeti-kokteyl-domateste-ilk-hasat-6fc5a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "506eb6fc70ae491d",
-    "puan": 7,
-    "gerekce": "Sera ortamını ve bitkiyi göstermesi açısından habere uygun ancak domatesler henüz olgunlaşmamış.",
-    "gorunen": "Sera ortamında yeşil yapraklar arasında henüz olgunlaşma aşamasındaki domates salkımları.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T13:03:55+03:00",
-   "baslik": "Kepez'de kaçak atık denetimlerinde milyonlarca lira ceza kesildi",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/kepez-belediyesinde-faturanin-bedeli-agir-oldu-10-milyon-817-bin-tl-ceza-kesildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-kepezde-kacak-atik-denetimlerinde-milyonlarca-lira-ceza-3e0f5.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "7158f9c557a549c3",
-    "puan": 10,
-    "gerekce": "Haberin konusu olan güvenlik ve denetim kamerasını net bir şekilde gösteriyor, kurumsal kaynaklı ve tam uyumlu.",
-    "gorunen": "Mavi gökyüzü fonunda direğe monte edilmiş güvenlik ve denetim kamerası",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T13:04:22+03:00",
-   "baslik": "Emeklilerden Kepez'de dayanışma buluşması",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/kanci-emeklinin-kaybi-yillardir-buyuyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: meclisteki → Meclis'teki"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-emeklilerden-kepezde-dayanisma-bulusmasi-e241c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "94b59e237fd89435",
-    "puan": 7,
-    "gerekce": "İç mekandaki bir basın toplantısı veya sendika buluşması ortamını başarıyla yansıtıyor, okuru yanıltmıyor.",
-    "gorunen": "Kapalı alanda kameralarla çekim yapan basın mensupları ve katılımcılar.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T13:05:07+03:00",
-   "baslik": "Akdeniz'de Fethiye açıkları merkez üssü olan deprem kaydedildi",
-   "dosya": "20261219-akdenizde-fethiye-aciklari-merkez-ussu-olan-deprem-d9d45.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-20T13:05:07+03:00",
-   "baslik": "Antalya ve çevresindeki müzelerin uzun sessizliği",
-   "dosya": "20261219-antalya-ve-cevresindeki-muzelerin-uzun-sessizligi-56cc6.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-20T13:31:18+03:00",
-   "baslik": "Kepezspor sahasında kazandı, Mesut Kocagöz maçı tribünden izledi",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/baskan-kocagozden-kepezspora-tribun-destegi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-kepezspor-sahasinda-kazandi-mesut-kocagoz-maci-tribunden-f780c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "4134514a35edf127",
-    "puan": 10,
-    "gerekce": "Haberin gerçek maçından çekilmiş orijinal görselidir, futbol maçını ve oyuncuları doğrudan göstermektedir.",
-    "gorunen": "Yeşil sahnede top peşinde koşan futbolcular",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-20T13:40:45+03:00",
    "baslik": "Antalya'da merhum kaymakam İhsan Kara için vefa günü düzenlendi",
@@ -12371,6 +12257,112 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 22:07)"
+  },
+  {
+   "tarih": "2026-12-22T18:36:52+03:00",
+   "baslik": "Alanyaspor maçı sonrası Galatasaray'a disiplin sevk şoku",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/alanyaspor-macinin-ardindan-galatasaraya-pfdk-soku",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-alanyaspor-maci-sonrasi-galatasaraya-disiplin-sevk-soku-046b2.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "714db14672bf824b",
+    "puan": 8,
+    "gerekce": "Galatasaray takımını ve stadyum ortamını net şekilde gösterdiği için haberle oldukça uyumludur.",
+    "gorunen": "Galatasaray formalı futbolcu sahada diz çökmüş vaziyette duruyor",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T18:38:15+03:00",
+   "baslik": "Atsorm: Büyüme cebe yansımıyor, sanayi ve turizmde çözüm şart",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/berkay-bahardan-ekonomi-hal-yasasi-ve-turizm-icin-cozum-cagrisi/391997",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-atsorm-buyume-cebe-yansimiyor-sanayi-ve-turizmde-cozum-sart-6eddd.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-22T18:39:18+03:00",
+   "baslik": "1207 Antalyaspor evinde Yüksekova Spor'u konuk ediyor",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/1207-antalyaspor-yuksekova-spor-karsisinda-9-haftalik-hasreti-bitirmek-istiyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-1207-antalyaspor-evinde-yuksekova-sporu-konuk-ediyor-3056a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "6e2978cd45b3e53a",
+    "puan": 8,
+    "gerekce": "Stadyum ortamı ve kadın futbolcuları gösterdiği için habere çok uygun.",
+    "gorunen": "Stadyumda maç sırasında sevinç yaşayan kadın futbolcular",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T18:39:59+03:00",
+   "baslik": "İçişleri Bakanlığı müşaviri Engin'den Alanya kaymakamına ziyaret",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/icisleri-bakanligi-musaviri-enginden-alanya-kaymakamina-ziyaret",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Müşaviri → müşaviri",
+     "baslik: Kaymakamı'na → kaymakamına",
+     "metin: Üniversitesindeki → Üniversitesi'ndeki"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-icisleri-bakanligi-musaviri-enginden-alanya-kaymakamina-ec35e.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-22T18:40:33+03:00",
+   "baslik": "Antalya'da yarın okullar tatil mi? valilikten açıklama yapıldı mı?",
+   "dosya": "20261222-antalyada-yarin-okullar-tatil-mi-valilikten-aciklama-yapildi-9803a.md",
+   "deneme": 1,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-22T18:40:33+03:00",
+   "baslik": "Milletvekili Kılıç'tan kademeli emeklilik ve staj çağrısı",
+   "dosya": "20261222-milletvekili-kilictan-kademeli-emeklilik-ve-staj-cagrisi-59e98.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:39)"
   }
  ]
 }

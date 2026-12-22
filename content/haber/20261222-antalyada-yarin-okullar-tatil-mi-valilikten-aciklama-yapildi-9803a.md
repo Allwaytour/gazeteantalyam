@@ -2,8 +2,6 @@
 title: Antalya'da yarın okullar tatil mi? valilikten açıklama yapıldı mı?
 date: '2026-12-22T16:25:19+03:00'
 ozet: Antalya'da etkili olan sağanak yağışın ardından öğrenci ve veliler okulların tatil olup olmadığını merak ediyor. Valilikten henüz eğitime ara kararı çıkmadı.
-gorsel: /images/kategori/egitim.png
-gorsel_kredi: ''
 kategoriler:
 - Eğitim
 ilceler: []
@@ -14,24 +12,31 @@ gorsel_sinif: okul
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Masada sözlük inceleyen ve düşünen öğrenci kız.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Öğrenci temasını ve eğitime ara merakını başarılı şekilde yansıtıyor, okuru yanıltmıyor.'
+  surum: b2
   konu_imza: ec8c7d669a97
-  gorsel_url: /images/kategori/egitim.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/8914bdb9217c3647.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Öğrenci temasını ve eğitime ara merakını başarılı şekilde yansıtıyor, okuru yanıltmıyor.
+    tarih: '2026-12-22T18:40:40+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,31 +44,9 @@ otomatik: true
 yz: true
 kaynak: Haberler
 kaynak_url: https://www.haberler.com/haber/antalya-okullar-tatil-mi-carsamba-yarin-antalyada-20550941-haberi/
-bekleme:
-  ilk: '2026-12-22T16:37:18+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T18:37:18+03:00'
-  brief:
-    ana_konu: Antalya'da okulların durumu ve hava koşulları
-    olmasi_gereken:
-    - okul binası
-    - öğrenciler
-    varliklar:
-    - ad: Antalya Valiliği
-      tur: kurum
-    kacinilacaklar:
-    - kar
-    - tatil tabelası
-    sorgular_en:
-    - school building Turkey
-    - students entering school
-    sorgular_tr:
-    - okul binası
-    - öğrenciler
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797945919
+gorsel: /images/haber-gorsel/8914bdb9217c3647.jpg
+gorsel_kredi: ''
+gorsel_konum: 60% 35%
 ---
 Antalya'da aralıklarla süren sağanak yağış nedeniyle öğrenciler ve veliler eğitim kurumlarının tatil edilip edilmediğini araştırmaya başladı. Kent genelinde hava koşulları nedeniyle eğitime ara verilip verilmeyeceği merak konusu olurken, gözler Antalya Valiliği'nden yapılacak açıklamalara çevrildi.
 
