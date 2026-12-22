@@ -40,8 +40,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/spor/tffden-olaganustu-toplanti-karari-gozler-yarin-rivada/391937
 bekleme:
   ilk: '2026-12-21T21:05:01+03:00'
-  deneme: 1
-  sonraki: '2026-12-22T03:05:01+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T09:05:01+03:00'
   brief:
     ana_konu: Türkiye Futbol Federasyonu'nun olağanüstü toplantı kararı
     olmasi_gereken:
