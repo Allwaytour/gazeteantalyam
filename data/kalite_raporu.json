@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T16:14:15+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-12T16:44:14+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6969,94 +6954,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-22T13:35:38+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-20T00:32:00+03:00",
-   "baslik": "Antalya'da seyir halindeki motosiklet alev alarak küle döndü",
-   "dosya": "20261219-antalyada-seyir-halindeki-motosiklet-alev-alarak-kule-dondu-f922b.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-20T00:32:00+03:00",
-   "baslik": "Antalyaspor Teknik Direktörü Osman Özköylü'den kadro belirsizliği açıklaması",
-   "dosya": "20261219-antalyaspor-teknik-direktoru-osman-ozkoyluden-kadro-acfe5.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 06:29)"
-  },
-  {
-   "tarih": "2026-12-20T00:59:56+03:00",
-   "baslik": "Antalya'da gece sıcaklığın düşmesiyle camlar ve tarım ürünleri buz tuttu",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/video/camlari-dondu-lahanalar-buz-kesti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: düşen → düşən"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261220-antalyada-gece-sicakligin-dusmesiyle-camlar-ve-tarim-032f3.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
-   }
-  },
-  {
-   "tarih": "2026-12-20T01:00:09+03:00",
-   "baslik": "Antalya ve çevresindeki müzelerin uzun sessizliği",
-   "kaynak": "Arkeoloji Haber",
-   "kaynak_url": "https://www.arkeolojikhaber.com/haber-antalya-ve-cevresinde-muzelerin-uzun-sessizligi-44698/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Çevresindeki → çevresindeki",
-     "baslik: Müzelerin → müzelerin",
-     "baslik: Uzun → uzun",
-     "baslik: Sessizliği → sessizliği"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261219-antalya-ve-cevresindeki-muzelerin-uzun-sessizligi-56cc6.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
-   }
-  },
-  {
-   "tarih": "2026-12-20T01:00:17+03:00",
-   "baslik": "Antalya milletvekili Türkiye ikincisi oldu",
-   "dosya": "20261219-antalya-milletvekili-turkiye-ikincisi-oldu-488b5.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-20T01:29:45+03:00",
-   "baslik": "AK Parti Muratpaşa ilçe yönetiminde istifa ve atama sürecinin perde arkası",
-   "dosya": "20261219-ak-parti-muratpasa-ilce-yonetiminde-istifa-ve-atama-3067d.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-20T01:29:45+03:00",
-   "baslik": "Antalya'da kişi başına düşen gelir Türkiye ortalamasını geride bıraktı",
-   "dosya": "20261219-antalyada-kisi-basina-dusen-gelir-turkiye-ortalamasini-c161c.md",
-   "deneme": 3,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-20T01:29:45+03:00",
    "baslik": "Yarım asırlık tecrübe: Gaziantep Restaurant'ın sahibi Atanur Yılmaz",
@@ -12327,6 +12242,105 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 17:07)"
+  },
+  {
+   "tarih": "2026-12-22T13:36:25+03:00",
+   "baslik": "Antalya'da üç yeni kavşak törenle hizmete açıldı",
+   "kaynak": "A Haber",
+   "kaynak_url": "https://www.ahaber.com.tr/video/gundem-videolari/antalyaya-5-milyar-tlyi-asan-ulasim-yatirimi-uc-yeni-kavsak-hizmete-acildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-antalyada-uc-yeni-kavsak-torenle-hizmete-acildi-481eb.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "3cf727bca0249268",
+    "puan": 8,
+    "gerekce": "Köprülü kavşak ve karayolu trafiğini net olarak gösteriyor, haberle doğrudan uyumlu.",
+    "gorunen": "Gece vakti havadan çekilmiş modern bir köprülü kavşak ve yoğun trafik akışı.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T13:38:12+03:00",
+   "baslik": "Antalya'daki Beşşehitler Parkı'nda bakımsızlık ve güvenlik endişesi",
+   "kaynak": "Gazete Vatan",
+   "kaynak_url": "https://www.gazetevatan.com/sehirler/antalya/5-sehidin-adi-yasatilacakti-antalyadaki-parkin-son-hali-uzdu-2479415",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-antalyadaki-bessehitler-parkinda-bakimsizlik-ve-guvenlik-4e6a0.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-22T13:38:37+03:00",
+   "baslik": "Kültür ve Turizm Bakanı Ersoy'dan Antalya'da kavşak açılışı açıklaması",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/kultur-ve-turizm-bakani-ersoy-antalyada-farkli-seviyeli-kavsaklarin-acilisinda-konustu-119559045",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-kultur-ve-turizm-bakani-ersoydan-antalyada-kavsak-acilisi-0dc21.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "709baa1f2b0969ab",
+    "puan": 7,
+    "gerekce": "Kavşak ve ulaşım yatırımını gösteriyor ancak Antalya'ya özel olduğu kesin değil.",
+    "gorunen": "Havadan çekilmiş karmaşık bir otoyol kavşağı ve yoğun trafik akışı",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T13:41:43+03:00",
+   "baslik": "Alanya'da yağışların ardından bozulan yollar tepki çekiyor",
+   "dosya": "20261222-alanyada-yagislarin-ardindan-bozulan-yollar-tepki-cekiyor-670bd.md",
+   "deneme": 1,
+   "sonuc": "seçildi (9/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-22T13:41:43+03:00",
+   "baslik": "Antalya genelindeki asayiş denetimlerinde 1560 şüpheli yakalandı",
+   "dosya": "20261222-antalya-genelindeki-asayis-denetimlerinde-1560-supheli-8daef.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:36)"
+  },
+  {
+   "tarih": "2026-12-22T13:41:43+03:00",
+   "baslik": "Arif Kocabıyık 29 Aralık'ta Antalya'da hakim karşısına çıkacak",
+   "dosya": "20261222-arif-kocabiyik-29-aralikta-antalyada-hakim-karsisina-cikacak-27fe0.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:38)"
+  },
+  {
+   "tarih": "2026-12-22T13:41:43+03:00",
+   "baslik": "Manavgat'ta hatalı park edilen otomobil trafiği aksattı",
+   "dosya": "20261222-manavgatta-hatali-park-edilen-otomobil-trafigi-aksatti-bed6d.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:40)"
   }
  ]
 }

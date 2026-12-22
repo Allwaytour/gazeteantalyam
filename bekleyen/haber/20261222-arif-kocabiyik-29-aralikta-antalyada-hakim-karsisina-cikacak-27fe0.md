@@ -43,8 +43,8 @@ kaynak: Son Dakika
 kaynak_url: https://www.sondakika.com/3-sayfa/haber-arif-kocabiyik-29-aralik-ta-antalya-da-ilk-kez-20549361/
 bekleme:
   ilk: '2026-12-22T11:38:15+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T13:38:15+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T17:38:15+03:00'
   brief:
     ana_konu: Arif Kocabıyık'ın Antalya'da mahkemeye çıkacak olması
     olmasi_gereken:

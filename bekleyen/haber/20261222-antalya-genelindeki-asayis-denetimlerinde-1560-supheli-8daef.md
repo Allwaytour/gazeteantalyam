@@ -40,8 +40,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-asayis-uygulamalari-ve-denetimler-gerceklestirildi-119558829
 bekleme:
   ilk: '2026-12-22T11:36:33+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T13:36:33+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T17:36:33+03:00'
   brief:
     ana_konu: Antalya'da polisin gerçekleştirdiği asayiş denetimleri
     olmasi_gereken:
