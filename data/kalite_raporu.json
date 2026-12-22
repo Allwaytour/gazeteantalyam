@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T16:44:14+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-12T17:14:07+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6969,73 +6956,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-22T14:05:41+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.5,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-20T01:29:45+03:00",
-   "baslik": "Yarım asırlık tecrübe: Gaziantep Restaurant'ın sahibi Atanur Yılmaz",
-   "dosya": "20261219-yarim-asirlik-tecrube-gaziantep-restaurantin-sahibi-atanur-7fd13.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 05:29)"
-  },
-  {
-   "tarih": "2026-12-20T01:59:48+03:00",
-   "baslik": "Milletvekili Arı'dan esnafın vergi yükü tepkisi",
-   "dosya": "20261219-milletvekili-aridan-esnafin-vergi-yuku-tepkisi-d7665.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-20T02:29:37+03:00",
-   "baslik": "Antalya Barosu'ndan Tayfun Kahraman kararlarının uygulanması çağrısı",
-   "dosya": "20261219-antalya-barosundan-tayfun-kahraman-kararlarinin-uygulanmasi-dbe4a.md",
-   "deneme": 2,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-20T02:29:37+03:00",
-   "baslik": "Antalya'da bir apartmanın çatısındaki elektrik panosunda yangın çıktı",
-   "dosya": "20261219-antalyada-bir-apartmanin-catisindaki-elektrik-panosunda-bd9ad.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-20T03:07:36+03:00",
-   "baslik": "Antalya'da altyapı projeleri sürüyor",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyanin-ilcelerinde-buyuk-donusum-iste-calisma-yapilacak-ilceler",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-antalyada-altyapi-projeleri-suruyor-a8131.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "cb54fc3773fd06ac",
-    "puan": 10,
-    "gerekce": "Haberin konusunu ve mekânını birebir yansıtan, şantiye ortamını net gösteren orijinal kurum fotoğrafı.",
-    "gorunen": "Antalya'da sürdürülen altyapı çalışmalarında boru döşeyen işçiler ve iş makinesi",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T03:08:19+03:00",
-   "baslik": "Akdeniz'de Fethiye açıkları merkez üssü olan deprem kaydedildi",
-   "dosya": "20261219-akdenizde-fethiye-aciklari-merkez-ussu-olan-deprem-d9d45.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 06:31)"
-  },
   {
    "tarih": "2026-12-20T03:08:19+03:00",
    "baslik": "Antalya ve çevresindeki müzelerin uzun sessizliği",
@@ -12341,6 +12279,121 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 17:40)"
+  },
+  {
+   "tarih": "2026-12-22T14:06:17+03:00",
+   "baslik": "Alihan Kuriş suç örgütü operasyonu Gazipaşa'ya sıçradı",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/alihan-kuris-suc-orgutu-operasyonlari-gazipasaya-uzandi-gozaltilar-var",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-alihan-kuris-suc-orgutu-operasyonu-gazipasaya-sicradi-7b752.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-22T14:06:34+03:00",
+   "baslik": "Manukyan'ın miras listesindeki Alanya detayları yeniden gündemde",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/37-genelev-500-daire-alanyada-5-yildizli-otel-serveti-dudak-ucuklatti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-manukyanin-miras-listesindeki-alanya-detaylari-yeniden-4d79e.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-22T14:07:40+03:00",
+   "baslik": "Antalya'da turizmi 12 aya yaymak için EXPO alanı fuar merkezine dönüştürülüyor",
+   "kaynak": "Tourism Today",
+   "kaynak_url": "https://www.tourismtoday.net/turizm-haberleri/destinasyon/expo-antalya-ile-antalyanin-hedefi-12-ay-turizm",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-antalyada-turizmi-12-aya-yaymak-icin-expo-alani-fuar-1d0c8.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-22T14:08:22+03:00",
+   "baslik": "Antalya markalı konut yatırımları için yeni bir fırsat sunuyor",
+   "kaynak": "Turizm Güncel",
+   "kaynak_url": "https://www.turizmguncel.com/haber/gayrimenkul-sermayesinin-yeni-rotasi-turizm-kentleri-antalya-icin-yatirim-firsati",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-antalya-markali-konut-yatirimlari-icin-yeni-bir-firsat-053fc.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "b2ba682516949253",
+    "puan": 9,
+    "gerekce": "Turizm ve gayrimenkul yatırımları için ideal olan lüks konut dış görünümünü ve site mimarisini kusursuz yansıtıyor.",
+    "gorunen": "Havuzlu lüks tatil siteleri ve modern konut dış cepheleri",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T14:09:29+03:00",
+   "baslik": "Antalya'da turizm sezonunu 12 aya yayma hedefi",
+   "kaynak": "Posta",
+   "kaynak_url": "https://www.posta.com.tr/galeri/antalyada-turizm-sezonu-12-aya-yayilacak-expo-ile-yeni-donem-hedefleniyor-3078887",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: hale → hâle"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-antalyada-turizm-sezonunu-12-aya-yayma-hedefi-29c5f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "ab92ffce5c9eddf3",
+    "puan": 10,
+    "gerekce": "Brief'e tamamen uygun, Antalya'nın turizm potansiyelini ve sahil görünümünü net bir şekilde yansıtıyor.",
+    "gorunen": "Antalya kıyılarında deniz üzerinde seyreden tur tekneleri ve arka planda karlı dağlar.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T14:09:45+03:00",
+   "baslik": "Emlak sektöründe yeni dönem: Tek yetkili ofis modeli gündemde",
+   "dosya": "20261222-emlak-sektorunde-yeni-donem-tek-yetkili-ofis-modeli-gundemde-cb7af.md",
+   "deneme": 1,
+   "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 12 column 7 (char 270)",
+   "durum": "hata; sonraki turda yeniden"
   }
  ]
 }
