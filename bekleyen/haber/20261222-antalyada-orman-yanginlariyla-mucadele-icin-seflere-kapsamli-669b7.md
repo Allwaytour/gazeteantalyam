@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-621-isletme-sefi-orman-yanginlariyla-mucadelede-egitim-aldi/391989
 bekleme:
   ilk: '2026-12-22T16:08:13+03:00'
-  deneme: 1
-  sonraki: '2026-12-22T22:08:13+03:00'
+  deneme: 2
+  sonraki: '2026-12-23T04:08:13+03:00'
   brief:
     ana_konu: Antalya'da işletme şeflerine yönelik düzenlenen orman yangınlarıyla mücadele eğitimi.
     olmasi_gereken:

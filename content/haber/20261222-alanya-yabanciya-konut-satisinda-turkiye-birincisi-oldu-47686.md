@@ -2,8 +2,6 @@
 title: Alanya yabancıya konut satışında Türkiye birincisi oldu
 date: '2026-12-22T14:05:00+03:00'
 ozet: Kasım ayı konut satış verilerine göre Alanya, uluslararası yatırımcıların en çok tercih ettiği ilçe olarak zirveye yerleşti.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -13,24 +11,31 @@ gorsel_sinif: konut
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Modern bir konut sitesinin renkli kapıları ve balkonları.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Modern konut sitelerini temsil eden, brief''e uygun, temiz ve estetik bir görsel.'
+  surum: b2
   konu_imza: 26e749e962de
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/809b64283c7fdcbc.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Modern konut sitelerini temsil eden, brief'e uygun, temiz ve estetik bir görsel.
+    tarih: '2026-12-22T22:38:08+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -38,31 +43,9 @@ otomatik: true
 yz: true
 kaynak: Manşet Alanya
 kaynak_url: https://www.mansetalanya.com/konutun-pasaportu-sorulsa-cevap-alanya
-bekleme:
-  ilk: '2026-12-22T20:36:48+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T22:36:48+03:00'
-  brief:
-    ana_konu: Alanya'nın yabancıya konut satışında Türkiye birincisi olması
-    olmasi_gereken:
-    - modern konut siteleri
-    - Alanya genel görünümü
-    varliklar:
-    - ad: Alanya
-      tur: mekan
-    kacinilacaklar:
-    - insan figürleri
-    - siyasi semboller
-    sorgular_en:
-    - modern apartment buildings Alanya
-    - real estate investment Turkey
-    sorgular_tr:
-    - Alanya konut projeleri
-    - modern binalar
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: 'seçilen görsel indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g40da6b6ce2af6e9928a7f8207b5eb73385ba51e73c7bbc6d8e5c69b3f9006ac1482300fefe49639726695865c066795784ace'
-  kaynak_ts: 1797937500
+gorsel: /images/haber-gorsel/809b64283c7fdcbc.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Yabancı yatırımcıların Türkiye'deki gayrimenkul tercihlerinde Alanya rüzgârı esmeye devam ediyor. Kasım 2026 konut satış verilerine göre Alanya, uluslararası yatırımcılara yapılan satışlarda Türkiye genelinde ilk sırada yer alarak önemli bir başarıya imza attı.
 

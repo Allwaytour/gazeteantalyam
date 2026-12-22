@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/foto-galeri/manavgat/manavgatta-yeni-yilin-en-guzel-bulusmasi-minikler-buyuklerin-yuzunu-guldurdu/391982
 bekleme:
   ilk: '2026-12-22T20:08:01+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T22:08:01+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T02:08:01+03:00'
   brief:
     ana_konu: Kreş öğrencilerinin huzurevi sakinlerini ziyareti
     olmasi_gereken:

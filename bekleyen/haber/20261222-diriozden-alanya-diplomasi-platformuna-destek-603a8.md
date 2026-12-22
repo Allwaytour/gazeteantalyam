@@ -45,8 +45,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/diriozden-alanya-diplomasi-platformuna-destek
 bekleme:
   ilk: '2026-12-22T16:07:45+03:00'
-  deneme: 1
-  sonraki: '2026-12-22T22:07:45+03:00'
+  deneme: 2
+  sonraki: '2026-12-23T04:07:45+03:00'
   brief:
     ana_konu: Dış Politika Enstitüsü'nde gerçekleştirilen Alanya Diplomasi Platformu konulu görüşme
     olmasi_gereken:

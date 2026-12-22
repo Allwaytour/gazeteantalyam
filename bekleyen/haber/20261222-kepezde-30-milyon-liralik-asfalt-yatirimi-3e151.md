@@ -42,8 +42,8 @@ kaynak: Antalya3T
 kaynak_url: https://www.antalyabihaber.com/kepezde-30-milyon-tllik-asfalt-yatirimi
 bekleme:
   ilk: '2026-12-22T16:07:25+03:00'
-  deneme: 1
-  sonraki: '2026-12-22T22:07:25+03:00'
+  deneme: 2
+  sonraki: '2026-12-23T04:07:25+03:00'
   brief:
     ana_konu: Kepez Belediyesi'nin mahallede gerçekleştirdiği asfaltlama ve yol yenileme çalışmaları
     olmasi_gereken:
