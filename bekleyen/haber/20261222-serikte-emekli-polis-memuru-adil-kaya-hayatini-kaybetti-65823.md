@@ -41,8 +41,8 @@ kaynak: Serik Postası Gazetesi
 kaynak_url: https://serikpostasi.com/haber/serikli-emekli-polis-adil-kaya-vefat-etti-9532
 bekleme:
   ilk: '2026-12-22T22:37:51+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T00:37:51+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T04:37:51+03:00'
   brief:
     ana_konu: Emekli polis memuru Adil Kaya'nın vefatı sonrası cenaze töreni duyurusu.
     olmasi_gereken:

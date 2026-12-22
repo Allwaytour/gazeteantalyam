@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T03:45:11+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-13T04:14:58+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6978,68 +6965,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-23T00:51:14+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-20T20:31:55+03:00",
-   "baslik": "Antalya Arkeoloji Müzesi'nin açılış tarihi 2027 yılına ertelendi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-muzesinde-bakanliktan-cevap-yok-erteleme-cok-once-ihale-sonra-rapor-simdi-de-mazeret/391850",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261220-antalya-arkeoloji-muzesinin-acilis-tarihi-2027-yilina-d9e38.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-20T20:32:23+03:00",
-   "baslik": "Antalya ve ilçelerinde art arda küçük ölçekli depremler kaydedildi",
-   "dosya": "20261220-antalya-ve-ilcelerinde-art-arda-kucuk-olcekli-depremler-5b702.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: Expecting value: line 1 column 1231 (char 1230)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-20T20:32:23+03:00",
-   "baslik": "Antalya'da genç dansçılar ormanın muhafızları için sahneye çıkıyor",
-   "dosya": "20261220-antalyada-genc-danscilar-ormanin-muhafizlari-icin-sahneye-fbb72.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:32)"
-  },
-  {
-   "tarih": "2026-12-20T20:32:23+03:00",
-   "baslik": "İngiliz sanatçı Anne Marie Antalya'da konser verdi",
-   "dosya": "20261220-ingiliz-sanatci-anne-marie-antalyada-konser-verdi-357f2.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:02)"
-  },
-  {
-   "tarih": "2026-12-20T20:32:23+03:00",
-   "baslik": "Muhammed Salah takımla çalıştı",
-   "dosya": "20261220-muhammed-salah-takimla-calisti-d1c0f.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:31)"
-  },
-  {
-   "tarih": "2026-12-20T20:32:23+03:00",
-   "baslik": "Serik'te üç katlı binada çıkan yangın söndürüldü",
-   "dosya": "20261220-serikte-uc-katli-binada-cikan-yangin-sonduruldu-79e69.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:41)"
-  },
   {
    "tarih": "2026-12-20T21:01:39+03:00",
    "baslik": "Antalya sağlık turizminde yabancı hastaların gözdesi oldu",
@@ -12237,6 +12178,54 @@
    "deneme": 2,
    "sonuc": "seçildi (7/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-23T00:51:31+03:00",
+   "baslik": "Antalyaspor altyapısından yetişen Ali Demirbilek'in yükselişi sürüyor",
+   "dosya": "20261222-antalyaspor-altyapisindan-yetisen-ali-demirbilekin-yukselisi-68dce.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:37)"
+  },
+  {
+   "tarih": "2026-12-23T00:51:31+03:00",
+   "baslik": "Atsorm: Büyüme cebe yansımıyor, sanayi ve turizmde çözüm şart",
+   "dosya": "20261222-atsorm-buyume-cebe-yansimiyor-sanayi-ve-turizmde-cozum-sart-6eddd.md",
+   "deneme": 2,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "bekliyor (sonraki deneme 06:38)"
+  },
+  {
+   "tarih": "2026-12-23T00:51:31+03:00",
+   "baslik": "Eğitim-İş Antalya Şubesi'nden yeni hizmet binası yatırımı",
+   "dosya": "20261222-egitim-is-antalya-subesinden-yeni-hizmet-binasi-yatirimi-6c1a4.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:36)"
+  },
+  {
+   "tarih": "2026-12-23T00:51:31+03:00",
+   "baslik": "İçişleri Bakanlığı müşaviri Engin'den Alanya kaymakamına ziyaret",
+   "dosya": "20261222-icisleri-bakanligi-musaviri-enginden-alanya-kaymakamina-ec35e.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 06:40)"
+  },
+  {
+   "tarih": "2026-12-23T00:51:31+03:00",
+   "baslik": "Serik'te emekli polis memuru Adil Kaya hayatını kaybetti",
+   "dosya": "20261222-serikte-emekli-polis-memuru-adil-kaya-hayatini-kaybetti-65823.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:37)"
+  },
+  {
+   "tarih": "2026-12-23T00:51:31+03:00",
+   "baslik": "Türk-İş Antalya İl Başkanı Kayser'den asgari ücret tepkisi",
+   "dosya": "20261222-turk-is-antalya-il-baskani-kayserden-asgari-ucret-tepkisi-de97c.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:37)"
   }
  ]
 }

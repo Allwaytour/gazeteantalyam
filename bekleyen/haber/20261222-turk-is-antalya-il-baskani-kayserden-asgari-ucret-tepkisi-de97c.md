@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/turk-is-antalyadan-36-bin-521-tllik-asgari-ucrete-itiraz
 bekleme:
   ilk: '2026-12-22T22:37:37+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T00:37:37+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T04:37:37+03:00'
   brief:
     ana_konu: TÜRK-İŞ Antalya İl Başkanı'nın asgari ücret açıklaması
     olmasi_gereken:
