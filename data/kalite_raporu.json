@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T04:14:58+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-13T04:44:53+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6978,28 +6965,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-23T01:06:32+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-20T21:01:39+03:00",
-   "baslik": "Antalya sağlık turizminde yabancı hastaların gözdesi oldu",
-   "kaynak": "Haber Antalya",
-   "kaynak_url": "https://www.haberantalya.com/antalyaya-bu-kez-deniz-icin-degil-saglik-icin-geliyorlar/535322",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261220-antalya-saglik-turizminde-yabanci-hastalarin-gozdesi-oldu-720ac.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-20T21:04:01+03:00",
    "baslik": "Antalya ve ilçelerinde art arda küçük ölçekli depremler kaydedildi",
@@ -12226,6 +12207,14 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 04:37)"
+  },
+  {
+   "tarih": "2026-12-23T01:06:46+03:00",
+   "baslik": "Turizm çalışanlarının kış aylarındaki geçim sıkıntısı meclis gündemine taşındı",
+   "dosya": "20261222-turizm-calisanlarinin-kis-aylarindaki-gecim-sikintisi-meclis-81a9a.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
