@@ -40,8 +40,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/37-genelev-500-daire-alanyada-5-yildizli-otel-serveti-dudak-ucuklatti
 bekleme:
   ilk: '2026-12-22T14:07:16+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T16:07:16+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T20:07:16+03:00'
   brief:
     ana_konu: Matild Manukyan'ın miras listesinde Alanya'da 5 yıldızlı otel bulunduğu iddiaları.
     olmasi_gereken:

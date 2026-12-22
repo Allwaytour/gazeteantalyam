@@ -42,8 +42,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/alihan-kuris-suc-orgutu-operasyonlari-gazipasaya-uzandi-gozaltilar-var
 bekleme:
   ilk: '2026-12-22T14:06:28+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T16:06:28+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T20:06:28+03:00'
   brief:
     ana_konu: Suç örgütü soruşturması kapsamında düzenlenen polis operasyonu.
     olmasi_gereken:
