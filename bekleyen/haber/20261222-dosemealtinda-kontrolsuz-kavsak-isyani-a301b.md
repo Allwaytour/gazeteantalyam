@@ -41,8 +41,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/dosemealtinda-kontrolsuz-kavsak-isyani-muhtardan-yetkililere-klipli-cagri
 bekleme:
   ilk: '2026-12-22T11:07:38+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T13:07:38+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T17:07:38+03:00'
   brief:
     ana_konu: Döşemealtı'nda kontrolsüz kavşaklar için önlem talebi
     olmasi_gereken:

@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T15:44:13+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-12T16:14:15+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6969,92 +6954,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-22T13:05:36+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 4,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 4
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-19T23:29:49+03:00",
-   "baslik": "Antalya'da doktor kardeşin şehit annesine yazdığı not duygulandırdı",
-   "dosya": "20261219-antalyada-doktor-kardesin-sehit-annesine-yazdigi-not-5d8bf.md",
-   "deneme": 3,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-19T23:29:49+03:00",
-   "baslik": "Çorum FK devre arası kampı için Antalya'yı seçecek",
-   "dosya": "20261219-corum-fk-devre-arasi-kampi-icin-antalyayi-sececek-a2299.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:29)"
-  },
-  {
-   "tarih": "2026-12-19T23:29:49+03:00",
-   "baslik": "Manavgat'ta kurulan yeni yıl pazarı renkli görüntülerle açıldı",
-   "dosya": "20261219-manavgatta-kurulan-yeni-yil-pazari-renkli-goruntulerle-2c0e2.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:29)"
-  },
-  {
-   "tarih": "2026-12-20T00:05:37+03:00",
-   "baslik": "Antalya Barosu'ndan Hayata Dönüş Operasyonu açıklaması",
-   "dosya": "20261219-antalya-barosundan-hayata-donus-operasyonu-aciklamasi-ad2fb.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:02)"
-  },
-  {
-   "tarih": "2026-12-20T00:05:37+03:00",
-   "baslik": "Milletvekili Kılıç'tan dış politika ve D-8 eleştirisi",
-   "dosya": "20261219-milletvekili-kilictan-dis-politika-ve-d-8-elestirisi-b7b91.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:02)"
-  },
-  {
-   "tarih": "2026-12-20T00:29:50+03:00",
-   "baslik": "Akkder genel kurulunda Çiğdem Koşan yeniden başkan seçildi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/akkder-cigdem-kosan-ile-devam-dedi/391717",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-akkder-genel-kurulunda-cigdem-kosan-yeniden-baskan-secildi-26eae.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "8b1aa56bb0c05a57",
-    "puan": 8,
-    "gerekce": "Araç kiralama ve anahtar teslimi sürecini net şekilde simgeliyor.",
-    "gorunen": "Bir kişinin elinde araba anahtarıyla kapı koluna yönelmesi",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T00:30:05+03:00",
-   "baslik": "Akdeniz'de Fethiye açıkları merkez üssü olan deprem kaydedildi",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/son-dakika-akdenizde-fethiye-aciklarinda-deprem-meydana-geldi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261219-akdenizde-fethiye-aciklari-merkez-ussu-olan-deprem-d9d45.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-20T00:32:00+03:00",
    "baslik": "Antalya'da seyir halindeki motosiklet alev alarak küle döndü",
@@ -12280,6 +12197,136 @@
    },
    "dosya": "karantina/haber/20261222-antalyada-devam-eden-toki-insaati-tepki-cekiyor-18428.md",
    "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-22T13:05:54+03:00",
+   "baslik": "Turizm çalışanlarının kış aylarındaki geçim sıkıntısı meclis gündemine taşındı",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanya-ve-antalyada-turizm-calisanlari-icin-destek-cagrisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Turizm çalışanlarının kış aylarındaki geçim sıkıntısı Meclis gündemine taşındı → Turizm çalışanlarının kış aylarındaki geçim sıkıntısı meclis gündemine taşındı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-turizm-calisanlarinin-kis-aylarindaki-gecim-sikintisi-meclis-81a9a.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-22T13:06:13+03:00",
+   "baslik": "Kaş Çamlıova'da mermer ocağı tepkisi: Üçüncü başvuruya karşı eylem çağrısı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/kas-camliovada-mermer-ocagina-gecit-verilmeyecek-iki-kez-reddedildi-ucuncu-kez-geldi-camliova-yarin-ayakta/391973",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-kas-camliovada-mermer-ocagi-tepkisi-ucuncu-basvuruya-karsi-a4d0b.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "d5136dac25a12504",
+    "puan": 8,
+    "gerekce": "Bölgenin bitki örtüsü ve ağaç dokusunu doğrudan gösteriyor.",
+    "gorunen": "Büyük ağaçların sıralandığı toprak patika yol.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T13:06:37+03:00",
+   "baslik": "Kaş'taki ormanlık alanda mermer ocağı girişimine çevrecilerden tepki",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-tehdit-altinda-akademisyenin-raporu-tepki-cekti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-kastaki-ormanlik-alanda-mermer-ocagi-girisimine-976b5.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "7c01e7159d5cbfcc",
+    "puan": 7,
+    "gerekce": "Haberin konusunu oluşturan ormanlık alanı ve ağaçları başarılı şekilde temsil ediyor.",
+    "gorunen": "Sisli havada yeşil orman ve iğne yapraklı ağaçlar",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T13:08:03+03:00",
+   "baslik": "Alanya'da hastanede tedavi gören Angelina'nın Rusya'ya nakli sağlandı",
+   "kaynak": "www.antalyabihaber.com",
+   "kaynak_url": "https://www.antalyabihaber.com/angelinanin-rusyaya-nakli-icin-yardim-cagrisi-karsilik-buldu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-alanyada-hastanede-tedavi-goren-angelinanin-rusyaya-nakli-dde81.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "e5d9eb4f03892fb9",
+    "puan": 8,
+    "gerekce": "Brief'te istenen hastane dış mekan kriterini başarıyla karşılıyor, hastane haberleri için uygun bir görsel.",
+    "gorunen": "Gece ışıklandırılmış modern hastane binası dış cephesi",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T13:08:15+03:00",
+   "baslik": "Lara Plajı'nda dört etaplık temizlik: En çok izmarit toplandı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyanin-guzelligi-ile-buyuleyen-plajindan-izmarit-fiskirdi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "baslik: kesme işareti tek karaktere indirildi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-lara-plajinda-dort-etaplik-temizlik-en-cok-izmarit-toplandi-70a86.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-22T13:08:53+03:00",
+   "baslik": "Antalya'nın mimarlık ve kültür tarihine iz bırakan ismi Ercan Evren",
+   "dosya": "20261222-antalyanin-mimarlik-ve-kultur-tarihine-iz-birakan-ismi-ercan-61d82.md",
+   "deneme": 1,
+   "sonuc": "seçildi (9/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-22T13:08:53+03:00",
+   "baslik": "Döşemealtı'nda kontrolsüz kavşak isyanı",
+   "dosya": "20261222-dosemealtinda-kontrolsuz-kavsak-isyani-a301b.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 17:07)"
   }
  ]
 }

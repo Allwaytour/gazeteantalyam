@@ -2,8 +2,6 @@
 title: Antalya'nın mimarlık ve kültür tarihine iz bırakan ismi Ercan Evren
 date: '2026-12-22T10:58:30+03:00'
 ozet: Mimarlık mesleğinin yanı sıra turizm, kültür ve sanat alanındaki çalışmalarıyla tanınan Ercan Evren, kentin yakın dönem tarihine önemli katkılar sundu.
-gorsel: /images/kategori/kultur-sanat.png
-gorsel_kredi: ''
 kategoriler:
 - Kültür-Sanat
 ilceler:
@@ -17,24 +15,31 @@ gorsel_sinif: kitap
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Renkli keçeli kalemler ve mimari bina eskiz çizimleri
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 9/10: Mimarın çizimlerini ve sanat/tasarım çalışmalarını birebir ve yüksek kalitede yansıtıyor.'
+  surum: b2
   konu_imza: e082169bdf59
-  gorsel_url: /images/kategori/kultur-sanat.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/65f3d46b9fbd8c9a.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 9
+    esik: 7
+    gerekce: Mimarın çizimlerini ve sanat/tasarım çalışmalarını birebir ve yüksek kalitede yansıtıyor.
+    tarih: '2026-12-22T13:09:00+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -42,31 +47,9 @@ otomatik: true
 yz: true
 kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/ercan-evren-kimdir-antalyaya-iz-birakan-mimarin-hayati/391955
-bekleme:
-  ilk: '2026-12-22T11:08:49+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T13:08:49+03:00'
-  brief:
-    ana_konu: Mimar Ercan Evren'in mimarlık ve sanat alanındaki çalışmaları.
-    olmasi_gereken:
-    - mimarlık kitabı
-    - çizimler
-    varliklar:
-    - ad: Ercan Evren
-      tur: kisi
-    kacinilacaklar:
-    - suç unsurları
-    - kaza
-    sorgular_en:
-    - architecture books
-    - architectural drawings
-    sorgular_tr:
-    - mimari çizim
-    - sanat sergisi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-  kaynak_ts: 1797926310
+gorsel: /images/haber-gorsel/65f3d46b9fbd8c9a.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Ankara'da 1932 yılında dünyaya gelen Ercan Evren, ilk ve orta öğreniminin ardından Galatasaray Lisesinden mezun oldu. İstanbul Teknik Üniversitesi Mimarlık Fakültesini bitirdikten sonra bir süre İsviçre'de mimar olarak görev yaptı. Türkiye'ye döndükten sonra 1962 yılında Antalya'ya yerleşerek serbest mimarlık bürosu açtı ve kentte yapı sektöründe faaliyet göstermeye başladı.
 
