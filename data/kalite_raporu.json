@@ -1,22 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T18:14:20+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 4,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3,
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.5,
-   "islenen": 8
-  },
-  {
    "tarih": "2026-12-12T18:44:15+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6972,25 +6956,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-22T15:35:52+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1,
+    "kurum": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-20T04:30:46+03:00",
-   "baslik": "Antalya Barosu'ndan Hayata Dönüş Operasyonu açıklaması",
-   "dosya": "20261219-antalya-barosundan-hayata-donus-operasyonu-aciklamasi-ad2fb.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 10:02)"
-  },
-  {
-   "tarih": "2026-12-20T04:30:46+03:00",
-   "baslik": "Çorum FK devre arası kampı için Antalya'yı seçecek",
-   "dosya": "20261219-corum-fk-devre-arasi-kampi-icin-antalyayi-sececek-a2299.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-20T04:30:46+03:00",
    "baslik": "Milletvekili Kılıç'tan dış politika ve D-8 eleştirisi",
@@ -12417,6 +12401,38 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 19:06)"
+  },
+  {
+   "tarih": "2026-12-22T15:37:21+03:00",
+   "baslik": "Antalya'da müze konserleri sürüyor",
+   "kaynak": "Haber Antalya",
+   "kaynak_url": "https://www.haberantalya.com/kaleicinde-opera-ezgileri-yukseldi/535424",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-antalyada-muze-konserleri-suruyor-29ff4.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "1ac8dd6c301494d6",
+    "puan": 9,
+    "gerekce": "İç mekan, tarihi atmosfer ve viyolonsel eşliğindeki klasik müzik konseri haberi mükemmel karşılıyor.",
+    "gorunen": "Tarihi ve şık bir salonda viyolonsel çalan kadın sanatçı",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T15:37:41+03:00",
+   "baslik": "Lara Plajı'nda dört etaplık temizlik: En çok izmarit toplandı",
+   "dosya": "20261222-lara-plajinda-dort-etaplik-temizlik-en-cok-izmarit-toplandi-70a86.md",
+   "deneme": 1,
+   "sonuc": "seçildi (9/10, kurum)",
+   "durum": "yayinlandi"
   }
  ]
 }

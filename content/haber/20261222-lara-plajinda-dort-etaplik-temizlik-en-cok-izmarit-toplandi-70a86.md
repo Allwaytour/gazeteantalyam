@@ -2,8 +2,6 @@
 title: 'Lara Plajı''nda dört etaplık temizlik: En çok izmarit toplandı'
 date: '2026-12-22T12:48:00+03:00'
 ozet: Antalya'da yürütülen uluslararası deniz çöpü izleme programı kapsamında Lara Plajı'nda dört etaplı saha çalışması tamamlandı. Kıyıda toplanan her 10 atıktan yaklaşık 6'sını sigara izmaritleri oluşturdu.
-gorsel: /images/kategori/yasam.png
-gorsel_kredi: ''
 kategoriler:
 - Yaşam
 ilceler:
@@ -16,24 +14,31 @@ gorsel_sinif: sahil
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: gercek
 gorsel_secim:
-  tur: kategori
+  tur: gercek
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Kumsalda atık toplayan ve çöpleri ayıran gönüllüler
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 9/10: Haberin olayını, eylemini ve ortamını birebir gösteren en uygun görselsel çalışma.'
+  surum: b2
   konu_imza: 4d8db03f4e1f
-  gorsel_url: /images/kategori/yasam.png
-  kontrol: {}
+  gorsel_url: /images/kurum/0224544696ca2480.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 9
+    esik: 7
+    gerekce: Haberin olayını, eylemini ve ortamını birebir gösteren en uygun görselsel çalışma.
+    tarih: '2026-12-22T15:38:03+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,33 +46,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyanin-guzelligi-ile-buyuleyen-plajindan-izmarit-fiskirdi
-bekleme:
-  ilk: '2026-12-22T13:08:41+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T15:08:41+03:00'
-  brief:
-    ana_konu: Lara Plajı'nda yapılan deniz çöpü izleme ve temizlik çalışması
-    olmasi_gereken:
-    - kumsal
-    - sahil
-    - çöp torbası
-    - atık toplama
-    varliklar:
-    - ad: Lara Plajı
-      tur: mekan
-    kacinilacaklar:
-    - kapalı bina
-    - şehir merkezi
-    sorgular_en:
-    - beach cleanup Antalya
-    - marine litter watch beach
-    sorgular_tr:
-    - Lara Plajı
-    - sahil temizliği
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797932880
+gorsel: /images/kurum/0224544696ca2480.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Muratpaşa Belediyesi, Türkiye Çevre Eğitim Vakfı Antalya Şubesi, Lara Turizm Yatırımcıları Birliği ve Çevre Mühendisleri Odası Antalya Şubesi iş birliğiyle yürütülen uluslararası deniz çöpü izleme programı Marine Litter Watch kapsamında Lara Plajı'nda saha çalışmaları tamamlandı. Uluslararası Sıfır Atık Günü'nde başlayan ve yıl boyunca aynı kıyı şeridinde sürdürülen dört etaplık çalışmalarda atık miktarı ile çeşitliliğindeki mevsimsel değişimler takip edildi. Çeşitli okullardan yüzlerce öğrencinin destek verdiği çalışmalarda toplanan atıklar ayrıştırılarak uluslararası veri sistemine kaydedildi.
 
