@@ -43,8 +43,8 @@ kaynak: Canlı Gaste
 kaynak_url: https://www.canligaste.com/antalya-da-bakan-ersoy-dan-buyume-potansiyeli-yuksek-pazar-mesaji/977536/
 bekleme:
   ilk: '2026-12-22T19:35:49+03:00'
-  deneme: 1
-  sonraki: '2026-12-23T01:35:49+03:00'
+  deneme: 2
+  sonraki: '2026-12-23T07:35:49+03:00'
   brief:
     ana_konu: Kültür ve Turizm Bakanı Mehmet Nuri Ersoy'un Antalya'daki turizm zirvesinde yaptığı konuşma.
     olmasi_gereken:

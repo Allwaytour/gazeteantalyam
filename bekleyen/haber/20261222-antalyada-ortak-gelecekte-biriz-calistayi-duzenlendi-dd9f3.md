@@ -43,8 +43,8 @@ kaynak: İletişim Başkanlığı
 kaynak_url: https://www.iletisim.gov.tr/turkce/duyurular/detay/antalyada-ortak-gelecekte-biriz-calistayi-duzenlendi
 bekleme:
   ilk: '2026-12-22T19:08:24+03:00'
-  deneme: 1
-  sonraki: '2026-12-23T01:08:24+03:00'
+  deneme: 2
+  sonraki: '2026-12-23T07:08:24+03:00'
   brief:
     ana_konu: Antalya'da gerçekleştirilen Ortak Gelecekte Biriz çalıştayı
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - çalıştay toplantısı
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797945613
 ---
 İletişim Başkanlığı tarafından hayata geçirilen Ortak Gelecekte Biriz Stratejik İletişim Kampanyası çerçevesindeki çalıştay serisinin Antalya buluşması gerçekleştirildi. Toplumsal Bütünleşme, Güven ve Ortak Refah temasıyla düzenlenen programa Antalya'nın yanı sıra Burdur ve Isparta'dan siyaset, akademi, medya, iş dünyası ve sivil toplum temsilcileri katıldı.

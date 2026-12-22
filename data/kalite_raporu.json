@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T04:44:53+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 3,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-13T05:15:02+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6978,36 +6965,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-23T01:36:28+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 2
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-20T21:04:01+03:00",
-   "baslik": "Antalya ve ilçelerinde art arda küçük ölçekli depremler kaydedildi",
-   "dosya": "20261220-antalya-ve-ilcelerinde-art-arda-kucuk-olcekli-depremler-5b702.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:31)"
-  },
-  {
-   "tarih": "2026-12-20T21:31:34+03:00",
-   "baslik": "Antalyaspor voleybol derbisinde 07 Mega Spor'u mağlup etti",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/antalya-derbisinde-antalyaspor-07-mega-spordan-rovansi-aldi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261220-antalyaspor-voleybol-derbisinde-07-mega-sporu-maglup-etti-7f30c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-20T21:32:04+03:00",
    "baslik": "Antalya Mimarlar Odası'ndan meslektaşları buluşturan yılbaşı gecesi",
@@ -12215,6 +12188,22 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-23T01:36:39+03:00",
+   "baslik": "Antalya'da Ortak Gelecekte Biriz çalıştayı düzenlendi",
+   "dosya": "20261222-antalyada-ortak-gelecekte-biriz-calistayi-duzenlendi-dd9f3.md",
+   "deneme": 2,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "bekliyor (sonraki deneme 07:08)"
+  },
+  {
+   "tarih": "2026-12-23T01:36:39+03:00",
+   "baslik": "Bakan Ersoy'dan Antalya'da yeni turizm pazarları mesajı",
+   "dosya": "20261222-bakan-ersoydan-antalyada-yeni-turizm-pazarlari-mesaji-61249.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 07:35)"
   }
  ]
 }
