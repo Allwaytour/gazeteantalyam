@@ -42,8 +42,8 @@ kaynak: Serik Postası Gazetesi
 kaynak_url: https://serikpostasi.com/haber/serik-lisesinin-mezunlari-525-sayfalik-kitapta-bulustu-9530
 bekleme:
   ilk: '2026-12-22T22:06:44+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T00:06:44+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T04:06:44+03:00'
   brief:
     ana_konu: Serik Lisesi'nin mezunlarını ve tarihini anlatan 525 sayfalık kitap çalışması.
     olmasi_gereken:

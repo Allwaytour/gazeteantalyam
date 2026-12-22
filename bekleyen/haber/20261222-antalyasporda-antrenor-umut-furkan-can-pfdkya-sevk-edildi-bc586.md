@@ -43,8 +43,8 @@ kaynak: kayserihaber.com
 kaynak_url: https://www.kayserihaber.com/tff-kayserispor-boluspor-maci-pfdk
 bekleme:
   ilk: '2026-12-22T22:07:01+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T00:07:01+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T04:07:01+03:00'
   brief:
     ana_konu: Antalyaspor antrenörünün disiplin kuruluna sevki
     olmasi_gereken:
