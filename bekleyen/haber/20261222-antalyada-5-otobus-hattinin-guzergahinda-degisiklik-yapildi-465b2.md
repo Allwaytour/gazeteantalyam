@@ -44,8 +44,8 @@ kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/antalyada-5-otobus-hattinda-guzergah-degisikligi
 bekleme:
   ilk: '2026-12-22T14:38:13+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T16:38:13+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T20:38:13+03:00'
   brief:
     ana_konu: Antalya'da bazı otobüs hatlarının güzergahlarının değiştirilmesi.
     olmasi_gereken:

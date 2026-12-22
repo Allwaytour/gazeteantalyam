@@ -43,8 +43,8 @@ kaynak: Tourism Today
 kaynak_url: https://www.tourismtoday.net/turizm-haberleri/destinasyon/expo-antalya-ile-antalyanin-hedefi-12-ay-turizm
 bekleme:
   ilk: '2026-12-22T14:08:00+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T16:08:00+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T20:08:00+03:00'
   brief:
     ana_konu: Antalya'da EXPO alanının fuar merkezine dönüştürülmesi ve ulaşım yatırımları
     olmasi_gereken:

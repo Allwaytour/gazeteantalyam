@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/video/serik/serikte-muhurlu-binanin-bahcesinde-cadir-nobeti-olmemizi-mi-bekliyorlar/391985
 bekleme:
   ilk: '2026-12-22T14:36:26+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T16:36:26+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T20:36:26+03:00'
   brief:
     ana_konu: Serik'te zemin kayması nedeniyle mühürlenen apartmanda yaşayan vatandaşların çadırda nöbet tutması
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - çadır
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 4 column 7 (char 29)'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797938827
 ---
 Antalya'nın Serik ilçesi Kökez Mahallesi'nde bulunan 9 daireli bir apartmanda yaşayan vatandaşların yaşadığı mağduriyet yıllardır devam ediyor. Teslim edildikten kısa süre sonra duvarlarında çatlaklar oluşan binada zemin kayması nedeniyle dev yarıklar meydana geldi. Kapı ve pencerelerin kullanılamaz hale geldiği, zemininde çökmeler oluşan yapı, tehlike arz ettiği gerekçesiyle yetkililer tarafından mühürlendi.
