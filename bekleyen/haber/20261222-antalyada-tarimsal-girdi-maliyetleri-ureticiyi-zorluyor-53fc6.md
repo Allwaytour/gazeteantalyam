@@ -42,8 +42,8 @@ kaynak: Haber Antalya
 kaynak_url: https://www.haberantalya.com/antalyada-ciftcinin-maliyet-yuku-buyuyor-uretici-kaybina-dikkat/535419
 bekleme:
   ilk: '2026-12-22T20:07:26+03:00'
-  deneme: 1
-  sonraki: '2026-12-23T02:07:26+03:00'
+  deneme: 2
+  sonraki: '2026-12-23T08:07:26+03:00'
   brief:
     ana_konu: Tarımsal girdi maliyetlerindeki artışın üretici üzerindeki etkisi
     olmasi_gereken:
