@@ -1,27 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T12:13:59+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "kurum": 1
-   },
-   "ajans_kaynakli": [
-    {
-     "baslik": "Antalya'da geleneksel el sanatları kursları yoğun ilgi görüyor",
-     "kaynak": "Anka Haber",
-     "url": "https://ankahaber.net/haber/atasem-de-kece-cini-ve-su-kabagi-suslemeleri-sanata-donusuyor-ef188850"
-    }
-   ],
-   "ort_gorsel_puani": 10.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-12T12:44:05+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6978,28 +6957,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-22T10:05:09+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-19T19:59:46+03:00",
-   "baslik": "Antalya Barosu'ndan Tayfun Kahraman kararlarının uygulanması çağrısı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-barosundan-tayfun-kahraman-tepkisi-ulkemiz-anayasasizliga-terk-edilemez/391765",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261219-antalya-barosundan-tayfun-kahraman-kararlarinin-uygulanmasi-dbe4a.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-19T20:00:20+03:00",
    "baslik": "Antalya'da fidan dikim etkinliği gerçekleştirildi",
@@ -12210,6 +12183,14 @@
    "tarih": "2026-12-22T09:35:22+03:00",
    "baslik": "Bakan Işıkhan Antalya'da istihdam ve çalışma hayatı zirvesine katıldı",
    "dosya": "20261221-bakan-isikhan-antalyada-istihdam-ve-calisma-hayati-zirvesine-9bc01.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-22T10:05:26+03:00",
+   "baslik": "Antalya'da gazeteciye yönelik tehdit girişimine soruşturma",
+   "dosya": "20261221-antalyada-gazeteciye-yonelik-tehdit-girisimine-sorusturma-b8a8b.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
