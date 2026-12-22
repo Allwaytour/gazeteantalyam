@@ -44,8 +44,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/altso-myodan-alanya-kaymakami-ozturke-ziyaret
 bekleme:
   ilk: '2026-12-22T17:37:14+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T19:37:14+03:00'
+  deneme: 1
+  sonraki: '2026-12-22T23:37:14+03:00'
   brief:
     ana_konu: ALTSO Meslek Yüksekokulu yönetiminin Alanya Kaymakamı Şakir Öner Öztürk'ü ziyaret etmesi.
     olmasi_gereken:

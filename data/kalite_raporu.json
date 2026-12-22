@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T21:44:27+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-12T22:14:34+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6969,68 +6956,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-22T19:34:06+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "kurum": 1,
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-20T14:32:06+03:00",
-   "baslik": "Antalya'da genç dansçılar ormanın muhafızları için sahneye çıkıyor",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-90-cocuk-ve-genc-dansci-ormanin-muhafizlari-icin-sahnede",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261220-antalyada-genc-danscilar-ormanin-muhafizlari-icin-sahneye-fbb72.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-20T14:32:22+03:00",
-   "baslik": "21 Aralık kış gündönümünde Antalya'da gece ve gündüz süreleri",
-   "kaynak": "Haberton",
-   "kaynak_url": "https://haberton.com/21-aralikta-en-uzun-gece-kac-saat-istanbul-ankara-izmir-ve-antalya-icin-hesap/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-21-aralik-kis-gundonumunde-antalyada-gece-ve-gunduz-sureleri-c3190.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "fb127b13c1581e3f",
-    "puan": 8,
-    "gerekce": "Akşamüstü gökyüzü ve gün batımı ışıklarını estetik ve doğrudan yansıtıyor.",
-    "gorunen": "Sisli kır manzarasında turuncu gün batımı ışıkları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T14:32:56+03:00",
-   "baslik": "Birleşik Emekliler Sendikası Antalya'da dayanışma kahvaltısı düzenledi",
-   "dosya": "20261220-birlesik-emekliler-sendikasi-antalyada-dayanisma-kahvaltisi-33d80.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:31)"
-  },
-  {
-   "tarih": "2026-12-20T14:32:56+03:00",
-   "baslik": "Deva Partisi Antalya teşkilatı Ali Babacan'ın Denizli programına katıldı",
-   "dosya": "20261220-deva-partisi-antalya-teskilati-ali-babacanin-denizli-395cd.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:30)"
-  },
   {
    "tarih": "2026-12-20T14:32:56+03:00",
    "baslik": "Manavgat Belediyespor ile Gazipaşa Belediyespor bugün karşılaşıyor",
@@ -12344,6 +12288,81 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 01:06)"
+  },
+  {
+   "tarih": "2026-12-22T19:34:40+03:00",
+   "baslik": "Alanya esnafı için ortak hizmet merkezi ve festival masada",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/alanyada-esnaf-icin-ortak-hizmet-merkezi-ve-festival-adimi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-alanya-esnafi-icin-ortak-hizmet-merkezi-ve-festival-masada-b9439.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "e115e2c913328968",
+    "puan": 10,
+    "gerekce": "Haberdeki belediye ve esnaf odası buluşmasını, ilgilileri ve mekânı birebir gösteren kusursuz bir görsel.",
+    "gorunen": "Alanya Mobilyacılar Doğramacılar ve Hızarcılar Odası önünde toplanan heyet",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T19:35:44+03:00",
+   "baslik": "Bakan Ersoy'dan Antalya'da yeni turizm pazarları mesajı",
+   "kaynak": "Canlı Gaste",
+   "kaynak_url": "https://www.canligaste.com/antalya-da-bakan-ersoy-dan-buyume-potansiyeli-yuksek-pazar-mesaji/977536/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-bakan-ersoydan-antalyada-yeni-turizm-pazarlari-mesaji-61249.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-22T19:36:04+03:00",
+   "baslik": "Antalya Belek'te yeni turizm yatırımı: Kaya Signature Belek açılıyor",
+   "kaynak": "Turizm Güncel",
+   "kaynak_url": "https://www.turizmguncel.com/haber/antalyada-506-odalik-ultra-luks-yeni-otel-acilis-tarihi-netlesti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-antalya-belekte-yeni-turizm-yatirimi-kaya-signature-belek-8b41d.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "5fe235f6c6496032",
+    "puan": 8,
+    "gerekce": "Açık havuz, peyzaj ve lüks tatil köyü mimarisiyle Belek yatırımı haberine oldukça uygun.",
+    "gorunen": "Palmiyelerle çevrili lüks tatil köyü havuzu ve beyaz binalar",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T19:37:46+03:00",
+   "baslik": "Alanya Kaymakamı Öztürk'e ALTSO Meslek Yüksekokulu'ndan ziyaret",
+   "dosya": "20261222-alanya-kaymakami-ozturke-altso-meslek-yuksekokulundan-c6667.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:37)"
   }
  ]
 }
