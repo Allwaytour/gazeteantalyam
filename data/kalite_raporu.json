@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T13:13:58+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-12T13:43:57+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6968,73 +6955,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-22T11:05:18+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 3,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-19T20:01:14+03:00",
-   "baslik": "Antalya'da bir apartmanın çatısındaki elektrik panosunda yangın çıktı",
-   "dosya": "20261219-antalyada-bir-apartmanin-catisindaki-elektrik-panosunda-bd9ad.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:59)"
-  },
-  {
-   "tarih": "2026-12-19T20:01:14+03:00",
-   "baslik": "Milletvekili Arı'dan esnafın vergi yükü tepkisi",
-   "dosya": "20261219-milletvekili-aridan-esnafin-vergi-yuku-tepkisi-d7665.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:59)"
-  },
-  {
-   "tarih": "2026-12-19T20:29:39+03:00",
-   "baslik": "Antalyaspor Teknik Direktörü Osman Özköylü'den kadro belirsizliği açıklaması",
-   "dosya": "20261219-antalyaspor-teknik-direktoru-osman-ozkoyluden-kadro-acfe5.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 00:29)"
-  },
-  {
-   "tarih": "2026-12-19T20:36:57+03:00",
-   "baslik": "Antalya'da trafik için otobüs koridoru ve sıkı denetim çağrısı",
-   "dosya": "20261219-antalyada-trafik-icin-otobus-koridoru-ve-siki-denetim-c91bf.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:30)"
-  },
-  {
-   "tarih": "2026-12-19T20:36:57+03:00",
-   "baslik": "Kepezspor ve Bigaspor lig mücadelesinde karşı karşıya geliyor",
-   "dosya": "20261219-kepezspor-ve-bigaspor-lig-mucadelesinde-karsi-karsiya-c628b.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 02:29)"
-  },
-  {
-   "tarih": "2026-12-19T21:59:33+03:00",
-   "baslik": "Antalya'da siyaset ve yerel yönetim dünyasını buluşturan düğün",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/magazin/antalya-21-donem-il-genel-meclis-uyesi-ayhan-abayin-oglu-evlendi/391769",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261219-antalyada-siyaset-ve-yerel-yonetim-dunyasini-bulusturan-fcfa4.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "56934d03e0fb681f",
-    "puan": 8,
-    "gerekce": "Gelin, damat ve düğün ortamını (buket, alyans) yakından başarıyla yansıtıyor.",
-    "gorunen": "Gelin buketini tutan çiftin elleri ve alyansları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-19T22:01:43+03:00",
    "baslik": "Milletvekili Kılıç'tan dış politika ve D-8 eleştirisi",
@@ -12151,6 +12089,122 @@
    "tarih": "2026-12-22T10:35:42+03:00",
    "baslik": "Antalyaspor'da sezonun ilk yarısı beklentilerin uzağında geçti",
    "dosya": "20261221-antalyasporda-sezonun-ilk-yarisi-beklentilerin-uzaginda-34374.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-22T11:05:35+03:00",
+   "baslik": "Alanya'da bir markette satılan tavuk ürünleri tepki topladı",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-zincir-markette-bozuk-tavuk-iddiasi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: resmi → resmî",
+     "metin: resmi → resmî"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-alanyada-bir-markette-satilan-tavuk-urunleri-tepki-topladi-cfeae.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "3344c934c98d1eb8",
+    "puan": 8,
+    "gerekce": "Brief'te istenen market reyonu ve soğutucu dolap ögesini net bir şekilde gösteriyor, haberle doğrudan ilgili.",
+    "gorunen": "Marketin et ve tavuk ürünlerinin sergilendiği soğutucu reyonu.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T11:07:06+03:00",
+   "baslik": "Döşemealtı'nda kontrolsüz kavşak isyanı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/dosemealtinda-kontrolsuz-kavsak-isyani-muhtardan-yetkililere-klipli-cagri",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-dosemealtinda-kontrolsuz-kavsak-isyani-a301b.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-22T11:07:45+03:00",
+   "baslik": "Antalya'nın mimarlık ve kültür tarihine iz bırakan ismi Ercan Evren",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/ercan-evren-kimdir-antalyaya-iz-birakan-mimarin-hayati/391955",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-antalyanin-mimarlik-ve-kultur-tarihine-iz-birakan-ismi-ercan-61d82.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-22T11:08:56+03:00",
+   "baslik": "Alanya'da yağışların ardından bozulan yollar tepki çekiyor",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-yol-cilesi-bitmiyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-alanyada-yagislarin-ardindan-bozulan-yollar-tepki-cekiyor-670bd.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-22T11:10:50+03:00",
+   "baslik": "Alanya'da ikinci el oto pazarında ilanlar arttı ama satışlar düştü",
+   "kaynak": "www.mansetalanya.com",
+   "kaynak_url": "https://www.mansetalanya.com/ikinci-el-aracta-ilan-cok-musteri-yok-alanyada-galericiler-ne-yasiyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-alanyada-ikinci-el-oto-pazarinda-ilanlar-artti-ama-satislar-80ab4.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "40f3838e937ae8a9",
+    "puan": 8,
+    "gerekce": "Galeri sahası ve satışa çıkarılmış ikinci el araçları net şekilde yansıtıyor.",
+    "gorunen": "Oto galeri sahasında park halindeki satılık otomobiller",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T11:12:37+03:00",
+   "baslik": "Aliye Coşar'dan komisyon raporlarının uygulanmamasına tepki",
+   "dosya": "20261221-aliye-cosardan-komisyon-raporlarinin-uygulanmamasina-tepki-7210e.md",
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
