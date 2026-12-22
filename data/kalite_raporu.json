@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T03:14:55+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-13T03:45:11+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6976,17 +6963,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.5,
    "islenen": 5
+  },
+  {
+   "tarih": "2026-12-23T00:36:27+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-20T20:01:22+03:00",
-   "baslik": "Muhittin Böcek'ten cezaevinden taziye mesajı",
-   "dosya": "20261220-muhittin-bocekten-cezaevinden-taziye-mesaji-065b8.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:33)"
-  },
   {
    "tarih": "2026-12-20T20:31:55+03:00",
    "baslik": "Antalya Arkeoloji Müzesi'nin açılış tarihi 2027 yılına ertelendi",
@@ -12235,6 +12229,14 @@
    "deneme": 1,
    "sonuc": "adayların hepsi elendi (tekrar/indirme)",
    "durum": "bekliyor (sonraki deneme 04:06)"
+  },
+  {
+   "tarih": "2026-12-23T00:36:37+03:00",
+   "baslik": "Alanya muhtarlarından Ankara çıkarması: Talepler iletildi",
+   "dosya": "20261222-alanya-muhtarlarindan-ankara-cikarmasi-talepler-iletildi-1c752.md",
+   "deneme": 2,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }

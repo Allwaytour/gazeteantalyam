@@ -1,55 +1,5 @@
 [
  {
-  "tarih": "2026-12-19T05:58:47+03:00",
-  "haber": "20261218-antalya-emniyet-vefa-ve-dayanisma-derneginden-ilk-genel-075d4.md",
-  "baslik": "Antalya Emniyet Vefa ve Dayanışma Derneğinden ilk genel kurul",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "aday_sayisi": 8,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "02d0a36cf8b15445",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
-   },
-   {
-    "id": "9c3945029aa86bfa",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261127-cop31in-antalyanin-2027-turizm-)"
-   },
-   {
-    "id": "8419d4437caf67fe",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
-   },
-   {
-    "id": "3ff2b14f496eecb0",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-cihat-yayci-antalyada-konustu-t)"
-   },
-   {
-    "id": "373b16c27e43fb9d",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
-   },
-   {
-    "id": "de1b59ad4afbaf36",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-goz-hekimleri-60-ulusal-kongre-)"
-   },
-   {
-    "id": "be8c5062081591eb",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261124-antalya-uluslararasi-secim-foru)"
-   },
-   {
-    "id": "b899c97d3f9bf376",
-    "puan": 0,
-    "neden": "puan 0 < 7"
-   }
-  ]
- },
- {
   "tarih": "2026-12-19T05:58:57+03:00",
   "haber": "20261218-saadet-partisi-antalyadan-bakim-merkezleri-icin-denetim-63827.md",
   "baslik": "Saadet Partisi Antalya'dan bakım merkezleri için denetim çağrısı",
@@ -32991,6 +32941,68 @@
     "id": "9f001699cdadc499",
     "puan": null,
     "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g862ebd0ebea131cf622af3ed8ec9cf0edfbc"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-23T00:36:37+03:00",
+  "haber": "20261222-alanya-muhtarlarindan-ankara-cikarmasi-talepler-iletildi-1c752.md",
+  "baslik": "Alanya muhtarlarından Ankara çıkarması: Talepler iletildi",
+  "sonuc": "seçildi (7/10, pixabay)",
+  "aday_sayisi": 10,
+  "secilen": {
+   "id": "33a2f1256a6d41d9",
+   "puan": 7,
+   "gerekce": "Ankara'daki bir ziyareti temsil eden genel bir şehir planı, haberin Ankara'da geçtiğini doğrular nitelikte.",
+   "gorunen": "Ankara Kalesi ve şehir manzarası.",
+   "taninir_yuz": false,
+   "cekim_yili": ""
+  },
+  "reddedilen": [
+   {
+    "id": "42d6864bdc0b7d1e",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (budapest)"
+   },
+   {
+    "id": "9cfeab4ed5cdd0fd",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "d56a8a660bc1c86d",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (budapest)"
+   },
+   {
+    "id": "f03eac2cc21412e1",
+    "puan": 4,
+    "neden": "puan 4 < 7; kesin ret: yabanci_polis"
+   },
+   {
+    "id": "fcb0f724413cf6c7",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: baska_sehir"
+   },
+   {
+    "id": "4172881468b38a27",
+    "puan": 8,
+    "neden": "kesin ret: baska_sehir (anitkabir); kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "746f180dc9d156de",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (budapest)"
+   },
+   {
+    "id": "33474b2e8b8a4e3a",
+    "puan": 5,
+    "neden": "puan 5 < 7; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
+   },
+   {
+    "id": "41ea778249769ca1",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (budapest)"
    }
   ]
  }
