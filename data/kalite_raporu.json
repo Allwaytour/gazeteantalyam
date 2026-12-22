@@ -1,22 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T14:13:59+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "kurum": 1,
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.5,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-12T14:43:54+03:00",
    "surum": "k1/b2",
    "yayinlanan": 4,
@@ -6970,33 +6954,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-22T11:45:38+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-19T22:59:37+03:00",
-   "baslik": "Elektrik Mühendisleri Odası Antalya Şubesi'nden onur gecesi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/emo-antalyada-onur-gecesi-saban-tattan-25ten-60-yila-mesleki-vefa/391770",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261219-elektrik-muhendisleri-odasi-antalya-subesinden-onur-gecesi-5fe97.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "6ae082eae3ee753a",
-    "puan": 7,
-    "gerekce": "Gecenin düzenlendiği kapalı salonu ve davet masalarını gösteriyor, ancak doğrudan ödül törenini yansıtmıyor.",
-    "gorunen": "Işıklandırmalı ahşap tavanlı uzun yemek masalarının yer aldığı kapalı salon",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-19T22:59:52+03:00",
    "baslik": "Antalya'daki otellerin ilave yatak kapasitesine katılım payı geliyor",
@@ -12236,6 +12211,32 @@
    "durum": "gorsel_bekliyor",
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-22T11:45:50+03:00",
+   "baslik": "Antalya'da Hayatpark Yılbaşı Çarşısı kapılarını açtı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/konyaalti/antalyada-yilbasi-coskusu-hayatparkta-7-ocaka-kadar-acik/391961",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Antalya'da HayatPark Yılbaşı Çarşısı kapılarını açtı → Antalya'da Hayatpark Yılbaşı Çarşısı kapılarını açtı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-antalyada-hayatpark-yilbasi-carsisi-kapilarini-acti-a5ae0.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "f9312b6ce62aa260",
+    "puan": 7,
+    "gerekce": "Yılbaşı çarşısı konseptini ve dekorasyonunu net bir şekilde gösteriyor, açık hava etkinlik alanına uygun.",
+    "gorunen": "Işıklandırmalı ahşap yılbaşı çarşısı kulübesi ve atlıkarınca",
+    "taninir_yuz": false,
+    "cekim_yili": ""
    }
   }
  ]
