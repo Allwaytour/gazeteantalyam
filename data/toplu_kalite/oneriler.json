@@ -267536,9 +267536,6 @@
     "once": {
      "url": "/images/haber-gorsel/5bc37df8b164bb5c.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Görsel futbol maçı hakemini gösteriyor, kupayla ilgili olmasa da haberin konusunu destekliyor.",
      "gorunen": "Futbol sahasında bayrak tutan bir hakem",
@@ -267736,9 +267733,6 @@
     "once": {
      "url": "/images/haber-gorsel/b9fd6aee56c6b3e9.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Kentsel dönüşüm haberine genel bir bina görseli olarak uygun ancak özel bir projeyi veya kişiyi yansıtmıyor.",
      "gorunen": "Modern bir binanın beyaz balkonları",
@@ -267772,16 +267766,6 @@
       "siyasi miting",
       "protesto pankartı"
      ],
-     "sorgular_en": [
-      "urban transformation construction site",
-      "modern residential buildings Antalya",
-      "housing project construction"
-     ],
-     "sorgular_tr": [
-      "Antalya kentsel dönüşüm",
-      "inşaat alanı",
-      "toplu konut"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -267789,43 +267773,36 @@
      {
       "id": "07264e4620f1ecf7",
       "url": "https://pixabay.com/get/gaba8bf7b717d2e26129c9a7be08176b54896f532ba266a35911ca0f493680ccdbdf45d7ea38cd608e10d19107eeac0251eb2763c19563c4955e4016103e8b5b7_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261120-antalya-vakiflar-bolge-mudurlug)"
      },
      {
       "id": "49b3c689112ab5d7",
       "url": "https://pixabay.com/get/g063a724e50c47378cb0e0469a0651db6c2928edc2937bc4d3981a876d9504877e17ae0fb35bd22f1adf40744ef99fb445b700d43a17000b8fe9ddba9bde6032f_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261121-alanya-kestelde-daire-yangini-c)"
      },
      {
       "id": "24aaac90a622a0bf",
       "url": "https://pixabay.com/get/g817a1b920a120dde77f2e544d3ed61f5cd7bf2d7c67e1b32224350d38c504b341b0eca1f333c2017b42b2a098280cfaa59001eb13db416005e986f11de5277c8_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261130-alanyadaki-incekum-halk-plajind)"
      },
      {
       "id": "c17f03bb59ea4f6d",
       "url": "https://pixabay.com/get/g8814ec45eaa3d3de2192f73e14cab0e7da960678131886290558a8bb4fa009cb414161f72120354dae97eda1ce7c83663706e030d608dc554805aa07f326f65f_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261202-antalyada-binalarin-yonu-ve-ene)"
      },
      {
       "id": "d48eaadeb3794ae1",
       "url": "https://pixabay.com/get/g1dbb24a61b2d4679448d466da9b538bf5f015f754ba0c6517f51b3c2e065a8b877eeacda1713a83ae1ad80c2c2c62e0244b8b55e4f29fe6fec24ed806949cb8f_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261121-ibradidaki-hastane-projesinde-z)"
      },
      {
       "id": "7eea0e9134c81428",
       "url": "https://pixabay.com/get/g6232010888935d1924ac5c20aea96b474809a989b3bc264c5cbc3d7746a1ede8cd7da84761db38aecc1672546e5b7653a721f5399c996fa05d7bba14555d1e70_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261201-altintasin-imar-sorunlari-adale)"
      },
      {
       "id": "641e4d1867231644",
       "url": "https://pixabay.com/get/ga46b81f1910850c83c08bb6d4d7d6ff9bae99b88c26f31c181ba297582904f8f653573e88c2aaae6c22b13a8affd8e8fc798a31472133693d54616d04f69626b_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Kentsel dönüşümün finansal boyutunu temsil eden stok bir görsel, ancak haberin somut gerçekliğiyle doğrudan bir bağı yok.",
       "neden": "puan 4 < 7"
@@ -267833,7 +267810,6 @@
      {
       "id": "ccc27eca7980ef7b",
       "url": "https://pixabay.com/get/g68e319f89d56c39984725a09a5e9ace49cdae73afec5f8c7207384f87c63c20a5313afa9027547c9924e7393eb9d8be51f961c806a8e5e280085c629ae7c8d45_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "İnşaat ve planlama temalı stok görsel, haberin içeriğiyle dolaylı bir ilişki kuruyor.",
       "neden": "puan 4 < 7"
@@ -267841,7 +267817,6 @@
      {
       "id": "809b64283c7fdcbc",
       "url": "https://pixabay.com/get/geec7b181aaf28492fe83eb89b94a5caa6d48f22f66a536ce619d66be12fb3debdab3eca161a8c247fae0b18c17d8693425b5bbed20c36f79710fd76dacc6949b_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Konut projesini temsil eden genel bir görsel, ancak Antalya'daki spesifik projeyle ilgisi yok.",
       "neden": "puan 5 < 7"
@@ -267849,7 +267824,6 @@
      {
       "id": "f10e0234c5d3c62a",
       "url": "https://pixabay.com/get/g1110fc0eae4dd67a0738726c87c407a65a026fd7aca6feb76b6aaf057398b0ed68e425293f5edbc53d88e324dca851a21beb5679c318d7f4878a71e882b800ae_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "İnşaat alanı vurgusu brief ile uyumlu, ancak genel bir stok görsel olduğu için puanı sınırlı.",
       "neden": "puan 6 < 7"
@@ -267857,7 +267831,6 @@
      {
       "id": "a76c397e635ea51c",
       "url": "https://pixabay.com/get/g7b4df1808b4fca60a9ab6d190640bf47cb859d57a014178d38eeae750e1a7cc5f8471619d2a62a56bef18680f2c495e5_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Modern konut projelerini temsil eden genel bir şehir görseli, haberin konusuyla dolaylı ilgili.",
       "neden": "puan 5 < 7"
@@ -267865,17 +267838,10 @@
      {
       "id": "d21962c0a719fea5",
       "url": "https://pixabay.com/get/g73ac88c683662007bd0dd0521cc9011f58b7fc6729050a6fc46ee5448c55a0ad453dfb1f4ecc4bd731bf7365444d45c1f2c2f326f58c52227c676674b11f02b7_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Kentsel dönüşüm sonrası oluşabilecek toplu konut yapısını iyi temsil ediyor, haberin atmosferine uygun.",
       "neden": "kesin ret: baska_sehir (ankara)"
      }
-    ],
-    "notlar": [
-     "kurum sayfası okunamadı (Akdeniz Üniversitesi): Page.goto: Download is starting\nCall log:\n  - navigating to \"https://avesis.akde",
-     "Commons 'Sur Yapı': 12 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
-     "Commons 'Büşra Özdemir': 1 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
-     "Commons 'inşaat alanı': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -268866,9 +268832,6 @@
     "once": {
      "url": "/images/haber-gorsel/150e1ea756ea7517.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Tarımsal destekleme toplantılarıyla ilgili metni dolaylı olarak destekleyen bir sera ve çalışanlar görseli.",
      "gorunen": "Sera önünde duran üç tarım işçisi",
@@ -268898,16 +268861,6 @@
       "bozulmuş gıda",
       "yetişkin odaklı tarım toplantısı"
      ],
-     "sorgular_en": [
-      "students in classroom",
-      "food safety education",
-      "children learning about food"
-     ],
-     "sorgular_tr": [
-      "sınıfta eğitim gören öğrenciler",
-      "gıda güvenliği eğitimi",
-      "ilkokul öğrencileri"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -268915,37 +268868,31 @@
      {
       "id": "5ecc84466e9a9b46",
       "url": "https://pixabay.com/get/g16747ec79f91f91fefb778afdf0df6fd1adfe7ee94a8beead1c8a29de5987480181e033513bd23c84d21809d7527bf91c5e24b4837afb0b1f95b2187f85b132c_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261126-bakan-tekinden-ogretmen-atamala)"
      },
      {
       "id": "dab455596872e8e9",
       "url": "https://pixabay.com/get/gd84170c297d16a437c6d98443e7d0139d4e2194bc706ba10a8671d909223efbc9d5048b3497d7f4325e6271d5ee7953f50a2e8c2c87aab1a13429ff2ee53b23f_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261127-kepezde-ozel-bireylere-yonelik-)"
      },
      {
       "id": "e3f95812b2a6c17f",
       "url": "https://pixabay.com/get/g99304274077dfaf71b5b04a877a73b8c1534022dcf938f390e8aeeda0e2d7a9d321f7de31c264be620d1d8275cf276f141a3c177336c2fc1739ac5015a8f5db9_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261203-aksuda-ozel-egitim-ogrencileri-)"
      },
      {
       "id": "850e8c61478dd5ae",
       "url": "https://pixabay.com/get/gdbd1ec4ba67f50127f4a4bcd16e317b6b6c993f046fd66be3e2410b88df615cb40ea5b1e4dc46b1298984e4d30c3fd3fdb6a0d8cefd615e349fa9a054d335b70_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261213-ulusal-staj-programina-basvurul)"
      },
      {
       "id": "3a932016e4511819",
       "url": "https://pixabay.com/get/g4eadb4a15bdcb859e54a1f2dee691b46c7397a2aab1c77fcff6de42a741fbaff72b6cd120cdd69d7170a59c95f8c501514cd8a68e7342624c18c469099885267_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-ogrencilere-yonelik-u)"
      },
      {
       "id": "8d8f0eaad168bf26",
       "url": "https://pixabay.com/get/g983f8ce35e36d6038239316f8ef9ebe3a0dfae94041aa7b884cf5d1c13286c7e9a7d642874ef857b50fcf9b8ea84829bc5ab27af628d975ca8edd8b81083d640_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Sınıf ortamı ve öğrenci var ancak gıda güvenliği eğitimiyle doğrudan bir bağı yok, genel bir eğitim görseli.",
       "neden": "puan 4 < 7"
@@ -268953,7 +268900,6 @@
      {
       "id": "182b7fdc5ae71524",
       "url": "https://pixabay.com/get/g09459e4a5f7c3978674c44fbaaddb2a2efe5c84c691dec78e9342b2ab3f4d88278a2e1b75febf0c44c13f165e983e6c5_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Gıda ve eğitim temalarını sembolik olarak birleştiriyor ancak haberin içeriği olan eğitim toplantısını yansıtmıyor.",
       "neden": "puan 5 < 7"
@@ -268961,7 +268907,6 @@
      {
       "id": "97845c53f1d5b524",
       "url": "https://pixabay.com/get/g514a1035fa8a721be679062b6742c81c161b8190f293fd8e2c78c7441f8e116522f34b088ea137ba991857d089381dd8267f41163591ca38b461a64e1f6e694b_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Eğitimle ilgili ancak gıda güvenliği veya israf konusuyla doğrudan bir bağlantısı bulunmuyor.",
       "neden": "puan 4 < 7"
@@ -268969,7 +268914,6 @@
      {
       "id": "e0f123e0ce966ed9",
       "url": "https://pixabay.com/get/g251e0827e6853219204010cae6a143cc1637595e4ee877790c8aba999a3dfd36590fe2932e18b94629c1a8853c4343754651d2886483798ec8fe10b06d3e846a_640.jpg",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Eğitimle ilgili olsa da haberin konusu olan gıda güvenliği ve israf eğitimiyle ilgisi yok.",
       "neden": "puan 3 < 7"
@@ -268977,7 +268921,6 @@
      {
       "id": "30fc9e305e209832",
       "url": "https://pixabay.com/get/g897c3fa464fde90981af943fd865448c3fc1567df0808cefaafc99380d8ad1f7190b052a54a096041eb94564f0772328fc27d342caed5b312c8828046b883c6c_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Haberin konusuyla ilgisiz, teknik bir eğitim ortamı. Ayrıca yabancı bir kurum logosu içeriyor.",
       "neden": "puan 2 < 7; kesin ret: yabanci_kurum"
@@ -268985,7 +268928,6 @@
      {
       "id": "ca4fe60fa0d601a6",
       "url": "https://pixabay.com/get/g1aa910fbf8cbc423a3a24d97802c212d4d96aba8c215abdedbb1842c9d6c13393377ed38b3cadbfc4e1e8916006201acb62188e25293600517445da800c0765e_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Eğitimle ilgili çok genel bir görsel, haberin içeriğini yansıtmıyor.",
       "neden": "puan 2 < 7"
@@ -268993,15 +268935,10 @@
      {
       "id": "da2abddd21db80f0",
       "url": "https://pixabay.com/get/g49c1b1bbd7afd5d86a03fb566e83f5834169f2a7a604829b4fc3d58f89951f3754bf6002ff9d53f1d9670c45b01d32d2bebe724bb51fd885692776d5cbff35e0_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Haberin konusuyla tamamen ilgisiz ve alakasız bir kurgu.",
       "neden": "puan 2 < 7"
      }
-    ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons 'gıda güvenliği eğitimi': 3 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -269995,7 +269932,7 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-22T01:35:52+03:00",
+  "guncelleme": "2026-12-22T03:59:09+03:00",
   "islenen": 2258,
   "toplu_grup": 391,
   "tek_tek_grup": 1867,
