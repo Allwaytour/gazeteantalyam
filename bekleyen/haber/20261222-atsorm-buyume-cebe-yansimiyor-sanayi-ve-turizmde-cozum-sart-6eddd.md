@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/berkay-bahardan-ekonomi-hal-yasasi-ve-turizm-icin-cozum-cagrisi/391997
 bekleme:
   ilk: '2026-12-22T18:38:45+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T20:38:45+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T00:38:45+03:00'
   brief:
     ana_konu: Antalya Ticaret ve Sanayi Odası meclis toplantısında ekonomi ve sektörel sorunlar görüşüldü.
     olmasi_gereken:

@@ -44,8 +44,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/icisleri-bakanligi-musaviri-enginden-alanya-kaymakamina-ziyaret
 bekleme:
   ilk: '2026-12-22T18:40:27+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T20:40:27+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T00:40:27+03:00'
   brief:
     ana_konu: İçişleri Bakanlığı Müşaviri Recep Taha Engin'in Alanya Kaymakamı Şakir Öner Öztürk'ü makamında ziyareti.
     olmasi_gereken:
