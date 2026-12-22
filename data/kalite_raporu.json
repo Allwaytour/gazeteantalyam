@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T04:49:14+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 3,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-12T05:13:09+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6988,57 +6975,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-22T03:04:35+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-19T16:29:15+03:00",
-   "baslik": "Çorum FK devre arası kampı için Antalya'yı seçecek",
-   "kaynak": "Çorum Hakimiyet",
-   "kaynak_url": "https://www.corumhakimiyet.net/devre-arasi-kampi-antalyada",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261219-corum-fk-devre-arasi-kampi-icin-antalyayi-sececek-a2299.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-19T16:29:34+03:00",
-   "baslik": "Antalya'daki otellerin ilave yatak kapasitesine katılım payı geliyor",
-   "kaynak": "Haber Antalya",
-   "kaynak_url": "https://www.haberantalya.com/antalyadaki-otellere-ilave-yatak-basina-512-bin-tl-pay/535298",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "etiket: otel → Otel"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261219-antalyadaki-otellerin-ilave-yatak-kapasitesine-katilim-payi-c8ea7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-19T16:30:26+03:00",
-   "baslik": "Antalya'da trafik için otobüs koridoru ve sıkı denetim çağrısı",
-   "dosya": "20261219-antalyada-trafik-icin-otobus-koridoru-ve-siki-denetim-c91bf.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:30)"
-  },
   {
    "tarih": "2026-12-19T16:30:26+03:00",
    "baslik": "Kepezspor ve Bigaspor lig mücadelesinde karşı karşıya geliyor",
@@ -12341,6 +12293,30 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 08:05)"
+  },
+  {
+   "tarih": "2026-12-22T03:04:56+03:00",
+   "baslik": "Antalya'da 3 yeni kavşak için geri sayım başladı",
+   "dosya": "20261221-antalyada-3-yeni-kavsak-icin-geri-sayim-basladi-bfd03.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:35)"
+  },
+  {
+   "tarih": "2026-12-22T03:04:56+03:00",
+   "baslik": "Antalya'da muhtardan belediyelere çocukların beslenmesi için sandviç çağrısı",
+   "dosya": "20261221-antalyada-muhtardan-belediyelere-cocuklarin-beslenmesi-icin-8ffed.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-22T03:04:56+03:00",
+   "baslik": "Antalya'da tramvay hattındaki arıza yolcuları mağdur etti",
+   "dosya": "20261221-antalyada-tramvay-hattindaki-ariza-yolculari-magdur-etti-64b3f.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 08:38)"
   }
  ]
 }

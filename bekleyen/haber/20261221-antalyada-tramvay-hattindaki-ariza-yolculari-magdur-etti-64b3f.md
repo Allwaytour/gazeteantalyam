@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-tramvay-cilesi-yolcular-uzun-sure-bekledi/391915
 bekleme:
   ilk: '2026-12-21T20:38:12+03:00'
-  deneme: 1
-  sonraki: '2026-12-22T02:38:12+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T08:38:12+03:00'
   brief:
     ana_konu: Antalya'da tramvay hattında yaşanan arıza ve yolcu mağduriyeti.
     olmasi_gereken:
