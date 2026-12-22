@@ -43,8 +43,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/aliye-cosardan-komisyon-raporlarinin-uygulanmamasina-sert-tepki
 bekleme:
   ilk: '2026-12-21T22:07:41+03:00'
-  deneme: 1
-  sonraki: '2026-12-22T04:07:41+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T10:07:41+03:00'
   brief:
     ana_konu: Aliye Coşar'ın Meclis'te yaptığı açıklama
     olmasi_gereken:
