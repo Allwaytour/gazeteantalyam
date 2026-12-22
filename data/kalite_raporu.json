@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T19:48:16+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-12T20:14:16+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6964,134 +6951,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.5,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-22T17:36:09+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-20T10:30:48+03:00",
-   "baslik": "Milletvekili Kılıç'tan dış politika ve D-8 eleştirisi",
-   "dosya": "20261219-milletvekili-kilictan-dis-politika-ve-d-8-elestirisi-b7b91.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-20T11:01:18+03:00",
-   "baslik": "Muratpaşa'nın turunç ağaçları kadın emeğiyle reçele dönüşüyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/muratpasa/muratpasada-12-yil-once-dikilen-agaclar-bugun-sofralari-tatlandiriyor/391784",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-muratpasanin-turunc-agaclari-kadin-emegiyle-recele-donusuyor-66700.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "e2e004aa102ddcd7",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan turunç meyvelerini açıkça gösteriyor, okuru yanıltmıyor.",
-    "gorunen": "Dalında yeşil turunç meyveleri",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T11:31:02+03:00",
-   "baslik": "Manavgat'ta yeni yıl konseri yoğun ilgi gördü",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/manavgat/manavgatta-yeni-yila-merhaba-konserine-yogun-ilgi/391787",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-manavgatta-yeni-yil-konseri-yogun-ilgi-gordu-ce6a5.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "9ee2175511fb854f",
-    "puan": 8,
-    "gerekce": "Konser ve müzisyen unsurlarını net biçimde gösteriyor, haberi iyi destekliyor.",
-    "gorunen": "Sahnede enstrüman çalan müzisyenler ve orkestra ekibi.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T11:31:16+03:00",
-   "baslik": "Küresel turizmde yavaşlama: Gözler 2027 sezonuna çevrildi",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/dunya-turizminde-buyume-yavasladi-gozler-2027-sezonuna-cevrildi-119557107",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-kuresel-turizmde-yavaslama-gozler-2027-sezonuna-cevrildi-f7fad.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "0b0ab12f7c702cad",
-    "puan": 9,
-    "gerekce": "Antalya'da tatil tesisini ve doğayı doğrudan gösterdiği için haberle mükemmel uyumlu.",
-    "gorunen": "Antalya Konyaaltı'nda dağ manzaralı ahşap tatil tesisi bungalov evleri.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T12:00:55+03:00",
-   "baslik": "Gazipaşa'da tezgahta bırakılan not üreticiyi duygulandırdı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/gazipasada-dort-portakallik-insanlik-dersi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261220-gazipasada-tezgahta-birakilan-not-ureticiyi-duygulandirdi-3ec1c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "287a2d4c32a4dd92",
-    "puan": 7,
-    "gerekce": "Portakalları net bir şekilde gösteriyor ancak tezgah ortamı eksik.",
-    "gorunen": "Bütün ve kesilmiş taze portakallar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-20T12:01:17+03:00",
-   "baslik": "Manavgat Belediyespor ile Gazipaşa Belediyespor bugün karşılaşıyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/spor/manavgat-belediyespor-gazipasa-belediyespor-maci-bugun/391793",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: resmi → resmî"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261220-manavgat-belediyespor-ile-gazipasa-belediyespor-bugun-4e1ac.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-20T12:01:43+03:00",
    "baslik": "Kızılay'dan düzenli kan bağışı çağrısı",
@@ -12423,6 +12300,94 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:07)"
+  },
+  {
+   "tarih": "2026-12-22T17:36:52+03:00",
+   "baslik": "Alanya Kaymakamı Öztürk'e ALTSO Meslek Yüksekokulu'ndan ziyaret",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/altso-myodan-alanya-kaymakami-ozturke-ziyaret",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-alanya-kaymakami-ozturke-altso-meslek-yuksekokulundan-c6667.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-22T17:37:28+03:00",
+   "baslik": "Antalya ve bölgesinde gelir dağılımı uçurumu zirvede yer aldı",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/antalya-rekor-kirdi-zengini-cok-zengin-yoksulu-cok-yoksul",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: hane halkı → hanehalkı"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-antalya-ve-bolgesinde-gelir-dagilimi-ucurumu-zirvede-yer-17e5f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "2d68e22649cdbb81",
+    "puan": 8,
+    "gerekce": "Artan grafik formundaki para kuleleri, gelir dağılımı ve uçurum temasını başarılı şekilde simgelemektedir.",
+    "gorunen": "Soldan sağa doğru artan yükseklikte madeni para kuleleri",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T17:39:16+03:00",
+   "baslik": "Alanya'da ALTSO üyelerine özel akaryakıt indirimi protokolleri imzalandı",
+   "kaynak": "Mersin Haber",
+   "kaynak_url": "https://www.mersinhaber.com/haber-alanyada-altso-uyelerine-ozel-akaryakit-indirimi-protokolleri-imzalandi/879432",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-alanyada-altso-uyelerine-ozel-akaryakit-indirimi-80eba.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-22T17:41:05+03:00",
+   "baslik": "Antalya genelindeki asayiş denetimlerinde 1560 şüpheli yakalandı",
+   "dosya": "20261222-antalya-genelindeki-asayis-denetimlerinde-1560-supheli-8daef.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:36)"
+  },
+  {
+   "tarih": "2026-12-22T17:41:05+03:00",
+   "baslik": "Arif Kocabıyık 29 Aralık'ta Antalya'da hakim karşısına çıkacak",
+   "dosya": "20261222-arif-kocabiyik-29-aralikta-antalyada-hakim-karsisina-cikacak-27fe0.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:38)"
+  },
+  {
+   "tarih": "2026-12-22T17:41:05+03:00",
+   "baslik": "Manavgat'ta hatalı park edilen otomobil trafiği aksattı",
+   "dosya": "20261222-manavgatta-hatali-park-edilen-otomobil-trafigi-aksatti-bed6d.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:40)"
   }
  ]
 }

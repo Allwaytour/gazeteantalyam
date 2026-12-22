@@ -41,8 +41,8 @@ kaynak: Mersin Haber
 kaynak_url: https://www.mersinhaber.com/haber-antalya-manavgatta-park-eden-surucu-cezai-islemle-karsilasti/879251
 bekleme:
   ilk: '2026-12-22T11:40:12+03:00'
-  deneme: 1
-  sonraki: '2026-12-22T17:40:12+03:00'
+  deneme: 2
+  sonraki: '2026-12-22T23:40:12+03:00'
   brief:
     ana_konu: Manavgat'ta hatalı park edilen ve trafiği engelleyen araç hakkında polisin işlem yapması
     olmasi_gereken:
