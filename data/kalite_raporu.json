@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-12T17:14:07+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-12T17:44:20+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6971,41 +6956,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.5,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-22T14:35:45+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "kurum": 1,
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-20T03:08:19+03:00",
-   "baslik": "Antalya ve çevresindeki müzelerin uzun sessizliği",
-   "dosya": "20261219-antalya-ve-cevresindeki-muzelerin-uzun-sessizligi-56cc6.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:00)"
-  },
-  {
-   "tarih": "2026-12-20T03:08:19+03:00",
-   "baslik": "Antalya'da trafik için otobüs koridoru ve sıkı denetim çağrısı",
-   "dosya": "20261219-antalyada-trafik-icin-otobus-koridoru-ve-siki-denetim-c91bf.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-20T03:08:19+03:00",
-   "baslik": "Kepezspor ve Bigaspor lig mücadelesinde karşı karşıya geliyor",
-   "dosya": "20261219-kepezspor-ve-bigaspor-lig-mucadelesinde-karsi-karsiya-c628b.md",
-   "deneme": 3,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-20T03:08:19+03:00",
-   "baslik": "Antalya'da gece sıcaklığın düşmesiyle camlar ve tarım ürünleri buz tuttu",
-   "dosya": "20261220-antalyada-gece-sicakligin-dusmesiyle-camlar-ve-tarim-032f3.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
   {
    "tarih": "2026-12-20T04:29:50+03:00",
    "baslik": "Finikeli üreticiden narenciye için kamu alımı önerisi",
@@ -12394,6 +12363,76 @@
    "deneme": 1,
    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 12 column 7 (char 270)",
    "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-22T14:36:12+03:00",
+   "baslik": "Serik'te mühürlenen apartmanda yaşayan 8 aile çadırda nöbet tutuyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/video/serik/serikte-muhurlu-binanin-bahcesinde-cadir-nobeti-olmemizi-mi-bekliyorlar/391985",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-serikte-muhurlenen-apartmanda-yasayan-8-aile-cadirda-nobet-c1f36.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 4 column 7 (char 29)"
+   }
+  },
+  {
+   "tarih": "2026-12-22T14:37:04+03:00",
+   "baslik": "Alanya'da minik girişimciler yılbaşı standında satış yaptı",
+   "kaynak": "hibya.com",
+   "kaynak_url": "https://hibya.com/alanyada-minik-girisimciler-yilbasi-standinda-urunlerini-satti-1132143",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261222-alanyada-minik-girisimciler-yilbasi-standinda-satis-yapti-ea99f.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "b0eef47a28aecf4d",
+    "puan": 10,
+    "gerekce": "Haberin gerçek etkinlik alanını, çocukları, stantları ve pankartı birebir ve eksiksiz göstermektedir.",
+    "gorunen": "Alanya Belediyesi'nin kreş projesinde stant açan çocuklar ve öğretmenler",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-22T14:38:07+03:00",
+   "baslik": "Antalya'da 5 otobüs hattının güzergahında değişiklik yapıldı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyada-5-otobus-hattinda-guzergah-degisikligi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261222-antalyada-5-otobus-hattinin-guzergahinda-degisiklik-yapildi-465b2.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-22T14:38:22+03:00",
+   "baslik": "Emlak sektöründe yeni dönem: Tek yetkili ofis modeli gündemde",
+   "dosya": "20261222-emlak-sektorunde-yeni-donem-tek-yetkili-ofis-modeli-gundemde-cb7af.md",
+   "deneme": 1,
+   "sonuc": "seçildi (7/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }

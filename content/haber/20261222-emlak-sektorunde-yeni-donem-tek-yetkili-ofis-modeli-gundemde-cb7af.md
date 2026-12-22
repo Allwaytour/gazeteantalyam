@@ -2,8 +2,6 @@
 title: 'Emlak sektöründe yeni dönem: Tek yetkili ofis modeli gündemde'
 date: '2026-12-22T11:58:00+03:00'
 ozet: Ticaret Bakanlığı ile sektör temsilcilerinin görüşmelerinde, bir taşınmazın yalnızca tek bir yetkili emlak ofisi tarafından ilana çıkarılması modeli öne çıktı.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -15,24 +13,31 @@ gorsel_sinif: konut
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Küçük ev maketi, madeni paralar üstünde filizlenen bitkiler ve çalar saat
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Gayrimenkul yatırımı ve sektörel dönemi simgeleyen başarılı bir konsept görsel.'
+  surum: b2
   konu_imza: 50da48497c23
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/77864e632a581413.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Gayrimenkul yatırımı ve sektörel dönemi simgeleyen başarılı bir konsept görsel.
+    tarih: '2026-12-22T14:39:29+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,31 +45,9 @@ otomatik: true
 yz: true
 kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/emlak-sektorunde-kurallar-degisiyor
-bekleme:
-  ilk: '2026-12-22T12:07:23+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T14:07:23+03:00'
-  brief:
-    ana_konu: Gayrimenkul sektöründe tek yetkili emlak ofisi ve ilan düzenlemeleri
-    olmasi_gereken:
-    - emlak ofisi
-    - satılık gayrimenkul ilanı
-    varliklar:
-    - ad: Antalya Emlakçılar ve İş Takipçileri Oto Galerisi Esnaf Odası
-      tur: kurum
-    kacinilacaklar:
-    - kişilerin net yüzleri
-    - suç unsurları
-    sorgular_en:
-    - real estate agency office
-    - housing market Turkey
-    sorgular_tr:
-    - emlak ofisi
-    - konut sektörü
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797929880
+gorsel: /images/haber-gorsel/77864e632a581413.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Gayrimenkul sektöründe sahte ilan, fiyat karmaşası ve kayıt dışı emlakçılıkla mücadele amacıyla hazırlanan yeni düzenlemeler kapsamında önemli adımlar atılıyor. Ticaret Bakanlığı ve sektör temsilcilerinin yaptığı görüşmelerde, bir taşınmazın yalnızca tek bir yetkili emlak ofisi aracılığıyla ilana çıkarılması modeli tartışılıyor. Antalya Emlakçılar ve İş Takipçileri Oto Galerisi Esnaf Odası Başkanı İsmail Çağlar da Elektronik İlan Doğrulama Sistemi kapsamındaki gelişmeleri ve sektörün taleplerini yakından takip ediyor.
 
