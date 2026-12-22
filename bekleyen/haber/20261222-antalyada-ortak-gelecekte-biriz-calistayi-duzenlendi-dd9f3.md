@@ -43,8 +43,8 @@ kaynak: İletişim Başkanlığı
 kaynak_url: https://www.iletisim.gov.tr/turkce/duyurular/detay/antalyada-ortak-gelecekte-biriz-calistayi-duzenlendi
 bekleme:
   ilk: '2026-12-22T19:08:24+03:00'
-  deneme: 0
-  sonraki: '2026-12-22T21:08:24+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T01:08:24+03:00'
   brief:
     ana_konu: Antalya'da gerçekleştirilen Ortak Gelecekte Biriz çalıştayı
     olmasi_gereken:
