@@ -44,8 +44,8 @@ kaynak: Habere Güven
 kaynak_url: https://www.habereguven.com/aliye-cosardan-elektrik-tarifesi-uyarisi-antalya-adana-ve-mersinde-kac-hane-devlet-destegini-kaybedecek
 bekleme:
   ilk: '2026-12-23T12:12:36+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T14:12:36+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T18:12:36+03:00'
   brief:
     ana_konu: Elektrik tarifesi ve tüketim sınırlarına yönelik tartışmalar.
     olmasi_gereken:

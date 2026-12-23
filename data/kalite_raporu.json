@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T18:15:55+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-13T18:46:05+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6958,52 +6943,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-23T14:37:53+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-21T08:33:24+03:00",
-   "baslik": "Antalya Arkeoloji Müzesi'nin açılış tarihi 2027 yılına ertelendi",
-   "dosya": "20261220-antalya-arkeoloji-muzesinin-acilis-tarihi-2027-yilina-d9e38.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-21T08:33:24+03:00",
-   "baslik": "Antalyaspor'da mali kriz: Oyuncuların geleceği belirsiz",
-   "dosya": "20261221-antalyasporda-mali-kriz-oyuncularin-gelecegi-belirsiz-d5458.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 12:32)"
-  },
-  {
-   "tarih": "2026-12-21T09:03:31+03:00",
-   "baslik": "Antalyaspor'un hisselerinin satılacağı iddiası gündeme geldi",
-   "kaynak": "Antalyam.com",
-   "kaynak_url": "https://antalyam.com/detay/antalyaspor-icin-satis-iddiasi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-antalyasporun-hisselerinin-satilacagi-iddiasi-gundeme-geldi-2a23a.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-21T09:03:50+03:00",
-   "baslik": "Antalya sağlık turizminde yabancı hastaların gözdesi oldu",
-   "dosya": "20261220-antalya-saglik-turizminde-yabanci-hastalarin-gozdesi-oldu-720ac.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-21T09:32:45+03:00",
    "baslik": "Antalyaspor voleybol derbisinde 07 Mega Spor'u mağlup etti",
@@ -12356,6 +12311,70 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 18:10)"
+  },
+  {
+   "tarih": "2026-12-23T14:39:39+03:00",
+   "baslik": "Gündoğmuş'ta mermer ocağına karşı doğa buluşması düzenlenecek",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/yarendede-icin-buyuk-bulusma",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "metin: Türkçe karakteri eksik kelimeler: Kozağacı, pasa"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261223-gundogmusta-mermer-ocagina-karsi-doga-bulusmasi-duzenlenecek-d03cf.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-23T14:39:47+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "kaynak": "Antalya3T",
+   "kaynak_url": "https://www.antalyabihaber.com/universitedeki-gizli-kamera-sorusturmasinda-dikkat-ceken-baglanti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-23T14:41:39+03:00",
+   "baslik": "Antalya'da tarım sektörünün sorunları ve beklentileri ele alındı",
+   "kaynak": "Mersin Haber",
+   "kaynak_url": "https://www.mersinhaber.com/haber-antalyada-tarim-sorunlari-uzerine-yapilan-aciklamalar/880025",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-antalyada-tarim-sektorunun-sorunlari-ve-beklentileri-ele-1e489.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-23T14:42:41+03:00",
+   "baslik": "Aliye Coşar'dan elektrik tarifesi uyarısı",
+   "dosya": "20261223-aliye-cosardan-elektrik-tarifesi-uyarisi-1b762.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 18:12)"
   }
  ]
 }
