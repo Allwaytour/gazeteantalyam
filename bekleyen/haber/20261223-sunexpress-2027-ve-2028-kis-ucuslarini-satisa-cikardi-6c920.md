@@ -43,8 +43,8 @@ kaynak: Turizm Gazetesi
 kaynak_url: https://www.turizmgazetesi.com/haber/sunexpress-2027-2028-kis-ucuslarini-satisa-acti-antalya-bodrum-ve-dalaman-a-yeni-sezon-hazirligi/96377
 bekleme:
   ilk: '2026-12-23T13:13:38+03:00'
-  deneme: 1
-  sonraki: '2026-12-23T19:13:38+03:00'
+  deneme: 2
+  sonraki: '2026-12-24T01:13:38+03:00'
   brief:
     ana_konu: SunExpress havayolu şirketinin 2027/2028 kış uçuşlarını satışa açması ve Antalya bağlantıları.
     olmasi_gereken:

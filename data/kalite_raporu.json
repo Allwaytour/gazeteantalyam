@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T23:16:29+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-13T23:46:27+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6967,33 +6952,22 @@
    ],
    "ort_gorsel_puani": 7.5,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-23T19:30:07+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-21T15:04:16+03:00",
-   "baslik": "Antalya'da düzenlenen Bitlis kültür gecesinde yöresel değerler yaşatıldı",
-   "dosya": "20261221-antalyada-duzenlenen-bitlis-kultur-gecesinde-yoresel-dffc9.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:48)"
-  },
-  {
-   "tarih": "2026-12-21T15:04:16+03:00",
-   "baslik": "Antalyaspor'un hisselerinin satılacağı iddiası gündeme geldi",
-   "dosya": "20261221-antalyasporun-hisselerinin-satilacagi-iddiasi-gundeme-geldi-2a23a.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:03)"
-  },
-  {
-   "tarih": "2026-12-21T15:04:16+03:00",
-   "baslik": "Konyaaltı Belediyesi'nde Yelda Gecesi kutlandı",
-   "dosya": "20261221-konyaalti-belediyesinde-yelda-gecesi-kutlandi-80120.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
   {
    "tarih": "2026-12-21T15:04:16+03:00",
    "baslik": "Kumluca Adliyesi'nde Ağır Ceza Mahkemesi kurulması kararlaştırıldı",
@@ -12238,6 +12212,56 @@
    "deneme": 1,
    "sonuc": "seçildi (8/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-23T19:32:25+03:00",
+   "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/tren-bileti-alirken-dolandirilmayin-tcddden-kritik-uyari",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-23T19:35:30+03:00",
+   "baslik": "Millî güreşçi Fatih Bozkurt Türkiye şampiyonu oldu",
+   "kaynak": "Canlı Gaste",
+   "kaynak_url": "https://www.canligaste.com/sampiyon-guresciye-madalyasini-annesi-takti/978252/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Milli → Millî",
+     "spot: milli → millî",
+     "metin: milli → millî"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-milli-guresci-fatih-bozkurt-turkiye-sampiyonu-oldu-2ee37.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-23T19:36:13+03:00",
+   "baslik": "Sunexpress 2027 ve 2028 kış uçuşlarını satışa çıkardı",
+   "dosya": "20261223-sunexpress-2027-ve-2028-kis-ucuslarini-satisa-cikardi-6c920.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:13)"
   }
  ]
 }
