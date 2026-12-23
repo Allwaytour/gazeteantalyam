@@ -41,8 +41,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/alanyadaki-bir-milyon-avroluk-kripto-para-olayinda-yeni-perde-silah-tehdit-ve-gasp-iddiasi
 bekleme:
   ilk: '2026-12-23T16:08:58+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T18:08:58+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T22:08:58+03:00'
   brief:
     ana_konu: Kripto para ve gasp iddialarıyla ilgili emniyete yapılan şikayet ve soruşturma süreci.
     olmasi_gereken:

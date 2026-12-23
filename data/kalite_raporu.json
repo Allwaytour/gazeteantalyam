@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T21:46:16+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-13T22:16:24+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6957,116 +6944,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-23T18:08:16+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-21T13:35:27+03:00",
-   "baslik": "Cumhuriyet Meydanı gösteri havuzu yenilenen yüzüyle açılışa hazırlanıyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/yikimindan-sonra-yeniden-yapildi-cumhuriyet-meydani-havuzu-acilisa-hazirlaniyor/391894",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-cumhuriyet-meydani-gosteri-havuzu-yenilenen-yuzuyle-acilisa-67bec.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 11 column 7 (char 186)"
-   }
-  },
-  {
-   "tarih": "2026-12-21T13:37:13+03:00",
-   "baslik": "Gazeteci İbrahim Okumamış'ın aracına mermi ve tehdit notu bırakıldı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/gazeteci-ibrahim-okumamisa-tehdit-aracina-mermi-birakildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "baslik: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-gazeteci-ibrahim-okumamisin-aracina-mermi-ve-tehdit-notu-882ec.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-21T13:38:02+03:00",
-   "baslik": "Antalya için iki kademeli destinasyon yönetimi modeli önerisi",
-   "kaynak": "Turizm Gazetesi",
-   "kaynak_url": "https://www.turizmgazetesi.com/haber/nizamettin-sen-den-antalya-icin-bolgesel-destinasyon-yonetimi-onerisi-antalya-kendi-turizmini-yonetebilmeli/96351",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261221-antalya-icin-iki-kademeli-destinasyon-yonetimi-modeli-baf94.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "388568203bdb0a1f",
-    "puan": 7,
-    "gerekce": "Toplantı ve sunum ortamını yansıtıyor, turizm modeli haberine genel olarak uygun.",
-    "gorunen": "Ofiste beyaz tahta üzerinde planlama yapan iş insanları.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-21T14:03:17+03:00",
-   "baslik": "Antalya'da hayvanseverlerden şeffaflık ve denetim çağrısı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/hayvanseverler-seffaflik-istiyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261221-antalyada-hayvanseverlerden-seffaflik-ve-denetim-cagrisi-6c2cc.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "37e4b91dee7d9fe4",
-    "puan": 7,
-    "gerekce": "Hayvan barınakları ve sokak hayvanlarının durumu haberinin içeriğini ve taleplerini başarılı şekilde destekliyor.",
-    "gorunen": "Tel örgü arkasından bakan hüzünlü yüz ifadeli bir köpek.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-21T14:06:16+03:00",
-   "baslik": "Antalyalı hakem Batuhan Kolak FIFA kokartı sahibi oldu",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyali-hakem-batuhan-kolaka-fifa-kokarti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-antalyali-hakem-batuhan-kolak-fifa-kokarti-sahibi-oldu-7d63f.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-21T14:07:00+03:00",
    "baslik": "Aliye Coşar'dan COP31 ve iklim politikaları eleştirisi",
@@ -12289,6 +12184,73 @@
    "deneme": 2,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 23:39)"
+  },
+  {
+   "tarih": "2026-12-23T18:09:20+03:00",
+   "baslik": "Alanya'da üniversite ve platform arasında dil eğitimi iş birliği",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanyada-yeni-dil-koprusu-universite-ve-platformdan-egitim-is-birligi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-alanyada-universite-ve-platform-arasinda-dil-egitimi-is-2e81a.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-23T18:10:27+03:00",
+   "baslik": "Batı Akdeniz'de işletmelere 15 milyon liraya kadar faizsiz kredi desteği",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/isletmelere-15-milyon-tl-faizsiz-kredi-ilk-9-ay-odeme-yok",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261223-bati-akdenizde-isletmelere-15-milyon-liraya-kadar-faizsiz-13d9a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "029d1472e8b6dddb",
+    "puan": 8,
+    "gerekce": "İşletme kredisi haberi için ofis ortamı ve iş insanları temasını çok iyi yansıtıyor.",
+    "gorunen": "Ofis ortamında tokalaşan iş insanları ve tablet kullanan bir kişi",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-23T18:12:25+03:00",
+   "baslik": "Akdeniz Üniversitesi'nden ikinci kez 5 yıllık tam akreditasyon",
+   "dosya": "20261223-akdeniz-universitesinden-ikinci-kez-5-yillik-tam-efa91.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:39)"
+  },
+  {
+   "tarih": "2026-12-23T18:12:25+03:00",
+   "baslik": "Alanya'da tır dorsesinde çıkan yangın korkuttu",
+   "dosya": "20261223-alanyada-tir-dorsesinde-cikan-yangin-korkuttu-5e095.md",
+   "deneme": 2,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-23T18:12:25+03:00",
+   "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
+   "dosya": "20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 22:08)"
   }
  ]
 }

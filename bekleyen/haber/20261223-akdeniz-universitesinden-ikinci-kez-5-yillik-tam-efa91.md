@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/akdeniz-universitesinden-5-yillik-akreditasyon-basarisi/392037
 bekleme:
   ilk: '2026-12-23T11:39:14+03:00'
-  deneme: 1
-  sonraki: '2026-12-23T17:39:14+03:00'
+  deneme: 2
+  sonraki: '2026-12-23T23:39:14+03:00'
   brief:
     ana_konu: Akdeniz Universitesi'nin 5 yillik tam akreditasyon belgesi almasi
     olmasi_gereken:
