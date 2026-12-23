@@ -44,7 +44,7 @@ kaynak_url: https://www.alanyaturk.com/alanya-ziraat-odasi-hafta-sonu-da-acik-ol
 bekleme:
   ilk: '2026-12-23T15:12:12+03:00'
   deneme: 1
-  sonraki: '2026-12-23T21:12:12+03:00'
+  sonraki: '2026-12-23T21:57:31+03:00'
   brief:
     ana_konu: Alanya Ziraat Odası'nın hafta sonu çalışacağı ve delege seçimlerinin yapılacağı duyuruldu.
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - sera üretimi çiftçi
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: 'geçici kaynak sorunu (commons): görüntü puanlaması yapılamadı: ReadTimeout'
   kaynak_ts: 1798026060
 ---
 Alanya Ziraat Odası, yoğun başvuru süreci nedeniyle hafta sonu da mesaisini sürdürecek. Oda başkanı Tahir Göktepe, Çiftçi Kayıt Sistemi (ÇKS) işlemlerini gerçekleştirmek isteyen üreticilerin mağduriyet yaşamaması için cumartesi ve pazar günleri kurumun açık tutulacağını duyurdu.
