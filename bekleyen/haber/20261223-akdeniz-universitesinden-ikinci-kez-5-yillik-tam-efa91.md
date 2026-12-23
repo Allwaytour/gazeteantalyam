@@ -45,7 +45,7 @@ kaynak_url: https://www.akdenizgercek.com.tr/antalya/akdeniz-universitesinden-5-
 bekleme:
   ilk: '2026-12-23T11:39:14+03:00'
   deneme: 2
-  sonraki: '2026-12-24T01:15:42+03:00'
+  sonraki: '2026-12-24T02:24:30+03:00'
   brief:
     ana_konu: Akdeniz Universitesi'nin 5 yillik tam akreditasyon belgesi almasi
     olmasi_gereken:
