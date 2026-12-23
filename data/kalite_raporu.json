@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T01:43:40+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 1,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-14T01:50:02+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6967,71 +6952,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-23T21:38:59+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 2,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-21T17:08:08+03:00",
-   "baslik": "Antalya'da muhtardan belediyelere çocukların beslenmesi için sandviç çağrısı",
-   "dosya": "20261221-antalyada-muhtardan-belediyelere-cocuklarin-beslenmesi-icin-8ffed.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-21T17:08:08+03:00",
-   "baslik": "Antalyaspor'un genç futbolcusu Ensar Buğra Tivsiz'e talip yağdı",
-   "dosya": "20261221-antalyasporun-genc-futbolcusu-ensar-bugra-tivsize-talip-7ee93.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-21T17:08:08+03:00",
-   "baslik": "Gazeteci İbrahim Okumamış'ın aracına mermi ve tehdit notu bırakıldı",
-   "dosya": "20261221-gazeteci-ibrahim-okumamisin-aracina-mermi-ve-tehdit-notu-882ec.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 21 column 7 (char 507)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-21T17:35:55+03:00",
-   "baslik": "Kemer'de babasını öldüren sanık için yeniden rapor alınacak",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/babasini-olduren-sizofreni-hastasi-icin-yeniden-akil-sagligi-raporu-alinacak-119558350",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: babasını → babasının",
-     "metin: babasını → babasının"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-kemerde-babasini-olduren-sanik-icin-yeniden-rapor-alinacak-36ddb.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-21T17:39:59+03:00",
-   "baslik": "Antalya'da muhtardan belediyelere çocukların beslenmesi için sandviç çağrısı",
-   "dosya": "20261221-antalyada-muhtardan-belediyelere-cocuklarin-beslenmesi-icin-8ffed.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:03)"
-  },
-  {
-   "tarih": "2026-12-21T17:39:59+03:00",
-   "baslik": "Gazeteci İbrahim Okumamış'ın aracına mermi ve tehdit notu bırakıldı",
-   "dosya": "20261221-gazeteci-ibrahim-okumamisin-aracina-mermi-ve-tehdit-notu-882ec.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
   {
    "tarih": "2026-12-21T17:39:59+03:00",
    "baslik": "Kemer Merkez İlkokulu'nda düzenlenen kermes renkli görüntülere sahne oldu",
@@ -12211,6 +12149,54 @@
    "baslik": "Antalya'da tarım sektörünün sorunları ve beklentileri ele alındı",
    "dosya": "20261223-antalyada-tarim-sektorunun-sorunlari-ve-beklentileri-ele-1e489.md",
    "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-23T21:39:16+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-23T21:39:16+03:00",
+   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
+   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-23T21:39:16+03:00",
+   "baslik": "Alanya'nın deprem riskinde zemin tehlikesi vurgusu",
+   "dosya": "20261223-alanyanin-deprem-riskinde-zemin-tehlikesi-vurgusu-ba864.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-23T21:39:16+03:00",
+   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
+   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-23T21:39:16+03:00",
+   "baslik": "Millî güreşçi Fatih Bozkurt Türkiye şampiyonu oldu",
+   "dosya": "20261223-milli-guresci-fatih-bozkurt-turkiye-sampiyonu-oldu-2ee37.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-23T21:39:16+03:00",
+   "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
+   "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
+   "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "durum": "hata; 45 dakika sonra yeniden"
   }

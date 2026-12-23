@@ -2,8 +2,6 @@
 title: Alanya'nın deprem riskinde zemin tehlikesi vurgusu
 date: '2026-12-23T13:02:00+03:00'
 ozet: MTA'nın güncellediği diri fay haritası Antalya ve Alanya'nın deprem riskini gündeme taşırken, uzmanlar sahil şeridindeki zemin yapısına dikkat çekti.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler:
@@ -16,24 +14,32 @@ gorsel_sinif: deprem
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: İnşaat sahasında çalışan iş makineleri ve kazı alanı.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Zemin etüdü ve inşaat sahası bağlamına uygun, haberin teknik içeriğini destekleyen somut bir görseldir.'
+  surum: b2
   konu_imza: 2f09838b1a97
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
-  kurum: k5
-  kapak_surum: c8
+  gorsel_url: /images/haber-gorsel/aec59f1787cba605.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Zemin etüdü ve inşaat sahası bağlamına uygun, haberin teknik içeriğini destekleyen somut bir görseldir.
+    tarih: '2026-12-23T21:39:53+03:00'
+  hat: b2
+  arama_surum: antalya-2
+  durum: onaylandi
+  kurum: k6
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,33 +47,9 @@ otomatik: true
 yz: true
 kaynak: Manşet Alanya
 kaynak_url: https://www.mansetalanya.com/alanya-icin-kritik-deprem-uyarisi-sahil-seridinde-zemin-tehlikesi
-bekleme:
-  ilk: '2026-12-23T19:13:15+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T21:13:15+03:00'
-  brief:
-    ana_konu: Alanya'da zemin yapısının deprem riskine etkileri açıklandı.
-    olmasi_gereken:
-    - arazi ölçüm cihazı
-    - jeofizik inceleme
-    - zemin etüdü
-    varliklar:
-    - ad: Alanya
-      tur: mekan
-    kacinilacaklar:
-    - enkaz
-    - deprem yıkıntısı
-    - ceset
-    sorgular_en:
-    - geotechnical survey
-    - soil testing construction site
-    sorgular_tr:
-    - zemin etüdü
-    - jeofizik araştırma
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1798020120
+gorsel: /images/haber-gorsel/aec59f1787cba605.jpg
+gorsel_kredi: ''
+gorsel_konum: 40% 50%
 ---
 Maden Tetkik ve Arama Genel Müdürlüğü tarafından güncellenen Türkiye Diri Fay Haritası'nda haritalanan diri fay ve fay segmenti sayısının artması, Antalya ve Alanya hattındaki deprem riskini yeniden tartışmaya açtı. Jeofizik Mühendisleri Odası Antalya Şube Başkanı Yüksel Karaman, bölgedeki deprem tehlikesine yönelik yaptığı değerlendirmelerde, riskin yalnızca fay hattına yakınlıkla ölçülemeyeceğini, zemin özelliklerinin de hayati önem taşıdığını belirtti.
 
