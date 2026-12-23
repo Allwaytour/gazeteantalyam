@@ -369,7 +369,8 @@ def kurum_adaylari(haber, konu, onbellek, en_fazla_sayfa=4):
             alt = veri.get("og_alt", "")
         from gorsel_yerel import kisi_kaniti
         kanit = kisi_kaniti(haber, konu, veri.get("metin", ""), alt)
-        adaylar.append({"kisi_kaniti": kanit, "url": yol, "kucuk": yol, "sayfa": url, "kurum": s["kurum"], "alan": s["alan"], "oran": round(oran, 2),
+        adaylar.append({"foto_alt": alt[:350], "kurum_tarihi": s["tarih"].date().isoformat() if s.get("tarih") else "",
+                        "kisi_kaniti": kanit, "url": yol, "kucuk": yol, "sayfa": url, "kurum": s["kurum"], "alan": s["alan"], "oran": round(oran, 2),
                         "kaynak_gorsel": foto, "kendi_fotografi": kendi_not})
     if adaylar:                      # olumsuz sonuç saklanmaz: kurum haberi sonradan yayımlayabilir
         onbellek[anahtar] = adaylar

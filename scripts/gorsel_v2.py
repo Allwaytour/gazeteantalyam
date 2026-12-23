@@ -34,9 +34,10 @@ from urllib.parse import urlsplit
 import requests
 
 import gorsel_yerel as yerel
+import spor_gorsel as spor
 
 SURUM = "b2"
-ARAMA_SURUM = "antalya-2"
+ARAMA_SURUM = "antalya-3"
 ESIK = 7
 TR = timezone(timedelta(hours=3))
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -62,7 +63,9 @@ BRIEF_ALANI = """"gorsel_brief": Görsel seçimi için haberin brief'i:
   "tarihi_haber": false, "hassas": false}
  "tarihi_haber": haber tarih, kültür mirası ya da yıldönümü haberiyse true (yalnızca o zaman eski/arşiv fotoğrafı kullanılabilir).
  "hassas": ölüm, intihar, cinayet, cinsel suç ya da çocuk mağdur içeren haberde true. Sorgular soyut kavram değil, fotoğrafta
- görülebilecek nesne/sahne olsun; haberdeki olguyla çelişen sahne (elektronik oy için kâğıt sandık) sorgulanmasın."""
+ görülebilecek nesne/sahne olsun; haberdeki olguyla çelişen sahne (elektronik oy için kâğıt sandık) sorgulanmasın.
+ Takım haberinde karşılaşmanın iki tarafını ayrı ayrı "takim" olarak yaz. 1207, U19 ve benzeri ad parçalarını koru.
+ Geçmiş karşılaşmalardan veya puan tablosundan ilgisiz takımları ekleme. Branşı görsel sınıfına yaz."""
 
 HASSAS_RE = re.compile(r"(?i)(öldü|ölü |ölüm|hayatını kaybet|cinayet|öldür|intihar|ceset|cesed|cinsel|istismar|taciz|tecavüz|"
                        r"çocuk|bebek|kazada|yaralı|bıçak|silahl)")
@@ -316,6 +319,7 @@ def kurum_adaylari(hb, brief, notlar, onbellek):
     for a in l:
         yol = os.path.join(KOK, "static", a["url"].lstrip("/"))
         out.append({"kaynak": "kurum", "id": "kurum:" + a["url"], "url": a["url"], "yerel": yol, "sayfa": a.get("sayfa", ""),
+                    "foto_alt": a.get("foto_alt", ""), "kurum_tarihi": a.get("kurum_tarihi", ""),
                     "sahip": a.get("kurum", ""), "kisi_kaniti": a.get("kisi_kaniti") is True, "lisans": "Kurumun kendi resmî yayını (data/gorsel_izinleri.yml kaydı)",
                     "orijinal": a.get("kaynak_gorsel", ""), "aciklama": f"{a.get('kurum', '')} sayfasındaki haber fotoğrafı",
                     "sorgu": "kurum sitesi", "lisans_kaniti": a.get("kendi_fotografi", "")})
@@ -544,9 +548,11 @@ def adaylari_topla(oturum, hb, brief, notlar, onbellek, aksama=None):
     aksama = set() if aksama is None else aksama
     kurum = kurum_adaylari(hb, brief, notlar, onbellek)
     en, tr = yerel.sorgular(hb, brief)
+    dal = spor.brans(hb, brief)
+    en, tr = spor.sorgular(hb, dal, en, tr)
     n = int(hb.get("deneme") or 0)
     arsiv, px, cm = [], [], []
-    dosyalar = yerel.dosyalar(hb)
+    dosyalar = [] if dal else yerel.dosyalar(hb)
 
     def ara(kaynak, fn, *args, **kwargs):
         if _beklemede(kaynak):
@@ -571,7 +577,7 @@ def adaylari_topla(oturum, hb, brief, notlar, onbellek, aksama=None):
     gorulen = set()
     sorgular = [(v["ad"], v["ad"]) for v in brief.get("varliklar", [])[:2]
                 if v["tur"] in ("kurum", "mekan", "takim", "kisi")]
-    for q, ad in sorgular + [(t, "") for t in tr]:
+    for q, ad in ([] if dal else sorgular) + [(t, "") for t in tr]:
         if yerel.duz(q) in gorulen:
             continue
         gorulen.add(yerel.duz(q))
@@ -675,10 +681,17 @@ def puan_istegi(hb, brief, adaylar):
     bilgi = (f"BAŞLIK: {hb.get('baslik', '')}\nSPOT: {hb.get('spot', '')}\nKATEGORİ: {hb.get('kategori', '')}  İLÇE: {hb.get('ilce', '') or '-'}\n"
              f"HABERDEN BAĞLAM (veri): {temiz(hb.get('baglam'), 1100)}\n"
              f"BRIEF: {json.dumps(brief, ensure_ascii=False)}\n\nADAYLAR (sırayla):")
-    parcalar = [{"text": PUAN_TALIMAT + bilgi}]
+    dal = spor.brans(hb, brief)
+    talimat = PUAN_TALIMAT
+    if dal:
+        talimat = talimat.replace("Yalnızca şu biçimde JSON", spor.TALIMAT + "\nYalnızca şu biçimde JSON")
+        talimat = talimat.replace('"no": 1,', '"no": 1, "spor_brans": "...", "spor_kare": "belirsiz", "spor_isaret": true, "spor_uyum": false,')
+    parcalar = [{"text": talimat + bilgi}]
     for i, (a, veri) in enumerate(adaylar, 1):
         ek = {"kurum": f"; {a.get('sahip')} resmî sitesindeki aynı haberin fotoğrafı", "commons": f"; Commons dosyası, çekim yılı {a.get('cekim_yili') or '?'}",
               "pixabay": "; Pixabay stok fotoğrafı"}[a["kaynak"]]
+        if dal and a["kaynak"] == "kurum":
+            ek += f"; yayın tarihi: {a.get('kurum_tarihi','')}; kare açıklaması: {temiz(a.get('foto_alt'), 350)}"
         parcalar.append({"text": f"Aday {i} (kaynak: {a['kaynak']}{ek}; açıklama: {a.get('aciklama', '')[:160]})"})
         parcalar.append({"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(veri).decode()}})
     return parcalar
@@ -731,6 +744,9 @@ def karar(a, p, brief, hb):
         nedenler.append(f"puan {puan} < {ESIK}")
     if ihlal:
         nedenler.append("kesin ret: " + ", ".join(ihlal))
+    spor_ret = spor.denetle(hb, brief, a, p)
+    if spor_ret:
+        nedenler.append("kesin ret: " + spor_ret)
     if LOGO_RE.search(" ".join(str(a.get(k) or "") for k in ("url", "sayfa", "aciklama", "kucuk"))) and "logo" not in ihlal:
         nedenler.append("kesin ret: logo (dosya adı/etiketlerde logo, amblem)")
     ilce = yerel.yanlis_ilce(hb, f"{a.get('aciklama', '')} {p.get('gorunen', '')}")
@@ -846,6 +862,8 @@ def sec(hb, brief, gemini_fn, kullanim, haber_adi="", oturum=None, onbellek=None
         a.update(puan=puan, gerekce=temiz(p.get("gerekce"), 200), gorunen=temiz(p.get("gorunen"), 120),
                  ihlaller=p["ihlaller"], taninir_yuz=p["taninir_yuz"], donem=p["donem"], odak=odak_temiz(p.get("odak")),
                  cekim_yili=a.get("cekim_yili") or temiz(p.get("tahmini_yil"), 10))
+        if p.get("spor_kare") in ("olay", "nesne") and spor.brans(hb, brief):
+            a["spor_kare"] = p["spor_kare"]
         if nedenler:
             ret(a, "; ".join(nedenler))
             kullanim.ret.setdefault(haber_adi, set()).add(iz(a["id"]))
@@ -855,7 +873,8 @@ def sec(hb, brief, gemini_fn, kullanim, haber_adi="", oturum=None, onbellek=None
     def sirala(a):
         motif = yerel.motif(a["gorunen"])
         benzer = int(bool(motif) and motif in kullanim.motifler[-6:])
-        return (a["puan"], a["kaynak"] == "kurum", bool(a.get("yerel_esleme")), -benzer, a["kaynak"] == "pixabay")
+        return (a.get("spor_kare") == "olay", a["puan"], a["kaynak"] == "kurum",
+                bool(a.get("yerel_esleme")), -benzer, a["kaynak"] == "pixabay")
 
     uygun.sort(key=sirala, reverse=True)
     for i, a in enumerate(uygun):
@@ -894,7 +913,9 @@ def secim_kaydi(a, konu_imza="", tarihi=False):
     """Seçilen adayı gorsel_sec.secimi_uygula biçimine çevirir. Sitede görselin altında hiçbir yazı gösterilmez ve görselin kaynağı,
     sahibi, lisansı hiçbir yere yazılmaz (yayın sorumlusu kararı, 26.11.2026). Yalnızca kaynaksız tekrar kimliği (iz) ve pHash
     döner; bunlar ön bilgiye yazılmaz, data/gorsel_kullanim.json'daki 60 günlük tekrar denetiminde kullanılır."""
-    if a["kaynak"] == "kurum":
+    if a.get("spor_kare") == "nesne":
+        tur = "stok"
+    elif a["kaynak"] == "kurum":
         tur = "gercek"
     elif tarihi and str(a.get("donem", "")).startswith("eski"):
         tur = "arsiv"

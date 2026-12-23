@@ -2,7 +2,7 @@
 title: Alanyaspor maçı sonrası Galatasaray'a disiplin sevk şoku
 date: '2026-12-22T18:23:00+03:00'
 ozet: Türkiye Futbol Federasyonu Hukuk Müşavirliği, Süper Lig'de oynanan Alanyaspor karşılaşmasının ardından Galatasaray'ı disipline sevk etti.
-gorsel: /images/haber-gorsel/714db14672bf824b.jpg
+gorsel: /images/haber-gorsel/0de27b0d2406a18e.jpg
 gorsel_kredi: ''
 kategoriler:
 - Spor
@@ -17,31 +17,25 @@ onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
 gorsel_tur: stok
-gorsel_konum: 45% 30%
+gorsel_konum: 50% 50%
 gorsel_secim:
   tur: stok
-  kaynak_sayfa: ''
-  fotografci: ''
-  kredi: ''
-  lisans: ''
-  lisans_dayanagi: ''
-  kosul: ''
-  gosterilen: Galatasaray formalı futbolcu sahada diz çökmüş vaziyette duruyor
-  cekim_yili: ''
-  gerekce: 'Görsel puanı 8/10: Galatasaray takımını ve stadyum ortamını net şekilde gösterdiği için haberle oldukça uyumludur.'
+  gosterilen: Tribünde boş kırmızı koltuklar
+  gerekce: Tezahüratla ilgili sevk için oyuncu veya ceza göstermeyen tribün ayrıntısı.
   surum: b2
   konu_imza: 12d127d38342
-  gorsel_url: /images/haber-gorsel/714db14672bf824b.jpg
+  gorsel_url: /images/haber-gorsel/0de27b0d2406a18e.jpg
   kontrol:
     yapildi: true
     sonuc: uygun
-    puan: 8
-    esik: 7
-    gerekce: Galatasaray takımını ve stadyum ortamını net şekilde gösterdiği için haberle oldukça uyumludur.
-    tarih: '2026-12-22T18:37:42+03:00'
+    gerekce: Takım, oyuncu ve maç iddiası içermeyen konu fotoğrafı.
+    tarih: '2026-12-23T23:27:44+03:00'
   hat: b2
   durum: onaylandi
-  kurum: k5
+  inceleme: spor-nesne
+gorsel_onceki:
+  gorsel: /images/haber-gorsel/714db14672bf824b.jpg
+  gorsel_kredi: ''
 manset: false
 son_dakika: false
 yazar: Gazete Antalya

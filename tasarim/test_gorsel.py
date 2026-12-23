@@ -209,6 +209,80 @@ class GorselTest(unittest.TestCase):
         with self.assertRaises(g.TeknikRet):
             g.kalici_kaydet(None, a)
 
+    def test_eski_uc_kare_tam_puanla_bile_reddedilir(self):
+        ornekler = [
+            ("Alanyaspor maçı sonrası Galatasaray'a disiplin sevki", "PFDK",
+             "Galatasaray formalı futbolcu sahada diz çökmüş vaziyette duruyor", "futbol"),
+            ("Antalya Gençlik Spor Pizza Bulls deplasmanda kaybetti", "Türkiye Basketbol 2. Ligi",
+             "Kapalı salonda basketbol maçı oynayan sporcular", "basketbol"),
+            ("1207 Antalyaspor evinde Yüksekova Spor'u konuk ediyor", "Kadın Futbol Süper Ligi",
+             "Stadyumda maç sırasında sevinç yaşayan kadın futbolcular", "futbol"),
+        ]
+        for baslik, spot, tarif, dal in ornekler:
+            hb = dict(baslik=baslik, spot=spot, kategori="Spor")
+            self.assertEqual(g.spor.brans(hb, {}), dal)
+            for tur in ("olay","nesne","belirsiz"):
+                p = puan(1,10,gorunen=tarif,spor_kare=tur,spor_brans=dal,spor_isaret=False,spor_uyum=True)
+                self.assertTrue(g.karar(aday(1),p,{},hb)[1], (baslik,tur))
+
+    def test_spor_celiski_puani_gecersiz_kilar(self):
+        self.hb = {"baslik":"Pizza Bulls deplasmanda kaybetti","kategori":"Spor","spot":"Basketbol maçı"}
+        p = puan(1,10,gorunen="Basketbol potası",spor_kare="nesne",spor_brans="basketbol",spor_isaret=False)
+        self.assertFalse(g.karar(aday(1),p,{},self.hb)[1])
+        for degis in (dict(gerekce="Salon uygun ancak takımlar tam olarak uyuşmuyor."),dict(spor_kare=None),
+                      dict(spor_isaret=True), dict(spor_isaret=None),dict(taninir_yuz=True),dict(spor_brans="futbol"),
+                      dict(gorunen="Futbol sahası"),dict(gorunen="Basketbol potası önünde oyuncu"),
+                      dict(gorunen="Basketbol potası önünde takımın maç sonu sevinci")):
+            self.assertTrue(g.karar(aday(1),dict(p,**degis),{},self.hb)[1],degis)
+        self.assertTrue(g.karar(dict(aday(1),aciklama="NBA basketball player"),p,{},self.hb)[1])
+        liste = [aday(1),aday(2)]
+        cevap = [dict(p,gerekce="Takımlar farklı"),dict(p,no=2,puan=7)]
+        a, kayit = self.sec(liste,cevap)
+        self.assertEqual(a["id"], "pixabay:2")
+        self.assertEqual(g.secim_kaydi(a)["tur"], "stok")
+        self.assertIn("çelişki",kayit["reddedilen"][0]["neden"])
+
+    def test_takim_kurum_kaniti(self):
+        self.hb = {"baslik":"1207 Antalyaspor Yüksekova Spor'u yendi","kategori":"Spor",
+                   "spot":"Kadın futbol ligi maçı sona erdi.", "tarih":"2026-12-22"}
+        self.brief = {"varliklar":[{"ad":x,"tur":"takim"} for x in ("1207 Antalyaspor","Yüksekova Spor")]}
+        a = dict(aday(2,"kurum"),sayfa="https://example.org/mac", kurum_tarihi="2026-12-22",
+                 foto_alt="1207 Antalyaspor - Yüksekova Spor kadın futbol maçı", lisans_kaniti="Kurum")
+        p = puan(2,8,spor_kare="olay",spor_brans="futbol",spor_uyum=True,spor_isaret=True,
+                 gorunen="Kadın futbolcular sahada")
+        self.assertFalse(g.karar(a,p,self.brief,self.hb)[1])
+        for fark in (dict(kurum_tarihi="2025-12-22"),dict(kurum_tarihi=""),dict(cekim_yili="2019"),
+                     dict(foto_alt="Kadın futbol maçı"),dict(foto_alt="Antalyaspor - Yüksekova Spor kadın futbol maçı"),
+                     dict(foto_alt="1207 Antalyaspor - Yüksekova Spor erkek futbol maçı"),
+                     dict(foto_alt="Arşiv 1207 Antalyaspor - Yüksekova Spor kadın futbol maçı"),
+                     dict(foto_alt=a["foto_alt"]+" 2019"),dict(lisans_kaniti="")):
+            self.assertTrue(g.karar(dict(a,**fark),p,self.brief,self.hb)[1],fark)
+        for fark in (dict(spor_uyum=False),dict(gorunen="Galatasaray formalı futbolcular")):
+            self.assertTrue(g.karar(a,dict(p,**fark),self.brief,self.hb)[1])
+        self.assertTrue(g.karar(a,p,self.brief,dict(self.hb,spot="Kadın futbol maçı yarın oynanacak"))[1])
+        nesne = puan(1,9,spor_kare="nesne",spor_brans="futbol",spor_isaret=False,gorunen="Futbol topu")
+        secilen,_ = self.sec([aday(1),a],[nesne,p])
+        self.assertEqual(secilen["id"],"kurum:2")
+        self.assertEqual(g.secim_kaydi(secilen)["tur"],"gercek")
+
+    def test_spor_sorgusu_ve_kapsami(self):
+        for brans in ("basketbol","voleybol","hentbol","futsal","futbol"):
+            hb = {"baslik":"Antalyaspor kazandı","spot":brans+" takımı","kategori":"Spor"}
+            self.assertEqual(g.spor.brans(hb,{}),brans)
+            en,tr = g.spor.sorgular(hb,brans,["players"],["oyuncular"])
+            self.assertNotIn("players",en)
+            self.assertIn(brans,tr[0])
+            self.assertNotEqual(en,g.spor.sorgular(dict(hb,deneme=1),brans,[],[])[0])
+            self.assertIn("spor_kare",g.puan_istegi(hb,{},[])[0]["text"])
+        for hb in (self.hb, {"baslik":"Millî takım yüzme seçmeleri","kategori":"Spor"},
+                   {"baslik":"Beşiktaş'ta kiralar arttı","kategori":"Ekonomi"}):
+            self.assertNotIn("spor_kare",g.puan_istegi(hb,{},[])[0]["text"])
+        self.assertEqual(g.spor.brans({"baslik":"Pizza Bulls kazandı","gorsel_sinif":"basketbol"},{}),"basketbol")
+        hb = dict(baslik="PFDK'ya sevk",baglam="Tribünde kötü tezahürat")
+        p = puan(1,8,spor_brans="futbol",spor_isaret=False,spor_kare="nesne",gorunen="Boş tribün koltukları")
+        self.assertFalse(g.karar(aday(1),p,{},hb)[1])
+        self.assertTrue(g.karar(aday(1),p,{},dict(hb,baglam=""))[1])
+
     def test_karar_gunlugunde_adres_yok(self):
         a, k = self.sec([aday(1),aday(2)], [puan(1),puan(2,6)])
         self.assertNotIn("https:", json.dumps(g.kalici_kayit(k)))

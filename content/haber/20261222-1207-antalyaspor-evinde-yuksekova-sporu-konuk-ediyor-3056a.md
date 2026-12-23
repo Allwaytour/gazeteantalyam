@@ -2,7 +2,7 @@
 title: 1207 Antalyaspor evinde Yüksekova Spor'u konuk ediyor
 date: '2026-12-22T16:34:00+03:00'
 ozet: Suwen Kadın Futbol Süper Ligi'nde mücadele eden 1207 Antalyaspor, ilk yarının son haftasında Yüksekova Spor ile karşı karşıya gelecek.
-gorsel: /images/haber-gorsel/6e2978cd45b3e53a.jpg
+gorsel: /images/haber-gorsel/998fba5d109caf26.jpg
 gorsel_kredi: ''
 kategoriler:
 - Spor
@@ -16,31 +16,25 @@ onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
 gorsel_tur: stok
-gorsel_konum: 55% 50%
+gorsel_konum: 66% 55%
 gorsel_secim:
   tur: stok
-  kaynak_sayfa: ''
-  fotografci: ''
-  kredi: ''
-  lisans: ''
-  lisans_dayanagi: ''
-  kosul: ''
-  gosterilen: Stadyumda maç sırasında sevinç yaşayan kadın futbolcular
-  cekim_yili: ''
-  gerekce: 'Görsel puanı 8/10: Stadyum ortamı ve kadın futbolcuları gösterdiği için habere çok uygun.'
+  gosterilen: Futbol sahasının köşe çizgisinde duran top
+  gerekce: Maç öncesi için takım ve sonuç göstermeyen saha ayrıntısı.
   surum: b2
   konu_imza: 6272f0b13931
-  gorsel_url: /images/haber-gorsel/6e2978cd45b3e53a.jpg
+  gorsel_url: /images/haber-gorsel/998fba5d109caf26.jpg
   kontrol:
     yapildi: true
     sonuc: uygun
-    puan: 8
-    esik: 7
-    gerekce: Stadyum ortamı ve kadın futbolcuları gösterdiği için habere çok uygun.
-    tarih: '2026-12-22T18:39:49+03:00'
+    gerekce: Takım, oyuncu ve maç iddiası içermeyen konu fotoğrafı.
+    tarih: '2026-12-23T23:27:44+03:00'
   hat: b2
   durum: onaylandi
-  kurum: k5
+  inceleme: spor-nesne
+gorsel_onceki:
+  gorsel: /images/haber-gorsel/6e2978cd45b3e53a.jpg
+  gorsel_kredi: ''
 manset: false
 son_dakika: false
 yazar: Gazete Antalya

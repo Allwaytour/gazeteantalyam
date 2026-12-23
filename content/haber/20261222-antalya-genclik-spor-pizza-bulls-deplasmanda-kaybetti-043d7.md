@@ -2,7 +2,7 @@
 title: Antalya Gençlik Spor Pizza Bulls deplasmanda kaybetti
 date: '2026-12-22T16:35:00+03:00'
 ozet: Türkiye Basketbol 2. Ligi'nde mücadele eden Antalya temsilcisi, deplasmanda Karatay Belediyespor'a 88-83 mağlup oldu.
-gorsel: /images/haber-gorsel/43b08cdf5688d0bb.jpg
+gorsel: /images/haber-gorsel/0df74ef5a29a00a5.jpg
 gorsel_kredi: ''
 kategoriler:
 - Spor
@@ -16,31 +16,25 @@ onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
 gorsel_tur: stok
-gorsel_konum: 65% 50%
+gorsel_konum: 39% 49%
 gorsel_secim:
   tur: stok
-  kaynak_sayfa: ''
-  fotografci: ''
-  kredi: ''
-  lisans: ''
-  lisans_dayanagi: ''
-  kosul: ''
-  gosterilen: Kapalı salonda basketbol maçı oynayan sporcular
-  cekim_yili: ''
-  gerekce: 'Görsel puanı 7/10: Salon ve basketbol temasına uygun ancak takımlar tam olarak uyuşmuyor.'
+  gosterilen: Spor salonunda çemberden geçen basketbol topu
+  gerekce: Karşılaşma görüntüsü veya başka takımın forması yerine salonda basketbol potası.
   surum: b2
   konu_imza: 65801fcb9bb5
-  gorsel_url: /images/haber-gorsel/43b08cdf5688d0bb.jpg
+  gorsel_url: /images/haber-gorsel/0df74ef5a29a00a5.jpg
   kontrol:
     yapildi: true
     sonuc: uygun
-    puan: 7
-    esik: 7
-    gerekce: Salon ve basketbol temasına uygun ancak takımlar tam olarak uyuşmuyor.
-    tarih: '2026-12-22T17:08:39+03:00'
+    gerekce: Takım, oyuncu ve maç iddiası içermeyen konu fotoğrafı.
+    tarih: '2026-12-23T23:27:44+03:00'
   hat: b2
   durum: onaylandi
-  kurum: k5
+  inceleme: spor-nesne
+gorsel_onceki:
+  gorsel: /images/haber-gorsel/43b08cdf5688d0bb.jpg
+  gorsel_kredi: ''
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
