@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T14:45:51+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-13T15:15:45+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6961,68 +6946,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.67,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-23T11:37:30+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-21T03:01:55+03:00",
-   "baslik": "Antalya'da genç dansçılar ormanın muhafızları için sahneye çıkıyor",
-   "dosya": "20261220-antalyada-genc-danscilar-ormanin-muhafizlari-icin-sahneye-fbb72.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-21T03:32:00+03:00",
-   "baslik": "Antalya Mimarlar Odası'ndan meslektaşları buluşturan yılbaşı gecesi",
-   "dosya": "20261220-antalya-mimarlar-odasindan-meslektaslari-bulusturan-yilbasi-6e430.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-21T03:32:00+03:00",
-   "baslik": "Antalya sağlık turizminde yabancı hastaların gözdesi oldu",
-   "dosya": "20261220-antalya-saglik-turizminde-yabanci-hastalarin-gozdesi-oldu-720ac.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 09:03)"
-  },
-  {
-   "tarih": "2026-12-21T03:32:00+03:00",
-   "baslik": "Antalyaspor voleybol derbisinde 07 Mega Spor'u mağlup etti",
-   "dosya": "20261220-antalyaspor-voleybol-derbisinde-07-mega-sporu-maglup-etti-7f30c.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 09:31)"
-  },
-  {
-   "tarih": "2026-12-21T04:02:04+03:00",
-   "baslik": "Kamu-İş Antalya İl Başkanı Sadık Acar'dan Ankara'da hakça bütçe çağrısı",
-   "dosya": "20261220-kamu-is-antalya-il-baskani-sadik-acardan-ankarada-hakca-3efe8.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-21T04:32:12+03:00",
-   "baslik": "Akdeniz Üniversitesinin bıçak belgeseline İtalya'dan ödül",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/akdeniz-universitesinin-bicak-kutuphanesi-belgeseline-italyadan-kulturel-miras-odulu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-akdeniz-universitesinin-bicak-belgeseline-italyadan-odul-35186.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-21T04:32:30+03:00",
    "baslik": "Antalya temsilcileri voleybol liginde kritik maçları geride bıraktı",
@@ -12120,6 +12061,130 @@
    "deneme": 3,
    "sonuc": "seçildi (8/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-23T11:37:43+03:00",
+   "baslik": "Muratpaşa'da yeni park projesinde sona gelindi",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/16-bin-metrekarelik-parkta-son-asama",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261223-muratpasada-yeni-park-projesinde-sona-gelindi-2eea5.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a132a29823fbeccc",
+    "puan": 8,
+    "gerekce": "Yeni park projesinin peyzaj ve donatı alanlarını çok net gösteriyor, habere oldukça uygun.",
+    "gorunen": "Parkta ahşap banklar, çöp kutuları ve yürüyüş yolu.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-23T11:38:29+03:00",
+   "baslik": "Akdeniz Üniversitesi'nden ikinci kez 5 yıllık tam akreditasyon",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/akdeniz-universitesinden-5-yillik-akreditasyon-basarisi/392037",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "etiket: Akdeniz Universitesi → Akdeniz Üniversitesi",
+     "etiket: YOKAK → YÖKAK",
+     "etiket: YOK → YÖK"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-akdeniz-universitesinden-ikinci-kez-5-yillik-tam-efa91.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-23T11:39:43+03:00",
+   "baslik": "Coşar'dan elektrik tarifesi tepkisi: Tasarruf vatandaşın sırtına yüklenemez",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/yeni-parti-antalya-milletvekili-krizin-boyutunu-gozler-onune-serdi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: meclise → Meclise"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-cosardan-elektrik-tarifesi-tepkisi-tasarruf-vatandasin-3d0fb.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-23T11:40:25+03:00",
+   "baslik": "Kırgızistanlı hasta Antalya'da başarılı tiroid kanseri ameliyatı geçirdi",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/kirgizistanli-hastanin-tumorlu-dokulari-antalyada-ameliyatla-temizlendi-119559852",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261223-kirgizistanli-hasta-antalyada-basarili-tiroid-kanseri-6e0cb.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "29942a21e3eef28c",
+    "puan": 8,
+    "gerekce": "Ameliyat haberini ve brief'teki cerrahi ekibi başarıyla yansıtıyor, okuru yanıltmıyor.",
+    "gorunen": "Ameliyathanede operasyon gerçekleştiren cerrahi ekip ve ameliyat masası.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-23T11:40:41+03:00",
+   "baslik": "Antalya için cuma gününden itibaren kuvvetli yağış uyarısı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://www.haberturk.com/video/programlar/izle/cumadan-itibaren-hava-soguyor-izmir-antalya-ve-mersin-icin-kuvvetli-yagis-uyarisi/926637",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261223-antalya-icin-cuma-gununden-itibaren-kuvvetli-yagis-uyarisi-f06ca.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "26b51a8f77175b7a",
+    "puan": 8,
+    "gerekce": "Yağmurlu hava temasını doğrudan ve net bir şekilde yansıtıyor, habere oldukça uygun.",
+    "gorunen": "Yoğun yağmur altında kalan ağaç yaprakları ve dalları.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-23T11:41:26+03:00",
+   "baslik": "Batman Petrolspor devre arası kampı için Antalya'ya geliyor",
+   "dosya": "20261222-batman-petrolspor-devre-arasi-kampi-icin-antalyaya-geliyor-1bc6e.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
