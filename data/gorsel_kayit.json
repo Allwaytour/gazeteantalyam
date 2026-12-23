@@ -1,62 +1,5 @@
 [
  {
-  "tarih": "2026-12-19T11:28:50+03:00",
-  "haber": "20261219-manavgatta-hastane-bahcesinde-kaza-yapan-surucu-not-birakti-58761.md",
-  "baslik": "Manavgat'ta hastane bahçesinde kaza yapan sürücü not bıraktı",
-  "sonuc": "seçildi (8/10, pixabay)",
-  "aday_sayisi": 9,
-  "secilen": {
-   "id": "2f6e08b636fc2726",
-   "puan": 8,
-   "gerekce": "Otoparkta hafif temas/kaza ihtimalini ve araçları net şekilde gösteriyor, haberi iyi yansıtıyor.",
-   "gorunen": "Kapalı otoparkta birbirine çok yakın park etmiş iki otomobil",
-   "taninir_yuz": false,
-   "cekim_yili": ""
-  },
-  "reddedilen": [
-   {
-    "id": "f0e21a2648a34ec5",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: celiski"
-   },
-   {
-    "id": "41168b3f71d42ae4",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "73c454bcc2689e38",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "1351160f2e73c142",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "8ead751751897925",
-    "puan": 5,
-    "neden": "puan 5 < 7"
-   },
-   {
-    "id": "b1f354ad7605bffe",
-    "puan": 4,
-    "neden": "puan 4 < 7"
-   },
-   {
-    "id": "e333e38d80b2d269",
-    "puan": 3,
-    "neden": "puan 3 < 7; kesin ret: hassas"
-   },
-   {
-    "id": "04daf76cc81dca2b",
-    "puan": 6,
-    "neden": "puan 6 < 7"
-   }
-  ]
- },
- {
   "tarih": "2026-12-19T11:29:08+03:00",
   "haber": "20261219-antalyada-doktor-kardesin-sehit-annesine-yazdigi-not-5d8bf.md",
   "baslik": "Antalya'da doktor kardeşin şehit annesine yazdığı not duygulandırdı",
@@ -33038,6 +32981,56 @@
     "id": "eedecbbdc19fb86c",
     "puan": 2,
     "neden": "puan 2 < 7"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-23T03:07:08+03:00",
+  "haber": "20261222-antalyada-5-otobus-hattinin-guzergahinda-degisiklik-yapildi-465b2.md",
+  "baslik": "Antalya'da 5 otobüs hattının güzergahında değişiklik yapıldı",
+  "sonuc": "eşiği (7) geçen uygun görsel yok",
+  "aday_sayisi": 8,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "1555d5cb4b562c89",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261207-antalyada-otobus-hattinin-guzer)"
+   },
+   {
+    "id": "630be82deb05cd3f",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261106-kepezde-yasli-ve-engelli-vatand)"
+   },
+   {
+    "id": "9d9eac22f187764a",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261218-antalyada-trafik-ve-ulasim-soru)"
+   },
+   {
+    "id": "e84b466e95d7a6c2",
+    "puan": 5,
+    "neden": "puan 5 < 7; kesin ret: baska_sehir (istanbul)"
+   },
+   {
+    "id": "3ff3519a941b251a",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "1f141d73f33c1fc9",
+    "puan": 4,
+    "neden": "puan 4 < 7"
+   },
+   {
+    "id": "e5977a07cf8ed530",
+    "puan": 2,
+    "neden": "puan 2 < 7; kesin ret: kacinilacak"
+   },
+   {
+    "id": "ea100bc310766c94",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (hong kong)"
    }
   ]
  }
