@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T22:46:52+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-13T23:16:29+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6959,132 +6946,30 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 4
+  },
+  {
+   "tarih": "2026-12-23T19:08:14+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 4,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+     "kaynak": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/yerel-haberler/antalya/atb-yilin-son-meclisini-topladi-3005821"
+    }
+   ],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-21T14:07:49+03:00",
-   "baslik": "Kumluca Adliyesi yeni statüsüyle ağır ceza merkezi haline geldi",
-   "dosya": "20261221-kumluca-adliyesi-yeni-statusuyle-agir-ceza-merkezi-haline-f16d9.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:03)"
-  },
-  {
-   "tarih": "2026-12-21T14:33:27+03:00",
-   "baslik": "Antalya'da sinek tartışması: Kaya'dan Çetin'e yanıt",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/siyaset/antalyada-sinek-tartismasi-buyuyor-kayadan-cetine-yanit/391898",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-antalyada-sinek-tartismasi-kayadan-cetine-yanit-54c06.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 77 column 7 (char 2085)"
-   }
-  },
-  {
-   "tarih": "2026-12-21T14:34:37+03:00",
-   "baslik": "Serik'teki golf turnuvasında Kemer Golf Kulübü şampiyon oldu",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/12-fikret-ozturk-kulupler-arasi-golf-turnuvasi-sona-erdi-119558071",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261221-serikteki-golf-turnuvasinda-kemer-golf-kulubu-sampiyon-oldu-82249.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "1ede7ec1acda9862",
-    "puan": 8,
-    "gerekce": "Golf sahasını ve oyunun temel unsurlarını net bir şekilde yansıtıyor, okuru yanıltmıyor.",
-    "gorunen": "Golf sahasında deliğin hemen yanında duran top.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-21T14:35:01+03:00",
-   "baslik": "Antalyasporlu futbolculardan minik taraftara doğum günü sürprizi",
-   "dosya": "20261221-antalyasporlu-futbolculardan-minik-taraftara-dogum-gunu-940b8.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:33)"
-  },
-  {
-   "tarih": "2026-12-21T15:03:25+03:00",
-   "baslik": "Antalyaspor'un genç futbolcusu Ensar Buğra Tivsiz'e talip yağdı",
-   "kaynak": "Ajansspor",
-   "kaynak_url": "https://ajansspor.com/haber/1-ligden-avrupaya-19-yasindaki-futbolcu-icin-iki-kulup-ilgi-mektubu-gonderdi-741475",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: , → "
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-antalyasporun-genc-futbolcusu-ensar-bugra-tivsize-talip-7ee93.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-21T15:03:37+03:00",
-   "baslik": "Antalya'da muhtardan belediyelere çocukların beslenmesi için sandviç çağrısı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-cocuklar-icin-yeni-formul-muhtarin-onerisi-gundem-olacak",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-antalyada-muhtardan-belediyelere-cocuklarin-beslenmesi-icin-8ffed.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-21T15:03:50+03:00",
-   "baslik": "Finike'deki mermer ocaklarına karşı bilirkişi keşfi yapılacak",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/finikede-mermer-ocaklarina-karsi-bilirkisi-kesfi-yapilacak/391900",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261221-finikedeki-mermer-ocaklarina-karsi-bilirkisi-kesfi-yapilacak-939f9.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "67107d0754d73381",
-    "puan": 8,
-    "gerekce": "Mermer ocaklarının kurulduğu dağlık ve kayalık arazi yapısını başarılı şekilde temsil ediyor.",
-    "gorunen": "Kayalık dağ geçidi ve toprak arazi",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-21T15:04:16+03:00",
    "baslik": "Antalya'da düzenlenen Bitlis kültür gecesinde yöresel değerler yaşatıldı",
@@ -12235,6 +12120,124 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 22:39)"
+  },
+  {
+   "tarih": "2026-12-23T19:08:31+03:00",
+   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/alanyanin-talepleri-en-ust-duzeyde-gundeme-tasindi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-23T19:09:26+03:00",
+   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/sevgi-evi-iddiasi-gundem-oldu-bakanlik-inceleme-baslatti/392077",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
+   }
+  },
+  {
+   "tarih": "2026-12-23T19:10:38+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "kaynak": "DHA | Demirören Haber Ajansı",
+   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/atb-yilin-son-meclisini-topladi-3005821",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
+   }
+  },
+  {
+   "tarih": "2026-12-23T19:12:07+03:00",
+   "baslik": "Alanya'da velilerden grip ve devamsızlık artışı için açıklama talebi",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/alanyada-cocuklarda-grip-artisi-ve-devamsizlik-icin-aciklama-beklentisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: icin → için"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261223-alanyada-velilerden-grip-ve-devamsizlik-artisi-icin-aciklama-7b858.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "684ce737a561761c",
+    "puan": 7,
+    "gerekce": "Haberin sağlık ve grip temasına uygun, koruyucu ekipmanlı bir sağlık çalışanını gösteriyor.",
+    "gorunen": "Diş hekimi veya sağlık çalışanı maske ve koruyucu gözlükle müdahale ediyor.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-23T19:12:52+03:00",
+   "baslik": "Alanya'nın deprem riskinde zemin tehlikesi vurgusu",
+   "kaynak": "Manşet Alanya",
+   "kaynak_url": "https://www.mansetalanya.com/alanya-icin-kritik-deprem-uyarisi-sahil-seridinde-zemin-tehlikesi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-alanyanin-deprem-riskinde-zemin-tehlikesi-vurgusu-ba864.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-23T19:13:24+03:00",
+   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
+   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 01:09)"
+  },
+  {
+   "tarih": "2026-12-23T19:13:24+03:00",
+   "baslik": "Kaş'taki mermer ocağı projesi ÇED sürecinde",
+   "dosya": "20261223-kastaki-mermer-ocagi-projesi-ced-surecinde-f28ec.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }

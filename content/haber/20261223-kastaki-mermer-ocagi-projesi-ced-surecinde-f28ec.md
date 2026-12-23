@@ -2,8 +2,6 @@
 title: Kaş'taki mermer ocağı projesi ÇED sürecinde
 date: '2026-12-23T16:08:00+03:00'
 ozet: Antalya'nın Kaş ilçesinde mahkeme kararıyla durdurulan mermer ocağı projesi, alan küçültülerek yeniden ÇED sürecine alındı. Bölge halkı ve çevreciler projeye tepki gösterdi.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler:
@@ -14,24 +12,31 @@ gorsel_sinif: orman
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Deniz kıyısında dik kayalıklar ve dağlık alan
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Akdeniz''in dağlık kıyı yapısını ve doğasını iyi temsil ediyor, haberin coğrafi atmosferine uygun.'
+  surum: b2
   konu_imza: fb0c5fa067f2
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/1ceec6013b4f011a.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Akdeniz'in dağlık kıyı yapısını ve doğasını iyi temsil ediyor, haberin coğrafi atmosferine uygun.
+    tarih: '2026-12-23T19:13:38+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,31 +44,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/mahkeme-durdurdu-sirket-yeniden-basvurdu-antalyada-100-hektarlik-orman-tehlikede
-bekleme:
-  ilk: '2026-12-23T17:10:13+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T19:10:13+03:00'
-  brief:
-    ana_konu: Kaş'ta mermer ocağı projesinin ÇED sürecine yeniden alınması ve ormanlık alanların tehdit altında olması
-    olmasi_gereken:
-    - çam ormanı
-    - dağlık doğal alan
-    varliklar:
-    - ad: Kaş
-      tur: mekan
-    kacinilacaklar:
-    - iş makineleri
-    - mermer ocağı
-    sorgular_en:
-    - pine forest landscape Turkey
-    - mediterranean mountain nature
-    sorgular_tr:
-    - çam ormanı
-    - akdeniz doğası
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-  kaynak_ts: 1798031280
+gorsel: /images/haber-gorsel/1ceec6013b4f011a.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya'nın Kaş ilçesinde mermer ocağı kurulması planlanan projeye yönelik tartışmalar devam ediyor. Çamlıova Mahallesi'nde yapılmak istenen çalışma, geçmişte çevresel riskler ve ilgili kurumların olumsuz görüşleri gerekçe gösterilerek yargı kararıyla durdurulmuştu. Şirket, ilerleyen süreçte yeniden girişimde bulunmuş, düzenlenen toplantı ise yöre halkının protestoları nedeniyle yapılamamıştı.
 
