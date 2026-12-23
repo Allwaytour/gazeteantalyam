@@ -167,7 +167,7 @@ def durum(alanlar, kaynak):
     return sorun
 
 
-def denetle(alanlar, kaynak, ilce="", esler=None):
+def denetle(alanlar, kaynak, ilce="", esler=None, *, kaynak_govdesi=None):
     metin = "\n".join(alanlar.get(k, "") for k in ("baslik", "spot", "metin"))
     sorun = dil(metin)
     if {"baslik", "spot", "metin"} <= alanlar.keys():
@@ -175,7 +175,8 @@ def denetle(alanlar, kaynak, ilce="", esler=None):
     sorun.extend(atif(alanlar,kaynak))
     if not kaynak.strip():
         return sorun + ["kaynak yok"]
-    sorun.extend(durum(alanlar, kaynak))
+    # Yayıncının başlığı gövdedeki bir talebi tek başına karara dönüştüremez.
+    sorun.extend(durum(alanlar, kaynak_govdesi or kaynak))
     k, m = normal(kaynak), normal(metin)
     if birimler(m)-birimler(k):
         sorun.append("sayı ile birimi kaynakta birlikte bulunamadı")

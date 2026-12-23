@@ -131,13 +131,13 @@ def karsilastir(veriler):
                 continue
             a = temiz(v,metin)
             kaynak = baslik+"\n"+govde
-            u = hd.denetle(a,kaynak,(v.get("ilceler") or [""])[0],h.ILCE_ESLER)
+            u = hd.denetle(a,kaynak,(v.get("ilceler") or [""])[0],h.ILCE_ESLER,kaynak_govdesi=govde)
             sonuc["kaynak incelendi"]+=1
             if u:
                 sonuc["uyarı içeren"]+=1
             print("KONTROL",ad,len(govde),u)
             if url in ornek:
-                y = hd.denetle(ornek[url],kaynak)
+                y = hd.denetle(ornek[url],kaynak,kaynak_govdesi=govde)
                 print("ÖRNEK",ad, y)
                 sonuc["örnek karşılaştırma"]+=1
                 sonuc["uyarısız örnek"]+=int(not y)
@@ -146,7 +146,7 @@ def karsilastir(veriler):
             if ilce and not hd.ilce_var(ilce,kaynak,h.ILCE_ESLER):
                 ilce=""
                 notlar.append("etiket kaldırıldı")
-            son=hd.denetle(yeni,kaynak,ilce,h.ILCE_ESLER)
+            son=hd.denetle(yeni,kaynak,ilce,h.ILCE_ESLER,kaynak_govdesi=govde)
             if notlar:
                 print("DÜZELTME",ad,notlar,son)
             sonuc["düzenlemeli"]+=bool(notlar)

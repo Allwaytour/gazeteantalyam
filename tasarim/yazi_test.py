@@ -1,4 +1,5 @@
 """Kaynak karşılaştırması ve üslup denetimi. Üretim anahtarı kullanmaz."""
+import json
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -25,6 +26,37 @@ class YazimTest(unittest.TestCase):
         self.assertEqual(hd.iyilestir(b)[0],b)
         self.assertEqual(hd.iyilestir({"metin":"Veriler farkı gözler önüne serdi."})[0]["metin"],
                          "Veriler farkı gösterdi.")
+
+    def test_etkinlik_suresi(self):
+        for n in ("üç", "12", "yirmi iki"):
+            ilk = {"metin":f"Festival {n} gün boyunca renkli görüntülere sahne olacak."}
+            self.assertEqual(hd.iyilestir(ilk)[0]["metin"],f"Festival {n} gün sürecek.")
+        for s in ("Meydan gün boyunca renkli görüntülere sahne olacak.",
+                  "Organizatör “Festival üç gün boyunca renkli görüntülere sahne olacak” dedi."):
+            self.assertEqual(hd.iyilestir({"metin":s})[0]["metin"],s)
+
+    def test_kaynakta_yanit_yoksa_yanitsiz_kaldi_deme(self):
+        k = "Sakinler yolun ne zaman açılacağını sordu."
+        a = {"metin":"Belediyeden henüz bir açıklama yapılmadı."}
+        b = {"spot":"Belediye soruya yanıt vermedi."}
+        self.assertIn("açıklama yapılmadığı kaynakta belirtilmiyor", hd.denetle(a,k))
+        self.assertTrue(hd.atif(b,k))
+        self.assertFalse(hd.atif(a,k+" Belediye açıklama yapmadı."))
+        self.assertFalse(hd.atif(b,k+" Soruya cevap verilmedi."))
+        self.assertTrue(hd.atif(a,k+" Soruya cevap verilmedi."))
+        self.assertFalse(hd.atif({"metin":"Belediye açıklama yaptı."},k+" Belediye açıklama yaptı."))
+
+    def test_uretim_girdisi(self):
+        haber = {"baslik":"Seçmeler yarın başlıyor", "kaynak":"Deneme", "kategori":"Spor"}
+        k = 'Yüzme seçmeleri Antalya’da düzenlenecek. “Yarın başlıyoruz” açıklaması yapıldı.'
+        with patch.object(h, "gemini_json", return_value={"uygun": False}) as yaz:
+            self.assertFalse(h.yz_yaz(haber,k)["uygun"])
+        talimat, veri = yaz.call_args.args[0].split("\n\nKAYNAK VERİSİ\n",1)
+        self.assertIn("Seçmelerde branş",talimat)
+        self.assertIn("henüz açıklama yapılmadı",talimat)
+        self.assertNotIn("<KONU_NOTU>",talimat)
+        self.assertEqual(json.loads(veri),dict(metin=k,baslik=haber["baslik"],yayinci="Deneme"))
+        self.assertEqual(yaz.call_count,1)
 
     def test_tekrar(self):
         s = "Antalya'da otobüsler yarın iki saat farklı güzergâh kullanacak."
@@ -74,6 +106,8 @@ class YazimTest(unittest.TestCase):
         for kaynak in (k, k+" Şüpheli tutuklanmadı.", "Şüphelinin tutuklanması istendi."):
             self.assertIn("tutuklama talebi karar gibi yazılmış",hd.denetle(a,kaynak))
         self.assertFalse(hd.durum({"metin": k}, k))
+        self.assertIn("tutuklama talebi karar gibi yazılmış",
+                      hd.denetle(a, a["baslik"]+"\n"+k, kaynak_govdesi=k))
         for karar in ("Şüpheli tutuklandı.", "Mahkeme tutuklama talebini kabul etti.",
                       "Şüphelinin tutuklanmasına karar verildi."):
             self.assertFalse(hd.durum(a, k+" "+karar), karar)
@@ -112,6 +146,23 @@ class YazimTest(unittest.TestCase):
         self.assertFalse(hd.ilce_var("Kepez",metin,h.ILCE_ESLER))
         self.assertTrue(hd.denetle({"metin":"Kepez'de yüzme yarışları yarın başlıyor."},metin))
         self.assertTrue(hd.ilce_var("Serik","Belek'te düzenlendi.",h.ILCE_ESLER))
+
+    def test_hatali_haber_gorsele_gitmez(self):
+        h1 = {"baslik":"Şüpheli tutuklandı", "kategori":"Asayiş", "ilce":"",
+              "ts":1797580800,"link":"https://example.org/test","kaynak":"Test","ozet":""}
+        k = "Antalya'da bir kişi gözaltına alındı. Şüpheli tutuklama talebiyle mahkemeye sevk edildi."
+        a = {"baslik":h1["baslik"],"spot":"Antalya'da bir kişi gözaltına alındı.",
+             "metin":"Şüpheli mahkemeye sevk edildi."}
+        with TemporaryDirectory() as td, patch.object(h,"BEKLEYEN",td), \
+             patch.object(h,"HABER_KLASOR",str(Path(td)/"haber")), \
+             patch.object(h.kalite,"KARANTINA",str(Path(td)/"incele")), \
+             patch.object(h,"gemini_json",return_value=dict(a,kaynak_kontrol=[])), \
+             patch.object(h,"gorsel_bul") as foto:
+            r = h.kalite_v2_isle(h1,a,k,h1["link"],None,{"gorsel_yok":0,"karantina":0},{})
+            self.assertEqual(r["durum"],"karantina",r)
+            self.assertIn("tutuklama talebi karar gibi yazılmış",r["kalite"]["engeller"])
+            foto.assert_not_called()
+            self.assertFalse(list((Path(td)/"haber").glob("*.md")))
 
     def test_duzenleme_ve_kuyruk(self):
         h1 = {"baslik":"Antalya'da yüzme yarışları başladı", "kategori":"Spor", "ilce":"Kepez",

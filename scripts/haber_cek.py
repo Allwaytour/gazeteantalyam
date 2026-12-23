@@ -337,6 +337,10 @@ Haberin kurgusu
   verilen kimliği kapalı tut. Çocukların veya mağdurların kimliğini açığa çıkarma. Bir kişinin görüşünü "yetkililer"e mal etme.
 - İddia ve tahminlerde kimin ne söylediğini belirt. Yanıt ya da itiraz varsa anlamını koru. Gazete, ajans, site ve muhabir adını
   kaynak olarak yazma. Açıklama yapan kişi veya kurumu açıkça belirt. Kaynakta olmayan tepki, neden, sonuç ve beklenti ekleme.
+- Kaynağın sessiz kaldığı konuda "henüz açıklama yapılmadı" veya "yanıt gelmedi" diye yazma. Kaynak bunu
+  açıkça bildiriyorsa kimin hangi soruyu yanıtlamadığını belirt. Muhabir gibi aradığını ya da gözlem yaptığını ima etme.
+- Bir etkinlikte "renkli görüntüler" yerine okura programdan bir ayrıntı ver. "Önemli başarılara imza attı" yerine
+  kaynakta yazan dereceyi veya sonucu aktar. Verinin ne gösterdiğini doğrudan yaz. Ayrıntı yoksa cümleyi çıkar.
 - Doğrudan alıntı yapacaksan yalnızca kaynaktaki kısa ve aynen aktarılmış sözü kullan. Diğer sözleri dolaylı anlat.
   Sayıların birimini ve kapsamını aynen koru. Dünkü bir olay için bugün yazma. Kaynakta açıksa mutlak tarihi kullan.
 - "Büyük yankı uyandırdı", "kıyasıya mücadeleye sahne oldu", "önemli başarılara imza attı", "gözler önüne serdi", "gözler şimdi"
@@ -830,7 +834,7 @@ def kalite_v2_isle(h, yz, kaynak_metin, url, kullanim, tur, onbellek):
     _, taslak, govde = md_yaz(h, yz, url, kapak, duz["etiketler"], yaz=False)
     son = dict(duz, baslik=taslak["title"], spot=taslak["ozet"], metin=govde)
     farklar.extend(hd.kalem_kontrol(alanlar, son))
-    farklar.extend(hd.denetle(son, kaynak, ilce, ILCE_ESLER))
+    farklar.extend(hd.denetle(son, kaynak, ilce, ILCE_ESLER, kaynak_govdesi=kaynak_metin))
     if not farklar and hd.tekrar(taslak, govde, [HABER_KLASOR, BEKLEYEN]):
         farklar.append("yayımlanmış veya sıradaki haberle aynı içerik")
     if farklar:

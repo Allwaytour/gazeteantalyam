@@ -68,7 +68,8 @@ SADE = (
     (r"\bgözler önüne serdiğini\b", "gösterdiğini"),
     (r"\bgözler önüne serdi\b", "gösterdi"),
     (r"\bgözler önüne seriyor\b", "gösteriyor"),
-    (r"(?<=\d )gün boyunca renkli görüntülere sahne olacak\b", "gün sürecek"),
+    (r"\b(\d+|bir|iki|üç|dört|beş|altı|yedi|sekiz|dokuz|on) gün boyunca renkli görüntülere sahne olacak\b",
+     r"\g<1> gün sürecek"),
 )
 KALIP2 = re.compile(r"\b(?:kiyasiya mucadele(?:lere|ye)? sahne ol\w*|gozler onune ser\w*|buyuk bir heyecanla"
                     r"|yuzleri guldur\w*|onemli basarilara imza at\w*|tarihi anlara sahne ol\w*"
@@ -86,7 +87,8 @@ def _sadelestir(s):
         def uygula(m):
             if m[0].isupper():
                 return m[0]
-            return kisa[:1].upper()+kisa[1:] if m[0][0].isupper() else kisa
+            sonuc = m.expand(kisa)
+            return sonuc[:1].upper()+sonuc[1:] if m[0][0].isupper() else sonuc
         s = re.sub(p, uygula, s, flags=re.I)
     return s
 
@@ -149,11 +151,25 @@ def bicim(a):
     return sorun
 
 
+# Bir metinde yanıtın yer almaması, muhatabın hiç yanıt vermediğini kanıtlamaz.
+# Açıklama yapmamak ve belirli bir soruyu yanıtlamamak aynı olgu değildir.
+YANITSIZ = (
+    (re.compile(r"\baciklama (?:yapilmadi|yapmadi(?:lar)?|gelmedi|yok|yapilma(?:mis|digi)\w*)\b"),
+     "açıklama yapılmadığı kaynakta belirtilmiyor"),
+    (re.compile(r"\b(?:(?:yanit|cevap) (?:verilmedi|vermedi(?:ler)?|gelmedi|alinamadi)|yanitlamadi(?:lar)?)\b"),
+     "yanıt verilmediği kaynakta belirtilmiyor"),
+)
+
+
 def atif(a, kaynak):
     """İsimleri tahmin etme. İmzasız görüşü ve doğrulanamayan sözü işaretle."""
     sorun = []
     spot, govde = a.get("spot",""), a.get("metin","")
     tum = "\n".join(a.get(k,"") for k in ("baslik","spot","metin"))
+    haber, belge = duz(tum), duz(kaynak)
+    for desen, neden in YANITSIZ:
+        if desen.search(haber) and not desen.search(belge):
+            sorun.append(neden)
     # Doğrudan sözü noktalama ve boşluk dışında kaynağın içinde ara.
     k = " " + alinti_anahtari(kaynak) + " "
     for es in ALINTI.finditer(tum):
