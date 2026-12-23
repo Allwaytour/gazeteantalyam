@@ -40,8 +40,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyada-tir-dorsesi-alev-topuna-dondu
 bekleme:
   ilk: '2026-12-23T12:10:45+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T14:10:45+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T18:10:45+03:00'
   brief:
     ana_konu: Alanya'da seyir halindeki tırın dorsesinde çıkan yangın
     olmasi_gereken:
