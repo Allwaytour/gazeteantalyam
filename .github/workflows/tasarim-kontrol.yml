@@ -14,7 +14,20 @@ concurrency:
   group: antalya-tasarim-kontrol
   cancel-in-progress: true
 jobs:
+  canli:
+    if: contains(github.event.head_commit.message, '[canli-kontrol]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /tasarim/canli_kontrol.py
+      - run: python -m pip install -q playwright
+      - run: python -u tasarim/canli_kontrol.py
   derle:
+    if: "!contains(github.event.head_commit.message, '[canli-kontrol]')"
     runs-on: ubuntu-latest
     timeout-minutes: 18
     steps:
