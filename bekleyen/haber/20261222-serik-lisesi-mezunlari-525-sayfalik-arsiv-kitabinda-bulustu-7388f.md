@@ -42,8 +42,8 @@ kaynak: Serik Postası Gazetesi
 kaynak_url: https://serikpostasi.com/haber/serik-lisesinin-mezunlari-525-sayfalik-kitapta-bulustu-9530
 bekleme:
   ilk: '2026-12-22T22:06:44+03:00'
-  deneme: 1
-  sonraki: '2026-12-23T04:06:44+03:00'
+  deneme: 2
+  sonraki: '2026-12-23T10:06:44+03:00'
   brief:
     ana_konu: Serik Lisesi'nin mezunlarını ve tarihini anlatan 525 sayfalık kitap çalışması.
     olmasi_gereken:
@@ -60,7 +60,7 @@ bekleme:
     - okul arşivi
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme)
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1797958722
 ---
 Antalya'nın Serik ilçesinde eğitim tarihine ışık tutan önemli bir çalışma hayata geçirildi. Serik Lisesi'nin geçmişten günümüze uzanan hafızasını korumak amacıyla hazırlanan 'Serik Lisesi ve Mezunları' adlı kitap, 525 sayfalık içeriğiyle okuyucuyla buluştu. Eserde, okulda görev yapmış idareciler ve öğretmenlerin yanı sıra, mezunların isimleri, fotoğrafları ve okulun sosyal, sportif faaliyetlerine dair belgeler yer alıyor.

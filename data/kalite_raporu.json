@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T07:15:10+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-13T07:45:18+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6976,28 +6963,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 0
+  },
+  {
+   "tarih": "2026-12-23T04:06:44+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 1
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-20T22:58:38+03:00",
-   "baslik": "Konyaaltı Belediye Başkanı Kotan'dan halk oyunları ekibine ziyaret",
-   "kaynak": "Haber Antalya",
-   "kaynak_url": "https://www.haberantalya.com/konyaalti-belediye-baskani-kotandan-halk-oyunlari-ekibine-destek/535334",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261220-konyaalti-belediye-baskani-kotandan-halk-oyunlari-ekibine-a9045.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-20T22:59:15+03:00",
    "baslik": "Antalya İl Müftüsü Yığman'dan yılbaşı ve Noel kutlamalarına tepki",
@@ -12143,6 +12124,14 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-23T04:06:59+03:00",
+   "baslik": "Serik Lisesi mezunları 525 sayfalık arşiv kitabında buluştu",
+   "dosya": "20261222-serik-lisesi-mezunlari-525-sayfalik-arsiv-kitabinda-bulustu-7388f.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 10:06)"
   }
  ]
 }
