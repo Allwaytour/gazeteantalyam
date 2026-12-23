@@ -13,7 +13,9 @@ TAKIM HABERLERİ. Her adayın dört ek alanını mutlaka döndür.
   Emin değilsen true. Nesnenin üzerindeki küçük üretici adı tek başına takım işareti sayılmaz.
 - spor_uyum: Yalnızca kurumun kare açıklaması, takımlar, karşılaşma, dönem ve haberdeki olay eşleşirse true.
   Aynı formayı taşıyan eski oyuncu, farklı maç, yanlış sezon ve henüz oynanmamış maça aitmiş gibi gösterilen
-  görüntüler çelişkidir. Yüzden kimlik veya dış görünüşten vatandaşlık çıkarımı yapma.
+  görüntüler çelişkidir. Maç öncesinde yalnızca o karşılaşmaya hazırlanan takımın doğrulanmış antrenman
+  görüntüsüne "olay" de ve "gorunen" alanında antrenmanı belirt. Disiplin haberinde sıradan maç karesini reddet.
+   Yüzden kimlik veya dış görünüşten vatandaşlık çıkarımı yapma.
 - Stoktan kişili maç karesini, takım sevincini ve arşiv portresini reddet. Gerekçe ile puan tutarlı olsun.
   Uygun güncel maç karesi bulunmadığında insansız ve işaretsiz branş nesnesi 7-8 alabilir.
   Tribün haberlerinde boş koltuklar uygundur. 'gorunen' alanına yalnızca görünen nesneyi ve branşını yaz.
@@ -96,6 +98,22 @@ def sorgular(hb, tur, en, tr):
     return (dizi[n:]+dizi[:n])[:3], [tur+" topu", tur+" sahası"]
 
 
+ONIZLEME = re.compile(r"\b(?:oynanacak\w*|agirlayacak\w*|konuk edecek\w*|karsilasacak\w*|konuk ediyor|"
+                       r"karsi karsiya gelecek\w*|deplasmana gidecek\w*|deplasmanina cikacak\w*|maca dogru|yarin)\b")
+HAZIRLIK = re.compile(r"\b(?:antrenman|idman)\w*\b")
+DISIPLIN = re.compile(r"\b(?:pfdk|disiplin|tezahurat|sevk)\w*\b")
+SKOR = re.compile(r"(?<![\d./:-])(\d{1,3})\s*[-–—]\s*(\d{1,3})(?![\d./:-])")
+
+
+def skorlar(s):
+    return {tuple(sorted((int(a), int(b)))) for a, b in SKOR.findall(str(s or ""))}
+
+
+def takim_adlari(brief):
+    return list(dict.fromkeys(v["ad"] for v in brief.get("varliklar", [])
+                              if v.get("tur") == "takim" and duz(v.get("ad"))))
+
+
 def olay_kaniti(hb, brief, a):
     """Resmî sayfa, yakın yayın tarihi ve doğrudan seçilen kareye ait açıklama gerekir."""
     if a.get("kaynak") != "kurum" or not a.get("sayfa") or not a.get("lisans_kaniti"):
@@ -113,11 +131,20 @@ def olay_kaniti(hb, brief, a):
         return False
     if any(int(y) not in {gun.year, gun.year-1, gun.year+1} for y in re.findall(r"\b(?:19|20)\d{2}\b", alt)):
         return False
-    takimlar = {duz(v["ad"]) for v in brief.get("varliklar", []) if v.get("tur") == "takim" and v.get("ad")}
+    takimlar = {duz(ad) for ad in takim_adlari(brief)}
     if not takimlar or (re.search(r"\b(?:mac\w*|karsilasma\w*|konuk ed\w*|deplasman\w*|maglup|yendi)\b", metin)
                         and len(takimlar) < 2):
         return False
-    if re.search(r"\b(?:oynanacak|agirlayacak|konuk edecek|karsilasacak|konuk ediyor)\b", metin):
+    if ONIZLEME.search(metin):
+        if not (a.get("spor_izin") and HAZIRLIK.search(alt) and len(takimlar) >= 2
+                and not skorlar(a["foto_alt"]) and haber <= gun):
+            return False
+    elif ONIZLEME.search(alt) or HAZIRLIK.search(alt) and not HAZIRLIK.search(metin):
+        return False
+    if DISIPLIN.search(metin) and not DISIPLIN.search(alt):
+        return False
+    skor = skorlar(f"{hb.get('baslik','')} {hb.get('spot','')}")
+    if skor and skorlar(a.get("foto_alt")) - skor:
         return False
     takimlar |= set(KULUP.findall(metin))
     # Örneğin "1207 Antalyaspor"u erkek A takımıyla eşleştirme.
@@ -142,7 +169,12 @@ def denetle(hb, brief, a, p):
         return "spor fotoğrafında çelişki"
     if p.get("spor_brans") != tur or tur not in ARAMA or branslar(gorunen) - {tur}:
         return "spor dalı doğrulanamadı"
+    if a.get("spor_izin") and p.get("spor_kare") != "olay":
+        return "resmî spor karesi olarak doğrulanamadı"
     if p.get("spor_kare") == "olay":
+        if a.get("spor_izin") and ONIZLEME.search(duz(f"{hb.get('baslik','')} {hb.get('spot','')}")):
+            if not HAZIRLIK.search(gorunen):
+                return "maç öncesi antrenman görüntüsü doğrulanamadı"
         yil = str(a.get("cekim_yili") or p.get("tahmini_yil") or "")
         if yil and yil != str(hb.get("tarih"))[:4]:
             return "spor fotoğrafının yılı farklı"

@@ -23,7 +23,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install -q requests pyyaml feedparser pillow imagehash
+      - run: python -m pip install -q requests pyyaml feedparser pillow imagehash lxml
       - run: python tasarim/test_gorsel.py -v
       - run: python tasarim/test_gorsel_editor.py -v
       - run: python tasarim/gorsel_yuz_haber.py

@@ -125,14 +125,15 @@ _GN_ONBELLEK = {}
 _GN_SON = [0.0]
 
 
-def google_ara(ifade, gun=7, yerel=False):
-    siteler = " OR ".join(f"site:{s}" for s in YEREL_SITELER) if yerel else "site:bel.tr OR site:gov.tr OR site:edu.tr"
+def google_ara(ifade, gun=7, yerel=False, alanlar=()):
+    siteler = (" OR ".join(f"site:{s}" for s in (alanlar or YEREL_SITELER))
+               if alanlar or yerel else "site:bel.tr OR site:gov.tr OR site:edu.tr")
     q = f"{ifade} ({siteler}) when:{gun}d"
     anahtar = q
     if anahtar in _GN_ONBELLEK:
         return _GN_ONBELLEK[anahtar]
     r = None
-    for bekle in (0, 20, 60):            # Google News sık istekte 429 verir: aralıklı ve beklemeli istenir
+    for bekle in ((0,) if alanlar else (0, 20, 60)):            # Google News sık istekte 429 verir: aralıklı ve beklemeli istenir
         if bekle:
             time.sleep(bekle)
         aralik = time.time() - _GN_SON[0]
@@ -150,7 +151,12 @@ def google_ara(ifade, gun=7, yerel=False):
         link = re.search(r"<link>([^<]+)</link>", it)
         kaynak = re.search(r'<source url="([^"]+)">([^<]*)</source>', it)
         tarih = re.search(r"<pubDate>([^<]+)</pubDate>", it)
-        if not (link and kaynak) or not izinli_alan(kaynak.group(1)):
+        if not (link and kaynak):
+            continue
+        if alanlar:
+            if (urlparse(kaynak.group(1)).hostname or "").removeprefix("www.") not in alanlar:
+                continue
+        elif not izinli_alan(kaynak.group(1)):
             continue
         try:
             t = parsedate_to_datetime(tarih.group(1)) if tarih else None

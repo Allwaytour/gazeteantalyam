@@ -29,7 +29,9 @@
       {{ $g := . | relURL }}
       {{/* Dikey fotoğraf kırpılmaz ve esnetilmez: özgün oranıyla, sınırlı yükseklikte ortalanır. */}}
       <figure class="kapak{{ if $y.dikey }} kapak-dikey{{ end }}">{{ partial "resim.html" (dict "u" $g "boy" "haber" "yukle" "eager" "alt" (cond (ne ($s.gosterilen | default "") "") $s.gosterilen $.Title) "stil" (cond (and $konum (not $y) (ne (index ($s | default dict) "hat" | default "") "b2")) (printf "aspect-ratio:16/9;object-fit:cover;object-position:%s" $konum) "")) }}
-        {{/* Görselin altında yazı yok: kaynak, fotoğrafçı, "Temsilî/Arşiv fotoğrafı" notu gösterilmez (yayın sorumlusu kararı, 26.11.2026). */}}
+        {{ if and (eq $s.izin_kapsami "spor:ayni_haber") $s.kredi (hasPrefix ($s.kaynak_sayfa | default "") "https://") }}
+        <figcaption><small>Fotoğraf {{ with $s.fotografci }}{{ . }} · {{ end }}<a href="{{ $s.kaynak_sayfa }}" rel="external">{{ $s.kredi }}</a></small></figcaption>
+        {{ end }}
       </figure>{{ end }}{{ end }}
       {{/* Reklam ilk paragraftan sonra (başlıktan önce değil); etiketler yazının sonunda */}}
       {{ $ic := .Content }}{{ $rk := partial "reklam-banner.html" "haber" }}

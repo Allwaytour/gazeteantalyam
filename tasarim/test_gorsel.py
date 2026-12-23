@@ -14,6 +14,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import gorsel_v2 as g
 import gorsel_yerel as y
+import spor_kaynak as sk
 
 
 def aday(i, kaynak="pixabay"):
@@ -288,6 +289,99 @@ class GorselTest(unittest.TestCase):
         self.assertNotIn("https:", json.dumps(g.kalici_kayit(k)))
         self.assertEqual(g.secim_kaydi(a)["hat"], "b2")
         self.assertEqual(g.secim_kaydi(a)["arama_surum"], g.ARAMA_SURUM)
+
+
+class ResmiSporTest(unittest.TestCase):
+    def setUp(self):
+        self.hb = dict(baslik="Antalya Gençlik Spor Pizza Bulls deplasmanda kaybetti",
+                       spot="Türkiye Basketbol 2. Ligi'nde Karatay Belediyespor'a 88-83 mağlup oldu.",
+                       tarih="2026-12-22", kategori="Spor", kaynak_url="https://www.karatay.bel.tr/haber/1")
+        self.brief = {"varliklar": [dict(tur="takim", ad=ad) for ad in (
+            "Antalya Gençlik Spor Pizza Bulls", "Karatay Belediyespor")]}
+        self.alt = "Karatay Belediyespor - Antalya Gençlik Spor Pizza Bulls basketbol maçı"
+        self.kayit = [dict(alan="bel.tr", izin=True, haber_gorseli=True, dayanak="yalnız test")]
+
+    def sayfa(self, alt=None, tarih="2026-12-20", skor="88-83", yol="/mac.jpg", ek=""):
+        return sk.html.fromstring(f"""<html><head><meta content="{tarih}" property="article:published_time"></head>
+          <body><article>{self.alt} {skor}<figure><img src="{yol}"><figcaption>{self.alt if alt is None else alt}</figcaption>
+          </figure>{ek}</article></body></html>""")
+
+    def bul(self, kayit=None, **ayar):
+        with patch.object(sk, "sayfa", return_value=self.sayfa(**ayar)), \
+             patch.object(sk.gs, "izinleri_oku", return_value=self.kayit if kayit is None else kayit), \
+             patch.object(sk.kf, "google_ara", return_value=[]):
+            return g.kurum_adaylari(self.hb, self.brief, [], {})
+
+    def test_kurum_ve_kredi(self):
+        a, = self.bul()
+        self.assertEqual(a["sahip"], "Karatay Belediyesi")
+        self.assertEqual(a["url"], "https://www.karatay.bel.tr/mac.jpg")
+        self.assertEqual(a["foto_alt"], self.alt)
+        a.update(yerel_url="/images/haber-gorsel/b.jpg", spor_kare="olay", puan=9)
+        v = sk.gs.secimi_uygula({}, g.secim_kaydi(a))
+        s = v["gorsel_secim"]
+        self.assertEqual((s["tur"],s["kaynak_sayfa"],s["kredi"]),("gercek",a["sayfa"],a["sahip"]))
+        self.assertEqual(s["izin_kontrolu"]["dosya"], a["url"])
+        self.assertNotIn("izin_kapsami",g.secim_kaydi(aday(1)))
+
+    def test_farkli_mac_ajans_tarih_ve_sahte_alan(self):
+        for d in (dict(skor="80-77"),dict(tarih="2025-12-20"),dict(tarih=""),dict(alt=""),
+                  dict(alt=self.alt+" 77-72"),dict(ek="Fotoğraf: DHA"),dict(alt=self.alt+" arşiv"),
+                  dict(alt=self.alt+" / Getty"),dict(yol="https://karatay.bel.tr.baska.test/a.jpg"),
+                  dict(yol="https://aa.com.tr/a.jpg"),dict(yol="http://karatay.bel.tr/a.jpg"),
+                  dict(yol="https://user@karatay.bel.tr/a.jpg"),dict(yol="/logo.jpg")):
+            self.assertFalse(self.bul(**d), d)
+
+    def test_acik_izin_gerekiyor(self):
+        for d in (dict(izin=False),dict(dayanak=""),dict(haber_gorseli=False)):
+            self.assertFalse(self.bul([dict(self.kayit[0],**d)]))
+        self.assertFalse(self.bul(self.kayit+[dict(alan="karatay.bel.tr",izin=False)]))
+        self.hb["kaynak_url"] = "https://www.tbf.org.tr/haber/1"
+        with patch.object(sk, "sayfa") as istek,patch.object(sk.gs, "izinleri_oku", return_value=self.kayit), \
+                patch.object(sk.kf, "google_ara", return_value=[]) as arama:
+            self.assertEqual(sk.ara(self.hb,self.brief,[],{}),[])
+            istek.assert_not_called()
+            self.assertNotIn("tbf.org.tr",arama.call_args.kwargs["alanlar"])
+        self.assertFalse(self.bul([dict(self.kayit[0],alan="org.tr")]))
+        self.assertEqual(self.bul([dict(self.kayit[0],alan="tbf.org.tr")])[0]["sahip"],
+                         "Türkiye Basketbol Federasyonu")
+
+    def test_resmi_arama_ve_alan_denetimi(self):
+        ornek = dict(link="https://news.google.com/a",alan="https://www.karatay.bel.tr")
+        self.hb["kaynak_url"] = "https://gazete.test/haber"
+        with patch.object(sk.gs,"izinleri_oku",return_value=self.kayit), \
+                patch.object(sk.kf,"google_ara",return_value=[ornek]), \
+                patch.object(sk.kf,"cozumle",side_effect=["https://karatay.bel.tr.evil.test/x",
+                                                         "https://karatay.bel.tr/haber"]), \
+                patch.object(sk,"sayfa",return_value=self.sayfa()) as istek:
+            self.assertFalse(sk.ara(self.hb,self.brief,[],{}))
+            istek.assert_not_called()
+            self.assertEqual(len(sk.ara(self.hb,self.brief,[],{})),1)
+            self.assertEqual(istek.call_count,1)
+
+    def test_yonlendirme_ve_kayit(self):
+        a, = self.bul()
+        oturum = Mock()
+        r = requests.Response()
+        r.status_code = 302
+        r._content_consumed = True
+        oturum.get.return_value = r
+        with self.assertRaises(g.TeknikRet):
+            g.kucuk_indir(oturum,a)
+        self.assertFalse(oturum.get.call_args.kwargs["allow_redirects"])
+        with self.assertRaises(g.TeknikRet):
+            g.kalici_kaydet(oturum,a)
+        self.assertEqual(oturum.get.call_count,1)
+
+    def test_mac_oncesi_ve_disiplin(self):
+        a, = self.bul()
+        self.hb.update(spot="Karatay Belediyespor ile yarın karşılaşacak")
+        self.assertFalse(g.spor.olay_kaniti(self.hb,self.brief,a))
+        antrenman = dict(a,foto_alt=self.alt+" öncesi antrenman")
+        self.assertTrue(g.spor.olay_kaniti(self.hb,self.brief,antrenman))
+        self.assertFalse(g.spor.olay_kaniti(self.hb,self.brief,dict(antrenman,kurum_tarihi="2026-12-23")))
+        self.hb.update(spot="Karatay Belediyespor maçı sonrası disipline sevk")
+        self.assertFalse(g.spor.olay_kaniti(self.hb,self.brief,a))
 
 
 if __name__ == "__main__":
