@@ -2,8 +2,6 @@
 title: Korkuteli'nde üç günlük su kesintisi duyurusu
 date: '2026-12-23T12:45:00+03:00'
 ozet: Antalya Büyükşehir Belediyesi, Korkuteli ilçesindeki içme suyu altyapı çalışmaları nedeniyle iki mahallede üç gün su kesintisi uygulanacağını bildirdi.
-gorsel: /images/kategori/yasam.png
-gorsel_kredi: ''
 kategoriler:
 - Yaşam
 ilceler:
@@ -14,24 +12,31 @@ gorsel_sinif: su
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Musluklardan akan içme suyu görünümü.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Haberin konusunu ve su musluğu unsurunu başarıyla yansıtıyor, insan yüzü içermiyor.'
+  surum: b2
   konu_imza: 6202a339cc5a
-  gorsel_url: /images/kategori/yasam.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/58aa9d0e99f6d83d.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Haberin konusunu ve su musluğu unsurunu başarıyla yansıtıyor, insan yüzü içermiyor.
+    tarih: '2026-12-23T15:44:52+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,33 +44,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/korkutelide-3-gun-su-kesintisi
-bekleme:
-  ilk: '2026-12-23T13:13:18+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T15:13:18+03:00'
-  brief:
-    ana_konu: Altyapı çalışmaları nedeniyle yapılacak su kesintisi
-    olmasi_gereken:
-    - su musluğu
-    - boru hattı
-    varliklar:
-    - ad: Antalya Büyükşehir Belediyesi
-      tur: kurum
-    - ad: Korkuteli
-      tur: mekan
-    kacinilacaklar:
-    - kurum logosu
-    - insan yüzü
-    sorgular_en:
-    - water pipe repair
-    - water tap
-    sorgular_tr:
-    - su borusu
-    - su kesintisi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-  kaynak_ts: 1798019100
+gorsel: /images/haber-gorsel/58aa9d0e99f6d83d.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya Büyükşehir Belediyesi, Korkuteli ilçesinde içme suyu ana taşıyıcı hattında gerçekleştirilecek yenileme çalışmaları kapsamında planlı su kesintisi yapılacağını duyurdu. Yapılan açıklamada, mevcut hattın ekonomik ömrünü tamamladığı ve içme suyu altyapısının daha verimli hale getirilmesinin amaçlandığı belirtildi.
 

@@ -41,8 +41,8 @@ kaynak: Antalya Son Haber
 kaynak_url: https://www.antalyasonhaber.com/antalyanin-turizm-efsanesi-divan-talya-yeniden-hayat-buldu-371871h.htm
 bekleme:
   ilk: '2026-12-23T13:39:16+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T15:39:16+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T19:39:16+03:00'
   brief:
     ana_konu: Antalya'nın turizm simgelerinden Divan Talya otelinin yenilenerek yeniden hizmete girmesi.
     olmasi_gereken:

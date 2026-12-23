@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T19:16:15+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-13T19:46:12+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6958,151 +6945,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.25,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-23T15:38:03+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 5,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 5
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-21T11:32:53+03:00",
-   "baslik": "Demre'deki Simena Antik Kenti'nde bulunan tarihi mezarlar çöple doldu",
-   "kaynak": "Sözcü Gazetesi",
-   "kaynak_url": "https://www.sozcu.com.tr/antalya-da-utandiran-manzara-2-bin-400-yillik-tarihe-buyuk-saygisizlik-p392413?utm_source=haberdetay_1&utm_medium=free&utm_campaign=oneriHaber",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261221-demredeki-simena-antik-kentinde-bulunan-tarihi-mezarlar-c3c3a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "fbd491f26a07225c",
-    "puan": 9,
-    "gerekce": "Haberin konusu olan Simena Antik Kenti'ndeki lahit kalıntılarını ve tarihi yapıyı doğrudan göstermektedir.",
-    "gorunen": "Simena antik kalıntıları ve lahit kabartmaları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-21T11:33:58+03:00",
-   "baslik": "Muratpaşa'daki yeni yıl çarşısında vatandaşlarla bir araya gelen Başkan Uysal'dan kutlama mesajı",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/baskan-uysal-2027nin-muhtesem-bir-yil-olmasini-diliyorum-119557872",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261221-muratpasadaki-yeni-yil-carsisinda-vatandaslarla-bir-araya-bcb59.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "4143ccb69cec1e52",
-    "puan": 10,
-    "gerekce": "Haberde adı geçen Başkan Ümit Uysal'ı doğrudan ve güncel olarak gösteriyor.",
-    "gorunen": "Başkan Ümit Uysal sahne üzerinde çiçek takdimi sırasında gülümserken görünüyor.",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-21T11:34:35+03:00",
-   "baslik": "Kepez Belediye Başkanı Mesut Kocagöz'e sosyal belediyecilik ödülü",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/kepez-belediye-baskani-mesut-kocagoze-belediyecilik-odulu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261221-kepez-belediye-baskani-mesut-kocagoze-sosyal-belediyecilik-3d455.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "024a4689490e3c45",
-    "puan": 7,
-    "gerekce": "Ödül töreni haberini doğrudan simgeleyen genel ödül heykelleri görselidir.",
-    "gorunen": "Parlak altın rengi ödül heykelleri",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-21T11:34:53+03:00",
-   "baslik": "Çin heyetinden Antalya'da narenciye ve paketleme tesisi incelemesi",
-   "kaynak": "Ekonomi Gazetesi",
-   "kaynak_url": "https://www.ekonomigazetesi.com/sehirler/cine-portakal-ve-narenciye-ihracat-umudu-94913",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261221-cin-heyetinden-antalyada-narenciye-ve-paketleme-tesisi-807ad.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "d2c8b4ff5725a5e6",
-    "puan": 8,
-    "gerekce": "Meyve paketleme tesisi ve bant üzerinde meyve ayıklama sürecini net bir şekilde gösteriyor, habere çok uygun.",
-    "gorunen": "Bir meyve işleme ve paketleme tesisinde çalışan işçi ve konveyör bantta taşınan meyveler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-21T11:35:52+03:00",
-   "baslik": "Antalya'nın üçüncü lig takımları ilk yarıyı yükselişle tamamladı",
-   "dosya": "20261220-antalyanin-ucuncu-lig-takimlari-ilk-yariyi-yukselisle-32bda.md",
-   "deneme": 3,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-21T12:03:17+03:00",
-   "baslik": "Antalya'nın da aralarında olduğu 22 ilde uyuşturucu operasyonu",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/jandarmadan-22-ilde-uyusturucu-operasyonu-137-tutuklama",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-antalyanin-da-aralarinda-oldugu-22-ilde-uyusturucu-c1031.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-21T12:03:34+03:00",
-   "baslik": "Kumluca Adliyesi yeni statüsüyle ağır ceza merkezi haline geldi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/kumluca/antalya-barosu-talep-etti-kumluca-adliyesi-agir-ceza-merkezi-oldu/391881",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-kumluca-adliyesi-yeni-statusuyle-agir-ceza-merkezi-haline-f16d9.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-21T12:03:51+03:00",
    "baslik": "Batı Akdeniz'de ihracat buluşmaları: Hedef 2026'da 3 milyar dolar",
@@ -12417,6 +12277,126 @@
    "deneme": 1,
    "sonuc": "seçildi (7/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-23T15:38:36+03:00",
+   "baslik": "Alanya'da yılbaşı gala yemeğinde canlı müzik ve özel menü sürprizi",
+   "kaynak": "www.mansetalanya.com",
+   "kaynak_url": "https://www.mansetalanya.com/alanyada-yeni-yila-pinot-sikligi-muzik-lezzet-ve-prosecco-bir-arada",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261223-alanyada-yilbasi-gala-yemeginde-canli-muzik-ve-ozel-menu-6560c.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "70cb59533b20df58",
+    "puan": 9,
+    "gerekce": "Yılbaşı gala yemeği konseptini masa düzeni, kadeh ve yılbaşı süsüyle mükemmel yansıtıyor.",
+    "gorunen": "Yılbaşı temalı dekorasyonlu şık sofra ve kadeh",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-23T15:39:44+03:00",
+   "baslik": "Konyaaltı Caddesi'nde iskeledeki işçinin tehlikeli anları kamerada",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyada-yurekleri-agza-getiren-goruntu-metrelerce-yuksekte-telefon-keyfi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261223-konyaalti-caddesinde-iskeledeki-iscinin-tehlikeli-anlari-d7db0.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "4ce9135947711aa5",
+    "puan": 7,
+    "gerekce": "Bina iskelesi ve çalışan işçileri net olarak gösteriyor, habere uygun bir stok görsel.",
+    "gorunen": "Bina iskelesinde çalışan işçiler",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-23T15:40:47+03:00",
+   "baslik": "Alanya sahillerinde mikroplastik kirliliği son 10 yılda 65 kat arttı",
+   "kaynak": "Manşet Alanya",
+   "kaynak_url": "https://www.mansetalanya.com/alanya-sahillerinde-mikroplastik-alarmi-kirlilik-65-kat-artti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261223-alanya-sahillerinde-mikroplastik-kirliligi-son-10-yilda-65-6ba46.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "4d3d57b8d6847f1e",
+    "puan": 8,
+    "gerekce": "Sahilde plastik atık olgusunu ve kıyı kirliliğini estetik ve doğrudan bir şekilde yansıtıyor.",
+    "gorunen": "Dalgaların kıyıya vurduğu kumun üzerindeki plastik bardak",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-23T15:43:02+03:00",
+   "baslik": "Antalya'da esnaftan banka komisyonu isyanı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/bir-kilo-etten-bankaya-30-tl-antalyada-esnafin-yuzde-3-isyani",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261223-antalyada-esnaftan-banka-komisyonu-isyani-c6c58.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "8792439a09918e81",
+    "puan": 8,
+    "gerekce": "Kartlı ödeme ve pos cihazı net şekilde görülüyor, haberle doğrudan ilgili.",
+    "gorunen": "Temassız ödeme için pos cihazına yaklaştırılan kredi kartı",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-23T15:43:41+03:00",
+   "baslik": "Antalya'nın simgesi Divan Talya kapılarını yeniden açtı",
+   "dosya": "20261223-antalyanin-simgesi-divan-talya-kapilarini-yeniden-acti-6fffc.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 19:39)"
+  },
+  {
+   "tarih": "2026-12-23T15:43:41+03:00",
+   "baslik": "Korkuteli'nde üç günlük su kesintisi duyurusu",
+   "dosya": "20261223-korkutelinde-uc-gunluk-su-kesintisi-duyurusu-649b7.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-23T15:43:41+03:00",
+   "baslik": "Sunexpress 2027 ve 2028 kış uçuşlarını satışa çıkardı",
+   "dosya": "20261223-sunexpress-2027-ve-2028-kis-ucuslarini-satisa-cikardi-6c920.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 19:13)"
   }
  ]
 }
