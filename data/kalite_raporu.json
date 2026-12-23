@@ -1,27 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T14:15:46+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [
-    {
-     "baslik": "Zeynep Dağıstanlı'nın kozmik felek sergisi izlenime sunuldu",
-     "kaynak": "DHA | Demirören Haber Ajansı",
-     "url": "https://www.dha.com.tr/yerel-haberler/antalya/kozmik-felek-sergisi-3000005"
-    }
-   ],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-13T14:45:51+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6966,51 +6945,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-23T11:07:40+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 1,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "kurum": 1,
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.67,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-21T02:01:50+03:00",
-   "baslik": "Serik'te üç katlı binada çıkan yangın söndürüldü",
-   "dosya": "20261220-serikte-uc-katli-binada-cikan-yangin-sonduruldu-79e69.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-21T02:21:39+03:00",
-   "baslik": "Antalyalı üreticilere B-Reçete sistemi için 3 gün uyarısı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyali-ureticilere-b-recete-uyarisi-zirai-ilac-kaydi-icin-3-gun-sarti-var",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Ziraat → ziraat"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261221-antalyali-ureticilere-b-recete-sistemi-icin-3-gun-uyarisi-56981.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "10224e85befe603e",
-    "puan": 7,
-    "gerekce": "Tarımsal ilaçlama konusunu ve üreticiyi doğrudan gösteriyor, haberle uyumlu.",
-    "gorunen": "Yeşil tarlada ilaçlama yapan çiftçi.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-21T03:01:55+03:00",
-   "baslik": "Antalya Arkeoloji Müzesi'nin açılış tarihi 2027 yılına ertelendi",
-   "dosya": "20261220-antalya-arkeoloji-muzesinin-acilis-tarihi-2027-yilina-d9e38.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 08:32)"
-  },
   {
    "tarih": "2026-12-21T03:01:55+03:00",
    "baslik": "Antalya'da genç dansçılar ormanın muhafızları için sahneye çıkıyor",
@@ -12111,6 +12064,62 @@
    "deneme": 3,
    "sonuc": "adayların hepsi elendi (tekrar/indirme)",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-23T11:08:22+03:00",
+   "baslik": "Kepez'de eski gecekondu alanı modern parka dönüştürüldü",
+   "kaynak": "Mersin Haber",
+   "kaynak_url": "https://www.mersinhaber.com/haber-antalya-kepezde-gecekondu-alani-modern-parka-donusturuldu/879909",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261223-kepezde-eski-gecekondu-alani-modern-parka-donusturuldu-116ef.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "52522769145fb1e9",
+    "puan": 10,
+    "gerekce": "Haberin birebir gerçek fotoğrafı olup projeyi ve alanı tam olarak yansıtmaktadır.",
+    "gorunen": "Yeni yapılan park alanında duran yetkili ve yeşil yürüyüş yolu.",
+    "taninir_yuz": true,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-23T11:09:08+03:00",
+   "baslik": "Sağlık Bilimleri Üniversitesinden Antalya'ya iki akademik kadro",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/gundem/antalyaya-2-akademik-kadro-resm-gazetede-ilan-edildi/392034",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261223-saglik-bilimleri-universitesinden-antalyaya-iki-akademik-d868a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "ffd7b744d09282e0",
+    "puan": 8,
+    "gerekce": "Brief'te istenen üniversite binası ve kampüs görünümüne oldukça uygun bir stok görsel.",
+    "gorunen": "Tarihi ve yeşillikler içindeki kampüs binası görünümü",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-23T11:09:26+03:00",
+   "baslik": "Serik'te emekli polis memuru Adil Kaya hayatını kaybetti",
+   "dosya": "20261222-serikte-emekli-polis-memuru-adil-kaya-hayatini-kaybetti-65823.md",
+   "deneme": 3,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
   }
  ]
 }
