@@ -1,0 +1,55 @@
+name: Haber dili ve kaynak denetimi
+on:
+  push:
+    branches: [codex/antalya-yeni-tasarim]
+    paths:
+      - "scripts/haber*.py"
+      - "scripts/kalite.py"
+      - "scripts/yazim.py"
+      - "tasarim/yazi*.py"
+      - "tasarim/yazi_ornekleri.md"
+      - ".github/workflows/yazi-kontrol.yml"
+permissions:
+  contents: read
+concurrency:
+  group: antalya-yazi-kontrol
+  cancel-in-progress: true
+jobs:
+  yazi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q requests pyyaml feedparser trafilatura
+      - name: Editör ve yayın sınamaları
+        run: |
+          python tasarim/test_gorsel_editor.py -v
+          python tasarim/yazi_test.py -v
+      - name: Arşiv örneklemi
+        run: python tasarim/yazi_orneklem.py
+      - name: Kaynak sayfaları ile sınırlı karşılaştırma
+        if: contains(github.event.head_commit.message, '[kaynak-testi]')
+        run: python tasarim/yazi_orneklem.py --kaynak
+      - uses: actions/checkout@v4
+        if: contains(github.event.head_commit.message, '[guncel-testi]')
+        with:
+          ref: main
+          path: guncel
+          persist-credentials: false
+          sparse-checkout: content/haber
+      - name: Ana daldaki en yeni 100 haberi kopyada tara
+        if: contains(github.event.head_commit.message, '[guncel-testi]')
+        run: |
+          git -C guncel rev-parse HEAD
+          python tasarim/yazi_orneklem.py --guncel
+          git -C guncel diff --exit-code --stat -- content/haber
+      - name: Yayın dosyaları korunmalı
+        if: always()
+        run: |
+          git diff --exit-code --stat -- content bekleyen karantina data static
+          test -z "$(git ls-files --others --exclude-standard -- content bekleyen karantina data static)"

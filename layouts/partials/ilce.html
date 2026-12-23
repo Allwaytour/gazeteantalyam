@@ -1,0 +1,24 @@
+{{ $ad := .ad }}
+<section class="ga-ilce">
+  <header><a class="ga-imza" href="{{ "ilceler/" | relURL }}">Antalya / İlçeler</a>
+    <h1>{{ $ad }} Haberleri</h1>
+  </header>
+  <nav class="ga-yerler" aria-label="İlçe seçin">{{ range site.Data.site.ilceler }}
+    <a href="{{ partial "terim-url.html" (slice "ilceler" .) }}"{{ if eq . $ad }} aria-current="page"{{ end }}>{{ . }}</a>
+  {{ end }}</nav>
+  {{ with .liste }}
+    {{ with index . 0 }}
+      <a class="ga-yerel{{ if .foto }} ga-resimli{{ end }}" href="{{ .link }}">
+        {{ if .foto }}{{ partial "gorsel.html" (merge . (dict "buyuk" true "odak" .o_kart "yukle" "eager")) }}{{ end }}
+        <div><span class="ga-imza">{{ .kategori }}</span> <time datetime="{{ .iso }}" data-zaman>{{ substr .iso 0 10 }}</time>
+          <h2>{{ .baslik }}</h2>{{ with .ozet }}<p>{{ . | plainify | truncate 210 }}</p>{{ end }}
+        </div>
+      </a>
+    {{ end }}
+    {{ with after 1 . }}
+      <div class="bolum-bas"><h2>{{ $ad }} gündemi</h2></div>
+      <div class="izgara-3" data-sayfala="12">{{ range first 150 . }}{{ partial "liste-oge.html" . }}{{ end }}</div>
+      <button class="daha" type="button" data-daha hidden>Daha fazla haber yükle</button>
+    {{ end }}
+  {{ else }}<p class="bos">Henüz {{ $ad }} haberi yok. <a href="{{ "haber/" | relURL }}">Tüm Antalya haberlerini okuyun →</a></p>{{ end }}
+</section>

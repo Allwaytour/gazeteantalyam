@@ -1,17 +1,17 @@
 {{/* Köşe yazarları şeridi: portre, ad, son yazı başlığı */}}
 {{ $yazarlar := where site.RegularPages "Section" "yazarlar" }}
-<section class="bolum yazarlar-bolum" aria-labelledby="b-yazarlar">
-  <header class="bolum-bas"><h2 id="b-yazarlar">Köşe Yazarları</h2>{{ with $yazarlar }}<a href="{{ "yazarlar/" | relURL }}">Tüm yazarlar</a>{{ end }}</header>
+<section class="bolum yazarlar-bolum" data-yazarlar aria-labelledby="b-yazarlar">
+  <header class="bolum-bas"><h2 id="b-yazarlar">Köşe Yazarları</h2>{{ with $yazarlar }}<a href="{{ "yazarlar/" | relURL }}">Tüm yazarlar</a>{{ end }}<div class="ga-oklar">{{ partial "ga-oklar.html" . }}</div></header>
   {{ with $yazarlar }}
   <div class="yazar-serit">
     {{ range $y := . }}
       {{ $ad := $y.File.ContentBaseName }}
-      {{ $son := index (where (where site.RegularPages "Section" "kose") "Params.yazar" $ad).ByDate.Reverse 0 }}
+      {{ $son := index (partialCached "yazar-yazilari.html" $ad $ad) 0 }}
       <a class="yazar-kart" href="{{ with $son }}{{ .RelPermalink }}{{ else }}{{ $y.RelPermalink }}{{ end }}">
         <span class="yk-portre">{{ partial "yazar-foto.html" $y }}</span>
         <span class="yk-metin">
           <span class="yk-kim"><span class="yazar-ad">{{ $y.Title }}</span>{{ with $y.Params.unvan }}<span class="yazar-unvan">{{ . }}</span>{{ end }}</span>
-          {{ with $son }}<span class="yazar-baslik">{{ .Title }}</span>
+          {{ with $son }}<span class="yazar-baslik">{{ if eq .Title (upper .Title) }}{{ upper (substr .Title 0 1) }}{{ lower (replace (replace (substr .Title 1) "I" "ı") "İ" "i") }}{{ else }}{{ .Title }}{{ end }}</span>
           <span class="yk-tarih"><time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.Format "02.01.2006" }}</time> · Yazıyı oku <span aria-hidden="true">→</span></span>{{ end }}
         </span>
       </a>

@@ -23,7 +23,9 @@
   {{ $kart = or $kart $kartp }}{{ $yan = or $yan $yanp }}{{ $kartp = false }}{{ $yanp = false }}
   {{ $alt := slice }}{{ if $kart }}{{ range .Params.gorsel_alternatif | default slice }}{{ if not (in . "/haber-gorsel/logo-") }}{{ $alt = $alt | append . }}{{ end }}{{ end }}{{ end }}
   {{ $onem := int (.Params.onem | default 3) }}{{ if .Params.manset }}{{ $onem = 5 }}{{ end }}
-  {{ $liste = $liste | append (dict
+  {{ $puan := 0 }}{{ with $sec.kontrol }}{{ with .puan }}{{ $puan = int . }}{{ end }}{{ end }}
+  {{ $sira := add (mul $onem 100) (add (cond (ne $md "") 20 0) (cond (eq (partial "gorsel-tur.html" .) "gercek") 11 $puan)) }}
+  {{ $liste = $liste | append (dict "manset_sira" $sira
     "baslik" .Title "ozet" (.Params.ozet | default (.Summary | plainify)) "link" .RelPermalink
     "gorsel" $g "gorsel_tur" (partial "gorsel-tur.html" .) "gorsel_yil" ($sec.cekim_yili | default "") "gorsel_konum" (cond (or $sec (not .Params.gorsel_secim)) (.Params.gorsel_konum | default "") "") "ts" .Date.Unix "iso" (.Date.Format "2006-01-02T15:04:05Z07:00")
     "kategori" $kat "ilce" $ilce "kaynak" "" "dis" false "foto" $kart "foto_p" $kartp "foto_var" $foto "manset_duzen" $md "yan_foto" $yan "yan_p" $yanp

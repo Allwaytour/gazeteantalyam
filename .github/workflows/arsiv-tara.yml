@@ -1,0 +1,22 @@
+name: Antalya • Fotoğraf adaylarını tara
+on:
+  push:
+    branches: [codex/antalya-yeni-tasarim]
+    paths: ["tasarim/arsiv_tara.py", ".github/workflows/arsiv-tara.yml"]
+permissions:
+  contents: read
+jobs:
+  dizin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip install -q requests pyyaml
+      - run: python -u tasarim/arsiv_tara.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: antalya-aday-dizini
+          path: adaylar.json
+          retention-days: 14

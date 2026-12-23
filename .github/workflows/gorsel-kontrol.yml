@@ -1,0 +1,32 @@
+name: Haber görselleri • Seçim ve kuyruk kontrolü
+on:
+  push:
+    branches: [codex/antalya-yeni-tasarim]
+    paths:
+      - "scripts/**"
+      - "tasarim/*gorsel*.py"
+      - "data/antalya_gorsel_arsivi.json"
+      - ".github/workflows/gorsel-kontrol.yml"
+permissions:
+  contents: read
+concurrency:
+  group: antalya-gorsel-kontrol
+  cancel-in-progress: true
+jobs:
+  gorsel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q requests pyyaml feedparser pillow imagehash
+      - run: python tasarim/test_gorsel.py -v
+      - run: python tasarim/test_gorsel_editor.py -v
+      - run: python tasarim/gorsel_yuz_haber.py
+      - run: python tasarim/gorsel_dogrula.py --commons
+      - name: Haber ve görsel arşivi değişmeden kalmalı
+        run: git diff --exit-code --stat -- content bekleyen data static

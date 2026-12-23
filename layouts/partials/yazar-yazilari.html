@@ -1,0 +1,7 @@
+{{/* CMS kaldırma alanına boş dize de yazabiliyor. Yazı sayfası ile aynı koşulu kullan. */}}
+{{ $ad := . }}
+{{ $liste := slice }}
+{{ range (where (where site.RegularPages "Section" "kose") "Params.yazar" $ad).ByDate.Reverse }}
+  {{ if not .Params.kaldirildi }}{{ $liste = $liste | append . }}{{ end }}
+{{ end }}
+{{ return $liste }}

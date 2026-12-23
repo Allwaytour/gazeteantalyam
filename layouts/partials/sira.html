@@ -1,0 +1,5 @@
+{{ $yeni := .NextInSection }}{{ $eski := .PrevInSection }}
+<nav class="ga-komsu" aria-label="Haberler arasında gezin">
+  {{ with $yeni }}{{ if not .Params.kaldirildi }}<a data-yon="sag" href="{{ .RelPermalink }}"><span>← Daha yeni</span>{{ .Title }}</a>{{ end }}{{ end }}
+  {{ with $eski }}{{ if not .Params.kaldirildi }}<a data-yon="sol" href="{{ .RelPermalink }}"><span>Daha eski →</span>{{ .Title }}</a>{{ end }}{{ end }}
+</nav>

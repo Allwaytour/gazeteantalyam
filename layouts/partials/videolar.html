@@ -1,0 +1,19 @@
+{{ with site.Data.site.instagram }}
+{{ $ig := strings.TrimSuffix "/" . }}
+<section id="videolar" class="ga-video bolum" aria-labelledby="video-bas">
+  <header class="bolum-bas"><h2 id="video-bas">Video Haberler</h2><a href="{{ $ig }}/reels/" target="_blank" rel="noopener">Tüm Reels videoları ↗</a></header>
+  <div class="ga-ig">
+    <div>{{ partial "ig-ikon.html" 26 }}<b>@gazeteantalyam</b></div>
+    <p>Galeriyi açtığınızda Instagram’a bağlanırsınız. İçerik açılmazsa videoları doğrudan Instagram’da izleyebilirsiniz.</p>
+    <button type="button" hidden data-galeri aria-expanded="false" aria-controls="ig-galeri">Galeriyi aç</button>
+  </div>
+  <div id="ig-galeri" hidden>
+    {{ $reels := site.Data.reels | default slice }}
+    {{ range first 6 $reels }}{{ if findRE "^[A-Za-z0-9_-]{5,20}$" .kod }}
+    <div><div data-ig-src="{{ $ig | replaceRE "/gazeteantalyam$" "" }}/reel/{{ .kod }}/embed/" data-ad="{{ .baslik }}"></div><a target="_blank" rel="noopener" href="https://www.instagram.com/reel/{{ .kod }}/">{{ .baslik }} ↗</a></div>
+    {{ end }}{{ else }}
+    <div data-ig-src="{{ $ig }}/embed/" data-ad="Gazete Antalya Instagram gönderileri"></div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

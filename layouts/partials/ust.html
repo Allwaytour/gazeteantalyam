@@ -1,29 +1,31 @@
-<a class="gizli" href="#icerik">İçeriğe geç</a>
+<a class="gizli ga-atla" href="#icerik">İçeriğe geç</a>
 {{ $simdiki := .RelPermalink }}
-{{/* Tek satırlık, ince ve sabit üst çubuk: menü · logo · kategoriler · arama */}}
-<header class="bas" id="sayfa-basi"><div class="kap bas-ic" id="piyasa" data-enlem="{{ site.Params.enlem }}" data-boylam="{{ site.Params.boylam }}">
-  <button class="ikon-dugme menu-dugme" type="button" data-ac="mobil-menu" aria-label="Menüyü aç" aria-expanded="false">
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-  </button>
-  <a class="logo" href="{{ "/" | relURL }}" aria-label="{{ site.Title }} ana sayfa"><img src="{{ "images/logo.png" | relURL }}" alt="{{ site.Title }}" width="640" height="471"></a>
-  <nav class="anamenu" aria-label="Kategoriler">
-    <ul class="kat-liste">
-      {{ range site.Data.site.kategoriler }}{{ $u := partial "terim-url.html" (slice "kategoriler" .) }}
-      <li><a href="{{ $u }}" {{ if eq $u $simdiki }}aria-current="page"{{ end }}>{{ . }}</a></li>{{ end }}
-      {{ if where site.RegularPages "Section" "yazarlar" }}
-      <li><a href="{{ "yazarlar/" | relURL }}" {{ if or (eq .Section "kose") (eq .Section "yazarlar") }}aria-current="page"{{ end }}>Yazarlar</a></li>
-      {{ end }}
-    </ul>
-  </nav>
-  <div class="bas-sag">
-    <span class="bas-tarih"><span id="bugun"></span><span class="bas-hava" id="hava-kisa"></span></span>
-    {{ with site.Data.site.whatsapp }}<a class="bas-wa" href="https://wa.me/{{ . }}?text={{ "Merhaba Gazete Antalya, bir haber ihbarım var:" | urlquery }}" target="_blank" rel="noopener" aria-label="WhatsApp ihbar hattı">{{ partial "wa-ikon.html" 18 }}<span>İhbar Hattı</span></a>{{ end }}
-    <button class="ikon-dugme" type="button" data-ac="arama-panel" aria-label="Haberlerde ara" aria-expanded="false">
-      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-    </button>
+<header id="sayfa-basi" class="ga-bas">
+  <div class="kap ga-kunye" id="piyasa" data-enlem="{{ site.Params.enlem }}" data-boylam="{{ site.Params.boylam }}">
+    <div class="ga-sol">
+      <button class="ga-btn" type="button" data-ac="mobil-menu" aria-controls="mobil-menu" aria-label="Menüyü aç" aria-expanded="false"><svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h14"/></svg></button>
+      <div class="ga-takvim"><span id="bugun">{{ now.Format "02.01.2006" }}</span><span>Antalya <b id="hava-kisa"></b></span></div>
+    </div>
+    <a class="logo" href="{{ "/" | relURL }}" aria-label="{{ site.Title }} ana sayfa"><img src="{{ "images/logo.png" | relURL }}" alt="{{ site.Title }}" width="640" height="471"></a>
+    <div class="ga-sag">
+      <button class="ga-btn ga-tema" data-tema-sec type="button" aria-label="Gece modu" aria-pressed="false">
+        <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14.5A9 9 0 0 1 9.5 3.2a9 9 0 1 0 11.3 11.3Z"/></svg>
+        <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
+      <button class="ga-btn" type="button" data-ac="arama-panel" aria-controls="arama-panel" aria-label="Haberlerde ara" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l6 6"/></svg><span>Ara</span></button>
+      {{ with site.Data.site.whatsapp }}<a class="ga-ihbar" href="https://wa.me/{{ . }}" target="_blank" rel="noopener">{{ partial "wa-ikon.html" 18 }} İhbar Hattı</a>{{ end }}
+    </div>
   </div>
-</div></header>
-
+  <div class="ga-nav"><nav class="kap" aria-label="Kategoriler">
+    <a href="{{ "/" | relURL }}" {{ if .IsHome }}aria-current="page"{{ end }}>Ana Sayfa</a>
+    {{ range site.Data.site.kategoriler }}{{ $u := partial "terim-url.html" (slice "kategoriler" .) }}
+    <a href="{{ $u }}" {{ if eq $u $simdiki }}aria-current="page"{{ end }}>{{ . }}</a>{{ end }}
+    <a href="{{ "yazarlar/" | relURL }}" {{ if or (eq .Section "kose") (eq .Section "yazarlar") }}aria-current="page"{{ end }}>Yazarlar</a>
+    <button type="button" data-ac="ga-ilceler" aria-controls="ga-ilceler" aria-expanded="false">İlçeler<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button>
+  </nav></div>
+  <div class="mobil-menu ga-ilceler" id="ga-ilceler" hidden><div class="kap mm-izgara mm-ilce">
+    {{ range site.Data.site.ilceler }}<a href="{{ partial "terim-url.html" (slice "ilceler" .) }}">{{ . }}</a>{{ end }}
+  </div></div>
 <div class="arama-panel" id="arama-panel" hidden><div class="kap">
   <form action="{{ "arama/" | relURL }}" role="search">
     <label class="gizli" for="q">Haberlerde ara</label>
@@ -57,30 +59,9 @@
   </div>
 </div>
 
-{{/* Son dakika şeridi (turuncu bant) */}}
-{{ $hepsi := partialCached "haberler.html" . "hepsi" }}
-{{ $sd := where $hepsi "son_dakika" true | first 5 }}
-{{ $akis := slice }}{{ $al := slice }}{{ range ($sd | append (first 12 $hepsi)) }}{{ if not (in $al .link) }}{{ $al = $al | append .link }}{{ $akis = $akis | append . }}{{ end }}{{ end }}
-{{ if $akis }}
-<div class="sondakika" aria-label="Son haberler akışı"><div class="sd-ic-kap">
-  <span class="sd-etiket">Son dakika</span>
-  <div class="sd-akis"><div class="sd-ic">
-    {{ range seq 2 }}{{ range $akis }}<a href="{{ .link }}"><b>{{ with .ilce }}#{{ upper (replace . "i" "İ") }}{{ else }}#{{ upper (replace .kategori "i" "İ") }}{{ end }}</b>{{ .baslik }}</a>{{ end }}{{ end }}
-  </div></div>
-</div></div>
-{{ end }}
 
-{{/* Flaş haber: elle "son dakika" işaretlenmiş, son 12 saatteki en yeni haber */}}
-{{ with first 1 (where (where $hepsi "son_dakika" true) "ts" "ge" (sub now.Unix 43200)) }}{{ with index . 0 }}
-<div class="flas"><div class="kap flas-ic"><span class="flas-etiket">Flaş haber</span><a href="{{ .link }}">{{ .baslik }}</a></div></div>
-{{ end }}{{ end }}
-
-{{/* İlçeler: ikinci, düşük ağırlıklı satır */}}
-<div class="ilce-serit"><div class="kap ilce-serit-ic">
-  <span class="ilce-serit-bas">İlçeler</span>
-  {{ range site.Data.site.ilceler }}{{ $u := partial "terim-url.html" (slice "ilceler" .) }}<a href="{{ $u }}" {{ if eq $u $simdiki }}aria-current="page"{{ end }}>{{ . }}</a>{{ end }}
-</div></div>
-
+</header>
+{{ partialCached "akis-bandi.html" . }}
 {{/* Üst reklam: ana sayfada manşet bloğunun altında, haber sayfasında ilk paragraftan sonra gösterilir; öteki sayfalarda burada.
      Görselin oranında sabit yer ayrılır (içerik kaymaz). */}}
 {{ if not (or .IsHome (and .IsPage (in (slice "haber" "kose") .Section))) }}<div class="ust-reklam"><div class="kap">{{ partial "reklam-banner.html" "ust" }}</div></div>{{ end }}

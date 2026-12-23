@@ -10,7 +10,7 @@
   <a class="hk-a" href="{{ .link }}">
     {{ if $foto }}<span class="hk-g">{{ partial "gorsel.html" (merge . (dict "odak" .o_kart)) }}</span>{{ end }}
     <span class="hk-m">
-      {{ if or (not $foto) (eq $t "liste") }}<span class="hk-ust">{{ if and .ilce_once .ilce }}<b>{{ .ilce }}</b><span>{{ .kategori }}</span>{{ else }}<b>{{ .kategori }}</b>{{ with .ilce }}<span>{{ . }}</span>{{ end }}{{ end }}<time datetime="{{ .iso }}" data-zaman></time></span>{{ end }}
+      <span class="hk-ust">{{ if and .ilce_once .ilce }}<b>{{ .ilce }}</b><span>{{ .kategori }}</span>{{ else }}<b>{{ .kategori }}</b>{{ with .ilce }}<span>{{ . }}</span>{{ end }}{{ end }}<time datetime="{{ .iso }}" data-zaman></time></span>
       <span class="hk-b">{{ .baslik }}</span>
       {{ if .imza }}<span class="hk-imza"><span>{{ .yazar | default site.Title }}</span><time datetime="{{ .iso }}" data-tam>{{ substr .iso 8 2 }}.{{ substr .iso 5 2 }}.{{ substr .iso 0 4 }} {{ substr .iso 11 5 }}</time></span>{{ end }}
       {{ if or (not $foto) (eq $t "ozetli") }}{{ with .ozet }}<span class="hk-o">{{ . | plainify | truncate 180 }}</span>{{ end }}{{ end }}

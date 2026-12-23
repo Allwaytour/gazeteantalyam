@@ -1,0 +1,56 @@
+name: Tasarım dalı • Hugo kontrolü
+on:
+  push:
+    branches: [codex/antalya-yeni-tasarim]
+    paths-ignore:
+      - "scripts/gorsel_*.py"
+      - "scripts/haber_cek.py"
+      - "tasarim/*gorsel*.py"
+      - ".github/workflows/gorsel-kontrol.yml"
+      - ".github/workflows/tasarim-kontrol.yml"
+permissions:
+  contents: read
+concurrency:
+  group: antalya-tasarim-kontrol
+  cancel-in-progress: true
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.140.2"
+          extended: true
+      - run: pip install -q PyYAML playwright beautifulsoup4 && python scripts/terimler.py
+      - uses: actions/cache@v4
+        with:
+          path: resources/_gen/images
+          key: ga-hugo-01402-${{ github.run_id }}
+          restore-keys: ga-hugo-01402-
+      - run: hugo --minify --printPathWarnings
+      - name: Sayfaları denetle
+        run: |
+          test -s public/index.html
+          test -s public/haber-sitemap.xml
+          test -s public/index.json
+          if test -f tasarim/kontrol.py; then python3 tasarim/kontrol.py; fi
+      - name: Mobil ve masaüstü işlevlerini sına
+        if: always() && hashFiles('public/index.html') != ''
+        run: python3 tasarim/ekran_kontrol.py
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('*-*.jpg') != ''
+        with:
+          name: gazete-antalya-onizleme
+          path: "*-*.jpg"
+          retention-days: 14
+      - name: İndirilebilir önizleme paketini denetle
+        run: python tasarim/onizleme.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GazeteAntalya-Onizleme
+          path: onizleme/
+          retention-days: 30

@@ -23,7 +23,7 @@ import requests
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KAYIT_KLASOR = os.path.join(KOK, "static", "images", "kurum")
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-KURUM_SURUM = "k5"
+KURUM_SURUM = "k6"
 
 # İzin verilen resmî alan adları (izin kaydıyla birlikte kullanılır)
 KURUM_ALAN = re.compile(r"(?i)(^|\.)([a-z0-9\-]+\.bel\.tr|[a-z0-9\-]+-bld\.gov\.tr|[a-z0-9\-]+\.gov\.tr|akdeniz\.edu\.tr|alanya\.edu\.tr)$")
@@ -182,7 +182,9 @@ def _statik_oku(url):
         re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', html, re.I)
     metin = re.sub(r"<script.*?</script>|<style.*?</style>", " ", html, flags=re.S | re.I)
     metin = unescape(re.sub(r"<[^>]+>", " ", metin))
-    return {"metin": re.sub(r"\s+", " ", metin), "og": urljoin(url, og.group(1)) if og else "", "gorseller": []}
+    alt = re.search(r'<meta[^>]+property=["\']og:image:alt["\'][^>]+content=["\']([^"\']+)', html, re.I)
+    return {"metin": re.sub(r"\s+", " ", metin), "og": urljoin(url, og.group(1)) if og else "",
+            "og_alt": unescape(alt.group(1)) if alt else "", "gorseller": []}
 
 
 _tarayici = None
@@ -270,8 +272,11 @@ def kaydet(gorsel_url, sayfa_url):
     if not r.headers.get("Content-Type", "image/").startswith("image/") or len(r.content) > 25_000_000:
         raise ValueError("görsel değil ya da çok büyük")
     im = Image.open(io.BytesIO(r.content))
-    im = im.convert("RGB")
-    if im.width < 600 or im.width < im.height * 0.9:
+    if im.width * im.height > 36_000_000:
+        raise ValueError("görsel çok büyük")
+    from PIL import ImageOps
+    im = ImageOps.exif_transpose(im).convert("RGB")
+    if im.width < 800 or im.height < 450 or not 1 <= im.width / im.height <= 2.75:
         raise ValueError(f"yatay ve yeterli boyutta değil ({im.width}x{im.height})")
     im.thumbnail((1280, 1280))
     cikti = io.BytesIO()
@@ -290,7 +295,7 @@ def kurum_adaylari(haber, konu, onbellek, en_fazla_sayfa=4):
     ifadeler = arama_ifadeleri(haber, konu)
     if not ifadeler:
         return [], ["kurum fotoğrafı: arama ifadesi çıkarılamadı"]
-    anahtar = "kur:" + hashlib.sha1((KURUM_SURUM + haber.get("baslik", "")).encode()).hexdigest()[:12]
+    anahtar = "kur:" + hashlib.sha1((KURUM_SURUM + haber.get("baslik", "") + str(konu.get("varliklar", []))).encode()).hexdigest()[:12]
     if anahtar in onbellek:
         return [a for a in onbellek[anahtar] if os.path.exists(os.path.join(KOK, "static", a["url"].lstrip("/")))], ["kurum fotoğrafı önbellekten"]
     yas = (datetime.now().date() - haber["tarih"]).days if haber.get("tarih") else 0
@@ -359,7 +364,12 @@ def kurum_adaylari(haber, konu, onbellek, en_fazla_sayfa=4):
         except Exception as e:
             notlar.append(f"{s['kurum']} fotoğrafı alınamadı: {str(e)[:80]}")
             continue
-        adaylar.append({"url": yol, "kucuk": yol, "sayfa": url, "kurum": s["kurum"], "alan": s["alan"], "oran": round(oran, 2),
+        alt = next((x.get("alt") for x in veri.get("gorseller", []) if x.get("src")==foto and x.get("alt")), "")
+        if not alt and foto == veri.get("og"):
+            alt = veri.get("og_alt", "")
+        from gorsel_yerel import kisi_kaniti
+        kanit = kisi_kaniti(haber, konu, veri.get("metin", ""), alt)
+        adaylar.append({"kisi_kaniti": kanit, "url": yol, "kucuk": yol, "sayfa": url, "kurum": s["kurum"], "alan": s["alan"], "oran": round(oran, 2),
                         "kaynak_gorsel": foto, "kendi_fotografi": kendi_not})
     if adaylar:                      # olumsuz sonuç saklanmaz: kurum haberi sonradan yayımlayabilir
         onbellek[anahtar] = adaylar

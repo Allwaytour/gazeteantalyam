@@ -19,11 +19,21 @@
 {{ $paylasim := "images/logo.png" | absURL }}{{ with and (not $kaldirildi) .Params.gorsel }}{{ $paylasim = partial "gorsel-url.html" (dict "u" (. | absURL) "w" 1280) }}{{ end }}
 <meta property="og:image" content="{{ $paylasim }}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#374F58">
+<meta name="theme-color" content="#19323e">
+<script>
+(function () {
+  var dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  try {
+    var choice = localStorage.getItem('ga-tema');
+    if (choice === 'gece' || choice === 'gunduz') dark = choice === 'gece';
+  } catch (_) {}
+  document.documentElement.dataset.tema = dark ? 'gece' : 'gunduz';
+})();
+</script>
 <link rel="icon" href="{{ "favicon.png" | relURL }}">
 <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ "index.xml" | absURL }}">
-<link rel="preload" href="{{ "fonts/mulish-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-{{ $css := slice (resources.Get "css/fontlar.css") (resources.Get "css/site.css") | resources.Concat "css/site.css" | minify | fingerprint }}
+<link rel="preload" href="{{ "fonts/inter-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{ $css := slice (resources.Get "css/fontlar.css") (resources.Get "css/site.css") (resources.Get "css/gazete.css") (resources.Get "css/okur.css") | resources.Concat "css/site.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 {{/* Yapılandırılmış veri: dict + jsonify | safeJS (şablon motoru metni ikinci kez kaçışlamasın). Yalnızca haber ve köşe yazıları
      NewsArticle; ana sayfa WebSite + NewsMediaOrganization; künye/iletişim gibi sayfalar işaretlenmez. */}}
@@ -39,11 +49,11 @@
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice (merge $kurulus (dict "@id" ("/#kurulus" | absURL))) (dict "@type" "WebSite" "name" site.Title "url" ("/" | absURL) "inLanguage" "tr-TR" "publisher" (dict "@id" ("/#kurulus" | absURL)) "potentialAction" (dict "@type" "SearchAction" "target" (printf "%s?q={search_term_string}" ("arama/" | absURL)) "query-input" "required name=search_term_string"))) | jsonify | safeJS }}</script>
 {{ end }}
 </head>
-<body>
+<body class="gazete{{ if .IsHome }} ana-sayfa{{ end }}">
 {{ partial "ust.html" . }}
 <main><div class="kap">{{ block "main" . }}{{ end }}</div></main>
 {{ partial "alt.html" . }}
-{{ $js := resources.Get "js/site.js" | minify | fingerprint }}
+{{ $js := slice (resources.Get "js/site.js") (resources.Get "js/gazete.js") (resources.Get "js/okuma.js") | resources.Concat "js/okur.js" | minify | fingerprint }}
 <script src="{{ $js.RelPermalink }}" defer></script>
 </body>
 </html>
