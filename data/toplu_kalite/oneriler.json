@@ -270352,9 +270352,6 @@
     "once": {
      "url": "/images/haber-gorsel/40f3838e937ae8a9.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Haber ikinci el otomobil piyasasıyla ilgili, görsel ise genel bir otopark görüntüsü. Konuyla dolaylı ilgili.",
      "gorunen": "Otoparkta yan yana duran otomobiller.",
@@ -270379,16 +270376,6 @@
       "sıfır araç galerisi",
       "lüks spor arabalar"
      ],
-     "sorgular_en": [
-      "used car market",
-      "second hand cars for sale",
-      "car dealership lot"
-     ],
-     "sorgular_tr": [
-      "ikinci el oto pazarı",
-      "satılık ikinci el araba",
-      "oto galeri"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -270396,13 +270383,11 @@
      {
       "id": "c6836cb0635daf0c",
       "url": "https://pixabay.com/get/ge58b8b0e8280bfaf774a3ffd7b08b82c3fa4def2c23152101b3d5016ad2e0b8e8059cf349c187d6be5236c47631ed128b30e99bc04a6f2a1cfffae5b07859ad7_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261129-finikede-antika-pazari-kurulaca)"
      },
      {
       "id": "2d1f5f24a7fde444",
       "url": "https://pixabay.com/get/g3371630647de82bc5fa732be2d09692682747e3e28460c1a087a06c35da81e7ff9d43608ebf2f3014b982f4872e20e2ec0db48a490a8c389df5014421bdd6417_640.jpg",
-      "kaynak": "pixabay",
       "puan": 1,
       "gerekce": "Haber gerçek otomobil piyasası ile ilgiliyken oyuncak arabaların kullanılması haberi ciddiyetsizleştirir ve yanıltıcıdır.",
       "neden": "puan 1 < 7; kesin ret: kacinilacak"
@@ -270410,7 +270395,6 @@
      {
       "id": "9563ca99f254e02a",
       "url": "https://pixabay.com/get/g55b90d55eea083bb9f6047aa829b0245e4be5b3a8a285ac0992256a615cf2a945647ff5922d02a5a420ce3cea52c4f67_640.jpg",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Haberin konusuyla hiçbir ilgisi olmayan, tamamen alakasız bir görsel.",
       "neden": "puan 0 < 7"
@@ -270418,7 +270402,6 @@
      {
       "id": "ae8319f3bf516e64",
       "url": "https://pixabay.com/get/gfe492ef291022e1a7235042d1927491d2368f5423cc45567a55bdf99a02934f9bbe68911daf8a456f398322c92ec1dc2440101e761335ee2f2bf873a8c5f06a4_640.jpg",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Haberin konusuyla hiçbir ilgisi olmayan, tamamen alakasız bir görsel.",
       "neden": "puan 0 < 7"
@@ -270426,7 +270409,6 @@
      {
       "id": "b7fa898cb293914d",
       "url": "https://pixabay.com/get/g38c9d11740336ef39b6892adfd182424583764a62dc1ba2e1101a471e4bd93fee1003f7c94344add6e3ea955adfcc776053847c70a996d2b0b14a9041fd6790e_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "İkinci el otomobil piyasasını ve stoktaki araçları temsil eden uygun bir görsel.",
       "neden": "daha yüksek puanlı aday seçildi"
@@ -270434,7 +270416,6 @@
      {
       "id": "212a3358dbe6a9dc",
       "url": "https://pixabay.com/get/gac056d6906fd77b505e0182a243ae62e042b8a28d750f45077df526593634d98c1cb9567a9ec981402b139a380c06bd60a84f3b3b2e46ba105afe50e430dcb54_640.jpg",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Haberin konusuyla hiçbir ilgisi olmayan, tamamen alakasız bir görsel.",
       "neden": "puan 0 < 7"
@@ -270442,7 +270423,6 @@
      {
       "id": "5e529994949cdc3f",
       "url": "https://pixabay.com/get/g8ea38257cdcb9642fee39d762bd003a26c939abc54e691ac7ca712050124316645824ce671768da3b8efbc5d1af07c03da2a03573427d6c8bc2a639f1a907b0b_640.jpg",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Haberin konusuyla hiçbir ilgisi olmayan, tamamen alakasız bir görsel.",
       "neden": "puan 0 < 7"
@@ -270450,7 +270430,6 @@
      {
       "id": "de93acfc00a4ba47",
       "url": "https://pixabay.com/get/g79ce95ce35fe14802920496c1c850b56419d42e2272f396a7f996525d86b1d7c160fe1f1e8af6f019a1b903f2226385f18b8488d2f07bb7dac0e2fa3b5e7d443_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Brief'te kaçınılması istenen lüks spor araçlar kullanılmış, haberin içeriğiyle örtüşmüyor.",
       "neden": "puan 2 < 7; kesin ret: kacinilacak"
@@ -270458,7 +270437,6 @@
      {
       "id": "aea9b78619145afe",
       "url": "https://pixabay.com/get/g68cfa08427a22fc22416a3217ffdac05d6039ab8d754ce205e2ddf38bafb86cd0cdccabca58c61d93aa634501c339dc8125e4ec68569a79d06eca84d2460cc07_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Otomobil sektörüyle dolaylı ilgili olsa da, ikinci el araç satışıyla doğrudan bir bağı yok.",
       "neden": "puan 4 < 7"
@@ -270466,24 +270444,15 @@
      {
       "id": "2f91ee4ff564e621",
       "url": "https://pixabay.com/get/gff15da4cd3c6c77cf463504fc3df2c3bf5b857ce19821805b081de1251a0af82a3f09790d5babe866f99c819c9ce7eb2ec9fb4c5c13b16cca4eea00bdf3f6a5d_640.jpg",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Haberin konusuyla hiçbir ilgisi olmayan, tamamen alakasız bir görsel.",
       "neden": "puan 0 < 7"
      }
     ],
-    "notlar": [
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %25)",
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %25)",
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %18)",
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %18)",
-     "Commons 'Alanya': 1 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "039f6e7974d51760",
      "yerel_url": "/images/haber-gorsel/039f6e7974d51760.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Otomobil piyasasındaki stok durumunu ve araç fazlalığını anlatan başarılı bir görsel.",
      "gorunen": "Otoparkta düzenli şekilde dizilmiş çok sayıda otomobil.",
@@ -270539,9 +270508,6 @@
     "once": {
      "url": "/images/haber-gorsel/9aff19fdde419b39.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 2,
      "gerekce": "Haber Alanya'daki bir bilgi yarışması ile ilgili, görseldeki çocuklar ise haberle ilgisiz ve yerel bağlamdan kopuk.",
      "gorunen": "Gülümseyen bir grup çocuk.",
@@ -270566,16 +270532,6 @@
       "kabe fotoğrafı",
       "umre ibadeti yapan insanlar"
      ],
-     "sorgular_en": [
-      "students studying",
-      "young people reading books",
-      "education competition"
-     ],
-     "sorgular_tr": [
-      "ders çalışan öğrenciler",
-      "bilgi yarışması",
-      "gençler kitap okuyor"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -270583,43 +270539,36 @@
      {
       "id": "dab455596872e8e9",
       "url": "https://pixabay.com/get/gcf46f5f4d65273e12af5d27a9e78687c8c30523f4b4eabbdddd6a84a9bb9a49543aba9f7f5b64cd88860dc3a5e1f8fc15897ae3cdc51ad0993e6f25d85635649_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261127-kepezde-ozel-bireylere-yonelik-)"
      },
      {
       "id": "850e8c61478dd5ae",
       "url": "https://pixabay.com/get/gd16d5627ecfe03795d84d94fe3742ad1c858f0c30a5e040dad73d33e8822383639cb7c1b620c18c8121423d3f3eb0205a6add37dfd3613a147548fdfb28302a8_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261213-ulusal-staj-programina-basvurul)"
      },
      {
       "id": "e3f95812b2a6c17f",
       "url": "https://pixabay.com/get/g382e5c4bc9d1708fa376c34c53bb01df5005159407146a6968d0e8fd8a135adbc710e6cccc3ef28d325a3e2a166020617a4253f885dbfc78812bb4d2b4b5abd9_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261203-aksuda-ozel-egitim-ogrencileri-)"
      },
      {
       "id": "5a51c9e76d59e92a",
       "url": "https://pixabay.com/get/g2eae70fc6d44ff69e562e36752d6d79f311850799031202be6cd6a8e825d50b7cbb589af8dabf7add8c0b93aea8f168fcefbcd03fb2bae01ee6108cec0075dab_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261219-antalyadaki-orman-okulunda-3-ay)"
      },
      {
       "id": "3a932016e4511819",
       "url": "https://pixabay.com/get/gb8abd5b5394e39a20e48afc5125f5d746d756083460099056e9b61e89110c8271a465852adf329ba21aab63a1d01ec5788ee033cb671dc474084f4b8fc8d8d5a_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-ogrencilere-yonelik-u)"
      },
      {
       "id": "cbbeb2291f647347",
       "url": "https://pixabay.com/get/ga6025b709e6e5594597b4b26a29fed4ef9fb5b5bf1bf3355d4a536e2af84a706d2b70b86e5e0f78c40899e9ad9b99a19da9f270effa1312121dbe1e3cc5e4745_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261210-milli-yuzucu-alperen-mencten-ye)"
      },
      {
       "id": "4d126f9e87d5659a",
       "url": "https://pixabay.com/get/g74f5bdfb94259334ac1fe919caec2f4f3a3ae8dcf689c853201a79cdf11b381d07d2bc62e7f346fb7d42e65cf4fa6632aa2c4051e13945766850f7511500cfe6_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Bilgi yarışması konseptini dolaylı olarak temsil eden bir görsel, ancak 'gençler' ve 'eğitim ortamı' unsurları eksik.",
       "neden": "puan 4 < 7"
@@ -270627,7 +270576,6 @@
      {
       "id": "02d4a0b5bf8aff23",
       "url": "https://pixabay.com/get/g8d4c8e6296d8f323a9654cd176089faeab70a2a6cca3d45dad5e19bcdfbee1de3635105850fb89a508d9ea83919d8fdac427fce2c60d6b454fc8f7cad6c18c93_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Kitap okuyan bir genç var ancak görselin odak noktası ve kompozisyonu haberin genel atmosferinden biraz uzak.",
       "neden": "puan 4 < 7"
@@ -270635,7 +270583,6 @@
      {
       "id": "57610380686de000",
       "url": "https://pixabay.com/get/g057e20670570a520ecb105a4d2ac8659992b6b4ddc4f1842490ad26972b3582d13d7ee48e65058f08fde2156f9090090006f2e616a8600c264fac13290755167_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Eğitim ortamı ve yarışma temasına uygun, ancak 'gençler' unsuru sadece ellerle sınırlı kalmış.",
       "neden": "puan 5 < 7"
@@ -270643,7 +270590,6 @@
      {
       "id": "7d7398cde53cea25",
       "url": "https://pixabay.com/get/gaaba3c0e614a08f131947edc1dc3d3615ae3f2c226b248421339473bcb1e7d7cd429c2a37c15bda8ea55c7565064d173_640.jpg",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Brief'teki 'gençler' ve 'kitap' unsurlarını net bir şekilde karşılıyor. Eğitim temasına uygun, temiz bir görsel.",
       "neden": "daha yüksek puanlı aday seçildi"
@@ -270651,7 +270597,6 @@
      {
       "id": "dba82ffbf087605e",
       "url": "https://pixabay.com/get/gb34b65bf1925d41b9d4a414133a7688f5e435b3d994dcdd8ea53936545d60d54d111dfe58a7babc9d8be0afd224854bac984b7c1e43b6e50bb3f0df1d37ebe11_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Yarışma temasını satranç üzerinden dolaylı olarak anlatıyor, ancak haberin 'gençler' ve 'eğitim' vurgusunu tam olarak yansıtmıyor.",
       "neden": "puan 5 < 7"
@@ -270659,20 +270604,15 @@
      {
       "id": "f347b24bbb453d49",
       "url": "https://pixabay.com/get/gcc6fad8505790e614c82fc04f520bae88df7094ab1c1e5371161bdf3c62920fb4955612d62465058c439c0b2f02329c8d2603d51d2deb58a25c32b8e14f45e54_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Gençler ve kitap unsurları var ancak ortam bir eğitim ortamından ziyade ev/yatak odası havasında.",
       "neden": "puan 6 < 7"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "cadfebc4af15fae5",
      "yerel_url": "/images/haber-gorsel/cadfebc4af15fae5.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Brief'te istenen 'gençler' ve 'kitap' unsurlarını içeriyor. Eğitim ortamı ile doğrudan ilgili, sade ve uygun bir görsel.",
      "gorunen": "Kitap okuyan genç bir kadın.",
@@ -270729,9 +270669,6 @@
     "once": {
      "url": "/images/haber-gorsel/3344c934c98d1eb8.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 3,
      "gerekce": "Görseldeki etiketlerde dolar işareti ve yabancı dilde yazılar bulunuyor, Türkiye'deki bir market haberi için uygun değil.",
      "gorunen": "Bir marketin et reyonu ve alışveriş arabası.",
@@ -270763,16 +270700,6 @@
       "çöp kutusu",
       "hastane"
      ],
-     "sorgular_en": [
-      "supermarket aisle",
-      "raw chicken package",
-      "grocery shopping"
-     ],
-     "sorgular_tr": [
-      "market reyonu",
-      "tavuk eti paketi",
-      "market alışverişi"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -270780,55 +270707,46 @@
      {
       "id": "c8bb635c9693ac16",
       "url": "https://pixabay.com/get/gb514232932b7161e0bd7cb2e4e1b7756819718335c66e74bd76d47e1a1fe3f8ab241e1d2d7b881b069ff5945c223b87efa4179af374119317b2d5087f22af46a_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261202-antalyada-gecim-tablosu-yoksull)"
      },
      {
       "id": "c6b455f751088bb1",
       "url": "https://pixabay.com/get/g3048277aeb412db78ecff9ad7940c023a423ae8693597b3c55ec55b955ee6c51b33d75b58570ddd01d8d9f38827aa9f7998ed4f6e8359f7645e4582e1deb7dde_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261125-kamu-is-il-baskani-acardan-gida)"
      },
      {
       "id": "b44fe07d5097ae02",
       "url": "https://pixabay.com/get/ge4d4e48f4b7f6cd80aea0b0cb6425cf27a7a90304d68a4ef8f65266461316130a9baffcf2285448b3c6369558ac9a0dff97615ed3ac3810678ba3ef611a584d0_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261209-alanyada-marketten-hirsizlik-ya)"
      },
      {
       "id": "98ad187adbbdc99d",
       "url": "https://pixabay.com/get/g3a14cdd8492e3edd5cc09ba29de685df6b99e843902a802faa3afdc36b1687e96d2e1b43d623c77dd5b5eadf809cb4381a3e0d98906e47525c477f4ebb498a87_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261214-ticaret-bakanligindan-asgari-uc)"
      },
      {
       "id": "8cf31d677636bb1c",
       "url": "https://pixabay.com/get/gc76ab289879ae3933b967917281474bb3ae79d27be79bc7b4cc4585fc23a42abd3c1cf04f00c164b27906d1d07789d422a330fce83223c02d97ad0f106514f25_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261209-alanyada-marketten-hirsizlik-ya)"
      },
      {
       "id": "810da0ec18982b76",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Parasailers_in_Alanya%2C_T%C3%BCrkiye.jpg/1280px-Parasailers_in_Alanya%2C_T%C3%BCrkiye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "kaynak": "commons",
       "neden": "aynı görsel son 60 günde kullanıldı (20261115-alanyada-kasim-ayinda-yaz-manza)"
      },
      {
       "id": "b9b4145ec842f7d1",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/View_from_Alanya_Teleferik_%28Cable_Car%29%2C_Alanya%2C_T%C3%BCrkiye%2C_2024.jpg/1280px-View_from_Alanya_Teleferik_%28Cable_Car%29%2C_Alanya%2C_T%C3%BCrkiye%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "kaynak": "commons",
       "neden": "aynı görsel son 60 günde kullanıldı (20261031-alanyada-geleneksel-pisi-bulusm)"
      },
      {
       "id": "111481799aac4ab9",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Pirate-Themed_Tour_Ships_in_Alanya%2C_T%C3%BCrkiye.jpg/1280px-Pirate-Themed_Tour_Ships_in_Alanya%2C_T%C3%BCrkiye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "kaynak": "commons",
       "neden": "aynı görsel son 60 günde kullanıldı (20261108-alanya-turizminde-finlandiya-pa)"
      },
      {
       "id": "90013b3a84c0cbb6",
       "url": "https://pixabay.com/get/gede1cebb16a0e66ffa412fb62c57598de6f6fdeaa99caa53ebade37e51aadf8ab4c7a70a0ba4467c73ca1b584fa4825326c22a43eb865becb34899834b9a497a_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Haber tavuk eti ile ilgili, görselde ise yumurta var. Konuyla doğrudan ilgisi yok.",
       "neden": "puan 2 < 7"
@@ -270836,7 +270754,6 @@
      {
       "id": "86150b94757525d0",
       "url": "https://pixabay.com/get/g9f58e0329d0b591182d5101584ba6a36f98ae49fb56a96215fb44266b6dc9b40d87503f69751be7363d3610f9a12e02aba4f77fda2e94564c52d312bc476afe4_640.png",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Haber tavuk eti ile ilgili, görselde ise yumurta var. Konuyla doğrudan ilgisi yok.",
       "neden": "puan 2 < 7"
@@ -270844,7 +270761,6 @@
      {
       "id": "68c563da98b5003b",
       "url": "https://pixabay.com/get/gd0f9c830edabaf4140b43261595f4caf0106c8201912122f1235f651e43c1b9c040a69fe40d388a00eda3ad78b6af6a499c48b5e432d347e69dd87169e95398c_640.png",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Haber tavuk eti ile ilgili, görselde ise yumurta var. Konuyla doğrudan ilgisi yok.",
       "neden": "puan 2 < 7"
@@ -270852,17 +270768,10 @@
      {
       "id": "3f506f059388b679",
       "url": "https://pixabay.com/get/g68ff4c2a0b351ecb7e68605b12e9f8ecf86de53bfc2a1ae1107f6ebf0c8b00b67aaa8bb3280a63b13b320d9a7126074a9a5b2d4658309a2c099f08021ca730ff_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Market ortamını gösteriyor ancak haberin ana konusu olan tavuk ürünü veya şikayetle ilgili bir detay içermiyor.",
       "neden": "puan 5 < 7"
      }
-    ],
-    "notlar": [
-     "Alanya Belediyesi sayfası aynı haber değil (benzerlik %36)",
-     "Alanya Belediyesi sayfası aynı haber değil (benzerlik %36)",
-     "kurum sayfası okunamadı (Alanya Belediyesi): Page.goto: Download is starting\nCall log:\n  - navigating to \"https://www.alanya.",
-     "Commons 'Alanya': 1 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -272826,9 +272735,6 @@
     "once": {
      "url": "/images/haber-gorsel/b2ba682516949253.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Haber Antalya'daki konut projeleriyle ilgili, görsel ise genel bir tatil sitesini gösteriyor. Konuyla dolaylı ilgili, spesifik bir proje değil.",
      "gorunen": "Modern bir tatil sitesi veya otel kompleksi.",
@@ -272853,16 +272759,6 @@
       "inşaat alanı",
       "turist kalabalığı"
      ],
-     "sorgular_en": [
-      "luxury hotel residence Antalya",
-      "modern coastal real estate",
-      "Antalya luxury resort architecture"
-     ],
-     "sorgular_tr": [
-      "Antalya lüks otel",
-      "Antalya sahil konutları",
-      "Antalya gayrimenkul"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -272870,43 +272766,36 @@
      {
       "id": "68ba92d79e162f0c",
       "url": "https://pixabay.com/get/g558b50ca1d71a5274f50613f68e9ec46d518f602f7e3a709361db493a14dc0f00db508340869d19b5daf62ec8a61c90b5ae4e70eb0ec181b01c41747bea58154_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261128-kemerdeki-5-yildizli-otel-2027-)"
      },
      {
       "id": "33be8e68da3e3a32",
       "url": "https://pixabay.com/get/g0fc61eb920a015f6aa07f33a4b7961d19df28948842ac57f16cd59249941738e9c761e2b58dcb5e2fcb071e1aafef12629d4a5218b9fd70885515f68fe04289c_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261128-kemerdeki-bes-yildizli-otelin-a)"
      },
      {
       "id": "8d4dc0cb95b5682a",
       "url": "https://pixabay.com/get/gfbdca3164d0d7f566793144eb3b0ccf0c16eff92846f0d47388dfc071d8bbde44363c14520c0f54a6972a9e3bbde92b8a3c434980e068e5d01d5782bb67eda67_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-turizminde-2027-tasarru)"
      },
      {
       "id": "7010d5d3972d1984",
       "url": "https://pixabay.com/get/g62dce4ee1341cf389a0a9d2b14465410c82236d8cc2ed8254a207c651cb6d8311513d3798bd641f0aac28525018a729553781b0741233ad3d2ea2afd6ddfc275_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261123-antalyada-uc-otel-kapasitesini-)"
      },
      {
       "id": "9d141338fac3577e",
       "url": "https://pixabay.com/get/gcbbf1bd39156a13aa83be389294b51f2b324bc91af65ad16a3c6adec63d96068038723e56bc71d550d6bf8c266c476e0dfc17ba68d96d27413f2a12b21f332ee_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261216-mk-groupun-yeni-konaklama-marka)"
      },
      {
       "id": "093e162f90028f74",
       "url": "https://pixabay.com/get/gf315759ea936359ad4276818a280a86666e50f2e9fe097356b1f377b3308130e02a4dffc82b58580d70a7cfb4f6b97221cf996298489ed7da56dd7fb5087c636_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261203-alanyada-turizm-tesisinde-kapas)"
      },
      {
       "id": "d5baa2ac173d2dc7",
       "url": "https://pixabay.com/get/g58260ebaa3b8728cd6e2202267634b83a751863051d4cc7cb9a0bb620dedbd4c03781054f1b05d597c38b9decf29d877_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Lüks konut ve havuz konseptini yansıtıyor ancak Antalya'ya özgü bir doku taşımıyor, genel bir stok görsel.",
       "neden": "puan 6 < 7"
@@ -272914,7 +272803,6 @@
      {
       "id": "84109c141a4296e9",
       "url": "https://pixabay.com/get/g2f13c388615579788117d322614e81b2a1bcb02fa6c131d8e4ee48983be80a3ffd092acd2ab0a2e8b746558a351f152d17b6826de77c5aadd4d4de7185e10cae_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Lüks konut vurgusu var ancak dış mekan veya Antalya kıyı şeridi ile ilgili bir bağ kurmuyor.",
       "neden": "puan 4 < 7"
@@ -272922,7 +272810,6 @@
      {
       "id": "ba608ce0eec04b0d",
       "url": "https://pixabay.com/get/geadcb7d5d3e063c6636a15cf1061fc86035f4741817a5dd0975b7cf7a74ae4baec5c76fb2b1059f7c744efcc16cb2dd85ad83b36cb28299824d2653b9af473ae_640.jpg",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Antalya'daki lüks otel/konut mimarisiyle uyuşmuyor, daha çok Kuzey Avrupa tarzı bir yerleşim.",
       "neden": "puan 3 < 7"
@@ -272930,7 +272817,6 @@
      {
       "id": "921b240729218a30",
       "url": "https://pixabay.com/get/g9e46f49dc0001e85d0372f314066a513a75a140d8afdc8a2822fb172c873c36acefc5832969cd11559adcd2574dcfc96deabea637ca7720b668e5d03c4cf2e43_640.jpg",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Antalya'daki lüks konut projelerinden ziyade daha çok tropikal bölge veya ABD sahil kasabası tarzını yansıtıyor.",
       "neden": "puan 3 < 7"
@@ -272938,7 +272824,6 @@
      {
       "id": "4de2dae685f5cdcb",
       "url": "https://pixabay.com/get/g55ec0e1d63b21ce9e8fee496cf2f96bf525f193f9d9e10e175136807007a92aac0b632e9d12a94b75338a351da66ba58_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Antalya ile ilgisi olmayan, tamamen tropikal bir tatil beldesi görüntüsü.",
       "neden": "puan 2 < 7"
@@ -272946,21 +272831,15 @@
      {
       "id": "cb5764e69617426a",
       "url": "https://pixabay.com/get/g2ed32b5f225da7e15c6f15248a278ff070b61d1160dd32875ee4c23e5648a24e4d3e35b8c179f86de465a56ab7bb95d87fd07c7df6cf9a3df8428bd073e0eff1_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Antalya ile hiçbir ilgisi olmayan, coğrafi olarak çok uzak bir bölgeyi temsil ediyor.",
       "neden": "puan 2 < 7"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons 'Antalya': 14 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "7e22cbc42cdd2c8c",
      "yerel_url": "/images/haber-gorsel/7e22cbc42cdd2c8c.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Antalya'daki modern lüks konut projeleriyle görsel olarak uyumlu ve brief'teki beklentiyi karşılıyor.",
      "gorunen": "Modern, beyaz lüks villalar.",
@@ -273016,9 +272895,6 @@
     "once": {
      "url": "/images/haber-gorsel/43b08cdf5688d0bb.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 2,
      "gerekce": "Haber Antalya Gençlik Spor ile ilgili ancak görselde yabancı bir ligden oyuncular yer alıyor. Yanıltıcı ve ilgisiz.",
      "gorunen": "Basketbol maçı sırasında top süren bir oyuncu.",
@@ -273053,16 +272929,6 @@
       "futbol topu",
       "açık hava sahası"
      ],
-     "sorgular_en": [
-      "basketball match indoor",
-      "basketball game action",
-      "professional basketball court"
-     ],
-     "sorgular_tr": [
-      "basketbol maçı",
-      "basketbol salonu",
-      "basketbol potası"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -273070,13 +272936,11 @@
      {
       "id": "ae3cdd5a045e6109",
       "url": "https://pixabay.com/get/g05aa875b0e7d28c6f967e1adb6d4d5c35fde60661978a66cc85a29448952fd8f4aeb3af67c7032ccbb5478f6f523ff32_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalya-genclik-spor-pizza-bull)"
      },
      {
       "id": "3d7f4b0d4bd12b0f",
       "url": "https://pixabay.com/get/g76dd9e4ec27142c62e4bfa94dc94221c4011026441901f3801c35e1581cd30eca575813cfb3bc475b8ec7427c6f5fe47_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Basketbol ile ilgili ancak çok genel bir görsel, haberin özgünlüğünü yansıtmıyor.",
       "neden": "puan 5 < 7"
@@ -273084,7 +272948,6 @@
      {
       "id": "43b08cdf5688d0bb",
       "url": "https://pixabay.com/get/g8eead0af3db775f125223eae84387cc8d4e72859d5e3ccb0fee9a05a651608a0b43cbcd334640aa8ca71e53454882119_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Basketbol maçı atmosferini yansıtıyor ancak haberdeki takımlarla ilgisi yok.",
       "neden": "puan 6 < 7"
@@ -273092,7 +272955,6 @@
      {
       "id": "8b3c1978f95b179c",
       "url": "https://pixabay.com/get/g23cdbc19399b497117b460f034db12d4f24e9bab7584398e5093dbd8bc485a23d9f15a52f77bbac0bf268e72ec84c2bc5887a97cf58a7bbcfe5d2af868aab6d3_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Haber erkek basketbol ligi ile ilgili, görseldeki oyuncu kadın ve üzerinde reklam logoları mevcut.",
       "neden": "puan 5 < 7; kesin ret: yazi_logo"
@@ -273100,7 +272962,6 @@
      {
       "id": "7d34f4d78f35635d",
       "url": "https://pixabay.com/get/g32354de7a2bddd6ec05d812d05b4227363a9cacac2308602df9b383cbc0218e7773eef0ea0c393fdf104ed96153fb384f60ad83e20283fff2cd6c1c91b8b6234_640.jpg",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Haberle tamamen ilgisiz, gerçek dışı ve komik bir görsel.",
       "neden": "puan 0 < 7"
@@ -273108,7 +272969,6 @@
      {
       "id": "c7af1b553238f6af",
       "url": "https://pixabay.com/get/g2a06b6a6b72e1eff3700873993157938b64dcff7e4c998a3e55c3fd0293c9ef71cbe1adb310d3f6464135d3c14762e133445c82f3f3f52c43316522842d395fe_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Basketbol takımı konseptine uygun ancak genel bir stok görsel.",
       "neden": "puan 6 < 7"
@@ -273116,7 +272976,6 @@
      {
       "id": "4ef3ef27031f3be6",
       "url": "https://pixabay.com/get/g7ec491947b63767bf84fc07a2b41503a0b705e17a8d1862954d410f986b962ae96fb1cf22a4a281a165d16e5014ce482_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Basketbol salonu atmosferini gösteriyor ancak çok genel ve uzak bir çekim.",
       "neden": "puan 5 < 7"
@@ -273124,7 +272983,6 @@
      {
       "id": "7c47acf79b348904",
       "url": "https://pixabay.com/get/g65850a383e9f3aa7f20a22824f05c357d55f1f38232b089c9d678b213bf4beb78a2643047cec1db680c72fbeaacf0285f5518e08cdcc8d4129db6a86a24b14f8_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Basketbol maçı aksiyonunu iyi yansıtıyor ancak haberdeki takımlarla ilgisi yok.",
       "neden": "puan 6 < 7"
@@ -273132,7 +272990,6 @@
      {
       "id": "42bbe7ddc0dbfdba",
       "url": "https://pixabay.com/get/gc94e8df66b5b168a1087ba70206ce23f7957e92f5ed6ee0963395141e6849a52ca4943eca162880ed9acd2c37957feefd80295d438f2c2cddc60ffb8cb8065b1_640.png",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Basketbol maçı aksiyonunu yansıtıyor ancak haberdeki takımlarla ilgisi yok.",
       "neden": "puan 6 < 7"
@@ -273140,24 +272997,15 @@
      {
       "id": "c9adac8cb926f6e2",
       "url": "https://pixabay.com/get/g67b46d382308f74adbdeb7ce598b675195de9650b46556171d1be317138337c572b97fae9456d78c0c148bef4e6dece35a7514d717836f830ab253a8d0d25427_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Basketbol maçı başlangıcını gösteriyor, haberle ilgili ancak genel bir stok görsel.",
       "neden": "puan 6 < 7"
      }
     ],
-    "notlar": [
-     "kurum sayfası okunamadı (Anadolu Ajansı): HTTPSConnectionPool(host='www.anadoluajansi.gov.tr', port=443): Max retries exce",
-     "kurum sayfası okunamadı (Anadolu Ajansı): HTTPSConnectionPool(host='www.anadoluajansi.gov.tr', port=443): Max retries exce",
-     "kurum sayfası okunamadı (Anadolu Ajansı): HTTPSConnectionPool(host='www.anadoluajansi.gov.tr', port=443): Max retries exce",
-     "kurum sayfası okunamadı (Anadolu Ajansı): HTTPSConnectionPool(host='www.anadoluajansi.gov.tr', port=443): Max retries exce",
-     "Commons 'basketbol salonu': 13 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "7c412f03b536cb43",
      "yerel_url": "/images/haber-gorsel/7c412f03b536cb43.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Basketbol maçını temsil eden net ve uygun bir görsel.",
      "gorunen": "Basketbol potasından geçen top.",
@@ -273213,9 +273061,6 @@
     "once": {
      "url": "/images/haber-gorsel/5fe235f6c6496032.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Haber yeni bir otel yatırımıyla ilgili, görsel ise genel bir otel tesisi. Spesifik bir proje değil, dolaylı ilgili.",
      "gorunen": "Havuzlu ve palmiyeli bir otel tesisi.",
@@ -273247,16 +273092,6 @@
       "eski otel binası",
       "inşaat işçileri"
      ],
-     "sorgular_en": [
-      "luxury resort hotel architecture",
-      "modern hotel exterior",
-      "Belek luxury hotel"
-     ],
-     "sorgular_tr": [
-      "lüks otel mimarisi",
-      "Belek otelleri",
-      "modern otel binası"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -273264,43 +273099,36 @@
      {
       "id": "8d4dc0cb95b5682a",
       "url": "https://pixabay.com/get/g8151f597b71b9a23e95b8ea58c02c50d7e69bf15680f74f7c1d4018c11258b05a08f2f5d4f84f0efb8172f551aaedc38955e84cbfe814084286645b8c2bc45ee_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-turizminde-2027-tasarru)"
      },
      {
       "id": "8a3e1bc56f565eb2",
       "url": "https://pixabay.com/get/g56f0fbdeb5dedb945d9c611fc97eee6f79a1ca79d7ccbcbc232c6019a0277b2c32320cc9a00bcea833dbf98f60d2920d6b8da47d3291cde625ced5b7b578ac28_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261201-alanyadaki-dort-yildizli-otelin)"
      },
      {
       "id": "68ba92d79e162f0c",
       "url": "https://pixabay.com/get/g3349ea60dd70c7ead4c180f7f3b441453ff662e67c431acada2c15d174b445632351504d58bd90a4259c5a9abe4e32931ec85958422b0a45e6a14d1d44f93781_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261128-kemerdeki-5-yildizli-otel-2027-)"
      },
      {
       "id": "2153bd4c97a8a2dd",
       "url": "https://pixabay.com/get/g8283f82eeca16e9d6683b4f3251ffaff28fe8a395ac03cf504662402211f013c2308e8a60cace8e1e3fb8b069b7a377ede47ab64e0c7b0bd5c301ef3091ddc89_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261208-manavgata-yeni-otel-projesi-ici)"
      },
      {
       "id": "7010d5d3972d1984",
       "url": "https://pixabay.com/get/g4d7b3e07ed610b03789306f5684862773d36599020ee45377d0b305ca36fb70d00654b142572f2d02c6bd9fee77c9bb8a86aca7c6da4fcd257fce471e42f7677_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261123-antalyada-uc-otel-kapasitesini-)"
      },
      {
       "id": "442cadf4933d9f06",
       "url": "https://pixabay.com/get/g0d018f2d083bf15440ddd1317fdc416ba5bdffbe4ea46a1c60a20ba88c19953f64b079cd9118f4ecf1c2b398a6e1746367aa12eb41bcdc9312d93b283672b5ad_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261212-antalyada-yilbasi-tatili-hareke)"
      },
      {
       "id": "060903648e286f0e",
       "url": "https://pixabay.com/get/g49892ddb85d9aa9988076bf6bd3bf21db48633b10d94460f926829cb0f2d44bffad27ad94a60e153da4b5f7c7b8a146c_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Otel iç mekanı genel bir görseldir, Kaya Signature Belek ile doğrudan bir bağı yoktur.",
       "neden": "puan 5 < 7"
@@ -273308,7 +273136,6 @@
      {
       "id": "05109406785f4c30",
       "url": "https://pixabay.com/get/ge951e0e79de811a8c0b602266028e654d5d94b01c7c56b58825ace64377195234ef0b23d97a32a705ca7d1deb2a7626326652adb7fa1cf0a51f287ff242d8365_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Haberdeki otelle ilgisi olmayan, Fransa'da bulunan tarihi bir binadır. Yanıltıcı olabilir.",
       "neden": "puan 4 < 7; güncel haberde eski/arşiv fotoğrafı"
@@ -273316,7 +273143,6 @@
      {
       "id": "f18581af5118e935",
       "url": "https://pixabay.com/get/g13ea08123875fc9187675079e63d79007ee802fd7d2375a1eafc6e63035f90a03d48e1756bc6c9a287e1d1573916bd1ede1379c105cc80562bb74ce8cf4fb9de_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Genel bir modern mimari görselidir, haberle doğrudan bir ilişkisi bulunmamaktadır.",
       "neden": "puan 4 < 7"
@@ -273324,7 +273150,6 @@
      {
       "id": "2b03c33ff46e4ae2",
       "url": "https://pixabay.com/get/gf9882927cdd437f3f5fd7d5dba6d0771c740197a9587cee7c538f7ee370053ab7d7ceb2364b57a0c28722d963e6b9474e871dcbff567c64b957e1e8f538b8a14_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Lüks otel konseptini yansıtan genel bir görseldir, ancak Kaya Signature Belek'e ait değildir.",
       "neden": "puan 5 < 7"
@@ -273332,7 +273157,6 @@
      {
       "id": "bf16050247206932",
       "url": "https://pixabay.com/get/g6cbf3c9d646f8afcb9e36b7ddb53bd5d9024403e7483ae5bfb9ebd185effa7977ddb369bfde151f23f1d676686080430c7f971b7a270cc23d219cb16f05abf59_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Genel bir otel dış cephe görselidir, haberdeki otelle bir bağı yoktur.",
       "neden": "puan 5 < 7"
@@ -273340,14 +273164,10 @@
      {
       "id": "02a18b9ac1276956",
       "url": "https://pixabay.com/get/g82c78118c87daf7b516eef35eaf4b07a26cfe6c64a49643366e75346e10f0a9ffc7af0bb657645a9d7d16b3ea286276b_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Haberle ilgisi olmayan, başka bir ülkeye ait bir tatil tesisi görselidir.",
       "neden": "puan 4 < 7"
      }
-    ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -273405,9 +273225,6 @@
     "once": {
      "url": "/images/kurum/1bd0954b93cf3758.jpg",
      "tur": "gercek",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 2,
      "gerekce": "Haber bir yardım kampanyasıyla ilgili, görsel ise yılbaşı kutlaması. Konuyla ilgisiz ve yanıltıcı.",
      "gorunen": "Gece vakti ışıklandırılmış bir yılbaşı ağacı.",
@@ -273433,16 +273250,6 @@
       "hastane odası",
       "tıbbi cihazlar"
      ],
-     "sorgular_en": [
-      "charity event stand",
-      "fundraising event",
-      "community solidarity"
-     ],
-     "sorgular_tr": [
-      "yardım standı",
-      "dayanışma etkinliği",
-      "bağış toplama"
-     ],
      "tarihi_haber": false,
      "hassas": true
     },
@@ -273450,25 +273257,21 @@
      {
       "id": "e5f72bd45f7f213f",
       "url": "https://pixabay.com/get/g9578f96301832730ee407481daf110e5904da96570cff4f875f7cbc857cdf2237b51804896bc938b4182b0cd603f7fd3d511f71882608fa7ba530635e7c61391_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261211-antalyaspor-taraftarina-deplasm)"
      },
      {
       "id": "bd36c544469e626e",
       "url": "https://pixabay.com/get/g7cb9c2709ab00b11a01e9b2fb493e4b54fedde334b036d90b10a86a4b1d7233e07c034c3c54c610a8f382f02a9c1b16d72330feec25154dcee31dc739734fcff_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261209-alanyada-vefa-haftasi-kapsamind)"
      },
      {
       "id": "9f6dee3e3e0d5152",
       "url": "https://pixabay.com/get/ga42b654a6ec20e03e6930b5c53cb7bdce7778716d2e85c979bfec7d97af746179bd0f6d79bc02774bedca5442951be8584b65e79e52da2570f8c28518e5a4a02_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261201-cagdas-yasami-destekleme-derneg)"
      },
      {
       "id": "8f1cfe65b8b93e78",
       "url": "https://pixabay.com/get/g351c0e48cf26f473eecd89195e088a2384b33ef0a2a42760574134d4762d4401ae19b0a17d0ef366acbda3110e6d6ba9565a23db580c1037060e771a17a6b983_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Dayanışma temasını yansıtsa da haberin konusu olan yardım kampanyası veya bağış etkinliği ile doğrudan bir bağı yok.",
       "neden": "puan 4 < 7"
@@ -273476,7 +273279,6 @@
      {
       "id": "9201b4d2117e50b6",
       "url": "https://pixabay.com/get/g2f62edef815c788ada863a2420e90a2d9e068996fbeb76f1c135478457af69cf3db8e82596806e19949d85dfebb8f435b824e0f8aca73e6e0c6ce0c8b03dfb49_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Bir etkinlik sahnesini andırıyor ancak yardım kampanyası veya bağış toplama eylemiyle görsel bir bağ kurulamıyor.",
       "neden": "puan 5 < 7; hassas haberde tanınabilir kişi"
@@ -273484,7 +273286,6 @@
      {
       "id": "4b8a651b51c5eec7",
       "url": "https://pixabay.com/get/g670ab6db69cc7dda9e8e8337f612c54e05a1948812ffd021fbcafeb2764ff4f9fc4e9b7f4ddcc36c819263dbad9af2cb79f393c835fa54168a647426856d78aa_640.png",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Dayanışmayı simgeleyen stok bir görsel, ancak haberin yerel yardım kampanyası içeriğiyle somut bir bağı bulunmuyor.",
       "neden": "puan 4 < 7"
@@ -273492,7 +273293,6 @@
      {
       "id": "02ebd7bad3b40294",
       "url": "https://pixabay.com/get/g0847539e215fae91e71fe2fbc405d4b1cf9f33f787b87fed1d7df82d6623927c356753ed31e101a768f6d95b4f11a155_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Haberle ilgisi olmayan bir spor etkinliği görseli. Yardım kampanyası veya bağış standı ile alakası yok.",
       "neden": "puan 4 < 7; hassas haberde tanınabilir kişi"
@@ -273500,7 +273300,6 @@
      {
       "id": "ef81ca2fa72aa798",
       "url": "https://pixabay.com/get/g8a2a4e199529aa34fef8bd7c059c08a7f31cd89db90163ad027bcbef4f7ed4600dab24c5a2241b91f64064cfc245546d25f3fc756cbc3133e10fdbe2692bf5c3_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Dayanışma temalı stok görsel. Haberle doğrudan bir ilgisi veya haberin somut unsurlarını yansıtan bir tarafı yok.",
       "neden": "puan 4 < 7"
@@ -273508,7 +273307,6 @@
      {
       "id": "f8003a65f4a1d3db",
       "url": "https://pixabay.com/get/g7e21b17e153d5df2d82b1c90432168a61971d05be2e6618ff241d4e3a9aab3f3688fe7d22c72d7d36f7ede5e3d761648e06a8a5679c92c1be109ed01a9d48cc2_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Haberle ilgisi olmayan bir spor etkinliği. Yardım kampanyası veya bağış toplama eylemiyle görsel bir bağı yok.",
       "neden": "puan 4 < 7"
@@ -273516,7 +273314,6 @@
      {
       "id": "c0a69770463c3cd9",
       "url": "https://pixabay.com/get/g4f9ebe3490fd60d3395d4bdc3d0e56be6958cd23ce1febb3ab3a47fc3b9dda9083a13fa91d751e141d762391c3e3faf9c411084bbe6ae97d535a1910d5784435_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Haberin konusu olan yardım kampanyası ile bağdaşmayan, hassas ve rencide edici bir görsel.",
       "neden": "puan 2 < 7; kesin ret: hassas; hassas haberde tanınabilir kişi"
@@ -273524,7 +273321,6 @@
      {
       "id": "2a3f347cc8e6b59b",
       "url": "https://pixabay.com/get/g2f8bbb82d1e9afc861f89313bea2d2481c789d3d70742bfc2c9d53b2e9f2d1bcacc07bfc0bc64d760e79a7a59a4f85baf817fdbe3b4fb15dab5d81907d39734b_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Bir etkinlik havası veriyor ancak haberin konusu olan yardım kampanyası veya bağış standı ile doğrudan bir ilgisi yok.",
       "neden": "puan 5 < 7; hassas haberde tanınabilir kişi"
@@ -273532,18 +273328,10 @@
      {
       "id": "dbc669ea4f2e81c7",
       "url": "https://pixabay.com/get/ge5d868ceaba1082b612bb968a58f0b67430367472bad9b94bd86093be1d8ad6417b90a8b315cae1a7930bc303c2ac3da97314447d44e06f4db6f9f6452a6f1e7_640.jpg",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Haberin konusu olan yardım kampanyası ile ilgisi olmayan, protesto odaklı bir görsel.",
       "neden": "puan 3 < 7; hassas haberde tanınabilir kişi"
      }
-    ],
-    "notlar": [
-     "Alanya Belediyesi fotoğrafı alınamadı: HTTPSConnectionPool(host='admin.alanya.bel.tr', port=443): Max retries exceeded ",
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %41)",
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %29)",
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %17)",
-     "Commons 'Alanya': 1 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -273658,9 +273446,6 @@
     "once": {
      "url": "/images/kurum/193c1c96b6e813ef.jpg",
      "tur": "gercek",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 9,
      "gerekce": "Haberin içeriğini ve mekânını birebir yansıtıyor. Çocukların yüzleri görünse de haberin doğası gereği uygun.",
      "gorunen": "Alanya Belediyesi standında ürün satan çocuklar ve öğretmenler.",
@@ -273692,9 +273477,6 @@
     "once": {
      "url": "/images/haber-gorsel/e5d9eb4f03892fb9.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
      "gerekce": "Haber Alanya'daki bir hastane ile ilgili ancak görseldeki bina Alanya'daki hastane değil, genel bir hastane binasıdır.",
      "gorunen": "Gece vakti ışıkları yanan büyük bir hastane binası ve önündeki yolda uzun pozlama ile oluşan ışık izleri.",
@@ -273724,16 +273506,6 @@
       "hasta yatağı",
       "tıbbi müdahale anı"
      ],
-     "sorgular_en": [
-      "ambulance vehicle",
-      "hospital building exterior",
-      "medical transport"
-     ],
-     "sorgular_tr": [
-      "ambulans",
-      "hastane binası",
-      "tıbbi nakil"
-     ],
      "tarihi_haber": false,
      "hassas": true
     },
@@ -273741,43 +273513,36 @@
      {
       "id": "78761f56aa59f831",
       "url": "https://pixabay.com/get/g65a658958055309ff60666dc52d6221b0a1c5ce8425c65692c13ecec5c790921f1897b8be185a8328aa8d5a0a5fc4be51c47f0bd3f23029ae5a7e5610785118c_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261128-akciger-kanserinde-sigara-uyari)"
      },
      {
       "id": "16961990079c933c",
       "url": "https://pixabay.com/get/g6386d1adaa08c0736d07b68755f399e158b5bdbeb29bc99380260b49592244359f68aebebd44d86b96a318c1bb6734ec370d6bf2b6e931317dbac39aa174a611_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261203-antalya-ispartalilar-derneginde)"
      },
      {
       "id": "db24b453ee3aaae5",
       "url": "https://pixabay.com/get/gde9e5c909e3e51498f70d4ee1cea1468131fda0b17d91a17b3b65905e1227cc1be4c1187a0e6d1eb382835612210f44fe69782423f805c388a0f31c011d07d8d_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261128-yavuz-bingol-12-gunluk-hastane-)"
      },
      {
       "id": "ba6bcfefc5cf3e5e",
       "url": "https://pixabay.com/get/g84481573df75ce7ffe2e194e3a2a564479606cccf9014c6fc8cdba104e74014f6421ae5b113e538e98327243516fda8faff3079cc61b59b46b65eaf2978fc916_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261119-yeni-parti-alanya-ilce-baskani-)"
      },
      {
       "id": "df75919b814d5aa1",
       "url": "https://pixabay.com/get/g49bcdda6933719e784ebdd2caf1b9d31132ba88004618b2a9fa8115c568daa4c85bf44615788ef912debb8371d528a1d41915f1cbe01d958d9ca8853ef825fe3_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalya-ataturk-devlet-hastanes)"
      },
      {
       "id": "810da0ec18982b76",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Parasailers_in_Alanya%2C_T%C3%BCrkiye.jpg/1280px-Parasailers_in_Alanya%2C_T%C3%BCrkiye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "kaynak": "commons",
       "neden": "aynı görsel son 60 günde kullanıldı (20261115-alanyada-kasim-ayinda-yaz-manza)"
      },
      {
       "id": "7a41487bdb6796b1",
       "url": "https://pixabay.com/get/g879517ba4abf786e99d1a35c18c225e9cfbb2d42f57e4f5bf2a94bf053fe6d72bc667da1c623a9ca2a0f2ca816d6182a549beaee10c4be68ddbe275e9307812f_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Ambulansın içini gösteriyor ancak hasta yatağı/sedye görünümü brief'te kaçınılacaklar listesinde yer alıyor.",
       "neden": "puan 5 < 7; kesin ret: kacinilacak"
@@ -273785,7 +273550,6 @@
      {
       "id": "463ff005c0cef6d8",
       "url": "https://pixabay.com/get/gf1d539a0ed7fc4ce78031ef86902719ab9061a85f0fc3174a57aa7677c3569b274de85ec641fa89f9a50a0bb2d1c790fedc01016cd63adfbdaf03ab41fcc8709_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Yabancı polis aracı ve yabancı plakalı ambulans içeriyor. Haberle doğrudan bir bağı yok, genel bir ambulans görseli.",
       "neden": "puan 4 < 7; kesin ret: yabanci_polis, kacinilacak"
@@ -273793,7 +273557,6 @@
      {
       "id": "28ebcf05f03f2f90",
       "url": "https://pixabay.com/get/g316f49317b77adc51dda0adaddd250823a181f163f3da1824b9a432ae8e73d41cd0a10aff14140da22699c68efd7b18aec73afd40db8f08c773434dd46319041_640.png",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Tıbbi nakil için helikopter kullanılabilir ancak görsel çok genel ve arka planı dijital olarak silinmiş/bozulmuş.",
       "neden": "puan 4 < 7; kesin ret: kacinilacak"
@@ -273801,7 +273564,6 @@
      {
       "id": "8c1fd7e3de6b974e",
       "url": "https://pixabay.com/get/gb04ca03728163ef29675b392b4a9b3e9e9c8f9ee319be63838e23b57a35f37d4c2ab9c3e79ec49fdfbe8529f9f2b52acb0eeb5566aaefe076ba17a3729e60327_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Üzerinde yabancı dilde kurum ismi ve yabancı plaka bulunuyor. Haberle doğrudan ilgisi olmayan genel bir görsel.",
       "neden": "puan 4 < 7; kesin ret: yabanci_kurum, kacinilacak; kesin ret: baska_sehir (berlin)"
@@ -273809,7 +273571,6 @@
      {
       "id": "5f725cc1fb10e6ce",
       "url": "https://pixabay.com/get/g5b76e751c7cc65acea9fd6373b879265b98225fd0af8decd514378799427fb6e9ec139a8966eb2c185cec52c51ce219890c42c0a1715111c48848eb59afefda9_640.jpg",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Haberin konusu olan tıbbi nakil ile doğrudan bir ilgisi yok, sadece genel bir tıbbi malzeme görseli.",
       "neden": "puan 3 < 7"
@@ -273817,16 +273578,10 @@
      {
       "id": "abc4ee8136815e39",
       "url": "https://pixabay.com/get/g423085789f1405f275c779100fbcc7b77399ec53a32c4a3ad25a60325d664d8d175f059cab9d57826d4c141fe4363cc5f76d82205dbde6ac2fa506e336542257_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Genel bir ambulans görseli. Haberle doğrudan bir bağı yok, stok fotoğraf niteliğinde.",
       "neden": "puan 4 < 7; kesin ret: kacinilacak"
      }
-    ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons 'Alanya': 1 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
-     "Commons 'ambulans': 12 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -273853,9 +273608,6 @@
     "once": {
      "url": "/images/haber-gorsel/73d7ec188a99b9df.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
      "gerekce": "Haber Alanya'daki bir protokol ile ilgili, görsel ise genel bir akaryakıt istasyonu fotoğrafı, yerel bağlamı yansıtmıyor.",
      "gorunen": "Gece vakti aydınlatılmış bir akaryakıt istasyonu.",
@@ -273880,16 +273632,6 @@
       "farklı şehirlerin tabelaları",
       "boş ofis masası"
      ],
-     "sorgular_en": [
-      "signing contract business",
-      "gas station fuel pump",
-      "business meeting handshake"
-     ],
-     "sorgular_tr": [
-      "Alanya Ticaret ve Sanayi Odası",
-      "akaryakıt istasyonu",
-      "imza töreni"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -273897,55 +273639,46 @@
      {
       "id": "fe52796c1a81b5e9",
       "url": "https://pixabay.com/get/g52126e2a049ba321e1a8f52961efb423e8794f20e98287d011068405d6a442f643443c399c827d44dd02e7d6a18d0478bf95eb8a08776fb5114ec06158640043_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261121-menderes-turelden-umit-ozlale-h)"
      },
      {
       "id": "02d0a36cf8b15445",
       "url": "https://pixabay.com/get/gc8e9aea76c96d25793291370e1f7f5ef6fe632f8abf59cd35df77be4ddcec29a863f19cba72fe1427bbe20784b828c23fbc0eb70c15d915ecf5de939abe116af_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
      },
      {
       "id": "53a787146450bc55",
       "url": "https://pixabay.com/get/ga7c49e9992509e213926628a9da72e50045a7a890de7b833f2aa0472791df832ddb4847b0de7fdfacde82d9270ce12e129ae3d7b7b73aec65eebe692beadb581_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261118-alanyanin-il-olma-talebi-mhp-li)"
      },
      {
       "id": "c0e7d9628dc38b34",
       "url": "https://pixabay.com/get/g892c7d0dc6b0ea32b435f104940f45454f89c582c7c3f4a0f74047c9ff2b4016c3674f37032194f20657e81e26799c49feb63f32b07285af21632000af899f91_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261117-alanyada-is-dunyasinin-guclenme)"
      },
      {
       "id": "bc3a25ee62e35363",
       "url": "https://pixabay.com/get/g4869d1e6d11e5fe48adc760c336280b2acecae18356965d9956ed2911945dc95b8275a4a8c9c46fbcaccc75dbba951327f90d9fe855e7f8f79176472124842cd_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261105-antalyada-benzin-fiyatlarinda-d)"
      },
      {
       "id": "c35142c2c880c242",
       "url": "https://pixabay.com/get/g24e8bfdfd13de92be0d9d0adb5b7f4aca7d7727f37cce7fbfe8ae1e526c1d1a5b66e844abef1943e269d65056f2d1665a906cbb3764c901409ec440dbb499a50_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261121-kemer-belediyesindeki-80-milyon)"
      },
      {
       "id": "65d5a79181305018",
       "url": "https://pixabay.com/get/gab908fc6f75a91640c79648c792510481741035856a4c07ed6c500c0c376dae04a4abbed3c0e4e21777cee196f1b9ef2ffe4a77cf1e6a27800dce9d057ed578d_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261103-antalya-turizminde-kaynak-israf)"
      },
      {
       "id": "25b4439337147e6c",
       "url": "https://pixabay.com/get/g26c5b973311260a9c453c2fd09c27f96aa57ee9741ea88731ab8a8b5a17d6b0c5dcefb372d62ab45dfaf2233b9dc11d19c482e6529abb59780c115b39f0d86e4_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261119-antalyada-motorine-buyuk-indiri)"
      },
      {
       "id": "9ceb88ea9f8d1d3d",
       "url": "https://pixabay.com/get/g784c3dcf7dac65d7d4d18d3f18df81c00a23f49930bbfb72494a1b78004d46c3ee61c4c1e13df4ddf7856e4caac4bbd1ec2512de39e29d35a57298d294652031_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Akaryakıt ile ilgili ancak çok eski ve genel bir görsel, haberin yerel bağlamını yansıtmıyor.",
       "neden": "puan 5 < 7; güncel haberde eski/arşiv fotoğrafı"
@@ -273953,7 +273686,6 @@
      {
       "id": "d033bc991e588f59",
       "url": "https://pixabay.com/get/g65218213b4c542bbd8420ad1353a2a43956f1ed1581c1ecb486b78f2c7b1d08bd488036b7ab1382dc537bb0f5c30f7fc79d92c9dfc3b4b3289c2a66b4601fc91_640.jpg",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Haberdeki indirim protokolü ile çelişen, terk edilmiş ve bakımsız bir görüntü.",
       "neden": "puan 4 < 7; güncel haberde eski/arşiv fotoğrafı"
@@ -273961,7 +273693,6 @@
      {
       "id": "216159cbb766316d",
       "url": "https://pixabay.com/get/g4093a6e4b48f75e5a578fa17a25acb8f201b938cadc4dd0b5ab34b695934b59942f01f97853ec3a98b2798ceb3877f8f8ee575be62e3e92004a1125e119bd626_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "İş birliğini temsil etse de, fiziksel bir imza töreni haberini yansıtmakta yetersiz ve fazla kurgusal.",
       "neden": "puan 5 < 7"
@@ -273969,22 +273700,15 @@
      {
       "id": "6acbd775f6b010d4",
       "url": "https://pixabay.com/get/ga23c9d9d64f0d2045752d4e1b89a8cf98f985b1c4796d225283656b68a33a1e7bd5991e4bfa884371afea1bd2403099aee78615c2ded7207ef02fdc27c38ae78_640.png",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Görselde ciddi teknik bozulmalar var ve konuyla doğrudan ilgisi zayıf.",
       "neden": "puan 2 < 7; kesin ret: yazi_logo; güncel haberde eski/arşiv fotoğrafı"
      }
     ],
-    "notlar": [
-     "kurum sayfası okunamadı (Alanya Belediyesi): Page.goto: Download is starting\nCall log:\n  - navigating to \"https://www.alanya.",
-     "Alanya Belediyesi sayfası aynı haber değil (benzerlik %41)",
-     "Commons 'akaryakıt istasyonu': 13 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "c4365ba684373ecd",
      "yerel_url": "/images/haber-gorsel/c4365ba684373ecd.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Protokol imza sürecini temsil eden uygun bir görsel, ancak kurum kimliği eksik.",
      "gorunen": "Bir belgeye imza atan el.",
@@ -274040,9 +273764,6 @@
     "once": {
      "url": "/images/haber-gorsel/809b64283c7fdcbc.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Konut satışını temsil eden genel bir mimari görsel, ancak Alanya'daki konut piyasasıyla doğrudan bir bağı yok.",
      "gorunen": "Renkli kapıları olan modern bir apartman bloğunun iç avlusu.",
@@ -274067,16 +273788,6 @@
       "inşaat halindeki kaba bina",
       "boş arazi"
      ],
-     "sorgular_en": [
-      "Alanya city view",
-      "luxury real estate Turkey",
-      "modern apartment building"
-     ],
-     "sorgular_tr": [
-      "Alanya konut",
-      "Alanya şehir manzarası",
-      "emlak"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -274084,67 +273795,56 @@
      {
       "id": "a9cf6d9c7d22ba1c",
       "url": "https://pixabay.com/get/gf0d3c6fcf1def6cc1367ceedde1b7946111592634b59a04450a548b34fe7b38da1b61b486ff2762bae50946f9769d467d317a8ada6ea1d3da19b78d46505055d_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261120-alanyanin-il-olmasi-icin-tum-si)"
      },
      {
       "id": "49b3c689112ab5d7",
       "url": "https://pixabay.com/get/gde86a0a88d5c60a68982436374f13b3b6c84e767ff568627c301e531797e7a0808277dba71b02cd4f34780d1d6100333ab3b22aa10b15c014a4ff0d68173a6c4_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261121-alanya-kestelde-daire-yangini-c)"
      },
      {
       "id": "232a1f67f003ec39",
       "url": "https://pixabay.com/get/g689526d6fc55f6545bf34089e18eb3ea937b6a9653d06310cc80cd2696dfe4261840760c9e0ee4ddf12e995a2440380213c7e3c7ca1e1733e80e5eb3acb88b30_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261128-dertour-2027-yaz-sezonunda-alan)"
      },
      {
       "id": "7e22cbc42cdd2c8c",
       "url": "https://pixabay.com/get/g6a791b06e1279caf2a436099beba71429636d1921652fb2ffb6248b237d2d602c731d40c70079f5b4acd7f3780af2881dc708a7ae3e71fc1aff35967dc2d3e71_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261222-antalya-markali-konut-yatirimla)"
      },
      {
       "id": "c17f03bb59ea4f6d",
       "url": "https://pixabay.com/get/g80287da4628a23277f092de02951eaa5f77f6d28fee9e892ec75542f84df410df9f12124077662c985b7817489c2639432b0d0c0764ee8cd4252c3b013eb5458_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261202-antalyada-binalarin-yonu-ve-ene)"
      },
      {
       "id": "562451afb0292f21",
       "url": "https://pixabay.com/get/g14c8955641cf98a1ba9a9729fd24de4ecdb21b085a9a6679ed3bf18d6da99d2dc63b3c13e20e7c1f9cba631cfb999171c71d7a569cc4310c5beee276566d0d56_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-kirmizi-isik-ihlali-k)"
      },
      {
       "id": "b9fd6aee56c6b3e9",
       "url": "https://pixabay.com/get/g8bec35698b885b06de19182cb505fcefe8cfa3784cacf92a9b34cac0f735f7d1b3d10f77074430fbaf1247d1c5b006a3cd51ac678caf3241277269c1ffef10ae_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261221-sur-yapi-magdurlarindan-busra-o)"
      },
      {
       "id": "810da0ec18982b76",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Parasailers_in_Alanya%2C_T%C3%BCrkiye.jpg/1280px-Parasailers_in_Alanya%2C_T%C3%BCrkiye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "kaynak": "commons",
       "neden": "aynı görsel son 60 günde kullanıldı (20261115-alanyada-kasim-ayinda-yaz-manza)"
      },
      {
       "id": "b9b4145ec842f7d1",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/View_from_Alanya_Teleferik_%28Cable_Car%29%2C_Alanya%2C_T%C3%BCrkiye%2C_2024.jpg/1280px-View_from_Alanya_Teleferik_%28Cable_Car%29%2C_Alanya%2C_T%C3%BCrkiye%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "kaynak": "commons",
       "neden": "aynı görsel son 60 günde kullanıldı (20261031-alanyada-geleneksel-pisi-bulusm)"
      },
      {
       "id": "111481799aac4ab9",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Pirate-Themed_Tour_Ships_in_Alanya%2C_T%C3%BCrkiye.jpg/1280px-Pirate-Themed_Tour_Ships_in_Alanya%2C_T%C3%BCrkiye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "kaynak": "commons",
       "neden": "aynı görsel son 60 günde kullanıldı (20261108-alanya-turizminde-finlandiya-pa)"
      },
      {
       "id": "af6ab9129757f396",
       "url": "https://pixabay.com/get/gb0486ef7a0fc6b9677164194e4553111178e6b1974712f517f420778ddce4bb5837530f577a723f1e38663df0af7cd46b0493d5f37b30a65c216d392d50c6ae2_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Haberin konusu olan konut satışıyla dolaylı olarak ilgili, modern bir mutfak görseli.",
       "neden": "puan 5 < 7"
@@ -274152,16 +273852,10 @@
      {
       "id": "f1b754925d347c76",
       "url": "https://pixabay.com/get/gc0b26642fca3a88141b5d1f509e147a2dc396848538b2051199da16b3ae874129380457de24e1323a3ef28f818a0f4ee1d136fd1c4af0e1bfb4a322d82761c42_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Konut satışıyla dolaylı ilgili, modern bir iç mekan görseli.",
       "neden": "puan 5 < 7"
      }
-    ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons 'Alanya': 1 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
-     "Commons 'Alanya şehir manzarası': 1 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -274188,9 +273882,6 @@
     "once": {
      "url": "/images/haber-gorsel/33a2f1256a6d41d9.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Haber Ankara'ya yapılan ziyareti konu alıyor, görsel Ankara'yı gösteriyor ancak üzerinde fotoğrafçı kredisi/logosu bulunuyor.",
      "gorunen": "Ankara şehir manzarası ve Ankara Kalesi.",
@@ -274225,16 +273916,6 @@
       "sokak protestosu",
       "boş meclis salonu"
      ],
-     "sorgular_en": [
-      "Turkish Parliament building",
-      "politicians meeting",
-      "Ankara city"
-     ],
-     "sorgular_tr": [
-      "Türkiye Büyük Millet Meclisi",
-      "Mevlüt Çavuşoğlu",
-      "Ankara"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -274242,19 +273923,16 @@
      {
       "id": "d099891c3584ecb2",
       "url": "/images/kurum/c318836ad7435d87.jpg",
-      "kaynak": "kurum",
       "neden": "aynı görsel son 60 günde kullanıldı (20261222-kultur-ve-turizm-bakani-ersoyda)"
      },
      {
       "id": "916e01d2c0f74f45",
       "url": "https://pixabay.com/get/gde8d17cd71623943c5c31e11dd41c68031838c676e345a16605fcc7958cb4c41ac80bc10f3e4b5b46e188dc332f27394cf86f72211dc4798522ad3d3e1732bcc_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261117-antalyada-duzenlenen-cop31de-ik)"
      },
      {
       "id": "42d6864bdc0b7d1e",
       "url": "https://pixabay.com/get/g06de81753449cbe9d4c599fe8ede307fa009cd06bffede2b0c976779fb631c5ce31a546550f26b6ef77a7f2a566d36cd25bad89840f5121e5892f09e2d64f737_640.jpg",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Görsel Türkiye ile ilgisiz, Macaristan'daki bir yapıyı göstermektedir.",
       "neden": "puan 0 < 7; kesin ret: baska_sehir, yabanci_kurum; kesin ret: baska_sehir (budapeste, budapest)"
@@ -274262,7 +273940,6 @@
      {
       "id": "b4ebdcb7b51a7859",
       "url": "https://pixabay.com/get/g29c59759b5e36a96b10a7286aea9085bd853f1f3e7001a6a8c20dde8148f0887416baf11279c2f079340582926e7844a890e476d55827cb7405227a93e14d028_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Ankara'yı temsil etse de haberin konusu olan muhtarların görüşmesine dair bir içerik barındırmıyor, sadece genel bir şehir fotoğrafı.",
       "neden": "puan 5 < 7"
@@ -274270,7 +273947,6 @@
      {
       "id": "fe51d4753cf9ca8d",
       "url": "https://pixabay.com/get/ge9781be1d69a8cce69e8ad8419146661361cc7b69fc0301a1e9ab451b0c7705a805350c8a878cca8214c9cad9145edee3bb9a95b98d5cfc51ce7ebf3e1f7649f_640.jpg",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Görsel Türkiye ile ilgisiz, Macaristan'daki bir yapıyı göstermektedir.",
       "neden": "puan 0 < 7; kesin ret: baska_sehir, yabanci_kurum; kesin ret: baska_sehir (budapeste, budapest)"
@@ -274278,7 +273954,6 @@
      {
       "id": "ba6db2e74715c5c4",
       "url": "https://pixabay.com/get/g982b33654d154d28ca7745166d57b39e168552e6cd4d1b839363e549150d263b28006f91a0e6f7e4b2a4e5607423e3bf_640.jpg",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Haberle ilgisi olmayan yabancı siyasi figürler ve yabancı bir kurum binası içermektedir.",
       "neden": "puan 0 < 7; kesin ret: yanlis_kisi, yabanci_kurum; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır); güncel haberde eski/arşiv fotoğrafı"
@@ -274286,7 +273961,6 @@
      {
       "id": "b0fa371c05bf6b9a",
       "url": "https://pixabay.com/get/ge126128dd35739d47604beaab4eca0c1d3efe205219b011f5a91274439e67a5daa27f4a24332d57416c40a0b0345281dcb728716667631f4eae6b9de14f5df58_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Haberin konusu olan Ankara ziyaretiyle doğrudan bir ilgisi yoktur, sadece coğrafi bir haritadır.",
       "neden": "puan 2 < 7"
@@ -274294,7 +273968,6 @@
      {
       "id": "ec091976042ae3c5",
       "url": "https://pixabay.com/get/g6719f67ab90ddbad403fc14b660da3fe42f6d339db08b8ded3e985b5cf7740c2f766e4b972b67ebc4c3d4a56f423a4aa9c8e985b8758f61a83f5083a3a8f1f55_640.jpg",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Görsel Türkiye ile ilgisiz, Macaristan'daki bir yapıyı göstermektedir.",
       "neden": "puan 0 < 7; kesin ret: baska_sehir, yabanci_kurum; kesin ret: baska_sehir (budapeste, budapest)"
@@ -274302,7 +273975,6 @@
      {
       "id": "86c96035169f85b5",
       "url": "https://pixabay.com/get/g9b83029042d89a926c16313a02e34efdfcf61bbf51abd50753363f98c8fa17b974999d37d440dbe00b26c709e6203b69_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Haberle ilgisi olmayan yabancı bir lider ve yabancı bir kurum binası içermektedir.",
       "neden": "puan 2 < 7; kesin ret: yabanci_kurum; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
@@ -274310,7 +273982,6 @@
      {
       "id": "33a2f1256a6d41d9",
       "url": "https://pixabay.com/get/g2f88eaff51703baf91bc8efc49271d4b5730db36c5d969908cff9a9a9a00fac9aa1f8cdf2de11a3fbf9d60cbb5948f635561400ed1ef443adfdfed9883f65dba_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Ankara'yı temsil etse de haberin konusu olan muhtarların görüşmesine dair bir içerik barındırmıyor, sadece genel bir şehir fotoğrafı.",
       "neden": "puan 5 < 7"
@@ -274318,7 +273989,6 @@
      {
       "id": "c23e9fa67480db8f",
       "url": "https://pixabay.com/get/g34342055bf15fbfce9faf67f3fd8b7560a192d3a3f68b739738b3c8a5eb5c111354c4f70e947dcd123fbb1d060908c42_640.jpg",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Görsel Türkiye ile ilgisiz, Macaristan'daki bir yapıyı göstermektedir.",
       "neden": "puan 0 < 7; kesin ret: baska_sehir, yabanci_kurum; kesin ret: baska_sehir (budapeste, budapest)"
@@ -274326,16 +273996,10 @@
      {
       "id": "e2a3c18598f37418",
       "url": "https://pixabay.com/get/gc61048ba392c8aa8bf7c447f5ba9b68e19d32bc250053e91b81ace0d03ff71a41aca1aee4bffca27763bcffa72e56230e3652108021e0e076875e7b4a7bf64c2_640.jpg",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Haberle ilgisi olmayan yabancı bir lider ve yabancı bir kurum binası içermektedir.",
       "neden": "puan 2 < 7; kesin ret: yabanci_kurum; kesin ret: baska_sehir (washington); kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
      }
-    ],
-    "notlar": [
-     "Commons 'Mevlüt Çavuşoğlu': 14 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
-     "Commons 'Türkiye Büyük Millet Meclisi': 12 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)",
-     "Commons 'Mevlüt Çavuşoğlu': 14 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -274393,9 +274057,6 @@
     "once": {
      "url": "/images/haber-gorsel/6e2978cd45b3e53a.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 2,
      "gerekce": "Haber 1207 Antalyaspor ve Yüksekova Spor ile ilgiliyken, görselde ABD Milli Takımı forması giyen oyuncular yer almaktadır. İçerikle tamamen çelişmektedir.",
      "gorunen": "ABD Kadın Milli Futbol Takımı oyuncuları sahada sevinirken.",
@@ -274426,16 +274087,6 @@
       "erkek futbolcular",
       "boş stadyum"
      ],
-     "sorgular_en": [
-      "women football match",
-      "female soccer players",
-      "football stadium"
-     ],
-     "sorgular_tr": [
-      "kadın futbolu",
-      "futbol maçı",
-      "Antalyaspor"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
@@ -274443,43 +274094,36 @@
      {
       "id": "62268fec2ff34440",
       "url": "https://pixabay.com/get/g5598d10baf80894f824d76957ab4d42d6dafc03c820f4bb70748c2be907cf5ffc99d31d9ec9ba6745ef29f533c4b112dbbef1edd2814bb93abd99945d1a8d42f_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261101-antalya-deniz-sk-sezona-maglubi)"
      },
      {
       "id": "b738edef7afac053",
       "url": "https://pixabay.com/get/g8b5f129a7eec72670f0a23180b5f6d08ee370158de8c54857d4abba649bb548e7c3173c96b667063e6f8b92aa84e3b680546cebd3eb870486cc0db720071aa99_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanyaspor-ile-konyaspor-alanya)"
      },
      {
       "id": "6ef001130f08e057",
       "url": "https://pixabay.com/get/ge02ea3f23205b25e591e48bafe47b8cb4111fa298425f789c03c32e519bdd1c8d12baa879b72f3a911b6e8e727571f5fe46037f5a10f5c2ab5517aa94633c3fd_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261218-1207-antalyaspor-deplasmanda-pu)"
      },
      {
       "id": "0dcd3cb57d9baa40",
       "url": "https://pixabay.com/get/g6bc0dfe34234550aec212e68dc01f2231ee314ce0559dd61bcfa56cd73cfb8b29ec1b77342ebb123e6d8ca3988f6b0195fa421dff174d3f5bd7a91f55a2a3fef_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalya-temsilcilerine-fifadan-)"
      },
      {
       "id": "2087ef8f96192e3b",
       "url": "https://pixabay.com/get/g050307605e04f8882b4b1f39d16bb5b71aeae503c5631acf6e5d9a43f8c26dfb72286efadf572142ce34f236215b5bcbbeea0e5eb4cbb06e10b6cd53e20c0fae_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyaspor-ve-alanyaspordan-be)"
      },
      {
       "id": "f457459fc5fadd2f",
       "url": "https://pixabay.com/get/g7da47ea4b8efce2ef654aaf3b6401687751c8cf94bd651d114b0ae990764c1d55bc269d4cad26eda5514c73bb6d3d43c391683aae914cb85fbdd7e5e59dcf74d_1280.jpg",
-      "kaynak": "pixabay",
       "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyaspor-kotu-gidise-konyaspo)"
      },
      {
       "id": "1e865378f6b67235",
       "url": "https://pixabay.com/get/gc0567236eb88e56f5061a136d5f1e4c3169c27fdcb0357fcb37aefaffb047a49582cbcec6c0e7b1ed9077a725715c10aadc8cc288b31f186eb9879fd4e23d606_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Kadın futbolu ile ilgili ancak takımların 1207 Antalyaspor veya Yüksekova Spor olduğu belli değil, genel bir görsel.",
       "neden": "puan 6 < 7"
@@ -274487,7 +274131,6 @@
      {
       "id": "23ed754f4feb3980",
       "url": "https://pixabay.com/get/gb862490be0d8d68bcd6b09073617528c62c950083c5df172df6da570bfc4344e115ad29ab5aa2e3267a7d09221d6b48471795e270ba421f35fe2da371618e7b2_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Kadın futbolu ile ilgili ancak haberdeki takımlarla ilgisi yok, genel bir stok görsel.",
       "neden": "puan 5 < 7"
@@ -274495,7 +274138,6 @@
      {
       "id": "6dffeac25c68afdc",
       "url": "https://pixabay.com/get/gabc486dbfab4da8652b284786e082c04689ebdef04499e3ecb7e711efed38c93a5428c141a0d6d7cb94a9a3992cd7f805a811b3de7ce1ff37ed079d0d5eaa77c_640.jpg",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Brief'te 'boş stadyum' kaçınılacaklar listesinde yer alıyor. Haberle doğrudan bir bağı yok.",
       "neden": "puan 3 < 7"
@@ -274503,7 +274145,6 @@
      {
       "id": "b3eacc57b293b95b",
       "url": "https://pixabay.com/get/g417cf0894966ce41f3fad1171b2f47066916418a290c298408d6951bc551b34dd9ab308644a29d4aecb7e4af4159edc13e75117fe3ba1d73cb607f18c5f3e9e6_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Kadın futbolu ile ilgili ancak haberdeki takımlarla ilgisi yok, genel bir stok görsel.",
       "neden": "puan 5 < 7"
@@ -274511,7 +274152,6 @@
      {
       "id": "6e2978cd45b3e53a",
       "url": "https://pixabay.com/get/gb33e8c83c96eaa74586d3a0baaa24ef4ce4f3f3aa7f6e86ca653f071ac849ab4c693d800e246c221f35f30e2250c0170820b2d64b3cb3a36f286996cfac899cf_640.jpg",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Kadın futbolu ile ilgili ancak haberdeki takımlarla ilgisi yok, genel bir stok görsel.",
       "neden": "puan 6 < 7"
@@ -274519,15 +274159,10 @@
      {
       "id": "8d765377a4b335c8",
       "url": "https://pixabay.com/get/g4557b90804a675a2c90f20171b528fd43da255f8c4fbc802add0223dc9bf49814d003a7e53aaa2923a6edb65b7639b5372fd17a8ea4924dbae778329ffee9653_640.jpg",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Kadın futbolu ile ilgili ancak haberdeki takımlarla ilgisi yok, genel bir stok görsel.",
       "neden": "puan 5 < 7"
      }
-    ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons '1207 Antalyaspor': 15 dosya lisansı uygun olmadığı için elendi (CC BY/BY-SA, ABD kamu malı vb.)"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -274540,7 +274175,7 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-23T04:52:16+03:00",
+  "guncelleme": "2026-12-23T05:07:14+03:00",
   "islenen": 2296,
   "toplu_grup": 397,
   "tek_tek_grup": 1899,
