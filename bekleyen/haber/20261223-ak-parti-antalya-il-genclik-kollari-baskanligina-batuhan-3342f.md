@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/ak-parti-antalyada-baskanlik-yarisi-basladi-ak-partili-memis-adayligini-acikladi
 bekleme:
   ilk: '2026-12-23T15:11:09+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T17:11:09+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T21:11:09+03:00'
   brief:
     ana_konu: Batuhan Memiş'in AK Parti Antalya İl Gençlik Kolları Başkanlığı adaylık açıklaması
     olmasi_gereken:

@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T21:16:15+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-13T21:46:16+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6957,100 +6944,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-23T17:38:14+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-21T13:04:38+03:00",
-   "baslik": "Antalya'daki kozmetik kongresinde atıktan değer yaratan projeye ödül",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/cope-gidecekti-zirveye-oturdu-antalyada-dev-odul",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261221-antalyadaki-kozmetik-kongresinde-atiktan-deger-yaratan-3336c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "c878532bce992fa7",
-    "puan": 9,
-    "gerekce": "Haberin konusu olan lavanta ve kozmetik ham maddesini (yağını) doğrudan ve estetik biçimde gösteriyor.",
-    "gorunen": "Ahşap masa üzerinde şişelerde lavanta yağları ve taze lavanta dalları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-21T13:06:55+03:00",
-   "baslik": "Ali Çandır 2026 ekonomisini değerlendirdi: Üretici kazanamadı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-uretici-2026da-neden-kazanamadi-ali-candir-2027-icin-beklentilerini-acikladi/391890",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-ali-candir-2026-ekonomisini-degerlendirdi-uretici-kazanamadi-181e3.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-21T13:09:53+03:00",
-   "baslik": "Antalya'da ilk kez Bruckner senfonisi seslendirildi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-ilk-kez-bruckner-senfonisi-seslendirildi/391879",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "spot: metin Türkçe karaktersiz"
-    ],
-    "degisiklikler": [
-     "metin: \n\n → \n\n ",
-     "metin: \n\n → \n\n "
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261221-antalyada-ilk-kez-bruckner-senfonisi-seslendirildi-18923.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-21T13:32:51+03:00",
-   "baslik": "Antalya'da kadın personel deniz tabanında temizlik yaptı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-12-kadin-denizin-10-metre-derinliginde-temizlik-yapti/391895",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: Belediyesinde → Belediyesi'nde",
-     "metin: Belediyesinin → Belediyesi'nin"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261221-antalyada-kadin-personel-deniz-tabaninda-temizlik-yapti-98345.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "ff5c2c81c2088b77",
-    "puan": 7,
-    "gerekce": "Deniz tabanında detaylı bir dalış anını gösterdiği için haberin atmosferine oldukça yakın ve uyumlu.",
-    "gorunen": "Mercan kayalıkları arasında dalış yapan bir dalgıç ve palyaço balıkları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-21T13:35:27+03:00",
    "baslik": "Cumhuriyet Meydanı gösteri havuzu yenilenen yüzüyle açılışa hazırlanıyor",
@@ -12348,6 +12257,38 @@
    "deneme": 1,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "bekliyor (sonraki deneme 20:42)"
+  },
+  {
+   "tarih": "2026-12-23T17:40:16+03:00",
+   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
+   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 21:11)"
+  },
+  {
+   "tarih": "2026-12-23T17:40:16+03:00",
+   "baslik": "Akdeniz Üniversitesi'nden ikinci kez 5 yıllık tam akreditasyon",
+   "dosya": "20261223-akdeniz-universitesinden-ikinci-kez-5-yillik-tam-efa91.md",
+   "deneme": 2,
+   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
+   "durum": "hata; sonraki turda yeniden"
+  },
+  {
+   "tarih": "2026-12-23T17:40:16+03:00",
+   "baslik": "Alanya Ziraat Odası hafta sonu mesai yapacak",
+   "dosya": "20261223-alanya-ziraat-odasi-hafta-sonu-mesai-yapacak-8f657.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 21:12)"
+  },
+  {
+   "tarih": "2026-12-23T17:40:16+03:00",
+   "baslik": "Coşar'dan elektrik tarifesi tepkisi: Tasarruf vatandaşın sırtına yüklenemez",
+   "dosya": "20261223-cosardan-elektrik-tarifesi-tepkisi-tasarruf-vatandasin-3d0fb.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 23:39)"
   }
  ]
 }
