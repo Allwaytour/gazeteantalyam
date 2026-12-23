@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T01:50:02+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-14T02:16:39+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6967,103 +6952,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-23T22:08:35+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 2,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-21T17:39:59+03:00",
-   "baslik": "Kemer Merkez İlkokulu'nda düzenlenen kermes renkli görüntülere sahne oldu",
-   "dosya": "20261221-kemer-merkez-ilkokulunda-duzenlenen-kermes-renkli-294c0.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-21T18:07:57+03:00",
-   "baslik": "Antalyalı sporcular 2026 yılındaki başarılarıyla dikkat çekti",
-   "dosya": "20261221-antalyali-sporcular-2026-yilindaki-basarilariyla-dikkat-e856a.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 22:03)"
-  },
-  {
-   "tarih": "2026-12-21T18:07:57+03:00",
-   "baslik": "Antalya'nın da aralarında olduğu 22 ilde uyuşturucu operasyonu",
-   "dosya": "20261221-antalyanin-da-aralarinda-oldugu-22-ilde-uyusturucu-c1031.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 00:03)"
-  },
-  {
-   "tarih": "2026-12-21T18:07:57+03:00",
-   "baslik": "Batı Akdeniz'de ihracat buluşmaları: Hedef 2026'da 3 milyar dolar",
-   "dosya": "20261221-bati-akdenizde-ihracat-bulusmalari-hedef-2026da-3-milyar-24e4a.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 00:03)"
-  },
-  {
-   "tarih": "2026-12-21T18:07:57+03:00",
-   "baslik": "Gazeteci İbrahim Okumamış'ın aracına mermi ve tehdit notu bırakıldı",
-   "dosya": "20261221-gazeteci-ibrahim-okumamisin-aracina-mermi-ve-tehdit-notu-882ec.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-21T18:07:57+03:00",
-   "baslik": "Kemer Merkez İlkokulu'nda düzenlenen kermes renkli görüntülere sahne oldu",
-   "dosya": "20261221-kemer-merkez-ilkokulunda-duzenlenen-kermes-renkli-294c0.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-21T18:07:57+03:00",
-   "baslik": "Kumluca Adliyesi yeni statüsüyle ağır ceza merkezi haline geldi",
-   "dosya": "20261221-kumluca-adliyesi-yeni-statusuyle-agir-ceza-merkezi-haline-f16d9.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-21T18:35:08+03:00",
-   "baslik": "Alanya'dan Türk dünyasıyla iş birliği ve ortaklık adımı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyadan-turk-dunyasina-is-birligi-adimi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-alanyadan-turk-dunyasiyla-is-birligi-ve-ortaklik-adimi-6edd5.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-21T18:36:34+03:00",
-   "baslik": "Antalya-Isparta yolunda duyarlı sürücülerden Türk bayrağı hassasiyeti",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/video/antalya/antalya-isparta-yolunda-turk-bayragi-hassasiyeti-kayaliga-ve-agaca-tirmandi/391926",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-antalya-isparta-yolunda-duyarli-suruculerden-turk-bayragi-98d74.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-21T18:39:20+03:00",
    "baslik": "Kemer'deki baba cinayeti davasında akıl sağlığı raporu yenilenecek",
@@ -12198,6 +12102,116 @@
    "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-23T22:08:48+03:00",
+   "baslik": "Antalya'da 16 ilçede planlı elektrik kesintisi uygulanacak",
+   "kaynak": "Çağdaş Burdur Gazetesi",
+   "kaynak_url": "https://www.cagdasburdur.com/antalyada-24-aralikta-elektrik-kesintisi-16-ilcede-elektrikler-kesilecek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Türktas → Türktaş"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-antalyada-16-ilcede-planli-elektrik-kesintisi-uygulanacak-51a29.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): görüntü puanlaması yapılamadı: ReadTimeout"
+   }
+  },
+  {
+   "tarih": "2026-12-23T22:11:00+03:00",
+   "baslik": "Antalyalı öğrenciler Isparta'daki Mehmet Akif Ersoy panelinde sunum yaptı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyanin-ogrencileri-ispartada-gururlandirdi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: tarih",
+     "yeni özel ad"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261223-antalyali-ogrenciler-ispartadaki-mehmet-akif-ersoy-panelinde-d9863.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-23T22:11:07+03:00",
+   "baslik": "Alanyaspor, 1461 Trabzon FK'yı 3-2 yenerek son 16 turuna yükseldi",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/alanyaspor-sahasinda-firtina-gibi-esti-3-2",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "yeni özel ad"
+    ],
+    "degisiklikler": [
+     "baslik:  → ,"
+    ],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261223-alanyaspor-1461-trabzon-fkyi-3-2-yenerek-son-16-turuna-c7d2a.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-23T22:11:23+03:00",
+   "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
+   "dosya": "20261223-alanya-muteahhitlerinden-belediyeye-ziyaret-5f969.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-23T22:11:23+03:00",
+   "baslik": "Alanya Ziraat Odası hafta sonu mesai yapacak",
+   "dosya": "20261223-alanya-ziraat-odasi-hafta-sonu-mesai-yapacak-8f657.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-23T22:11:23+03:00",
+   "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
+   "dosya": "20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-23T22:11:23+03:00",
+   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
+   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-23T22:11:23+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-23T22:11:23+03:00",
+   "baslik": "Antalya'da tarım sektörünün sorunları ve beklentileri ele alındı",
+   "dosya": "20261223-antalyada-tarim-sektorunun-sorunlari-ve-beklentileri-ele-1e489.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
  ]
