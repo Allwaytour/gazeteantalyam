@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T15:45:49+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-13T16:15:58+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6963,33 +6948,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-23T12:09:07+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-21T05:02:44+03:00",
-   "baslik": "Antalya İl Müftüsü Yığman'dan yılbaşı ve Noel kutlamalarına tepki",
-   "dosya": "20261220-antalya-il-muftusu-yigmandan-yilbasi-ve-noel-kutlamalarina-ac810.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-21T05:02:44+03:00",
-   "baslik": "Antalya'nın ulaşım sorunları TBMM'de gündeme geldi",
-   "dosya": "20261220-antalyanin-ulasim-sorunlari-tbmmde-gundeme-geldi-a2e59.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-21T05:02:44+03:00",
-   "baslik": "Kumluca Belediyespor evinde kazandı",
-   "dosya": "20261220-kumluca-belediyespor-evinde-kazandi-966f4.md",
-   "deneme": 3,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-21T05:30:38+03:00",
    "baslik": "Antalya'nın üçüncü lig takımları ilk yarıyı yükselişle tamamladı",
@@ -12202,6 +12178,68 @@
     "gorunen": "Parkta koşu yapan insanlar",
     "taninir_yuz": true,
     "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-23T12:10:09+03:00",
+   "baslik": "Antalya'da taksi esnafından mali cihaz uygulaması için süre talebi",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/taksicilerin-mali-cihaz-talepleri-gundemde",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261223-antalyada-taksi-esnafindan-mali-cihaz-uygulamasi-icin-sure-c79b6.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "d09f93f374e2c8ed",
+    "puan": 8,
+    "gerekce": "Türkiye'de çekilmiş bir sokak görüntüsü ve taksi unsuru içerdiği için uygundur.",
+    "gorunen": "Cadde üzerinde park halinde ve seyir halindeki otomobiller ile sarı şeritli siyah bir araç.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-23T12:10:34+03:00",
+   "baslik": "Alanya'da tır dorsesinde çıkan yangın korkuttu",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-tir-dorsesi-alev-topuna-dondu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-alanyada-tir-dorsesinde-cikan-yangin-korkuttu-5e095.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-23T12:12:27+03:00",
+   "baslik": "Aliye Coşar'dan elektrik tarifesi uyarısı",
+   "kaynak": "Habere Güven",
+   "kaynak_url": "https://www.habereguven.com/aliye-cosardan-elektrik-tarifesi-uyarisi-antalya-adana-ve-mersinde-kac-hane-devlet-destegini-kaybedecek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-aliye-cosardan-elektrik-tarifesi-uyarisi-1b762.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    }
   }
  ]
