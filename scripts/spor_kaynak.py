@@ -6,6 +6,7 @@ from urllib.parse import urljoin, urlsplit
 
 import requests
 from lxml import html
+from lxml.etree import ParserError
 
 import gorsel_sec as gs
 import kurum_foto as kf
@@ -30,6 +31,7 @@ KULUP = {
 YEREL = {
     "antalya.gsb.gov.tr": "Antalya Gençlik ve Spor İl Müdürlüğü",
     "antalya.bel.tr": "Antalya Büyükşehir Belediyesi",
+    "antalyaism.saglik.gov.tr": "Antalya İl Sağlık Müdürlüğü",
     "muratpasa-bld.gov.tr": "Muratpaşa Belediyesi",
     "konyaalti.bel.tr": "Konyaaltı Belediyesi",
     "kepez-bld.gov.tr": "Kepez Belediyesi",
@@ -164,15 +166,17 @@ def sayfa_adaylari(hb, brief, url, veri, izinler):
     kurum = hedefler(hb, brief).get(alan(url))
     if not kurum or not tarih or not gun(str(hb.get("tarih") or "")):
         return []
-    konu = duz(metin[:4500])
+    konu = spor.takim_metni(metin[:4500])
     takimlar = spor.takim_adlari(brief)
-    if not takimlar or any(not gecer(ad, konu) for ad in takimlar):
+    if not takimlar or any(not gecer(spor.takim_metni(ad), konu) for ad in takimlar):
         return []
     dal = spor.brans(hb, brief)
     if spor.branslar(konu) - {dal} and dal not in spor.branslar(konu):
         return []
     ana = f"{hb.get('baslik','')} {hb.get('spot','')}"
     skor = spor.skorlar(ana)
+    if len(skor) > 1:
+        return []
     if skor and not skor.issubset(spor.skorlar(metin[:4500])):
         return []
     if spor.DISIPLIN.search(duz(ana)) and not spor.DISIPLIN.search(konu):
@@ -183,12 +187,14 @@ def sayfa_adaylari(hb, brief, url, veri, izinler):
     for foto, alt, lisans, cekim, kredi in kareler:
         if not alan(foto) or alan(foto) not in (alan(url), CDN.get(alan(url))):
             continue
-        if kf.ISTENMEYEN_GORSEL.search(urlsplit(foto).path):
+        if kf.ISTENMEYEN_GORSEL.search(urlsplit(foto).path) or "noimg" in foto.lower():
             continue
         ayni = [k for k in kareler if k[0] == foto]
         if any(k[2] and k[2] != CC0 for k in ayni):
             continue
-        if any(k[3] and not 0 <= (date.fromisoformat(tarih)-date.fromisoformat(k[3])).days <= 4 for k in ayni):
+        if any(k[3] and (not 0 <= (date.fromisoformat(tarih)-date.fromisoformat(k[3])).days <= 4
+                         or abs((date.fromisoformat(str(hb['tarih'])[:10])-date.fromisoformat(k[3])).days) > 4)
+               for k in ayni):
             continue
         bilgiler = duz(" ".join(k[1] + " " + k[4] for k in ayni))
         if AJANS.search(bilgiler) or re.search(r"\b(arsiv|temsili|stok|gecen sezon|eski sezon|file photo)\b", bilgiler):
@@ -222,9 +228,41 @@ def sayfa(url):
     return html.fromstring(bytes(veri), parser=html.HTMLParser(no_network=True, encoding="utf-8"))
 
 
-def sayfalar(hb, brief, siteler, notlar):
+def dizinler(hb, brief, siteler, onbellek, notlar):
+    """Arama motoru dizine almadan önce ilgili kulübün haber akışına bak."""
+    adresler = {
+        "alanyaspor.org.tr": "https://www.alanyaspor.org.tr/haberler",
+        "antalyaspor.com.tr": "https://www.antalyaspor.com.tr/tr/",
+        "karatay.bel.tr": "https://www.karatay.bel.tr/haberler",
+    }
+    dal = spor.brans(hb, brief)
+    if dal == "futbol":
+        adresler["galatasaray.org"] = "https://www.galatasaray.org/haberler/futbol/43"
+    elif dal == "voleybol" and "efeler ligi" in duz(f"{hb.get('baslik','')} {hb.get('spot','')}"):
+        adresler["galatasaray.org"] = "https://www.galatasaray.org/haberler/voleybol/erkek-voleybol/144?page=1"
+    takimlar = [spor.takim_metni(ad) for ad in spor.takim_adlari(brief)]
+    for host, url in adresler.items():
+        if host not in siteler:
+            continue
+        anahtar = "spor-dizin:" + url
+        if anahtar not in onbellek:
+            try:
+                kok = sayfa(url)
+                onbellek[anahtar] = [(urljoin(url, a.get("href")), spor.takim_metni(a.text_content()[:450]))
+                                      for a in kok.xpath("//a[@href]")[:350]]
+            except (requests.RequestException, ValueError, ParserError):
+                notlar.append("kulüp dizini okunamadı")
+                onbellek[anahtar] = []
+        for link, baslik in onbellek[anahtar]:
+            if (alan(link) == host and re.search(r"/(?:haber/|haberdetay/|tr/haber)", link, re.I)
+                    and all(gecer(ad, baslik) for ad in takimlar)):
+                yield link
+
+
+def sayfalar(hb, brief, siteler, onbellek, notlar):
     if alan(hb.get("kaynak_url") or "") in siteler:
         yield hb["kaynak_url"]
+    yield from dizinler(hb, brief, siteler, onbellek, notlar)
     adlar = spor.takim_adlari(brief)
     sorgu = " ".join(re.sub(r"[^\w ]", " ", ad) for ad in adlar[:2])
     try:
@@ -254,7 +292,7 @@ def ara(hb, brief, notlar, onbellek):
     if not siteler:
         return []
     adaylar, bakilan = {}, set()
-    for url in sayfalar(hb, brief, siteler, notlar):
+    for url in sayfalar(hb, brief, siteler, onbellek, notlar):
         host = alan(url)
         if host not in siteler or url in bakilan:
             continue
@@ -267,7 +305,7 @@ def ara(hb, brief, notlar, onbellek):
                 onbellek[anahtar] = oku(sayfa(url), url)
             for a in sayfa_adaylari(hb, brief, url, onbellek[anahtar], izinler):
                 adaylar.setdefault(a["id"], a)
-        except (requests.RequestException, ValueError, TypeError):
+        except (requests.RequestException, ValueError, TypeError, ParserError):
             notlar.append("resmî spor sayfası incelenemedi")
         if adaylar or len(bakilan) >= 4:
             break

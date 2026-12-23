@@ -15,7 +15,7 @@ TAKIM HABERLERİ. Her adayın dört ek alanını mutlaka döndür.
   Aynı formayı taşıyan eski oyuncu, farklı maç, yanlış sezon ve henüz oynanmamış maça aitmiş gibi gösterilen
   görüntüler çelişkidir. Maç öncesinde yalnızca o karşılaşmaya hazırlanan takımın doğrulanmış antrenman
   görüntüsüne "olay" de ve "gorunen" alanında antrenmanı belirt. Disiplin haberinde sıradan maç karesini reddet.
-   Yüzden kimlik veya dış görünüşten vatandaşlık çıkarımı yapma.
+  Yüzden kimlik veya dış görünüşten vatandaşlık çıkarımı yapma.
 - Stoktan kişili maç karesini, takım sevincini ve arşiv portresini reddet. Gerekçe ile puan tutarlı olsun.
   Uygun güncel maç karesi bulunmadığında insansız ve işaretsiz branş nesnesi 7-8 alabilir.
   Tribün haberlerinde boş koltuklar uygundur. 'gorunen' alanına yalnızca görünen nesneyi ve branşını yaz.
@@ -109,6 +109,12 @@ def skorlar(s):
     return {tuple(sorted((int(a), int(b)))) for a, b in SKOR.findall(str(s or ""))}
 
 
+def takim_metni(metin):
+    # Başka kulüplere veya yaş gruplarına genellemeden resmî kısa yazımlar.
+    s = re.sub(r"\balanya bld\b", "alanya belediyespor", duz(metin))
+    return re.sub(r"\b(?:alanyaspor|antalyaspor)umuz\b", lambda m: m[0][:-4], s)
+
+
 def takim_adlari(brief):
     return list(dict.fromkeys(v["ad"] for v in brief.get("varliklar", [])
                               if v.get("tur") == "takim" and duz(v.get("ad"))))
@@ -125,13 +131,13 @@ def olay_kaniti(hb, brief, a):
         return False
     if abs((gun-haber).days) > 4:
         return False
-    alt = duz(a.get("foto_alt"))
-    metin = duz(f"{hb.get('baslik','')} {hb.get('spot','')}")
+    alt = takim_metni(a.get("foto_alt"))
+    metin = takim_metni(f"{hb.get('baslik','')} {hb.get('spot','')}")
     if not alt or re.search(r"\b(?:arsiv|temsili|stok|gecen sezon|eski sezon|file photo)\b", alt):
         return False
     if any(int(y) not in {gun.year, gun.year-1, gun.year+1} for y in re.findall(r"\b(?:19|20)\d{2}\b", alt)):
         return False
-    takimlar = {duz(ad) for ad in takim_adlari(brief)}
+    takimlar = {takim_metni(ad) for ad in takim_adlari(brief)}
     if not takimlar or (re.search(r"\b(?:mac\w*|karsilasma\w*|konuk ed\w*|deplasman\w*|maglup|yendi)\b", metin)
                         and len(takimlar) < 2):
         return False
@@ -150,7 +156,9 @@ def olay_kaniti(hb, brief, a):
     # Örneğin "1207 Antalyaspor"u erkek A takımıyla eşleştirme.
     if "1207 antalyaspor" in metin:
         takimlar.add("1207 antalyaspor")
-    if not takimlar or any(not gecer(t, metin) or not gecer(t, alt) for t in takimlar):
+    if any(not gecer(t, metin) or not gecer(t, alt) for t in takimlar):
+        return False
+    if ("1207 antalyaspor" in alt) != ("1207 antalyaspor" in metin):
         return False
     if set(KULUP.findall(alt)) - set(KULUP.findall(metin)):
         return False

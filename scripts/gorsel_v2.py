@@ -613,7 +613,7 @@ def _indir(oturum, url, *, dogrudan=False):
         return bytes(veri)
 
 
-def _incele(veri, tam):
+def _incele(veri, tam, resmi_spor=False):
     from PIL import Image, ImageOps, ImageStat
     with Image.open(io.BytesIO(veri)) as im:
         if im.width * im.height > 36_000_000 or im.format not in ("JPEG", "WEBP", "PNG"):
@@ -627,6 +627,10 @@ def _incele(veri, tam):
         foto = ImageOps.exif_transpose(im).convert("RGB")
     w, h = foto.size
     alt_w, alt_h = (800, 450) if tam else (300, 170)
+    # Bazı resmî haberler yalnızca 620×273 veya 700×467 yayımlıyor.
+    # Sadece doğrulanmış spor kaynaklarında bu boyutları özgün hâliyle koru.
+    if tam and resmi_spor:
+        alt_w, alt_h = 620, 270
     if w < alt_w or h < alt_h:
         raise TeknikRet("çözünürlük yetersiz")
     if not 1 <= w / h <= 2.75:
@@ -646,7 +650,7 @@ def kucuk_indir(oturum, a):
     else:
         veri = _indir(oturum, a["kucuk"])
     tam = a["kaynak"] == "kurum" or a["kucuk"] == a["url"]
-    im, exif = _incele(veri, tam)
+    im, exif = _incele(veri, tam, bool(a.get("spor_izin")))
     if tam and (a["kaynak"] != "kurum" or a.get("spor_izin")):
         a["_tam"] = veri
     im.thumbnail((512, 512))
@@ -663,12 +667,12 @@ def kalici_kaydet(oturum, a, kullanim=None, haber_adi=""):
         if not a.get("_tam"):
             raise TeknikRet("doğrulanmış spor karesi yok")
     veri = a.pop("_tam", None) or _indir(oturum, a["url"])
-    im, _ = _incele(veri, True)
+    im, _ = _incele(veri, True, bool(a.get("spor_izin")))
     im.thumbnail((1600, 1600))
     tampon = io.BytesIO()
     im.save(tampon, "JPEG", quality=84, optimize=True, progressive=True)
     # Boyutu küçültülmüş gerçek yayın dosyası da eşiği geçmeli.
-    _incele(tampon.getvalue(), True)
+    _incele(tampon.getvalue(), True, bool(a.get("spor_izin")))
     tam_iz = phash(tampon.getvalue())
     if hash_uzaklik(a["phash"], tam_iz) > PHASH_ESIK:
         raise TeknikRet("tam dosya önizlemeden farklı")

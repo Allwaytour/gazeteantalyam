@@ -349,7 +349,7 @@ class ResmiSporTest(unittest.TestCase):
     def test_resmi_arama_ve_alan_denetimi(self):
         ornek = dict(link="https://news.google.com/a",alan="https://www.karatay.bel.tr")
         self.hb["kaynak_url"] = "https://gazete.test/haber"
-        with patch.object(sk.gs,"izinleri_oku",return_value=self.kayit), \
+        with patch.object(sk,"dizinler",return_value=[]), patch.object(sk.gs,"izinleri_oku",return_value=self.kayit), \
                 patch.object(sk.kf,"google_ara",return_value=[ornek]), \
                 patch.object(sk.kf,"cozumle",side_effect=["https://karatay.bel.tr.evil.test/x",
                                                          "https://karatay.bel.tr/haber"]), \
@@ -358,6 +358,29 @@ class ResmiSporTest(unittest.TestCase):
             istek.assert_not_called()
             self.assertEqual(len(sk.ara(self.hb,self.brief,[],{})),1)
             self.assertEqual(istek.call_count,1)
+
+    def test_resmi_voleybol_haberi_ve_kulup_dizini(self):
+        self.hb = dict(baslik="Alanya Belediyespor voleybolda Galatasaray'ı mağlup etti",
+                       spot="Efeler Ligi'nde On Hotels Alanya Belediyespor, Galatasaray Madeş Mobilya'yı 3-2 yendi.",
+                       tarih="2026-12-05", kategori="Spor")
+        self.brief = {"varliklar":[dict(tur="takim",ad=x) for x in
+                                  ("On Hotels Alanya Belediyespor", "Galatasaray Madeş Mobilya")]}
+        self.alt = "ON Hotels Alanya Bld. 3-2 Galatasaray Madeş Mobilya"
+        sayfa = self.sayfa(tarih="5 Aralık 2026 Cumartesi 18:35", skor="3-2",
+                           yol="https://hlkiurt3.rocketcdn.com/news/mac.jpeg")
+        dizin = sk.html.fromstring(f'<div><a href="/haber/voleybol/mac">{self.alt}</a></div>')
+        kayit = [dict(self.kayit[0],alan="galatasaray.org")]
+        with patch.object(sk.gs,"izinleri_oku",return_value=kayit), \
+                patch.object(sk.kf,"google_ara") as arama, \
+                patch.object(sk,"sayfa",side_effect=[dizin,sayfa]) as istek:
+            a, = sk.ara(self.hb,self.brief,[],{})
+            self.assertEqual(a["kurum_tarihi"],"2026-12-05")
+            self.assertEqual(a["sahip"],"Galatasaray SK")
+            self.assertEqual(istek.call_count,2)
+            arama.assert_not_called()
+        self.assertFalse(sk.sayfa_adaylari(self.hb,self.brief,a["sayfa"],sk.oku(
+            self.sayfa(tarih="2026-12-05",skor="3-2",yol="https://baska.rocketcdn.com/mac.jpg"),
+            a["sayfa"]),kayit))
 
     def test_yonlendirme_ve_kayit(self):
         a, = self.bul()

@@ -2,7 +2,7 @@
 title: Alanya Belediyespor voleybolda Galatasaray'ı mağlup etti
 date: '2026-12-05T18:56:00+03:00'
 ozet: SMS Grup Efeler Ligi'nde mücadele eden On Hotels Alanya Belediyespor, evinde konuk ettiği Galatasaray Madeş Mobilya'yı 3-2 yendi.
-gorsel: /images/haber-gorsel/5b82f989d62bf86e.jpg
+gorsel: /images/kurum/alanya-galatasaray-voleybol-20261205.png
 gorsel_kredi: ''
 kategoriler:
 - Spor
@@ -15,32 +15,36 @@ gorsel_sinif: voleybol
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: stok
-gorsel_konum: 50% 50%
+gorsel_tur: gercek
+gorsel_konum: 50% 35%
 gorsel_secim:
-  tur: stok
-  kaynak_sayfa: ''
-  fotografci: ''
-  kredi: ''
-  lisans: ''
-  lisans_dayanagi: ''
-  kosul: ''
-  gosterilen: Salon voleybolu maçında mücadele eden kadın sporcular.
-  cekim_yili: ''
-  gerekce: 'Görsel puanı 7/10: Salon voleybolu ve mücadele anını net şekilde gösteriyor, haberle doğrudan ilgili.'
+  tur: gercek
+  kaynak_sayfa: https://www.galatasaray.org/haber/voleybol/erkek-voleybol/on-hotels-alanya-bld-3-2-galatasaray-mades-mobilya/61557
+  kredi: Galatasaray SK
+  lisans: Kurum izni
+  lisans_dayanagi: "Site sahibinin 24.12.2026 tarihli aynı haber için kullanım teyidi."
+  kosul: "Kurum adı ve kaynak bağlantısıyla aynı haberde kullanım."
+  izin_kapsami: spor:ayni_haber
+  izin_kontrolu:
+    yayin_tarihi: '2026-12-05'
+    dosya: https://hlkiurt3.rocketcdn.com/news/363b16d010cd4892bca66bb3a11ed578.jpeg
+  kaynak_aciklama: ON Hotels Alanya Bld. 3-2 Galatasaray Madeş Mobilya
+  gosterilen: Galatasaray formasıyla file önünde topa uzanan voleybolcu
+  gerekce: Kulübün 5 Aralık tarihli Efeler Ligi karşılaşması için yayımladığı fotoğraf. Takımlar ve 3-2 sonucu eşleşiyor.
   surum: b2
   konu_imza: 0f7eec342492
-  gorsel_url: /images/haber-gorsel/5b82f989d62bf86e.jpg
+  gorsel_url: /images/kurum/alanya-galatasaray-voleybol-20261205.png
   kontrol:
     yapildi: true
     sonuc: uygun
-    puan: 7
-    esik: 7
-    gerekce: Salon voleybolu ve mücadele anını net şekilde gösteriyor, haberle doğrudan ilgili.
-    tarih: '2026-12-05T20:00:41+03:00'
+    gerekce: Kulübün haber sayfası, fotoğraf açıklaması ve görsel karşılaştırıldı.
+    tarih: '2026-12-24T00:07:59+03:00'
   hat: b2
   durum: onaylandi
-  kurum: k5
+  inceleme: spor-kurum
+gorsel_onceki:
+  gorsel: /images/haber-gorsel/5b82f989d62bf86e.jpg
+  gorsel_kredi: ''
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
