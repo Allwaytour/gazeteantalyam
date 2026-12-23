@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T16:15:58+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-13T16:45:55+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6963,41 +6950,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 3
+  },
+  {
+   "tarih": "2026-12-23T12:37:42+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 4,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "kurum": 1,
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.25,
+   "islenen": 4
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-21T05:30:38+03:00",
-   "baslik": "Antalya'nın üçüncü lig takımları ilk yarıyı yükselişle tamamladı",
-   "dosya": "20261220-antalyanin-ucuncu-lig-takimlari-ilk-yariyi-yukselisle-32bda.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 11:06)"
-  },
-  {
-   "tarih": "2026-12-21T05:38:06+03:00",
-   "baslik": "Antalya turizminde şehir ekonomisi ve kârlılık vurgusu",
-   "dosya": "20261220-antalya-turizminde-sehir-ekonomisi-ve-karlilik-vurgusu-1c818.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-21T05:38:06+03:00",
-   "baslik": "Antalya'da düzenlenen ekolojik mimarlık yarışmasında gençlerden derece",
-   "dosya": "20261220-antalyada-duzenlenen-ekolojik-mimarlik-yarismasinda-20934.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-21T05:38:06+03:00",
-   "baslik": "Antalya'da son 5 günde 4 firmaya konkordato ve iflas kararı",
-   "dosya": "20261220-antalyada-son-5-gunde-4-firmaya-konkordato-ve-iflas-karari-8fb4a.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-21T05:38:06+03:00",
    "baslik": "Antalyaspor kadın voleybol takımı sahadan galibiyetle ayrıldı",
@@ -12240,6 +12211,102 @@
    "durum": "gorsel_bekliyor",
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-23T12:39:28+03:00",
+   "baslik": "Kemer'de atık malzemeler yılbaşı süslerine dönüştürüldü",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/kemer/kemerde-atik-malzemeler-sanat-eserine-donustu/392045",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261223-kemerde-atik-malzemeler-yilbasi-suslerine-donusturuldu-21558.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "d9b662e223ead755",
+    "puan": 10,
+    "gerekce": "Haberin birebir gerçek fotoğrafıdır; Kemer'deki sıfır atık çalışmasını ve atölye sürecini doğrudan gösteriyor.",
+    "gorunen": "Atık malzemelerden yılbaşı süsleri hazırlayan vatandaşlar masa başında çalışıyor.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-23T12:40:35+03:00",
+   "baslik": "Alanya Yapay Zeka Akademisi ile dijital dönüşüm hedefi",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanyada-yapay-zeka-akademisi-kuruluyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261223-alanya-yapay-zeka-akademisi-ile-dijital-donusum-hedefi-326f8.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "b2841017f33db132",
+    "puan": 8,
+    "gerekce": "Yapay zeka ve eğitim ortamını sembolik olarak iyi yansıtıyor, haberi başarılı şekilde destekliyor.",
+    "gorunen": "Sınıf ortamında oyuncak robotlar",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-23T12:41:11+03:00",
+   "baslik": "Antalya'da sanatseverleri buluşturan Bileşke II sergisi kapılarını açtı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/12-sanatci-tek-sergi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261223-antalyada-sanatseverleri-bulusturan-bileske-ii-sergisi-c4936.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "f8c32fff2264c913",
+    "puan": 7,
+    "gerekce": "Sergi ve ziyaretçi temasını iyi yansıtıyor ancak Antalya'daki galeriye ait değil, genel bir sergi görseli.",
+    "gorunen": "Büyük duvar resimlerinin yer aldığı devasa bir sergi salonunu gezen tek bir ziyaretçi.",
+    "taninir_yuz": false,
+    "cekim_yili": ""
+   }
+  },
+  {
+   "tarih": "2026-12-23T12:41:48+03:00",
+   "baslik": "Antalya'da araç kiralama sektöründen yönetmelik erteleme talebi",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/arac-kiralama-sektorunde-yonetmelik-krizi-atsodan-1-yil-erteleme-talebi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261223-antalyada-arac-kiralama-sektorunden-yonetmelik-erteleme-dbc44.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "465a3a3d27047301",
+    "puan": 8,
+    "gerekce": "Görsel, araç kiralama sektörüne ait otomobil filosunu net şekilde göstermektedir.",
+    "gorunen": "Sokakta park halindeki beyaz kiralık otomobil filosu",
+    "taninir_yuz": false,
+    "cekim_yili": ""
    }
   }
  ]
