@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T13:45:55+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-13T14:15:46+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6968,33 +6953,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 2
+  },
+  {
+   "tarih": "2026-12-23T10:37:31+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 3,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 3
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-21T01:31:57+03:00",
-   "baslik": "Antayder yeni yönetiminde görev dağılımı yapıldı",
-   "dosya": "20261220-antayder-yeni-yonetiminde-gorev-dagilimi-yapildi-b131c.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 07:14)"
-  },
-  {
-   "tarih": "2026-12-21T02:01:50+03:00",
-   "baslik": "Antalya'da merhum kaymakam İhsan Kara için vefa günü düzenlendi",
-   "dosya": "20261220-antalyada-merhum-kaymakam-ihsan-kara-icin-vefa-gunu-ed3f9.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-21T02:01:50+03:00",
-   "baslik": "MHP Antalya il yönetiminden teşkilat çalışmaları toplantısı",
-   "dosya": "20261220-mhp-antalya-il-yonetiminden-teskilat-calismalari-toplantisi-02805.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 07:32)"
-  },
   {
    "tarih": "2026-12-21T02:01:50+03:00",
    "baslik": "Serik'te üç katlı binada çıkan yangın söndürüldü",
@@ -12113,6 +12087,30 @@
    "deneme": 3,
    "sonuc": "seçildi (7/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-23T10:37:50+03:00",
+   "baslik": "Antalyaspor altyapısından yetişen Ali Demirbilek'in yükselişi sürüyor",
+   "dosya": "20261222-antalyaspor-altyapisindan-yetisen-ali-demirbilekin-yukselisi-68dce.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-23T10:37:50+03:00",
+   "baslik": "Eğitim-İş Antalya Şubesi'nden yeni hizmet binası yatırımı",
+   "dosya": "20261222-egitim-is-antalya-subesinden-yeni-hizmet-binasi-yatirimi-6c1a4.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-23T10:37:50+03:00",
+   "baslik": "Türk-İş Antalya İl Başkanı Kayser'den asgari ücret tepkisi",
+   "dosya": "20261222-turk-is-antalya-il-baskani-kayserden-asgari-ucret-tepkisi-de97c.md",
+   "deneme": 3,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
+   "durum": "iptal"
   }
  ]
 }
