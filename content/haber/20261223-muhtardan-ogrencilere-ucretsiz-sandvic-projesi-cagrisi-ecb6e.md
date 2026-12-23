@@ -2,8 +2,6 @@
 title: Muhtardan öğrencilere ücretsiz sandviç projesi çağrısı
 date: '2026-12-23T12:51:00+03:00'
 ozet: Çamlıbel Mahallesi Muhtarı Ramazan Çatal, belediye imkânlarıyla okullarda öğrencilere ücretsiz sandviç dağıtılması önerisinde bulundu.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler:
@@ -14,24 +12,31 @@ gorsel_sinif: okul
 onem: 2
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Okul önünde oturarak yemek yiyen öğrenciler
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Öğrencilerin okul önünde yemek yemesi habere uygun.'
+  surum: b2
   konu_imza: c18e90e13d4a
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/bc03d50c5fae5c32.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Öğrencilerin okul önünde yemek yemesi habere uygun.
+    tarih: '2026-12-23T15:12:40+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,30 +44,9 @@ otomatik: true
 yz: true
 kaynak: Akdenizmanset
 kaynak_url: https://www.akdenizmanset.com.tr/muhtardan-ucretsiz-sandvic-onerisi
-bekleme:
-  ilk: '2026-12-23T13:10:59+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T15:10:59+03:00'
-  brief:
-    ana_konu: Muhtar Ramazan Çatal'ın okullarda öğrencilere ücretsiz sandviç dağıtılması önerisi.
-    olmasi_gereken:
-    - öğrenci
-    - okul
-    varliklar:
-    - ad: Ramazan Çatal
-      tur: kisi
-    kacinilacaklar:
-    - siyasi parti amblemi
-    sorgular_en:
-    - school lunch children
-    - students eating sandwich
-    sorgular_tr:
-    - okul öğrencileri
-    - öğrenci yemek
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-  kaynak_ts: 1798019460
+gorsel: /images/haber-gorsel/bc03d50c5fae5c32.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 60%
 ---
 Yerel yönetimlerin çalışmalarına ilişkin sosyal medya hesabından değerlendirmelerde bulunan Çamlıbel Mahallesi Muhtarı Ramazan Çatal, belediyecilik faaliyetlerinin yalnızca büyük bütçeli yatırımlardan ibaret olmadığını dile getirdi. Muhtarlıklar ile belediyelerin iş birliği yaparak belirli periyotlarda okullardaki çocuklara destek olabileceğini belirtti.
 
