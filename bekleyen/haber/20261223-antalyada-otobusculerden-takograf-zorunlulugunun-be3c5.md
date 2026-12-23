@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-otobusculerinden-takograf-zorunlulugu-icin-girisim/392074
 bekleme:
   ilk: '2026-12-23T16:39:47+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T18:39:47+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T22:39:47+03:00'
   brief:
     ana_konu: Antalya'da şehir içi toplu taşıma otobüslerinde takograf zorunluluğunun kaldırılması talebi
     olmasi_gereken:
