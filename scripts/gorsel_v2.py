@@ -13,8 +13,7 @@ b2 kuralları (site sahibinin 26.11.2026 kararları):
     kamu malı şablonlarıyla (dosya sayfasındaki lisans şablonu API'den okunur; ad/açıklamaya bakılmaz). Unsplash/Pexels kullanılmaz.
   - Her aday görüntüsüne bakılarak 0–10 puanlanır (dönem kontrolü dahil); 7'nin altı ya da kesin ret kodu olan kullanılmaz.
   - Uygun görsel yoksa haber YAYIMLANMAZ (haber_cek kuyruğa alır: 2, 6, 12 saat sonra yeniden aranır, sonra iptal).
-  - Görsel altında fotoğrafçı/kaynak gösterilmez ("Temsilî fotoğraf" / "Arşiv fotoğrafı, [yıl]" kalır); kaynak sayfa, sahip, lisans ve
-    alınma tarihi ön bilgide gorsel_kanit alanında saklanır (telif talebinde kanıt).
+  - İzinli spor fotoğrafında kuruma bağlantı verilir. İzin kanıtı gorsel_secim kaydında saklanır.
   - Son 60 günde kullanılmış ya da algısal özeti (pHash) çok yakın görsel kullanılmaz; her kararın günlüğü tutulur.
 """
 import base64
@@ -37,7 +36,7 @@ import gorsel_yerel as yerel
 import spor_gorsel as spor
 
 SURUM = "b2"
-ARAMA_SURUM = "antalya-3"
+ARAMA_SURUM = "antalya-4"
 ESIK = 7
 TR = timezone(timedelta(hours=3))
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -303,6 +302,9 @@ class Kullanim:
 # ----------------------------------------------------------------- (a) kurum fotoğrafı
 def kurum_adaylari(hb, brief, notlar, onbellek):
     try:
+        if spor.brans(hb, brief):
+            import spor_kaynak
+            return spor_kaynak.ara(hb, brief, notlar, onbellek)
         import kurum_foto as kf
     except Exception as e:
         notlar.append(f"kurum fotoğrafı modülü yüklenemedi: {e}"[:120])
@@ -597,9 +599,12 @@ class TeknikRet(ValueError):
     """Geçersiz fotoğraf, ağ kesintisi değildir."""
 
 
-def _indir(oturum, url):
-    with oturum.get(url, timeout=(5, 16), headers={"User-Agent": UA}, stream=True) as r:
+def _indir(oturum, url, *, dogrudan=False):
+    with oturum.get(url, timeout=(5, 16), headers={"User-Agent": UA}, stream=True,
+                    allow_redirects=not dogrudan) as r:
         r.raise_for_status()
+        if dogrudan and r.status_code != 200:
+            raise TeknikRet("kurum fotoğrafının adresi değişti")
         veri = bytearray()
         for parca in r.iter_content(65536):
             veri.extend(parca)
@@ -608,7 +613,7 @@ def _indir(oturum, url):
         return bytes(veri)
 
 
-def _incele(veri, tam):
+def _incele(veri, tam, resmi_spor=False):
     from PIL import Image, ImageOps, ImageStat
     with Image.open(io.BytesIO(veri)) as im:
         if im.width * im.height > 36_000_000 or im.format not in ("JPEG", "WEBP", "PNG"):
@@ -622,6 +627,10 @@ def _incele(veri, tam):
         foto = ImageOps.exif_transpose(im).convert("RGB")
     w, h = foto.size
     alt_w, alt_h = (800, 450) if tam else (300, 170)
+    # Bazı resmî haberler yalnızca 620×273 veya 700×467 yayımlıyor.
+    # Sadece doğrulanmış spor kaynaklarında bu boyutları özgün hâliyle koru.
+    if tam and resmi_spor:
+        alt_w, alt_h = 620, 270
     if w < alt_w or h < alt_h:
         raise TeknikRet("çözünürlük yetersiz")
     if not 1 <= w / h <= 2.75:
@@ -633,14 +642,30 @@ def _incele(veri, tam):
 
 
 def kucuk_indir(oturum, a):
-    if a["kaynak"] == "kurum":
+    if a.get("spor_izin"):
+        veri = _indir(oturum, a["url"], dogrudan=True)
+        # Bazı kulüpler güncel haberde eski bir arşiv karesini yeniden kullanıyor.
+        from PIL import Image
+        with Image.open(io.BytesIO(veri)) as resim:
+            ust = resim.getexif()
+            tarih = ust.get(36867) or (ust.get_ifd(34665) or {}).get(36867)
+            if tarih:
+                try:
+                    cekim = datetime.strptime(str(tarih)[:10], "%Y:%m:%d").date()
+                    yayin = datetime.fromisoformat(a["kurum_tarihi"]).date()
+                except (ValueError, TypeError):
+                    raise TeknikRet("fotoğrafın çekim tarihi belirsiz")
+                if not 0 <= (yayin - cekim).days <= 4:
+                    raise TeknikRet("çekim tarihi kurum haberiyle uyuşmuyor")
+                a["cekim_yili"] = str(cekim.year)
+    elif a["kaynak"] == "kurum":
         with open(a["yerel"], "rb") as f:
             veri = f.read()
     else:
         veri = _indir(oturum, a["kucuk"])
     tam = a["kaynak"] == "kurum" or a["kucuk"] == a["url"]
-    im, exif = _incele(veri, tam)
-    if tam and a["kaynak"] != "kurum":
+    im, exif = _incele(veri, tam, bool(a.get("spor_izin")))
+    if tam and (a["kaynak"] != "kurum" or a.get("spor_izin")):
         a["_tam"] = veri
     im.thumbnail((512, 512))
     b = io.BytesIO()
@@ -651,14 +676,17 @@ def kucuk_indir(oturum, a):
 def kalici_kaydet(oturum, a, kullanim=None, haber_adi=""):
     """Önizlemeyle aynı kare olduğu doğrulanan tam dosyayı yerel olarak kaydet."""
     if a["kaynak"] == "kurum":
-        return a["url"]
+        if not a.get("spor_izin"):
+            return a["url"]
+        if not a.get("_tam"):
+            raise TeknikRet("doğrulanmış spor karesi yok")
     veri = a.pop("_tam", None) or _indir(oturum, a["url"])
-    im, _ = _incele(veri, True)
+    im, _ = _incele(veri, True, bool(a.get("spor_izin")))
     im.thumbnail((1600, 1600))
     tampon = io.BytesIO()
     im.save(tampon, "JPEG", quality=84, optimize=True, progressive=True)
     # Boyutu küçültülmüş gerçek yayın dosyası da eşiği geçmeli.
-    _incele(tampon.getvalue(), True)
+    _incele(tampon.getvalue(), True, bool(a.get("spor_izin")))
     tam_iz = phash(tampon.getvalue())
     if hash_uzaklik(a["phash"], tam_iz) > PHASH_ESIK:
         raise TeknikRet("tam dosya önizlemeden farklı")
@@ -910,9 +938,7 @@ def odak_temiz(o):
 
 
 def secim_kaydi(a, konu_imza="", tarihi=False):
-    """Seçilen adayı gorsel_sec.secimi_uygula biçimine çevirir. Sitede görselin altında hiçbir yazı gösterilmez ve görselin kaynağı,
-    sahibi, lisansı hiçbir yere yazılmaz (yayın sorumlusu kararı, 26.11.2026). Yalnızca kaynaksız tekrar kimliği (iz) ve pHash
-    döner; bunlar ön bilgiye yazılmaz, data/gorsel_kullanim.json'daki 60 günlük tekrar denetiminde kullanılır."""
+    """İzinli spor karelerinde zorunlu kurum kredisi ve kaynak kanıtı korunur."""
     if a.get("spor_kare") == "nesne":
         tur = "stok"
     elif a["kaynak"] == "kurum":
@@ -922,11 +948,17 @@ def secim_kaydi(a, konu_imza="", tarihi=False):
     else:
         tur = "stok"
     simdi_ = simdi().isoformat(timespec="seconds")
-    return {"tur": tur, "gorsel": a.get("yerel_url") or a["url"], "gorsel_kredi": "", "durum": "onaylandi",
+    kayit = {"tur": tur, "gorsel": a.get("yerel_url") or a["url"], "gorsel_kredi": "", "durum": "onaylandi",
             "gosterilen": a.get("gorunen") or "", "aciklama": "", "fotografci": "", "kaynak_sayfa": "",
             "gerekce": f"Görsel puanı {a.get('puan')}/10: {a.get('gerekce', '')}", "hat": SURUM, "surum": SURUM, "arama_surum": ARAMA_SURUM, "konu_imza": konu_imza,
             "kontrol": {"yapildi": True, "sonuc": "uygun", "puan": a.get("puan"), "esik": ESIK, "gerekce": a.get("gerekce", ""), "tarih": simdi_},
             "kimlik": iz(a["id"]), "phash": a.get("phash", ""), "konum": a.get("odak", "")}
+    if a.get("spor_izin") and a.get("spor_kare") == "olay":
+        kayit.update(izin_kapsami="spor:ayni_haber", kredi=a["sahip"], kaynak_sayfa=a["sayfa"],
+                     lisans=a["lisans"], lisans_dayanagi=a["lisans_kaniti"], kosul=a["kosul"],
+                     fotografci=a.get("fotografci", ""), kaynak_aciklama=a["foto_alt"],
+                     izin_kontrolu={"yayin_tarihi": a["kurum_tarihi"], "dosya": a["orijinal"]})
+    return kayit
 
 
 KAYNAK_ALANLARI = ("sayfa", "sahip", "lisans", "lisans_kaniti", "orijinal", "orijinal_url", "kaynak_sayfa", "fotografci", "exif", "aciklama",

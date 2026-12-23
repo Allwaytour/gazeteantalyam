@@ -11,6 +11,9 @@
 {{ if $r }}
   {{ $parca := slice }}{{ $son := false }}
   {{ range index $gen $boy }}{{ if le . $r.Width }}{{ $v := $r.Resize (printf "%dx webp q74" .) }}{{ $parca = $parca | append (printf "%s %dw" $v.RelPermalink .) }}{{ $son = $v }}{{ end }}{{ end }}
+  {{ if and .dogal (gt $r.Width 480) (lt $r.Width 800) }}
+    {{ $son = $r.Resize (printf "%dx webp q82" $r.Width) }}{{ $parca = $parca | append (printf "%s %dw" $son.RelPermalink $r.Width) }}
+  {{ end }}
   {{ if not $son }}{{ $son = $r.Resize (printf "%dx webp q74" $r.Width) }}{{ $parca = slice (printf "%s %dw" $son.RelPermalink $r.Width) }}{{ end }}
   {{ $src = $son.RelPermalink }}{{ $set = delimit $parca ", " }}{{ $en = $r.Width }}{{ $yuk = $r.Height }}
   {{ with ($r.Resize "16x").Colors }}{{ $renk = index . 0 }}{{ end }}
