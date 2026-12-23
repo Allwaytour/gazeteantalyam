@@ -102,3 +102,68 @@ kaynaklar:
     alan: dha.com.tr
     izin: false
     dayanak: "Abonelik/sözleşme yok."
+
+  # Spor haberleri. Yalnızca adı geçen kurumun kendi fotoğrafları için.
+  # Bir alan adını devre dışı bırakmak için ilgili kaydın izin değerini false yapın.
+  - ad: Antalyaspor
+    alan: antalyaspor.com.tr
+    izin: true
+    haber_gorseli: true
+    yeniden_kullanim: ayni_haber
+    dayanak: "Site sahibi 24.12.2026 tarihinde bu kurumdan kendi fotoğraflarını aynı haberde ad ve bağlantıyla yayımlama izni aldığını teyit etti."
+    kosul: "Yalnız kurumun kendi fotoğrafı, aynı haber, kurum adı ve kaynak sayfasına bağlantı. Ajans ve üçüncü taraflar kapsam dışı."
+    kontrol_tarihi: 2026-12-24
+
+  - ad: Alanyaspor
+    alan: alanyaspor.org.tr
+    izin: true
+    haber_gorseli: true
+    yeniden_kullanim: ayni_haber
+    dayanak: "Site sahibi 24.12.2026 tarihinde bu kurumdan kendi fotoğraflarını aynı haberde ad ve bağlantıyla yayımlama izni aldığını teyit etti."
+    kosul: "Yalnız kurumun kendi fotoğrafı, aynı haber, kurum adı ve kaynak sayfasına bağlantı. Ajans ve üçüncü taraflar kapsam dışı."
+    kontrol_tarihi: 2026-12-24
+
+  - ad: Galatasaray SK
+    alan: galatasaray.org
+    izin: true
+    haber_gorseli: true
+    yeniden_kullanim: ayni_haber
+    dayanak: "Site sahibi 24.12.2026 tarihinde bu kurumdan kendi fotoğraflarını aynı haberde ad ve bağlantıyla yayımlama izni aldığını teyit etti."
+    kosul: "Yalnız kurumun kendi fotoğrafı, aynı haber, kurum adı ve kaynak sayfasına bağlantı. Ajans ve üçüncü taraflar kapsam dışı."
+    kontrol_tarihi: 2026-12-24
+
+  - ad: Türkiye Futbol Federasyonu
+    alan: tff.org
+    izin: true
+    haber_gorseli: true
+    yeniden_kullanim: ayni_haber
+    dayanak: "Site sahibi 24.12.2026 tarihinde bu kurumdan kendi fotoğraflarını aynı haberde ad ve bağlantıyla yayımlama izni aldığını teyit etti."
+    kosul: "Yalnız kurumun kendi fotoğrafı, aynı haber, kurum adı ve kaynak sayfasına bağlantı. Ajans ve üçüncü taraflar kapsam dışı."
+    kontrol_tarihi: 2026-12-24
+
+  - ad: Türkiye Basketbol Federasyonu
+    alan: tbf.org.tr
+    izin: true
+    haber_gorseli: true
+    yeniden_kullanim: ayni_haber
+    dayanak: "Site sahibi 24.12.2026 tarihinde bu kurumdan kendi fotoğraflarını aynı haberde ad ve bağlantıyla yayımlama izni aldığını teyit etti."
+    kosul: "Yalnız kurumun kendi fotoğrafı, aynı haber, kurum adı ve kaynak sayfasına bağlantı. Ajans ve üçüncü taraflar kapsam dışı."
+    kontrol_tarihi: 2026-12-24
+
+  - ad: Türkiye Voleybol Federasyonu
+    alan: tvf.org.tr
+    izin: true
+    haber_gorseli: true
+    yeniden_kullanim: ayni_haber
+    dayanak: "Site sahibi 24.12.2026 tarihinde bu kurumdan kendi fotoğraflarını aynı haberde ad ve bağlantıyla yayımlama izni aldığını teyit etti."
+    kosul: "Yalnız kurumun kendi fotoğrafı, aynı haber, kurum adı ve kaynak sayfasına bağlantı. Ajans ve üçüncü taraflar kapsam dışı."
+    kontrol_tarihi: 2026-12-24
+
+  - ad: Türkiye Hentbol Federasyonu
+    alan: thf.org.tr
+    izin: true
+    haber_gorseli: true
+    yeniden_kullanim: ayni_haber
+    dayanak: "Site sahibi 24.12.2026 tarihinde bu kurumdan kendi fotoğraflarını aynı haberde ad ve bağlantıyla yayımlama izni aldığını teyit etti."
+    kosul: "Yalnız kurumun kendi fotoğrafı, aynı haber, kurum adı ve kaynak sayfasına bağlantı. Ajans ve üçüncü taraflar kapsam dışı."
+    kontrol_tarihi: 2026-12-24

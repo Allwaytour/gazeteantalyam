@@ -24,6 +24,23 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install -q requests pyyaml feedparser pillow imagehash lxml
+      - name: Resmî spor sayfalarını salt okunur incele
+        if: contains(github.event.head_commit.message, '[spor-tara]')
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import spor_kaynak as s
+          import re
+          for i,u in enumerate(["https://www.galatasaray.org/haber/voleybol/erkek-voleybol/on-hotels-alanya-bld-3-2-galatasaray-mades-mobilya/61557","https://www.alanyaspor.org.tr/Haber/galatasaray--corendon-alanyasporumuz-1-1","https://www.galatasaray.org/haber/futbol/galatasaray-1-1-corendon-alanyaspor/61675","https://www.kepez-bld.gov.tr//news_12812_kepezspor-uc-puani-uc-golle-aldi","https://www.tff.org/default.aspx?ftxtID=52234&pageID=1294","https://www.tbf.org.tr/haber/turkiye-basketbol-2-ligi-nde-11-hafta-geride-kaldi-2026-12-20","https://tbf.org.tr/ligler/tb2l-2026-2027/haber/turkiye-basketbol-2-ligi-nde-11-hafta-geride-kaldi-2026-12-20","https://tvf.org.tr/icerik/sms-grup-efeler-liginde-9hafta-sona-erdi-1"]):
+              try:
+                  doc=s.sayfa(u)
+                  tarih,metin,k=s.oku(doc,u)
+                  print("SAYFA",i,tarih,len(metin),len(k),"TARİH",re.findall(r"\b(?:\d{1,2}[ ./-](?:[Aa]ralık|\d{2})[ ./-]2026|2026-12-\d{2})\b",metin)[:3])
+                  for src,a,*_ in [v for v in k if not s.kf.ISTENMEYEN_GORSEL.search(v[0]) and re.search(r"galatasaray|alanya|kepez|basketbol|karatay|disiplin|pizza|efeler",s.duz(v[1]))][:5]:
+                      print("KARE",i,src[:160],a[:105])
+                  print("OG",i,doc.xpath('//meta[@property="og:image"]/@content')[:1])
+              except Exception as e:
+                  print("HATA",i,type(e).__name__,str(e)[:85])
+          PY
       - run: python tasarim/test_gorsel.py -v
       - run: python tasarim/test_gorsel_editor.py -v
       - run: python tasarim/gorsel_yuz_haber.py
