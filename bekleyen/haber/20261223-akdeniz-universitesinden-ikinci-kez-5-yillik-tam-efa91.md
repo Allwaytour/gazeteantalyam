@@ -45,7 +45,7 @@ kaynak_url: https://www.akdenizgercek.com.tr/antalya/akdeniz-universitesinden-5-
 bekleme:
   ilk: '2026-12-23T11:39:14+03:00'
   deneme: 2
-  sonraki: '2026-12-24T00:24:30+03:00'
+  sonraki: '2026-12-24T01:15:42+03:00'
   brief:
     ana_konu: Akdeniz Universitesi'nin 5 yillik tam akreditasyon belgesi almasi
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - universite binasi
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798014306
 ---
 Akdeniz Üniversitesi, Yükseköğretim Kalite Kurulu tarafından yürütülen Kurumsal Akreditasyon Programı kapsamında ikinci kez 5 yıllık tam akreditasyon elde etti. Üniversitenin yeni döneme ilişkin Kurumsal Akreditasyon Belgesi, düzenlenen törenle Rektör Prof. Dr. Özlenen Özkan'a takdim edildi. Yükseköğretim Kurulu Başkanı Prof. Dr. Erol Özvar ve Yükseköğretim Kalite Kurulu Başkanı Prof. Dr. Ümit Kocabıçak'ın katılımıyla gerçekleştirilen süreç sonucunda alınan belge, 31 Temmuz 2031 tarihine kadar geçerliliğini koruyacak.

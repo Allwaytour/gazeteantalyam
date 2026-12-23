@@ -2,8 +2,6 @@
 title: Aliye Coşar'dan elektrik tarifesi uyarısı
 date: '2026-12-23T11:38:00+03:00'
 ozet: Elektrik tarifesinde devlet desteği sınırının düşürülmesini eleştiren YENİ Parti Antalya Milletvekili Aliye Coşar, bölgesel iklim koşullarının dikkate alınması çağrısında bulundu.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -17,24 +15,32 @@ gorsel_sinif: elektrik
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Yakın plan bir elektrik sayacı kadranı.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Haberin konusu olan elektrik tüketimi ve sayaçlarla doğrudan ilgili, net ve açıklayıcı bir görsel.'
+  surum: b2
   konu_imza: 890687aaeb0e
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
-  kurum: k5
-  kapak_surum: c8
+  gorsel_url: /images/haber-gorsel/a561b97715e50ffa.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Haberin konusu olan elektrik tüketimi ve sayaçlarla doğrudan ilgili, net ve açıklayıcı bir görsel.
+    tarih: '2026-12-24T00:32:16+03:00'
+  hat: b2
+  arama_surum: antalya-4
+  durum: onaylandi
+  kurum: k6
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -42,29 +48,9 @@ otomatik: true
 yz: true
 kaynak: Habere Güven
 kaynak_url: https://www.habereguven.com/aliye-cosardan-elektrik-tarifesi-uyarisi-antalya-adana-ve-mersinde-kac-hane-devlet-destegini-kaybedecek
-bekleme:
-  ilk: '2026-12-23T12:12:36+03:00'
-  deneme: 2
-  sonraki: '2026-12-24T00:12:36+03:00'
-  brief:
-    ana_konu: Elektrik tarifesi ve tüketim sınırlarına yönelik tartışmalar.
-    olmasi_gereken:
-    - elektrik saati veya faturası
-    varliklar:
-    - ad: TBMM
-      tur: kurum
-    kacinilacaklar:
-    - özel kişi yüzleri
-    sorgular_en:
-    - electricity meter
-    - electricity bill
-    sorgular_tr:
-    - elektrik saati
-    - elektrik faturası
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1798015080
+gorsel: /images/haber-gorsel/a561b97715e50ffa.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 YENİ Parti Antalya Milletvekili Aliye Coşar, devlet destekli elektrik tarifesinden yararlanma sınırının 1 Ocak 2027 tarihinden itibaren yıllık 4 bin kilovatsaatten 3 bin kilovatsaate düşürülmesini Meclis gündemine taşıdı. Düzenlemenin vatandaşların ekonomik koşullarını ve bölgesel iklim farklılıklarını göz ardı ettiğini belirten Coşar, konuyu yazılı soru önergesiyle Enerji ve Tabii Kaynaklar Bakanlığına iletti.
 

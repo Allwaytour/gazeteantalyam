@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T04:16:48+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-14T04:46:48+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6971,105 +6958,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-24T00:30:24+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 2,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1,
+    "commons": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-21T21:06:01+03:00",
-   "baslik": "Alanya'da baba ile oğul arasında bıçaklı kavga",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/tartistigi-oglunu-bacagindan-bicaklayan-baba-araniyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-alanyada-baba-ile-ogul-arasinda-bicakli-kavga-dedfe.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-21T21:06:52+03:00",
-   "baslik": "Antalya Gazeteciler Cemiyeti'nden gazeteciye yönelik tehdide sert tepki",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalya-gazeteciler-cemiyeti-gazetecinin-tehdit-edilmesini-kinadi-119558301",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "baslik: metin Türkçe karaktersiz"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261221-antalya-gazeteciler-cemiyetinden-gazeteciye-yonelik-tehdide-b5daf.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-21T21:07:03+03:00",
-   "baslik": "Sağlık Bakanlığı 8 bin 939 işçi alımı için hazırlıklarını sürdürüyor",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/saglik-bakanligi-8-bin-939-isci-alacak-basvurular-ne-zaman-baslayacak",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261221-saglik-bakanligi-8-bin-939-isci-alimi-icin-hazirliklarini-8ee7c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "44bf6794754622ea",
-    "puan": 8,
-    "gerekce": "İş başvurusu ve dijital süreç (İŞKUR) ile doğrudan ilgili. Brief'teki bilgisayar ekranı/başvuru formu beklentisini karşılıyor.",
-    "gorunen": "Bilgisayar klavyesi üzerinde 'APPLY ONLINE' yazılı bir buton ve imleç.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-21T21:07:34+03:00",
-   "baslik": "Antalya'da COP31 zirvesinin ekonomik etkileri değerlendirildi",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/cop31in-ardindan-4-zirvenin-turizme-esnafa-ve-ekonomiye-yansimalari-degerlendirildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-antalyada-cop31-zirvesinin-ekonomik-etkileri-degerlendirildi-9a6aa.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-21T21:08:29+03:00",
-   "baslik": "Antalya-Isparta yolunda duyarlı sürücülerden Türk bayrağı hassasiyeti",
-   "dosya": "20261221-antalya-isparta-yolunda-duyarli-suruculerden-turk-bayragi-98d74.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:37)"
-  },
-  {
-   "tarih": "2026-12-21T21:08:29+03:00",
-   "baslik": "Antalya'da muhtardan belediyelere çocukların beslenmesi için sandviç çağrısı",
-   "dosya": "20261221-antalyada-muhtardan-belediyelere-cocuklarin-beslenmesi-icin-8ffed.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 03:03)"
-  },
   {
    "tarih": "2026-12-21T21:08:29+03:00",
    "baslik": "Antalyasporlu futbolculardan minik taraftara doğum günü sürprizi",
@@ -12184,6 +12091,54 @@
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T00:30:42+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T00:30:42+03:00",
+   "baslik": "Akdeniz Üniversitesi'nden ikinci kez 5 yıllık tam akreditasyon",
+   "dosya": "20261223-akdeniz-universitesinden-ikinci-kez-5-yillik-tam-efa91.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T00:30:42+03:00",
+   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
+   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T00:30:42+03:00",
+   "baslik": "Aliye Coşar'dan elektrik tarifesi uyarısı",
+   "dosya": "20261223-aliye-cosardan-elektrik-tarifesi-uyarisi-1b762.md",
+   "deneme": 3,
+   "sonuc": "seçildi (8/10, pixabay)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-24T00:30:42+03:00",
+   "baslik": "Antalya 24,6 milyon ziyaretçiyle dünya turizm sıralamasında zirveye yerleşti",
+   "dosya": "20261223-antalya-24-6-milyon-ziyaretciyle-dunya-turizm-siralamasinda-196ea.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T00:30:42+03:00",
+   "baslik": "Antalya'da 16 ilçede planlı elektrik kesintisi uygulanacak",
+   "dosya": "20261223-antalyada-16-ilcede-planli-elektrik-kesintisi-uygulanacak-51a29.md",
+   "deneme": 1,
+   "sonuc": "seçildi (8/10, commons)",
+   "durum": "yayinlandi"
   }
  ]
 }
