@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T02:16:39+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-14T02:46:46+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6965,103 +6952,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-23T22:38:40+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-21T18:39:20+03:00",
-   "baslik": "Kemer'deki baba cinayeti davasında akıl sağlığı raporu yenilenecek",
-   "kaynak": "Cumhuriyet",
-   "kaynak_url": "https://www.cumhuriyet.com.tr/turkiye/antalya-daki-baba-cinayetinde-yeni-gelisme-akil-sagligi-raporu-yenilenecek-2566942",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: u → un",
-     "metin: \n\n → \n\\"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261221-kemerdeki-baba-cinayeti-davasinda-akil-sagligi-raporu-4b865.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "fff64e5d8c62c2ac",
-    "puan": 7,
-    "gerekce": "Mahkeme salonunu net şekilde gösteriyor, ancak Amerikan tarzı detaylar barındırıyor.",
-    "gorunen": "Ahşap mobilyalı boş bir mahkeme salonu içi",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-21T18:41:01+03:00",
-   "baslik": "Manavgat'ta katı atık ücreti kararı: Boş evlerin borçları siliniyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/manavgat/kati-atik-ucretinde-yeni-karar-manavgatta-bos-evlerin-borcu-tarih-mi-oluyor/391919",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-manavgatta-kati-atik-ucreti-karari-bos-evlerin-borclari-623ca.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-21T18:42:26+03:00",
-   "baslik": "Antalyaspor'da mali kriz: Oyuncuların geleceği belirsiz",
-   "dosya": "20261221-antalyasporda-mali-kriz-oyuncularin-gelecegi-belirsiz-d5458.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-21T18:42:26+03:00",
-   "baslik": "Gazeteci İbrahim Okumamış'ın aracına mermi ve tehdit notu bırakıldı",
-   "dosya": "20261221-gazeteci-ibrahim-okumamisin-aracina-mermi-ve-tehdit-notu-882ec.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:37)"
-  },
-  {
-   "tarih": "2026-12-21T18:42:26+03:00",
-   "baslik": "Kemer Merkez İlkokulu'nda düzenlenen kermes renkli görüntülere sahne oldu",
-   "dosya": "20261221-kemer-merkez-ilkokulunda-duzenlenen-kermes-renkli-294c0.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:35)"
-  },
-  {
-   "tarih": "2026-12-21T18:42:26+03:00",
-   "baslik": "Kemer'de düzenlenen okul kermesine katılan Başkan Topaloğlu öğrencilerle buluştu",
-   "dosya": "20261221-kemerde-duzenlenen-okul-kermesine-katilan-baskan-topaloglu-b2d01.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:37)"
-  },
-  {
-   "tarih": "2026-12-21T18:42:26+03:00",
-   "baslik": "Kumluca Adliyesi yeni statüsüyle ağır ceza merkezi haline geldi",
-   "dosya": "20261221-kumluca-adliyesi-yeni-statusuyle-agir-ceza-merkezi-haline-f16d9.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:03)"
-  },
-  {
-   "tarih": "2026-12-21T18:42:26+03:00",
-   "baslik": "Kumluca Adliyesi'nde Ağır Ceza Mahkemesi kurulması kararlaştırıldı",
-   "dosya": "20261221-kumluca-adliyesinde-agir-ceza-mahkemesi-kurulmasi-ba7a6.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:36)"
-  },
   {
    "tarih": "2026-12-21T19:05:54+03:00",
    "baslik": "Antalya'da düzenlenen Bitlis kültür gecesinde yöresel değerler yaşatıldı",
@@ -12212,6 +12118,95 @@
    "dosya": "20261223-antalyada-tarim-sektorunun-sorunlari-ve-beklentileri-ele-1e489.md",
    "deneme": 2,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-23T22:38:59+03:00",
+   "baslik": "Konyaaltı'nda kanala düşen minibüsün sürücüsü 2.62 promil alkollü çıktı",
+   "kaynak": "Son Dakika",
+   "kaynak_url": "https://www.sondakika.com/guncel/haber-antalya-da-minibus-kanala-dustu-surucusu-2-62-20555640/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-konyaaltinda-kanala-dusen-minibusun-surucusu-2-62-promil-7cafa.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-23T22:39:35+03:00",
+   "baslik": "Kepez Belediyespor, hentbolcu Ecem Birben Antalyalı'yı kadrosuna kattı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/kepez-belediyespordan-alkislanacak-transfer-bir-annenin-yarim-kalan-hayali-antalyada-gercege-donustu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "spot: metin Türkçe karaktersiz",
+     "kaynak karşılaştırması: rakam",
+     "kaynak karşılaştırması: tarih"
+    ],
+    "degisiklikler": [
+     "baslik:  → ,"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261223-kepez-belediyespor-hentbolcu-ecem-birben-antalyaliyi-d4db3.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-23T22:39:54+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-23T22:39:54+03:00",
+   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
+   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-23T22:39:54+03:00",
+   "baslik": "Antalya 24,6 milyon ziyaretçiyle dünya turizm sıralamasında zirveye yerleşti",
+   "dosya": "20261223-antalya-24-6-milyon-ziyaretciyle-dunya-turizm-siralamasinda-196ea.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-23T22:39:54+03:00",
+   "baslik": "Antalya'da Batmanlılar Taziye Evi ve Semt Konağı hizmete açıldı",
+   "dosya": "20261223-antalyada-batmanlilar-taziye-evi-ve-semt-konagi-hizmete-4afc4.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-23T22:39:54+03:00",
+   "baslik": "Antalya'da çocuk koordinasyon kurulu toplandı",
+   "dosya": "20261223-antalyada-cocuk-koordinasyon-kurulu-toplandi-f3481.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-23T22:39:54+03:00",
+   "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
+   "dosya": "20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "durum": "hata; 45 dakika sonra yeniden"
   }
  ]
