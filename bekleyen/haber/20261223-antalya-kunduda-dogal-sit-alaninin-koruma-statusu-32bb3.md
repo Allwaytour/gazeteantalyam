@@ -42,7 +42,7 @@ kaynak_url: https://www.yenialanya.com/antalya-kunduda-sit-alani-statusu-degisti
 bekleme:
   ilk: '2026-12-23T16:40:30+03:00'
   deneme: 1
-  sonraki: '2026-12-23T22:40:30+03:00'
+  sonraki: '2026-12-23T23:54:45+03:00'
   brief:
     ana_konu: Antalya Kundu bölgesindeki doğal sit alanının statü değişikliği
     olmasi_gereken:
@@ -61,7 +61,7 @@ bekleme:
     - Antalya sahil
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798031700
 ---
 Antalya'nın önemli turizm merkezlerinden Kundu'da yer alan doğal sit alanının koruma statüsü yeniden belirlendi. Resmi Gazete'nin ilgili sayısında yayımlanan karara göre, Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Tabiat Varlıklarını Koruma Genel Müdürlüğü tarafından yapılan düzenlemeyle bölge yeniden tescil edildi.
