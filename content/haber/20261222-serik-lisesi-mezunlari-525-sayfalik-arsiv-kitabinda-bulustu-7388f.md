@@ -2,8 +2,6 @@
 title: Serik Lisesi mezunları 525 sayfalık arşiv kitabında buluştu
 date: '2026-12-22T19:58:42+03:00'
 ozet: Serik Lisesi'nin köklü geçmişini ve mezunlarını bir araya getiren özel bir çalışma kitaplaştırıldı. Okul yönetimi, eserin genişletilmesi için mezunlara çağrıda bulundu.
-gorsel: /images/kategori/egitim.png
-gorsel_kredi: ''
 kategoriler:
 - Eğitim
 ilceler:
@@ -15,24 +13,31 @@ gorsel_sinif: kitap
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Açık bir kitap üzerinde gözlük.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Okuma, araştırma ve kitap temasına uygun, haberin içeriğiyle doğrudan bağlantılı bir görsel.'
+  surum: b2
   konu_imza: 9d043255c383
-  gorsel_url: /images/kategori/egitim.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/670b4b366872edf2.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Okuma, araştırma ve kitap temasına uygun, haberin içeriğiyle doğrudan bağlantılı bir görsel.
+    tarih: '2026-12-23T10:08:05+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,28 +45,9 @@ otomatik: true
 yz: true
 kaynak: Serik Postası Gazetesi
 kaynak_url: https://serikpostasi.com/haber/serik-lisesinin-mezunlari-525-sayfalik-kitapta-bulustu-9530
-bekleme:
-  ilk: '2026-12-22T22:06:44+03:00'
-  deneme: 2
-  sonraki: '2026-12-23T10:06:44+03:00'
-  brief:
-    ana_konu: Serik Lisesi'nin mezunlarını ve tarihini anlatan 525 sayfalık kitap çalışması.
-    olmasi_gereken:
-    - kitap
-    varliklar:
-    - ad: Serik Lisesi
-      tur: kurum
-    kacinilacaklar: []
-    sorgular_en:
-    - open book
-    - school archive book
-    sorgular_tr:
-    - kitap
-    - okul arşivi
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797958722
+gorsel: /images/haber-gorsel/670b4b366872edf2.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 30%
 ---
 Antalya'nın Serik ilçesinde eğitim tarihine ışık tutan önemli bir çalışma hayata geçirildi. Serik Lisesi'nin geçmişten günümüze uzanan hafızasını korumak amacıyla hazırlanan 'Serik Lisesi ve Mezunları' adlı kitap, 525 sayfalık içeriğiyle okuyucuyla buluştu. Eserde, okulda görev yapmış idareciler ve öğretmenlerin yanı sıra, mezunların isimleri, fotoğrafları ve okulun sosyal, sportif faaliyetlerine dair belgeler yer alıyor.
 
