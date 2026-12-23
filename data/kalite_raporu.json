@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-13T20:16:22+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-13T20:46:21+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6960,106 +6945,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 1
+  },
+  {
+   "tarih": "2026-12-23T16:38:10+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 5
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-21T12:34:05+03:00",
-   "baslik": "Sur Yapı mağdurlarından Büşra Özdemir'e kentsel dönüşüm çağrısı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/turel-doneminde-baslayan-sur-yapi-icin-magdurlardan-ak-partili-ozdemire-9-yil-sonra-cagri/391887",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261221-sur-yapi-magdurlarindan-busra-ozdemire-kentsel-donusum-b9aa9.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "b9fd6aee56c6b3e9",
-    "puan": 7,
-    "gerekce": "Modern konut mimarisini ve site içi yerleşimi temsil eden yakın plan bir yapı detayı sunuyor.",
-    "gorunen": "Beyaz modern apartmanların balkonlu cephe detayları",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-21T12:35:16+03:00",
-   "baslik": "Şehit annesine yazdığı notla gündem olan doktora teşekkür plaketi",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/sehit-annesinin-hasta-kaydina-yazdigi-notla-gundem-olan-doktora-plaket-119557941",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-sehit-annesine-yazdigi-notla-gundem-olan-doktora-tesekkur-3e5d5.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-21T12:35:31+03:00",
-   "baslik": "Kumluca Adliyesi'nde Ağır Ceza Mahkemesi kurulması kararlaştırıldı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/baro-talep-etti-bakanlik-kabul-etti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261221-kumluca-adliyesinde-agir-ceza-mahkemesi-kurulmasi-ba7a6.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-21T12:36:41+03:00",
-   "baslik": "Antalyaspor'da mali kriz: Oyuncuların geleceği belirsiz",
-   "dosya": "20261221-antalyasporda-mali-kriz-oyuncularin-gelecegi-belirsiz-d5458.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:32)"
-  },
-  {
-   "tarih": "2026-12-21T12:45:44+03:00",
-   "baslik": "Ziraat Türkiye Kupası 5. tur maçlarının hakemleri açıklandı",
-   "kaynak": "Hürriyet",
-   "kaynak_url": "https://www.hurriyet.com.tr/sporarena/ziraat-turkiye-kupasi-5-tur-maclarinin-hakemleri-belli-oldu-43421589",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: yarin → yarın",
-     "metin: basari → başarı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261221-ziraat-turkiye-kupasi-5-tur-maclarinin-hakemleri-aciklandi-d6fc4.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "5bc37df8b164bb5c",
-    "puan": 8,
-    "gerekce": "Futbol hakemi ve saha ortamını net şekilde gösteriyor, haberle doğrudan uyumlu.",
-    "gorunen": "Stadyumda elinde sarı bayrakla duran futbol yan hakemi ve tribündeki seyirciler.",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-21T12:46:46+03:00",
    "baslik": "Turizm sektörü ve akademisyenler Antalya buluşmasında bir araya geldi",
@@ -12397,6 +12298,68 @@
    "gorsel": {
     "sonuc": "eşiği (7) geçen uygun görsel yok"
    }
+  },
+  {
+   "tarih": "2026-12-23T16:39:17+03:00",
+   "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-otobusculerinden-takograf-zorunlulugu-icin-girisim/392074",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-23T16:40:20+03:00",
+   "baslik": "Antalya Kundu'da doğal sit alanının koruma statüsü değiştirildi",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/antalya-kunduda-sit-alani-statusu-degisti-yeni-imar-donemi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261223-antalya-kunduda-dogal-sit-alaninin-koruma-statusu-32bb3.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 12 column 7 (char 254)"
+   }
+  },
+  {
+   "tarih": "2026-12-23T16:40:41+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:40)"
+  },
+  {
+   "tarih": "2026-12-23T16:40:41+03:00",
+   "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
+   "dosya": "20261223-alanya-muteahhitlerinden-belediyeye-ziyaret-5f969.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:10)"
+  },
+  {
+   "tarih": "2026-12-23T16:40:41+03:00",
+   "baslik": "Antalya sağlık çalışanları futbol turnuvasında final heyecanı yaşanacak",
+   "dosya": "20261223-antalya-saglik-calisanlari-futbol-turnuvasinda-final-c4d09.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 20:10)"
   }
  ]
 }

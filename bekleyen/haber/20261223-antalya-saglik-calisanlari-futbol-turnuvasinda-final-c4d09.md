@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/spor/antalya-il-saglik-mudurlugu-futbol-turnuvasinda-final-heyecani/392058
 bekleme:
   ilk: '2026-12-23T14:10:33+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T16:10:33+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T20:10:33+03:00'
   brief:
     ana_konu: Sağlık çalışanlarının futbol turnuvası final maçı
     olmasi_gereken:

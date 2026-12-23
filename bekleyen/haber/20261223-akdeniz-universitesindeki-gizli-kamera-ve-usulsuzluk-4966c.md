@@ -42,8 +42,8 @@ kaynak: Antalya3T
 kaynak_url: https://www.antalyabihaber.com/universitedeki-gizli-kamera-sorusturmasinda-dikkat-ceken-baglanti
 bekleme:
   ilk: '2026-12-23T14:40:25+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T16:40:25+03:00'
+  deneme: 1
+  sonraki: '2026-12-23T20:40:25+03:00'
   brief:
     ana_konu: Akdeniz Üniversitesindeki disiplin soruşturması ve usulsüzlük iddiaları
     olmasi_gereken:
