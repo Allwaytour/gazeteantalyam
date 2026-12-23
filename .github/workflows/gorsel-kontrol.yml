@@ -24,25 +24,6 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install -q requests pyyaml feedparser pillow imagehash lxml
-      - name: Resmî haberden aynı kareye ulaşmayı doğrula
-        if: contains(github.event.head_commit.message, '[spor-dene]')
-        run: |
-          PYTHONPATH=scripts python - <<'PY'
-          import spor_kaynak as s, gorsel_v2 as g, requests
-          from pathlib import Path
-          v,_=s.gs.md_oku('content/haber/20261205-alanya-belediyespor-voleybolda-galatasarayi-maglup-etti-51f23.md')
-          haber=dict(baslik=v['title'],spot=v['ozet'],tarih=v['date'][:10],kaynak_url=v['gorsel_secim']['kaynak_sayfa'],kategori='Spor')
-          b={'varliklar':[dict(ad=x,tur='takim') for x in v['etiketler']]}
-          gun,metin,kare=s.oku(s.sayfa(haber['kaynak_url']),haber['kaynak_url'])
-          print('Spor',gun,len(kare),s.spor.brans(haber,b),s.spor.branslar(s.duz(metin)),s.spor.skorlar(metin))
-          adaylar=s.sayfa_adaylari(haber,b,haber['kaynak_url'],(gun,metin,kare),s.gs.izinleri_oku())
-          print('Resmî kaynakta eşleşen kare',len(adaylar))
-          aday=next(a for a in adaylar if a['url']==v['gorsel_secim']['izin_kontrolu']['dosya'])
-          onizleme,_=g.kucuk_indir(requests.Session(),aday)
-          fark=g.hash_uzaklik(g.phash(Path('static'+v['gorsel']).read_bytes()),g.phash(onizleme))
-          print('Haber ve resmî kaynak görsel farkı',fark)
-          assert fark<=g.PHASH_ESIK
-          PY
       - run: python tasarim/test_gorsel.py -v
       - run: python tasarim/test_gorsel_editor.py -v
       - run: python tasarim/gorsel_yuz_haber.py

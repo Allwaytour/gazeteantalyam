@@ -187,6 +187,9 @@ def denetle(hb, brief, a, p):
         if yil and yil != str(hb.get("tarih"))[:4]:
             return "spor fotoğrafının yılı farklı"
         metin = duz(f"{hb.get('baslik','')} {hb.get('spot','')}")
+        if ((re.search(r"\b(?:efeler ligi|erkek)\b", metin) and re.search(r"\b(?:kadin|kiz)\w*", gorunen))
+                or (re.search(r"\b(?:sultanlar ligi|kadin)\b", metin) and re.search(r"\berkek\w*", gorunen))):
+            return "takım kategorisiyle çelişen görüntü açıklaması"
         if set(KULUP.findall(gorunen)) - set(KULUP.findall(metin)):
             return "görünen takım haberde yok"
         if (p.get("donem") != "guncel" or p.get("spor_uyum") is not True

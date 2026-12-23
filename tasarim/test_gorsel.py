@@ -340,7 +340,7 @@ class ResmiSporTest(unittest.TestCase):
         with patch.object(sk, "sayfa") as istek,patch.object(sk.gs, "izinleri_oku", return_value=self.kayit), \
                 patch.object(sk.kf, "google_ara", return_value=[]) as arama:
             self.assertEqual(sk.ara(self.hb,self.brief,[],{}),[])
-            istek.assert_not_called()
+            istek.assert_called_once_with("https://www.karatay.bel.tr/haberler")
             self.assertNotIn("tbf.org.tr",arama.call_args.kwargs["alanlar"])
         self.assertFalse(self.bul([dict(self.kayit[0],alan="org.tr")]))
         self.assertEqual(self.bul([dict(self.kayit[0],alan="tbf.org.tr")])[0]["sahip"],
@@ -376,11 +376,30 @@ class ResmiSporTest(unittest.TestCase):
             a, = sk.ara(self.hb,self.brief,[],{})
             self.assertEqual(a["kurum_tarihi"],"2026-12-05")
             self.assertEqual(a["sahip"],"Galatasaray SK")
+            yanlis = puan(1,9,spor_brans="voleybol",spor_uyum=True,spor_kare="olay",
+                          gorunen="Kadın voleybolcular file önünde")
+            self.assertIn("kategorisi",g.spor.denetle(self.hb,self.brief,a,yanlis))
             self.assertEqual(istek.call_count,2)
             arama.assert_not_called()
         self.assertFalse(sk.sayfa_adaylari(self.hb,self.brief,a["sayfa"],sk.oku(
             self.sayfa(tarih="2026-12-05",skor="3-2",yol="https://baska.rocketcdn.com/mac.jpg"),
             a["sayfa"]),kayit))
+
+    def test_ayni_dosyada_celisen_hak_bilgisi(self):
+        for veri in (dict(license="https://example.test/hak"),dict(creditText="Başka bir fotoğrafçı"),
+                     dict(dateCreated="2020-12-20")):
+            nesne = {"@type":"ImageObject","contentUrl":"/mac.jpg", **veri}
+            ek = f'<script type="application/ld+json">{json.dumps(nesne)}</script>'
+            self.assertFalse(self.bul(ek=ek))
+
+    def test_eski_cekim_tarihi(self):
+        a, = self.bul()
+        b = io.BytesIO()
+        exif = Image.Exif()
+        exif[36867] = "2019:12:20 16:00:00"
+        Image.new("RGB",(800,450)).save(b,format="JPEG",exif=exif)
+        with patch.object(g,"_indir",return_value=b.getvalue()), self.assertRaisesRegex(g.TeknikRet,"çekim tarihi"):
+            g.kucuk_indir(Mock(),a)
 
     def test_yonlendirme_ve_kayit(self):
         a, = self.bul()

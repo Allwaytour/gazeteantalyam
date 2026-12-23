@@ -644,6 +644,20 @@ def _incele(veri, tam, resmi_spor=False):
 def kucuk_indir(oturum, a):
     if a.get("spor_izin"):
         veri = _indir(oturum, a["url"], dogrudan=True)
+        # Bazı kulüpler güncel haberde eski bir arşiv karesini yeniden kullanıyor.
+        from PIL import Image
+        with Image.open(io.BytesIO(veri)) as resim:
+            ust = resim.getexif()
+            tarih = ust.get(36867) or (ust.get_ifd(34665) or {}).get(36867)
+            if tarih:
+                try:
+                    cekim = datetime.strptime(str(tarih)[:10], "%Y:%m:%d").date()
+                    yayin = datetime.fromisoformat(a["kurum_tarihi"]).date()
+                except (ValueError, TypeError):
+                    raise TeknikRet("fotoğrafın çekim tarihi belirsiz")
+                if not 0 <= (yayin - cekim).days <= 4:
+                    raise TeknikRet("çekim tarihi kurum haberiyle uyuşmuyor")
+                a["cekim_yili"] = str(cekim.year)
     elif a["kaynak"] == "kurum":
         with open(a["yerel"], "rb") as f:
             veri = f.read()

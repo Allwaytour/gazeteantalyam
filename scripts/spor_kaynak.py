@@ -113,8 +113,8 @@ def oku(kok, url):
                     tarihler.append(o.get("datePublished"))
                 if o.get("@type") == "ImageObject":
                     k = o.get("contentUrl") or o.get("url")
-                    kareler.append((k, o.get("caption") or o.get("description"), o.get("license"),
-                                    o.get("dateCreated"), o.get("creditText") or ""))
+                    kareler.append((k, o.get("caption") or o.get("description") or "", o.get("license"),
+                                    o.get("dateCreated"), o.get("creditText") or o.get("copyrightHolder") or ""))
         except (ValueError, RecursionError):
             continue
     if len(kok.xpath('//meta[@property="og:image"]')) == 1:
@@ -128,7 +128,7 @@ def oku(kok, url):
                 alt = (alt + " " + altyazi).strip()
         kareler.append((im.get("data-src") or im.get("src"), alt, None, "", ""))
     tarihler += kok.xpath('//*[@itemprop="datePublished"]/@datetime | //article//time[1]/@datetime')
-    if not any(tarihler):
+    if not any(gun(t) for t in tarihler):
         tarihler += kok.xpath('//time/@datetime | //*[contains(@class,"tarih") or contains(@class,"date")]/text()')[:1]
     yayinlar = {gun(t) for t in tarihler if gun(t)}
     tarih = yayinlar.pop() if len(yayinlar) == 1 else ""
@@ -137,11 +137,15 @@ def oku(kok, url):
     metin = " ".join((kok.xpath("//article") or kok.xpath("//main") or [kok])[0].itertext())
     adaylar = []
     for dosya, alt, lisans, cekim, kredi in kareler:
-        if not (isinstance(dosya, str) and dosya and isinstance(alt, str) and 5 <= len(alt.strip()) <= 450):
+        if not isinstance(dosya, str) or not dosya:
             continue
+        if isinstance(kredi, dict):
+            kredi = kredi.get("name") or "?"
         if not isinstance(kredi, str) or len(kredi) > 160 or (cekim and not gun(cekim)):
-            continue
-        adaylar.append((urljoin(url, dosya), " ".join(alt.split()), lisans, gun(cekim), kredi))
+            lisans, kredi = "belirsiz", ""
+        # Altyazısı bulunmayan ImageObject bile bir lisans kısıtı taşıyabilir.
+        alt = " ".join(alt.split()) if isinstance(alt, str) else ""
+        adaylar.append((urljoin(url, dosya), alt, lisans, gun(cekim), kredi))
     return tarih, " ".join(metin.split()), adaylar
 
 
@@ -171,7 +175,8 @@ def sayfa_adaylari(hb, brief, url, veri, izinler):
     if not takimlar or any(not gecer(spor.takim_metni(ad), konu) for ad in takimlar):
         return []
     dal = spor.brans(hb, brief)
-    if spor.branslar(konu) - {dal} and dal not in spor.branslar(konu):
+    dallar = spor.branslar(konu)
+    if dallar and dal not in dallar:
         return []
     ana = f"{hb.get('baslik','')} {hb.get('spot','')}"
     skor = spor.skorlar(ana)
@@ -185,12 +190,14 @@ def sayfa_adaylari(hb, brief, url, veri, izinler):
     # Daha kısıtlayıcı lisansı, arşiv notunu veya ajans adını kaybetme.
     adaylar = []
     for foto, alt, lisans, cekim, kredi in kareler:
-        if not alan(foto) or alan(foto) not in (alan(url), CDN.get(alan(url))):
+        if not 5 <= len(alt) <= 450 or not alan(foto) or alan(foto) not in (alan(url), CDN.get(alan(url))):
             continue
         if kf.ISTENMEYEN_GORSEL.search(urlsplit(foto).path) or "noimg" in foto.lower():
             continue
         ayni = [k for k in kareler if k[0] == foto]
         if any(k[2] and k[2] != CC0 for k in ayni):
+            continue
+        if any(k[4] and duz(k[4]) != duz(kurum) for k in ayni):
             continue
         if any(k[3] and (not 0 <= (date.fromisoformat(tarih)-date.fromisoformat(k[3])).days <= 4
                          or abs((date.fromisoformat(str(hb['tarih'])[:10])-date.fromisoformat(k[3])).days) > 4)
@@ -207,7 +214,7 @@ def sayfa_adaylari(hb, brief, url, veri, izinler):
         a = dict(kaynak="kurum", id="kurum:"+foto, url=foto, kucuk=foto, orijinal=foto,
                  sayfa=url, kurum_tarihi=tarih, foto_alt=alt, aciklama=alt, sorgu="resmî spor haberi",
                  spor_izin=True, sahip=kurum, lisans=izin[0], lisans_kaniti=izin[1], kosul=izin[2],
-                 fotografci=kredi, cekim_yili=cekim[:4])
+                 fotografci="", cekim_yili=cekim[:4])
         if spor.olay_kaniti(hb, brief, a):
             adaylar.append(a)
     return adaylar
