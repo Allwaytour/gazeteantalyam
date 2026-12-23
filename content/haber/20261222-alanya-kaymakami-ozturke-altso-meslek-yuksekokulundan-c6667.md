@@ -2,8 +2,6 @@
 title: Alanya Kaymakamı Öztürk'e ALTSO Meslek Yüksekokulu'ndan ziyaret
 date: '2026-12-22T17:16:00+03:00'
 ozet: ALTSO Meslek Yüksekokulu yönetimi, Alanya Kaymakamı Şakir Öner Öztürk'ü makamında ziyaret ederek eğitim faaliyetleri hakkında bilgi verdi.
-gorsel: /images/kategori/egitim.png
-gorsel_kredi: ''
 kategoriler:
 - Eğitim
 ilceler:
@@ -17,24 +15,31 @@ gorsel_sinif: okul
 onem: 2
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: gercek
 gorsel_secim:
-  tur: kategori
+  tur: gercek
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Bir konferans salonunda bir araya gelmiş kalabalık bir grup insan.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 10/10: Haberin konusu olan kurum ziyaretini ve resmi görüşme ortamını doğrudan yansıtmaktadır.'
+  surum: b2
   konu_imza: 11441293b7c7
-  gorsel_url: /images/kategori/egitim.png
-  kontrol: {}
+  gorsel_url: /images/kurum/1d7426abc573f77f.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 10
+    esik: 7
+    gerekce: Haberin konusu olan kurum ziyaretini ve resmi görüşme ortamını doğrudan yansıtmaktadır.
+    tarih: '2026-12-23T05:38:03+03:00'
+  hat: b2
+  durum: onaylandi
   kurum: k5
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -42,35 +47,9 @@ otomatik: true
 yz: true
 kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/altso-myodan-alanya-kaymakami-ozturke-ziyaret
-bekleme:
-  ilk: '2026-12-22T17:37:14+03:00'
-  deneme: 2
-  sonraki: '2026-12-23T05:37:14+03:00'
-  brief:
-    ana_konu: ALTSO Meslek Yüksekokulu yönetiminin Alanya Kaymakamı Şakir Öner Öztürk'ü ziyaret etmesi.
-    olmasi_gereken:
-    - makam odası
-    - toplantı masası
-    - resmi görüşme ortamı
-    varliklar:
-    - ad: Alanya Kaymakamlığı
-      tur: kurum
-    - ad: Şakir Öner Öztürk
-      tur: kisi
-    kacinilacaklar:
-    - sokak
-    - açık alan
-    - eğlence ortamı
-    sorgular_en:
-    - district governor office meeting Turkey
-    - official institutional visit office
-    sorgular_tr:
-    - Alanya Kaymakamlığı
-    - makam odası görüşme
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1797948960
+gorsel: /images/kurum/1d7426abc573f77f.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Alanya Alaaddin Keykubat Üniversitesi ALTSO Meslek Yüksekokulu yönetimi, ilçe protokolüne yönelik temasları kapsamında Alanya Kaymakamı Şakir Öner Öztürk'ü ziyaret etti. Gerçekleştirilen görüşmede yüksekokulun yürüttüğü eğitim faaliyetleri, akademik çalışmalar ve idari süreçler ele alındı.
 

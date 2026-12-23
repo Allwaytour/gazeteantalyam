@@ -1,65 +1,5 @@
 [
  {
-  "tarih": "2026-12-19T13:29:25+03:00",
-  "haber": "20261219-antalyada-doktor-kardesin-sehit-annesine-yazdigi-not-5d8bf.md",
-  "baslik": "Antalya'da doktor kardeşin şehit annesine yazdığı not duygulandırdı",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "aday_sayisi": 10,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "abeaf4bebc8b9475",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalya-turizmini-ilgilendiren-)"
-   },
-   {
-    "id": "e453bdd9ff2d7d55",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261206-antalyada-hava-bugun-cok-bulutl)"
-   },
-   {
-    "id": "33be8e68da3e3a32",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-kemerdeki-bes-yildizli-otelin-a)"
-   },
-   {
-    "id": "060bd51eaaa2f18b",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-cop31-sureci-surerken)"
-   },
-   {
-    "id": "4499c16acdff3b9c",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-cop31-sureci-surerken)"
-   },
-   {
-    "id": "1acadf9fd2be950c",
-    "puan": 6,
-    "neden": "puan 6 < 7"
-   },
-   {
-    "id": "5b0ff9742e1d9c1b",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (istanbul)"
-   },
-   {
-    "id": "5128112befd160ad",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (istanbul)"
-   },
-   {
-    "id": "c4ce3c853c128ec0",
-    "puan": 3,
-    "neden": "puan 3 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (istanbul)"
-   },
-   {
-    "id": "9e61d16f5a8128df",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (istanbul, eminonu, galata, halic)"
-   }
-  ]
- },
- {
   "tarih": "2026-12-19T13:59:09+03:00",
   "haber": "20261219-milli-aticilardan-avrupa-sampiyonlar-liginde-gumus-madalya-6656c.md",
   "baslik": "Milli atıcılardan Avrupa Şampiyonlar Ligi'nde gümüş madalya",
@@ -33106,6 +33046,73 @@
     "id": "373b16c27e43fb9d",
     "puan": null,
     "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g86214fad375be98090293e130617d76ca364"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-23T05:37:31+03:00",
+  "haber": "20261222-alanya-kaymakami-ozturke-altso-meslek-yuksekokulundan-c6667.md",
+  "baslik": "Alanya Kaymakamı Öztürk'e ALTSO Meslek Yüksekokulu'ndan ziyaret",
+  "sonuc": "seçildi (10/10, kurum)",
+  "aday_sayisi": 11,
+  "secilen": {
+   "id": "347979ecc2959b75",
+   "puan": 10,
+   "gerekce": "Haberin konusu olan kurum ziyaretini ve resmi görüşme ortamını doğrudan yansıtmaktadır.",
+   "gorunen": "Bir konferans salonunda bir araya gelmiş kalabalık bir grup insan.",
+   "taninir_yuz": false,
+   "cekim_yili": ""
+  },
+  "reddedilen": [
+   {
+    "id": "02d0a36cf8b15445",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
+   },
+   {
+    "id": "8419d4437caf67fe",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
+   },
+   {
+    "id": "c35142c2c880c242",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261121-kemer-belediyesindeki-80-milyon)"
+   },
+   {
+    "id": "373b16c27e43fb9d",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
+   },
+   {
+    "id": "5b372a109abdf63c",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261122-antalya-asya-tohumculuk-kongres)"
+   },
+   {
+    "id": "f03eac2cc21412e1",
+    "puan": 1,
+    "neden": "puan 1 < 7; kesin ret: yabanci_polis"
+   },
+   {
+    "id": "c4b41f83db9ff716",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (singapore, singapur)"
+   },
+   {
+    "id": "ac0cbb393901305c",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: yabanci_kurum, yabanci_bayrak; kesin ret: baska_sehir (berlin)"
+   },
+   {
+    "id": "285b21f8bd3e0566",
+    "puan": 0,
+    "neden": "puan 0 < 7; kesin ret: yabanci_kurum, yabanci_bayrak; kesin ret: baska_sehir (berlin)"
+   },
+   {
+    "id": "398ef5dfbbd680e5",
+    "puan": 1,
+    "neden": "puan 1 < 7"
    }
   ]
  }
