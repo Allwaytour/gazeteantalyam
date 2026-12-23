@@ -43,7 +43,7 @@ kaynak_url: https://www.antalyabihaber.com/universitedeki-gizli-kamera-sorusturm
 bekleme:
   ilk: '2026-12-23T14:40:25+03:00'
   deneme: 1
-  sonraki: '2026-12-24T02:24:30+03:00'
+  sonraki: '2026-12-24T03:16:23+03:00'
   brief:
     ana_konu: Akdeniz Üniversitesindeki disiplin soruşturması ve usulsüzlük iddiaları
     olmasi_gereken:
