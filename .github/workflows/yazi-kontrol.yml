@@ -7,6 +7,7 @@ on:
       - "scripts/kalite.py"
       - "scripts/yazim.py"
       - "tasarim/yazi*.py"
+      - "tasarim/yazi_ornekleri.md"
       - ".github/workflows/yazi-kontrol.yml"
 permissions:
   contents: read
@@ -28,7 +29,7 @@ jobs:
       - name: Editör ve yayın sınamaları
         run: |
           python tasarim/test_gorsel_editor.py -v
-          if test -f tasarim/yazi_test.py; then python tasarim/yazi_test.py -v; fi
+          python tasarim/yazi_test.py -v
       - name: Arşiv örneklemi
         run: python tasarim/yazi_orneklem.py
       - name: Kaynak sayfaları ile sınırlı karşılaştırma

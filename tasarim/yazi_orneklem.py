@@ -47,6 +47,7 @@ def incele(veriler):
     tekrarlanan = Counter()
     uyari = Counter()
     duzenlenen = Counter()
+    sonra = Counter()
     for ad, v, metin in veriler:
         a = temiz(v, metin)
         t = a["baslik"]+"\n"+a["spot"]+"\n"+metin
@@ -60,7 +61,8 @@ def incele(veriler):
             tekrarlanan[" ".join(hd.duz(x).split()[-4:])] += 1
         say = hd.dil(t)
         say += hd.bicim(a)
-        _, duzen = hd.iyilestir(a)
+        taslak, duzen = hd.iyilestir(a)
+        sonra.update(set(hd.bicim(taslak)+hd.dil("\n".join(taslak.values()))))
         duzenlenen.update(duzen)
         uyari.update(set(say))
         if say:
@@ -74,6 +76,7 @@ def incele(veriler):
     print("Gözlemler",dict(genel))
     print("Dil uyarıları",dict(uyari))
     print("Uygulanan düzeltmeler (kopyada)",dict(duzenlenen))
+    print("Kopyada kalan dil uyarıları",dict(sonra))
     print("Yinelenen sonlar",[i for i in tekrarlanan.most_common(15) if i[1]>1])
     print("Yayıncı dağılımı",Counter(urlsplit(v.get("kaynak_url","")).hostname for _,v,_ in veriler).most_common(22))
 
