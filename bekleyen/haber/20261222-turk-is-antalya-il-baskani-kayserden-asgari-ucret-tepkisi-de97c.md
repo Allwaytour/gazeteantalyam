@@ -42,8 +42,8 @@ kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/turk-is-antalyadan-36-bin-521-tllik-asgari-ucrete-itiraz
 bekleme:
   ilk: '2026-12-22T22:37:37+03:00'
-  deneme: 1
-  sonraki: '2026-12-23T04:37:37+03:00'
+  deneme: 2
+  sonraki: '2026-12-23T10:37:37+03:00'
   brief:
     ana_konu: TÜRK-İŞ Antalya İl Başkanı'nın asgari ücret açıklaması
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - sendika binası
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797966540
 ---
 Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan tarafından 2027 yılı için açıklanan 36 bin 521 TL'lik asgari ücret, Türk-İş Antalya İl Başkanlığı tarafından eleştirildi. Türk-İş Genel Başkanı Ergün Atalay'ın tutumuna destek veren Antalya İl Başkanı Abdullah Kayser, belirlenen rakamın yüksek enflasyon ve hayat pahalılığı karşısında yetersiz kaldığını vurguladı.

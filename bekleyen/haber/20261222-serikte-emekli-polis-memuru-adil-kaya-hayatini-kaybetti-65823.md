@@ -41,8 +41,8 @@ kaynak: Serik Postası Gazetesi
 kaynak_url: https://serikpostasi.com/haber/serikli-emekli-polis-adil-kaya-vefat-etti-9532
 bekleme:
   ilk: '2026-12-22T22:37:51+03:00'
-  deneme: 1
-  sonraki: '2026-12-23T04:37:51+03:00'
+  deneme: 2
+  sonraki: '2026-12-23T10:37:51+03:00'
   brief:
     ana_konu: Emekli polis memuru Adil Kaya'nın vefatı sonrası cenaze töreni duyurusu.
     olmasi_gereken:
@@ -62,7 +62,7 @@ bekleme:
     - mezarlık kapısı
     tarihi_haber: false
     hassas: true
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797959571
 ---
 Serik İlçe Emniyet Müdürlüğü'nden emekli olan polis memuru Adil Kaya'nın vefatı, ailesini ve sevenlerini yasa boğdu. Müteahhit Hasan Fural'ın kayınpederi olan Kaya'nın kaybı, ilçede üzüntüyle karşılandı.

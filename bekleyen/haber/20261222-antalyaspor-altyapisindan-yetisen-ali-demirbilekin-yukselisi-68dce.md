@@ -43,8 +43,8 @@ kaynak: İşçi Haber
 kaynak_url: https://www.iscihaber.net/gundem/ali-demirbilek-kimdir-ve-hangi-takimlarda-oynadi/292805
 bekleme:
   ilk: '2026-12-22T22:37:17+03:00'
-  deneme: 1
-  sonraki: '2026-12-23T04:37:17+03:00'
+  deneme: 2
+  sonraki: '2026-12-23T10:37:17+03:00'
   brief:
     ana_konu: Genç futbolcu Ali Demirbilek'in kariyer gelişimi
     olmasi_gereken:
