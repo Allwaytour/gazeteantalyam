@@ -68,7 +68,7 @@ SADE = (
     (r"\bgözler önüne serdiğini\b", "gösterdiğini"),
     (r"\bgözler önüne serdi\b", "gösterdi"),
     (r"\bgözler önüne seriyor\b", "gösteriyor"),
-    (r"\bgün boyunca renkli görüntülere sahne olacak\b", "gün sürecek"),
+    (r"(?<=\d )gün boyunca renkli görüntülere sahne olacak\b", "gün sürecek"),
 )
 KALIP2 = re.compile(r"\b(?:kiyasiya mucadele(?:lere|ye)? sahne ol\w*|gozler onune ser\w*|buyuk bir heyecanla"
                     r"|yuzleri guldur\w*|onemli basarilara imza at\w*|tarihi anlara sahne ol\w*"

@@ -68,6 +68,25 @@ class YazimTest(unittest.TestCase):
         for farkli in (iki.replace("Mustafa","Ahmet"),iki.replace("50.500","51.500"),iki+" Öneri kabul edildi."):
             self.assertNotEqual(hd.oneri_imza(bir),hd.oneri_imza(farkli))
 
+    def test_tutuklama_talebi_karar_degildir(self):
+        k = "Şüpheli tutuklama talebiyle mahkemeye sevk edildi."
+        a = {"baslik": "Şüpheli tutuklandı"}
+        for kaynak in (k, k+" Şüpheli tutuklanmadı.", "Şüphelinin tutuklanması istendi."):
+            self.assertIn("tutuklama talebi karar gibi yazılmış",hd.denetle(a,kaynak))
+        self.assertFalse(hd.durum({"metin": k}, k))
+        for karar in ("Şüpheli tutuklandı.", "Mahkeme tutuklama talebini kabul etti.",
+                      "Şüphelinin tutuklanmasına karar verildi."):
+            self.assertFalse(hd.durum(a, k+" "+karar), karar)
+
+    def test_ucret_teklifinin_tutari_korunsa_da_sonucu_degismez(self):
+        k = "Asgari ücret 28 bin 75 TL oldu. Vekil, asgari ücretin 50 bin 500 lira olmasını istedi."
+        for f in ("baslik", "spot", "metin"):
+            a = {f:"Asgari ücret 50.500 TL olarak belirlendi."}
+            self.assertIn("asgari ücret önerisi karar gibi yazılmış", hd.denetle(a,k))
+            self.assertFalse(hd.durum(a, k+" Komisyon toplandı. Asgari ücret 50 bin 500 lira oldu."))
+        self.assertFalse(hd.durum({"baslik":"Asgari ücret 28.075 lira oldu"}, k))
+        self.assertFalse(hd.durum({"baslik":"Vekil asgari ücret için 50.500 TL önerdi"}, k))
+
     def test_bulten(self):
         self.assertIn("tutuklama",hd.konu_notu({"baslik":"Asayiş", "kategori":"Asayiş"},""))
         self.assertIn("ölçü birimi",hd.konu_notu({"baslik":"Alanya'da domates","kategori":"Ekonomi"},""))

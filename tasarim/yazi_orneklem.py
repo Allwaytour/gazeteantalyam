@@ -1,5 +1,6 @@
 """Son 100 yazı üzerinde tekrarlanabilen dil taraması. Model çağrısı yok.
 
+--guncel seçeneği ikinci çalışma kopyasından yalnızca haber verilerini okur.
 --kaynak seçeneği arşivde kayıtlı, bilinen yayıncılardan sınırlı örnek alır.
 Metinleri diske veya günlüğe yazmaz. Erişilemeyen kaynakları başarı saymaz.
 """
@@ -156,6 +157,11 @@ def karsilastir(veriler):
 
 if __name__=="__main__":
     veriler=haberler()
+    if "--guncel" in sys.argv:
+        arsiv = {ad for ad, _, _ in veriler}
+        veriler = haberler(Path("guncel"))
+        yeni = {ad for ad, _, _ in veriler}
+        print("Ortak haber dosyası", len(arsiv & yeni), "Toplam farklı haber dosyası", len(arsiv | yeni))
     assert len(veriler)==100
     if "--kaynak" in sys.argv:
         karsilastir(veriler)

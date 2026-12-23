@@ -132,6 +132,41 @@ def dil(metin):
         sorun.append("tekrarlanan cümle")
     return sorun
 
+# Eşleşen rakam tek başına bir teklifin yürürlüğe girdiğini göstermez.
+# Yalnız açık yüklemleri ve aynı tutara bağlı ifadeleri karşılaştır.
+TALEP = re.compile(r"\b(?:tutuklama (?:istem|taleb|talep)\w*|tutuklanma\w* (?:isten\w+|talep edil\w+))\b")
+TUTUKLAMA = re.compile(r"\b(?:tutuklandi(?:lar)?|tutuklanma\w* karar verildi|tutuklama karari verildi)\b")
+KARAR_KANITI = re.compile(
+    r"\b(?:tutuklandi(?:lar|g\w*)?|tutuklanmis\w*|tutuklanarak|tutuklanan|"
+    r"tutuklama karari (?:ver\w+|cik\w+)|tutuklanma\w* karar ver\w+|"
+    r"tutuklama (?:taleb|istem)\w* kabul (?:edil|ett)\w*|tutuklu yargilan\w*)\b")
+UCRET = rf"(?<!\w)({N})\s*(?:tl|lira|türk lirası|₺)(?!\w)"
+ONERI_TUTARI = re.compile(
+    UCRET + r"(?:['’](?:ye|ya))?\s+(?:olmalı\w*|olmasını istedi|olması gerek\w*|"
+    r"öner\w+|teklif etti|talep etti|çıkarılmasını istedi|olmasını talep etti)\b")
+KESIN_TUTAR = re.compile(
+    UCRET + r"(?:\s+olarak)?\s+(?:oldu|belirlendi|açıklandı|kararlaştırıldı|kesinleşti)\b")
+
+
+def durum(alanlar, kaynak):
+    sorun = []
+    k = duz(kaynak)
+    if TALEP.search(k) and not KARAR_KANITI.search(k):
+        if any(TUTUKLAMA.search(duz(alanlar.get(f, ""))) for f in ("baslik","spot","metin")):
+            sorun.append("tutuklama talebi karar gibi yazılmış")
+    if "asgari ucret" in k:
+        s = normal(kaynak)
+        onerilen = set(ONERI_TUTARI.findall(s)) - set(KESIN_TUTAR.findall(s))
+        if onerilen:
+            for f in ("baslik","spot","metin"):
+                cumleler = re.split(r"[.!?]\s+|\n+", normal(alanlar.get(f, "")))
+                if any("asgari ücret" in c and onerilen.intersection(KESIN_TUTAR.findall(c))
+                       for c in cumleler):
+                    sorun.append("asgari ücret önerisi karar gibi yazılmış")
+                    break
+    return sorun
+
+
 def denetle(alanlar, kaynak, ilce="", esler=None):
     metin = "\n".join(alanlar.get(k, "") for k in ("baslik", "spot", "metin"))
     sorun = dil(metin)
@@ -140,6 +175,7 @@ def denetle(alanlar, kaynak, ilce="", esler=None):
     sorun.extend(atif(alanlar,kaynak))
     if not kaynak.strip():
         return sorun + ["kaynak yok"]
+    sorun.extend(durum(alanlar, kaynak))
     k, m = normal(kaynak), normal(metin)
     if birimler(m)-birimler(k):
         sorun.append("sayı ile birimi kaynakta birlikte bulunamadı")

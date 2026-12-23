@@ -35,6 +35,19 @@ jobs:
       - name: Kaynak sayfaları ile sınırlı karşılaştırma
         if: contains(github.event.head_commit.message, '[kaynak-testi]')
         run: python tasarim/yazi_orneklem.py --kaynak
+      - uses: actions/checkout@v4
+        if: contains(github.event.head_commit.message, '[guncel-testi]')
+        with:
+          ref: main
+          path: guncel
+          persist-credentials: false
+          sparse-checkout: content/haber
+      - name: Ana daldaki en yeni 100 haberi kopyada tara
+        if: contains(github.event.head_commit.message, '[guncel-testi]')
+        run: |
+          git -C guncel rev-parse HEAD
+          python tasarim/yazi_orneklem.py --guncel
+          git -C guncel diff --exit-code --stat -- content/haber
       - name: Yayın dosyaları korunmalı
         if: always()
         run: |

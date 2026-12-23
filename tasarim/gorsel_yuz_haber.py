@@ -14,10 +14,10 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import gorsel_v2 as g
 import haber_denetim as hd
 
-def haberler():
+def haberler(root=ROOT):
     aday = []
     son = ""
-    for yol in sorted((ROOT / "content/haber").glob("20*.md"), reverse=True):
+    for yol in sorted((root / "content/haber").glob("20*.md"), reverse=True):
         if len(aday)>=100 and son != yol.name[:8]:
             break
         _, bas, metin = yol.read_text(encoding="utf-8-sig").split("---", 2)
