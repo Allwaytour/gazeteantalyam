@@ -43,8 +43,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/egitim-is-antalyadan-9-bin-uyeyi-ilgilendiren-yatirim-hizmet-icin-yeni-bina/392021
 bekleme:
   ilk: '2026-12-22T22:36:59+03:00'
-  deneme: 1
-  sonraki: '2026-12-23T04:36:59+03:00'
+  deneme: 2
+  sonraki: '2026-12-23T10:36:59+03:00'
   brief:
     ana_konu: Eğitim-İş Antalya Şubesi'nin yeni hizmet binası alımı
     olmasi_gereken:

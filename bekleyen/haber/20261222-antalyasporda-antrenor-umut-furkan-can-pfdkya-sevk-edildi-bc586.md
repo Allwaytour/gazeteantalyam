@@ -43,8 +43,8 @@ kaynak: kayserihaber.com
 kaynak_url: https://www.kayserihaber.com/tff-kayserispor-boluspor-maci-pfdk
 bekleme:
   ilk: '2026-12-22T22:07:01+03:00'
-  deneme: 1
-  sonraki: '2026-12-23T04:07:01+03:00'
+  deneme: 2
+  sonraki: '2026-12-23T10:07:01+03:00'
   brief:
     ana_konu: Antalyaspor antrenörünün disiplin kuruluna sevki
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - stadyum
     tarihi_haber: false
     hassas: true
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: adayların hepsi elendi (tekrar/indirme)
   kaynak_ts: 1797949500
 ---
 Türkiye Futbol Federasyonu (TFF), Trendyol 1. Lig'in 19. haftasında oynanan maçların ardından Profesyonel Futbol Disiplin Kurulu (PFDK) sevklerini duyurdu. Yapılan açıklamada, ligde mücadele eden çeşitli kulüplerin yanı sıra teknik ekipler ve idareciler hakkında da disiplin işlemleri başlatıldığı belirtildi.
