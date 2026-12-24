@@ -274925,9 +274925,6 @@
     "once": {
      "url": "/images/haber-gorsel/d09f93f374e2c8ed.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Taksi esnafının taleplerini konu alan haber için trafikteki taksileri ve araçları başarıyla temsil ediyor.",
      "gorunen": "Şehir içi caddede park halindeki otomobiller ve taksi",
@@ -277478,7 +277475,7 @@
   },
   "20261223-alanyanin-deprem-riskinde-zemin-tehlikesi-vurgusu-ba864.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T13:53:36+03:00",
+   "tarih": "2026-12-24T14:02:22+03:00",
    "baslik": "Alanya'nın deprem riskinde zemin tehlikesi vurgusu",
    "durum": "bekliyor",
    "metin": {},
@@ -277496,17 +277493,207 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Deprem ve zemin riskini anlatan haber için doğrudan zemin etüdü veya diri fay haritası yerine genel şantiye görseli kullanılmış.",
-     "gorunen": "Şantiye alanında çalışan sarı iş makineleri ve kazı toprakları",
+     "gerekce": "Zemin yapısı ve yapılaşma vurgusuyla genel düzeyde ilişkili bir inşaat/kazı görseli kullanılmış.",
+     "gorunen": "Toprak yapısı ve inşaat alanında çalışan sarı iş makineleri",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Alanya sahil şeridindeki alüvyon zemin yapısı ve deprem riski uzmanlar tarafından değerlendirildi.",
+     "olmasi_gereken": [
+      "şehir silüeti",
+      "sahil şeridi",
+      "zemin yapısı",
+      "jeofizik inceleme alanı"
+     ],
+     "varliklar": [
+      {
+       "ad": "Maden Tetkik ve Arama Genel Müdürlüğü",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Jeofizik Mühendisleri Odası Antalya Şubesi",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Yüksel Karaman",
+       "tur": "kisi"
+      },
+      {
+       "ad": "Alanya",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Antalya",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "yıkılmış bina enkazı",
+      "deprem felaketi cesetleri",
+      "gece yarısı deprem efektleri"
+     ],
+     "sorgular_en": [
+      "Alanya coastline city view",
+      "geological soil survey engineering"
+     ],
+     "sorgular_tr": [
+      "Alanya sahil",
+      "zemin etüdü"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "232a1f67f003ec39",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g013533193b6f13eee88313046ba15bb0f730e49c441cf2dfeacc79bc400d25aaf66d738c773ea642bc80817f6416f580c07547d606311d606190f337bc40b972_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-dertour-2027-yaz-sezonunda-alan)"
+     },
+     {
+      "id": "24aaac90a622a0bf",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ga7b2ca5340dde4597fcb14f089ce71cf2486ddbdb763400ab4252adc661139853b886242115d41eb74e213382221b4de32f98becd7df7c75b56c1eb0a6b77ba5_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261130-alanyadaki-incekum-halk-plajind)"
+     },
+     {
+      "id": "d48eaadeb3794ae1",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g1334b4ffd232080579c796421914391c517b758ff2b73507053525114390ce733c996890f7313374385253dd9ca752d4_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261121-ibradidaki-hastane-projesinde-z)"
+     },
+     {
+      "id": "f9319d7332c9a707",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gd5b65a361def9f696fb1b4b0c8fb3a725405797900aef207d36364d1586f5e58c9851bb06738d7573eb264b32229c74d9230548cd92520c02a83cd00cc091bd0_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261121-alanya-iskelesinde-50-milyon-li)"
+     },
+     {
+      "id": "acdf7cb25bf586cd",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g04d1e8a47aa0c955226977d88f5caaab72034a2eee90ffe2a463df8471a9953aff9b378a5c8cce48f0bbf44c1ef8a2ee7afd38de00e7c36de709250ccddbdc48_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261203-alanyada-turizm-tesisinde-kapas)"
+     },
+     {
+      "id": "c9e6a296be7a56b2",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Genel bir sahil kenti görüntüsü sunuyor ancak Alanya ile doğrudan bağı yok.",
+      "url": "https://pixabay.com/get/gd45cfd5e06bacb15d5a57c82375bb9dcaf3586486bddd84a8e0253e9f2f6da81edbdd47dd5e68d163ad1f9fb810422e070c208447d096291e7ae7af36601a89b_640.jpg",
+      "neden": "puan 4 < 7; kesin ret: baska_sehir (lisbon)"
+     },
+     {
+      "id": "a5d7c124113480b0",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Zemin ve jeoloji ile ilgili ancak haberin deprem ve sahil şeridi vurgusuyla zayıf ilişkili.",
+      "url": "https://pixabay.com/get/gf46e7c89b6230eb74de9b99690a03f5f3b253281e78773afd3c99db0ae3c628c5d0d6c3b2a73e7bb5578f890e323f6ccfdb515623652d4f157f9bc6450685e3e_640.jpg",
+      "neden": "puan 3 < 7"
+     },
+     {
+      "id": "cf4f198cff589cf1",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Jeolojik bir yapı gösterse de Alanya'daki alüvyon zemin ve deprem riski bağlamından uzak.",
+      "url": "https://pixabay.com/get/g57c3e276d44d2244e2273de829ed2b6976b65a1a5e53e6de7721f8031ccc09272179b5a45fe141d2a64a95061320beb8423bfd75b96683d2420d13659ed51059_640.jpg",
+      "neden": "puan 3 < 7"
+     },
+     {
+      "id": "b96dc641f4422489",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Genel jeoloji temalı ancak sahil ve deprem riski haberine doğrudan uymuyor.",
+      "url": "https://pixabay.com/get/g07e11a56e4837fe97af585f842d6fb877f5c6aef1cbc44dd9e4f5f19197d6e97e7afed06b2e29ddbaffb00069282d588f78a0c53c092f300368f3242ba8dc5cd_640.jpg",
+      "neden": "puan 3 < 7"
+     },
+     {
+      "id": "169c8843ed397b2d",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Ölçüm belirtse de yabancı ibareler ve yakın plan nesne haberi tam karşılamıyor.",
+      "url": "https://pixabay.com/get/gf5f8ff0cc2a5cbca073030e8e6324ae43ed5634b9336139ae88a7376331fddc5be43839242a85b5dabfb0e5e8e99667a05c1f1b7dda5a9c80dde9fec97ab8e9d_640.jpg",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "77b5b2c2edca9938",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Maden ve taş yapısı olsa da deprem ve sahil temalı haber için yetersiz.",
+      "url": "https://pixabay.com/get/g12798695b3a7a19e77c3fc6f0ba12051ca9bcd87a6ac0dc8443c56b9423201d96f18ddd5ef8c0bb4383a094e39e59d2a_640.jpg",
+      "neden": "puan 3 < 7"
+     },
+     {
+      "id": "19e76f65e2543889",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Sahil şeridini ve kumsal zemin yapısını net bir şekilde gösteriyor.",
+      "url": "https://pixabay.com/get/g618da4ce798ff83065b4dfb730928f7b94248c2bcd673583bf3a83d75362ba0f4dbf515eb0adce20318ac7010b78c590556776ce57c5fc488d135348f8ab0c5a_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "77c785f56e1954e4",
+     "yerel_url": "/images/haber-gorsel/77c785f56e1954e4.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Alanya sahil şeridi ve zemin yapısı haberine uygun genel bir sahil görünümü sunuyor.",
+     "gorunen": "Havadan sahil şeridi, yol ve palmiyeler",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g79d50c5bfc763b913189143d8a9eda471488c1bfb1ddcd5f29405b70053a34cba42d429071c1361a910d7e2b995ab610dc7633162397f6d10e04c95c64cc8450_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/77c785f56e1954e4.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Havadan sahil şeridi, yol ve palmiyeler",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Alanya sahil şeridi ve zemin yapısı haberine uygun genel bir sahil görünümü sunuyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "2f09838b1a97",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Alanya sahil şeridi ve zemin yapısı haberine uygun genel bir sahil görünümü sunuyor.",
+      "tarih": "2026-12-24T14:02:35+03:00"
+     },
+     "kimlik": "77c785f56e1954e4",
+     "phash": "f08f2cc1374db01f",
+     "konum": "50% 50%"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons, pixabay): onaylı dosyalar alınamadı",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   },
   "20261223-alanyada-yilbasi-gala-yemeginde-canli-muzik-ve-ozel-menu-6560c.md": {
    "surum": "t2",
@@ -277743,7 +277930,7 @@
   },
   "20261223-alanyada-tir-dorsesinde-cikan-yangin-korkuttu-5e095.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T13:53:36+03:00",
+   "tarih": "2026-12-24T14:02:22+03:00",
    "baslik": "Alanya'da tır dorsesinde çıkan yangın korkuttu",
    "durum": "bekliyor",
    "metin": {},
@@ -277761,8 +277948,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
-     "gerekce": "Alanya'daki tır yangını haberi için yabancı itfaiye/kaza ekibi ve yabancı standartlara sahip araç kullanıldığı için çelişki ve ihlal içeriyor.",
-     "gorunen": "Orman yolunda tır dorsesini köpükle söndüren itfaiye ekipleri",
+     "gerekce": "Tır yangını haberi için temsili bir görsel seçilmiş ancak itfaiye üniformaları yabancı menşelidir.",
+     "gorunen": "Otoyolda tır dorsesine müdahale eden yabancı kıyafetli itfaiye ekipleri",
      "ihlaller": [
       "yabanci_polis"
      ],
@@ -278530,9 +278717,6 @@
     "once": {
      "url": "/images/haber-gorsel/f788efc91b6b3814.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 9,
      "gerekce": "Cam balkon yönetmeliği haberi için binalardaki cam balkonları doğrudan gösteren çok uygun ve net bir görsel.",
      "gorunen": "Çok katlı bir binanın modern cam balkonlu cephesi",
@@ -278548,17 +278732,17 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-24T13:55:12+03:00",
+  "guncelleme": "2026-12-24T14:02:52+03:00",
   "islenen": 2335,
   "toplu_grup": 407,
-  "tek_tek_grup": 1926,
-  "degisiklik_yok": 2,
-  "gorsel_yenilenen": 795,
+  "tek_tek_grup": 1927,
+  "degisiklik_yok": 1,
+  "gorsel_yenilenen": 796,
   "yayindan_kaldirilacak": 1059,
   "gorsel_korunan": 479,
   "karantina_onerisi": 22,
   "adres_degisen": 457,
-  "bekleyen": 2,
+  "bekleyen": 1,
   "uygulanan": 1
  }
 }
