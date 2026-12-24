@@ -43,7 +43,7 @@ kaynak_url: https://www.aile.gov.tr/antalya/haberler/antalya-il-cocuk-koordinasy
 bekleme:
   ilk: '2026-12-23T20:38:49+03:00'
   deneme: 0
-  sonraki: '2026-12-24T01:24:05+03:00'
+  sonraki: '2026-12-24T03:46:30+03:00'
   brief:
     ana_konu: Antalya İl Çocuk Koordinasyon Kurulu toplantısı
     olmasi_gereken:
