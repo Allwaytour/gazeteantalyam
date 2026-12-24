@@ -45,7 +45,7 @@ kaynak_url: https://www.antalyaekspres.com.tr/antalya-icin-planlama-ajansi-oneri
 bekleme:
   ilk: '2026-12-23T13:09:50+03:00'
   deneme: 2
-  sonraki: '2026-12-24T21:50:18+03:00'
+  sonraki: '2026-12-24T22:51:00+03:00'
   brief:
     ana_konu: Antalya için planlama ajansı kurulması önerisinin basına açıklanması
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - şehir planlama basın açıklaması
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): aday yok'
   kaynak_ts: 1798019580
 ---
 Çevre Mühendisleri Odası Antalya Şubesi eski Başkanı Cem Arüv, Antalya'nın giderek artan sorunlarına çözüm bulunabilmesi amacıyla Antalya Planlama Ajansı kurulması önerisini yeniden dile getirdi. Kentteki kamu kurumları, yerel yönetimler, üniversiteler ve sivil toplum kuruluşlarının birbirinden bağımsız projeler hazırladığını belirten Arüv, bu çalışmaların ortak bir veri tabanı ve koordinasyon mekanizması altında birleştirilmesi gerektiğini vurguladı.
