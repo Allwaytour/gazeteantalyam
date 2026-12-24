@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T23:18:59+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-14T23:48:44+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6945,209 +6932,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-24T20:03:04+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 2,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 10
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-23T15:08:20+03:00",
-   "baslik": "Gazipaşa'da dolum tesisi önünde TIR yangını paniği",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/gazipasa/dolum-tesisi-onunde-tir-alev-aldi-gazipasada-trafik-bir-sure-durdu/392066",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261223-gazipasada-dolum-tesisi-onunde-tir-yangini-panigi-ba041.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "2114d36fc8dccbfd",
-    "puan": 7,
-    "gerekce": "Kara yolunda seyreden tır temasına uygun, dolaylı ve estetik bir anlatım sunuyor.",
-    "gorunen": "Bir otomobilin yan aynasından yansıyan gün batımındaki kara yolu ve tır",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-23T15:08:46+03:00",
-   "baslik": "Kemer'de iki mahalle arasındaki köprü asfaltlandı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/kemer/kemerde-iki-mahalle-arasindaki-koprude-asfalt-calismasi/392065",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261223-kemerde-iki-mahalle-arasindaki-kopru-asfaltlandi-07aea.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "9e20a3901a78f36e",
-    "puan": 8,
-    "gerekce": "Asfalt kaplı köprü yolunu doğrudan temsil ediyor, haberle oldukça uyumlu.",
-    "gorunen": "Sisli havada boş bir köprü yolu ve şerit çizgileri",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-23T15:09:35+03:00",
-   "baslik": "Antalya Gazeteciler Cemiyeti ile fizyoterapi merkezi arasında iş birliği protokolü",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/agcden-fizyoterapi-is-birligi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261223-antalya-gazeteciler-cemiyeti-ile-fizyoterapi-merkezi-4372c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "3ec6d410c5353d24",
-    "puan": 7,
-    "gerekce": "Protokol imza anını ve evrakları açıkça gösteriyor ancak haberde iki erkek ve kurum teması vurguladığı için kısmen eksiktir.",
-    "gorunen": "Ofis masasında oturup evrak imzalayan kadın profesyonel",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-23T15:10:56+03:00",
-   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/ak-parti-antalyada-baskanlik-yarisi-basladi-ak-partili-memis-adayligini-acikladi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: AK → Ak"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-23T15:11:39+03:00",
-   "baslik": "Alanya Ziraat Odası hafta sonu mesai yapacak",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanya-ziraat-odasi-hafta-sonu-da-acik-olacak",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261223-alanya-ziraat-odasi-hafta-sonu-mesai-yapacak-8f657.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-23T15:12:22+03:00",
-   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
-   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:09)"
-  },
-  {
-   "tarih": "2026-12-23T15:12:22+03:00",
-   "baslik": "Muhtardan öğrencilere ücretsiz sandviç projesi çağrısı",
-   "dosya": "20261223-muhtardan-ogrencilere-ucretsiz-sandvic-projesi-cagrisi-ecb6e.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-23T15:38:36+03:00",
-   "baslik": "Alanya'da yılbaşı gala yemeğinde canlı müzik ve özel menü sürprizi",
-   "kaynak": "www.mansetalanya.com",
-   "kaynak_url": "https://www.mansetalanya.com/alanyada-yeni-yila-pinot-sikligi-muzik-lezzet-ve-prosecco-bir-arada",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261223-alanyada-yilbasi-gala-yemeginde-canli-muzik-ve-ozel-menu-6560c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "70cb59533b20df58",
-    "puan": 9,
-    "gerekce": "Yılbaşı gala yemeği konseptini masa düzeni, kadeh ve yılbaşı süsüyle mükemmel yansıtıyor.",
-    "gorunen": "Yılbaşı temalı dekorasyonlu şık sofra ve kadeh",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-23T15:39:44+03:00",
-   "baslik": "Konyaaltı Caddesi'nde iskeledeki işçinin tehlikeli anları kamerada",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyada-yurekleri-agza-getiren-goruntu-metrelerce-yuksekte-telefon-keyfi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261223-konyaalti-caddesinde-iskeledeki-iscinin-tehlikeli-anlari-d7db0.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "4ce9135947711aa5",
-    "puan": 7,
-    "gerekce": "Bina iskelesi ve çalışan işçileri net olarak gösteriyor, habere uygun bir stok görsel.",
-    "gorunen": "Bina iskelesinde çalışan işçiler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-23T15:40:47+03:00",
-   "baslik": "Alanya sahillerinde mikroplastik kirliliği son 10 yılda 65 kat arttı",
-   "kaynak": "Manşet Alanya",
-   "kaynak_url": "https://www.mansetalanya.com/alanya-sahillerinde-mikroplastik-alarmi-kirlilik-65-kat-artti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261223-alanya-sahillerinde-mikroplastik-kirliligi-son-10-yilda-65-6ba46.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "4d3d57b8d6847f1e",
-    "puan": 8,
-    "gerekce": "Sahilde plastik atık olgusunu ve kıyı kirliliğini estetik ve doğrudan bir şekilde yansıtıyor.",
-    "gorunen": "Dalgaların kıyıya vurduğu kumun üzerindeki plastik bardak",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
   {
    "tarih": "2026-12-23T15:43:02+03:00",
    "baslik": "Antalya'da esnaftan banka komisyonu isyanı",
@@ -11407,6 +11207,128 @@
    "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
    "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
    "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T20:03:40+03:00",
+   "baslik": "Alanya'da sarı kodlu sağanak yağış uyarısı verildi",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/yarin-alanyada-okullar-tatil-mi-25-aralik-2026-cuma",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261224-alanyada-sari-kodlu-saganak-yagis-uyarisi-verildi-b6b83.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-24T20:05:08+03:00",
+   "baslik": "Manavgat Devlet Hastanesinin deprem raporu için de inceleme istendi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/manavgat-devlet-hastanesinin-deprem-raporu-da-mi-sahte/392166",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: iddia"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261224-manavgat-devlet-hastanesinin-deprem-raporu-icin-de-inceleme-f7c82.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T20:05:20+03:00",
+   "baslik": "Alanya'daki sağlık çalışanlarının kıyafet standartlarını bakanlık belirleyecek",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyadaki-saglik-calisanlarinin-kiyafet-standartlari-yeniden-belirlenecek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261224-alanyadaki-saglik-calisanlarinin-kiyafet-standartlarini-ca286.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): görüntü puanlaması yapılamadı: RuntimeError"
+   }
+  },
+  {
+   "tarih": "2026-12-24T20:06:41+03:00",
+   "baslik": "Aksu'da TİGEM Boztepe İşletmesi 2 bin 653 dekarda narenciye üretiyor",
+   "kaynak": "Yeni Şafak",
+   "kaynak_url": "https://www.yenisafak.com/galeri/ekonomi/antalya-tigem-boztepe-tarim-isletmesinde-2-bin-653-dekarda-narenciye-uretimi-4885804",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "yeni özel ad"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261224-aksuda-tigem-boztepe-isletmesi-2-bin-653-dekarda-narenciye-1b16d.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T20:06:54+03:00",
+   "baslik": "Antalya 24,6 milyon ziyaretçiyle dünya turizm sıralamasında zirveye yerleşti",
+   "dosya": "20261223-antalya-24-6-milyon-ziyaretciyle-dunya-turizm-siralamasinda-196ea.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T20:06:54+03:00",
+   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
+   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T20:06:54+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T20:06:54+03:00",
+   "baslik": "Antalya'da Batmanlılar Taziye Evi ve Semt Konağı hizmete açıldı",
+   "dosya": "20261223-antalyada-batmanlilar-taziye-evi-ve-semt-konagi-hizmete-4afc4.md",
+   "deneme": 2,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "bekliyor (sonraki deneme 08:11)"
+  },
+  {
+   "tarih": "2026-12-24T20:06:54+03:00",
+   "baslik": "Antalya'da çocuk koordinasyon kurulu toplandı",
+   "dosya": "20261223-antalyada-cocuk-koordinasyon-kurulu-toplandi-f3481.md",
+   "deneme": 2,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "bekliyor (sonraki deneme 08:38)"
+  },
+  {
+   "tarih": "2026-12-24T20:06:54+03:00",
+   "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
+   "dosya": "20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
+   "deneme": 2,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }

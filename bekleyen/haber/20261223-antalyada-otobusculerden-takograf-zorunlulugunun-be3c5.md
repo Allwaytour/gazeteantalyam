@@ -45,7 +45,7 @@ kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-otobusculerinden-ta
 bekleme:
   ilk: '2026-12-23T16:39:47+03:00'
   deneme: 1
-  sonraki: '2026-12-24T19:49:13+03:00'
+  sonraki: '2026-12-24T20:51:54+03:00'
   brief:
     ana_konu: Antalya'da şehir içi toplu taşıma otobüslerinde takograf zorunluluğunun kaldırılması talebi
     olmasi_gereken:
