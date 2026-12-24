@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T17:48:20+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 11
-  },
-  {
    "tarih": "2026-12-14T18:18:10+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6939,184 +6924,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-24T14:32:35+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 4,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 4
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.25,
+   "islenen": 12
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-22T22:37:07+03:00",
-   "baslik": "Antalyaspor altyapısından yetişen Ali Demirbilek'in yükselişi sürüyor",
-   "kaynak": "İşçi Haber",
-   "kaynak_url": "https://www.iscihaber.net/gundem/ali-demirbilek-kimdir-ve-hangi-takimlarda-oynadi/292805",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Ağustos → ağustos",
-     "metin: euro → Euro"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-antalyaspor-altyapisindan-yetisen-ali-demirbilekin-yukselisi-68dce.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T22:37:30+03:00",
-   "baslik": "Türk-İş Antalya İl Başkanı Kayser'den asgari ücret tepkisi",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/turk-is-antalyadan-36-bin-521-tllik-asgari-ucrete-itiraz",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: TÜRK → Türk",
-     "baslik: İŞ → İş",
-     "spot: TÜRK → Türk",
-     "spot: İŞ → İş",
-     "metin: TÜRK → Türk",
-     "metin: İŞ → İş",
-     "metin: TÜRK → Türk",
-     "metin: İŞ → İş",
-     "etiket: TÜRK-İŞ → Türk-İş"
-    ],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-turk-is-antalya-il-baskani-kayserden-asgari-ucret-tepkisi-de97c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T22:37:44+03:00",
-   "baslik": "Serik'te emekli polis memuru Adil Kaya hayatını kaybetti",
-   "kaynak": "Serik Postası Gazetesi",
-   "kaynak_url": "https://serikpostasi.com/haber/serikli-emekli-polis-adil-kaya-vefat-etti-9532",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: , → "
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-serikte-emekli-polis-memuru-adil-kaya-hayatini-kaybetti-65823.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T22:38:01+03:00",
-   "baslik": "Alanya yabancıya konut satışında Türkiye birincisi oldu",
-   "dosya": "20261222-alanya-yabanciya-konut-satisinda-turkiye-birincisi-oldu-47686.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-22T22:38:01+03:00",
-   "baslik": "Antalya'da orman yangınlarıyla mücadele için şeflere kapsamlı eğitim",
-   "dosya": "20261222-antalyada-orman-yanginlariyla-mucadele-icin-seflere-kapsamli-669b7.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:08)"
-  },
-  {
-   "tarih": "2026-12-22T22:38:01+03:00",
-   "baslik": "Antalya'da tarımsal girdi maliyetleri üreticiyi zorluyor",
-   "dosya": "20261222-antalyada-tarimsal-girdi-maliyetleri-ureticiyi-zorluyor-53fc6.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:07)"
-  },
-  {
-   "tarih": "2026-12-22T22:38:01+03:00",
-   "baslik": "Diriöz'den Alanya Diplomasi Platformu'na destek",
-   "dosya": "20261222-diriozden-alanya-diplomasi-platformuna-destek-603a8.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 04:07)"
-  },
-  {
-   "tarih": "2026-12-22T22:38:01+03:00",
-   "baslik": "Kepez'de 30 milyon liralık asfalt yatırımı",
-   "dosya": "20261222-kepezde-30-milyon-liralik-asfalt-yatirimi-3e151.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:07)"
-  },
-  {
-   "tarih": "2026-12-22T22:38:01+03:00",
-   "baslik": "Manavgat'ta minikler huzurevi sakinleriyle yeni yılı kutladı",
-   "dosya": "20261222-manavgatta-minikler-huzurevi-sakinleriyle-yeni-yili-kutladi-68b62.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:08)"
-  },
-  {
-   "tarih": "2026-12-22T23:06:59+03:00",
-   "baslik": "Antalya yolunda kamyon şarampole devrildi: 2 yaralı",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/kamyon-sarampole-devrildi-2-yarali/579713/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: hakimiyetini → hâkimiyetini"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-antalya-yolunda-kamyon-sarampole-devrildi-2-yarali-e4074.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "8502ddef6528a339",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan devrilmiş kamyonu net bir şekilde gösteriyor, brief'e uygun.",
-    "gorunen": "Çimenlik bir alana devrilmiş bir tır.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T23:07:19+03:00",
-   "baslik": "Milletvekili Kılıç'tan kademeli emeklilik ve staj çağrısı",
-   "dosya": "20261222-milletvekili-kilictan-kademeli-emeklilik-ve-staj-cagrisi-59e98.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:39)"
-  },
-  {
-   "tarih": "2026-12-22T23:36:53+03:00",
-   "baslik": "Batman Petrolspor devre arası kampı için Antalya'ya geliyor",
-   "kaynak": "Batman Çağdaş",
-   "kaynak_url": "https://www.batmancagdas.com/petrolspor-antalyada-kampa-giriyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-batman-petrolspor-devre-arasi-kampi-icin-antalyaya-geliyor-1bc6e.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-22T23:39:01+03:00",
    "baslik": "Alanya Kaymakamı Öztürk'e ALTSO Meslek Yüksekokulu'ndan ziyaret",
@@ -11422,6 +11247,202 @@
   },
   {
    "tarih": "2026-12-24T13:36:50+03:00",
+   "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
+   "dosya": "20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T14:33:11+03:00",
+   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/dereye-dusen-murati-arama-calismalarinda-12nci-gun-119561199",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-24T14:33:27+03:00",
+   "baslik": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanyada-sahillere-deniz-tehlikeli-tabelasi-koyuluyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: denize → \"Denize",
+     "metin:  → \""
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261224-alanyada-sahillere-denize-girmek-tehlikelidir-tabelalari-1cadf.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-24T14:34:04+03:00",
+   "baslik": "Antalya OSB Teknopark'ta 7 kategoride başarılı firmalar ödüllendirildi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-osb-teknoparkta-basarili-firmalar-odullendirildi/392134",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261224-antalya-osb-teknoparkta-7-kategoride-basarili-firmalar-bb267.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "c82ee03ed7f9597d",
+    "puan": 7,
+    "gerekce": "Ödül törenini simgeleyen çok sayıda kupa gösterdiği için basında kullanılabilir.",
+    "gorunen": "Masada yan yana dizilmiş çok sayıda metal başarı kupası.",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-24T14:34:30+03:00",
+   "baslik": "Akdeniz Üniversitesi'nde akademik yükseltme töreni düzenlendi",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/akdeniz-universitesi-donuserek-buyuyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Üniversitesinde → Üniversitesi'nde",
+     "metin: Üniversitesinde → Üniversitesi'nde"
+    ],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261224-akdeniz-universitesinde-akademik-yukseltme-toreni-duzenlendi-5647d.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "37b4d30a6d32b09b",
+    "puan": 7,
+    "gerekce": "Tören ve tebrik ortamını başarıyla yansıtıyor, okuru yanıltmıyor.",
+    "gorunen": "Akademik cüppeli mezuniyet töreninde kucaklaşan öğrenciler",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-24T14:34:53+03:00",
+   "baslik": "Alanya'da terk edilmiş araçların kaldırılması için toplantı yapıldı",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-terk-edilmis-araclar-kaldirilacak",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261224-alanyada-terk-edilmis-araclarin-kaldirilmasi-icin-toplanti-62818.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "ba227cbca58040e2",
+    "puan": 8,
+    "gerekce": "Terk edilmiş ve atıl araç konusunu somut ve doğrudan gösteriyor, habere oldukça uygun.",
+    "gorunen": "Orman içinde yapraklar ve yosunlarla kaplanmış terk edilmiş hurda otomobil",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-24T14:36:18+03:00",
+   "baslik": "Gazipaşa'da takla atan otomobilin sürücüsü yaralandı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-takla-atan-otomobilin-surucusu-yaralandi-119561194",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261224-gazipasada-takla-atan-otomobilin-surucusu-yaralandi-380ce.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "5b766793806bcfa1",
+    "puan": 7,
+    "gerekce": "Briefteki takla atan otomobil tanımına uyuyor ancak dikiz aynası efekti içeren bir stok görsel.",
+    "gorunen": "Araba dikiz aynasında yansıyan yol kenarında takla atmış kaza yapmış gümüş renkli bir otomobil.",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-24T14:36:41+03:00",
+   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
+   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T14:36:41+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T14:36:41+03:00",
+   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
+   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T14:36:41+03:00",
+   "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
+   "dosya": "20261223-alanya-muteahhitlerinden-belediyeye-ziyaret-5f969.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T14:36:41+03:00",
+   "baslik": "Alanya Ziraat Odası hafta sonu mesai yapacak",
+   "dosya": "20261223-alanya-ziraat-odasi-hafta-sonu-mesai-yapacak-8f657.md",
+   "deneme": 3,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-24T14:36:41+03:00",
    "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
    "dosya": "20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
    "deneme": 3,
