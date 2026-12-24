@@ -274911,7 +274911,7 @@
   },
   "20261223-antalyada-taksi-esnafindan-mali-cihaz-uygulamasi-icin-sure-c79b6.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T04:50:16+03:00",
+   "tarih": "2026-12-24T06:01:42+03:00",
    "baslik": "Antalya'da taksi esnafından mali cihaz uygulaması için süre talebi",
    "durum": "bekliyor",
    "metin": {},
@@ -274928,12 +274928,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Haber taksi esnafının mali cihaz talebiyle ilgili ancak görsel genel bir sokak ve taksi görüntüsü sunuyor, doğrudan konuyu yansıtmıyor.",
-     "gorunen": "Caddedeki park halindeki siyah otomobil ve arkasında bekleyen taksi.",
+     "puan": 5,
+     "gerekce": "Haber taksi esnafı ile ilgili ancak görselde taksi değil, özel bir otomobil yer alıyor. Konuyla dolaylı bir ilgisi var.",
+     "gorunen": "Trafikte seyir halindeki lüks bir otomobil",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "neden": "puan 5 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -277354,9 +277354,6 @@
     "once": {
      "url": "/images/haber-gorsel/3ec6d410c5353d24.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Protokol imza haberini temsil eden genel bir imza anı fotoğrafı; ancak belirli kişileri veya kurumu göstermiyor.",
      "gorunen": "Masada evrak imzalayan kadın.",
@@ -277381,21 +277378,12 @@
       "spor salonu",
       "futbol sahası"
      ],
-     "sorgular_en": [
-      "signing ceremony protocol",
-      "physiotherapy clinic room"
-     ],
-     "sorgular_tr": [
-      "Antalya Gazeteciler Cemiyeti",
-      "fizyoterapi merkezi"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "fe52796c1a81b5e9",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g89c328dc1a5f16fcbca2ac06f73610f09c21626476944e1c044ad965b6e7c2b625a66dbe98c8642cae33e70fd4d21f7a6ea3577a0c466158fd51b0b885869b85_640.jpg",
@@ -277403,7 +277391,6 @@
      },
      {
       "id": "7292d2eebf08e343",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g70d221e7a41bd7a3fa16a99075390e6b798c047e2eba70b62fb060b61e7786a6d0b58df98682604094291eb1287d99f1_640.jpg",
@@ -277411,7 +277398,6 @@
      },
      {
       "id": "47f4e965ee2be155",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g569972de80ff97c8ed2d43d325ebfe92d556853956e4a5ef65c0748fa6ccae14d27af1677926453237e8f97bf8631043383f78e660df105c14ad335a6b9654b3_640.jpg",
@@ -277419,7 +277405,6 @@
      },
      {
       "id": "53a787146450bc55",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ge6913c1b437fcb4f984f2af1c8281f13eb236456a397aa5b6d26157c17d7d68eefb34daad7e9a19963c7900e2de927f8413cca66e73c802275a00cd6808e5a4b_640.jpg",
@@ -277427,7 +277412,6 @@
      },
      {
       "id": "29942a21e3eef28c",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g42da1768846b8286c6390f76e52da3a0ddeee91ec1b7160d151f08a70cf5832097e31f964acbaf3456eeeee5eab78d6b32b2212453fff124d2b42d369f322a18_640.jpg",
@@ -277435,7 +277419,6 @@
      },
      {
       "id": "92c624adc9ea62d2",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g18690b906be7502d827e17c18723eecba11ec86bab800458c66393491fddf3ba4395a698c26067049032cf6d33ccd4e2a077943b6186999a7ab875a97911e260_640.jpg",
@@ -277443,7 +277426,6 @@
      },
      {
       "id": "a849a3b68a266012",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ge55f82e406ea7b4d0f2dd114dc23e15be59084d56866d08bec083bafb6ee537afb84517f9cc95c6706d32c17a45e5e68c771b301633587b9c03390759f14c593_640.jpg",
@@ -277451,7 +277433,6 @@
      },
      {
       "id": "45ef4aac8fbaec34",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g9b227e1cfe8ad502be3d7e610c73454d3b07ae334d1e71099a60f9485e45283776f24fc631380bd00258f4d874253bb711de67e5342db5b74086070764cafbec_640.jpg",
@@ -277459,7 +277440,6 @@
      },
      {
       "id": "aa145bb433b37c2a",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g942bbd4f1cfefb61b71c15a0c88a09d83b1d962e8ab0093dde5f07a065e285450554e52ff1c4ee687b3097b121278676_640.jpg",
@@ -277467,7 +277447,6 @@
      },
      {
       "id": "a2235db88969b0e1",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Haberin konusu olan fizyoterapi ortamını temsil ediyor ancak imza töreni gibi haberin ana olayını yansıtmıyor.",
       "url": "https://pixabay.com/get/gaf5320c43f2cbc7fde96000028f11dc37572578a4ec9f2ba0afe4b87418d426ffb6e3237489276ef5b25ea8b91d79f3618a77ac08915d14365e5b73b6463d842_640.jpg",
@@ -277475,7 +277454,6 @@
      },
      {
       "id": "46058019729ee1fd",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Haber fizyoterapi ile ilgili, cerrahi müdahale ile ilgisi yok. Konuyla dolaylı bile olsa zayıf bir ilişki.",
       "url": "https://pixabay.com/get/g9262fbe74cb1166d0b4eec2ba785ec036b811fa98aa3088d579820e075ac05f64db87fa7ab4e6f118dccba3a722ccff7_640.jpg",
@@ -277483,15 +277461,11 @@
      },
      {
       "id": "f03eac2cc21412e1",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Haberle hiçbir ilgisi bulunmayan, tamamen alakasız bir görsel.",
       "url": "https://pixabay.com/get/g2a7a0ee4417ba8c12150fcf050d0db4568a5eb061b9b1a4ae95b14c18a325297d2149e04b20702471aa724da8701ec85_640.jpg",
       "neden": "puan 0 < 7"
      }
-    ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -277504,7 +277478,7 @@
   },
   "20261223-alanyanin-deprem-riskinde-zemin-tehlikesi-vurgusu-ba864.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T04:50:16+03:00",
+   "tarih": "2026-12-24T06:01:42+03:00",
    "baslik": "Alanya'nın deprem riskinde zemin tehlikesi vurgusu",
    "durum": "bekliyor",
    "metin": {},
@@ -277522,14 +277496,14 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Zemin tehlikesi ve yapılaşma vurgusunu destekleyen genel bir inşaat ve kazı sahası fotoğrafı.",
-     "gorunen": "Şantiye alanında çalışan iş makineleri ve kazı çalışması.",
+     "gerekce": "Haber deprem riski ve zemin yapısı ile ilgili. İnşaat görseli konuyla dolaylı ilgili, deprem gerçeğini doğrudan yansıtmıyor.",
+     "gorunen": "İnşaat alanında çalışan iş makineleri",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "geçici kaynak sorunu (commons): görüntü puanlaması yapılamadı: ReadTimeout",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -277565,7 +277539,7 @@
   },
   "20261223-alanyada-velilerden-grip-ve-devamsizlik-artisi-icin-aciklama-7b858.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T04:50:16+03:00",
+   "tarih": "2026-12-24T06:01:42+03:00",
    "baslik": "Alanya'da velilerden grip ve devamsızlık artışı için açıklama talebi",
    "durum": "bekliyor",
    "metin": {},
@@ -277583,10 +277557,10 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Grip ve solunum yolu enfeksiyonları haberini temsil eden genel bir sağlık personeli görseli.",
-     "gorunen": "Koruyucu gözlük ve maske takmış sağlık çalışanı.",
+     "gerekce": "Haber grip ve devamsızlık ile ilgili. Sağlık çalışanı görseli konuyla dolaylı ilgili, Alanya'daki durumu yansıtmıyor.",
+     "gorunen": "Maskeli ve koruyucu gözlüklü bir sağlık çalışanı",
      "ihlaller": [],
-     "taninir_yuz": false,
+     "taninir_yuz": true,
      "neden": "puan 5 < 7"
     }
    },
@@ -277597,7 +277571,7 @@
   },
   "20261223-alanyada-universite-ve-platform-arasinda-dil-egitimi-is-2e81a.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T04:50:16+03:00",
+   "tarih": "2026-12-24T06:01:42+03:00",
    "baslik": "Alanya'da üniversite ve platform arasında dil eğitimi iş birliği",
    "durum": "bekliyor",
    "metin": {},
@@ -277615,10 +277589,10 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
-     "gerekce": "Dil eğitimi iş birliği haberine uygun olarak sınıfta ders çalışan öğrencileri gösteren genel bir eğitim görseli.",
-     "gorunen": "Sınıfta ders çalışıp kitap okuyan üniversite öğrencileri.",
+     "gerekce": "Haber dil eğitimi iş birliği ile ilgili. Eğitim ortamını yansıtan genel bir görsel, ancak haberdeki kurumları veya kişileri içermiyor.",
+     "gorunen": "Bir masada ders çalışan üç genç",
      "ihlaller": [],
-     "taninir_yuz": false,
+     "taninir_yuz": true,
      "neden": "puan 6 < 7"
     }
    },
@@ -277629,7 +277603,7 @@
   },
   "20261223-alanyada-tir-dorsesinde-cikan-yangin-korkuttu-5e095.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T04:50:16+03:00",
+   "tarih": "2026-12-24T06:01:42+03:00",
    "baslik": "Alanya'da tır dorsesinde çıkan yangın korkuttu",
    "durum": "bekliyor",
    "metin": {},
@@ -277646,12 +277620,14 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Fotoğraf tır yangınını genel olarak gösterse de, Alanya'daki olaya ait olmayıp yabancı bir stok görselidir.",
-     "gorunen": "Ormanlık alandaki bir tır dorsesine müdahale eden itfaiye ekipleri.",
-     "ihlaller": [],
+     "puan": 2,
+     "gerekce": "Haber Alanya'da geçiyor ancak görseldeki itfaiye üniformaları ve araçlar yabancı. Olayla çelişen bir görsel.",
+     "gorunen": "Yabancı itfaiye ekiplerinin müdahale ettiği tır yangını",
+     "ihlaller": [
+      "yabanci_polis"
+     ],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "neden": "puan 2 < 7; kesin ret: yabanci_polis"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -278189,7 +278165,7 @@
   },
   "20261223-aliye-cosardan-elektrik-tarifesi-uyarisi-1b762.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T04:50:16+03:00",
+   "tarih": "2026-12-24T06:01:42+03:00",
    "baslik": "Aliye Coşar'dan elektrik tarifesi uyarısı",
    "durum": "bekliyor",
    "metin": {},
@@ -278206,32 +278182,215 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Elektrik tarifesi uyarısı haberi için sayaç görseli kullanılmış ancak milletvekiline veya konunun özeline dair detay içermiyor.",
-     "gorunen": "Yakın plan elektrik sayacı.",
+     "puan": 6,
+     "gerekce": "Haber elektrik tarifesi ile ilgili, sayaç görseli konuyla ilgili ancak stok görsel niteliğinde ve haberin öznesi olan kişiyi içermiyor.",
+     "gorunen": "Yakın plan bir elektrik sayacı",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "neden": "puan 6 < 7"
+    },
+    "brief": {
+     "ana_konu": "Milletvekili Aliye Coşar, elektrik tarifesindeki devlet desteği sınırının düşürülmesine tepki gösterdi.",
+     "olmasi_gereken": [
+      "elektrik sayacı",
+      "elektrik faturası",
+      "TBMM binası"
+     ],
+     "varliklar": [
+      {
+       "ad": "YENİ Parti",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Aliye Coşar",
+       "tur": "kisi"
+      },
+      {
+       "ad": "Enerji ve Tabii Kaynaklar Bakanlığı",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "yanan ampul",
+      "elektrik direği"
+     ],
+     "sorgular_en": [
+      "electricity bill",
+      "electric meter",
+      "parliament building"
+     ],
+     "sorgular_tr": [
+      "elektrik faturası",
+      "elektrik sayacı",
+      "TBMM"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "628667f1f5ccae2e",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g2a8546f14ac5badd875acdca09df1f937a7a5d9ba1af52cfa8b0dd2f4ffcc16afe5a560c41bf63d40ac5fdef556e48d8d999c2955272309940569c17fc60d443_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261215-alanyada-yuksek-tuketimli-abone)"
+     },
+     {
+      "id": "46d939d5a8b7252a",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gf30ea2ae7529d85a5791127a9b2f5ab82039078eb288686a2ce551b08a96e1809796cfab8133002014f7c1b7be6c00ecc945f74e3b9f233e810a2d73ac55d886_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261212-antalyada-sehit-yakinlari-ve-ga)"
+     },
+     {
+      "id": "38fe954fe8f9737d",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gbad630b547c0bea4ee88873fc381c69e82d953ca6d7c8124f973d923c9bde6b0351fd50dcd7898726ad6283cdc7d0dc91dd8d36f932dbd5f31bcc8c55b5aa9de_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "b36536b6df6aa08a",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g12852e88e2d3ac3407308bfed3f63b667bda09097d5f18bf9e33de80ec424cf4d794b4defe611ed5feda76c016a1e6ff6859492ac8894d728a85e5998e390447_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261209-antalyada-artan-enerji-maliyetl)"
+     },
+     {
+      "id": "611188e3a5dcf2f7",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gb4d882467d6b86e7a8027e9131e1120b7e5b5b4fc0d9e4d140a8133a4b4537b0f7a03d3ece836654dc6a17c99ba1475c_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "d84a686f30a9b1a1",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g605e37a5f21c035e38fd7ee985709f1bc78c83b82c330c01b9dcbd810afcfa38e9228ef9c13b0bbbc50e871495996216_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-elektrik-faturalari-ic)"
+     },
+     {
+      "id": "91b517e81544e4aa",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g3f7440be71461c08526e08e5b89b7f7ac487b982e8ec4e7dca8169d0232d041cfd9c272a7821588e4ab039192d98dfcc_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "29aa9e3bb16b9e73",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g7a9b922307f1722a40f32bccf7e1de68fd74559e31f5d7d5c858e4d14be64a30a32629f41a241b94041e47e1138afa05782a7c58c8b972577ab45407375396a8_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "6a11988d6a3b991b",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g05921ae92672017ea1081a84ee3f243997eddba4234b8a11510796139c3ec5aa25b9e9dd113827c2b03ee39dafe5661031b2edcc706aaf6861d46ca65de7f07a_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "eb59ab7e80055265",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g86775af0cc4d6b54a5e6c7964d97cbac7fb310d037de26e8af10df0a5bb5fd9e52c967b66e8fe8d8a0cfd02281d76fa1a5b6e0bfc1c8279e4f9b78c79b033026_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "bb473d07844d11d0",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gf162f2a60f5f19c4601bc19068d619815fe2521f2b21a5080d70e29dbddd79d41098d1c38ef6a27f5a791afc2290f592_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "624650c16e3d4413",
+      "kaynak": "commons",
+      "puan": 1,
+      "gerekce": "Sadece bir kurum logosudur, haber fotoğrafı olarak kullanılamaz.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Yeni_Parti_%282026%29_logosu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "neden": "puan 1 < 7; kesin ret: logo"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'YENİ Parti': 6 dosya izin filtresinde elendi",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "Commons 'elektrik sayacı': 5 dosya izin filtresinde elendi"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "a561b97715e50ffa",
+     "yerel_url": "/images/haber-gorsel/a561b97715e50ffa.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Haberin konusu olan elektrik tarifesi ve sayaç ile doğrudan ilgili, somut bir görsel.",
+     "gorunen": "Yakın plan elektrik sayacı",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g53d369d0f073f3356827daf67965f90057dc2a15bef6706aa49c2c08f7d3592d451e598475d0070a3aa409e9ef3b678d_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/a561b97715e50ffa.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Yakın plan elektrik sayacı",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Haberin konusu olan elektrik tarifesi ve sayaç ile doğrudan ilgili, somut bir görsel.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "890687aaeb0e",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Haberin konusu olan elektrik tarifesi ve sayaç ile doğrudan ilgili, somut bir görsel.",
+      "tarih": "2026-12-24T06:03:08+03:00"
+     },
+     "kimlik": "a561b97715e50ffa",
+     "phash": "aaad7edac2c94c48",
+     "konum": "50% 50%"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-24T04:54:00+03:00",
+  "guncelleme": "2026-12-24T06:08:06+03:00",
   "islenen": 2333,
   "toplu_grup": 403,
-  "tek_tek_grup": 1924,
-  "degisiklik_yok": 6,
-  "gorsel_yenilenen": 793,
+  "tek_tek_grup": 1925,
+  "degisiklik_yok": 5,
+  "gorsel_yenilenen": 794,
   "yayindan_kaldirilacak": 1059,
   "gorsel_korunan": 475,
   "karantina_onerisi": 22,
   "adres_degisen": 457,
-  "bekleyen": 6,
+  "bekleyen": 5,
   "uygulanan": 1
  }
 }
