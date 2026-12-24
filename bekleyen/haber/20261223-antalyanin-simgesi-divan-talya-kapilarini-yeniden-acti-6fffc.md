@@ -42,7 +42,7 @@ kaynak_url: https://www.antalyasonhaber.com/antalyanin-turizm-efsanesi-divan-tal
 bekleme:
   ilk: '2026-12-23T13:39:16+03:00'
   deneme: 2
-  sonraki: '2026-12-24T01:39:16+03:00'
+  sonraki: '2026-12-24T20:00:33+03:00'
   brief:
     ana_konu: Antalya'nın turizm simgelerinden Divan Talya otelinin yenilenerek yeniden hizmete girmesi.
     olmasi_gereken:
@@ -62,7 +62,7 @@ bekleme:
     - Antalya lüks otel
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798021360
 ---
 Antalya turizminin simge yapıları arasında yer alan ve 1976 yılında kentin ilk beş yıldızlı oteli olarak kurulan Divan Talya, yenilenen yüzüyle yeniden kapılarını açtı. Şehir merkezindeki konumu ve Kaleiçi'ne yürüme mesafesindeki lokasyonuyla dikkat çeken tesis, yerli ve yabancı turistlerin yanı sıra kent sakinlerini de ağırlayarak yıl boyunca yaşayan bir buluşma noktası olmayı hedefliyor.
