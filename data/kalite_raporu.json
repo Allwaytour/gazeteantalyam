@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T12:47:43+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-14T13:17:46+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6954,100 +6941,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-24T08:31:45+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-22T13:08:53+03:00",
-   "baslik": "Döşemealtı'nda kontrolsüz kavşak isyanı",
-   "dosya": "20261222-dosemealtinda-kontrolsuz-kavsak-isyani-a301b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:07)"
-  },
-  {
-   "tarih": "2026-12-22T13:36:25+03:00",
-   "baslik": "Antalya'da üç yeni kavşak törenle hizmete açıldı",
-   "kaynak": "A Haber",
-   "kaynak_url": "https://www.ahaber.com.tr/video/gundem-videolari/antalyaya-5-milyar-tlyi-asan-ulasim-yatirimi-uc-yeni-kavsak-hizmete-acildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-antalyada-uc-yeni-kavsak-torenle-hizmete-acildi-481eb.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "3cf727bca0249268",
-    "puan": 8,
-    "gerekce": "Köprülü kavşak ve karayolu trafiğini net olarak gösteriyor, haberle doğrudan uyumlu.",
-    "gorunen": "Gece vakti havadan çekilmiş modern bir köprülü kavşak ve yoğun trafik akışı.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T13:38:12+03:00",
-   "baslik": "Antalya'daki Beşşehitler Parkı'nda bakımsızlık ve güvenlik endişesi",
-   "kaynak": "Gazete Vatan",
-   "kaynak_url": "https://www.gazetevatan.com/sehirler/antalya/5-sehidin-adi-yasatilacakti-antalyadaki-parkin-son-hali-uzdu-2479415",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-antalyadaki-bessehitler-parkinda-bakimsizlik-ve-guvenlik-4e6a0.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T13:38:37+03:00",
-   "baslik": "Kültür ve Turizm Bakanı Ersoy'dan Antalya'da kavşak açılışı açıklaması",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/kultur-ve-turizm-bakani-ersoy-antalyada-farkli-seviyeli-kavsaklarin-acilisinda-konustu-119559045",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-kultur-ve-turizm-bakani-ersoydan-antalyada-kavsak-acilisi-0dc21.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "709baa1f2b0969ab",
-    "puan": 7,
-    "gerekce": "Kavşak ve ulaşım yatırımını gösteriyor ancak Antalya'ya özel olduğu kesin değil.",
-    "gorunen": "Havadan çekilmiş karmaşık bir otoyol kavşağı ve yoğun trafik akışı",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T13:41:43+03:00",
-   "baslik": "Alanya'da yağışların ardından bozulan yollar tepki çekiyor",
-   "dosya": "20261222-alanyada-yagislarin-ardindan-bozulan-yollar-tepki-cekiyor-670bd.md",
-   "deneme": 1,
-   "sonuc": "seçildi (9/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-22T13:41:43+03:00",
-   "baslik": "Antalya genelindeki asayiş denetimlerinde 1560 şüpheli yakalandı",
-   "dosya": "20261222-antalya-genelindeki-asayis-denetimlerinde-1560-supheli-8daef.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:36)"
-  },
   {
    "tarih": "2026-12-22T13:41:43+03:00",
    "baslik": "Arif Kocabıyık 29 Aralık'ta Antalya'da hakim karşısına çıkacak",
@@ -11788,6 +11697,54 @@
    "tarih": "2026-12-24T08:02:03+03:00",
    "baslik": "Antalya'da çocuk koordinasyon kurulu toplandı",
    "dosya": "20261223-antalyada-cocuk-koordinasyon-kurulu-toplandi-f3481.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T08:32:08+03:00",
+   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
+   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T08:32:08+03:00",
+   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
+   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T08:32:08+03:00",
+   "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
+   "dosya": "20261223-alanya-muteahhitlerinden-belediyeye-ziyaret-5f969.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T08:32:08+03:00",
+   "baslik": "Alanya Ziraat Odası hafta sonu mesai yapacak",
+   "dosya": "20261223-alanya-ziraat-odasi-hafta-sonu-mesai-yapacak-8f657.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T08:32:08+03:00",
+   "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
+   "dosya": "20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
+   "deneme": 2,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 04:08)"
+  },
+  {
+   "tarih": "2026-12-24T08:32:08+03:00",
+   "baslik": "Antalya'da Batmanlılar Taziye Evi ve Semt Konağı hizmete açıldı",
+   "dosya": "20261223-antalyada-batmanlilar-taziye-evi-ve-semt-konagi-hizmete-4afc4.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"

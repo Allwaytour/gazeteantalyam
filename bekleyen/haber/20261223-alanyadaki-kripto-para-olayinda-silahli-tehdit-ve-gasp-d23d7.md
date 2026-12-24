@@ -41,8 +41,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/alanyadaki-bir-milyon-avroluk-kripto-para-olayinda-yeni-perde-silah-tehdit-ve-gasp-iddiasi
 bekleme:
   ilk: '2026-12-23T16:08:58+03:00'
-  deneme: 1
-  sonraki: '2026-12-24T08:16:45+03:00'
+  deneme: 2
+  sonraki: '2026-12-24T04:08:58+03:00'
   brief:
     ana_konu: Kripto para ve gasp iddialarıyla ilgili emniyete yapılan şikayet ve soruşturma süreci.
     olmasi_gereken:
@@ -62,7 +62,7 @@ bekleme:
     - emniyet müdürlüğü
     tarihi_haber: false
     hassas: true
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1798030380
 ---
 Alanya'da bir Rus vatandaşının yaklaşık bir milyon avro değerindeki kripto varlığının dolandırıldığı iddiasıyla başlayan süreç, yeni bir olayla yeniden yargı gündemine taşındı. Yurt dışından döndükten sonra eşiyle birlikte Antalya'nın Muratpaşa ilçesine bağlı Güzeloba Mahallesi'ne yerleşen B.K., köpeğini gezdirdiği sırada silahlı saldırıya uğradığını öne sürdü.
