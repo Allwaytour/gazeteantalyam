@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T13:47:42+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 2,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 8
-  },
-  {
    "tarih": "2026-12-14T14:17:54+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6952,108 +6937,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-24T10:01:53+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-22T15:06:10+03:00",
-   "baslik": "Turizm çalışanlarının kış aylarındaki geçim sıkıntısı meclis gündemine taşındı",
-   "dosya": "20261222-turizm-calisanlarinin-kis-aylarindaki-gecim-sikintisi-meclis-81a9a.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:06)"
-  },
-  {
-   "tarih": "2026-12-22T15:37:21+03:00",
-   "baslik": "Antalya'da müze konserleri sürüyor",
-   "kaynak": "Haber Antalya",
-   "kaynak_url": "https://www.haberantalya.com/kaleicinde-opera-ezgileri-yukseldi/535424",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-antalyada-muze-konserleri-suruyor-29ff4.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "1ac8dd6c301494d6",
-    "puan": 9,
-    "gerekce": "İç mekan, tarihi atmosfer ve viyolonsel eşliğindeki klasik müzik konseri haberi mükemmel karşılıyor.",
-    "gorunen": "Tarihi ve şık bir salonda viyolonsel çalan kadın sanatçı",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T15:37:41+03:00",
-   "baslik": "Lara Plajı'nda dört etaplık temizlik: En çok izmarit toplandı",
-   "dosya": "20261222-lara-plajinda-dort-etaplik-temizlik-en-cok-izmarit-toplandi-70a86.md",
-   "deneme": 1,
-   "sonuc": "seçildi (9/10, kurum)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-22T16:07:03+03:00",
-   "baslik": "Kepez'de 30 milyon liralık asfalt yatırımı",
-   "kaynak": "Antalya3T",
-   "kaynak_url": "https://www.antalyabihaber.com/kepezde-30-milyon-tllik-asfalt-yatirimi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-kepezde-30-milyon-liralik-asfalt-yatirimi-3e151.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T16:07:35+03:00",
-   "baslik": "Diriöz'den Alanya Diplomasi Platformu'na destek",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/diriozden-alanya-diplomasi-platformuna-destek",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin:  \n\n → \n\n"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-diriozden-alanya-diplomasi-platformuna-destek-603a8.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
-   }
-  },
-  {
-   "tarih": "2026-12-22T16:08:12+03:00",
-   "baslik": "Antalya'da orman yangınlarıyla mücadele için şeflere kapsamlı eğitim",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-621-isletme-sefi-orman-yanginlariyla-mucadelede-egitim-aldi/391989",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-antalyada-orman-yanginlariyla-mucadele-icin-seflere-kapsamli-669b7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
-   }
-  },
   {
    "tarih": "2026-12-22T16:10:08+03:00",
    "baslik": "Alihan Kuriş suç örgütü operasyonu Gazipaşa'ya sıçradı",
@@ -11638,6 +11537,54 @@
    "tarih": "2026-12-24T09:32:19+03:00",
    "baslik": "Antalya'da çocuk koordinasyon kurulu toplandı",
    "dosya": "20261223-antalyada-cocuk-koordinasyon-kurulu-toplandi-f3481.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T10:02:11+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T10:02:11+03:00",
+   "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
+   "dosya": "20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T10:02:11+03:00",
+   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
+   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T10:02:11+03:00",
+   "baslik": "Antalya 24,6 milyon ziyaretçiyle dünya turizm sıralamasında zirveye yerleşti",
+   "dosya": "20261223-antalya-24-6-milyon-ziyaretciyle-dunya-turizm-siralamasinda-196ea.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T10:02:11+03:00",
+   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
+   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T10:02:11+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
