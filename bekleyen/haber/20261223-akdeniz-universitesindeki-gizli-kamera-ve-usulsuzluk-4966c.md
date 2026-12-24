@@ -43,7 +43,7 @@ kaynak_url: https://www.antalyabihaber.com/universitedeki-gizli-kamera-sorusturm
 bekleme:
   ilk: '2026-12-23T14:40:25+03:00'
   deneme: 2
-  sonraki: '2026-12-24T02:40:25+03:00'
+  sonraki: '2026-12-24T06:46:49+03:00'
   brief:
     ana_konu: Akdeniz Üniversitesindeki disiplin soruşturması ve usulsüzlük iddiaları
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - Akdeniz Üniversitesi ana giriş
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme/kalite)
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798023960
 ---
 Akdeniz Üniversitesinde daha önce rektör yardımcılığı ve başhekimlik görevlerinde bulunan Prof. Dr. M.T. ile Prof. Dr. A.B.T., Prof. Dr. Ü.O. ve Öğr. Gör. Dr. M.A., kanser tedavilerinin geciktirildiği, SGK'ya yönelik usulsüz işlemler yapıldığı ve araştırma görevlilerine mobbing uygulandığı iddialarıyla ilgili soruşturma kapsamında Mart 2025'te açığa alınmıştı. Süreç içerisinde Öğr. Gör. Dr. M.A. nisan ayında istifa ederken, Prof. Dr. Ü.O. temmuz ayında emekliye ayrıldı. Disiplin soruşturması sonucunda üçü profesör dört akademisyen için kamu görevinden çıkarma cezası istendi ve dosya YÖK'e iletildi.
