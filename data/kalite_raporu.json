@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T14:17:54+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-14T14:47:49+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6950,81 +6935,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-24T10:31:52+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-22T16:10:08+03:00",
-   "baslik": "Alihan Kuriş suç örgütü operasyonu Gazipaşa'ya sıçradı",
-   "dosya": "20261222-alihan-kuris-suc-orgutu-operasyonu-gazipasaya-sicradi-7b752.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:06)"
-  },
-  {
-   "tarih": "2026-12-22T16:10:08+03:00",
-   "baslik": "Antalya'da turizmi 12 aya yaymak için EXPO alanı fuar merkezine dönüştürülüyor",
-   "dosya": "20261222-antalyada-turizmi-12-aya-yaymak-icin-expo-alani-fuar-1d0c8.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-22T16:10:08+03:00",
-   "baslik": "Antalya'daki Beşşehitler Parkı'nda bakımsızlık ve güvenlik endişesi",
-   "dosya": "20261222-antalyadaki-bessehitler-parkinda-bakimsizlik-ve-guvenlik-4e6a0.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:38)"
-  },
-  {
-   "tarih": "2026-12-22T16:10:08+03:00",
-   "baslik": "Manukyan'ın miras listesindeki Alanya detayları yeniden gündemde",
-   "dosya": "20261222-manukyanin-miras-listesindeki-alanya-detaylari-yeniden-4d79e.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:07)"
-  },
-  {
-   "tarih": "2026-12-22T16:37:05+03:00",
-   "baslik": "Antalya'da yarın okullar tatil mi? valilikten açıklama yapıldı mı?",
-   "kaynak": "Haberler",
-   "kaynak_url": "https://www.haberler.com/haber/antalya-okullar-tatil-mi-carsamba-yarin-antalyada-20550941-haberi/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Antalya'da yarın okullar tatil mi? Valilikten açıklama yapıldı mı? → Antalya'da yarın okullar tatil mi? valilikten açıklama yapıldı mı?"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-antalyada-yarin-okullar-tatil-mi-valilikten-aciklama-yapildi-9803a.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T16:39:09+03:00",
-   "baslik": "Milletvekili Kılıç'tan kademeli emeklilik ve staj çağrısı",
-   "kaynak": "Tek Referans",
-   "kaynak_url": "https://tekreferans.com/haber/antalya-milletvekili-kilic-tan-kademeli-emeklilik-ve-staj-magduriyeti-cagrisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-milletvekili-kilictan-kademeli-emeklilik-ve-staj-cagrisi-59e98.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-22T16:39:28+03:00",
    "baslik": "Antalya'da 5 otobüs hattının güzergahında değişiklik yapıldı",
@@ -11585,6 +11511,54 @@
    "tarih": "2026-12-24T10:02:11+03:00",
    "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
    "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T10:32:09+03:00",
+   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
+   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T10:32:09+03:00",
+   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
+   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T10:32:09+03:00",
+   "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
+   "dosya": "20261223-alanya-muteahhitlerinden-belediyeye-ziyaret-5f969.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T10:32:09+03:00",
+   "baslik": "Alanya Ziraat Odası hafta sonu mesai yapacak",
+   "dosya": "20261223-alanya-ziraat-odasi-hafta-sonu-mesai-yapacak-8f657.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T10:32:09+03:00",
+   "baslik": "Antalya'da Batmanlılar Taziye Evi ve Semt Konağı hizmete açıldı",
+   "dosya": "20261223-antalyada-batmanlilar-taziye-evi-ve-semt-konagi-hizmete-4afc4.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T10:32:09+03:00",
+   "baslik": "Antalya'da çocuk koordinasyon kurulu toplandı",
+   "dosya": "20261223-antalyada-cocuk-koordinasyon-kurulu-toplandi-f3481.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
