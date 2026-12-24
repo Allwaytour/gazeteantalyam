@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T10:47:25+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-14T11:17:32+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6964,98 +6949,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-24T06:31:50+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-22T10:05:26+03:00",
-   "baslik": "Antalya'da gazeteciye yönelik tehdit girişimine soruşturma",
-   "dosya": "20261221-antalyada-gazeteciye-yonelik-tehdit-girisimine-sorusturma-b8a8b.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-22T10:35:42+03:00",
-   "baslik": "Aliye Coşar'dan komisyon raporlarının uygulanmamasına tepki",
-   "dosya": "20261221-aliye-cosardan-komisyon-raporlarinin-uygulanmamasina-tepki-7210e.md",
-   "deneme": 3,
-   "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-22T10:35:42+03:00",
-   "baslik": "Antalyaspor'da sezonun ilk yarısı beklentilerin uzağında geçti",
-   "dosya": "20261221-antalyasporda-sezonun-ilk-yarisi-beklentilerin-uzaginda-34374.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-22T11:05:35+03:00",
-   "baslik": "Alanya'da bir markette satılan tavuk ürünleri tepki topladı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-zincir-markette-bozuk-tavuk-iddiasi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: resmi → resmî",
-     "metin: resmi → resmî"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-alanyada-bir-markette-satilan-tavuk-urunleri-tepki-topladi-cfeae.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "3344c934c98d1eb8",
-    "puan": 8,
-    "gerekce": "Brief'te istenen market reyonu ve soğutucu dolap ögesini net bir şekilde gösteriyor, haberle doğrudan ilgili.",
-    "gorunen": "Marketin et ve tavuk ürünlerinin sergilendiği soğutucu reyonu.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T11:07:06+03:00",
-   "baslik": "Döşemealtı'nda kontrolsüz kavşak isyanı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/dosemealtinda-kontrolsuz-kavsak-isyani-muhtardan-yetkililere-klipli-cagri",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-dosemealtinda-kontrolsuz-kavsak-isyani-a301b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T11:07:45+03:00",
-   "baslik": "Antalya'nın mimarlık ve kültür tarihine iz bırakan ismi Ercan Evren",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/ercan-evren-kimdir-antalyaya-iz-birakan-mimarin-hayati/391955",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-antalyanin-mimarlik-ve-kultur-tarihine-iz-birakan-ismi-ercan-61d82.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
   {
    "tarih": "2026-12-22T11:08:56+03:00",
    "baslik": "Alanya'da yağışların ardından bozulan yollar tepki çekiyor",
@@ -12062,6 +11971,54 @@
    "tarih": "2026-12-24T06:01:49+03:00",
    "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
    "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T06:32:06+03:00",
+   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
+   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T06:32:06+03:00",
+   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
+   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T06:32:06+03:00",
+   "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
+   "dosya": "20261223-alanya-muteahhitlerinden-belediyeye-ziyaret-5f969.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T06:32:06+03:00",
+   "baslik": "Alanya Ziraat Odası hafta sonu mesai yapacak",
+   "dosya": "20261223-alanya-ziraat-odasi-hafta-sonu-mesai-yapacak-8f657.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T06:32:06+03:00",
+   "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
+   "dosya": "20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T06:32:06+03:00",
+   "baslik": "Antalya'da Batmanlılar Taziye Evi ve Semt Konağı hizmete açıldı",
+   "dosya": "20261223-antalyada-batmanlilar-taziye-evi-ve-semt-konagi-hizmete-4afc4.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
