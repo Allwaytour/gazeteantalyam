@@ -42,8 +42,8 @@ kaynak: Aile ve Sosyal Hizmetler Bakanlığı
 kaynak_url: https://www.aile.gov.tr/antalya/haberler/antalya-il-cocuk-koordinasyon-kurulu-2026-yili-degerlendirme-toplantisi-gerceklestirildi/
 bekleme:
   ilk: '2026-12-23T20:38:49+03:00'
-  deneme: 0
-  sonraki: '2026-12-23T23:24:54+03:00'
+  deneme: 1
+  sonraki: '2026-12-24T17:21:19+03:00'
   brief:
     ana_konu: Antalya İl Çocuk Koordinasyon Kurulu toplantısı
     olmasi_gereken:

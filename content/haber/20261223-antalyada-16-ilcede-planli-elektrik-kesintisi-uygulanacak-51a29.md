@@ -2,8 +2,6 @@
 title: Antalya'da 16 ilçede planlı elektrik kesintisi uygulanacak
 date: '2026-12-23T22:00:00+03:00'
 ozet: Bakım ve yatırım çalışmaları nedeniyle 24 Aralık Perşembe günü birçok mahallede elektrik kesintisi yaşanacak.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler:
@@ -13,24 +11,32 @@ gorsel_sinif: elektrik
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1-haber3
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Parçalarına ayrılmış bir elektrik sayacı ve mekanik parçaları.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Brief''te istenen elektrik sayacı görselini net bir şekilde karşılıyor, konuyla doğrudan ilgili.'
+  surum: b2
   konu_imza: 6cd95af2fc50
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/2eb8633d21d20cd6.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Brief'te istenen elektrik sayacı görselini net bir şekilde karşılıyor, konuyla doğrudan ilgili.
+    tarih: '2026-12-24T00:32:32+03:00'
+  hat: b2
+  arama_surum: antalya-4
+  durum: onaylandi
   kurum: k6
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -38,27 +44,9 @@ otomatik: true
 yz: true
 kaynak: Çağdaş Burdur Gazetesi
 kaynak_url: https://www.cagdasburdur.com/antalyada-24-aralikta-elektrik-kesintisi-16-ilcede-elektrikler-kesilecek
-bekleme:
-  ilk: '2026-12-23T22:10:50+03:00'
-  deneme: 0
-  sonraki: '2026-12-24T00:10:50+03:00'
-  brief:
-    ana_konu: Antalya'da planlı elektrik kesintisi
-    olmasi_gereken:
-    - elektrik sayacı
-    varliklar: []
-    kacinilacaklar:
-    - insan yüzü
-    sorgular_en:
-    - electricity meter
-    - power lines
-    sorgular_tr:
-    - elektrik sayacı
-    - elektrik direği
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): görüntü puanlaması yapılamadı: ReadTimeout'
-  kaynak_ts: 1798052400
+gorsel: /images/haber-gorsel/2eb8633d21d20cd6.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Antalya'da 24 Aralık 2026 Perşembe günü gerçekleştirilecek bakım, yatırım, deplase ve dönüşüm çalışmaları nedeniyle 16 ilçede planlı elektrik kesintisi uygulanacak. Aksu, Alanya, Döşemealtı, Elmalı, Gazipaşa, Kaş, Kemer, Kepez, Konyaaltı, Kumluca, Manavgat, Muratpaşa ve Serik ilçelerindeki çok sayıda mahalle ve sokakta farklı saat aralıklarında elektrik kesintisi yaşanacak.
 
