@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T18:18:10+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 9
-  },
-  {
    "tarih": "2026-12-14T18:48:06+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6939,121 +6924,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.25,
    "islenen": 12
+  },
+  {
+   "tarih": "2026-12-24T15:02:27+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 10
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-22T23:39:01+03:00",
-   "baslik": "Alanya Kaymakamı Öztürk'e ALTSO Meslek Yüksekokulu'ndan ziyaret",
-   "dosya": "20261222-alanya-kaymakami-ozturke-altso-meslek-yuksekokulundan-c6667.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 05:37)"
-  },
-  {
-   "tarih": "2026-12-22T23:39:01+03:00",
-   "baslik": "Antalya genelindeki asayiş denetimlerinde 1560 şüpheli yakalandı",
-   "dosya": "20261222-antalya-genelindeki-asayis-denetimlerinde-1560-supheli-8daef.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-22T23:39:01+03:00",
-   "baslik": "Antalya'da ekmekten çıkan yabancı madde şaşkınlık yarattı",
-   "dosya": "20261222-antalyada-ekmekten-cikan-yabanci-madde-saskinlik-yaratti-275e6.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-22T23:39:01+03:00",
-   "baslik": "Arif Kocabıyık 29 Aralık'ta Antalya'da hakim karşısına çıkacak",
-   "dosya": "20261222-arif-kocabiyik-29-aralikta-antalyada-hakim-karsisina-cikacak-27fe0.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-22T23:39:01+03:00",
-   "baslik": "Döşemealtı'nda kontrolsüz kavşak isyanı",
-   "dosya": "20261222-dosemealtinda-kontrolsuz-kavsak-isyani-a301b.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-23T00:06:52+03:00",
-   "baslik": "Antalya'nın kış turizminde Kanarya Adaları'na karşı yaşadığı zorlukların nedenleri",
-   "kaynak": "Türkiye Turizm",
-   "kaynak_url": "https://www.turkiyeturizm.com/antalya-neden-kanarya-adalari-kadar-turist-cekemiyor-82421h.htm",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261223-antalyanin-kis-turizminde-kanarya-adalarina-karsi-yasadigi-fc75d.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "39eeadb479377836",
-    "puan": 8,
-    "gerekce": "Antalya'nın turistik bir noktasını ve kış mevsimindeki deniz durumunu yansıttığı için haberin bağlamına uygundur.",
-    "gorunen": "Antalya Kaleiçi Yat Limanı'nda dalgalı havada bağlı tekneler.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-23T00:07:10+03:00",
-   "baslik": "Antalya dünya turizminin zirvesine yerleşti",
-   "kaynak": "Turizm News",
-   "kaynak_url": "https://www.turizmnews.com/dunya-turizminin-yeni-lideri-antalya/42467",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261223-antalya-dunya-turizminin-zirvesine-yerlesti-acc85.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "133d22afb43b0e69",
-    "puan": 9,
-    "gerekce": "Antalya'nın turistik kimliğini ve doğal güzelliğini yansıtan, haberin içeriğiyle doğrudan örtüşen estetik bir şehir manzarası.",
-    "gorunen": "Antalya kıyılarında gün batımı ve bulutların arasından süzülen güneş ışınları.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-23T00:08:02+03:00",
-   "baslik": "Antalyaspor'da antrenör Umut Furkan Can PFDK'ya sevk edildi",
-   "dosya": "20261222-antalyasporda-antrenor-umut-furkan-can-pfdkya-sevk-edildi-bc586.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 04:07)"
-  },
-  {
-   "tarih": "2026-12-23T00:08:02+03:00",
-   "baslik": "Manavgat'ta hatalı park edilen otomobil trafiği aksattı",
-   "dosya": "20261222-manavgatta-hatali-park-edilen-otomobil-trafigi-aksatti-bed6d.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-23T00:08:02+03:00",
-   "baslik": "Serik Lisesi mezunları 525 sayfalık arşiv kitabında buluştu",
-   "dosya": "20261222-serik-lisesi-mezunlari-525-sayfalik-arsiv-kitabinda-bulustu-7388f.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 04:06)"
-  },
   {
    "tarih": "2026-12-23T00:36:37+03:00",
    "baslik": "Alanya muhtarlarından Ankara çıkarması: Talepler iletildi",
@@ -11448,6 +11336,137 @@
    "deneme": 3,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T15:02:43+03:00",
+   "baslik": "Sarper Taze Antalya'daki seçmelerde 15 yaş Türkiye rekorunu kırdı",
+   "kaynak": "Son Dakika",
+   "kaynak_url": "https://www.sondakika.com/spor/haber-antalya-daki-secme-musabakalarinda-sarper-taze-15-20557976/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261224-sarper-taze-antalyadaki-secmelerde-15-yas-turkiye-rekorunu-4161c.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "e16c2699b45081c0",
+    "puan": 7,
+    "gerekce": "Erkek sporcu ve yarış havuzu ortamı habere uygun ancak Sarper Taze olduğu kesin değil.",
+    "gorunen": "Yarış havuzunda serbest stil yüzen erkek sporcu.",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-24T15:03:51+03:00",
+   "baslik": "Manavgat Belediyesinden üç mahallede asfalt çalışması",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/manavgatta-yollar-yenileniyor-1",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "yeni özel ad"
+    ],
+    "degisiklikler": [
+     "metin: hale → hâle"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261224-manavgat-belediyesinden-uc-mahallede-asfalt-calismasi-c9749.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T15:03:57+03:00",
+   "baslik": "Antalya'da kaçakçılık operasyonlarında 8 şüpheli tutuklandı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-bir-haftalik-kacakcilik-bilancosu-8-tutuklama/392136",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261224-antalyada-kacakcilik-operasyonlarinda-8-supheli-tutuklandi-5d7dc.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-24T15:04:30+03:00",
+   "baslik": "Alanya'da gıda israfını önlemek için Sonkap Projesi hayata geçirildi",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/alanya-esnafi-sonkap-ile-urunlerini-kazanca-donusturecek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261224-alanyada-gida-israfini-onlemek-icin-sonkap-projesi-hayata-d2874.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-24T15:05:17+03:00",
+   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
+   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T15:05:17+03:00",
+   "baslik": "Antalya 24,6 milyon ziyaretçiyle dünya turizm sıralamasında zirveye yerleşti",
+   "dosya": "20261223-antalya-24-6-milyon-ziyaretciyle-dunya-turizm-siralamasinda-196ea.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T15:05:17+03:00",
+   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
+   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T15:05:17+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T15:05:17+03:00",
+   "baslik": "Antalya'da Batmanlılar Taziye Evi ve Semt Konağı hizmete açıldı",
+   "dosya": "20261223-antalyada-batmanlilar-taziye-evi-ve-semt-konagi-hizmete-4afc4.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T15:05:17+03:00",
+   "baslik": "Antalya'da çocuk koordinasyon kurulu toplandı",
+   "dosya": "20261223-antalyada-cocuk-koordinasyon-kurulu-toplandi-f3481.md",
+   "deneme": 1,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "bekliyor (sonraki deneme 02:38)"
   }
  ]
 }
