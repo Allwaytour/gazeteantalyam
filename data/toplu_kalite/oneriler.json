@@ -274911,7 +274911,7 @@
   },
   "20261223-antalyada-taksi-esnafindan-mali-cihaz-uygulamasi-icin-sure-c79b6.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T03:01:34+03:00",
+   "tarih": "2026-12-24T04:50:16+03:00",
    "baslik": "Antalya'da taksi esnafından mali cihaz uygulaması için süre talebi",
    "durum": "bekliyor",
    "metin": {},
@@ -274928,12 +274928,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Haber taksi esnafı ile ilgili ancak görselde önde yer alan araç özel otomobil, taksi arkada kalmış.",
-     "gorunen": "Trafikte park halinde lüks siyah otomobil ve arkasında taksi",
+     "puan": 4,
+     "gerekce": "Haber taksi esnafının mali cihaz talebiyle ilgili ancak görsel genel bir sokak ve taksi görüntüsü sunuyor, doğrudan konuyu yansıtmıyor.",
+     "gorunen": "Caddedeki park halindeki siyah otomobil ve arkasında bekleyen taksi.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "neden": "puan 4 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -275301,9 +275301,6 @@
     "once": {
      "url": "/images/haber-gorsel/26b51a8f77175b7a.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Kuvvetli yağış uyarısı haberi için uygun bir hava durumu görseli.",
      "gorunen": "Ağaç dalları üzerine düşen yoğun yağmur",
@@ -276264,9 +276261,6 @@
     "once": {
      "url": "/images/haber-gorsel/4ce9135947711aa5.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Fotoğraf, iskelede çalışan işçileri açıkça gösteriyor; olayı doğrudan yansıtıyor ancak spesifik konum detayını doğrulamıyor.",
      "gorunen": "İnşaat iskelesinde çalışan işçiler",
@@ -276296,9 +276290,6 @@
     "once": {
      "url": "/images/haber-gorsel/9e20a3901a78f36e.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Köprü ve yol çalışması haberiyle ilgili ancak temsili bir stok görsel niteliğinde.",
      "gorunen": "Sisli bir havada boş bir köprü yolu",
@@ -276326,21 +276317,12 @@
       "inşaat alanı dışında başka bir yer",
       "tamamlanmamış yol"
      ],
-     "sorgular_en": [
-      "asphalt road bridge",
-      "road construction work"
-     ],
-     "sorgular_tr": [
-      "Kemer Belediyesi",
-      "asfalt çalışması"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "61bd41c150b10fd4",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g240b1a4105962276fea04003fe82d4d0587b39847052046f2e30a6ffd5d3d7d8fac9a9767e96dca56c5333361cd9b725f2bf2727a0f6559b006ccce3518d073b_640.jpg",
@@ -276348,7 +276330,6 @@
      },
      {
       "id": "070507d88bf55d37",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ge197afd22406e66c5991654c8d144a58e2b85c6bf4c2566dcbea3a890368df21fb35acc45f7fc21166af8a1254883dd64d5c879de7d8d68a3240f24de668150b_640.jpg",
@@ -276356,7 +276337,6 @@
      },
      {
       "id": "3e1b9ca9693a614f",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Haberin konusu olan asfaltlama çalışmasıyla doğrudan bir ilgisi yok, sadece genel bir köprü görseli.",
       "url": "https://pixabay.com/get/g5e9dc4e0de3a47f0880601ec0ed4fda577fc1ecc13eba7bf88805ee6fa19fc1226ce13e1ce0f00f146de2294b9cb6b8a37591b7e03506a0ef8c76cf4e9201852_640.jpg",
@@ -276364,7 +276344,6 @@
      },
      {
       "id": "ecd4cce32e8016d0",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Haberin konusu olan asfaltlama çalışmasıyla doğrudan bir ilgisi yok, sadece genel bir köprü görseli.",
       "url": "https://pixabay.com/get/geac68b85eb60c6f596b67162c5a18a5a643966f7d90fea895d42f3a51b179a5c52ae939b1c594590bce344283284a5c013b480e35b23f114864f9e2c01092a94_640.jpg",
@@ -276372,7 +276351,6 @@
      },
      {
       "id": "f30a1d68aeecc8d0",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Yol çalışmasıyla ilgili bir nesne ancak çok genel, haberin özelini yansıtmıyor.",
       "url": "https://pixabay.com/get/gc89c9c929fb07a9455eb432090630e11fe6722e087748e3524f6fb4f6bd276415aeead749d953039e55d49161ffebcc026c238c391b4ccf6287c81b474ee9f03_640.jpg",
@@ -276380,7 +276358,6 @@
      },
      {
       "id": "df79e19432d291ba",
-      "kaynak": "pixabay",
       "puan": 1,
       "gerekce": "Haberle hiçbir ilgisi olmayan, alakasız bir görsel.",
       "url": "https://pixabay.com/get/g28c57f2102ef53a19576f8d32ba44ef21acda861602a37dee7e19f75a93dc8bd4794a46f5821abc547f128409e669b5f357f22a9f0c145fe478e9c4bc7ab3462_640.jpg",
@@ -276388,7 +276365,6 @@
      },
      {
       "id": "9e20a3901a78f36e",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Haberin konusu olan asfaltlama çalışmasıyla doğrudan bir ilgisi yok, sadece genel bir köprü görseli.",
       "url": "https://pixabay.com/get/gf9c3b9c2dfca73695ef9a2ee131ad0acb89bd6767e1a19d26aa473de6b480c2f9cfe5a5fc2bb6b0de30ba979abe7ef4203faf38424244d971f7a3a54980fe3f0_640.jpg",
@@ -276396,7 +276372,6 @@
      },
      {
       "id": "7765ab5e97be487d",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Yol çalışmasıyla ilgili bir görsel ancak haberin tamamlanmış asfalt çalışması vurgusuyla tam örtüşmüyor.",
       "url": "https://pixabay.com/get/g3b2884e89c1d4058a1738e66faa6ca0892ecf4b0fac872d759dc1312cb086914a16dfbd95b5fa2a034a44582e4edc802726ddc34dc6ef1a68600d71c76c8d2ef_640.jpg",
@@ -276404,7 +276379,6 @@
      },
      {
       "id": "8271c8d53d8d03f6",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Yol çalışmasıyla ilgili bir nesne ancak çok genel, haberin özelini yansıtmıyor.",
       "url": "https://pixabay.com/get/gfe2c2c710715de6bacdb30f846255cbacfd90f71e0b3c8cef22d01c7df0b036fa03233a6f2a086e8a4eef6ac884bf390e86a144be7c56ca5e3cb18dd054354d1_640.jpg",
@@ -276412,7 +276386,6 @@
      },
      {
       "id": "00e3a900cf1e41f9",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Haberin konusu olan asfaltlama çalışmasıyla doğrudan bir ilgisi yok, sadece genel bir köprü görseli.",
       "url": "https://pixabay.com/get/g3471947436f14de025f17bf23925f55191b507a89d7224489ca3730d251100cedf18441ef5204bf10c7ff8b8607857832229966822f4b3a178819ed2abfd5db7_640.jpg",
@@ -276420,24 +276393,16 @@
      },
      {
       "id": "10c01afc70f61665",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Haberin konusu olan köprü asfaltlamasıyla ilgisi olmayan, genel bir inşaat sahası görüntüsü.",
       "url": "https://pixabay.com/get/g33d5d5fb98304e749e325f65f42ad9fe078a40e78b12e7824f36a33ca0ef4405395ee26c9ec4a5b943f904f6ea8b7c3dcb374b438b47f319527b0d1391023e13_640.jpg",
       "neden": "puan 4 < 7"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "997939734cbd6967",
      "yerel_url": "/images/haber-gorsel/997939734cbd6967.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Asfaltlama çalışmasını net bir şekilde gösteriyor, haberin içeriğiyle uyumlu bir stok görsel.",
      "gorunen": "Yol çalışması yapan işçi ve asfalt kesme makinesi.",
@@ -277375,7 +277340,7 @@
   },
   "20261223-antalya-gazeteciler-cemiyeti-ile-fizyoterapi-merkezi-4372c.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T03:01:34+03:00",
+   "tarih": "2026-12-24T04:50:16+03:00",
    "baslik": "Antalya Gazeteciler Cemiyeti ile fizyoterapi merkezi arasında iş birliği protokolü",
    "durum": "bekliyor",
    "metin": {},
@@ -277392,22 +277357,154 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Protokol imza haberine uygun bir stok görsel, ancak haberde adı geçen gerçek kişileri göstermiyor.",
-     "gorunen": "Masada evrak imzalayan kadın",
+     "puan": 5,
+     "gerekce": "Protokol imza haberini temsil eden genel bir imza anı fotoğrafı; ancak belirli kişileri veya kurumu göstermiyor.",
+     "gorunen": "Masada evrak imzalayan kadın.",
      "ihlaller": [],
-     "taninir_yuz": true,
-     "neden": "puan 4 < 7"
-    }
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Antalya Gazeteciler Cemiyeti ile fizyoterapi merkezi arasında indirim protokolü imzalandı.",
+     "olmasi_gereken": [
+      "imza töreni",
+      "protokol masası",
+      "fizyoterapi yatağı"
+     ],
+     "varliklar": [
+      {
+       "ad": "Antalya Gazeteciler Cemiyeti",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "spor salonu",
+      "futbol sahası"
+     ],
+     "sorgular_en": [
+      "signing ceremony protocol",
+      "physiotherapy clinic room"
+     ],
+     "sorgular_tr": [
+      "Antalya Gazeteciler Cemiyeti",
+      "fizyoterapi merkezi"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "fe52796c1a81b5e9",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g89c328dc1a5f16fcbca2ac06f73610f09c21626476944e1c044ad965b6e7c2b625a66dbe98c8642cae33e70fd4d21f7a6ea3577a0c466158fd51b0b885869b85_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261121-menderes-turelden-umit-ozlale-h)"
+     },
+     {
+      "id": "7292d2eebf08e343",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g70d221e7a41bd7a3fa16a99075390e6b798c047e2eba70b62fb060b61e7786a6d0b58df98682604094291eb1287d99f1_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261110-alanyasporda-teknik-direktorluk)"
+     },
+     {
+      "id": "47f4e965ee2be155",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g569972de80ff97c8ed2d43d325ebfe92d556853956e4a5ef65c0748fa6ccae14d27af1677926453237e8f97bf8631043383f78e660df105c14ad335a6b9654b3_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261115-rusyada-al-namamisti-antalyadak)"
+     },
+     {
+      "id": "53a787146450bc55",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ge6913c1b437fcb4f984f2af1c8281f13eb236456a397aa5b6d26157c17d7d68eefb34daad7e9a19963c7900e2de927f8413cca66e73c802275a00cd6808e5a4b_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261118-alanyanin-il-olma-talebi-mhp-li)"
+     },
+     {
+      "id": "29942a21e3eef28c",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g42da1768846b8286c6390f76e52da3a0ddeee91ec1b7160d151f08a70cf5832097e31f964acbaf3456eeeee5eab78d6b32b2212453fff124d2b42d369f322a18_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261223-kirgizistanli-hasta-antalyada-b)"
+     },
+     {
+      "id": "92c624adc9ea62d2",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g18690b906be7502d827e17c18723eecba11ec86bab800458c66393491fddf3ba4395a698c26067049032cf6d33ccd4e2a077943b6186999a7ab875a97911e260_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261103-antalyada-surdurulebilir-turizm)"
+     },
+     {
+      "id": "a849a3b68a266012",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ge55f82e406ea7b4d0f2dd114dc23e15be59084d56866d08bec083bafb6ee537afb84517f9cc95c6706d32c17a45e5e68c771b301633587b9c03390759f14c593_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261210-alanyada-genc-kizin-karnindan-1)"
+     },
+     {
+      "id": "45ef4aac8fbaec34",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g9b227e1cfe8ad502be3d7e610c73454d3b07ae334d1e71099a60f9485e45283776f24fc631380bd00258f4d874253bb711de67e5342db5b74086070764cafbec_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "aa145bb433b37c2a",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g942bbd4f1cfefb61b71c15a0c88a09d83b1d962e8ab0093dde5f07a065e285450554e52ff1c4ee687b3097b121278676_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261108-ali-riza-mirmahmutoglu-ile-tugb)"
+     },
+     {
+      "id": "a2235db88969b0e1",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Haberin konusu olan fizyoterapi ortamını temsil ediyor ancak imza töreni gibi haberin ana olayını yansıtmıyor.",
+      "url": "https://pixabay.com/get/gaf5320c43f2cbc7fde96000028f11dc37572578a4ec9f2ba0afe4b87418d426ffb6e3237489276ef5b25ea8b91d79f3618a77ac08915d14365e5b73b6463d842_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "46058019729ee1fd",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haber fizyoterapi ile ilgili, cerrahi müdahale ile ilgisi yok. Konuyla dolaylı bile olsa zayıf bir ilişki.",
+      "url": "https://pixabay.com/get/g9262fbe74cb1166d0b4eec2ba785ec036b811fa98aa3088d579820e075ac05f64db87fa7ab4e6f118dccba3a722ccff7_640.jpg",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "f03eac2cc21412e1",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberle hiçbir ilgisi bulunmayan, tamamen alakasız bir görsel.",
+      "url": "https://pixabay.com/get/g2a7a0ee4417ba8c12150fcf050d0db4568a5eb061b9b1a4ae95b14c18a325297d2149e04b20702471aa724da8701ec85_640.jpg",
+      "neden": "puan 0 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
+   ]
   },
   "20261223-alanyanin-deprem-riskinde-zemin-tehlikesi-vurgusu-ba864.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T03:01:34+03:00",
+   "tarih": "2026-12-24T04:50:16+03:00",
    "baslik": "Alanya'nın deprem riskinde zemin tehlikesi vurgusu",
    "durum": "bekliyor",
    "metin": {},
@@ -277425,8 +277522,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Haber deprem riski ve zemin yapısı ile ilgili, ancak görsel sadece genel bir inşaat çalışmasını gösteriyor, konuyla dolaylı ilişkili.",
-     "gorunen": "İnşaat alanında çalışan iş makineleri ve hafriyat çalışması.",
+     "gerekce": "Zemin tehlikesi ve yapılaşma vurgusunu destekleyen genel bir inşaat ve kazı sahası fotoğrafı.",
+     "gorunen": "Şantiye alanında çalışan iş makineleri ve kazı çalışması.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
@@ -277468,7 +277565,7 @@
   },
   "20261223-alanyada-velilerden-grip-ve-devamsizlik-artisi-icin-aciklama-7b858.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T03:01:34+03:00",
+   "tarih": "2026-12-24T04:50:16+03:00",
    "baslik": "Alanya'da velilerden grip ve devamsızlık artışı için açıklama talebi",
    "durum": "bekliyor",
    "metin": {},
@@ -277486,8 +277583,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Haber grip ve solunum yolu enfeksiyonları ile ilgili, görsel ise diş hekimliği ile ilgili. Genel sağlık kategorisinde olduğu için düşük puan verildi.",
-     "gorunen": "Diş hekimi muayenesi yapan maskeli ve gözlüklü bir sağlık çalışanı.",
+     "gerekce": "Grip ve solunum yolu enfeksiyonları haberini temsil eden genel bir sağlık personeli görseli.",
+     "gorunen": "Koruyucu gözlük ve maske takmış sağlık çalışanı.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
@@ -277500,7 +277597,7 @@
   },
   "20261223-alanyada-universite-ve-platform-arasinda-dil-egitimi-is-2e81a.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T03:01:34+03:00",
+   "tarih": "2026-12-24T04:50:16+03:00",
    "baslik": "Alanya'da üniversite ve platform arasında dil eğitimi iş birliği",
    "durum": "bekliyor",
    "metin": {},
@@ -277517,12 +277614,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Haber dil eğitimi iş birliği ile ilgili, görsel ise genel bir ders çalışma ortamını yansıtıyor. Konuyla dolaylı ilişkili.",
-     "gorunen": "Bir masada ders çalışan üç genç öğrenci.",
+     "puan": 6,
+     "gerekce": "Dil eğitimi iş birliği haberine uygun olarak sınıfta ders çalışan öğrencileri gösteren genel bir eğitim görseli.",
+     "gorunen": "Sınıfta ders çalışıp kitap okuyan üniversite öğrencileri.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "neden": "puan 6 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -277532,7 +277629,7 @@
   },
   "20261223-alanyada-tir-dorsesinde-cikan-yangin-korkuttu-5e095.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T03:01:34+03:00",
+   "tarih": "2026-12-24T04:50:16+03:00",
    "baslik": "Alanya'da tır dorsesinde çıkan yangın korkuttu",
    "durum": "bekliyor",
    "metin": {},
@@ -277549,14 +277646,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 2,
-     "gerekce": "Haber Alanya'da geçiyor ancak görseldeki itfaiye üniformaları ve ekipmanları Türkiye'ye ait değil. Yabancı polis/itfaiye unsuru içeriyor.",
-     "gorunen": "Yabancı itfaiye ekiplerinin tır dorsesine müdahalesi.",
-     "ihlaller": [
-      "yabanci_polis"
-     ],
+     "puan": 4,
+     "gerekce": "Fotoğraf tır yangınını genel olarak gösterse de, Alanya'daki olaya ait olmayıp yabancı bir stok görselidir.",
+     "gorunen": "Ormanlık alandaki bir tır dorsesine müdahale eden itfaiye ekipleri.",
+     "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 2 < 7; kesin ret: yabanci_polis"
+     "neden": "puan 4 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -278094,7 +278189,7 @@
   },
   "20261223-aliye-cosardan-elektrik-tarifesi-uyarisi-1b762.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T03:01:34+03:00",
+   "tarih": "2026-12-24T04:50:16+03:00",
    "baslik": "Aliye Coşar'dan elektrik tarifesi uyarısı",
    "durum": "bekliyor",
    "metin": {},
@@ -278111,12 +278206,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Elektrik tarifesi haberiyle ilgili nesne içeriyor fakat milletvekilinin açıklamasını yansıtmayan genel bir görsel.",
-     "gorunen": "Yakından çekilmiş analog elektrik saati kadranı",
+     "puan": 4,
+     "gerekce": "Elektrik tarifesi uyarısı haberi için sayaç görseli kullanılmış ancak milletvekiline veya konunun özeline dair detay içermiyor.",
+     "gorunen": "Yakın plan elektrik sayacı.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "neden": "puan 4 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -278126,17 +278221,17 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-24T03:07:10+03:00",
+  "guncelleme": "2026-12-24T04:54:00+03:00",
   "islenen": 2333,
   "toplu_grup": 403,
-  "tek_tek_grup": 1923,
-  "degisiklik_yok": 7,
+  "tek_tek_grup": 1924,
+  "degisiklik_yok": 6,
   "gorsel_yenilenen": 793,
-  "yayindan_kaldirilacak": 1058,
+  "yayindan_kaldirilacak": 1059,
   "gorsel_korunan": 475,
   "karantina_onerisi": 22,
   "adres_degisen": 457,
-  "bekleyen": 7,
+  "bekleyen": 6,
   "uygulanan": 1
  }
 }
