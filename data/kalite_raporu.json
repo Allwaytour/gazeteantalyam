@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T23:48:44+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 3,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 8
-  },
-  {
    "tarih": "2026-12-15T00:18:48+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6945,130 +6932,30 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 10
+  },
+  {
+   "tarih": "2026-12-24T20:32:50+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Akdeniz Üniversitesine 100 ünitlik yeni diş hastanesi yapılacak",
+     "kaynak": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/yerel-haberler/antalya/akdeniz-universitesine-100-unitlik-dis-hastane-3006522"
+    }
+   ],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-23T15:43:02+03:00",
-   "baslik": "Antalya'da esnaftan banka komisyonu isyanı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/bir-kilo-etten-bankaya-30-tl-antalyada-esnafin-yuzde-3-isyani",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261223-antalyada-esnaftan-banka-komisyonu-isyani-c6c58.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "8792439a09918e81",
-    "puan": 8,
-    "gerekce": "Kartlı ödeme ve pos cihazı net şekilde görülüyor, haberle doğrudan ilgili.",
-    "gorunen": "Temassız ödeme için pos cihazına yaklaştırılan kredi kartı",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-23T15:43:41+03:00",
-   "baslik": "Antalya'nın simgesi Divan Talya kapılarını yeniden açtı",
-   "dosya": "20261223-antalyanin-simgesi-divan-talya-kapilarini-yeniden-acti-6fffc.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:39)"
-  },
-  {
-   "tarih": "2026-12-23T15:43:41+03:00",
-   "baslik": "Korkuteli'nde üç günlük su kesintisi duyurusu",
-   "dosya": "20261223-korkutelinde-uc-gunluk-su-kesintisi-duyurusu-649b7.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-23T15:43:41+03:00",
-   "baslik": "Sunexpress 2027 ve 2028 kış uçuşlarını satışa çıkardı",
-   "dosya": "20261223-sunexpress-2027-ve-2028-kis-ucuslarini-satisa-cikardi-6c920.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 19:13)"
-  },
-  {
-   "tarih": "2026-12-23T16:08:33+03:00",
-   "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/alanyadaki-bir-milyon-avroluk-kripto-para-olayinda-yeni-perde-silah-tehdit-ve-gasp-iddiasi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-23T16:39:17+03:00",
-   "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-otobusculerinden-takograf-zorunlulugu-icin-girisim/392074",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-23T16:40:20+03:00",
-   "baslik": "Antalya Kundu'da doğal sit alanının koruma statüsü değiştirildi",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/antalya-kunduda-sit-alani-statusu-degisti-yeni-imar-donemi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261223-antalya-kunduda-dogal-sit-alaninin-koruma-statusu-32bb3.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 12 column 7 (char 254)"
-   }
-  },
-  {
-   "tarih": "2026-12-23T16:40:41+03:00",
-   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
-   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:40)"
-  },
-  {
-   "tarih": "2026-12-23T16:40:41+03:00",
-   "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
-   "dosya": "20261223-alanya-muteahhitlerinden-belediyeye-ziyaret-5f969.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:10)"
-  },
   {
    "tarih": "2026-12-23T16:40:41+03:00",
    "baslik": "Antalya sağlık çalışanları futbol turnuvasında final heyecanı yaşanacak",
@@ -11329,6 +11216,129 @@
    "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
    "dosya": "20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
    "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T20:33:05+03:00",
+   "baslik": "Alanya'da uluslararası öğrenciler için istişare toplantısı düzenlendi",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-uluslararasi-ogrenciler-icin-istisare-toplantisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261224-alanyada-uluslararasi-ogrenciler-icin-istisare-toplantisi-9a235.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "097174a22f858198",
+    "puan": 7,
+    "gerekce": "Uluslararası öğrencilerin uyum ve eğitim süreçlerini temsil eden uygun bir toplantı ortamı sunuyor.",
+    "gorunen": "Kütüphanede kitap inceleyen ve tartışan multikültürel öğrenci grubu.",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-24T20:33:25+03:00",
+   "baslik": "Akdeniz Üniversitesine 100 ünitlik yeni diş hastanesi yapılacak",
+   "kaynak": "DHA | Demirören Haber Ajansı",
+   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/akdeniz-universitesine-100-unitlik-dis-hastane-3006522",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "baslik: Türkçe karakteri eksik kelimeler: diş",
+     "spot: Türkçe karakteri eksik kelimeler: Diş, diş",
+     "metin: Türkçe karakteri eksik kelimeler: Diş, diş",
+     "etiketler: Türkçe karakteri eksik kelimeler: Diş",
+     "yeni özel ad"
+    ],
+    "degisiklikler": [
+     "metin: üniversitesi → üniversite"
+    ],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261224-akdeniz-universitesine-100-unitlik-yeni-dis-hastanesi-63cc6.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T20:33:34+03:00",
+   "baslik": "Alanya'da 1 Ocak 2027'de kâğıt fatura dönemi sona eriyor",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/alanyada-3-bin-tl-siniri-kalkiyor-esnafa-kritik-e-fatura-uyarisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: ' →  "
+    ],
+    "kurallar": [
+     "metin: Başkanlığı e→Başkanlığı'e",
+     "metin: Başkanlığı e→Başkanlığı'e"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261224-alanyada-1-ocak-2027de-kagit-fatura-donemi-sona-eriyor-65cef.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons, pixabay): adayların hepsi elendi (tekrar/indirme/kalite)"
+   }
+  },
+  {
+   "tarih": "2026-12-24T20:34:08+03:00",
+   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
+   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons, pixabay): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T20:34:08+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons, pixabay): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T20:34:08+03:00",
+   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
+   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T20:34:08+03:00",
+   "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
+   "dosya": "20261223-alanya-muteahhitlerinden-belediyeye-ziyaret-5f969.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T20:34:08+03:00",
+   "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
+   "dosya": "20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T20:34:08+03:00",
+   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
+   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
+   "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }

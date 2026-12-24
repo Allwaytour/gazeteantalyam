@@ -42,7 +42,7 @@ kaynak_url: https://www.yenialanya.com/alanyadaki-bir-milyon-avroluk-kripto-para
 bekleme:
   ilk: '2026-12-23T16:08:58+03:00'
   deneme: 2
-  sonraki: '2026-12-24T20:19:09+03:00'
+  sonraki: '2026-12-24T21:19:08+03:00'
   brief:
     ana_konu: Kripto para ve gasp iddialarıyla ilgili emniyete yapılan şikayet ve soruşturma süreci.
     olmasi_gereken:
