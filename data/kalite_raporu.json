@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T16:48:01+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.5,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-14T17:18:02+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6943,108 +6928,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 10
+  },
+  {
+   "tarih": "2026-12-24T13:02:09+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 3,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-22T20:08:09+03:00",
-   "baslik": "Alihan Kuriş suç örgütü operasyonu Gazipaşa'ya sıçradı",
-   "dosya": "20261222-alihan-kuris-suc-orgutu-operasyonu-gazipasaya-sicradi-7b752.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:06)"
-  },
-  {
-   "tarih": "2026-12-22T20:08:09+03:00",
-   "baslik": "Antalya'da turizmi 12 aya yaymak için EXPO alanı fuar merkezine dönüştürülüyor",
-   "dosya": "20261222-antalyada-turizmi-12-aya-yaymak-icin-expo-alani-fuar-1d0c8.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:08)"
-  },
-  {
-   "tarih": "2026-12-22T20:08:09+03:00",
-   "baslik": "Manukyan'ın miras listesindeki Alanya detayları yeniden gündemde",
-   "dosya": "20261222-manukyanin-miras-listesindeki-alanya-detaylari-yeniden-4d79e.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:07)"
-  },
-  {
-   "tarih": "2026-12-22T20:36:41+03:00",
-   "baslik": "Alanya yabancıya konut satışında Türkiye birincisi oldu",
-   "kaynak": "Manşet Alanya",
-   "kaynak_url": "https://www.mansetalanya.com/konutun-pasaportu-sorulsa-cevap-alanya",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-alanya-yabanciya-konut-satisinda-turkiye-birincisi-oldu-47686.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "seçilen görsel indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g40da6b6ce2af6e9928a7f8207b5eb73385ba51e73c7bbc6d8e5c69b3f9006ac1482300fefe49639726695865c066795784ace"
-   }
-  },
-  {
-   "tarih": "2026-12-22T20:36:57+03:00",
-   "baslik": "Alanya muhtarlarından Ankara çıkarması: Talepler iletildi",
-   "dosya": "20261222-alanya-muhtarlarindan-ankara-cikarmasi-talepler-iletildi-1c752.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:08)"
-  },
-  {
-   "tarih": "2026-12-22T20:36:57+03:00",
-   "baslik": "Serik'te mühürlenen apartmanda yaşayan 8 aile çadırda nöbet tutuyor",
-   "dosya": "20261222-serikte-muhurlenen-apartmanda-yasayan-8-aile-cadirda-nobet-c1f36.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:36)"
-  },
-  {
-   "tarih": "2026-12-22T21:06:44+03:00",
-   "baslik": "Antalya'da sıfır otomobil mağduriyeti: 3 aydır parça bekleniyor",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyada-luks-otomobil-magduriyeti-aku-yok-denilerek-3-aydir-teslim-edilmiyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-antalyada-sifir-otomobil-magduriyeti-3-aydir-parca-ec31e.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "6d20740a6556e115",
-    "puan": 7,
-    "gerekce": "Haberin konusu olan servis ortamını yansıtıyor, okuru yanıltmıyor. Konuyla en alakalı görsel.",
-    "gorunen": "Modern bir otomobil servis alanı.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T21:07:46+03:00",
-   "baslik": "Antalya'da 5 otobüs hattının güzergahında değişiklik yapıldı",
-   "dosya": "20261222-antalyada-5-otobus-hattinin-guzergahinda-degisiklik-yapildi-465b2.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:38)"
-  },
-  {
-   "tarih": "2026-12-22T21:07:46+03:00",
-   "baslik": "Atsorm: Büyüme cebe yansımıyor, sanayi ve turizmde çözüm şart",
-   "dosya": "20261222-atsorm-buyume-cebe-yansimiyor-sanayi-ve-turizmde-cozum-sart-6eddd.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 00:38)"
-  },
   {
    "tarih": "2026-12-22T21:07:46+03:00",
    "baslik": "İçişleri Bakanlığı müşaviri Engin'den Alanya kaymakamına ziyaret",
@@ -11448,6 +11347,108 @@
    "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
    "dosya": "20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
    "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T13:04:48+03:00",
+   "baslik": "Kepez'de yağmur suyu kanallarında temizlik çalışması başladı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/kepezin-68-mahallesinde-temizlik-seferberligi-basladi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261224-kepezde-yagmur-suyu-kanallarinda-temizlik-calismasi-basladi-5d9a4.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T13:05:41+03:00",
+   "baslik": "Antalya 2026'da 24,6 milyon konaklama tesisi girişiyle dünya birincisi oldu",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-zirveye-yerlesti-recep-yavuzdan-rakam-uyarisi-geldi/392127",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+   },
+   "dosya": "karantina/haber/20261224-antalya-2026da-24-6-milyon-konaklama-tesisi-girisiyle-dunya-154ad.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T13:06:50+03:00",
+   "baslik": "Zemin ve etüt kuruluşlarında yeni dönem başlıyor",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyali-baskan-yasanacak-degisimi-anlatti-zemin-ve-etut-ile-ilgili-hersey-degisiyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "yeni özel ad"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261224-zemin-ve-etut-kuruluslarinda-yeni-donem-basliyor-cfaff.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T13:07:01+03:00",
+   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
+   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T13:07:01+03:00",
+   "baslik": "Antalya 24,6 milyon ziyaretçiyle dünya turizm sıralamasında zirveye yerleşti",
+   "dosya": "20261223-antalya-24-6-milyon-ziyaretciyle-dunya-turizm-siralamasinda-196ea.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T13:07:01+03:00",
+   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
+   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T13:07:01+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T13:07:01+03:00",
+   "baslik": "Antalya'da Batmanlılar Taziye Evi ve Semt Konağı hizmete açıldı",
+   "dosya": "20261223-antalyada-batmanlilar-taziye-evi-ve-semt-konagi-hizmete-4afc4.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T13:07:01+03:00",
+   "baslik": "Antalya'da çocuk koordinasyon kurulu toplandı",
+   "dosya": "20261223-antalyada-cocuk-koordinasyon-kurulu-toplandi-f3481.md",
+   "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
