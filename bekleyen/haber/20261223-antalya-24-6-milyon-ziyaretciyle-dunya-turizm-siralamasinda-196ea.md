@@ -41,7 +41,7 @@ kaynak_url: https://www.turizmguncel.com/haber/antalya-zirvede-istanbul-ilk-10da
 bekleme:
   ilk: '2026-12-23T20:39:41+03:00'
   deneme: 1
-  sonraki: '2026-12-24T16:48:40+03:00'
+  sonraki: '2026-12-24T18:49:43+03:00'
   brief:
     ana_konu: Antalya'nın 24,6 milyon ziyaretçiyle dünya turizm sıralamasında birinci olması
     olmasi_gereken:

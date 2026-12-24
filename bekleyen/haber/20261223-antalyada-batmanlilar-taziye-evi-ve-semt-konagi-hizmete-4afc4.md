@@ -41,8 +41,8 @@ kaynak: Batman Gazetesi
 kaynak_url: https://www.batmangazetesi.com.tr/haber/antalya-daki-batmanlilara-taziye-evi-ve-semt-konagi-69203.html
 bekleme:
   ilk: '2026-12-23T20:11:39+03:00'
-  deneme: 0
-  sonraki: '2026-12-24T16:48:40+03:00'
+  deneme: 1
+  sonraki: '2026-12-24T02:11:39+03:00'
   brief:
     ana_konu: Antalya'da açılan Batmanlılar Taziye Evi ve Semt Konağı binası
     olmasi_gereken:
@@ -62,7 +62,7 @@ bekleme:
     - taziye evi
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: adayların hepsi elendi (tekrar/indirme/kalite)
   kaynak_ts: 1798018500
 ---
 Batmanlı iş insanı Sancar Doğmuş tarafından Antalya'da yaptırılan Batmanlılar Taziye Evi ve Semt Konağı hizmete açıldı. Antalya'da yaşayan Batmanlıların kullanımına sunulan tesis, hemşehrilerin bir araya gelebileceği ortak bir buluşma alanı olacak. Antalya Batmanlılar Derneği Başkanı Necat Pekince, tesisin kazandırılmasına katkı sunan Sancar Doğmuş ve ailesine teşekkür ederek plaket takdim etti. Antalya'da taziye evi ve semt konağına ihtiyaç duyduklarını belirten Pekince, bu hizmetin Batmanlılar arasındaki dayanışmayı güçlendireceğini ifade etti. Pekince, dernek olarak önümüzdeki süreçte yeni hizmetleri hayata geçirmeyi hedeflediklerini söyledi.
