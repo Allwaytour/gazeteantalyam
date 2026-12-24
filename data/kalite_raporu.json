@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T22:48:50+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-14T23:18:59+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6945,127 +6932,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-24T19:32:50+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-23T13:40:38+03:00",
-   "baslik": "Coşar'dan elektrik tarifesi tepkisi: Tasarruf vatandaşın sırtına yüklenemez",
-   "dosya": "20261223-cosardan-elektrik-tarifesi-tepkisi-tasarruf-vatandasin-3d0fb.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 17:39)"
-  },
-  {
-   "tarih": "2026-12-23T14:09:54+03:00",
-   "baslik": "Antalya sağlık çalışanları futbol turnuvasında final heyecanı yaşanacak",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/spor/antalya-il-saglik-mudurlugu-futbol-turnuvasinda-final-heyecani/392058",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261223-antalya-saglik-calisanlari-futbol-turnuvasinda-final-c4d09.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-23T14:10:54+03:00",
-   "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyada-sorun-ve-talepler-ozcelike-iletildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261223-alanya-muteahhitlerinden-belediyeye-ziyaret-5f969.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-23T14:11:09+03:00",
-   "baslik": "Alanya'da tır dorsesinde çıkan yangın korkuttu",
-   "dosya": "20261223-alanyada-tir-dorsesinde-cikan-yangin-korkuttu-5e095.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:10)"
-  },
-  {
-   "tarih": "2026-12-23T14:39:39+03:00",
-   "baslik": "Gündoğmuş'ta mermer ocağına karşı doğa buluşması düzenlenecek",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/yarendede-icin-buyuk-bulusma",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "metin: Türkçe karakteri eksik kelimeler: Kozağacı, pasa"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261223-gundogmusta-mermer-ocagina-karsi-doga-bulusmasi-duzenlenecek-d03cf.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-23T14:39:47+03:00",
-   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
-   "kaynak": "Antalya3T",
-   "kaynak_url": "https://www.antalyabihaber.com/universitedeki-gizli-kamera-sorusturmasinda-dikkat-ceken-baglanti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-23T14:41:39+03:00",
-   "baslik": "Antalya'da tarım sektörünün sorunları ve beklentileri ele alındı",
-   "kaynak": "Mersin Haber",
-   "kaynak_url": "https://www.mersinhaber.com/haber-antalyada-tarim-sorunlari-uzerine-yapilan-aciklamalar/880025",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261223-antalyada-tarim-sektorunun-sorunlari-ve-beklentileri-ele-1e489.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-12-23T14:42:41+03:00",
-   "baslik": "Aliye Coşar'dan elektrik tarifesi uyarısı",
-   "dosya": "20261223-aliye-cosardan-elektrik-tarifesi-uyarisi-1b762.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 18:12)"
-  },
   {
    "tarih": "2026-12-23T15:08:20+03:00",
    "baslik": "Gazipaşa'da dolum tesisi önünde TIR yangını paniği",
@@ -11441,6 +11323,92 @@
    "deneme": 1,
    "sonuc": "seçildi (7/10, pixabay)",
    "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-24T19:33:13+03:00",
+   "baslik": "Sevgi Evi'ndeki çocuğun yardım çığlığı görüntüsünü paylaşan komşu konuştu",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyadaki-sevgi-evinde-yeni-gelisme-videoyu-paylasan-komsu-akdeniz-gerceke-konustu/392152",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261224-sevgi-evindeki-cocugun-yardim-cigligi-goruntusunu-paylasan-a0a1c.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-24T19:33:54+03:00",
+   "baslik": "Alanya'da iskanlı binalar 5 yılda bir denetlenecek",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanya-dikkat-apartmanlar-5-yilda-bir-denetlenecek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik",
+     "kaynak karşılaştırması: yer"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261224-alanyada-iskanli-binalar-5-yilda-bir-denetlenecek-f7525.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T19:34:09+03:00",
+   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
+   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T19:34:09+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T19:34:09+03:00",
+   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
+   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T19:34:09+03:00",
+   "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
+   "dosya": "20261223-alanya-muteahhitlerinden-belediyeye-ziyaret-5f969.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T19:34:09+03:00",
+   "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
+   "dosya": "20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T19:34:09+03:00",
+   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
+   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
   }
  ]
 }
