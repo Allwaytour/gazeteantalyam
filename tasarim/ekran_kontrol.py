@@ -40,7 +40,8 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
     manset = page.locator(".ga-ust a").evaluate_all("links => links.map(a => a.href)")
     bant = page.locator(".ga-bant:not(.ga-acil) a").evaluate_all("links => links.map(a => a.href)")
     assert len(manset) == len(set(manset)) and not set(bant).intersection(manset)
-    assert page.locator(".ak-guncel .ga-son li").count() == 6
+    son = page.locator(".ak-guncel .ga-son li a").evaluate_all("links => links.map(a => a.href)")
+    assert len(son) == 6 and not set(son).intersection(manset + bant[:1])
     assert page.locator(".ak-yan a").count() == 2
     assert page.locator(".ga-ust img[fetchpriority=high]").count() == 1
     for width in (1440, 1280, 1151, 1061, 1024, 981, 900, 820, 768, 641, 640, 420, 390, 360, 320):
@@ -55,10 +56,12 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
         if width > 980:
             assert page.locator(".ga-nav nav").evaluate("nav=>nav.scrollWidth <= nav.clientWidth+1"), width
         print(width, stats)
-        if width in (1280,390,320,820):
+        if width in (1280,390,1440):
             ekran(page,"ana"+str(width))
         if width in (1280,390):
             page.screenshot(path=f"ana-{width}.jpg",quality=75)
+            page.mouse.move(0,0)
+            ekran(page,"spor"+str(width),".ak-spor")
             page.locator("section.ak-spor").scroll_into_view_if_needed()
             page.wait_for_function("document.querySelector('.ak-spor img')?.naturalWidth>0")
             page.locator("section.ak-spor").screenshot(path=f"spor-{width}.jpg",quality=78)
@@ -96,8 +99,7 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
         assert not page.locator(".wa-yuzen").count()
         assert page.locator(".ga-nav [aria-current=location]").count() == 1
         page.evaluate("document.fonts.ready")
-        if width == 390:
-            ekran(page,"haber390")
+        ekran(page,"haber"+str(width))
         page.screenshot(path=f"haber-{width}.jpg",quality=75)
         assert page.evaluate("document.documentElement.scrollWidth") <= width
         size = lambda: page.locator("#haber-metni").evaluate("el=>parseFloat(getComputedStyle(el).fontSize)")
@@ -123,6 +125,7 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
     page.locator('[data-tema-sec]').click()
     page.reload()
     assert page.locator('html').get_attribute("data-tema") == "gece"
+    ekran(page,"gece390")
     page.screenshot(path="gece-390.jpg",quality=80)
     page.locator(".ga-sahne:visible a").click()
     assert page.locator('[data-tema-sec]').get_attribute("aria-pressed") == "true"

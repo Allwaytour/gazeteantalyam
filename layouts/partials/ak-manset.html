@@ -32,4 +32,8 @@
     {{ $yan = $yan | append . }}{{ $gg = $gg | append (partial "gorsel-anahtar.html" .gorsel) }}{{ $kullanilan = $kullanilan | append .link }}
   {{ end }}
 {{ end }}
-{{ return (dict "slayt" $slayt "yan" $yan "metin" $mmetin "sirali" $sirali "linkler" $kullanilan "gorseller" $gg) }}
+{{/* İlk bakışta aynı başlığı hem bantta hem de Son Haberler'de göstermeyelim. */}}
+{{ $bant := where (first 24 $hepsi) "link" "not in" $kullanilan }}
+{{ $acil := first 1 (where (where $hepsi "son_dakika" true) "ts" "ge" (sub now.Unix 43200)) }}
+{{ range ($acil | default (first 1 $bant)) }}{{ $kullanilan = $kullanilan | append .link }}{{ end }}
+{{ return (dict "bant" $bant "acil" $acil "slayt" $slayt "yan" $yan "metin" $mmetin "sirali" $sirali "linkler" $kullanilan "gorseller" $gg) }}

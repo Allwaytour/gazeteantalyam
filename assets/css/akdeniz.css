@@ -24,7 +24,7 @@
 .gazete .ga-sol{gap:16px;flex:none}
 .gazete .ga-kunye .logo{display:inline-flex;align-items:center;gap:7px;line-height:1;white-space:nowrap}
 .ak-gunes{color:var(--ak-vurgu);width:clamp(37px,3.1vw,46px);height:auto}
-.ak-ad{font:830 clamp(26px,2.25vw,33px)/1 var(--font);letter-spacing:-.069em;color:var(--metin)}
+.ak-ad{font:830 clamp(26px,2.25vw,33px)/1.17 var(--font);padding-right:.08em;letter-spacing:-.069em;color:var(--metin)}
 .ak-ad span{color:var(--ak-vurgu);font-weight:770}
 .gazete .ga-sag{gap:10px;flex:none}
 .gazete .ga-btn{color:var(--metin);min-width:37px;min-height:40px;border-radius:50%}
