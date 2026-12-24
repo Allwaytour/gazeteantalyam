@@ -1,9 +1,17 @@
 {{ $hepsi := partialCached "haberler.html" . "hepsi" }}
-{{ $acil := first 1 (where (where $hepsi "son_dakika" true) "ts" "ge" (sub now.Unix 43200)) }}
-{{ if $hepsi }}
+{{ $acil := slice }}
+{{/* Ana sayfada manşetteki haberleri tekrar etme. Acil duyurular her zaman öncelikli. */}}
+{{ if .IsHome }}
+  {{ $manset := partialCached "ak-manset.html" . }}
+  {{ $hepsi = $manset.bant }}
+  {{ $acil = $manset.acil }}
+{{ else }}
+  {{ $acil = first 1 (where (where $hepsi "son_dakika" true) "ts" "ge" (sub now.Unix 43200)) }}
+{{ end }}
+{{ if or $hepsi $acil }}
 <section class="ga-bant{{ if $acil }} ga-acil{{ end }}" aria-label="Haber akışı" data-dizi>
   <div class="kap">
-    <strong>{{ if $acil }}Son dakika{{ else }}Son gelişmeler{{ end }}</strong>
+    <strong>{{ if $acil }}Son dakika{{ else }}<span>Son gelişmeler</span><span class="ak-kisa">Gündem</span>{{ end }}</strong>
     <div class="ga-bant-liste" aria-live="polite">
       {{ $dizi := first 8 $hepsi }}{{ if $acil }}{{ $dizi = $acil | append (first 7 (where $hepsi "link" "!=" (index $acil 0).link)) }}{{ end }}
       {{ range $i,$h := $dizi }}<a href="{{ .link }}" data-sayfa {{ if $i }}hidden{{ end }}><time datetime="{{ .iso }}" data-saat>{{ substr .iso 11 5 }}</time><span>{{ .baslik }}</span></a>{{ end }}

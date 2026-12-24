@@ -1,28 +1,40 @@
 <a class="gizli ga-atla" href="#icerik">İçeriğe geç</a>
 {{ $simdiki := .RelPermalink }}
+{{ $bolum := "" }}
+{{ if and .IsPage (eq .Section "haber") }}{{ $bolum = index (.Params.kategoriler | default (slice "Gündem")) 0 }}{{ end }}
 <header id="sayfa-basi" class="ga-bas">
+  <div class="ak-bilgi"><div class="kap">
+    <div class="ak-bilgi-sol">
+      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18"/></svg><span id="bugun">{{ now.Format "02.01.2006" }}</span></span>
+      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Antalya <b id="hava-kisa"></b></span>
+    </div>
+    <div class="ak-bilgi-sag">
+      <a href="https://www.antalyaeo.org.tr/tr/nobetci-eczaneler" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6Z"/></svg>Nöbetçi Eczaneler</a>
+      <a href="https://www.google.com/maps/@36.8969,30.7133,12z/data=!5m1!1e1" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 11 2-6h10l2 6M3 17v3m18-3v3M7 14h1m8 0h1"/><rect x="3" y="10" width="18" height="8" rx="2"/></svg>Trafik Haritası</a>
+      {{ with site.Data.site.instagram }}<a href="{{ . }}" target="_blank" rel="noopener">{{ partial "ig-ikon.html" 14 }}Instagram</a>{{ end }}
+    </div>
+  </div></div>
   <div class="kap ga-kunye" id="piyasa" data-enlem="{{ site.Params.enlem }}" data-boylam="{{ site.Params.boylam }}">
     <div class="ga-sol">
-      <button class="ga-btn" type="button" data-ac="mobil-menu" aria-controls="mobil-menu" aria-label="Menüyü aç" aria-expanded="false"><svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h14"/></svg></button>
-      <div class="ga-takvim"><span id="bugun">{{ now.Format "02.01.2006" }}</span><span>Antalya <b id="hava-kisa"></b></span></div>
+      <button class="ga-btn ak-menu" type="button" data-ac="mobil-menu" aria-controls="mobil-menu" aria-label="Menüyü aç" aria-expanded="false"><svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h14"/></svg></button>
+      <a class="logo" href="{{ "/" | relURL }}" aria-label="{{ site.Title }} ana sayfa"><img src="{{ "images/logo.png" | relURL }}" alt="{{ site.Title }}" width="640" height="471"></a>
     </div>
-    <a class="logo" href="{{ "/" | relURL }}" aria-label="{{ site.Title }} ana sayfa"><img src="{{ "images/logo.png" | relURL }}" alt="{{ site.Title }}" width="640" height="471"></a>
+  <div class="ga-nav"><nav class="ak-list" aria-label="Kategoriler">
+    <a class="ak-ev" href="{{ "/" | relURL }}" {{ if .IsHome }}aria-current="page"{{ end }}>Ana Sayfa</a>
+    {{ range site.Data.site.kategoriler }}{{ $u := partial "terim-url.html" (slice "kategoriler" .) }}
+    <a class="{{ if in (slice "Sağlık" "Eğitim") . }}ak-ek{{ else if in (slice "Kültür-Sanat" "Yaşam") . }}ak-diger{{ end }}" href="{{ $u }}" {{ if eq $u $simdiki }}aria-current="page"{{ else if eq . $bolum }}aria-current="location"{{ end }}>{{ . }}</a>{{ end }}
+    <a class="ak-yazar" href="{{ "yazarlar/" | relURL }}" {{ if or (eq .Section "kose") (eq .Section "yazarlar") }}aria-current="page"{{ end }}>Yazarlar</a>
+    <button type="button" data-ac="ga-ilceler" aria-controls="ga-ilceler" aria-expanded="false">İlçeler<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button>
+  </nav></div>
     <div class="ga-sag">
       <button class="ga-btn ga-tema" data-tema-sec type="button" aria-label="Gece modu" aria-pressed="false">
         <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14.5A9 9 0 0 1 9.5 3.2a9 9 0 1 0 11.3 11.3Z"/></svg>
         <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
       </button>
-      <button class="ga-btn" type="button" data-ac="arama-panel" aria-controls="arama-panel" aria-label="Haberlerde ara" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l6 6"/></svg><span>Ara</span></button>
-      {{ with site.Data.site.whatsapp }}<a class="ga-ihbar" href="https://wa.me/{{ . }}" target="_blank" rel="noopener">{{ partial "wa-ikon.html" 18 }} İhbar Hattı</a>{{ end }}
+      <button class="ga-btn" type="button" data-ac="arama-panel" aria-controls="arama-panel" aria-label="Haberlerde ara" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l6 6"/></svg></button>
+      {{ with site.Data.site.whatsapp }}<a class="ga-ihbar" aria-label="WhatsApp ihbar hattı" href="https://wa.me/{{ . }}?text={{ "Merhaba Gazete Antalya, bir haber ihbarım var:" | urlquery }}" target="_blank" rel="noopener">{{ partial "wa-ikon.html" 18 }}<span>İhbar Hattı</span></a>{{ end }}
     </div>
   </div>
-  <div class="ga-nav"><nav class="kap" aria-label="Kategoriler">
-    <a href="{{ "/" | relURL }}" {{ if .IsHome }}aria-current="page"{{ end }}>Ana Sayfa</a>
-    {{ range site.Data.site.kategoriler }}{{ $u := partial "terim-url.html" (slice "kategoriler" .) }}
-    <a href="{{ $u }}" {{ if eq $u $simdiki }}aria-current="page"{{ end }}>{{ . }}</a>{{ end }}
-    <a href="{{ "yazarlar/" | relURL }}" {{ if or (eq .Section "kose") (eq .Section "yazarlar") }}aria-current="page"{{ end }}>Yazarlar</a>
-    <button type="button" data-ac="ga-ilceler" aria-controls="ga-ilceler" aria-expanded="false">İlçeler<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button>
-  </nav></div>
   <div class="mobil-menu ga-ilceler" id="ga-ilceler" hidden><div class="kap mm-izgara mm-ilce">
     {{ range site.Data.site.ilceler }}<a href="{{ partial "terim-url.html" (slice "ilceler" .) }}">{{ . }}</a>{{ end }}
   </div></div>
@@ -61,7 +73,7 @@
 
 
 </header>
-{{ partialCached "akis-bandi.html" . }}
+{{ partialCached "akis-bandi.html" . .IsHome }}
 {{/* Üst reklam: ana sayfada manşet bloğunun altında, haber sayfasında ilk paragraftan sonra gösterilir; öteki sayfalarda burada.
      Görselin oranında sabit yer ayrılır (içerik kaymaz). */}}
 {{ if not (or .IsHome (and .IsPage (in (slice "haber" "kose") .Section))) }}<div class="ust-reklam"><div class="kap">{{ partial "reklam-banner.html" "ust" }}</div></div>{{ end }}

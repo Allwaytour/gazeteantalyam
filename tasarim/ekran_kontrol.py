@@ -5,6 +5,13 @@ from threading import Thread
 from playwright.sync_api import sync_playwright
 
 class Sessiz(SimpleHTTPRequestHandler):
+    def handle(self):
+        try:
+            super().handle()
+        except (BrokenPipeError, ConnectionResetError):
+            # Ekran değişince tarayıcı önceki görsel isteğini iptal edebilir.
+            pass
+
     def log_message(self, *args):
         pass
 
@@ -19,17 +26,44 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
     page.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
     page.goto(base)
     page.evaluate("document.fonts.ready")
-    for width in (1440, 1280, 1024, 820, 768, 640, 390, 360, 320):
+    logo = page.locator(".ga-kunye .logo img")
+    assert logo.get_attribute("src") == page.locator(".alt-logo img").get_attribute("src") == "/images/logo.png"
+    assert logo.evaluate("e=>e.naturalWidth>0")
+    manset = page.locator(".ga-ust a").evaluate_all("links => links.map(a => a.href)")
+    bant = page.locator(".ga-bant:not(.ga-acil) a").evaluate_all("links => links.map(a => a.href)")
+    assert len(manset) == len(set(manset)) and not set(bant).intersection(manset)
+    son = page.locator(".ak-guncel .ga-son li a").evaluate_all("links => links.map(a => a.href)")
+    assert len(son) == 6 and not set(son).intersection(manset + bant[:1])
+    assert page.locator(".ak-yan a").count() == 2
+    assert page.locator(".ga-ust img[fetchpriority=high]").count() == 1
+    for width in (1920, 1440, 1320, 1280, 1151, 1061, 1024, 981, 900, 820, 768, 641, 640, 420, 390, 360, 320):
         page.set_viewport_size({"width": width, "height": 940})
         stats = page.evaluate("""() => ({
             genislik: document.documentElement.scrollWidth,
-            kirpilan: [...document.querySelectorAll('.hk-b, .ga-son li span, .yazar-baslik')]
+            kirpilan: [...document.querySelectorAll('.hk-b, .ga-son li span, .yazar-baslik, .ak-yan h2')]
               .filter(el=> el.offsetWidth && (el.scrollWidth > el.clientWidth+2 || el.scrollHeight > el.clientHeight+2))
               .map(el=>el.innerText)
         })""")
+        assert page.locator(".ga-sag .ga-ihbar").is_visible(), width
+        assert logo.is_visible()
+        assert logo.evaluate("""img=>{
+            const {left, right} = img.getBoundingClientRect()
+            return [...document.querySelectorAll('.ga-kunye .ga-btn,.ga-kunye .ga-ihbar')].every(button=>{
+                const rect=button.getBoundingClientRect()
+                return rect.right<=left || rect.left>=right
+            })
+        }"""), width
+        if width > 980:
+            nav = page.locator(".ga-nav nav").evaluate("el=>[el.scrollWidth,el.clientWidth]")
+            if nav[0] > nav[1]+1:
+                errors.append((width,"Menü taşması",nav))
         print(width, stats)
         if width in (1280,390):
             page.screenshot(path=f"ana-{width}.jpg",quality=75)
+            page.locator("section.ak-spor").scroll_into_view_if_needed()
+            page.wait_for_function("document.querySelector('.ak-spor img')?.naturalWidth>0")
+            page.locator("section.ak-spor").screenshot(path=f"spor-{width}.jpg",quality=78)
+            page.evaluate("window.scrollTo({top:0,behavior:'instant'})")
         if stats["genislik"] > width or stats["kirpilan"]:
             errors.append((width,stats))
         # Harflerin çizgiden taşan uçları değil, manşetin gerçek kırpma sınırı önemlidir.
@@ -60,6 +94,8 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
         page.keyboard.press("Escape")
         page.locator(".ga-sahne:visible a").click()
         page.locator("#haber-metni").wait_for()
+        assert not page.locator(".wa-yuzen").count()
+        assert page.locator(".ga-nav [aria-current=location]").count() == 1
         page.evaluate("document.fonts.ready")
         page.screenshot(path=f"haber-{width}.jpg",quality=75)
         assert page.evaluate("document.documentElement.scrollWidth") <= width
