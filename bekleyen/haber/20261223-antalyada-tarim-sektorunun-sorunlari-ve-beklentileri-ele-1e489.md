@@ -43,7 +43,7 @@ kaynak_url: https://www.mersinhaber.com/haber-antalyada-tarim-sorunlari-uzerine-
 bekleme:
   ilk: '2026-12-23T14:42:32+03:00'
   deneme: 2
-  sonraki: '2026-12-25T02:18:40+03:00'
+  sonraki: '2026-12-25T03:18:43+03:00'
   brief:
     ana_konu: Antalya Ticaret Borsası toplantısında tarım sektörü ve üretici sorunları ele alındı.
     olmasi_gereken:
