@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T14:47:49+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-14T15:18:11+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6948,153 +6933,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-24T11:01:54+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 2,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "kurum": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 10.0,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-22T16:39:28+03:00",
-   "baslik": "Antalya'da 5 otobüs hattının güzergahında değişiklik yapıldı",
-   "dosya": "20261222-antalyada-5-otobus-hattinin-guzergahinda-degisiklik-yapildi-465b2.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:38)"
-  },
-  {
-   "tarih": "2026-12-22T16:39:28+03:00",
-   "baslik": "Antalya'da turizmi 12 aya yaymak için EXPO alanı fuar merkezine dönüştürülüyor",
-   "dosya": "20261222-antalyada-turizmi-12-aya-yaymak-icin-expo-alani-fuar-1d0c8.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:08)"
-  },
-  {
-   "tarih": "2026-12-22T16:39:28+03:00",
-   "baslik": "Serik'te mühürlenen apartmanda yaşayan 8 aile çadırda nöbet tutuyor",
-   "dosya": "20261222-serikte-muhurlenen-apartmanda-yasayan-8-aile-cadirda-nobet-c1f36.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:36)"
-  },
-  {
-   "tarih": "2026-12-22T17:06:39+03:00",
-   "baslik": "Alanya'daki otel yönetiminden sahipsiz hayvanlara destek",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/tb-hotelsten-alanyanin-can-dostlarina-destek",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-alanyadaki-otel-yonetiminden-sahipsiz-hayvanlara-destek-b3a25.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "bcc7c1505f7e0855",
-    "puan": 8,
-    "gerekce": "Köpek ve barınak öğesini net şekilde gösteriyor, haberi iyi temsil ediyor.",
-    "gorunen": "Ahşap kulübesine sığınmış bir sokak köpeği.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T17:07:41+03:00",
-   "baslik": "Antalya Gençlik Spor Pizza Bulls deplasmanda kaybetti",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/antalya-genclik-spor-pizza-bulls-karatay-belediyespora-88-83-maglup-oldu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-antalya-genclik-spor-pizza-bulls-deplasmanda-kaybetti-043d7.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "43b08cdf5688d0bb",
-    "puan": 7,
-    "gerekce": "Salon ve basketbol temasına uygun ancak takımlar tam olarak uyuşmuyor.",
-    "gorunen": "Kapalı salonda basketbol maçı oynayan sporcular",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T17:08:46+03:00",
-   "baslik": "Döşemealtı'nda kontrolsüz kavşak isyanı",
-   "dosya": "20261222-dosemealtinda-kontrolsuz-kavsak-isyani-a301b.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:07)"
-  },
-  {
-   "tarih": "2026-12-22T17:36:52+03:00",
-   "baslik": "Alanya Kaymakamı Öztürk'e ALTSO Meslek Yüksekokulu'ndan ziyaret",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/altso-myodan-alanya-kaymakami-ozturke-ziyaret",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-alanya-kaymakami-ozturke-altso-meslek-yuksekokulundan-c6667.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T17:37:28+03:00",
-   "baslik": "Antalya ve bölgesinde gelir dağılımı uçurumu zirvede yer aldı",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/antalya-rekor-kirdi-zengini-cok-zengin-yoksulu-cok-yoksul",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: hane halkı → hanehalkı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-antalya-ve-bolgesinde-gelir-dagilimi-ucurumu-zirvede-yer-17e5f.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "2d68e22649cdbb81",
-    "puan": 8,
-    "gerekce": "Artan grafik formundaki para kuleleri, gelir dağılımı ve uçurum temasını başarılı şekilde simgelemektedir.",
-    "gorunen": "Soldan sağa doğru artan yükseklikte madeni para kuleleri",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T17:39:16+03:00",
-   "baslik": "Alanya'da ALTSO üyelerine özel akaryakıt indirimi protokolleri imzalandı",
-   "kaynak": "Mersin Haber",
-   "kaynak_url": "https://www.mersinhaber.com/haber-alanyada-altso-uyelerine-ozel-akaryakit-indirimi-protokolleri-imzalandi/879432",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-alanyada-altso-uyelerine-ozel-akaryakit-indirimi-80eba.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
   {
    "tarih": "2026-12-22T17:41:05+03:00",
    "baslik": "Antalya genelindeki asayiş denetimlerinde 1560 şüpheli yakalandı",
@@ -11559,6 +11415,117 @@
    "tarih": "2026-12-24T10:32:09+03:00",
    "baslik": "Antalya'da çocuk koordinasyon kurulu toplandı",
    "dosya": "20261223-antalyada-cocuk-koordinasyon-kurulu-toplandi-f3481.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T11:02:13+03:00",
+   "baslik": "Alanya Belediye Tiyatrosu At oyununu sahneye taşıyor",
+   "kaynak": "Alanya Gazetesi",
+   "kaynak_url": "https://www.alanyagazetesi.com.tr/foto-galeri/alanya-belediye-tiyatrosu-ndan-yeni-oyun-at-yarin-aksam-sahnede_129",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261224-alanya-belediye-tiyatrosu-at-oyununu-sahneye-tasiyor-1b846.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "32c8a28c747502ab",
+    "puan": 10,
+    "gerekce": "Haberin konusu olan Alanya Belediye Tiyatrosu ekibini ve oyun kadrosunu doğrudan gösteren en doğru görsel.",
+    "gorunen": "Alanya Belediye Tiyatrosu ekibi sahne dekoru önünde toplu halde poz veriyor",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-24T11:03:32+03:00",
+   "baslik": "Alanya ve 3 ilçede KOM operasyonu: Kaçak ürün ve silahlar yakalandı",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanya-ve-4-ilcede-kom-operasyonu-kacakcilik-rusvet-ve-firariye-darbe",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik",
+     "kaynak karşılaştırması: yer",
+     "yeni özel ad"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261224-alanya-ve-3-ilcede-kom-operasyonu-kacak-urun-ve-silahlar-c68f0.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T11:03:55+03:00",
+   "baslik": "Kemer'de arkeolojik sit alanındaki otel inşaatı bilirkişi raporlarına rağmen sürüyor",
+   "kaynak": "Politika Haber",
+   "kaynak_url": "https://politikahaber.com/kemerde-tarih-ve-doga-otel-insaatina-feda-ediliyor/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: kurum"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261224-kemerde-arkeolojik-sit-alanindaki-otel-insaati-bilirkisi-34927.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T11:04:15+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T11:04:15+03:00",
+   "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
+   "dosya": "20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T11:04:15+03:00",
+   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
+   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T11:04:15+03:00",
+   "baslik": "Antalya 24,6 milyon ziyaretçiyle dünya turizm sıralamasında zirveye yerleşti",
+   "dosya": "20261223-antalya-24-6-milyon-ziyaretciyle-dunya-turizm-siralamasinda-196ea.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T11:04:15+03:00",
+   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
+   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T11:04:15+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
