@@ -1,22 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T16:17:47+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 4,
-   "gec_yayinlanan": 3,
-   "karantina": 1,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3,
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.25,
-   "islenen": 11
-  },
-  {
    "tarih": "2026-12-14T16:48:01+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6944,175 +6928,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 10
+  },
+  {
+   "tarih": "2026-12-24T12:32:05+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 2,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 10
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-22T19:35:44+03:00",
-   "baslik": "Bakan Ersoy'dan Antalya'da yeni turizm pazarları mesajı",
-   "kaynak": "Canlı Gaste",
-   "kaynak_url": "https://www.canligaste.com/antalya-da-bakan-ersoy-dan-buyume-potansiyeli-yuksek-pazar-mesaji/977536/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-bakan-ersoydan-antalyada-yeni-turizm-pazarlari-mesaji-61249.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T19:36:04+03:00",
-   "baslik": "Antalya Belek'te yeni turizm yatırımı: Kaya Signature Belek açılıyor",
-   "kaynak": "Turizm Güncel",
-   "kaynak_url": "https://www.turizmguncel.com/haber/antalyada-506-odalik-ultra-luks-yeni-otel-acilis-tarihi-netlesti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-antalya-belekte-yeni-turizm-yatirimi-kaya-signature-belek-8b41d.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "5fe235f6c6496032",
-    "puan": 8,
-    "gerekce": "Açık havuz, peyzaj ve lüks tatil köyü mimarisiyle Belek yatırımı haberine oldukça uygun.",
-    "gorunen": "Palmiyelerle çevrili lüks tatil köyü havuzu ve beyaz binalar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T19:37:46+03:00",
-   "baslik": "Alanya Kaymakamı Öztürk'e ALTSO Meslek Yüksekokulu'ndan ziyaret",
-   "dosya": "20261222-alanya-kaymakami-ozturke-altso-meslek-yuksekokulundan-c6667.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:37)"
-  },
-  {
-   "tarih": "2026-12-22T19:47:08+03:00",
-   "baslik": "Alanya'da Hüseyin Özçelik son yolculuğuna uğurlandı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/avsallarin-kupuc-efesi-huseyin-ozcelik-son-yolculuguna-ugurlandi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
-   },
-   "dosya": "karantina/haber/20261222-alanyada-huseyin-ozcelik-son-yolculuguna-ugurlandi-ae7c3.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-22T19:47:48+03:00",
-   "baslik": "Alanya'da öğrenciler sıfır atık bilincini uygulamalı öğrendi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/alanya/alanyada-miniklerden-sifir-atik-icin-anlamli-adim/391984",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-alanyada-ogrenciler-sifir-atik-bilincini-uygulamali-ogrendi-c4991.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "175f695cfa793604",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan organik atıklar ve kompost sürecini çok net gösteriyor, ancak öğrenciler eksik.",
-    "gorunen": "Organik sebze artıkları ve evsel atıklardan oluşan kompost yığını",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T19:48:42+03:00",
-   "baslik": "Alanya'da ALTSO üyelerine özel akaryakıt indirimi protokolleri imzalandı",
-   "dosya": "20261222-alanyada-altso-uyelerine-ozel-akaryakit-indirimi-80eba.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-22T19:48:42+03:00",
-   "baslik": "Antalya'daki Beşşehitler Parkı'nda bakımsızlık ve güvenlik endişesi",
-   "dosya": "20261222-antalyadaki-bessehitler-parkinda-bakimsizlik-ve-guvenlik-4e6a0.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:38)"
-  },
-  {
-   "tarih": "2026-12-22T20:06:51+03:00",
-   "baslik": "Milletvekili Poyraz'dan asgari ücret için beş kriter çağrısı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/milletvekili-poyrazdan-asgari-ucret-icin-5-kriter-cagrisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-milletvekili-poyrazdan-asgari-ucret-icin-bes-kriter-cagrisi-5949b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T20:07:19+03:00",
-   "baslik": "Antalya'da tarımsal girdi maliyetleri üreticiyi zorluyor",
-   "kaynak": "Haber Antalya",
-   "kaynak_url": "https://www.haberantalya.com/antalyada-ciftcinin-maliyet-yuku-buyuyor-uretici-kaybina-dikkat/535419",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-antalyada-tarimsal-girdi-maliyetleri-ureticiyi-zorluyor-53fc6.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T20:07:34+03:00",
-   "baslik": "Manavgat'ta minikler huzurevi sakinleriyle yeni yılı kutladı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/foto-galeri/manavgat/manavgatta-yeni-yilin-en-guzel-bulusmasi-minikler-buyuklerin-yuzunu-guldurdu/391982",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-manavgatta-minikler-huzurevi-sakinleriyle-yeni-yili-kutladi-68b62.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-22T20:08:09+03:00",
    "baslik": "Alihan Kuriş suç örgütü operasyonu Gazipaşa'ya sıçradı",
@@ -11475,6 +11308,146 @@
    "baslik": "Antalya'da çocuk koordinasyon kurulu toplandı",
    "dosya": "20261223-antalyada-cocuk-koordinasyon-kurulu-toplandi-f3481.md",
    "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T12:32:18+03:00",
+   "baslik": "Btp Antalya heyetinden Birleşik Emekliler Sendikasına ziyaret",
+   "kaynak": "Yeni Mesaj",
+   "kaynak_url": "https://www.yenimesaj.com.tr/btp-antalya-heyetinden-birlesik-emekliler-sendikasina-ziyaret-H1624801.htm",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: BTP → Btp"
+    ],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261224-btp-antalya-heyetinden-birlesik-emekliler-sendikasina-4a8b6.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-24T12:33:58+03:00",
+   "baslik": "Antalya konaklamalı ziyaretçi sayısında dünya zirvesinde yer aldı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalya-konaklamali-ziyaretci-sayisinda-dunya-zirvesinde-119560990",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "metin çok uzun"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261224-antalya-konaklamali-ziyaretci-sayisinda-dunya-zirvesinde-yer-28754.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T12:34:07+03:00",
+   "baslik": "Alanya'da cam balkon uygulaması yeni kurallara bağlandı",
+   "kaynak": "Alanya Gazetesi",
+   "kaynak_url": "https://www.alanyagazetesi.com.tr/alanya-da-binlerce-evi-ilgilendiriyor-balkon-artik-oda-gibi-kullanilamayacak-mi-4562",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261224-alanyada-cam-balkon-uygulamasi-yeni-kurallara-baglandi-ac304.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "f788efc91b6b3814",
+    "puan": 8,
+    "gerekce": "Cam balkon ve apartman cephesi temasına oldukça uygun bir stok görsel.",
+    "gorunen": "Mavi detaylı ve cam korkuluklu modern balkonlar.",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-24T12:35:08+03:00",
+   "baslik": "Atb meclisinde konkordato tartışması: Zincirleme mağduriyet yaratıyor",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/konkordato-zincirleme-magduriyet-yaratiyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "metin: bitişik/bozuk kelimeler: Büyükselçuk, Büyükselçuk",
+     "yeni özel ad"
+    ],
+    "degisiklikler": [
+     "baslik: ATB → Atb",
+     "baslik: Meclisinde → meclisinde",
+     "spot: Meclisinde → meclisinde",
+     "metin: Üyesi → üyesi"
+    ],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261224-atb-meclisinde-konkordato-tartismasi-zincirleme-magduriyet-f1489.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T12:35:14+03:00",
+   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
+   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T12:35:14+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T12:35:14+03:00",
+   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
+   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T12:35:14+03:00",
+   "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
+   "dosya": "20261223-alanya-muteahhitlerinden-belediyeye-ziyaret-5f969.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T12:35:14+03:00",
+   "baslik": "Alanya Ziraat Odası hafta sonu mesai yapacak",
+   "dosya": "20261223-alanya-ziraat-odasi-hafta-sonu-mesai-yapacak-8f657.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T12:35:14+03:00",
+   "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
+   "dosya": "20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
+   "deneme": 3,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
