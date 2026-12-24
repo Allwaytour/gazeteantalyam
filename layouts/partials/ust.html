@@ -17,21 +17,12 @@
   <div class="kap ga-kunye" id="piyasa" data-enlem="{{ site.Params.enlem }}" data-boylam="{{ site.Params.boylam }}">
     <div class="ga-sol">
       <button class="ga-btn ak-menu" type="button" data-ac="mobil-menu" aria-controls="mobil-menu" aria-label="Menüyü aç" aria-expanded="false"><svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h14"/></svg></button>
-      <a class="logo" href="{{ "/" | relURL }}" aria-label="{{ site.Title }} ana sayfa">
-      <svg class="ak-gunes" width="46" height="40" viewBox="0 0 48 42" aria-hidden="true">
-        <path d="M10 25a14 14 0 0 1 28 0c-5-1.7-8-.8-13 .7s-9.6 1-15-.7Z" fill="currentColor"/>
-        <g stroke="currentColor" stroke-width="3.1" fill="none" stroke-linecap="round">
-          <path d="M24 6V1.8M16.7 7.5 15 3.7M31.3 7.5 33 3.7M10.4 11.7 7.2 8.6M37.6 11.7l3.2-3.1M6.2 18l-4-1.7M41.8 18l4-1.7"/>
-          <path d="M2 28c9 0 12 7.5 25 2.4C35.5 27 39 28 46 30.5M8 36c6 2.1 10 5 21 .7 4-1.5 7-1.6 11-.4" stroke-width="3.8"/>
-        </g>
-      </svg>
-      <span class="ak-ad">Gazete<span>Antalya</span></span>
-    </a>
+      <a class="logo" href="{{ "/" | relURL }}" aria-label="{{ site.Title }} ana sayfa"><img src="{{ "images/logo.png" | relURL }}" alt="{{ site.Title }}" width="640" height="471"></a>
     </div>
   <div class="ga-nav"><nav class="ak-list" aria-label="Kategoriler">
     <a class="ak-ev" href="{{ "/" | relURL }}" {{ if .IsHome }}aria-current="page"{{ end }}>Ana Sayfa</a>
     {{ range site.Data.site.kategoriler }}{{ $u := partial "terim-url.html" (slice "kategoriler" .) }}
-    <a class="{{ if in (slice "Sağlık" "Eğitim" "Kültür-Sanat" "Yaşam") . }}ak-ek{{ end }}" href="{{ $u }}" {{ if eq $u $simdiki }}aria-current="page"{{ else if eq . $bolum }}aria-current="location"{{ end }}>{{ . }}</a>{{ end }}
+    <a class="{{ if in (slice "Sağlık" "Eğitim") . }}ak-ek{{ else if in (slice "Kültür-Sanat" "Yaşam") . }}ak-diger{{ end }}" href="{{ $u }}" {{ if eq $u $simdiki }}aria-current="page"{{ else if eq . $bolum }}aria-current="location"{{ end }}>{{ . }}</a>{{ end }}
     <a class="ak-yazar" href="{{ "yazarlar/" | relURL }}" {{ if or (eq .Section "kose") (eq .Section "yazarlar") }}aria-current="page"{{ end }}>Yazarlar</a>
     <button type="button" data-ac="ga-ilceler" aria-controls="ga-ilceler" aria-expanded="false">İlçeler<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button>
   </nav></div>

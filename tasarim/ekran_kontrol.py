@@ -4,6 +4,17 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from threading import Thread
 from playwright.sync_api import sync_playwright
 
+def ekran(sayfa, ad, bolum=None):
+    import base64
+    if bolum:
+        sayfa.locator(bolum).first.evaluate("e=>e.scrollIntoView({block:'start',behavior:'instant'})")
+    sayfa.evaluate("document.fonts.ready")
+    sayfa.wait_for_timeout(350)
+    foto = sayfa.screenshot(type="jpeg",quality=78,animations="disabled")
+    veri = base64.b64encode(foto).decode("ascii")
+    for i in range(0,len(veri),6000):
+        print("GAFOTO_"+ad+"_"+str(i)+" "+veri[i:i+6000])
+
 class Sessiz(SimpleHTTPRequestHandler):
     def handle(self):
         try:
@@ -26,6 +37,9 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
     page.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
     page.goto(base)
     page.evaluate("document.fonts.ready")
+    logo = page.locator(".ga-kunye .logo img")
+    assert logo.get_attribute("src") == page.locator(".alt-logo img").get_attribute("src") == "/images/logo.png"
+    assert logo.evaluate("e=>e.naturalWidth>0")
     manset = page.locator(".ga-ust a").evaluate_all("links => links.map(a => a.href)")
     bant = page.locator(".ga-bant:not(.ga-acil) a").evaluate_all("links => links.map(a => a.href)")
     assert len(manset) == len(set(manset)) and not set(bant).intersection(manset)
@@ -33,20 +47,32 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
     assert len(son) == 6 and not set(son).intersection(manset + bant[:1])
     assert page.locator(".ak-yan a").count() == 2
     assert page.locator(".ga-ust img[fetchpriority=high]").count() == 1
-    for width in (1440, 1280, 1151, 1061, 1024, 981, 900, 820, 768, 641, 640, 420, 390, 360, 320):
+    for width in (1920, 1440, 1320, 1280, 1151, 1061, 1024, 981, 900, 820, 768, 641, 640, 420, 390, 360, 320):
         page.set_viewport_size({"width": width, "height": 940})
         stats = page.evaluate("""() => ({
             genislik: document.documentElement.scrollWidth,
-            kirpilan: [...document.querySelectorAll('.hk-b, .ga-son li span, .yazar-baslik, .ak-yan h2, .ak-ad')]
+            kirpilan: [...document.querySelectorAll('.hk-b, .ga-son li span, .yazar-baslik, .ak-yan h2')]
               .filter(el=> el.offsetWidth && (el.scrollWidth > el.clientWidth+2 || el.scrollHeight > el.clientHeight+2))
               .map(el=>el.innerText)
         })""")
         assert page.locator(".ga-sag .ga-ihbar").is_visible(), width
+        assert logo.is_visible()
+        assert logo.evaluate("""img=>{
+            const {left, right} = img.getBoundingClientRect()
+            return [...document.querySelectorAll('.ga-kunye .ga-btn,.ga-kunye .ga-ihbar')].every(button=>{
+                const rect=button.getBoundingClientRect()
+                return rect.right<=left || rect.left>=right
+            })
+        }"""), width
         if width > 980:
             assert page.locator(".ga-nav nav").evaluate("nav=>nav.scrollWidth <= nav.clientWidth+1"), width
         print(width, stats)
+        if width in (1280,390,320,1320):
+            ekran(page,"ana"+str(width))
         if width in (1280,390):
             page.screenshot(path=f"ana-{width}.jpg",quality=75)
+            page.mouse.move(0,0)
+            ekran(page,"spor"+str(width),".ak-spor")
             page.locator("section.ak-spor").scroll_into_view_if_needed()
             page.wait_for_function("document.querySelector('.ak-spor img')?.naturalWidth>0")
             page.locator("section.ak-spor").screenshot(path=f"spor-{width}.jpg",quality=78)
@@ -84,6 +110,7 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
         assert not page.locator(".wa-yuzen").count()
         assert page.locator(".ga-nav [aria-current=location]").count() == 1
         page.evaluate("document.fonts.ready")
+        ekran(page,"haber"+str(width))
         page.screenshot(path=f"haber-{width}.jpg",quality=75)
         assert page.evaluate("document.documentElement.scrollWidth") <= width
         size = lambda: page.locator("#haber-metni").evaluate("el=>parseFloat(getComputedStyle(el).fontSize)")
@@ -109,6 +136,7 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
     page.locator('[data-tema-sec]').click()
     page.reload()
     assert page.locator('html').get_attribute("data-tema") == "gece"
+    ekran(page,"gece390")
     page.screenshot(path="gece-390.jpg",quality=80)
     page.locator(".ga-sahne:visible a").click()
     assert page.locator('[data-tema-sec]').get_attribute("aria-pressed") == "true"

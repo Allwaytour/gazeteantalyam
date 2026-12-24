@@ -22,7 +22,9 @@ def denetle(browser, width):
     assert r.status == 200
     page.locator(".ga-manset").wait_for()
     kontrol()
-    assert page.locator(".ga-kunye .ak-gunes").is_visible()
+    logo = page.locator(".ga-kunye .logo img")
+    assert logo.is_visible() and logo.get_attribute("src") == "/images/logo.png"
+    page.wait_for_function("document.querySelector('.ga-kunye .logo img')?.naturalWidth > 0")
     assert page.locator(".ga-sag .ga-ihbar").is_visible()
     assert not page.locator(".wa-yuzen").count()
     assert page.locator(".ga-sahne").count() > 1
