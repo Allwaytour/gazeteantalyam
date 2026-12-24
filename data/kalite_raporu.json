@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T12:17:43+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-14T12:47:43+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6956,131 +6941,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-24T08:01:49+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-22T13:05:54+03:00",
-   "baslik": "Turizm çalışanlarının kış aylarındaki geçim sıkıntısı meclis gündemine taşındı",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanya-ve-antalyada-turizm-calisanlari-icin-destek-cagrisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "başlık cümle düzenine getirildi: Turizm çalışanlarının kış aylarındaki geçim sıkıntısı Meclis gündemine taşındı → Turizm çalışanlarının kış aylarındaki geçim sıkıntısı meclis gündemine taşındı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-turizm-calisanlarinin-kis-aylarindaki-gecim-sikintisi-meclis-81a9a.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T13:06:13+03:00",
-   "baslik": "Kaş Çamlıova'da mermer ocağı tepkisi: Üçüncü başvuruya karşı eylem çağrısı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/kas-camliovada-mermer-ocagina-gecit-verilmeyecek-iki-kez-reddedildi-ucuncu-kez-geldi-camliova-yarin-ayakta/391973",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-kas-camliovada-mermer-ocagi-tepkisi-ucuncu-basvuruya-karsi-a4d0b.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "d5136dac25a12504",
-    "puan": 8,
-    "gerekce": "Bölgenin bitki örtüsü ve ağaç dokusunu doğrudan gösteriyor.",
-    "gorunen": "Büyük ağaçların sıralandığı toprak patika yol.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T13:06:37+03:00",
-   "baslik": "Kaş'taki ormanlık alanda mermer ocağı girişimine çevrecilerden tepki",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-tehdit-altinda-akademisyenin-raporu-tepki-cekti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-kastaki-ormanlik-alanda-mermer-ocagi-girisimine-976b5.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "7c01e7159d5cbfcc",
-    "puan": 7,
-    "gerekce": "Haberin konusunu oluşturan ormanlık alanı ve ağaçları başarılı şekilde temsil ediyor.",
-    "gorunen": "Sisli havada yeşil orman ve iğne yapraklı ağaçlar",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T13:08:03+03:00",
-   "baslik": "Alanya'da hastanede tedavi gören Angelina'nın Rusya'ya nakli sağlandı",
-   "kaynak": "www.antalyabihaber.com",
-   "kaynak_url": "https://www.antalyabihaber.com/angelinanin-rusyaya-nakli-icin-yardim-cagrisi-karsilik-buldu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-alanyada-hastanede-tedavi-goren-angelinanin-rusyaya-nakli-dde81.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "e5d9eb4f03892fb9",
-    "puan": 8,
-    "gerekce": "Brief'te istenen hastane dış mekan kriterini başarıyla karşılıyor, hastane haberleri için uygun bir görsel.",
-    "gorunen": "Gece ışıklandırılmış modern hastane binası dış cephesi",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T13:08:15+03:00",
-   "baslik": "Lara Plajı'nda dört etaplık temizlik: En çok izmarit toplandı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyanin-guzelligi-ile-buyuleyen-plajindan-izmarit-fiskirdi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "baslik: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-lara-plajinda-dort-etaplik-temizlik-en-cok-izmarit-toplandi-70a86.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T13:08:53+03:00",
-   "baslik": "Antalya'nın mimarlık ve kültür tarihine iz bırakan ismi Ercan Evren",
-   "dosya": "20261222-antalyanin-mimarlik-ve-kultur-tarihine-iz-birakan-ismi-ercan-61d82.md",
-   "deneme": 1,
-   "sonuc": "seçildi (9/10, pixabay)",
-   "durum": "yayinlandi"
-  },
   {
    "tarih": "2026-12-22T13:08:53+03:00",
    "baslik": "Döşemealtı'nda kontrolsüz kavşak isyanı",
@@ -11864,6 +11740,54 @@
    "tarih": "2026-12-24T07:31:45+03:00",
    "baslik": "Antalya'da Batmanlılar Taziye Evi ve Semt Konağı hizmete açıldı",
    "dosya": "20261223-antalyada-batmanlilar-taziye-evi-ve-semt-konagi-hizmete-4afc4.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T08:02:03+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T08:02:03+03:00",
+   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
+   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T08:02:03+03:00",
+   "baslik": "Antalya 24,6 milyon ziyaretçiyle dünya turizm sıralamasında zirveye yerleşti",
+   "dosya": "20261223-antalya-24-6-milyon-ziyaretciyle-dunya-turizm-siralamasinda-196ea.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T08:02:03+03:00",
+   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
+   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T08:02:03+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T08:02:03+03:00",
+   "baslik": "Antalya'da çocuk koordinasyon kurulu toplandı",
+   "dosya": "20261223-antalyada-cocuk-koordinasyon-kurulu-toplandi-f3481.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
