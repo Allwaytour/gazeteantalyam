@@ -44,7 +44,7 @@ kaynak_url: https://www.alanyaturk.com/alanya-ziraat-odasi-hafta-sonu-da-acik-ol
 bekleme:
   ilk: '2026-12-23T15:12:12+03:00'
   deneme: 2
-  sonraki: '2026-12-24T04:16:51+03:00'
+  sonraki: '2026-12-24T05:16:33+03:00'
   brief:
     ana_konu: Alanya Ziraat Odası'nın hafta sonu çalışacağı ve delege seçimlerinin yapılacağı duyuruldu.
     olmasi_gereken:
