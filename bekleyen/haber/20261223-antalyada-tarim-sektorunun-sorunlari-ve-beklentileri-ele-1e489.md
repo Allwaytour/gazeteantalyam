@@ -43,7 +43,7 @@ kaynak_url: https://www.mersinhaber.com/haber-antalyada-tarim-sorunlari-uzerine-
 bekleme:
   ilk: '2026-12-23T14:42:32+03:00'
   deneme: 2
-  sonraki: '2026-12-24T02:42:32+03:00'
+  sonraki: '2026-12-25T01:10:50+03:00'
   brief:
     ana_konu: Antalya Ticaret Borsası toplantısında tarım sektörü ve üretici sorunları ele alındı.
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - seracılık
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme/kalite)
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798023720
 ---
 Antalya Ticaret Borsası Meclis Toplantısı, Meclis Başkanı Erdoğan Ekinci yönetiminde gerçekleştirildi. Toplantıda konuşan Antalya Ticaret Borsası Yönetim Kurulu Başkanı Ali Çandır, tarım sektörünün güncel durumunu ve ekonomik verileri değerlendirdi. Geçtiğimiz dönemin zorluklarının ardından bu yıl bazı ürünlerde görülen bolluğun üreticiler üzerinde olumsuz etkiler yarattığını ifade eden Çandır, temel hedeflerinin üreticinin, tüccarın ve tüketicinin dengeli biçimde kazandığı bir piyasa yapısı oluşturmak olduğunu belirtti.
