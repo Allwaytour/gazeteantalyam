@@ -65,9 +65,11 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
             })
         }"""), width
         if width > 980:
-            assert page.locator(".ga-nav nav").evaluate("nav=>nav.scrollWidth <= nav.clientWidth+1"), width
+            nav = page.locator(".ga-nav nav").evaluate("el=>[el.scrollWidth,el.clientWidth]")
+            if nav[0] > nav[1]+1:
+                errors.append((width,"Menü taşması",nav))
         print(width, stats)
-        if width in (1280,390,320,1320):
+        if width in (1280,390,320,1320,1920):
             ekran(page,"ana"+str(width))
         if width in (1280,390):
             page.screenshot(path=f"ana-{width}.jpg",quality=75)
