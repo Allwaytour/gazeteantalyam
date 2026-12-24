@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T15:18:11+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 4,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 10.0,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-12-14T15:47:53+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6948,142 +6933,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 10.0,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-24T11:47:24+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 2,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 10
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-22T17:41:05+03:00",
-   "baslik": "Antalya genelindeki asayiş denetimlerinde 1560 şüpheli yakalandı",
-   "dosya": "20261222-antalya-genelindeki-asayis-denetimlerinde-1560-supheli-8daef.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:36)"
-  },
-  {
-   "tarih": "2026-12-22T17:41:05+03:00",
-   "baslik": "Arif Kocabıyık 29 Aralık'ta Antalya'da hakim karşısına çıkacak",
-   "dosya": "20261222-arif-kocabiyik-29-aralikta-antalyada-hakim-karsisina-cikacak-27fe0.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:38)"
-  },
-  {
-   "tarih": "2026-12-22T17:41:05+03:00",
-   "baslik": "Manavgat'ta hatalı park edilen otomobil trafiği aksattı",
-   "dosya": "20261222-manavgatta-hatali-park-edilen-otomobil-trafigi-aksatti-bed6d.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:40)"
-  },
-  {
-   "tarih": "2026-12-22T18:06:15+03:00",
-   "baslik": "Alanya'daki yardım kampanyasında Esila bebek için 165 bin lira toplandı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-esila-bebek-icin-165-bin-lira-toplandi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-alanyadaki-yardim-kampanyasinda-esila-bebek-icin-165-bin-8c002.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "0617db8f65ddae2d",
-    "puan": 10,
-    "gerekce": "Haberin birebir olay yeri olan Alanya'daki dayanışma etkinliğini ve kalabalığı doğrudan gösteriyor.",
-    "gorunen": "Alanya'daki bir etkinlikte kalabalık ve ışıklandırmalı büyük yılbaşı ağacı",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T18:08:39+03:00",
-   "baslik": "Alanya muhtarlarından Ankara çıkarması: Talepler iletildi",
-   "kaynak": "www.mansetalanya.com",
-   "kaynak_url": "https://www.mansetalanya.com/ankarada-alanya-mesaisi-muhtarlar-talepleri-siraladi-simdi-gozler-cozumde",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-alanya-muhtarlarindan-ankara-cikarmasi-talepler-iletildi-1c752.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T18:10:39+03:00",
-   "baslik": "Kuzey Kıbrıs'tan yüzücüler Antalya'daki şampiyonada madalya için suya girecek",
-   "kaynak": "Kibris Gerçek",
-   "kaynak_url": "https://www.kibrisgercek.com/kktcli-yuzuculer-antalyada-madalya-icin-yarisacak",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
-   },
-   "dosya": "karantina/haber/20261222-kuzey-kibristan-yuzuculer-antalyadaki-sampiyonada-madalya-46125.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-22T18:10:50+03:00",
-   "baslik": "Maden ocağındaki göçükte yaralanan işçi Antalya'da toprağa verildi",
-   "kaynak": "Son Dakika",
-   "kaynak_url": "https://www.sondakika.com/guncel/haber-amasra-daki-maden-ocaginda-gocukte-yaralanan-20551052/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-maden-ocagindaki-gocukte-yaralanan-isci-antalyada-topraga-0b012.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "b151819ea4d21b9f",
-    "puan": 7,
-    "gerekce": "Cenaze töreni ve tabut olgusunu net şekilde yansıtıyor, doğrudan cenaze havası veriyor.",
-    "gorunen": "Cenaze arabası içinde beyaz çiçeklerle süslenmiş bir tabut.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T18:11:30+03:00",
-   "baslik": "Antalya'da orman yangınlarıyla mücadele için şeflere kapsamlı eğitim",
-   "dosya": "20261222-antalyada-orman-yanginlariyla-mucadele-icin-seflere-kapsamli-669b7.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:08)"
-  },
-  {
-   "tarih": "2026-12-22T18:11:30+03:00",
-   "baslik": "Diriöz'den Alanya Diplomasi Platformu'na destek",
-   "dosya": "20261222-diriozden-alanya-diplomasi-platformuna-destek-603a8.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "bekliyor (sonraki deneme 22:07)"
-  },
-  {
-   "tarih": "2026-12-22T18:11:30+03:00",
-   "baslik": "Kepez'de 30 milyon liralık asfalt yatırımı",
-   "dosya": "20261222-kepezde-30-milyon-liralik-asfalt-yatirimi-3e151.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 22:07)"
-  },
   {
    "tarih": "2026-12-22T18:36:52+03:00",
    "baslik": "Alanyaspor maçı sonrası Galatasaray'a disiplin sevk şoku",
@@ -11527,6 +11392,129 @@
    "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
    "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
    "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T11:47:37+03:00",
+   "baslik": "Alanya'da grip, RSV ve Covid-19 vakalarında başvuru artışı yaşanıyor",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanyada-uclu-virus-alarmi-hastanelerde-yogunluk-artiyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261224-alanyada-grip-rsv-ve-covid-19-vakalarinda-basvuru-artisi-cf66f.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons, pixabay): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-24T11:48:04+03:00",
+   "baslik": "Kaş'ta mermer ocağı projesi için 3 bin 319 ağacın kesilmesi gündemde",
+   "kaynak": "TamgaTürk",
+   "kaynak_url": "https://www.tamgaturk.com/kasta-sedir-ormanlarina-mermer-ocagi-tehdidi-3-bin-319-agacin-kesilmesi-gundemde/85795",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: tarih"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261224-kasta-mermer-ocagi-projesi-icin-3-bin-319-agacin-kesilmesi-2e460.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T11:49:00+03:00",
+   "baslik": "İMO Antalya Şubesi: Kepez ve Muratpaşa'daki binalarda deprem riski yüksek",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/imodan-korkutan-deprem-raporu-antalyadaki-binalar-kendiliginden-gocmeye-baslayacak",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "metin: bitişik/bozuk kelimeler: Kabakuşak, Kabakuşak",
+     "editör denetimi yapılamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "hata: Kaynak karşılaştırması eksik"
+   },
+   "dosya": "karantina/haber/20261224-imo-antalya-subesi-kepez-ve-muratpasadaki-binalarda-deprem-724fb.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T11:49:28+03:00",
+   "baslik": "Kepez'de hırdavat deposunda yangın söndürüldü",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/kepezde-hirdavat-deposunda-yangin",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261224-kepezde-hirdavat-deposunda-yangin-sonduruldu-0cd4b.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-24T11:49:54+03:00",
+   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
+   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T11:49:54+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T11:49:54+03:00",
+   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
+   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T11:49:54+03:00",
+   "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
+   "dosya": "20261223-alanya-muteahhitlerinden-belediyeye-ziyaret-5f969.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T11:49:54+03:00",
+   "baslik": "Alanya Ziraat Odası hafta sonu mesai yapacak",
+   "dosya": "20261223-alanya-ziraat-odasi-hafta-sonu-mesai-yapacak-8f657.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T11:49:54+03:00",
+   "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
+   "dosya": "20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
+   "deneme": 3,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
