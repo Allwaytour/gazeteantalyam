@@ -1,25 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T11:17:32+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [
-    {
-     "baslik": "Antalya Doğal Yaşam Parkı'nda öğrencilere maymunlar tanıtıldı",
-     "kaynak": "Anka Haber",
-     "url": "https://ankahaber.net/haber/antalya-dogal-yasam-parki-ogrencileri-bilgilendirmeye-devam-ediyor-b4c0ac22"
-    }
-   ],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-14T11:47:35+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6962,122 +6943,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-24T07:01:26+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-22T11:08:56+03:00",
-   "baslik": "Alanya'da yağışların ardından bozulan yollar tepki çekiyor",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-yol-cilesi-bitmiyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-alanyada-yagislarin-ardindan-bozulan-yollar-tepki-cekiyor-670bd.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-12-22T11:10:50+03:00",
-   "baslik": "Alanya'da ikinci el oto pazarında ilanlar arttı ama satışlar düştü",
-   "kaynak": "www.mansetalanya.com",
-   "kaynak_url": "https://www.mansetalanya.com/ikinci-el-aracta-ilan-cok-musteri-yok-alanyada-galericiler-ne-yasiyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-alanyada-ikinci-el-oto-pazarinda-ilanlar-artti-ama-satislar-80ab4.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "40f3838e937ae8a9",
-    "puan": 8,
-    "gerekce": "Galeri sahası ve satışa çıkarılmış ikinci el araçları net şekilde yansıtıyor.",
-    "gorunen": "Oto galeri sahasında park halindeki satılık otomobiller",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T11:12:37+03:00",
-   "baslik": "Aliye Coşar'dan komisyon raporlarının uygulanmamasına tepki",
-   "dosya": "20261221-aliye-cosardan-komisyon-raporlarinin-uygulanmamasina-tepki-7210e.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-22T11:36:24+03:00",
-   "baslik": "Antalya genelindeki asayiş denetimlerinde 1560 şüpheli yakalandı",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-asayis-uygulamalari-ve-denetimler-gerceklestirildi-119558829",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-antalya-genelindeki-asayis-denetimlerinde-1560-supheli-8daef.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T11:37:53+03:00",
-   "baslik": "Alanya'da gençlere umre ödüllü bilgi yarışması fırsatı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-genclere-umre-odullu-bilgi-yarismasi-firsati",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-alanyada-genclere-umre-odullu-bilgi-yarismasi-firsati-ddc0b.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "9aff19fdde419b39",
-    "puan": 7,
-    "gerekce": "Öğrenci profilini başarıyla yansıtıyor, yarışma haberi için uygun.",
-    "gorunen": "Okul üniformalı gülen öğrenciler",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T11:38:09+03:00",
-   "baslik": "Arif Kocabıyık 29 Aralık'ta Antalya'da hakim karşısına çıkacak",
-   "kaynak": "Son Dakika",
-   "kaynak_url": "https://www.sondakika.com/3-sayfa/haber-arif-kocabiyik-29-aralik-ta-antalya-da-ilk-kez-20549361/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-arif-kocabiyik-29-aralikta-antalyada-hakim-karsisina-cikacak-27fe0.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-22T11:39:12+03:00",
    "baslik": "Manavgat'ta hatalı park edilen otomobil trafiği aksattı",
@@ -12019,6 +11900,54 @@
    "tarih": "2026-12-24T06:32:06+03:00",
    "baslik": "Antalya'da Batmanlılar Taziye Evi ve Semt Konağı hizmete açıldı",
    "dosya": "20261223-antalyada-batmanlilar-taziye-evi-ve-semt-konagi-hizmete-4afc4.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T07:01:40+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T07:01:40+03:00",
+   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
+   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T07:01:40+03:00",
+   "baslik": "Antalya 24,6 milyon ziyaretçiyle dünya turizm sıralamasında zirveye yerleşti",
+   "dosya": "20261223-antalya-24-6-milyon-ziyaretciyle-dunya-turizm-siralamasinda-196ea.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T07:01:40+03:00",
+   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
+   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T07:01:40+03:00",
+   "baslik": "Antalya Kundu'da doğal sit alanının koruma statüsü değiştirildi",
+   "dosya": "20261223-antalya-kunduda-dogal-sit-alaninin-koruma-statusu-32bb3.md",
+   "deneme": 3,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-24T07:01:40+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
