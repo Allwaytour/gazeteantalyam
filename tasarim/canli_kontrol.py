@@ -4,17 +4,6 @@ from playwright.sync_api import sync_playwright
 SITE = "https://www.gazeteantalyam.com/"
 
 
-def ekran(sayfa, ad, bolum=None):
-    import base64
-    if bolum:
-        sayfa.locator(bolum).first.evaluate("e=>e.scrollIntoView({block:'start',behavior:'instant'})")
-    sayfa.evaluate("document.fonts.ready")
-    sayfa.wait_for_timeout(350)
-    foto = sayfa.screenshot(type="jpeg",quality=78,animations="disabled")
-    veri = base64.b64encode(foto).decode("ascii")
-    for i in range(0,len(veri),6000):
-        print("GAFOTO_"+ad+"_"+str(i)+" "+veri[i:i+6000])
-
 def denetle(browser, width):
     page = browser.new_page(viewport={"width": width, "height": 880}, timezone_id="Europe/Istanbul",
                             service_workers="block", reduced_motion="reduce")
@@ -29,7 +18,6 @@ def denetle(browser, width):
         assert not errors, errors
 
     r = page.goto(SITE, wait_until="domcontentloaded", timeout=35000)
-    ekran(page, "orijinal"+str(width))
     print("Ana sayfa", width, page.url, r.status, r.headers.get("last-modified"))
     assert r.status == 200
     page.locator(".ga-manset").wait_for()

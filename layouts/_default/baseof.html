@@ -19,7 +19,7 @@
 {{ $paylasim := "images/logo.png" | absURL }}{{ with and (not $kaldirildi) .Params.gorsel }}{{ $paylasim = partial "gorsel-url.html" (dict "u" (. | absURL) "w" 1280) }}{{ end }}
 <meta property="og:image" content="{{ $paylasim }}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#19323e">
+<meta name="theme-color" content="#101b2e">
 <script>
 (function () {
   var dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -33,7 +33,7 @@
 <link rel="icon" href="{{ "favicon.png" | relURL }}">
 <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ "index.xml" | absURL }}">
 <link rel="preload" href="{{ "fonts/inter-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-{{ $css := slice (resources.Get "css/fontlar.css") (resources.Get "css/site.css") (resources.Get "css/gazete.css") (resources.Get "css/okur.css") | resources.Concat "css/site.css" | minify | fingerprint }}
+{{ $css := slice (resources.Get "css/fontlar.css") (resources.Get "css/site.css") (resources.Get "css/gazete.css") (resources.Get "css/okur.css") (resources.Get "css/akdeniz.css") | resources.Concat "css/site.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 {{/* Yapılandırılmış veri: dict + jsonify | safeJS (şablon motoru metni ikinci kez kaçışlamasın). Yalnızca haber ve köşe yazıları
      NewsArticle; ana sayfa WebSite + NewsMediaOrganization; künye/iletişim gibi sayfalar işaretlenmez. */}}

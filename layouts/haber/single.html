@@ -6,6 +6,7 @@
   <div class="haber-bas">
     <div class="yol"><a href="{{ "/" | relURL }}">Haberler</a><span aria-hidden="true">›</span><a href="{{ partial "terim-url.html" (slice "kategoriler" $kat) }}">{{ $kat }} Haberleri</a>{{ range .Params.ilceler }}<span aria-hidden="true">›</span><a href="{{ partial "terim-url.html" (slice "ilceler" .) }}">{{ . }}</a>{{ end }}</div>
     <h1>{{ .Title }}</h1>
+      {{ with .Params.ozet }}<p class="spot">{{ . }}</p>{{ end }}
     <div class="haber-meta">
       <div class="meta">
         <span class="kaynak">{{ .Params.yazar | default site.Title }}</span>
@@ -23,7 +24,6 @@
   </div>
   <div class="izgara haber-izgara">
     <article class="haber" data-kaydir>
-      {{ with .Params.ozet }}<p class="spot">{{ . }}</p>{{ end }}
       {{ with .Params.gorsel }}{{ $tur := partial "gorsel-tur.html" $ }}{{ $s := partial "gorsel-secim.html" $ }}{{ $konum := cond (or $s (not $.Params.gorsel_secim)) ($.Params.gorsel_konum | default "") "" }}{{ if and (ne $tur "kategori") (not (in . "/images/kategori/")) (not (in . "/haber-gorsel/logo-")) (ne ($.Params.gorsel_tur | default "") "tipografik") }}
       {{ $y := dict }}{{ with $.Params.gorsel_yerlesim }}{{ if eq .url ($.Params.gorsel | default "") }}{{ $y = . }}{{ end }}{{ end }}
       {{ $g := . | relURL }}

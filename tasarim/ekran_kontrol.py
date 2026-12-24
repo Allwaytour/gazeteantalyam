@@ -4,6 +4,17 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from threading import Thread
 from playwright.sync_api import sync_playwright
 
+def ekran(sayfa, ad, bolum=None):
+    import base64
+    if bolum:
+        sayfa.locator(bolum).first.evaluate("e=>e.scrollIntoView({block:'start',behavior:'instant'})")
+    sayfa.evaluate("document.fonts.ready")
+    sayfa.wait_for_timeout(350)
+    foto = sayfa.screenshot(type="jpeg",quality=78,animations="disabled")
+    veri = base64.b64encode(foto).decode("ascii")
+    for i in range(0,len(veri),6000):
+        print("GAFOTO_"+ad+"_"+str(i)+" "+veri[i:i+6000])
+
 class Sessiz(SimpleHTTPRequestHandler):
     def log_message(self, *args):
         pass
@@ -29,6 +40,10 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
         })""")
         print(width, stats)
         if width in (1280,390):
+            ekran(page,"ana"+str(width))
+            if width in (1280,390):
+                ekran(page,"spor"+str(width),"section.ak-spor")
+                page.evaluate("window.scrollTo({top:0,behavior:'instant'})")
             page.screenshot(path=f"ana-{width}.jpg",quality=75)
         if stats["genislik"] > width or stats["kirpilan"]:
             errors.append((width,stats))
@@ -61,6 +76,7 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
         page.locator(".ga-sahne:visible a").click()
         page.locator("#haber-metni").wait_for()
         page.evaluate("document.fonts.ready")
+        ekran(page,"haber"+str(width))
         page.screenshot(path=f"haber-{width}.jpg",quality=75)
         assert page.evaluate("document.documentElement.scrollWidth") <= width
         size = lambda: page.locator("#haber-metni").evaluate("el=>parseFloat(getComputedStyle(el).fontSize)")
@@ -86,6 +102,7 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
     page.locator('[data-tema-sec]').click()
     page.reload()
     assert page.locator('html').get_attribute("data-tema") == "gece"
+    ekran(page,"gece390")
     page.screenshot(path="gece-390.jpg",quality=80)
     page.locator(".ga-sahne:visible a").click()
     assert page.locator('[data-tema-sec]').get_attribute("aria-pressed") == "true"
