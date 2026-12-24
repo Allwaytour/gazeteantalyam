@@ -45,7 +45,7 @@ kaynak_url: https://www.antalyaekspres.com.tr/antalya-icin-planlama-ajansi-oneri
 bekleme:
   ilk: '2026-12-23T13:09:50+03:00'
   deneme: 2
-  sonraki: '2026-12-24T15:50:17+03:00'
+  sonraki: '2026-12-24T16:48:40+03:00'
   brief:
     ana_konu: Antalya için planlama ajansı kurulması önerisinin basına açıklanması
     olmasi_gereken:
