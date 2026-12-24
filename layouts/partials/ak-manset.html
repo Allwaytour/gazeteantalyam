@@ -1,0 +1,35 @@
+{{/* Manşet ve haber bandı aynı seçimi kullanır. */}}
+{{ $hepsi := partialCached "haberler.html" . "hepsi" }}
+{{ $sinir := sub now.Unix 21600 }}
+{{ $kullanilan := slice }}
+
+{{/* ===== MANŞET =====
+     Haberin önemi esas alınır (onem 1-5; elle "manşet" işaretli = 5), son 6 saatteki haberler arasından. Slayta yalnızca manşet
+     için uygun bulunan fotoğrafı olan haberler girer: geniş fotoğraf "kaplama" (başlık fotoğrafın üzerinde), dikey/yakın portre
+     "yan" düzen (fotoğraf başlığın yanında, küçük). Fotoğrafı olmayan önemli haber geri plana atılmaz: slaytın altında başlık ve
+     spot boyutunda kompakt bir "öne çıkan" kutusunda yer alır (dev boş panel yok). */}}
+{{ $son := where $hepsi "ts" "ge" $sinir }}{{ if lt (len $son) 14 }}{{ $son = first 20 $hepsi }}{{ end }}
+{{/* Eşit önemde önce daha iyi eşleşen görsel, sonra yayın tarihi. */}}
+{{ $sirali := sort $son "manset_sira" "desc" }}
+{{/* Ana sayfada aynı fotoğraf iki kez görünmez: farklı habere aynı kare düşmüşse ikinci haberin kartında aynı konunun başka bir
+     doğrulanmış karesi (alt) gösterilir; o da yoksa haberin tipografik görseli. */}}
+{{ $gg := slice }}
+{{ $slayt := slice }}{{ $mmetin := slice }}
+{{/* Manşette ve slaytta yalnızca fotoğraflı haberler yer alır (logo ya da başlık kartı fotoğraf sayılmaz); fotoğrafsız önemli haber
+     manşet bloğunun altındaki "öne çıkan" metin kutusuna girer. */}}
+{{ range $sirali }}{{ if lt (len $slayt) 5 }}{{ $h := . }}
+  {{ if and $h.manset_duzen (not (in $gg (partial "gorsel-anahtar.html" $h.gorsel))) }}{{ $slayt = $slayt | append $h }}{{ $gg = $gg | append (partial "gorsel-anahtar.html" $h.gorsel) }}
+  {{ else if and (lt (len $mmetin) 2) (ge .onem 4) (not $h.manset_duzen) }}{{ $mmetin = $mmetin | append . }}{{ end }}
+{{ end }}{{ end }}
+{{ if not $slayt }}{{ $mmetin = slice }}{{ range first 3 $sirali }}{{ $mmetin = $mmetin | append . }}{{ end }}{{ end }}
+{{/* Slayt için son 6 saatte fotoğraflı haber yoksa son fotoğraflı haberler kullanılır */}}
+{{ if not $slayt }}{{ range $hepsi }}{{ if and (lt (len $slayt) 5) .manset_duzen (not (in $gg (partial "gorsel-anahtar.html" .gorsel))) }}{{ $slayt = $slayt | append . }}{{ $gg = $gg | append (partial "gorsel-anahtar.html" .gorsel) }}{{ end }}{{ end }}{{ end }}
+{{ range $slayt | append $mmetin }}{{ $kullanilan = $kullanilan | append .link }}{{ end }}
+{{/* İki ayrı haber için görseli uygun ve benzersiz olan en yeni kartları ayır. */}}
+{{ $yan := slice }}
+{{ range first 24 $hepsi }}
+  {{ if and (lt (len $yan) 2) $slayt .yan_foto (not (in $kullanilan .link)) (not (in $gg (partial "gorsel-anahtar.html" .gorsel))) }}
+    {{ $yan = $yan | append . }}{{ $gg = $gg | append (partial "gorsel-anahtar.html" .gorsel) }}{{ $kullanilan = $kullanilan | append .link }}
+  {{ end }}
+{{ end }}
+{{ return (dict "slayt" $slayt "yan" $yan "metin" $mmetin "sirali" $sirali "linkler" $kullanilan "gorseller" $gg) }}

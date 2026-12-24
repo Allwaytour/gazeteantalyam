@@ -2,11 +2,11 @@
 {{ if .Params.kaldirildi }}{{ partial "kaldirildi.html" . }}{{ else }}
 {{ $kat := index (.Params.kategoriler | default (slice "Gündem")) 0 }}
 <div class="haber-sayfa">
-  {{/* Sıra: yol → başlık → yayın bilgisi + paylaş → (sol) spot, fotoğraf + açıklama, metin | (sağ) son haberler, reklam */}}
+  {{/* Sıra: yol → başlık → spot → yayın bilgisi + paylaş → (sol) fotoğraf + açıklama, metin | (sağ) son haberler, reklam */}}
   <div class="haber-bas">
     <div class="yol"><a href="{{ "/" | relURL }}">Haberler</a><span aria-hidden="true">›</span><a href="{{ partial "terim-url.html" (slice "kategoriler" $kat) }}">{{ $kat }} Haberleri</a>{{ range .Params.ilceler }}<span aria-hidden="true">›</span><a href="{{ partial "terim-url.html" (slice "ilceler" .) }}">{{ . }}</a>{{ end }}</div>
     <h1>{{ .Title }}</h1>
-      {{ with .Params.ozet }}<p class="spot">{{ . }}</p>{{ end }}
+    {{ with .Params.ozet }}<p class="spot">{{ . }}</p>{{ end }}
     <div class="haber-meta">
       <div class="meta">
         <span class="kaynak">{{ .Params.yazar | default site.Title }}</span>

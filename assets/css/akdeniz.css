@@ -30,9 +30,9 @@
 .gazete .ga-btn{color:var(--metin);min-width:37px;min-height:40px;border-radius:50%}
 .gazete .ga-btn:hover,.gazete .ga-btn[aria-expanded=true]{color:var(--ak-vurgu)}
 .gazete .ak-menu{min-width:27px;justify-content:flex-start}
-.gazete .ga-ihbar{background:var(--ak-vurgu);color:#fff;border:0;border-radius:9px;font-size:13px;font-weight:710;padding:11px 15px;margin-left:7px;letter-spacing:-.015em}
+.gazete .ga-ihbar{background:#cf3e12;color:#fff;border:0;border-radius:9px;font-size:13px;font-weight:710;padding:11px 15px;margin-left:7px;letter-spacing:-.015em}
 .gazete .ga-ihbar svg{color:inherit}
-.gazete .ga-ihbar:hover{background:#d63f11}
+.gazete .ga-ihbar:hover{background:#ad300a}
 .gazete .ga-kunye .ga-nav{background:none;color:var(--metin);min-width:0}
 .ga-nav .ak-list{gap:clamp(17px,1.95vw,34px);justify-content:flex-start}
 .ga-nav .ak-list :is(a,button){min-height:45px;font-size:clamp(13px,1.13vw,16px);font-weight:665;letter-spacing:-.026em}
@@ -76,7 +76,7 @@
 .ak-yan-yazi{padding:62px 23px 23px}
 .ak-yan h2{font-size:clamp(20px,1.73vw,26px);letter-spacing:-.036em;line-height:1.14;margin-top:10px;font-weight:730}
 .ga-ust .ga-etiket{font-weight:570;font-size:12.5px;gap:11px;line-height:1.25;color:#fff}
-.ga-ust .ga-etiket b{color:#fff;background:#e94817;font-size:10.5px;letter-spacing:.06em;border-radius:5px;padding:6px 10px;font-weight:770}
+.ga-ust .ga-etiket b{color:#fff;background:#ce3f12;font-size:10.5px;letter-spacing:.06em;border-radius:5px;padding:6px 10px;font-weight:770}
 .ga-ust .ga-etiket time{color:#fff;font-size:12px}
 .ga-ust .ga-etiket span+time:before{margin-right:10px}
 .ak-yan .ga-etiket{gap:8px;font-size:11.5px}
@@ -97,7 +97,7 @@
 .ga-idare .ga-oklar button{width:40px;height:40px;background:#ffffff1c;border:1px solid #ffffff78;backdrop-filter:blur(8px)}
 .ga-idare .ga-oklar svg{width:22px;height:22px}
 .ga-idare .ga-oklar button:hover:not(:disabled){background:#fff;color:#101a2c}
-@media(hover:hover){
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
  .ga-ust img{transition:transform .45s ease}
  .ga-ust :is(.ak-yan,.ga-sahne) a:hover img{transform:scale(1.035)}
 }
@@ -151,8 +151,6 @@
 .gazete .kutu{box-shadow:none}
 .gazete .alt{background:var(--ak-ton);border-top:1px solid var(--cizgi)}
 .gazete .alt-logo img{border-radius:6px}
-.gazete .wa-yuzen{box-shadow:0 4px 16px #15274425}
-.gazete .wa-yuzen:not(:hover){opacity:.94}
 /* Sporun öne çıkan haberi ve devamı */
 .gazete .ak-spor{padding:28px 30px 31px;border-radius:16px;background:var(--ak-koyu);color:white;--cizgi:#ffffff30;--metin:white;--metin-2:#ebf1f8;--soluk:#d0d9e8;--turuncu-koyu:#ff8b5e}
 .gazete .ak-spor .bolum-bas h2,.gazete .ak-spor .hk-b,.gazete .ak-spor .bolum-bas a{color:white}
@@ -238,6 +236,7 @@
  .ga-ust .ga-ana h2{font-size:36px}
  .ak-yan{grid-template-columns:repeat(2,minmax(0,1fr))}
  .ak-yan a{min-height:205px}
+ .ak-yan img{object-position:var(--ot,var(--o,50% 50%))}
  .ak-yan article:only-child{grid-column:1/-1}
  .ak-yan h2{font-size:20px}
  .ak-haberler .hk .hk-b{font-size:20px}
@@ -256,7 +255,9 @@
 @media(max-width:640px){
  .gazete{--kenar:16px;--ara:16px;--ak-aralik:14px;--ak-kose:12px}
  .gazete main{padding-top:16px}
- .ak-bilgi,.gazete .ga-ihbar{display:none}
+ .ak-bilgi,.gazete .ga-ihbar span{display:none}
+ .gazete .ga-ihbar{width:34px;height:34px;margin-left:3px;padding:0;justify-content:center;border-radius:50%}
+ .gazete .ga-ihbar svg{width:20px;height:20px}
  .gazete .ga-kunye{grid-template-rows:65px auto}
  .gazete .ga-sol{gap:12px}
  .gazete .ga-kunye .logo{gap:5px}
@@ -296,7 +297,7 @@
  .ak-yan{gap:13px;margin-top:2px}
  .ak-yan a{display:block;background:none;min-height:0;overflow:visible;color:var(--metin);border-radius:0}
  .ak-yan a:after{display:none}
- .ak-yan img{position:static;inset:auto;aspect-ratio:1.45;height:auto;border-radius:10px}
+ .ak-yan img{object-position:var(--om,var(--o,50% 50%));position:static;inset:auto;aspect-ratio:1.45;height:auto;border-radius:10px}
  .ak-yan-yazi{padding:10px 0 0}
  .ak-yan h2{font-size:clamp(15px,4.2vw,19px);line-height:1.24;font-weight:730;letter-spacing:-.032em;margin-top:6px;color:var(--metin);text-shadow:none}
  .ga-ust .ak-yan .ga-etiket{display:flex;gap:5px;flex-wrap:wrap;color:var(--soluk)}
@@ -346,6 +347,9 @@
  .gazete .ga-sol{gap:7px}
  .gazete .ga-sag{gap:2px}
  .gazete .ga-sag svg{width:19px}
+ .gazete .ga-ihbar{width:30px;height:30px;margin-left:1px}
+ .gazete .ga-sag .ga-btn{min-width:30px}
+ .ak-ad{font-size:clamp(18px,5.6vw,20px)}
  .ga-ust .ga-ana{padding-inline:16px}
  .ga-ust .ga-etiket{gap:6px}
  .ga-ust .ak-yan .ga-etiket time{display:none}

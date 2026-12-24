@@ -1,4 +1,4 @@
 {{/* Haber kartı/manşet görseli. Parametre: haber sözlüğü (+ "buyuk", "odak", "odak_t", "odak_m"). Görsel yoksa hiçbir şey basılmaz
      (boş gri kutu yok; görselsiz haber metin kartıyla gösterilir). Odak noktası yüze/konuya göre kırpma içindir (object-position). */}}
 {{ if .gorsel }}{{ $stil := "" }}{{ if .odak }}{{ $stil = printf "--o:%s" .odak }}{{ with .odak_t }}{{ $stil = printf "%s;--ot:%s" $stil . }}{{ end }}{{ with .odak_m }}{{ $stil = printf "%s;--om:%s" $stil . }}{{ end }}{{ else if .gorsel_konum }}{{ $stil = printf "--o:%s" .gorsel_konum }}{{ end }}
-{{ partial "resim.html" (dict "u" .gorsel "alt" .baslik "boy" (cond (.buyuk | default false) "buyuk" "kart") "stil" $stil "yukle" (.yukle | default "lazy")) }}{{ end }}
+{{ partial "resim.html" (dict "u" .gorsel "alt" .baslik "boy" (cond (.buyuk | default false) "buyuk" "kart") "boyut" .boyut "stil" $stil "yukle" (.yukle | default "lazy")) }}{{ end }}
