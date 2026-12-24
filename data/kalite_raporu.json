@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-15T00:18:48+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 8
-  },
-  {
    "tarih": "2026-12-15T00:48:49+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6953,151 +6938,30 @@
    ],
    "ort_gorsel_puani": 7.0,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-24T21:03:03+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 3,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Konyaaltı Belediye Başkanı Kotan sendika temsilcileriyle bir araya geldi",
+     "kaynak": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/yerel-haberler/antalya/baskan-kotan-sendikalarla-bulustu-3006449"
+    }
+   ],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 11
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-23T16:40:41+03:00",
-   "baslik": "Antalya sağlık çalışanları futbol turnuvasında final heyecanı yaşanacak",
-   "dosya": "20261223-antalya-saglik-calisanlari-futbol-turnuvasinda-final-c4d09.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:10)"
-  },
-  {
-   "tarih": "2026-12-23T17:08:59+03:00",
-   "baslik": "Korkuteli'nde küçükbaş üreticilerine yaban hayvanı saldırılarına karşı sigorta anlatıldı",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/kucukbas-hayvan-yetistiricilerine-bilgilendirme-toplantisi/579795/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261223-korkutelinde-kucukbas-ureticilerine-yaban-hayvani-881a7.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "3fe337bd3cc16572",
-    "puan": 8,
-    "gerekce": "Küçükbaş hayvanlar ve üreticileri net bir şekilde gösteriyor, haber konusuyla uyumlu.",
-    "gorunen": "Çit arkasında küçükbaş hayvanlar ve çiftçiler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-23T17:09:18+03:00",
-   "baslik": "Kaş'taki mermer ocağı projesi ÇED sürecinde",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/mahkeme-durdurdu-sirket-yeniden-basvurdu-antalyada-100-hektarlik-orman-tehlikede",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261223-kastaki-mermer-ocagi-projesi-ced-surecinde-f28ec.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-12-23T17:10:31+03:00",
-   "baslik": "Antalya'da tarım sektörünün sorunları ve beklentileri ele alındı",
-   "dosya": "20261223-antalyada-tarim-sektorunun-sorunlari-ve-beklentileri-ele-1e489.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 20:42)"
-  },
-  {
-   "tarih": "2026-12-23T17:40:16+03:00",
-   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
-   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:11)"
-  },
-  {
-   "tarih": "2026-12-23T17:40:16+03:00",
-   "baslik": "Akdeniz Üniversitesi'nden ikinci kez 5 yıllık tam akreditasyon",
-   "dosya": "20261223-akdeniz-universitesinden-ikinci-kez-5-yillik-tam-efa91.md",
-   "deneme": 2,
-   "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-23T17:40:16+03:00",
-   "baslik": "Alanya Ziraat Odası hafta sonu mesai yapacak",
-   "dosya": "20261223-alanya-ziraat-odasi-hafta-sonu-mesai-yapacak-8f657.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 21:12)"
-  },
-  {
-   "tarih": "2026-12-23T17:40:16+03:00",
-   "baslik": "Coşar'dan elektrik tarifesi tepkisi: Tasarruf vatandaşın sırtına yüklenemez",
-   "dosya": "20261223-cosardan-elektrik-tarifesi-tepkisi-tasarruf-vatandasin-3d0fb.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:39)"
-  },
-  {
-   "tarih": "2026-12-23T18:09:20+03:00",
-   "baslik": "Alanya'da üniversite ve platform arasında dil eğitimi iş birliği",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyada-yeni-dil-koprusu-universite-ve-platformdan-egitim-is-birligi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261223-alanyada-universite-ve-platform-arasinda-dil-egitimi-is-2e81a.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n"
-   }
-  },
-  {
-   "tarih": "2026-12-23T18:10:27+03:00",
-   "baslik": "Batı Akdeniz'de işletmelere 15 milyon liraya kadar faizsiz kredi desteği",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/isletmelere-15-milyon-tl-faizsiz-kredi-ilk-9-ay-odeme-yok",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261223-bati-akdenizde-isletmelere-15-milyon-liraya-kadar-faizsiz-13d9a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "029d1472e8b6dddb",
-    "puan": 8,
-    "gerekce": "İşletme kredisi haberi için ofis ortamı ve iş insanları temasını çok iyi yansıtıyor.",
-    "gorunen": "Ofis ortamında tokalaşan iş insanları ve tablet kullanan bir kişi",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-23T18:12:25+03:00",
-   "baslik": "Akdeniz Üniversitesi'nden ikinci kez 5 yıllık tam akreditasyon",
-   "dosya": "20261223-akdeniz-universitesinden-ikinci-kez-5-yillik-tam-efa91.md",
-   "deneme": 2,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 23:39)"
-  },
   {
    "tarih": "2026-12-23T18:12:25+03:00",
    "baslik": "Alanya'da tır dorsesinde çıkan yangın korkuttu",
@@ -11339,6 +11203,161 @@
    "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
    "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
    "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T21:03:25+03:00",
+   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-3-incir-ve-celenk-festivali-coskuyla-basladi/392167",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Kepez'de 3. İncir ve Çelenk Festivali başladı → Kepez'de 3. incir ve Çelenk Festivali başladı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-24T21:04:07+03:00",
+   "baslik": "Ajet'in Gazipaşa-Ankara kış seferleri için karar bekleniyor",
+   "kaynak": "www.mansetalanya.com",
+   "kaynak_url": "https://www.mansetalanya.com/bakan-uraloglundan-alanyanin-ajet-ucuslarina-yanit-kis-seferleri-ajetin-kararina-kaldi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik"
+    ],
+    "degisiklikler": [
+     "baslik: AJet → Ajet",
+     "metin: öngörüldüğündü → öngörüldüğünü"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261224-ajetin-gazipasa-ankara-kis-seferleri-icin-karar-bekleniyor-2f2c9.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T21:04:14+03:00",
+   "baslik": "Manavgat Yeni Yıl Pazarı Cumhuriyet Meydanı'na taşınıyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/manavgat/manavgat-yeni-yil-pazari-cumhuriyet-meydanina-tasiniyor/392144",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261224-manavgat-yeni-yil-pazari-cumhuriyet-meydanina-tasiniyor-eb7db.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-24T21:04:28+03:00",
+   "baslik": "Alanya Üniversitesi'nde 4 program için önlük giyme töreni yapıldı",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanya-universitesi-myoda-4-program-icin-onluk-giyme-toreni",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Üniversitesinde → Üniversitesi'nde"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261224-alanya-universitesinde-4-program-icin-onluk-giyme-toreni-0c0b4.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "695700c69fdbf7f4",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan beyaz önlük ve üniversite/kütüphane ortamını net bir şekilde başarıyla yansıtıyor.",
+    "gorunen": "Kütüphanede beyaz önlük giymiş kollarını bağlamış gülen kadın öğrenci",
+    "taninir_yuz": true,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-24T21:04:46+03:00",
+   "baslik": "Konyaaltı Belediye Başkanı Kotan sendika temsilcileriyle bir araya geldi",
+   "kaynak": "DHA | Demirören Haber Ajansı",
+   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/baskan-kotan-sendikalarla-bulustu-3006449",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261224-konyaalti-belediye-baskani-kotan-sendika-temsilcileriyle-bir-4ee4f.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-24T21:05:18+03:00",
+   "baslik": "Antalya 24,6 milyon ziyaretçiyle dünya turizm sıralamasında zirveye yerleşti",
+   "dosya": "20261223-antalya-24-6-milyon-ziyaretciyle-dunya-turizm-siralamasinda-196ea.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T21:05:18+03:00",
+   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
+   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T21:05:18+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T21:05:18+03:00",
+   "baslik": "Antalya'da Batmanlılar Taziye Evi ve Semt Konağı hizmete açıldı",
+   "dosya": "20261223-antalyada-batmanlilar-taziye-evi-ve-semt-konagi-hizmete-4afc4.md",
+   "deneme": 3,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-24T21:05:18+03:00",
+   "baslik": "Antalya'da çocuk koordinasyon kurulu toplandı",
+   "dosya": "20261223-antalyada-cocuk-koordinasyon-kurulu-toplandi-f3481.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T21:05:18+03:00",
+   "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
+   "dosya": "20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
+   "deneme": 2,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
