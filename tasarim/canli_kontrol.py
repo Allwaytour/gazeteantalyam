@@ -22,7 +22,15 @@ def denetle(browser, width):
     assert r.status == 200
     page.locator(".ga-manset").wait_for()
     kontrol()
+    assert page.locator(".ga-kunye .ak-gunes").is_visible()
+    assert page.locator(".ga-sag .ga-ihbar").is_visible()
+    assert not page.locator(".wa-yuzen").count()
     assert page.locator(".ga-sahne").count() > 1
+    assert page.locator(".ak-yan a").count() == 2
+    page.wait_for_function("Array.from(document.querySelectorAll('.ak-yan img')).every(img=>img.naturalWidth>0)")
+    assert page.locator(".ak-guncel .ga-son li").count() == 6
+    assert page.locator(".ak-spor .hk").count() > 0
+    print("Yeni tasarım, yan kartlar, son haberler ve spor", width, "OK")
     page.locator('[data-tema-sec]').click()
     assert page.locator("html").get_attribute("data-tema") == "gece"
     page.locator('[data-tema-sec]').click()

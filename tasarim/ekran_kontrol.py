@@ -4,17 +4,6 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from threading import Thread
 from playwright.sync_api import sync_playwright
 
-def ekran(sayfa, ad, bolum=None):
-    import base64
-    if bolum:
-        sayfa.locator(bolum).first.evaluate("e=>e.scrollIntoView({block:'start',behavior:'instant'})")
-    sayfa.evaluate("document.fonts.ready")
-    sayfa.wait_for_timeout(350)
-    foto = sayfa.screenshot(type="jpeg",quality=78,animations="disabled")
-    veri = base64.b64encode(foto).decode("ascii")
-    for i in range(0,len(veri),6000):
-        print("GAFOTO_"+ad+"_"+str(i)+" "+veri[i:i+6000])
-
 class Sessiz(SimpleHTTPRequestHandler):
     def handle(self):
         try:
@@ -56,12 +45,8 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
         if width > 980:
             assert page.locator(".ga-nav nav").evaluate("nav=>nav.scrollWidth <= nav.clientWidth+1"), width
         print(width, stats)
-        if width in (1280,390,1440):
-            ekran(page,"ana"+str(width))
         if width in (1280,390):
             page.screenshot(path=f"ana-{width}.jpg",quality=75)
-            page.mouse.move(0,0)
-            ekran(page,"spor"+str(width),".ak-spor")
             page.locator("section.ak-spor").scroll_into_view_if_needed()
             page.wait_for_function("document.querySelector('.ak-spor img')?.naturalWidth>0")
             page.locator("section.ak-spor").screenshot(path=f"spor-{width}.jpg",quality=78)
@@ -99,7 +84,6 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
         assert not page.locator(".wa-yuzen").count()
         assert page.locator(".ga-nav [aria-current=location]").count() == 1
         page.evaluate("document.fonts.ready")
-        ekran(page,"haber"+str(width))
         page.screenshot(path=f"haber-{width}.jpg",quality=75)
         assert page.evaluate("document.documentElement.scrollWidth") <= width
         size = lambda: page.locator("#haber-metni").evaluate("el=>parseFloat(getComputedStyle(el).fontSize)")
@@ -125,7 +109,6 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(Sessiz, directory="public")) 
     page.locator('[data-tema-sec]').click()
     page.reload()
     assert page.locator('html').get_attribute("data-tema") == "gece"
-    ekran(page,"gece390")
     page.screenshot(path="gece-390.jpg",quality=80)
     page.locator(".ga-sahne:visible a").click()
     assert page.locator('[data-tema-sec]').get_attribute("aria-pressed") == "true"

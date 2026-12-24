@@ -36,7 +36,7 @@ def ekle(p):
         copy2(p,hedef)
 
 ana = html(site / "index.html")
-sayfalar = {"/", "/yazarlar/", "/ilceler/", "/kose/"} | sec(ana,".ga-sahne a,.ga-son li a,.yazar-kart,#ga-ilceler a,.ga-nav nav a")
+sayfalar = {"/", "/yazarlar/", "/ilceler/", "/kose/"} | sec(ana,".ga-ust a,.ak-haberler a,.ak-spor a,.ga-bant-liste a,.ga-son li a,.yazar-kart,#ga-ilceler a,.ga-nav nav a")
 sayfalar.update(sec(html(site / "yazarlar/index.html"), ".yazar-kutu"))
 for yol in list(sayfalar):
     if yol.startswith(("/ilceler/","/yazarlar/")) and (dosya(yol) / "index.html").is_file():
@@ -87,6 +87,7 @@ with sync_playwright() as p:
     sayfa.route("**/*",lambda r:r.continue_() if r.request.url.startswith("file:") else r.abort())
     sayfa.goto((cikti/"index.html").as_uri())
     assert sayfa.locator(".ga-sahne:visible img").evaluate("e=>e.naturalWidth")>0
+    assert sayfa.locator(".ak-yan a").evaluate_all("links=>links.length===2 && links.every(a=>a.protocol==='file:')")
     sayfa.locator(".ga-manset [data-sonra]").click(timeout=4000)
     sayfa.locator(".ga-sahne:visible a").click(timeout=4000)
     sayfa.locator("#haber-metni").wait_for(timeout=4000)
