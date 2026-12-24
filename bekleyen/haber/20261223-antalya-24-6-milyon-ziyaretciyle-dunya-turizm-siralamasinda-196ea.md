@@ -41,7 +41,7 @@ kaynak_url: https://www.turizmguncel.com/haber/antalya-zirvede-istanbul-ilk-10da
 bekleme:
   ilk: '2026-12-23T20:39:41+03:00'
   deneme: 2
-  sonraki: '2026-12-24T22:51:00+03:00'
+  sonraki: '2026-12-24T23:49:42+03:00'
   brief:
     ana_konu: Antalya'nın 24,6 milyon ziyaretçiyle dünya turizm sıralamasında birinci olması
     olmasi_gereken:
@@ -61,7 +61,7 @@ bekleme:
     - Antalya plajı
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): aday yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798012800
 ---
 Antalya, 24,6 milyon uluslararası ziyaretçi beklentisiyle dünya turizm sıralamasında ilk sıraya yükseldi. Küresel turizm verilerini analiz eden The Quiet Analyst tarafından yayımlanan Küresel Destinasyon Şehirleri 2026 projeksiyonuna göre, 12 Aralık 2026 itibarıyla güncellenen yıl sonu tahminleri turizm rotalarındaki değişimi ortaya koydu.

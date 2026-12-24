@@ -45,7 +45,7 @@ kaynak_url: https://www.gazetealanya.com/alanyada-sorun-ve-talepler-ozcelike-ile
 bekleme:
   ilk: '2026-12-23T14:10:59+03:00'
   deneme: 2
-  sonraki: '2026-12-24T22:51:00+03:00'
+  sonraki: '2026-12-24T23:49:42+03:00'
   brief:
     ana_konu: Alanya'da müteahhitler derneği yönetiminin belediye ziyareti
     olmasi_gereken:
@@ -69,7 +69,7 @@ bekleme:
     - müteahhitler derneği görüşme
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): aday yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798022640
 ---
 Alanya'da inşaat sektörünün önde gelen isimleri, belediye yönetimiyle bir araya gelerek yaşanan problemleri ve beklentileri masaya yatırdı. Gerçekleştirilen görüşmede, sektör temsilcilerinin iş süreçlerinde karşılaştığı zorluklar detaylıca ele alındı.
