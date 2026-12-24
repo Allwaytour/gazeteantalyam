@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T13:35:29+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-14T13:47:42+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6954,113 +6939,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-24T09:32:02+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-22T14:09:29+03:00",
-   "baslik": "Antalya'da turizm sezonunu 12 aya yayma hedefi",
-   "kaynak": "Posta",
-   "kaynak_url": "https://www.posta.com.tr/galeri/antalyada-turizm-sezonu-12-aya-yayilacak-expo-ile-yeni-donem-hedefleniyor-3078887",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: hale → hâle"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-antalyada-turizm-sezonunu-12-aya-yayma-hedefi-29c5f.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "ab92ffce5c9eddf3",
-    "puan": 10,
-    "gerekce": "Brief'e tamamen uygun, Antalya'nın turizm potansiyelini ve sahil görünümünü net bir şekilde yansıtıyor.",
-    "gorunen": "Antalya kıyılarında deniz üzerinde seyreden tur tekneleri ve arka planda karlı dağlar.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T14:09:45+03:00",
-   "baslik": "Emlak sektöründe yeni dönem: Tek yetkili ofis modeli gündemde",
-   "dosya": "20261222-emlak-sektorunde-yeni-donem-tek-yetkili-ofis-modeli-gundemde-cb7af.md",
-   "deneme": 1,
-   "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 12 column 7 (char 270)",
-   "durum": "hata; sonraki turda yeniden"
-  },
-  {
-   "tarih": "2026-12-22T14:36:12+03:00",
-   "baslik": "Serik'te mühürlenen apartmanda yaşayan 8 aile çadırda nöbet tutuyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/video/serik/serikte-muhurlu-binanin-bahcesinde-cadir-nobeti-olmemizi-mi-bekliyorlar/391985",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-serikte-muhurlenen-apartmanda-yasayan-8-aile-cadirda-nobet-c1f36.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: Expecting property name enclosed in double quotes: line 4 column 7 (char 29)"
-   }
-  },
-  {
-   "tarih": "2026-12-22T14:37:04+03:00",
-   "baslik": "Alanya'da minik girişimciler yılbaşı standında satış yaptı",
-   "kaynak": "hibya.com",
-   "kaynak_url": "https://hibya.com/alanyada-minik-girisimciler-yilbasi-standinda-urunlerini-satti-1132143",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261222-alanyada-minik-girisimciler-yilbasi-standinda-satis-yapti-ea99f.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "b0eef47a28aecf4d",
-    "puan": 10,
-    "gerekce": "Haberin gerçek etkinlik alanını, çocukları, stantları ve pankartı birebir ve eksiksiz göstermektedir.",
-    "gorunen": "Alanya Belediyesi'nin kreş projesinde stant açan çocuklar ve öğretmenler",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-22T14:38:07+03:00",
-   "baslik": "Antalya'da 5 otobüs hattının güzergahında değişiklik yapıldı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyada-5-otobus-hattinda-guzergah-degisikligi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-antalyada-5-otobus-hattinin-guzergahinda-degisiklik-yapildi-465b2.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T14:38:22+03:00",
-   "baslik": "Emlak sektöründe yeni dönem: Tek yetkili ofis modeli gündemde",
-   "dosya": "20261222-emlak-sektorunde-yeni-donem-tek-yetkili-ofis-modeli-gundemde-cb7af.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
   {
    "tarih": "2026-12-22T15:06:10+03:00",
    "baslik": "Turizm çalışanlarının kış aylarındaki geçim sıkıntısı meclis gündemine taşındı",
@@ -11696,6 +11590,54 @@
    "tarih": "2026-12-24T09:02:04+03:00",
    "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
    "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T09:32:19+03:00",
+   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
+   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T09:32:19+03:00",
+   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
+   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T09:32:19+03:00",
+   "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
+   "dosya": "20261223-alanya-muteahhitlerinden-belediyeye-ziyaret-5f969.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T09:32:19+03:00",
+   "baslik": "Alanya Ziraat Odası hafta sonu mesai yapacak",
+   "dosya": "20261223-alanya-ziraat-odasi-hafta-sonu-mesai-yapacak-8f657.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T09:32:19+03:00",
+   "baslik": "Antalya'da Batmanlılar Taziye Evi ve Semt Konağı hizmete açıldı",
+   "dosya": "20261223-antalyada-batmanlilar-taziye-evi-ve-semt-konagi-hizmete-4afc4.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T09:32:19+03:00",
+   "baslik": "Antalya'da çocuk koordinasyon kurulu toplandı",
+   "dosya": "20261223-antalyada-cocuk-koordinasyon-kurulu-toplandi-f3481.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"

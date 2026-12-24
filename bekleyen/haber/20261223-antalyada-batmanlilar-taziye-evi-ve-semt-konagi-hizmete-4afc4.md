@@ -42,7 +42,7 @@ kaynak_url: https://www.batmangazetesi.com.tr/haber/antalya-daki-batmanlilara-ta
 bekleme:
   ilk: '2026-12-23T20:11:39+03:00'
   deneme: 0
-  sonraki: '2026-12-24T09:17:08+03:00'
+  sonraki: '2026-12-24T10:17:19+03:00'
   brief:
     ana_konu: Antalya'da açılan Batmanlılar Taziye Evi ve Semt Konağı binası
     olmasi_gereken:
