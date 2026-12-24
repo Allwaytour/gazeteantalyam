@@ -274911,7 +274911,7 @@
   },
   "20261223-antalyada-taksi-esnafindan-mali-cihaz-uygulamasi-icin-sure-c79b6.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T11:32:12+03:00",
+   "tarih": "2026-12-24T13:53:36+03:00",
    "baslik": "Antalya'da taksi esnafından mali cihaz uygulaması için süre talebi",
    "durum": "bekliyor",
    "metin": {},
@@ -274928,19 +274928,17 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Haber Antalya taksi esnafıyla ilgili ancak fotoğrafta İstanbul plakalı (34) araç yer alıyor, çelişki oluşturuyor.",
-     "gorunen": "Şehir içinde seyir halindeki trafik araçları ve siyah bir otomobil.",
-     "ihlaller": [
-      "celiski"
-     ],
-     "taninir_yuz": false,
-     "neden": "puan 4 < 7; kesin ret: celiski; kesin ret: baska_sehir (istanbul)"
-    }
+     "puan": 8,
+     "gerekce": "Taksi esnafının taleplerini konu alan haber için trafikteki taksileri ve araçları başarıyla temsil ediyor.",
+     "gorunen": "Şehir içi caddede park halindeki otomobiller ve taksi",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Şehir içi caddede park halindeki otomobiller ve taksi"
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "toplu",
    "grup_nedeni": []
   },
   "20261223-antalyada-sanatseverleri-bulusturan-bileske-ii-sergisi-c4936.md": {
@@ -277480,7 +277478,7 @@
   },
   "20261223-alanyanin-deprem-riskinde-zemin-tehlikesi-vurgusu-ba864.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T11:32:12+03:00",
+   "tarih": "2026-12-24T13:53:36+03:00",
    "baslik": "Alanya'nın deprem riskinde zemin tehlikesi vurgusu",
    "durum": "bekliyor",
    "metin": {},
@@ -277497,15 +277495,15 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 6,
-     "gerekce": "Zemin tehlikesi ve yapılaşma vurgusuyla genel düzeyde ilişkili ancak spesifik Alanya zeminini göstermiyor.",
-     "gorunen": "Toprak arazide çalışan sarı iş makineleri ve ekskavatörler.",
+     "puan": 5,
+     "gerekce": "Deprem ve zemin riskini anlatan haber için doğrudan zemin etüdü veya diri fay haritası yerine genel şantiye görseli kullanılmış.",
+     "gorunen": "Şantiye alanında çalışan sarı iş makineleri ve kazı toprakları",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 6 < 7"
+     "neden": "puan 5 < 7"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "geçici kaynak sorunu (commons, pixabay): onaylı dosyalar alınamadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -277555,9 +277553,6 @@
     "once": {
      "url": "/images/haber-gorsel/684ce737a561761c.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Grip ve solunum yolu enfeksiyonları haberiyle dolaylı olarak ilgili genel bir sağlık görselidir.",
      "gorunen": "Koruyucu gözlük ve maske takmış sağlık çalışanı işlem yapıyor.",
@@ -277590,21 +277585,12 @@
       "ameliyathane",
       "yoğun bakım"
      ],
-     "sorgular_en": [
-      "school building children",
-      "flu season sick child"
-     ],
-     "sorgular_tr": [
-      "Alanya İlçe Sağlık Müdürlüğü",
-      "okul binası"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "9aff19fdde419b39",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g315d1f7c99fd880e32a0b67490396111791cc943b626af7fffc7b3ae00b15b49e32e627eecbc22d390d12fbc5ffcd0f0_640.jpg",
@@ -277612,7 +277598,6 @@
      },
      {
       "id": "731a0dc9479eb373",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g28aacac1a63aaea67f8db7362bc3bfa111a9db3891797426b50a577b549b6e51d3170a889433dd8628d286d9787795da_640.jpg",
@@ -277620,7 +277605,6 @@
      },
      {
       "id": "a8b5002bda6085ab",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Genel bir bina görseli, haberin konusu olan grip ve devamsızlıkla dolaylı olarak okul bağlamında ilişkilendirilebilir ancak yetersizdir.",
       "url": "https://pixabay.com/get/g65d7876abebc388a4a5913cea94b8bea5b52aea06dc78c5c25c356e5ac23d20c3577e009acec3b1afac06c0239e92e8f13cbe38f54a616455166585348b4120f_640.jpg",
@@ -277628,7 +277612,6 @@
      },
      {
       "id": "21ae78a8fffdfd21",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Kış ve hastalık temasına uygun olsa da haberin odak noktası olan çocuk devamsızlığı ve veli talepleriyle doğrudan örtüşmüyor.",
       "url": "https://pixabay.com/get/g9ce8ab1d6689aa4e2465ea5a539db9adfa1852e57c2ea3a40bdb09aaebabeec2b704d9cb83f583d14608f174beb9873f3c404e7905e4446c4561c63d3c5be722_640.jpg",
@@ -277636,7 +277619,6 @@
      },
      {
       "id": "07ae63dbd65f1776",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Okul temasını verse de grip ve devamsızlık haberinin ana olayını yansıtmaktan uzak, kategorisel düzeyde kalıyor.",
       "url": "https://pixabay.com/get/g0df07ef8ed4810e8211320685078f30c60aaab61fa7fc55ab85c784ab44bb6e84aaa1b80c76d2afad8715f5434698208_640.jpg",
@@ -277644,7 +277626,6 @@
      },
      {
       "id": "621f14acc9bb9e7b",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Hastalık temasına uygun ancak siyah-beyaz tonu ve okul bağlantısının eksikliği nedeniyle puanı sınırlı kaldı.",
       "url": "https://pixabay.com/get/g1aa13ed622b28a411d2d3a6ac51643d6eaebe4072d87c683ba5db1811ee3f3ab8a5bfbf752e058daf63f17112a15ead25135752674dd21d329f2282d680e76b9_640.jpg",
@@ -277652,7 +277633,6 @@
      },
      {
       "id": "4853fa2fc22da313",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Çocuk ve okul nesneleri içerse de grip ve devamsızlık krizini anlatmak için oldukça dolaylı ve yetersiz.",
       "url": "https://pixabay.com/get/ga2078ec6c7273d9fac699607db1f3329caa3254566454bd3c40647e9ce15ed8e8bf7468b0e4bdc41a5789a531a139d63556088f7c328e70a04f1e1afa26a8d3c_640.jpg",
@@ -277660,7 +277640,6 @@
      },
      {
       "id": "839f3e47f79a0b30",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Soğuk algınlığı temalı genel bir stok görseli; okul devamsızlığı ve veli açıklamalarıyla doğrudan ilgisi yok.",
       "url": "https://pixabay.com/get/gfa5e029db3af01baa7b85d994c39705b18b6d717065b38361d5357e5430525be370946cb9d8df6d70f435e58c994c76a_640.jpg",
@@ -277668,7 +277647,6 @@
      },
      {
       "id": "60bd3434205ea3b7",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Sadece eğitim kategorisiyle ilişkili genel bir imaj; grip salgını ve devamsızlık haberini desteklemiyor.",
       "url": "https://pixabay.com/get/g9d4239496c75fa9cd141b0ddac437e76d42ac60a6fe3c77aadef8e44713739c5766699baf4a8ea3e66773d87df2b6b8e_640.jpg",
@@ -277676,7 +277654,6 @@
      },
      {
       "id": "173de592f861961c",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Hastalık temasını simgesel olarak verse de okul ve veli talepleri bağlamını yansıtmakta zayıf kalıyor.",
       "url": "https://pixabay.com/get/g05d9e095852df7c67146c9fc9b5856d6fac70b74c4b8236412411fec777e753497bc62f35e9e4d240369e9ff9bc5c9a1adf27969c8336782ea4af5b7905f56e7_640.jpg",
@@ -277684,23 +277661,16 @@
      },
      {
       "id": "3a9428553eac24be",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Solunum yolu enfeksiyonları ve çocukların hastalanması durumunu başarıyla yansıtıyor.",
       "url": "https://pixabay.com/get/gd72b9f56db121cc2c959da46e17f10cd50691d414b740fe85b60ecd891bc2629dbde52d8adc1fefebe6dce0b2f6e868368b2a614e99f0245ddee2b6c24d994e6_640.jpg",
       "neden": "daha öncelikli uygun aday seçildi"
      }
     ],
-    "notlar": [
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %44)",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "506da85b8769b725",
      "yerel_url": "/images/haber-gorsel/506da85b8769b725.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Haberin konusu olan grip salgını ve hastalanan çocukları doğrudan temsil ediyor, okuru yanıltmıyor.",
      "gorunen": "Ateşi ölçülen hasta bir çocuk ve ona müdahale eden bir kişi.",
@@ -277758,9 +277728,6 @@
     "once": {
      "url": "/images/haber-gorsel/f53e2e606db1957a.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Dil eğitimi iş birliği haberinin içeriğini ve öğrenci atmosferini doğrudan yansıtıyor.",
      "gorunen": "Sınıf ortamında ders çalışıp kitap okuyan üniversite öğrencileri.",
@@ -277776,7 +277743,7 @@
   },
   "20261223-alanyada-tir-dorsesinde-cikan-yangin-korkuttu-5e095.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T11:32:12+03:00",
+   "tarih": "2026-12-24T13:53:36+03:00",
    "baslik": "Alanya'da tır dorsesinde çıkan yangın korkuttu",
    "durum": "bekliyor",
    "metin": {},
@@ -277793,14 +277760,14 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Tır yangını haberiyle ilgili ancak yabancı itfaiye/polis unsurları ve formaları içeriyor.",
-     "gorunen": "Tır dorsesine köpük sıkan itfaiye ekipleri ve müdahale anı.",
+     "puan": 4,
+     "gerekce": "Alanya'daki tır yangını haberi için yabancı itfaiye/kaza ekibi ve yabancı standartlara sahip araç kullanıldığı için çelişki ve ihlal içeriyor.",
+     "gorunen": "Orman yolunda tır dorsesini köpükle söndüren itfaiye ekipleri",
      "ihlaller": [
       "yabanci_polis"
      ],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7; kesin ret: yabanci_polis"
+     "neden": "puan 4 < 7; kesin ret: yabanci_polis"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -278534,9 +278501,6 @@
     "once": {
      "url": "/images/kurum/8fbbb36630a8045e.jpg",
      "tur": "gercek",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Alanya Belediye Tiyatrosu'nun oyun ekibini ve prömiyer hazırlığını açıkça gösteriyor, okuru yanıltmıyor.",
      "gorunen": "Sahne önünde kostümlü tiyatro oyuncuları ve ekip bir arada poz veriyor.",
@@ -278549,20 +278513,52 @@
    "degisiklik_var": true,
    "grup": "toplu",
    "grup_nedeni": []
+  },
+  "20261224-alanyada-cam-balkon-uygulamasi-yeni-kurallara-baglandi-ac304.md": {
+   "surum": "t2",
+   "tarih": "2026-12-24T13:53:36+03:00",
+   "baslik": "Alanya'da cam balkon uygulaması yeni kurallara bağlandı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/f788efc91b6b3814.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 9,
+     "gerekce": "Cam balkon yönetmeliği haberi için binalardaki cam balkonları doğrudan gösteren çok uygun ve net bir görsel.",
+     "gorunen": "Çok katlı bir binanın modern cam balkonlu cephesi",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Çok katlı bir binanın modern cam balkonlu cephesi"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-24T11:34:27+03:00",
-  "islenen": 2334,
-  "toplu_grup": 405,
+  "guncelleme": "2026-12-24T13:55:12+03:00",
+  "islenen": 2335,
+  "toplu_grup": 407,
   "tek_tek_grup": 1926,
-  "degisiklik_yok": 3,
+  "degisiklik_yok": 2,
   "gorsel_yenilenen": 795,
   "yayindan_kaldirilacak": 1059,
-  "gorsel_korunan": 477,
+  "gorsel_korunan": 479,
   "karantina_onerisi": 22,
   "adres_degisen": 457,
-  "bekleyen": 3,
+  "bekleyen": 2,
   "uygulanan": 1
  }
 }
