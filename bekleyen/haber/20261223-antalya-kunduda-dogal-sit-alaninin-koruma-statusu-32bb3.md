@@ -42,7 +42,7 @@ kaynak_url: https://www.yenialanya.com/antalya-kunduda-sit-alani-statusu-degisti
 bekleme:
   ilk: '2026-12-23T16:40:30+03:00'
   deneme: 1
-  sonraki: '2026-12-24T03:46:30+03:00'
+  sonraki: '2026-12-24T04:46:41+03:00'
   brief:
     ana_konu: Antalya Kundu bölgesindeki doğal sit alanının statü değişikliği
     olmasi_gereken:
