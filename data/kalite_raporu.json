@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T17:18:02+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-12-14T17:48:20+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6941,117 +6926,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-24T13:33:04+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 2,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-22T21:07:46+03:00",
-   "baslik": "İçişleri Bakanlığı müşaviri Engin'den Alanya kaymakamına ziyaret",
-   "dosya": "20261222-icisleri-bakanligi-musaviri-enginden-alanya-kaymakamina-ec35e.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 00:40)"
-  },
-  {
-   "tarih": "2026-12-22T21:36:43+03:00",
-   "baslik": "Antalya'da ekmekten çıkan yabancı madde şaşkınlık yarattı",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/antalyada-kahvaltida-buyuk-saskinlik-ekmegin-icinden-bakin-ne-cikti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-antalyada-ekmekten-cikan-yabanci-madde-saskinlik-yaratti-275e6.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "görüntü puanlaması yapılamadı: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-   }
-  },
-  {
-   "tarih": "2026-12-22T21:38:55+03:00",
-   "baslik": "Antalya'da Ortak Gelecekte Biriz çalıştayı düzenlendi",
-   "dosya": "20261222-antalyada-ortak-gelecekte-biriz-calistayi-duzenlendi-dd9f3.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:08)"
-  },
-  {
-   "tarih": "2026-12-22T21:38:55+03:00",
-   "baslik": "Bakan Ersoy'dan Antalya'da yeni turizm pazarları mesajı",
-   "dosya": "20261222-bakan-ersoydan-antalyada-yeni-turizm-pazarlari-mesaji-61249.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:35)"
-  },
-  {
-   "tarih": "2026-12-22T22:06:40+03:00",
-   "baslik": "Serik Lisesi mezunları 525 sayfalık arşiv kitabında buluştu",
-   "kaynak": "Serik Postası Gazetesi",
-   "kaynak_url": "https://serikpostasi.com/haber/serik-lisesinin-mezunlari-525-sayfalik-kitapta-bulustu-9530",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-serik-lisesi-mezunlari-525-sayfalik-arsiv-kitabinda-bulustu-7388f.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "adayların hepsi elendi (tekrar/indirme)"
-   }
-  },
-  {
-   "tarih": "2026-12-22T22:06:56+03:00",
-   "baslik": "Antalyaspor'da antrenör Umut Furkan Can PFDK'ya sevk edildi",
-   "kaynak": "kayserihaber.com",
-   "kaynak_url": "https://www.kayserihaber.com/tff-kayserispor-boluspor-maci-pfdk",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-antalyasporda-antrenor-umut-furkan-can-pfdkya-sevk-edildi-bc586.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-22T22:07:09+03:00",
-   "baslik": "Milletvekili Poyraz'dan asgari ücret için beş kriter çağrısı",
-   "dosya": "20261222-milletvekili-poyrazdan-asgari-ucret-icin-bes-kriter-cagrisi-5949b.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 02:07)"
-  },
-  {
-   "tarih": "2026-12-22T22:36:40+03:00",
-   "baslik": "Eğitim-İş Antalya Şubesi'nden yeni hizmet binası yatırımı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/egitim-is-antalyadan-9-bin-uyeyi-ilgilendiren-yatirim-hizmet-icin-yeni-bina/392021",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261222-egitim-is-antalya-subesinden-yeni-hizmet-binasi-yatirimi-6c1a4.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-22T22:37:07+03:00",
    "baslik": "Antalyaspor altyapısından yetişen Ali Demirbilek'in yükselişi sürüyor",
@@ -11449,6 +11339,92 @@
    "baslik": "Antalya'da çocuk koordinasyon kurulu toplandı",
    "dosya": "20261223-antalyada-cocuk-koordinasyon-kurulu-toplandi-f3481.md",
    "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T13:33:54+03:00",
+   "baslik": "Evidea, ikinci Antalya mağazasını 30 Aralık'ta Alanya'da açıyor",
+   "kaynak": "AVMDergi",
+   "kaynak_url": "https://www.avmdergi.com/evidea-antalyadaki-buyumesini-alanya-cadde-magazasiyla-surduruyor/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: tarih"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261224-evidea-ikinci-antalya-magazasini-30-aralikta-alanyada-aciyor-0cf4e.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T13:36:41+03:00",
+   "baslik": "Sağlık bakanlığı Antalya'ya 303 işçi alacak",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/saglik-bakanligi-8-bin-939-isci-alacak-antalyaya-303-kisilik-kontenjan",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: tarih"
+    ],
+    "degisiklikler": [
+     "baslik: Bakanlığı → bakanlığı"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261224-saglik-bakanligi-antalyaya-303-isci-alacak-5d975.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T13:36:50+03:00",
+   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
+   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T13:36:50+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T13:36:50+03:00",
+   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
+   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T13:36:50+03:00",
+   "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
+   "dosya": "20261223-alanya-muteahhitlerinden-belediyeye-ziyaret-5f969.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T13:36:50+03:00",
+   "baslik": "Alanya Ziraat Odası hafta sonu mesai yapacak",
+   "dosya": "20261223-alanya-ziraat-odasi-hafta-sonu-mesai-yapacak-8f657.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T13:36:50+03:00",
+   "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
+   "dosya": "20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
+   "deneme": 3,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }

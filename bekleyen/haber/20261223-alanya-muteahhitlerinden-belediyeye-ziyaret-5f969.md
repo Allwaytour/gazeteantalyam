@@ -45,7 +45,7 @@ kaynak_url: https://www.gazetealanya.com/alanyada-sorun-ve-talepler-ozcelike-ile
 bekleme:
   ilk: '2026-12-23T14:10:59+03:00'
   deneme: 1
-  sonraki: '2026-12-24T13:20:14+03:00'
+  sonraki: '2026-12-24T14:21:50+03:00'
   brief:
     ana_konu: Alanya'da müteahhitler derneği yönetiminin belediye ziyareti
     olmasi_gereken:
