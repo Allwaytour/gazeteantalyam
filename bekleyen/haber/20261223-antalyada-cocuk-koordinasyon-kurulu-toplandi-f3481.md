@@ -43,7 +43,7 @@ kaynak_url: https://www.aile.gov.tr/antalya/haberler/antalya-il-cocuk-koordinasy
 bekleme:
   ilk: '2026-12-23T20:38:49+03:00'
   deneme: 2
-  sonraki: '2026-12-24T22:51:00+03:00'
+  sonraki: '2026-12-25T00:19:04+03:00'
   brief:
     ana_konu: Antalya İl Çocuk Koordinasyon Kurulu toplantısı
     olmasi_gereken:
@@ -62,7 +62,7 @@ bekleme:
     - kurul toplantısı
     tarihi_haber: false
     hassas: true
-  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): aday yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798042765
 ---
 Antalya İl Çocuk Koordinasyon Kurulu 2026 Yılı Değerlendirme Toplantısı, Vali Yardımcısı Hasan Erkal başkanlığında ve İl Müdürü Galip Sökmen koordinasyonunda, paydaş kurum ve kuruluş temsilcilerinin katılımıyla gerçekleştirildi. Toplantıda, il genelinde çocuklara yönelik kurum ve kuruluşlar tarafından yürütülen çalışmalar kapsamlı şekilde değerlendirildi. Uygulamada karşılaşılan sorunlar, çözüm önerileri ve kurumlar arası iş birliğinin güçlendirilmesine yönelik konular ele alındı. Toplantı kapsamında ayrıca, madde bağımlılığı tedavi ve rehabilitasyon süreci devam eden çocuklara yönelik geliştirilen ve çok paydaşlı bir yaklaşımı esas alan Güçlendirici Bakım Modeli değerlendirildi. Çocukların tedavi sonrası rehabilitasyon süreçlerinin desteklenmesi, sosyal yaşama uyumlarının güçlendirilmesi ve toplumsal hayata katılımlarının artırılması amacıyla yürütülecek çalışmalar üzerinde duruldu. Çocukların üstün yararını esas alan hizmetlerin etkin ve koordineli bir şekilde yürütülmesi, ihtiyaçlara yönelik çözüm odaklı çalışmaların geliştirilmesi ve kurumlar arası iş birliğinin sürdürülebilir şekilde güçlendirilmesi konularında değerlendirmelerde bulunuldu.

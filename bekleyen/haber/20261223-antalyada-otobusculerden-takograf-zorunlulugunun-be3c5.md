@@ -44,8 +44,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalya-otobusculerinden-takograf-zorunlulugu-icin-girisim/392074
 bekleme:
   ilk: '2026-12-23T16:39:47+03:00'
-  deneme: 1
-  sonraki: '2026-12-24T22:51:00+03:00'
+  deneme: 2
+  sonraki: '2026-12-24T04:39:47+03:00'
   brief:
     ana_konu: Antalya'da şehir içi toplu taşıma otobüslerinde takograf zorunluluğunun kaldırılması talebi
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - şehir içi otobüs
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: adayların hepsi elendi (tekrar/indirme/kalite)
   kaynak_ts: 1798031909
 ---
 Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu'nun Antalya'daki programı kapsamında temaslarda bulunan Antalya Otobüsçüler Esnaf ve Sanatkârlar Odası Başkanı Yasin Arslan, toplu taşıma esnafının taleplerini iletti. Havalimanındaki karşılamada Bakan Uraloğlu ile görüşen Arslan, şehir içi otobüslerde uygulanan takograf zorunluluğunun ilgili yönetmelikten çıkarılmasını istediklerini belirtti. Konuya ilişkin hazırlanan dosya Bakan Uraloğlu'na bizzat sunuldu.
