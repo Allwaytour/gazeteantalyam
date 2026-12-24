@@ -277900,7 +277900,7 @@
   },
   "20261223-alanyada-tir-dorsesinde-cikan-yangin-korkuttu-5e095.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T17:02:44+03:00",
+   "tarih": "2026-12-24T22:13:14+03:00",
    "baslik": "Alanya'da tır dorsesinde çıkan yangın korkuttu",
    "durum": "bekliyor",
    "metin": {},
@@ -277917,17 +277917,17 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 3,
-     "gerekce": "Haber Alanya'daki tır yangınıyla ilgili ancak kullanılan görsel yabancı itfaiye üniformaları içeriyor ve yerel olayı yansıtmıyor.",
-     "gorunen": "İtfaiye ekipleri tır dorsesine köpükle müdahale ediyor.",
+     "puan": 5,
+     "gerekce": "Tır yangını haberine uygun olsa da yabancı itfaiye/ekipman detayları barındırıyor ve Alanya'daki olaya ait değil.",
+     "gorunen": "Otoyolda tır dorsesine müdahale eden itfaiye ekipleri ve köpük sıkan merdivenli araç.",
      "ihlaller": [
       "yabanci_polis"
      ],
      "taninir_yuz": false,
-     "neden": "puan 3 < 7; kesin ret: yabanci_polis"
+     "neden": "puan 5 < 7; kesin ret: yabanci_polis"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "geçici kaynak sorunu (commons, pixabay): adayların hepsi elendi (tekrar/indirme/kalite)",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -278716,9 +278716,6 @@
     "once": {
      "url": "/images/haber-gorsel/e16c2699b45081c0.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Yüzme rekoru haberini destekleyen temsili yüzücü görseli, okuru yanıltmıyor ancak belirli bir kişiyi göstermiyor.",
      "gorunen": "Havuzda serbest stil yüzme yarışı yapan bir sporcu",
@@ -278734,7 +278731,7 @@
   },
   "20261224-motosiklet-surucusunun-olumune-neden-olan-saniga-2-yil-6-ay-aa1d8.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T17:02:43+03:00",
+   "tarih": "2026-12-24T22:13:13+03:00",
    "baslik": "Motosiklet sürücüsünün ölümüne neden olan sanığa 2 yıl 6 ay hapis",
    "durum": "bekliyor",
    "metin": {},
@@ -278751,12 +278748,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Hapis cezası haberi için genel mahkeme ve terazi görseli kullanılmış, doğrudan olayı veya kişileri yansıtmıyor.",
-     "gorunen": "Mahkeme salonunda duruşma masası üzerinde adalet terazisi",
+     "puan": 4,
+     "gerekce": "Genel bir adalet sembolü kullanılmış, spesifik davayı veya kişileri yansıtmıyor.",
+     "gorunen": "Ahşap kürsü üzerinde duran adalet terazisi ve arka planda mahkeme salonu.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "neden": "puan 4 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -278782,9 +278779,6 @@
     "once": {
      "url": "/images/haber-gorsel/5b766793806bcfa1.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Trafik kazası haberine uygun temsili kaza görseli, genel bir trafik olayını yansıtıyor.",
      "gorunen": "Bir aracın yan aynasından yansıyan takla atmış kaza yapmış otomobil",
@@ -278813,21 +278807,12 @@
       "yaralı insan",
       "kan"
      ],
-     "sorgular_en": [
-      "car crash accident road",
-      "flipped car roadside"
-     ],
-     "sorgular_tr": [
-      "kaza yapan otomobil",
-      "trafik kazası"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "f0e21a2648a34ec5",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g407a47deac61773bbbf4de835022d240ec88fe3cd230bd12acb76aa7ccdff5d448f3dc53167f1e157ea85a1619a72da65308c303ba3d0a65f32c19ab8d681e5d_640.jpg",
@@ -278835,7 +278820,6 @@
      },
      {
       "id": "51e798193a7813ca",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g8011899d4c1f001a0627ace197075e9caa701c15674b2812263412d61044fdd1f5719aaabe70d5b5225e0ad61c6642a99546524fc7c4b9fe5471cd0255a49fbc_640.jpg",
@@ -278843,7 +278827,6 @@
      },
      {
       "id": "7d305f9b68eb856c",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ga10a72dbb99e090b464945d2037b761feddd8cb6314e131a4f6c9b13a9cf56f6a9bdf547b5a26e66dea018bf9dbc5965_640.jpg",
@@ -278851,7 +278834,6 @@
      },
      {
       "id": "b1b824f71822856c",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g10a84fe9484aaa905edf5d171515d1f348aca8384a5c3bb2b21b3c38cc1e8c9fc6f1f9c9dd281760c4b509a8db3820ac73e44151b2600e6af12f63aa0a554e33_640.jpg",
@@ -278859,7 +278841,6 @@
      },
      {
       "id": "874160444376e9fb",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gdf88305e8d30649a104885242641c399609629b388223a151137facf082bf4020e35a5d7fef43073201fca162315ef2ad77951568af81b682296fa052761e7f5_640.jpg",
@@ -278867,7 +278848,6 @@
      },
      {
       "id": "0075e33efbddcfb4",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g291519877bd597136055045caa9945b1d640cc0a97395a2d7bd0f51460a61bbcd07fb2e399907d1a8066f7992f17d1622505c9f11c4e491a71af5611313f162d_640.jpg",
@@ -278875,7 +278855,6 @@
      },
      {
       "id": "8d6a8a3766a36e7a",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g60b811b27f5bf2e4929a793eda8c7d0169e6d9bce8038d3e6e827581946cffae01cb17d63722ef959a1854d9a53b00f04c8375365c4a6f2a33d97bf4615132fe_640.jpg",
@@ -278883,7 +278862,6 @@
      },
      {
       "id": "0a8e5194a5ec715c",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g2e05ad2266205904cf773c609189800195e73287fee87a958248c6d8ed5c5dc8960988e9e92f1bfa79bc769d406ffee973e3f311f01ccf84cf0c4719559173d8_640.jpg",
@@ -278891,7 +278869,6 @@
      },
      {
       "id": "85311cc8c3d4cc5b",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gfc831ffb68838196fbea54352e1bee414df774da1f0fd1f0e95613e9016791ba2edeee6f295abd6487ca45c09be9885a9e88307337cc13723014bbaed967fd5a_640.jpg",
@@ -278899,7 +278876,6 @@
      },
      {
       "id": "ab8b6a468fc7f8b0",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Genel bir klasik otomobil görselidir; haberde geçen kaza ve takla atma durumuyla doğrudan ilişkisi yoktur.",
       "url": "https://pixabay.com/get/g5191b535d91968c6c8899c91b1210a6bcaa9fa4a81ab2752518bfbbe0998f6878062921f8e4a92e2f2ab852228a6ed828f628ae5e72a4c88643f60d7f5edbe0b_640.jpg",
@@ -278907,7 +278883,6 @@
      },
      {
       "id": "f11ca0ee36a6288d",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Park halindeki bir otomobili gösterir, kaza veya takla atma olayıyla ilgisi bulunmamaktadır.",
       "url": "https://pixabay.com/get/gb62cd7658c25126ee1b672c09a621e43c9e9dcf013859e9a92bafec79f37e90f3ab85b6bbfa69a6d25a42d7b10492b7e11df36860974f5b83d4d41baf5fbd73f_640.jpg",
@@ -278915,23 +278890,16 @@
      },
      {
       "id": "e091ba7e8aee9552",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Klasik bir taksi görselidir; kaza ya da takla atma durumuyla ilişkisi dolaylıdır.",
       "url": "https://pixabay.com/get/g37e2f5eddefa80cfec0fe0a094af346f0bcb21b82b73b302f5f8cdd91febe7a67f7f1cfbf09499c366c6867ef5bb6d21_640.jpg",
       "neden": "puan 4 < 7"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)",
-     "Commons 'trafik kazası': 10 dosya izin filtresinde elendi"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "5b766793806bcfa1",
      "yerel_url": "/images/haber-gorsel/5b766793806bcfa1.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Takla atmış kaza yapan aracı yansıma yoluyla başarılı şekilde temsil eder, haberi iyi destekler.",
      "gorunen": "Bir aracın dikiz aynasından yansıyan takla atmış kaza yapmış otomobil.",
@@ -278989,9 +278957,6 @@
     "once": {
      "url": "/images/haber-gorsel/c82ee03ed7f9597d.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Firmaların ödüllendirildiği tören haberine uygun, çok sayıda ödül kupasını gösteren net bir görsel.",
      "gorunen": "Ödül törenleri için masaya dizilmiş çok sayıda gümüş ve renkli kupalar",
@@ -279007,7 +278972,7 @@
   },
   "20261224-alanyada-terk-edilmis-araclarin-kaldirilmasi-icin-toplanti-62818.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T17:02:43+03:00",
+   "tarih": "2026-12-24T22:13:14+03:00",
    "baslik": "Alanya'da terk edilmiş araçların kaldırılması için toplantı yapıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -279024,15 +278989,15 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 6,
-     "gerekce": "Terk edilmiş araçlar toplantısı için temsili hurda araç görseli kullanılmış, Alanya'daki gerçek durumu göstermiyor.",
-     "gorunen": "Ormanlık alanda yaprak ve yosunlarla kaplanmış terk edilmiş hurda klasik otomobil",
+     "puan": 2,
+     "gerekce": "Görsel Alanya'daki bir toplantıyı değil, genel bir hurda araç manzarasını yansıtıyor. Olayı ve mekanı doğrulamıyor.",
+     "gorunen": "Ormanlık alanda terk edilmiş ve bitki örtüsüyle kaplanmış eski bir otomobil.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 6 < 7; güncel haberde eski/arşiv fotoğrafı"
+     "neden": "puan 2 < 7; güncel haberde eski/arşiv fotoğrafı"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "geçici kaynak sorunu (commons, pixabay): aday yok",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -279053,9 +279018,6 @@
     "once": {
      "url": "/images/haber-gorsel/9ed60b39867804c7.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Önlük giyme töreni haberine oldukça uygun, laboratuvarda beyaz önlüklü öğrencileri gösteren güncel bir görsel.",
      "gorunen": "Laboratuvar ortamında beyaz önlük giymiş kitap inceleyen üniversite öğrencileri",
@@ -279071,7 +279033,7 @@
   },
   "20261224-akdeniz-universitesinde-akademik-yukseltme-toreni-duzenlendi-5647d.md": {
    "surum": "t2",
-   "tarih": "2026-12-24T17:02:44+03:00",
+   "tarih": "2026-12-24T22:13:14+03:00",
    "baslik": "Akdeniz Üniversitesi'nde akademik yükseltme töreni düzenlendi",
    "durum": "bekliyor",
    "metin": {},
@@ -279088,32 +279050,436 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Akademik yükseltme töreni yerine genel bir mezuniyet/cübbe töreni stok görseli seçilmiş, haberin öznesiyle uyuşmuyor.",
+     "gorunen": "Akademik cübbe ve kep giymiş, birbirine sarılan öğrenciler.",
+     "ihlaller": [],
+     "taninir_yuz": true,
+     "neden": "puan 4 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons, pixabay): aday yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261224-konyaaltinda-9-mahalle-icin-69-milyon-liralik-yol-yatirimi-74813.md": {
+   "surum": "t2",
+   "tarih": "2026-12-24T22:13:13+03:00",
+   "baslik": "Konyaaltı'nda 9 mahalle için 69 milyon liralık yol yatırımı başladı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/023746651324af82.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Haber akademik yükseltme töreni ile ilgili ancak görsel genel bir mezuniyet kucaklaşmasını gösteriyor. Doğrudan töreni yansıtmıyor.",
-     "gorunen": "Mezuniyet cüppesi giymiş iki kadın birbirine sarılıyor.",
+     "gerekce": "Yol yapım çalışmasını temsil eden genel bir stok görsel, doğrudan habere ait değil.",
+     "gorunen": "Asfalt yolda turuncu trafik konisi ve arka planda yol yapım aracı.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Antalya Büyükşehir Belediyesi, Konyaaltı'nda sıcak asfalt serim çalışmalarına başladı.",
+     "olmasi_gereken": [
+      "asfalt serme makinesi",
+      "iş makinesi",
+      "yol yapım çalışması"
+     ],
+     "varliklar": [
+      {
+       "ad": "Antalya Büyükşehir Belediyesi",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Konyaaltı Devlet Hastanesi",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Büşra Özdemir",
+       "tur": "kisi"
+      }
+     ],
+     "kacinilacaklar": [
+      "kapalı yol trafik işareti",
+      "eski bozuk yol"
+     ],
+     "sorgular_en": [
+      "asphalt paving machine road construction",
+      "road paving crew"
+     ],
+     "sorgular_tr": [
+      "asfalt çalışma",
+      "yol yapım çalışması"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "a80ed849c5f4a647",
+      "kaynak": "commons",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Antalya_B%C3%BCy%C3%BCk%C5%9Fehir_Belediyesi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261112-antalya-siyasetinde-busra-ozdem)"
+     },
+     {
+      "id": "80ae440b19870f67",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g0ffd67b95f936c0bc21ee477644534f4de0235ee18e3190f0fca32437a28d6dcbb7d933d51678db3467d6fc1298b26e1127a4745d7e913461d04a7873894d159_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-yeni-sanayi-sitesi-yol)"
+     },
+     {
+      "id": "6f7cbe58846c980a",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g1a93a56f951bdf3280b8091696df4499509f8742e84ee8e85a3d55303941a72ab493e5e7d99f478a90b0ff20e2ef66c56a6dde3fe50dfd45fa416d2f9685ceb1_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261117-alanyada-kirsal-mahallede-yol-s)"
+     },
+     {
+      "id": "344169a9743ddfed",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gddb0fe36d147927b6260e67757b4fd9b71c7e46dc3ddcfe5b5898ee84790fab4a75b655e89721f0a413b2f6d3cf6212824dc28433c1eec34dbe96d4779887104_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261119-dosemealtinda-yol-yenileme-cali)"
+     },
+     {
+      "id": "16314858db136783",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g31ebdbde94910014107e57288313277b67cf8c88c720015fa0c2b18ee8fe355a82515debd5390ca7493f068d6856149af01d6c7aa3c92029f45ed63981c22e10_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261103-alanyada-altyapi-ve-ulasim-yati)"
+     },
+     {
+      "id": "8eeac45b9e60367c",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g7f2dfb65aaa3a661072cabcefd7da50b943ba823301231183fe4bd080369618552756232b7a8b731f256bfe8a5f2f50e2239d75c8156adf68dfdf5b2caf43099_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261031-kumlucada-sicak-asfalt-mesaisi-)"
+     },
+     {
+      "id": "3d545b80418827d4",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g4b28b7462a3d33a1f8e3a433e2fab103a8ab59afa47f037eb02e6d2bda0d984a86693efd0e47e5c187d64f5f9157f9cd6d9ebc5512ba80e9b6f2f7c0bd123e73_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261104-antalya-kirsalinda-kis-oncesi-y)"
+     },
+     {
+      "id": "6c23d36a8747b011",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ga71b40f4abc5cfed90c8a047841f155c6f7e80809385becdd0ac3b09b90aef876547aa36b793986e91e0842203ba5a07_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "ea80ccb8860fab92",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g7a2070cd8645d4d1d0fc2855288a5b2b7d2711be3e3275c0c3251788287589dff4f7a13d433b5f916b3d1ac85b6424b222e03d51696b0a6e891373c2f666d82f_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "77fb80e70c6e1a0c",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g2ccbd99e2524976b6c4b5368f20cab3e5c9e68eb24689bd37d09b00198fa554e37492e28ca252bd67f8f0a42cbc37c2131e41229bbd95d0108b14b274acb27f8_640.png",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "4fab062aed29cc95",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Haber asfalt çalışmasıyla ilgili ancak fotoğrafta eski tip arnavut kaldırımı var, dolaylı ve yetersiz.",
+      "url": "https://pixabay.com/get/g5ae70f5f50d1fb38a793717549aa934dc4792160fb2e0da8d242463b51a3dcdf0ed159b1c99241a1d871fa99a83fa024_640.jpg",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "48ebce1a01150770",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Asfalt çalışmasıyla ilgisi olmayan taş sokak dokusu gösteriyor.",
+      "url": "https://pixabay.com/get/gd8e5208de915dde01f3728f6010c1997846943ffe1ba99696497f5d3bc84a47ea87c69369ffe8f9bb6de08a50ed6da6f74087983301c14ae4a738a6c73f1682b_640.jpg",
+      "neden": "puan 3 < 7"
+     }
+    ],
+    "notlar": [
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %12)",
+     "Yerel dizin: 1 başlık, 1 sayfa",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "023746651324af82",
+     "yerel_url": "/images/haber-gorsel/023746651324af82.jpg",
+     "kaynak": "pixabay",
+     "puan": 9,
+     "gerekce": "Haberin konusu olan sıcak asfalt serim ve yol yapım çalışmasını doğrudan ve başarılı şekilde yansıtıyor.",
+     "gorunen": "Yeni dökülmüş asfalt yol ve iş makinesi",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/gd7f3b7dadc161cc03bfd0b08d2c838567ccf25f47f395f581be7844d08582b0e2bf485cd477ed380695b34f3f046bafd322666c6c5a588941cddc46cb3132ffb_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/023746651324af82.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Yeni dökülmüş asfalt yol ve iş makinesi",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 9/10: Haberin konusu olan sıcak asfalt serim ve yol yapım çalışmasını doğrudan ve başarılı şekilde yansıtıyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "ba6e7df13902",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 9,
+      "esik": 7,
+      "gerekce": "Haberin konusu olan sıcak asfalt serim ve yol yapım çalışmasını doğrudan ve başarılı şekilde yansıtıyor.",
+      "tarih": "2026-12-24T22:14:48+03:00"
+     },
+     "kimlik": "023746651324af82",
+     "phash": "b3908eccc4e47373",
+     "konum": "50% 60%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
+  },
+  "20261224-genc-musiad-antalya-uyeleri-ureten-eller-atolyesinde-sabun-c6b08.md": {
+   "surum": "t2",
+   "tarih": "2026-12-24T22:13:14+03:00",
+   "baslik": "Genç MÜSİAD Antalya üyeleri Üreten Eller Atölyesi'nde sabun yaptı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/fc478ca4f52a3dc6.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Sabun yapımı haberine dolaylı olarak uyuyor ancak etkinlik insan unsurlarını yansıtmıyor.",
+     "gorunen": "Raflarda dizili farklı şekil ve türlerde el yapımı doğal sabun kalıpları.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons, pixabay): onaylı dosyalar alınamadı",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261224-gazipasada-selinus-manzarali-eterna-house-kapilarini-acti-42cb7.md": {
+   "surum": "t2",
+   "tarih": "2026-12-24T22:13:14+03:00",
+   "baslik": "Gazipaşa'da Selinus manzaralı Eterna House kapılarını açtı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/78f61567519746dd.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Yeni açılan mekanla ilgili genel bir sahil restoranı stok görseli kullanılmış.",
+     "gorunen": "Deniz kenarında mavi ekose örtülü masa ve beyaz sandalyeler.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "geçici kaynak sorunu (commons, pixabay): aday yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261224-basaksehirden-antalyasporun-iki-oyuncusuna-teklif-4f0d5.md": {
+   "surum": "t2",
+   "tarih": "2026-12-24T22:13:14+03:00",
+   "baslik": "Başakşehir'den Antalyaspor'un iki oyuncusuna teklif",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/8adaf93e7c80cc5d.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Transfer haberi için genel bir futbol sahası görseli seçilmiş, spesifik takımları göstermiyor.",
+     "gorunen": "Yeşil futbol sahasında köşe bayrağı ve çizgi detayları.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons, pixabay): aday yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261224-alanyada-uluslararasi-ogrenciler-icin-istisare-toplantisi-9a235.md": {
+   "surum": "t2",
+   "tarih": "2026-12-24T22:13:14+03:00",
+   "baslik": "Alanya'da uluslararası öğrenciler için istişare toplantısı düzenlendi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/097174a22f858198.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Uluslararası öğrenciler temasına uyuyor ancak toplantıyı değil, genel bir kütüphane ortamını gösteriyor.",
+     "gorunen": "Kütüphanede kitap inceleyen ve sohbet eden çok uluslu bir grup insan.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons, pixabay): aday yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261224-alanya-universitesinde-4-program-icin-onluk-giyme-toreni-0c0b4.md": {
+   "surum": "t2",
+   "tarih": "2026-12-24T22:13:14+03:00",
+   "baslik": "Alanya Üniversitesi'nde 4 program için önlük giyme töreni yapıldı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/695700c69fdbf7f4.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Üniversitedeki önlük giyme töreni haberi için genel bir öğrenci stok görseli kullanılmış, doğrudan olayı göstermiyor.",
+     "gorunen": "Kütüphane rafları arasında beyaz önlük giymiş gülümseyen bir kadın öğrenci.",
+     "ihlaller": [],
+     "taninir_yuz": true,
+     "neden": "puan 4 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons, pixabay): aday yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261223-antalyaspor-ziraat-turkiye-kupasinda-erzurumspor-fkye-1-0-e48e9.md": {
+   "surum": "t2",
+   "tarih": "2026-12-24T22:13:14+03:00",
+   "baslik": "Antalyaspor, Ziraat Türkiye Kupası'nda Erzurumspor FK'ye 1-0 yenildi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/1e225c3308bc77e7.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Spesifik bir kupa maçı haberi için genel futbol kalesi görseli kullanılmış, maçı veya takımları temsil etmiyor.",
+     "gorunen": "Yeşil çim saha üzerinde boş bir futbol kalesi.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7; kesin ret: spor dalı doğrulanamadı"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons, pixabay): aday yok",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-24T17:05:15+03:00",
-  "islenen": 2342,
+  "guncelleme": "2026-12-24T22:16:10+03:00",
+  "islenen": 2349,
   "toplu_grup": 410,
-  "tek_tek_grup": 1928,
-  "degisiklik_yok": 4,
-  "gorsel_yenilenen": 797,
+  "tek_tek_grup": 1929,
+  "degisiklik_yok": 10,
+  "gorsel_yenilenen": 798,
   "yayindan_kaldirilacak": 1059,
   "gorsel_korunan": 482,
   "karantina_onerisi": 22,
   "adres_degisen": 457,
-  "bekleyen": 4,
+  "bekleyen": 10,
   "uygulanan": 1
  }
 }
