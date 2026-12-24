@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-14T21:18:16+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 8
-  },
-  {
    "tarih": "2026-12-14T21:48:16+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6943,197 +6930,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-24T18:32:49+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 10
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-23T10:37:50+03:00",
-   "baslik": "Türk-İş Antalya İl Başkanı Kayser'den asgari ücret tepkisi",
-   "dosya": "20261222-turk-is-antalya-il-baskani-kayserden-asgari-ucret-tepkisi-de97c.md",
-   "deneme": 3,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-23T11:08:22+03:00",
-   "baslik": "Kepez'de eski gecekondu alanı modern parka dönüştürüldü",
-   "kaynak": "Mersin Haber",
-   "kaynak_url": "https://www.mersinhaber.com/haber-antalya-kepezde-gecekondu-alani-modern-parka-donusturuldu/879909",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261223-kepezde-eski-gecekondu-alani-modern-parka-donusturuldu-116ef.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "52522769145fb1e9",
-    "puan": 10,
-    "gerekce": "Haberin birebir gerçek fotoğrafı olup projeyi ve alanı tam olarak yansıtmaktadır.",
-    "gorunen": "Yeni yapılan park alanında duran yetkili ve yeşil yürüyüş yolu.",
-    "taninir_yuz": true,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-23T11:09:08+03:00",
-   "baslik": "Sağlık Bilimleri Üniversitesinden Antalya'ya iki akademik kadro",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/gundem/antalyaya-2-akademik-kadro-resm-gazetede-ilan-edildi/392034",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261223-saglik-bilimleri-universitesinden-antalyaya-iki-akademik-d868a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "ffd7b744d09282e0",
-    "puan": 8,
-    "gerekce": "Brief'te istenen üniversite binası ve kampüs görünümüne oldukça uygun bir stok görsel.",
-    "gorunen": "Tarihi ve yeşillikler içindeki kampüs binası görünümü",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-23T11:09:26+03:00",
-   "baslik": "Serik'te emekli polis memuru Adil Kaya hayatını kaybetti",
-   "dosya": "20261222-serikte-emekli-polis-memuru-adil-kaya-hayatini-kaybetti-65823.md",
-   "deneme": 3,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-23T11:37:43+03:00",
-   "baslik": "Muratpaşa'da yeni park projesinde sona gelindi",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/16-bin-metrekarelik-parkta-son-asama",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261223-muratpasada-yeni-park-projesinde-sona-gelindi-2eea5.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "a132a29823fbeccc",
-    "puan": 8,
-    "gerekce": "Yeni park projesinin peyzaj ve donatı alanlarını çok net gösteriyor, habere oldukça uygun.",
-    "gorunen": "Parkta ahşap banklar, çöp kutuları ve yürüyüş yolu.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-23T11:38:29+03:00",
-   "baslik": "Akdeniz Üniversitesi'nden ikinci kez 5 yıllık tam akreditasyon",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/akdeniz-universitesinden-5-yillik-akreditasyon-basarisi/392037",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "etiket: Akdeniz Universitesi → Akdeniz Üniversitesi",
-     "etiket: YOKAK → YÖKAK",
-     "etiket: YOK → YÖK"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261223-akdeniz-universitesinden-ikinci-kez-5-yillik-tam-efa91.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-23T11:39:43+03:00",
-   "baslik": "Coşar'dan elektrik tarifesi tepkisi: Tasarruf vatandaşın sırtına yüklenemez",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/yeni-parti-antalya-milletvekili-krizin-boyutunu-gozler-onune-serdi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: meclise → Meclise"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261223-cosardan-elektrik-tarifesi-tepkisi-tasarruf-vatandasin-3d0fb.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-23T11:40:25+03:00",
-   "baslik": "Kırgızistanlı hasta Antalya'da başarılı tiroid kanseri ameliyatı geçirdi",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/kirgizistanli-hastanin-tumorlu-dokulari-antalyada-ameliyatla-temizlendi-119559852",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261223-kirgizistanli-hasta-antalyada-basarili-tiroid-kanseri-6e0cb.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "29942a21e3eef28c",
-    "puan": 8,
-    "gerekce": "Ameliyat haberini ve brief'teki cerrahi ekibi başarıyla yansıtıyor, okuru yanıltmıyor.",
-    "gorunen": "Ameliyathanede operasyon gerçekleştiren cerrahi ekip ve ameliyat masası.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-23T11:40:41+03:00",
-   "baslik": "Antalya için cuma gününden itibaren kuvvetli yağış uyarısı",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://www.haberturk.com/video/programlar/izle/cumadan-itibaren-hava-soguyor-izmir-antalya-ve-mersin-icin-kuvvetli-yagis-uyarisi/926637",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261223-antalya-icin-cuma-gununden-itibaren-kuvvetli-yagis-uyarisi-f06ca.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "26b51a8f77175b7a",
-    "puan": 8,
-    "gerekce": "Yağmurlu hava temasını doğrudan ve net bir şekilde yansıtıyor, habere oldukça uygun.",
-    "gorunen": "Yoğun yağmur altında kalan ağaç yaprakları ve dalları.",
-    "taninir_yuz": false,
-    "cekim_yili": ""
-   }
-  },
-  {
-   "tarih": "2026-12-23T11:41:26+03:00",
-   "baslik": "Batman Petrolspor devre arası kampı için Antalya'ya geliyor",
-   "dosya": "20261222-batman-petrolspor-devre-arasi-kampi-icin-antalyaya-geliyor-1bc6e.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
   {
    "tarih": "2026-12-23T12:02:00+03:00",
    "baslik": "Muratpaşa Belediyesi Çaybaşı Mahallesi'ndeki yeni parkta sona geldi",
@@ -11641,6 +11455,153 @@
    "dosya": "20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
    "deneme": 2,
    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T18:33:11+03:00",
+   "baslik": "Gazipaşa'da Selinus manzaralı Eterna House kapılarını açtı",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/buyuleyen-manzarasiyla-eterna-house-kapilarini-acti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "metin: kesme işareti tek karaktere indirildi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261224-gazipasada-selinus-manzarali-eterna-house-kapilarini-acti-42cb7.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "78f61567519746dd",
+    "puan": 7,
+    "gerekce": "Deniz kenarındaki masa düzenini gösteriyor ancak stok görsel olduğu için puanı kısıtlandı.",
+    "gorunen": "Deniz kenarında mavi beyaz ekose örtülü masa ve sandalyeler",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-24T18:33:59+03:00",
+   "baslik": "Gürcü tasarımcılar kreasyonlarını Kundu'da tanıttı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/gurcu-tasarimcilar-kreasyonlarini-antalyada-tanitti-119561534",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik",
+     "kaynak karşılaştırması: rakam",
+     "kaynak karşılaştırması: tekrar"
+    ],
+    "degisiklikler": [],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261224-gurcu-tasarimcilar-kreasyonlarini-kunduda-tanitti-d2da6.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-24T18:34:07+03:00",
+   "baslik": "Antalya'da 24 Aralık nöbetçi eczaneler listesi açıklandı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-24-aralikta-nobetci-eczaneler-1",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261224-antalyada-24-aralik-nobetci-eczaneler-listesi-aciklandi-08f83.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-24T18:34:49+03:00",
+   "baslik": "Başakşehir'den Antalyaspor'un iki oyuncusuna teklif",
+   "kaynak": "Spor Depor",
+   "kaynak_url": "https://www.spordepor.com/basaksehirden-antalyasporun-iki-oyuncusu-icin-teklif",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: İki → iki",
+     "baslik: Oyuncusuna → oyuncusuna",
+     "baslik: Teklif → teklif"
+    ],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261224-basaksehirden-antalyasporun-iki-oyuncusuna-teklif-4f0d5.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "8adaf93e7c80cc5d",
+    "puan": 7,
+    "gerekce": "İnsansız ve işaretsiz futbol sahası nesnesi olduğu için 7 puan uygundur.",
+    "gorunen": "Futbol sahası köşesinde turuncu bayrak ve çizgiler",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-24T18:35:24+03:00",
+   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
+   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T18:35:24+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T18:35:24+03:00",
+   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
+   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T18:35:24+03:00",
+   "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
+   "dosya": "20261223-alanya-muteahhitlerinden-belediyeye-ziyaret-5f969.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T18:35:24+03:00",
+   "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
+   "dosya": "20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-24T18:35:24+03:00",
+   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
+   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
  ]
