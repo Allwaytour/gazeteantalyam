@@ -45,7 +45,7 @@ kaynak_url: https://www.mansetalanya.com/ankarada-fotograf-tamam-simdi-sira-alan
 bekleme:
   ilk: '2026-12-23T18:41:05+03:00'
   deneme: 2
-  sonraki: '2026-12-25T18:51:32+03:00'
+  sonraki: '2026-12-25T19:54:00+03:00'
   brief:
     ana_konu: Alanya heyetinin Ankara'da gerçekleştirdiği yatırım ve proje görüşmeleri
     olmasi_gereken:
