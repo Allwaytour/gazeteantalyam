@@ -45,7 +45,7 @@ kaynak_url: https://www.mansetalanya.com/ankarada-fotograf-tamam-simdi-sira-alan
 bekleme:
   ilk: '2026-12-23T18:41:05+03:00'
   deneme: 2
-  sonraki: '2026-12-24T06:41:05+03:00'
+  sonraki: '2026-12-25T08:19:13+03:00'
   brief:
     ana_konu: Alanya heyetinin Ankara'da gerçekleştirdiği yatırım ve proje görüşmeleri
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - meclis toplantısı
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme/kalite)
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798038720
 ---
 AK Parti Alanya İlçe Başkanı Mehmet Şarani Tavlı öncülüğünde, mahalle muhtarlarının da katılımıyla Ankara'da gerçekleştirilen iki günlük çalışma programı sona erdi. Alanya'nın öncelikli yatırım ihtiyaçlarının ele alındığı program kapsamında başkentte üst düzey görüşmeler yapıldı.

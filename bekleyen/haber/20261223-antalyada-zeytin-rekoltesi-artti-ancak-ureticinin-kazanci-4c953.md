@@ -44,7 +44,7 @@ kaynak_url: https://www.akdenizmanset.com.tr/antalyada-zeytinin-var-yili-uretici
 bekleme:
   ilk: '2026-12-23T23:09:26+03:00'
   deneme: 2
-  sonraki: '2026-12-25T07:19:29+03:00'
+  sonraki: '2026-12-25T08:19:13+03:00'
   brief:
     ana_konu: Antalya'da artan zeytin rekoltesi ve buna bağlı yaşanan ekonomik sorunlar.
     olmasi_gereken:
