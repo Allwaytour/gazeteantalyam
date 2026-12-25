@@ -42,7 +42,7 @@ kaynak_url: https://www.akdenizgercek.com.tr/antalya/sevgi-evi-iddiasi-gundem-ol
 bekleme:
   ilk: '2026-12-23T19:10:30+03:00'
   deneme: 1
-  sonraki: '2026-12-26T01:14:45+03:00'
+  sonraki: '2026-12-26T02:21:24+03:00'
   brief:
     ana_konu: Sosyal medyadaki iddialar üzerine Aile ve Sosyal Hizmetler Bakanlığı tarafından başlatılan inceleme.
     olmasi_gereken:
