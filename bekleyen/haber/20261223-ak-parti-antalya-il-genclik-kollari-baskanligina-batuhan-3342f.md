@@ -43,7 +43,7 @@ kaynak_url: https://www.antalyagundem.com.tr/ak-parti-antalyada-baskanlik-yarisi
 bekleme:
   ilk: '2026-12-23T15:11:09+03:00'
   deneme: 2
-  sonraki: '2026-12-25T11:51:14+03:00'
+  sonraki: '2026-12-25T13:28:40+03:00'
   brief:
     ana_konu: Batuhan Memiş'in AK Parti Antalya İl Gençlik Kolları Başkanlığı adaylık açıklaması
     olmasi_gereken:
