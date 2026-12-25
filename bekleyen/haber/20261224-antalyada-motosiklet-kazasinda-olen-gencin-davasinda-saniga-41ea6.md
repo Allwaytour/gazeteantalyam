@@ -42,7 +42,7 @@ kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-mot
 bekleme:
   ilk: '2026-12-24T15:33:52+03:00'
   deneme: 0
-  sonraki: '2026-12-24T17:33:52+03:00'
+  sonraki: '2026-12-26T01:21:50+03:00'
   brief:
     ana_konu: Antalya'da motosiklet kazası davası sonucunda sanığa hapis cezası verilmesi
     olmasi_gereken:
