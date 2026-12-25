@@ -46,7 +46,7 @@ kaynak_url: https://www.yenialanya.com/alanyanin-talepleri-en-ust-duzeyde-gundem
 bekleme:
   ilk: '2026-12-23T19:08:42+03:00'
   deneme: 1
-  sonraki: '2026-12-25T16:21:28+03:00'
+  sonraki: '2026-12-25T17:24:08+03:00'
   brief:
     ana_konu: Alanya heyeti yatırım talepleri için Ankara'da temaslarda bulundu.
     olmasi_gereken:
@@ -69,7 +69,7 @@ bekleme:
     - TBMM toplantı
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798041180
 ---
 Alanya'nın ihtiyaçları ve geleceğe yönelik yatırım projeleri için Ankara'da yoğun bir temas trafiği gerçekleştirildi. AK Parti Alanya İlçe Başkanı Mehmet Şarani Tavlı öncülüğünde ve mahalle muhtarlarının katılımıyla yapılan iki günlük programda, ilçenin öncelikli projeleri bakanlıklar ve ilgili kurum temsilcileriyle paylaşıldı. Ziyaretler kapsamında ulaşım, spor, gençlik, eğitim ve sağlık yatırımları kapsamlı şekilde ele alındı.

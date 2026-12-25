@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-15T18:50:17+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-15T19:20:32+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6944,145 +6929,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 9.0,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-25T16:35:18+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.33,
+   "islenen": 10
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-24T13:36:41+03:00",
-   "baslik": "Sağlık bakanlığı Antalya'ya 303 işçi alacak",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/saglik-bakanligi-8-bin-939-isci-alacak-antalyaya-303-kisilik-kontenjan",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: tarih"
-    ],
-    "degisiklikler": [
-     "baslik: Bakanlığı → bakanlığı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261224-saglik-bakanligi-antalyaya-303-isci-alacak-5d975.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-24T13:36:50+03:00",
-   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
-   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T13:36:50+03:00",
-   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
-   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T13:36:50+03:00",
-   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
-   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T13:36:50+03:00",
-   "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
-   "dosya": "20261223-alanya-muteahhitlerinden-belediyeye-ziyaret-5f969.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T13:36:50+03:00",
-   "baslik": "Alanya Ziraat Odası hafta sonu mesai yapacak",
-   "dosya": "20261223-alanya-ziraat-odasi-hafta-sonu-mesai-yapacak-8f657.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T13:36:50+03:00",
-   "baslik": "Alanya'daki kripto para olayında silahlı tehdit ve gasp iddiası",
-   "dosya": "20261223-alanyadaki-kripto-para-olayinda-silahli-tehdit-ve-gasp-d23d7.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T14:33:11+03:00",
-   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/dereye-dusen-murati-arama-calismalarinda-12nci-gun-119561199",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-24T14:33:27+03:00",
-   "baslik": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyada-sahillere-deniz-tehlikeli-tabelasi-koyuluyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: denize → \"Denize",
-     "metin:  → \""
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261224-alanyada-sahillere-denize-girmek-tehlikelidir-tabelalari-1cadf.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-24T14:34:04+03:00",
-   "baslik": "Antalya OSB Teknopark'ta 7 kategoride başarılı firmalar ödüllendirildi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-osb-teknoparkta-basarili-firmalar-odullendirildi/392134",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261224-antalya-osb-teknoparkta-7-kategoride-basarili-firmalar-bb267.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "c82ee03ed7f9597d",
-    "puan": 7,
-    "gerekce": "Ödül törenini simgeleyen çok sayıda kupa gösterdiği için basında kullanılabilir.",
-    "gorunen": "Masada yan yana dizilmiş çok sayıda metal başarı kupası.",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
   {
    "tarih": "2026-12-24T14:34:30+03:00",
    "baslik": "Akdeniz Üniversitesi'nde akademik yükseltme töreni düzenlendi",
@@ -11374,6 +11238,150 @@
    "tarih": "2026-12-25T16:06:10+03:00",
    "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
    "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T16:35:39+03:00",
+   "baslik": "Serik'te dereye düşen çocuk kardeşinin yanına defnedildi",
+   "kaynak": "Türkiye Gazetesi",
+   "kaynak_url": "https://www.turkiyegazetesi.com.tr/gundem/biri-10-digeri-8-yasinda-iki-evlat-tek-aci-antalyada-dereye-dusen-kardesin-mezarinda-1838361",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261225-serikte-dereye-dusen-cocuk-kardesinin-yanina-defnedildi-b903d.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "9aba5e53568980cb",
+    "puan": 7,
+    "gerekce": "Genel bir mezarlık ortamını yansıtıyor, okuru yanıltmıyor ancak yerel detay içermiyor.",
+    "gorunen": "Ağaçlar altındaki mezarlık ve eski mezar taşları",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-25T16:36:15+03:00",
+   "baslik": "Konyaaltı'nda denizin rengi kahverengiye döndü",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/konyaaltinda-denizin-rengi-kahverengiye-dondu-119562490",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261225-konyaaltinda-denizin-rengi-kahverengiye-dondu-5933c.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "7af1e43a0495e549",
+    "puan": 8,
+    "gerekce": "Konyaaltı Sahili ve dağları net şekilde gösteriyor ancak deniz rengi değişimi belirgin değil.",
+    "gorunen": "Gün batımında Konyaaltı Sahili ve arkada dağlar",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-25T16:37:45+03:00",
+   "baslik": "İçişleri bakanlığından Kemer Belediye Başkanı Topaloğlu'na soruşturma izni",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/kemer/kemer-belediyesi-sessizligini-akdeniz-gerceke-bozdu-640-dosyada-gul-detayi/392221",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Bakanlığından → bakanlığından"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261225-icisleri-bakanligindan-kemer-belediye-baskani-topalogluna-4f725.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-25T16:38:07+03:00",
+   "baslik": "Antalyaspor'da Bünyamin Balcı transferi için görüşmeler sürüyor",
+   "kaynak": "Kanal 362",
+   "kaynak_url": "https://www.kanal362.com.tr/samsunsporun-bunyamin-balci-transferinde-son-durum/54150",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261225-antalyasporda-bunyamin-balci-transferi-icin-gorusmeler-9a076.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "625ae0dc124cf96b",
+    "puan": 7,
+    "gerekce": "Uygun güncel futbol karesi bulunamadığı için insansız ve işaretsiz branş nesnesi olarak uygundur.",
+    "gorunen": "Futbol sahası köşe bayrağı ve top",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-25T16:39:08+03:00",
+   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
+   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T16:39:08+03:00",
+   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
+   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T16:39:08+03:00",
+   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
+   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T16:39:08+03:00",
+   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
+   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T16:39:08+03:00",
+   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
+   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-25T16:39:08+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
