@@ -46,7 +46,7 @@ kaynak_url: https://www.yenialanya.com/alanyanin-talepleri-en-ust-duzeyde-gundem
 bekleme:
   ilk: '2026-12-23T19:08:42+03:00'
   deneme: 1
-  sonraki: '2026-12-25T15:21:50+03:00'
+  sonraki: '2026-12-25T16:21:28+03:00'
   brief:
     ana_konu: Alanya heyeti yatırım talepleri için Ankara'da temaslarda bulundu.
     olmasi_gereken:
