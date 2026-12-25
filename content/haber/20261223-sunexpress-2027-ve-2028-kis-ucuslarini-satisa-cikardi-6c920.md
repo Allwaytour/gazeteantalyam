@@ -2,8 +2,6 @@
 title: Sunexpress 2027 ve 2028 kış uçuşlarını satışa çıkardı
 date: '2026-12-23T12:44:10+03:00'
 ozet: SunExpress, 2027 ile 2028 kış sezonu uçuş programını rezervasyona açarak Antalya dahil pek çok turizm merkezine yeni bağlantılar planladı.
-gorsel: /images/kategori/turizm.png
-gorsel_kredi: ''
 kategoriler:
 - Turizm
 ilceler:
@@ -16,24 +14,32 @@ gorsel_sinif: ucak
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Özel giydirmeli SunExpress yolcu uçağı iniş anında
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: SunExpress uçağını net bir şekilde gösteriyor, kış uçuşları haberi için uygun bir görsel.'
+  surum: b2
   konu_imza: f5f63a4f5b53
-  gorsel_url: /images/kategori/turizm.png
-  kontrol: {}
-  kurum: k5
-  kapak_surum: c8
+  gorsel_url: /images/haber-gorsel/7b70d16aaa494b8d.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: SunExpress uçağını net bir şekilde gösteriyor, kış uçuşları haberi için uygun bir görsel.
+    tarih: '2026-12-25T04:43:09+03:00'
+  hat: b2
+  arama_surum: antalya-4
+  durum: onaylandi
+  kurum: k6
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,34 +47,9 @@ otomatik: true
 yz: true
 kaynak: Turizm Gazetesi
 kaynak_url: https://www.turizmgazetesi.com/haber/sunexpress-2027-2028-kis-ucuslarini-satisa-acti-antalya-bodrum-ve-dalaman-a-yeni-sezon-hazirligi/96377
-bekleme:
-  ilk: '2026-12-23T13:13:38+03:00'
-  deneme: 2
-  sonraki: '2026-12-24T01:13:38+03:00'
-  brief:
-    ana_konu: SunExpress havayolu şirketinin 2027/2028 kış uçuşlarını satışa açması ve Antalya bağlantıları.
-    olmasi_gereken:
-    - yolcu uçağı
-    - havalimanı
-    - apron
-    varliklar:
-    - ad: SunExpress
-      tur: kurum
-    - ad: Antalya Havalimanı
-      tur: mekan
-    kacinilacaklar:
-    - askeri uçak
-    - helikopter
-    sorgular_en:
-    - SunExpress airplane Antalya airport
-    - commercial passenger aircraft on tarmac
-    sorgular_tr:
-    - SunExpress uçağı
-    - Antalya Havalimanı uçak
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
-  kaynak_ts: 1798019050
+gorsel: /images/haber-gorsel/7b70d16aaa494b8d.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Hava yolu şirketi SunExpress, 2027 ile 2028 kış sezonuna yönelik Türkiye uçuşlarını satışa sundu. Planlanan tarifeye göre, Almanya, Avusturya ve İsviçre'nin yanı sıra İngiltere'den Antalya, Bodrum, Dalaman ve İzmir gibi önemli turizm destinasyonlarına seferler düzenlenecek. Şirket ayrıca Antalya'yı Brüksel, Kopenhag, Milano ve Paris gibi Avrupa'nın farklı şehirleriyle buluşturacak.
 
