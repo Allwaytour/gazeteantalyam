@@ -277900,7 +277900,7 @@
   },
   "20261223-alanyada-tir-dorsesinde-cikan-yangin-korkuttu-5e095.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T01:03:52+03:00",
+   "tarih": "2026-12-25T04:03:39+03:00",
    "baslik": "Alanya'da tır dorsesinde çıkan yangın korkuttu",
    "durum": "bekliyor",
    "metin": {},
@@ -277918,8 +277918,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Tır dorsesi yangını haberi için genel bir tır yangını müdahale görseli kullanılmış ancak yabancı itfaiye/ekip unsurları içeriyor.",
-     "gorunen": "Otoyolda tır yangınına müdahale eden itfaiye ekipleri",
+     "gerekce": "Alanya'daki tır yangını haberi için yabancı itfaiye ekiplerinin olduğu stok görsel seçilmiş, bu nedenle çelişki oluşturuyor.",
+     "gorunen": "Otoyolda tırın dorsesine köpükle müdahale eden yabancı kıyafetli itfaiye ekipleri.",
      "ihlaller": [
       "yabanci_polis"
      ],
@@ -278731,7 +278731,7 @@
   },
   "20261224-motosiklet-surucusunun-olumune-neden-olan-saniga-2-yil-6-ay-aa1d8.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T01:03:29+03:00",
+   "tarih": "2026-12-25T04:03:39+03:00",
    "baslik": "Motosiklet sürücüsünün ölümüne neden olan sanığa 2 yıl 6 ay hapis",
    "durum": "bekliyor",
    "metin": {},
@@ -278749,8 +278749,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
-     "gerekce": "Haber bir adli vaka ve hapis cezası kararıyla ilgili, spesifik davayı göstermiyor ancak konuyla genel düzeyde ilişkili bir adalet görseli kullanılmış.",
-     "gorunen": "Ahşap kürsü üzerinde adalet terazisi",
+     "gerekce": "Haberin konusu olan spesifik kazayı ve davasını göstermiyor, genel bir mahkeme ve terazi görseli kullanılmış.",
+     "gorunen": "Ahşap bir kürsü üzerinde duran adalet terazisi ve arka planda mahkeme salonu.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 4 < 7"
@@ -278972,7 +278972,7 @@
   },
   "20261224-alanyada-terk-edilmis-araclarin-kaldirilmasi-icin-toplanti-62818.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T01:03:32+03:00",
+   "tarih": "2026-12-25T04:03:39+03:00",
    "baslik": "Alanya'da terk edilmiş araçların kaldırılması için toplantı yapıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -278989,12 +278989,14 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Terk edilmiş araçlar toplantısı haberi için genel bir atıl araç stok görseli kullanılmış, kategoriyle kısmen ilişkili.",
-     "gorunen": "Ormanlık alanda terk edilmiş ve paslanmış eski bir otomobil",
-     "ihlaller": [],
+     "puan": 3,
+     "gerekce": "Alanya'daki güncel bir toplantı haberi için ormanda çürümüş ve yabancı plakalı eski bir araba görseli kullanılması uyumsuz.",
+     "gorunen": "Ormanlık alanda yapraklar ve yosunlarla kaplanmış, terk edilmiş eski model otomobil.",
+     "ihlaller": [
+      "yabanci_plaka"
+     ],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "neden": "puan 3 < 7; kesin ret: yabanci_plaka; güncel haberde eski/arşiv fotoğrafı"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -279584,9 +279586,6 @@
     "once": {
      "url": "/images/haber-gorsel/78f61567519746dd.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Yeni açılan mekanın kendisi yerine genel bir sahil restoranı/kafe konsepti stok görsel olarak kullanılmış.",
      "gorunen": "Deniz kenarında mavi beyaz ekose örtülü masa ve sandalyeler",
@@ -279614,21 +279613,12 @@
      "kacinilacaklar": [
       "kapalı stüdyo"
      ],
-     "sorgular_en": [
-      "infinity pool sea view luxury restaurant",
-      "coastal resort restaurant architecture"
-     ],
-     "sorgular_tr": [
-      "sonsuzluk havuzu",
-      "lüks restoran manzara"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "e1d927d6cbb7cb5d",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Sonsuzluk havuzunu gösteriyor ancak arka plandaki metropol silueti Gazipaşa ile uyuşmuyor.",
       "url": "https://pixabay.com/get/ga94a2b2bb49dcf2dde9a3c8025d22edac2bf22240735e091349cecaedd9c1e233ca0a6f24cb0c1a8397f0d17c96737a91ca158b73a1d2937bdde8d4b384f3b31_640.jpg",
@@ -279636,7 +279626,6 @@
      },
      {
       "id": "75d04dcf4be83c3a",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Sahil restoranı konseptine uyuyor ancak görseldeki Afrika tarzı kulübeler haberi yansıtmıyor.",
       "url": "https://pixabay.com/get/gf84cca6a62fe40505d8c48d057d9b8971bc6d3fe181c5637b4b0d7132c1f43353a5f1b0cb19c0a6dea23fdc279111481ac6d870695d0ef434d8c3e6ce96488d0_640.jpg",
@@ -279644,7 +279633,6 @@
      },
      {
       "id": "d03ed25d9aed2bab",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Su kenarı ve iskele yapısını gösteriyor fakat lüks tesis ve havuz atmosferinden uzak.",
       "url": "https://pixabay.com/get/g6cd9a349f931c8f6e4de9405e09d1f6a40dff816a50feb283d20968ddb2cfc892e9e9c4a624892c7e4ea1a19bde31666_640.jpg",
@@ -279652,7 +279640,6 @@
      },
      {
       "id": "7f9f5a05d2540c55",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Pub ve kafe konseptini gösteriyor ancak havuz ve deniz manzarası yetersiz.",
       "url": "https://pixabay.com/get/gca612da9e2d62498d72dd2a63ba04e4db2a8e295c1edab005feb1553a26a2ecf2fa295e5a8c5dc6a342b9a528759db50dc2d647de34396f22ab4503075c06ac1_640.jpg",
@@ -279660,7 +279647,6 @@
      },
      {
       "id": "40b2c8f0019b0e7d",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Mimari tesisi andırıyor fakat kapalı stüdyo/mekan izlenimi ve camlardaki yazılar uygun değil.",
       "url": "https://pixabay.com/get/gbb8c4c44cf6a52fdf931d43b6410a029f72b6ed8f7fab6b8d90314447c045a6503e54419019a36ec7ae559272f59c0ebaf339739454de81d10dc050771b1be08_640.jpg",
@@ -279668,7 +279654,6 @@
      },
      {
       "id": "2b18af465a586c0a",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Tesis dış cephesini gösteriyor ancak havuz ve deniz manzarası eksik.",
       "url": "https://pixabay.com/get/gc33bf546da1fe68201ca9e2544300983715592a1e3a60616e3ed9ec4f516fc8055ae0210ba0f53f0738e6955378ce92206f267c1034f08b9658b4f85e7ef8588_640.jpg",
@@ -279676,7 +279661,6 @@
      },
      {
       "id": "ec49e2ec84cdad1a",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Haberdeki tesisle ilgisi olmayan farklı bir sahil ve iskele yapısını gösteriyor.",
       "url": "https://pixabay.com/get/g98fb623e1ae57270cd6801c01a0a7e0eed3681e9ed427c3b9ac2bb2fdb5ab3c8ee31890312a9d711d3e0306886062f67065e1370db3e10de54cb0a5c145c16ec_640.jpg",
@@ -279684,7 +279668,6 @@
      },
      {
       "id": "00b23c05fcbaa266",
-      "kaynak": "pixabay",
       "puan": 8,
       "gerekce": "Restoran, sonsuzluk havuzu ve deniz manzarasını başarıyla yansıtıyor.",
       "url": "https://pixabay.com/get/gb75aa37f6ad37699f3738c21aa1484dfa8a68f1021dfc55479a269f0e6acbfd514591cd2d8bdde3af863ef1da6e2c3d2_640.jpg",
@@ -279692,24 +279675,16 @@
      },
      {
       "id": "fa084bd76e4483cc",
-      "kaynak": "pixabay",
       "puan": 8,
       "gerekce": "Sonsuzluk havuzu ve deniz manzarasını çok iyi yansıtıyor.",
       "url": "https://pixabay.com/get/g36cdbdd9d7b29b9c28ce44abd179d5a092a3d5e07410e37fe17f0f24a25d5456cdc3010732a7b0b565f8229b45395454b2336d3e919efeff84642e251be0c169_640.jpg",
       "neden": "daha öncelikli uygun aday seçildi"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "c77697360888af85",
      "yerel_url": "/images/haber-gorsel/c77697360888af85.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Sonsuzluk havuzu ve deniz manzarasını açıkça gösteriyor, haberle doğrudan ilgili.",
      "gorunen": "Deniz manzaralı sonsuzluk havuzu ve şezlonglar.",
@@ -279753,7 +279728,7 @@
   },
   "20261224-basaksehirden-antalyasporun-iki-oyuncusuna-teklif-4f0d5.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T01:03:29+03:00",
+   "tarih": "2026-12-25T04:03:39+03:00",
    "baslik": "Başakşehir'den Antalyaspor'un iki oyuncusuna teklif",
    "durum": "bekliyor",
    "metin": {},
@@ -279771,8 +279746,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Haber futbolcu transfer görüşmeleriyle ilgili; doğrudan ilgili kişileri göstermeyip genel bir futbol sahası köşesini yansıtıyor.",
-     "gorunen": "Çim saha üzerinde köşe bayrağı ve arka planda ağaçlar",
+     "gerekce": "Transfer haberini doğrudan temsil etmiyor, sadece genel bir futbol sahası ve korner bayrağı gösteriyor.",
+     "gorunen": "Yeşil çim sahada köşede duran turuncu renkli korner bayrağı ve çizgi.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
@@ -279799,9 +279774,6 @@
     "once": {
      "url": "/images/haber-gorsel/097174a22f858198.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Uluslararası öğrenciler için düzenlenen toplantı haberine genel bir kütüphane ve okuyan insan görseli seçilmiş, dolaylı olarak uyumlu.",
      "gorunen": "Kütüphanede kitap okuyan ve sohbet eden insanlar",
@@ -279828,21 +279800,12 @@
      "kacinilacaklar": [
       "mahkeme salonu"
      ],
-     "sorgular_en": [
-      "university students meeting seminar",
-      "international students in classroom"
-     ],
-     "sorgular_tr": [
-      "üniversite öğrencileri toplantı",
-      "öğrenci semineri"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "30050b3da30848f1",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g78f6fe0ea16faa6f33df70844100ca4cb635547a60b300fce4f38e86f95d175e693694cf01ac148a757958881c054e4a22fc9a0bb640aa4f7c4b8c25c873ac81_640.jpg",
@@ -279850,7 +279813,6 @@
      },
      {
       "id": "5ecc84466e9a9b46",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g7ba9b4b65bd7b944137dba131a85d45e36c58e18a70d9dc20e26702fbd38a831ba3b3673c728b47431c0a85b7f49fb585fee76a6756c7dc6ce842222c7df013c_640.jpg",
@@ -279858,7 +279820,6 @@
      },
      {
       "id": "3ff2b14f496eecb0",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gdd1d042f7f73939559b13d9ccec2fccf19702f1bcbbcccc3fe03dee1d24438df07aa8776e24beab1c217b61e234c2c06_640.jpg",
@@ -279866,7 +279827,6 @@
      },
      {
       "id": "dab455596872e8e9",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g5a0542cf979084ccb6f287363c35ab932c4c6b069dbc1a1b30b917d418cc18108288dfd1bf0b6a0a05031f7525af153b4a817711f8a823cc152a596d16e19fc8_640.jpg",
@@ -279874,7 +279834,6 @@
      },
      {
       "id": "31b9a488aacd644d",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gdd3f25b771dc0baac1c616274c787e8c9918e7fa3e7d867354ad3a82ae7750d03bdcf73f3d7b8da7d50775ca54bcdf9a0401345939af07c150abf660e10e568d_640.jpg",
@@ -279882,7 +279841,6 @@
      },
      {
       "id": "e3f95812b2a6c17f",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gcb2c30433050e080ab9711e9da21e8b6b36de14819c4875ed22e9e044e1b07996419d82dbf53172fbbb3a68a6a3f0a0cc099d91d2dac6faa085a0e92e227436d_640.jpg",
@@ -279890,7 +279848,6 @@
      },
      {
       "id": "b186ac9ce14f88ff",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g3535413f19dc947595b9ae6c782724bda53d19f60b73cf0059e7e3bdc61ed064cb5e5055588d4418d567dbafe09d0186_640.jpg",
@@ -279898,7 +279855,6 @@
      },
      {
       "id": "3a932016e4511819",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g2482a90b6cd4ca1e5f9a82d9ef5b87de2645512da492c3432363a86726fc45dec5ee6ebf6748a5dab39a1b823d6b23781d13bae3f4b61d04ffaddde80898fdb9_640.jpg",
@@ -279906,7 +279862,6 @@
      },
      {
       "id": "8534ee90393e8a02",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g288953d21082cd46a214e39a28e2f59a0266b6ac7cc52be03a4a711c374676d75416b5071c808c1bde4a220bfb02add1_640.jpg",
@@ -279914,7 +279869,6 @@
      },
      {
       "id": "7a10ea8a6b76007c",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g2e63f510100e368433558e7b6af1323deecf8db67292686a2a72b21b50a5efdbca5ba52f362bfd14ef1917cc6de88a7c_640.jpg",
@@ -279922,7 +279876,6 @@
      },
      {
       "id": "f46a9aba7c21ee8e",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g8ca950a0a1fcb877bc0e2a552c2e3ef949780fb86cc0c4c142d574239ab6c0e45196707f9b8f226141f3bdc85752e2f12a0b6fbfb10bac710d226412882a2d70_640.jpg",
@@ -279930,24 +279883,16 @@
      },
      {
       "id": "b89ac44a10ef926e",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g0e5ff6392b989e4ec9e7ae98a5f9f0bf14714896b463041be7bae28223f2d757c340c7310f1f899664bb6a731256473ad186bc80f78d2b7a20e0009797db6e01_640.jpg",
       "neden": "aynı görsel son 60 günde kullanıldı (20261202-alanyada-engelsiz-merkezde-uret)"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "6ad52a2c42222b82",
      "yerel_url": "/images/haber-gorsel/6ad52a2c42222b82.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Uluslararası öğrenci ve eğitim toplantısı bağlamını başarıyla destekliyor.",
      "gorunen": "Sınıfta ders çalışan üniversite öğrencileri",
@@ -280223,9 +280168,6 @@
     "once": {
      "url": "/images/haber-gorsel/faf3d5d99276346f.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Zemin etütleri ve yeni düzenlemeler konusunu somut olarak şantiye ortamında gösteren uygun bir iş makinesi görseli.",
      "gorunen": "Açık alanda çalışan endüstriyel zemin sondaj ve kazık makinesi",
@@ -280255,9 +280197,6 @@
     "once": {
      "url": "/images/haber-gorsel/f8b067d69b35ea6b.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Planlı elektrik kesintisi haberini doğrudan yansıtan elektrik direği ve kabloları yer alıyor, ancak spesifik bir bölgeyi göstermiyor.",
      "gorunen": "Mavi gökyüzü fonunda elektrik direği ve enerji nakil hatları",
@@ -280282,21 +280221,12 @@
       "mum",
       "gaz lambası"
      ],
-     "sorgular_en": [
-      "power lines utility pole",
-      "electric power transmission tower"
-     ],
-     "sorgular_tr": [
-      "elektrik direği",
-      "enerji nakil hattı"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "d099891c3584ecb2",
-      "kaynak": "kurum",
       "puan": null,
       "gerekce": null,
       "url": "/images/kurum/c318836ad7435d87.jpg",
@@ -280304,7 +280234,6 @@
      },
      {
       "id": "1fd49fa4b694f78c",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gc5dba2abb2e6e93b26b3607d6267def1809548ed865f6d87e67c59793ef5afc56a76c7a38530ffeb7cf6ca95d898a478_640.jpg",
@@ -280312,7 +280241,6 @@
      },
      {
       "id": "2206c9c63adfabc3",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g8ac1e2801b469caddf127ed296112f033a578334c5ddf1500b3464d2caea4a4b77c6edd9b817ef967058b204e54e5c4c42684a8271bca13425e90ddb34998b50_640.jpg",
@@ -280320,7 +280248,6 @@
      },
      {
       "id": "948c59b944edc4b0",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g3c47f235a948513f636074a8ddbbbe6bac024178fe5834acfae49472976791ff7cd0a4c2fe5c9838144f9785a41dcdc7bed3996562edabd3cbe8cc14c985b0f8_640.jpg",
@@ -280328,7 +280255,6 @@
      },
      {
       "id": "3adc1f9a34973bdd",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g186b79c448885001d6096211af7b4576fd8523a5f786cb3bfdd3a339c8c0d812092b2f2c7f521892d0e308f051929438de49c2ef8bc462ad835a9f6abcc4cfbc_640.jpg",
@@ -280336,7 +280262,6 @@
      },
      {
       "id": "c9557b0732463fa9",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Siyah beyaz ve eski tonlarda olması nedeniyle habere tam uyum sağlamıyor.",
       "url": "https://pixabay.com/get/g788d520524a9915e077adcbfb5f8227a26d96957157e79e72cecd5cfe1531768df1085cd46680940161abcdd47a8c4db182089c3d098aec94170fd4583dd7b81_640.jpg",
@@ -280344,7 +280269,6 @@
      },
      {
       "id": "9c9b12f05a7dc13e",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Manzara ağırlıklı, elektrik hatları arka planda kaldığı için dolaylı kalıyor.",
       "url": "https://pixabay.com/get/g688c1c7cd2ed384bb185e96073de276ddb94de2a7cfa457ae02dc76ac507d78ae166facab8464e1b4dc878af4e8323ad75d2c0e3b8f44130bb7e03d49816dd80_640.jpg",
@@ -280352,7 +280276,6 @@
      },
      {
       "id": "10faf64f4f6842ff",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Daha çok telekomünikasyon veya dağınık şebeke hatlarını andırıyor, kısmen ilgili.",
       "url": "https://pixabay.com/get/g83188a2cf3b010cc22d70c12d20bd8e70d012a34a705ec77e9256f50247d81c236410688ea9ae3c05041122178eff11f08f72e1741b591db11731c439c31df2d_640.jpg",
@@ -280360,7 +280283,6 @@
      },
      {
       "id": "d3ea7ab32e5697e8",
-      "kaynak": "pixabay",
       "puan": 8,
       "gerekce": "Elektrik kesintisi haberinin ana teması olan enerji hatlarını başarılı şekilde yansıtıyor.",
       "url": "https://pixabay.com/get/gc39a995a3af8139905050ebf66f89850c07d943be0d0b38934631aec6387ac0672f65e542725ccb67f738bc5c01c8618_640.jpg",
@@ -280368,7 +280290,6 @@
      },
      {
       "id": "f8b067d69b35ea6b",
-      "kaynak": "pixabay",
       "puan": 8,
       "gerekce": "Brief'te istenen elektrik direği ve enerji hatlarını net olarak gösteriyor.",
       "url": "https://pixabay.com/get/g75d2e57c72ab89377fb50f1e1071b4099e0875734733993b10cc548192389c969e7003a0e0310a956ea27f59c1b5558273c4cf50b8c1791c02c0fad870a373d4_640.jpg",
@@ -280376,7 +280297,6 @@
      },
      {
       "id": "f4c77a6ff79fdf93",
-      "kaynak": "pixabay",
       "puan": 8,
       "gerekce": "Planlı elektrik kesintisi haberi için estetik ve uygun bir stok görsel.",
       "url": "https://pixabay.com/get/g05fbdea12b311089e00fad87ff145defcf725eb666ae10b8855e376b8c87fe539108bffdde0d800ff6311e4cff997078_640.jpg",
@@ -280384,23 +280304,16 @@
      },
      {
       "id": "766abeb6f9389051",
-      "kaynak": "pixabay",
       "puan": 8,
       "gerekce": "Konuyla doğrudan ilgili ve net bir enerji nakil hattı görseli.",
       "url": "https://pixabay.com/get/g0e346344a060763b6e9f1c3e22fab6eb32eb73ff32795fae345238b8e78fd59fcaa9e616e7e12f7c5a2213a7c1161a41bf3fa3b0d81f9d0b27900475c5595478_640.jpg",
       "neden": "daha öncelikli uygun aday seçildi"
      }
     ],
-    "notlar": [
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "d824e29294981a87",
      "yerel_url": "/images/haber-gorsel/d824e29294981a87.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Elektrik kesintisi haberi için uygun ve net bir enerji nakil hattı görseli.",
      "gorunen": "Alttan yukarı açıyla çekilmiş yüksek gerilim elektrik direği ve teller.",
@@ -280458,9 +280371,6 @@
     "once": {
      "url": "/images/haber-gorsel/87b931ca0715d68c.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Markalı konut yatırımları ve gayrimenkul satışıyla ilgili ancak Antalya'ya özel olmayan genel bir lüks iç mekan stok görseli.",
      "gorunen": "Modern döşenmiş lüks bir oturma odası ve sehpa",
@@ -280483,21 +280393,12 @@
      "kacinilacaklar": [
       "gecekondu"
      ],
-     "sorgular_en": [
-      "luxury residential real estate",
-      "modern apartment building exterior"
-     ],
-     "sorgular_tr": [
-      "lüks rezidans dış cephe",
-      "markalı konut projesi"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "d099891c3584ecb2",
-      "kaynak": "kurum",
       "puan": null,
       "gerekce": null,
       "url": "/images/kurum/c318836ad7435d87.jpg",
@@ -280505,7 +280406,6 @@
      },
      {
       "id": "af6ab9129757f396",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g4bb802f30b62ef00d8ca41c8da52dbc72d1e5475b044731b37a135e283667beb8f405fc6af8cf5a78f5dbbb517fdd356ff73f479e34d92b197cfc18f869e95ae_640.jpg",
@@ -280513,7 +280413,6 @@
      },
      {
       "id": "49b3c689112ab5d7",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gf99928b9e80d5bf781b929eb7d78158e1e8246fff58ead3e8daea339224ba9f783ed715fb58bc8600fda0573efae0b60ee23a6decef5ce1e6e0b7d62d83e9608_640.jpg",
@@ -280521,7 +280420,6 @@
      },
      {
       "id": "c17f03bb59ea4f6d",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g22dfdfcfc7e6bf70e1a7909895e40b1ac75f94b166057fbb04361400b0536c84b4db91e7f5d636a6abaa54cf269727f1ed42802d91754a29b827152ddc4715b1_640.jpg",
@@ -280529,7 +280427,6 @@
      },
      {
       "id": "b9fd6aee56c6b3e9",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g26cf4c2252e3a90d46bca03202e33f89cd845a167618371d67bf16d1ea345465c10cab3b31497751b87af4b495ff85eef3ce9e6b7ec4738c4ce4c6dde4264e0e_640.jpg",
@@ -280537,7 +280434,6 @@
      },
      {
       "id": "785c486edf918135",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g7216fc5dc81ab2465d8e08e8125866f76ef7d6aa5db38c8f6f8c1372c5da7a99a853daac8726733289afe501f4249bb889193d6ad123f8243a79a140b661c4f7_640.jpg",
@@ -280545,7 +280441,6 @@
      },
      {
       "id": "f1b754925d347c76",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Lüks konut konusunu dolaylı olarak yansıtan iç mekan detayı.",
       "url": "https://pixabay.com/get/g4c5d8c587afb19620b00aa4e072a8e1e3c31f444df80b7a83c8fe70cd519a3f4f1fc23c193277877de7a9c759357de1999b0d1502c800897adf215ce6f3f651e_640.jpg",
@@ -280553,7 +280448,6 @@
      },
      {
       "id": "1b4145f51c837072",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Konut yatırımları ile kısmen ilgili iç mekan görseli.",
       "url": "https://pixabay.com/get/gc6ede633f22673c54acb5cdab632ac7578db078257c2144ac53c562febed3d2cfb6e2c584486c5d0642509aacb100d63_640.jpg",
@@ -280561,7 +280455,6 @@
      },
      {
       "id": "8d8eceafa512d651",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Mimari yapı vurgusu var ancak renk düzeni ve soyut açı konuya uzak.",
       "url": "https://pixabay.com/get/gb78e249482adcf85fe4ed56480ac913b2c5778487cdcf88f3918a04ec2329494cf0689bbb83111734b091f7774fc9c84_640.jpg",
@@ -280569,7 +280462,6 @@
      },
      {
       "id": "ca3092ba8544b731",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Konut yatırımı ile ilgili ancak mimari tarzı modern rezidans kriterine tam uymuyor.",
       "url": "https://pixabay.com/get/g1e12e825193c202cedad20ceffa558453b1dac03b533e77d32f57e222e0fa3b3fba8ba336910d3ca8a1a782d6f406d965d305d62d0477e134fd4989e3473c280_640.jpg",
@@ -280577,7 +280469,6 @@
      },
      {
       "id": "99473263ab7f4a58",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Apartman yapısını gösteriyor ancak lüks konut algısından uzak.",
       "url": "https://pixabay.com/get/gfbe034c9036f6400f36acdb770f4a99982280fab8b643971b94d7b42b76598a9f56dac917472cce0f69d47ffcc60f4df27d585480898c043845df4b66743533e_640.jpg",
@@ -280585,21 +280476,16 @@
      },
      {
       "id": "783c9f1ff2b93dc6",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Konut haberiyle dolaylı yoldan ilişkili iç mekan görseli.",
       "url": "https://pixabay.com/get/g6d63e830dd891a7487117c481f93583c65480d8133758b50d5395df6eafe1c27d8a05404569e0b3160cd7f1eb0942cd4c49b7286902ad17a8235e37496a591fc_640.jpg",
       "neden": "puan 5 < 7"
      }
     ],
-    "notlar": [
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "e52b6ec1d8470700",
      "yerel_url": "/images/haber-gorsel/e52b6ec1d8470700.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Markalı konut ve lüks rezidans tanımına uyan modern yapı.",
      "gorunen": "Havuzlu modern lüks villa dış cephesi akşam görünümü",
@@ -280657,9 +280543,6 @@
     "once": {
      "url": "/images/haber-gorsel/81a34626577efff0.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "E-fatura ve dijital geçiş haberi için uygun bir dijital işlem ve muhasebe stok görseli tercih edilmiş.",
      "gorunen": "Masada dizüstü bilgisayar ve hesap makinesi kullanan bir kişi",
@@ -280687,21 +280570,12 @@
      "kacinilacaklar": [
       "eski tip el yazısı defter"
      ],
-     "sorgular_en": [
-      "electronic invoice computer screen",
-      "digital billing business store"
-     ],
-     "sorgular_tr": [
-      "e-fatura dijital ekran",
-      "esnaf dükkanı yazar kasa"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "4314af5c6c447fb7",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Bilgisayar ekranı ve dijital tema var ancak genel bir teknoloji stok görseli.",
       "url": "https://pixabay.com/get/g76f5ca03b5d7c85127ffd1a65efe0564170b54b1c7162975ab089f6d357ba6c6c4e9b249727a76c058f206aed1b50474ff067f4cd6e05e328106ac18ee17281a_640.jpg",
@@ -280709,7 +280583,6 @@
      },
      {
       "id": "2f0f73a3c8bb56e2",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Esnaf ortamı sezdirse de e-fatura veya bilgisayar gibi temel unsurlar eksik.",
       "url": "https://pixabay.com/get/g447da75deda7c86654380453de6ede4c08ee118044b4b0f81de284462411d10d6bde62a425983667f7c4d65cb18337205d8fa0ea2cca82ddf171b64c89bdc2ec_640.jpg",
@@ -280717,7 +280590,6 @@
      },
      {
       "id": "6f8e06182298069e",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Dijital cihazlar görünüyor ancak e-fatura veya esnaf temasıyla doğrudan ilişkili değil.",
       "url": "https://pixabay.com/get/gc5f235eab02273b5a8fadaf5bc3f9b739fd36f72cc0c931ef79fb1583e5cf0c219b8c0b5e4202c1f1f176ad1d447015993455a5e74fea4f1b9f689f91c4de0e3_640.jpg",
@@ -280725,7 +280597,6 @@
      },
      {
       "id": "3600569467e09f57",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Ev ortamında dizüstü bilgisayar gösteriyor, esnaf veya fatura odaklı değil.",
       "url": "https://pixabay.com/get/gf8c06e03c9611cd8d6194686fe6532417536d9c99d110241ab659492287a6ec9faebfeb0f5ec3875f7be9fb0ed5138ad064c20d5003f245f29c6701c4ceb66da_640.jpg",
@@ -280733,7 +280604,6 @@
      },
      {
       "id": "fbe304daaf1963b4",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Teknoloji cihazları yer alıyor fakat fatura veya iş yeri bağlamı zayıf.",
       "url": "https://pixabay.com/get/g3869a1d73520852f71523ea914b1accc4cabf7216b8016eebbb34ad4d160ea13e94e650dac6c2226af0c77e2843b3d4144007c16235725ebe7d6317bc596ee1c_640.jpg",
@@ -280741,7 +280611,6 @@
      },
      {
       "id": "07aa2f2250aa3ad3",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Evraklar ve hesap makinesi var ancak kâğıt faturalar ağırlıkta, oysa e-fatura dönemi anlatılıyor.",
       "url": "https://pixabay.com/get/g624b53e1381da826cc424771768d4f7557be7e2c75662fd5f87f2dc7d624670f1239b4a0b0797f46991d690eb8f475dc2f5bc62580387e3360c7b05b14b3200d_640.jpg",
@@ -280749,7 +280618,6 @@
      },
      {
       "id": "54413ab6c454df56",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Açık laptop var ancak dış mekan ve arka plan haberle alakasız.",
       "url": "https://pixabay.com/get/gd5ae134f35b9947422a168afeaf4a321b638f47a16fa9e5c40cae3a27b1e5e561539a923fda8e2e1aa7e28d204784c73_640.jpg",
@@ -280757,7 +280625,6 @@
      },
      {
       "id": "c86f9246dbf1adf3",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Mobil cihaz kullanımı gösteriliyor ama e-fatura veya esnaf teması bulunmuyor.",
       "url": "https://pixabay.com/get/g23eb7be4b068be1a09b31955e74a55e2d21eea7911ffd47c20e9af1cb50b192099c60b78e8e48df83e04eba822d8fc3c_640.jpg",
@@ -280765,25 +280632,16 @@
      },
      {
       "id": "35cc71b988a1e325",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Fiş/fatura basımı net şekilde görülüyor ancak dijital e-fatura ekranı eksik.",
       "url": "https://pixabay.com/get/gdf80834c32e173f2708c6a5282f005fc89ed87bbafb2dd3b45f3b090eb6680f061dabcce4fe218fa660ecc935497fc56b76bf3a87ce8b15cb315d6bc369623ae_640.jpg",
       "neden": "daha öncelikli uygun aday seçildi"
      }
     ],
-    "notlar": [
-     "Alanya Belediyesi sayfası aynı haber değil (benzerlik %38)",
-     "kurum sayfası okunamadı (Alanya Belediyesi): Page.goto: Download is starting\nCall log:\n  - navigating to \"https://www.alanya.",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "81a34626577efff0",
      "yerel_url": "/images/haber-gorsel/81a34626577efff0.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Ekranda dijital muhasebe/fatura arayüzü ve hesap makinesi olması haberi iyi destekliyor.",
      "gorunen": "Bilgisayar ekranında muhasebe tablosu olan bir masada hesap makinesi kullanan kişi.",
@@ -280827,7 +280685,7 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-25T01:07:29+03:00",
+  "guncelleme": "2026-12-25T04:05:03+03:00",
   "islenen": 2353,
   "toplu_grup": 411,
   "tek_tek_grup": 1938,
