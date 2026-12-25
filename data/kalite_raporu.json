@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-15T20:20:39+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-15T20:50:40+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6935,143 +6922,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 10
+  },
+  {
+   "tarih": "2026-12-25T18:35:25+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-24T15:05:17+03:00",
-   "baslik": "Antalya'da Batmanlılar Taziye Evi ve Semt Konağı hizmete açıldı",
-   "dosya": "20261223-antalyada-batmanlilar-taziye-evi-ve-semt-konagi-hizmete-4afc4.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T15:05:17+03:00",
-   "baslik": "Antalya'da çocuk koordinasyon kurulu toplandı",
-   "dosya": "20261223-antalyada-cocuk-koordinasyon-kurulu-toplandi-f3481.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "bekliyor (sonraki deneme 02:38)"
-  },
-  {
-   "tarih": "2026-12-24T15:33:01+03:00",
-   "baslik": "Motosiklet sürücüsünün ölümüne neden olan sanığa 2 yıl 6 ay hapis",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/sabrinin-oldugu-kazada-surucuye-2-yil-6-ay-hapis-119561296",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin:  \n\n → \n\n"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261224-motosiklet-surucusunun-olumune-neden-olan-saniga-2-yil-6-ay-aa1d8.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "c5a1ae97b76e766c",
-    "puan": 7,
-    "gerekce": "Mahkeme ortamını ve adalet kavramını başarılı bir şekilde temsil ediyor.",
-    "gorunen": "Mahkeme salonunda ahşap masa üzerinde adalet terazisi",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-24T15:33:28+03:00",
-   "baslik": "Alanya Üniversitesi Meslek Yüksekokulu öğrencilerinden önlük giyme töreni",
-   "kaynak": "Manşet Alanya",
-   "kaynak_url": "https://www.mansetalanya.com/alanya-universitesinde-onlukler-giyildi-meslek-hayatina-ilk-adim-atildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261224-alanya-universitesi-meslek-yuksekokulu-ogrencilerinden-onluk-88831.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "9ed60b39867804c7",
-    "puan": 9,
-    "gerekce": "Beyaz önlük giyen üniversite öğrencilerinin laboratuvar ortamındaki çalışmasını net bir şekilde göstermektedir.",
-    "gorunen": "Laboratuvarda beyaz önlüklü öğrenciler inceleme yapıyor",
-    "taninir_yuz": true,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-24T15:33:43+03:00",
-   "baslik": "Antalya'da motosiklet kazasında ölen gencin davasında sanığa hapis cezası",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-motosikletli-gencin-oldugu-kazaya-iliskin-saniga-2-yil-6-ay-hapis-cezasi-verildi-119561272",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261224-antalyada-motosiklet-kazasinda-olen-gencin-davasinda-saniga-41ea6.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-24T15:34:10+03:00",
-   "baslik": "Poyd ile Manas Üniversitesinden turizm alanında iş birliği protokolü",
-   "kaynak": "DHA | Demirören Haber Ajansı",
-   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/pyod-ile-kirgizistan-turkiye-manas-universites-3006417",
-   "ajans_kaynakli": true,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "yeni özel ad"
-    ],
-    "degisiklikler": [
-     "baslik: POYD → Poyd",
-     "metin: hakim → hâkim"
-    ],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261224-poyd-ile-manas-universitesinden-turizm-alaninda-is-birligi-75fbd.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-24T15:34:16+03:00",
-   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
-   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T15:34:16+03:00",
-   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
-   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T15:34:16+03:00",
-   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
-   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
-   "deneme": 1,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "bekliyor (sonraki deneme 00:41)"
-  },
   {
    "tarih": "2026-12-24T15:34:16+03:00",
    "baslik": "Alanya müteahhitlerinden belediyeye ziyaret",
@@ -11336,6 +11204,117 @@
    "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
    "dosya": "20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
    "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T18:35:50+03:00",
+   "baslik": "Antalya genelinde 25 Aralık 2026 nöbetçi eczaneler açıkladı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-25-aralikta-nobetci-eczaneler-1",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik",
+     "yeni özel ad"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261225-antalya-genelinde-25-aralik-2026-nobetci-eczaneler-acikladi-7a39a.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-25T18:36:20+03:00",
+   "baslik": "Eminevim, Antalya'daki yedinci şubesini Serik'te açtı",
+   "kaynak": "Antalya Son Haber",
+   "kaynak_url": "https://www.antalyasonhaber.com/eminevim-antalyadaki-7nci-subesini-serikte-acti-372029h.htm",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261225-eminevim-antalyadaki-yedinci-subesini-serikte-acti-da1f4.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-25T18:36:39+03:00",
+   "baslik": "Antalya'nın bazı ilçelerinde 26 Aralık'ta elektrik kesintisi yapılacak",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/26-aralikta-elektrik-kesintisi-yapilacak-ilceler",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261225-antalyanin-bazi-ilcelerinde-26-aralikta-elektrik-kesintisi-4e965.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "ed94b50f7f655f13",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan elektrik kesintisi için uygun enerji nakil hatlarını ve direklerini net şekilde gösteriyor.",
+    "gorunen": "Gün batımında tarlalar üzerinden geçen enerji nakil hatları ve direkler.",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-25T18:37:06+03:00",
+   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
+   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T18:37:06+03:00",
+   "baslik": "Gündoğmuş'ta mermer ocağına karşı 27 Aralık'ta buluşma çağrısı",
+   "dosya": "20261223-gundogmusta-mermer-ocagina-karsi-27-aralikta-bulusma-cagrisi-66ae8.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T18:37:06+03:00",
+   "baslik": "Kemer'de 2027 yılbaşı panayırı programı belli oldu",
+   "dosya": "20261223-kemerde-2027-yilbasi-panayiri-programi-belli-oldu-f3ccb.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T18:37:06+03:00",
+   "baslik": "Konyaaltı'nda kanala düşen minibüsün sürücüsü 2.62 promil alkollü çıktı",
+   "dosya": "20261223-konyaaltinda-kanala-dusen-minibusun-surucusu-2-62-promil-7cafa.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T18:37:06+03:00",
+   "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
+   "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T18:37:06+03:00",
+   "baslik": "Alanya Belediyespor Sungurlu maçına hazırlanıyor",
+   "dosya": "20261224-alanya-belediyespor-sungurlu-macina-hazirlaniyor-07cf8.md",
+   "deneme": 2,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
