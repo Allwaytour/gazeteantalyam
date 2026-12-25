@@ -44,7 +44,7 @@ kaynak_url: https://www.iha.com.tr/antalya-haberleri/alanya-belediyesporda-hedef
 bekleme:
   ilk: '2026-12-24T16:34:56+03:00'
   deneme: 2
-  sonraki: '2026-12-25T21:22:00+03:00'
+  sonraki: '2026-12-25T22:51:17+03:00'
   brief:
     ana_konu: Alanya Belediyespor voleybol takımının antrenmanı
     olmasi_gereken:
