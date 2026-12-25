@@ -2,8 +2,6 @@
 title: Alanya'da 1 Ocak 2027'de kâğıt fatura dönemi sona eriyor
 date: '2026-12-24T16:12:00+03:00'
 ozet: Basit usul ve işletme hesabı esasına göre defter tutan esnaf için 3 bin liralık fatura kesme sınırı kalkacak.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler:
@@ -17,24 +15,32 @@ gorsel_sinif: para
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1-haber3
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Masa üzerinde vergi formları, bilgisayar faresi ve fincan
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Vergi ve muhasebe dokümanlarını net şekilde yansıtıyor, e-fatura ve vergi düzenlemesi haberi için uygun.'
+  surum: b2
   konu_imza: c05f96eb93ef
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/2d4762d1053a263c.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Vergi ve muhasebe dokümanlarını net şekilde yansıtıyor, e-fatura ve vergi düzenlemesi haberi için uygun.
+    tarih: '2026-12-25T11:50:44+03:00'
+  hat: b2
+  arama_surum: antalya-4
+  durum: onaylandi
   kurum: k6
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -42,32 +48,9 @@ otomatik: true
 yz: true
 kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/alanyada-3-bin-tl-siniri-kalkiyor-esnafa-kritik-e-fatura-uyarisi
-bekleme:
-  ilk: '2026-12-24T20:33:53+03:00'
-  deneme: 0
-  sonraki: '2026-12-24T22:33:53+03:00'
-  brief:
-    ana_konu: Alanya'da esnaf için e-fatura ve e-arşiv zorunluluğu getirilmesi
-    olmasi_gereken:
-    - bilgisayar
-    - e-fatura ekranı
-    - maliye belgesi
-    varliklar:
-    - ad: Alanya Esnaf ve Sanatkârlar Odası
-      tur: kurum
-    kacinilacaklar:
-    - eski tip kâğıt faturalar
-    - nakit para
-    sorgular_en:
-    - electronic invoice Turkey
-    - digital tax system computer
-    sorgular_tr:
-    - e-fatura sistemi
-    - maliye e-arşiv
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): adayların hepsi elendi (tekrar/indirme/kalite)'
-  kaynak_ts: 1798117920
+gorsel: /images/haber-gorsel/2d4762d1053a263c.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Alanya Esnaf ve Sanatkârlar Odası Başkanı Ali İhsan Özdemir, 1 Ocak 2027'de yürürlüğe girecek yeni vergi düzenlemeleri hakkında uyarılarda bulundu. Hazine ve Maliye Bakanlığı kararıyla 31 Aralık 2026'dan sonra tüm matbu kâğıt faturalar geçerliliğini yitirecek.
 

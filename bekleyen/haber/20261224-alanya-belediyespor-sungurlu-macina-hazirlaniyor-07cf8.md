@@ -44,7 +44,7 @@ kaynak_url: https://www.iha.com.tr/antalya-haberleri/alanya-belediyesporda-hedef
 bekleme:
   ilk: '2026-12-24T16:34:56+03:00'
   deneme: 1
-  sonraki: '2026-12-24T22:34:56+03:00'
+  sonraki: '2026-12-25T12:35:01+03:00'
   brief:
     ana_konu: Alanya Belediyespor voleybol takımının antrenmanı
     olmasi_gereken:
@@ -67,7 +67,7 @@ bekleme:
     - voleybol salonu
     tarihi_haber: false
     hassas: false
-  son_sonuc: eşiği (7) geçen uygun görsel yok
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798118495
 ---
 Efeler Ligi'nde mücadele eden Alanya Belediyespor, ilk yarının son maçında sahasında oynayacağı Sungurlu Belediyespor karşılaşmasına galibiyet parolasıyla hazırlanıyor. Ligin 13. haftasında 26 Aralık Cumartesi günü Sungurlu Belediyespor ile karşılaşacak olan Alanya Belediyespor, hazırlıklarına 100. Yıl Recep Hacıfazlıoğlu Spor Salonu'nda başladı. Başantrenör Serkan Oğuz yönetiminde çalışmalarını sürdüren kırmızı-beyazlı ekipte hedef, taraftarının önünde kazanarak ilk yarıyı ilk 8 içerisinde tamamlamak. Ligde geride kalan 12 haftada 15 puan toplayan Alanya ekibi, 8. sırada yer alıyor. Karşılaşmanın önemine dikkat çeken Başantrenör Serkan Oğuz, sezonun ilk yarısında zorlu rakiplerle mücadele ettiklerini ve bazı maçlarda galibiyeti küçük farklarla kaçırdıklarını belirtti. Takımın ortaya koyduğu mücadeleden memnun olduğunu ifade eden Oğuz, ikinci yarıda daha iyi sonuçlar alabileceklerine inandığını söyledi. Sezon başında öncelikli hedeflerinin ligde kalmak olduğunu dile getiren Oğuz, Sungurlu Belediyespor karşısında alınacak galibiyetin kendilerini hedefledikleri noktanın üzerine taşıyacağını kaydetti. Güçlü rakiplerle başa baş mücadele edebildiklerini vurgulayan Oğuz, ikinci yarıda bu karşılaşmalardan galibiyet çıkarabileceklerini ifade etti. Takımdaki oyuncuların performanslarına da değinen Serkan Oğuz, Ukraynalı smaçör Nazar Hetman ile takım kaptanı pasör Vitaliy Shchytkov'un katkılarından memnun olduğunu belirtti. Sakatlık sonrası toparlanma süreci devam eden Kübalı pasör çaprazı Miguel Gutierrez'in ise ikinci yarıda daha iyi bir seviyeye ulaşmasını beklediklerini söyledi. "Bu maçı final havasında yaşamak istiyoruz"
