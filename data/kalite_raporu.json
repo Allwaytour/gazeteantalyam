@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-16T00:50:41+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-16T01:21:06+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6935,75 +6922,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-25T22:35:57+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-24T20:06:41+03:00",
-   "baslik": "Aksu'da TİGEM Boztepe İşletmesi 2 bin 653 dekarda narenciye üretiyor",
-   "kaynak": "Yeni Şafak",
-   "kaynak_url": "https://www.yenisafak.com/galeri/ekonomi/antalya-tigem-boztepe-tarim-isletmesinde-2-bin-653-dekarda-narenciye-uretimi-4885804",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "yeni özel ad"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261224-aksuda-tigem-boztepe-isletmesi-2-bin-653-dekarda-narenciye-1b16d.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-24T20:06:54+03:00",
-   "baslik": "Antalya 24,6 milyon ziyaretçiyle dünya turizm sıralamasında zirveye yerleşti",
-   "dosya": "20261223-antalya-24-6-milyon-ziyaretciyle-dunya-turizm-siralamasinda-196ea.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T20:06:54+03:00",
-   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
-   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T20:06:54+03:00",
-   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
-   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T20:06:54+03:00",
-   "baslik": "Antalya'da Batmanlılar Taziye Evi ve Semt Konağı hizmete açıldı",
-   "dosya": "20261223-antalyada-batmanlilar-taziye-evi-ve-semt-konagi-hizmete-4afc4.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "bekliyor (sonraki deneme 08:11)"
-  },
-  {
-   "tarih": "2026-12-24T20:06:54+03:00",
-   "baslik": "Antalya'da çocuk koordinasyon kurulu toplandı",
-   "dosya": "20261223-antalyada-cocuk-koordinasyon-kurulu-toplandi-f3481.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "bekliyor (sonraki deneme 08:38)"
-  },
-  {
-   "tarih": "2026-12-24T20:06:54+03:00",
-   "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
-   "dosya": "20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-24T20:33:05+03:00",
    "baslik": "Alanya'da uluslararası öğrenciler için istişare toplantısı düzenlendi",
@@ -11345,6 +11281,88 @@
    "tarih": "2026-12-25T22:06:17+03:00",
    "baslik": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı",
    "dosya": "20261224-alanyada-sahillere-denize-girmek-tehlikelidir-tabelalari-1cadf.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T22:36:41+03:00",
+   "baslik": "Antalya ile Cidde arasında direkt uçuşlar 14 Ocak 2027'de başlıyor",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-ile-cidde-arasinda-direkt-ucuslar-basliyor-ilk-sefer-14-ocakta/392246",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Arasında → arasında",
+     "baslik: Direkt → direkt",
+     "baslik: Uçuşlar → uçuşlar",
+     "baslik: Başlıyor → başlıyor"
+    ],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı",
+     "baslik: kesme işareti tek karaktere indirildi",
+     "metin: kesme işareti tek karaktere indirildi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261225-antalya-ile-cidde-arasinda-direkt-ucuslar-14-ocak-2027de-912ee.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "41e2720bf9eebc98",
+    "puan": 7,
+    "gerekce": "Uçuş ve havalimanı temasına uygundur, okuru yanıltmaz ancak spesifik olarak Antalya veya Cidde değildir.",
+    "gorunen": "Şehir üzerine iniş yapan yolcu uçağı",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-25T22:37:10+03:00",
+   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
+   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T22:37:10+03:00",
+   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
+   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T22:37:10+03:00",
+   "baslik": "Gündoğmuş'ta mermer ocağına karşı 27 Aralık'ta buluşma çağrısı",
+   "dosya": "20261223-gundogmusta-mermer-ocagina-karsi-27-aralikta-bulusma-cagrisi-66ae8.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T22:37:10+03:00",
+   "baslik": "Kemer'de 2027 yılbaşı panayırı programı belli oldu",
+   "dosya": "20261223-kemerde-2027-yilbasi-panayiri-programi-belli-oldu-f3ccb.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T22:37:10+03:00",
+   "baslik": "Konyaaltı'nda kanala düşen minibüsün sürücüsü 2.62 promil alkollü çıktı",
+   "dosya": "20261223-konyaaltinda-kanala-dusen-minibusun-surucusu-2-62-promil-7cafa.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T22:37:10+03:00",
+   "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
+   "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"

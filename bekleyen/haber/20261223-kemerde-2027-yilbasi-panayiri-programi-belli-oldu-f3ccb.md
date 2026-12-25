@@ -42,7 +42,7 @@ kaynak_url: https://www.antalyagundem.com.tr/kemerde-yilbasi-panayirinin-detayla
 bekleme:
   ilk: '2026-12-23T21:10:39+03:00'
   deneme: 1
-  sonraki: '2026-12-25T22:23:52+03:00'
+  sonraki: '2026-12-25T23:22:10+03:00'
   brief:
     ana_konu: Kemer'de düzenlenecek yılbaşı panayırı ve etkinlik takvimi
     olmasi_gereken:

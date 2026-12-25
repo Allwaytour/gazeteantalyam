@@ -42,7 +42,7 @@ kaynak_url: https://www.yenialanya.com/tren-bileti-alirken-dolandirilmayin-tcddd
 bekleme:
   ilk: '2026-12-23T19:34:14+03:00'
   deneme: 0
-  sonraki: '2026-12-25T22:23:52+03:00'
+  sonraki: '2026-12-25T23:22:10+03:00'
   brief:
     ana_konu: TCDD Taşımacılık'ın sahte bilet sitelerine karşı yaptığı uyarı
     olmasi_gereken:
