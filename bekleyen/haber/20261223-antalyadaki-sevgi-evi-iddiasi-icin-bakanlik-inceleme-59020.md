@@ -42,7 +42,7 @@ kaynak_url: https://www.akdenizgercek.com.tr/antalya/sevgi-evi-iddiasi-gundem-ol
 bekleme:
   ilk: '2026-12-23T19:10:30+03:00'
   deneme: 1
-  sonraki: '2026-12-25T21:22:00+03:00'
+  sonraki: '2026-12-25T22:23:52+03:00'
   brief:
     ana_konu: Sosyal medyadaki iddialar üzerine Aile ve Sosyal Hizmetler Bakanlığı tarafından başlatılan inceleme.
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - kamu binası
     tarihi_haber: false
     hassas: true
-  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): aday yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798034880
 ---
 Antalya'da sosyal medya platformlarında paylaşılan bir video, çocukların güvenliği hakkında tartışmalara yol açtı. Sevgi Evi karşısında yaşadığını ifade eden bir vatandaş, kurumdan geldiğini öne sürdüğü çocuk seslerini kayda aldı. Paylaşımda yer alan ve yardım çağrısı içeren sözler kamuoyunda geniş yankı uyandırdı.

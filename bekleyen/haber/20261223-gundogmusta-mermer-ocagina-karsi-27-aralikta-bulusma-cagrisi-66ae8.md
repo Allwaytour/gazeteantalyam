@@ -43,7 +43,7 @@ kaynak_url: https://www.antalyagundem.com.tr/antalyada-doga-savunuculari-yarende
 bekleme:
   ilk: '2026-12-23T20:40:42+03:00'
   deneme: 2
-  sonraki: '2026-12-25T21:22:00+03:00'
+  sonraki: '2026-12-25T22:23:52+03:00'
   brief:
     ana_konu: Gündoğmuş Yarendede Dağı'nda mermer ocağına karşı yapılacak buluşma çağrısı
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - Toros Dağları
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): aday yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798012200
 ---
 Gündoğmuş Çevre Platformu Sözcüsü Emine Aktoy, Kozağacı Mahallesi sınırlarında yer alan Yarendede Dağı'nda açılması planlanan mermer ocağına karşı 27 Aralık 2026 Pazar günü saat 12.00'de Bayraktepe Mevkii'nde buluşma düzenleneceğini açıkladı. Aktoy, bölgenin su kaynaklarının, ormanlarının, tarım alanlarının ve doğal yaşamının korunması amacıyla yalnızca Gündoğmuş halkını değil, Antalya'nın dört bir yanındaki doğaseverleri de etkinliğe çağrıda bulundu.

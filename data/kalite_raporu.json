@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-15T23:50:38+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-16T00:20:50+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6933,122 +6920,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-25T21:35:34+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 10
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-24T19:04:13+03:00",
-   "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
-   "dosya": "20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T19:15:18+03:00",
-   "baslik": "Antalya'da futbol kış kampı sezonu başladı",
-   "kaynak": "Tourism Today",
-   "kaynak_url": "https://www.tourismtoday.net/turizm-haberleri/stk/antalya-futbol-turizmi-ile-4-ayda-165-milyon-euro-kazanacak",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: baslik",
-     "kaynak karşılaştırması: rakam"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261224-antalyada-futbol-kis-kampi-sezonu-basladi-536d6.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-24T19:15:33+03:00",
-   "baslik": "Antalya 24,6 milyon ziyaretçiyle dünya turizm sıralamasında zirveye yerleşti",
-   "dosya": "20261223-antalya-24-6-milyon-ziyaretciyle-dunya-turizm-siralamasinda-196ea.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T19:15:33+03:00",
-   "baslik": "Antalya'da tarım sektörünün sorunları ve beklentileri ele alındı",
-   "dosya": "20261223-antalyada-tarim-sektorunun-sorunlari-ve-beklentileri-ele-1e489.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T19:15:33+03:00",
-   "baslik": "Antalya'da zeytin rekoltesi arttı ancak üreticinin kazancı düştü",
-   "dosya": "20261223-antalyada-zeytin-rekoltesi-artti-ancak-ureticinin-kazanci-4c953.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T19:15:33+03:00",
-   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
-   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
-   "deneme": 1,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "bekliyor (sonraki deneme 01:10)"
-  },
-  {
-   "tarih": "2026-12-24T19:15:33+03:00",
-   "baslik": "Antalya'nın simgesi Divan Talya kapılarını yeniden açtı",
-   "dosya": "20261223-antalyanin-simgesi-divan-talya-kapilarini-yeniden-acti-6fffc.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T19:15:33+03:00",
-   "baslik": "Antalyaspor, Ziraat Türkiye Kupası'nda Erzurumspor FK'ye 1-0 yenildi",
-   "dosya": "20261223-antalyaspor-ziraat-turkiye-kupasinda-erzurumspor-fkye-1-0-e48e9.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-24T19:33:13+03:00",
-   "baslik": "Sevgi Evi'ndeki çocuğun yardım çığlığı görüntüsünü paylaşan komşu konuştu",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyadaki-sevgi-evinde-yeni-gelisme-videoyu-paylasan-komsu-akdeniz-gerceke-konustu/392152",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261224-sevgi-evindeki-cocugun-yardim-cigligi-goruntusunu-paylasan-a0a1c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-24T19:33:54+03:00",
-   "baslik": "Alanya'da iskanlı binalar 5 yılda bir denetlenecek",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanya-dikkat-apartmanlar-5-yilda-bir-denetlenecek",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: baslik",
-     "kaynak karşılaştırması: yer"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261224-alanyada-iskanli-binalar-5-yilda-bir-denetlenecek-f7525.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-12-24T19:34:09+03:00",
    "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
@@ -11328,6 +11217,138 @@
    "deneme": 3,
    "sonuc": "eşiği (7) geçen uygun görsel yok",
    "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-25T21:35:51+03:00",
+   "baslik": "Hyatt ve Martı Otel Grubu Kemer ve Marmaris otelleri için anlaştı",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/marti-ve-hyatt-anlasti-4-tesis-kuresel-marka-agina-katiliyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261225-hyatt-ve-marti-otel-grubu-kemer-ve-marmaris-otelleri-icin-3764b.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "db71e11f1d3e2137",
+    "puan": 8,
+    "gerekce": "Haberin geçtiği Kemer ilçesinin coğrafi yapısını ve sahildeki turistik tesisleri doğrudan gösteriyor.",
+    "gorunen": "Kemer sahil şeridi ve arkasında yükselen dağ manzarası",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-25T21:36:13+03:00",
+   "baslik": "Alanya'da öğrenciler arasında solunum yolu hastalıkları endişesi",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/alanyada-ogrenciler-arasinda-solunum-yolu-hastaliklari-endisesi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261225-alanyada-ogrenciler-arasinda-solunum-yolu-hastaliklari-5aa2d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-25T21:37:05+03:00",
+   "baslik": "Akdeniz SMD “seçki” kitabını tanıttı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/akdeniz-smdden-secki-kitap-lansmani-ve-yilbasi-bulusmasi/392244",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: tarih"
+    ],
+    "degisiklikler": [],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı",
+     "başlık cümle düzenine getirildi: Akdeniz SMD “Seçki” kitabını tanıttı → Akdeniz SMD “seçki” kitabını tanıttı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261225-akdeniz-smd-secki-kitabini-tanitti-7a1ff.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-25T21:37:55+03:00",
+   "baslik": "Manavgat Belediyesi 5 ticari işletmeyi açık teklif usulüyle kiraya verecek",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/manavgat-belediyesi-5-ticari-isletmeyi-ihaleyle-kiraya-verecek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261225-manavgat-belediyesi-5-ticari-isletmeyi-acik-teklif-usuluyle-a360f.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-25T21:38:52+03:00",
+   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
+   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T21:38:52+03:00",
+   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
+   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T21:38:52+03:00",
+   "baslik": "Gündoğmuş'ta mermer ocağına karşı 27 Aralık'ta buluşma çağrısı",
+   "dosya": "20261223-gundogmusta-mermer-ocagina-karsi-27-aralikta-bulusma-cagrisi-66ae8.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T21:38:52+03:00",
+   "baslik": "Kemer'de 2027 yılbaşı panayırı programı belli oldu",
+   "dosya": "20261223-kemerde-2027-yilbasi-panayiri-programi-belli-oldu-f3ccb.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T21:38:52+03:00",
+   "baslik": "Konyaaltı'nda kanala düşen minibüsün sürücüsü 2.62 promil alkollü çıktı",
+   "dosya": "20261223-konyaaltinda-kanala-dusen-minibusun-surucusu-2-62-promil-7cafa.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T21:38:52+03:00",
+   "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
+   "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
   }
  ]
 }

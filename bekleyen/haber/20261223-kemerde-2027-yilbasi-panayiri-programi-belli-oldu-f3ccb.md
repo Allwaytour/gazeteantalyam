@@ -42,7 +42,7 @@ kaynak_url: https://www.antalyagundem.com.tr/kemerde-yilbasi-panayirinin-detayla
 bekleme:
   ilk: '2026-12-23T21:10:39+03:00'
   deneme: 1
-  sonraki: '2026-12-25T21:22:00+03:00'
+  sonraki: '2026-12-25T22:23:52+03:00'
   brief:
     ana_konu: Kemer'de düzenlenecek yılbaşı panayırı ve etkinlik takvimi
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - Kemer yılbaşı panayırı
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): aday yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798049100
 ---
 Kemer Belediyesi tarafından düzenlenecek olan Kemer 2027 Yılbaşı Panayırı'nın etkinlik takvimi açıklandı. Mustafa Ertuğrul Aker Parkı'nda yapılacak panayır 6 gün sürecek.
