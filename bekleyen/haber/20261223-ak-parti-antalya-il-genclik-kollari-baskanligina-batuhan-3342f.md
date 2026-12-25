@@ -43,7 +43,7 @@ kaynak_url: https://www.antalyagundem.com.tr/ak-parti-antalyada-baskanlik-yarisi
 bekleme:
   ilk: '2026-12-23T15:11:09+03:00'
   deneme: 2
-  sonraki: '2026-12-25T19:54:00+03:00'
+  sonraki: '2026-12-25T20:52:34+03:00'
   brief:
     ana_konu: Batuhan Memiş'in AK Parti Antalya İl Gençlik Kolları Başkanlığı adaylık açıklaması
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - AK Parti basın açıklaması
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): aday yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798026240
 ---
 AK Parti Antalya Teşkilatında geçtiğimiz hafta hareketli günler yaşanırken, İl Gençlik Kolları Başkanı Niyazi Alkan yaş haddi nedeniyle görevinden ayrıldığını açıklamıştı. Alkan'ın bu kararının ardından parti içinde yeni bir süreç başladı ve Batuhan Memiş adaylığını kamuoyuyla paylaştı.

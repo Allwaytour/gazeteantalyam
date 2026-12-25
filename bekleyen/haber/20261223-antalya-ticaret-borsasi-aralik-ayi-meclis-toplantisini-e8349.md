@@ -44,7 +44,7 @@ kaynak_url: https://www.dha.com.tr/yerel-haberler/antalya/atb-yilin-son-meclisin
 bekleme:
   ilk: '2026-12-23T19:10:40+03:00'
   deneme: 0
-  sonraki: '2026-12-25T19:54:00+03:00'
+  sonraki: '2026-12-25T20:52:34+03:00'
   brief:
     ana_konu: Antalya Ticaret Borsası'nın aralık ayı meclis toplantısı düzenlendi.
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - Antalya Ticaret Borsası toplantı salonu
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): aday yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798024786
 ---
 Antalya Ticaret Borsası Aralık ayı meclis toplantısı, Meclis Başkanı Erdoğan Ekinci başkanlığında gerçekleştirildi. Toplantıda yönetimin bir aylık çalışmaları üyelerle paylaşılırken, tarım ve ekonomi alanındaki gelişmeler ele alındı.
