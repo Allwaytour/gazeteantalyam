@@ -277900,7 +277900,7 @@
   },
   "20261223-alanyada-tir-dorsesinde-cikan-yangin-korkuttu-5e095.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T14:02:14+03:00",
+   "tarih": "2026-12-25T15:05:00+03:00",
    "baslik": "Alanya'da tır dorsesinde çıkan yangın korkuttu",
    "durum": "bekliyor",
    "metin": {},
@@ -277916,13 +277916,193 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Tır yangını haberi için genel bir itfaiye müdahale görseli kullanılmış ancak olayla doğrudan ilişkili değil.",
+     "gorunen": "Ormanlık alanda tır dorsesine köpükle müdahale eden itfaiye ekipleri",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
+    },
+    "brief": {
+     "ana_konu": "Alanya'da seyir halindeki bir tırın dorsesinde çıkan yangın korku ve paniğe yol açtı.",
+     "olmasi_gereken": [
+      "yanan tır dorsesi",
+      "itfaiye aracı",
+      "duman ve alevler"
+     ],
+     "varliklar": [
+      {
+       "ad": "Yeşilöz Mahallesi",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "yaralı insan",
+      "kaza yapmış binek otomobil"
+     ],
+     "sorgular_en": [
+      "truck trailer fire on highway",
+      "burning semi truck",
+      "firefighter truck response"
+     ],
+     "sorgular_tr": [
+      "tır yangını",
+      "itfaiye müdahale",
+      "Alanya"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "cecfb72bd18a8cc1",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ga9818de251660c6c45e422b96ba188e1d1d6d590d2e47183b7e5d50827108a64759cd95dd0e6db2a4c16df045913fc2508044e4b41b6c515fd77588047eda5ad_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261109-antalyada-5-gunluk-kapsamli-tra)"
+     },
+     {
+      "id": "f11d9b6aad0bb199",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g3b76b45c9c395158b023a7feed7281feba3b5b3e0749dd49c87ab39d0f7c141ed8710540146f6171a9d3b3e2e448fa931070d1120108be642f040ba908798cd0_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "b05e53dba37f3daf",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ga38fa561631f6c92e8e75c10e2fec16df38e85cf1c9c8cec0b634f98bbd635eb80a94c2a2b0426ecdacc43567d70c8353def56a6e3c74808452163d5ecc40bbf_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261201-antalya-alanya-otoyolu-projesin)"
+     },
+     {
+      "id": "2114d36fc8dccbfd",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g67f3946394bca24a2be711c43751a690322c33df7fa76a36c46388a89d4453d5345694be05a951cc32fe0f90de0fbe20c6fb6a51a3bc6abd04f715b39e63f506_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261223-gazipasada-dolum-tesisi-onunde-)"
+     },
+     {
+      "id": "92f0a72ce06bf66e",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g30c923ebcb7bd07bfc7217075591fa5c23bcbcdfbb1ee83f66194a7aa486d3c399b564c9d13a9ce085ceafa58d52cb0fa547e71fc72d271263eaaa0c93372f84_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261211-manavgattaki-otel-lojmaninda-du)"
+     },
+     {
+      "id": "bea3944709cfa1ef",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Genel itfaiye ekipmanı gösteriyor, doğrudan yanan tır ve olay yeri değil.",
+      "url": "https://pixabay.com/get/gcb4a5620d35a137a748209b86808b4442c59ab3f241451e26108fe01048939349e2368d68aa87f22770bbd11bd05f09bf90d3eab54c01f5eeecaa7498d106aeb_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "d05302c4eb334ecb",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Tır var ancak yangın veya müdahale unsuru yok, stok amaçlı.",
+      "url": "https://pixabay.com/get/gf3111c7608cc3fb5b5fbdab23926eddc87520501de48047a1419fc2c919a1965789b03f208beb63f59dce019a7b3a0a53f1a584aadcff4e02f7637d2b6bac454_640.jpg",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "96c7c9e84a268aec",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "İtfaiye aracı gösteriyor ancak olay anını yansıtmıyor.",
+      "url": "https://pixabay.com/get/gd585fe3516cd3d591def60079e74a1b5a41458c0a756c11f68fa4f4b3e4b575ab9f5108a9a0f01a79cae02c85d594dc3da8723cea417a5585e0834cf03075b72_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "bf86f2650d2529e7",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Tır görseli var ancak yangın veya duman içermiyor.",
+      "url": "https://pixabay.com/get/g0c6c9d27b6cac6981c4837fa4389f6ec29245746131b71a51b9b8b1811fbaedc0968e83eb4a5b56a2f47ada09b78069883c96a871df49ab9cec61ded2d4071cb_640.jpg",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "67960bbe41ddf8ab",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "İtfaiye araçları filosu görünüyor, spesifik tır yangınıyla ilgisi yok.",
+      "url": "https://pixabay.com/get/g977180efbc28feaf89670cab6e946c5705d35283b357ca0461392da1de824f9d6203dfb01d9fe56607419d2a22b29dd6f9d238a25c10481c55d0b67c36413807_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "f04babc3221512b0",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Tır görseli, yangın veya acil durum öğesi bulunmuyor.",
+      "url": "https://pixabay.com/get/g3bdbbbb20feae6015d3c1efa25df45341843da4cd8c35f97ce973f04b06791eff4cb36e675bd3270205366309781f8c0a2ccb6cf16c340225f9849579dfd5071_640.jpg",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "2f75235e518b9609",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Modifiye edilmiş özel bir tır, haberle doğrudan ilişkisi zayıf.",
+      "url": "https://pixabay.com/get/gff9f8936f7f955cdb0341989f937af2ad6eafb4dd4046fc85104cd1852b7f955ecf626a92e9fa0a437522643118946fd28e9f22a7d4d30687ad6d5936fb32490_640.jpg",
+      "neden": "puan 4 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "39b6a86b099555b0",
+     "yerel_url": "/images/haber-gorsel/39b6a86b099555b0.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Tır dorsesi yangınına itfaiyenin müdahalesini birebir ve net şekilde gösteriyor.",
+     "gorunen": "İtfaiye ekipleri yanan tır dorsesine köpükle müdahale ediyor",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g661d35bda5ec3adde2eafa2257aadc686f34795c651952df65d476d90be4ca04231b8434bfdd1431e3d33ac6ff56d8478e56b2eacc89680f48630f309049d6d3_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/39b6a86b099555b0.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "İtfaiye ekipleri yanan tır dorsesine köpükle müdahale ediyor",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Tır dorsesi yangınına itfaiyenin müdahalesini birebir ve net şekilde gösteriyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "0f393a48f822",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Tır dorsesi yangınına itfaiyenin müdahalesini birebir ve net şekilde gösteriyor.",
+      "tarih": "2026-12-25T15:06:59+03:00"
+     },
+     "kimlik": "39b6a86b099555b0",
+     "phash": "91c3e5d193990bc7",
+     "konum": "50% 50%"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   },
   "20261223-alanya-sahillerinde-mikroplastik-kirliligi-son-10-yilda-65-6ba46.md": {
    "surum": "t2",
@@ -278723,7 +278903,7 @@
   },
   "20261224-motosiklet-surucusunun-olumune-neden-olan-saniga-2-yil-6-ay-aa1d8.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T14:02:14+03:00",
+   "tarih": "2026-12-25T15:05:00+03:00",
    "baslik": "Motosiklet sürücüsünün ölümüne neden olan sanığa 2 yıl 6 ay hapis",
    "durum": "bekliyor",
    "metin": {},
@@ -278741,11 +278921,13 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
-     "gerekce": "Haber bir trafik kazası davası kararını konu alıyor; görsel adalet temalı genel bir mahkeme ve terazi objesini yansıtıyor.",
-     "gorunen": "Adalet terazisi ve arka planda mahkeme salonu",
-     "ihlaller": [],
+     "gerekce": "Hapis cezası haberi için sembolik bir görsel kullanılmış ancak adalet terazisi içeriyor.",
+     "gorunen": "Mahkeme salonunda adalet terazisi objesi",
+     "ihlaller": [
+      "hakim_tokmagi"
+     ],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "neden": "puan 4 < 7; kesin ret: hakim_tokmagi"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -278964,7 +279146,7 @@
   },
   "20261224-alanyada-terk-edilmis-araclarin-kaldirilmasi-icin-toplanti-62818.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T14:02:14+03:00",
+   "tarih": "2026-12-25T15:05:00+03:00",
    "baslik": "Alanya'da terk edilmiş araçların kaldırılması için toplantı yapıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -278981,17 +279163,17 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Haber atıl ve terk edilmiş araçların kaldırılmasını konu alıyor; görsel konuyu somutlaştırıyor fakat spesifik Alanya sokaklarını göstermiyor.",
-     "gorunen": "Ormanlık alanda terk edilmiş ve paslanmış eski bir otomobil",
+     "puan": 7,
+     "gerekce": "Terk edilmiş araçlar haberini somut ve doğrudan temsil ediyor.",
+     "gorunen": "Ormanlık alanda terk edilmiş, paslanmış ve bitkilenmiş klasik araba",
      "ihlaller": [],
-     "taninir_yuz": false,
-     "neden": "puan 5 < 7"
-    }
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Ormanlık alanda terk edilmiş, paslanmış ve bitkilenmiş klasik araba"
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "toplu",
    "grup_nedeni": []
   },
   "20261224-alanya-universitesi-meslek-yuksekokulu-ogrencilerinden-onluk-88831.md": {
@@ -280827,9 +281009,6 @@
     "once": {
      "url": "/images/haber-gorsel/e4bd198012811230.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Haber spor turizmi yatırımlarını konu alıyor; görsel genel olarak futbol sahasını temsil ediyor ancak spesifik Antalya tesislerini göstermiyor.",
      "gorunen": "Futbol kalesi ve filelere takılmış bir futbol topu",
@@ -280866,21 +281045,12 @@
       "kış sporları",
       "kapalı salon sporları"
      ],
-     "sorgular_en": [
-      "football training camp Antalya",
-      "modern sports facility field"
-     ],
-     "sorgular_tr": [
-      "Gloria Sports Arena Antalya",
-      "futbol sahası spor tesisi"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "830dd293f12a2aa5",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ge3e92aa80e35f74f6e4d6455f3c5aecc45634793fd13d9ce57e8fed616c825d9c0991a859a8eb144ffcafc1f038fbf9145d9ea1dedcc802ca698e6fab64a7231_640.jpg",
@@ -280888,7 +281058,6 @@
      },
      {
       "id": "af1271dfdc8d6ef7",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g08f9b128f3e82eff40c7507fb111d085ba1f183322f3e0d0da75296d84621c66c74939d2342dc92676fe333d0b8043a9cdff886ef2a5a248c4460554ac002cac_640.jpg",
@@ -280896,7 +281065,6 @@
      },
      {
       "id": "4d199707537267b7",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gdb6b34231a124023c1d2c020dbfaab1bc0e239d1745f52518b7fd9dc1368a72b57406d26e830b765a3990fb50e5c44fb33ee41621c9390fb925e4962fc608424_640.jpg",
@@ -280904,7 +281072,6 @@
      },
      {
       "id": "f457459fc5fadd2f",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gcf232bf5b80f8fb0d733e17f642bd9a7161e87418ce486d80b2f8eb8c90fbcff8fd4064258d3dfb1ae4d0ddd136ee308_640.jpg",
@@ -280912,7 +281079,6 @@
      },
      {
       "id": "9c8920f09ee1b78c",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g84bb6bf5d552ef7561aed01914c3d2a14e3978206c2610cfe900d573ea9a33bce438eb0fefb4b6007ce0061b2497bb98d435ed1222fcae04dd08f65ff313e57a_640.jpg",
@@ -280920,7 +281086,6 @@
      },
      {
       "id": "9f743d51dcb45e83",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g0949c2d28bce2340359721cc5f96709858d11be056029edadbe407b973a8e509cb7fbf8688e1639ff92dc6fec5305806_640.jpg",
@@ -280928,7 +281093,6 @@
      },
      {
       "id": "b738edef7afac053",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ga64a10c8f51b3cb48f627c3eac362285e883a96e1f9dd18f48c4e6e025bf116c1e1883fb40286ed39234d5913a24cd17_640.jpg",
@@ -280936,7 +281100,6 @@
      },
      {
       "id": "8edf6f55ac8f8d4a",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g12f8a795ce6d36d26e003a7d34549f1b177309d102d5059bfa779dd004f3c5983e3a292856322fa4252befdecdaec34855a4aed0822b5fb6091afa02b85010ca_640.jpg",
@@ -280944,7 +281107,6 @@
      },
      {
       "id": "8adaf93e7c80cc5d",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g262343285971ecea348097dbfd4fedb86d254961894f98563e21443ddda1c533d4c52741d5f158395a95f8a725ab189a42c74028280737cbaea855953dc388e6_640.jpg",
@@ -280952,7 +281114,6 @@
      },
      {
       "id": "998fba5d109caf26",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g849fad516f0b64c2a06185d2268066c08217d4ef2c06d926c1c8cecfd6992dac4729d653955887b0b2c21ab753becac506df34b23e6101a9645897afaec9dc2e_640.jpg",
@@ -280960,7 +281121,6 @@
      },
      {
       "id": "af69989a85b550a7",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ge4bd2f3587dd766edb0930c4e4526eb5d3b65f60c97b046ce62853ead0d57fd4839e22c381f07e7ad4df8992275bf7a003dc3b79685e570b30ff1493030be681_640.jpg",
@@ -280968,22 +281128,16 @@
      },
      {
       "id": "04c3ad8c718ec226",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g5b843b8e6d555a63ce9e9e0c90899545b0ba5ce1dd543c1259cd4652dc68205d2a04ffe4041698d2ad25dcae2b7cb0c7_640.jpg",
       "neden": "aynı görsel son 60 günde kullanıldı (20261204-1-lig-kuluplerinden-yayin-gelir)"
      }
     ],
-    "notlar": [
-     "Commons 'futbol topu': 10 dosya izin filtresinde elendi",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "e4bd198012811230",
      "yerel_url": "/images/haber-gorsel/e4bd198012811230.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Antalya'daki futbol sahaları yatırımı için uygun bir futbol sahası ve top nesnesi görseli.",
      "gorunen": "Futbol kalesi ve top",
@@ -281223,9 +281377,6 @@
     "once": {
      "url": "/images/haber-gorsel/933e57ddf53c26a3.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Haber mesleki eğitim belgesi takdimini konu alıyor; görsel temsilî bir belge verme anını gösteriyor ancak törene ait değil.",
      "gorunen": "Mezuniyet cüppeli kişilerin belge alırken tokalaşması",
@@ -281258,21 +281409,12 @@
       "mezuniyet kepleri",
       "üniversite amfisi"
      ],
-     "sorgular_en": [
-      "certificate presentation ceremony",
-      "vocational training graduates"
-     ],
-     "sorgular_tr": [
-      "mesleki eğitim belgesi töreni",
-      "esnaf odası toplantı"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "8f0c9c3c00c90b9e",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g650303d37c492a404f560e34c9d2b47b008a5f6f188717eeda12689b7a8a69b0a84ad7c013f8aae9a4fd5553b9047dc2_640.jpg",
@@ -281280,7 +281422,6 @@
      },
      {
       "id": "7292d2eebf08e343",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ga6e54efd99aaeb2001cb2d189b3796f5d1a772c30a2b1e3f73c1637ba075d4457ab7f9763bfb357a2d9b84f8f462eb1a_640.jpg",
@@ -281288,7 +281429,6 @@
      },
      {
       "id": "0ff917f9a3ab4676",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gfd355b1074dd7647eaf6e19ae6d02bc8be167bc6c502322434efa8e0fb0a9d13db15f3ee3fd6d0bf00f3cefa77cff7334edcefabc962e47119fb653918b5acc1_640.jpg",
@@ -281296,7 +281436,6 @@
      },
      {
       "id": "2c672108e9f1f9fc",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g8fd1790d6797a8b49f118e48c5fc32ff3d083988abae433672754bfe305fe6afaba42aaf5bb4ea4a74881db895cf75a62331dba311dbb50b14d062f214c9bb51_640.jpg",
@@ -281304,7 +281443,6 @@
      },
      {
       "id": "b4b26bb0bdebd7ea",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g4d93b152307531427298c2bf2cb9c18c6d89a6a4bdb51fc6d4f818bc3e11718c410a2e75a09eb5b2dd56043dbe0bc796_640.jpg",
@@ -281312,7 +281450,6 @@
      },
      {
       "id": "77788d2f5f5ff536",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gb04615481a282c868ee44f930be4c74be8c1c84b23c043c7c0cd321e73102fb90787067f741c67399619e39f1adec1dc874e947cafa4a6dd2fa9ee3bfe4b33cc_640.jpg",
@@ -281320,7 +281457,6 @@
      },
      {
       "id": "ddc6a7336018c309",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gc65bb746c11fb210f153290c93ac44b7f5bd0cfe8b2b11db13d09e1fa8c1b07cf0f498ae8a51c2a06c6e514497363b9087743adda97eff6cda1621857337936b_640.jpg",
@@ -281328,7 +281464,6 @@
      },
      {
       "id": "b2c93845567b28a4",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g9f01c692b9e0e43df3cc11ca10c78377a761ae44a53f9de742b37c44580222ebde8f66f2c3db16df6c2302cb96d26e60_640.jpg",
@@ -281336,7 +281471,6 @@
      },
      {
       "id": "5e00a8d3bc30d3f9",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gedf0e607dc3d612b521056d35e74ebb03312f18dea862ead530cb26f163647628fb745d7ee8cc92f32b12e9152520511a765ab4b30f9d278b536a8a8c3a3d0ef_640.jpg",
@@ -281344,7 +281478,6 @@
      },
      {
       "id": "92c624adc9ea62d2",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g60ea50bb2f0b227065437b563c7a1c53703e996b77665f4e5042fcea149cd998afd822f92bcf153fd655780ef58444a1aadaab1c6845559b0c2c7664b8597bff_640.jpg",
@@ -281352,7 +281485,6 @@
      },
      {
       "id": "df1802c4c2c231b0",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Mezuniyet kepleri içerdiği için kaçınılacaklar listesine girer ve esnaf eğitim programıyla uyumsuzdur.",
       "url": "https://pixabay.com/get/g5a0420dde1bfba14ef4a755f85333606a55ba8153a44f436122e6bf1d402152bfd23c29eecf81e4a95398de8504bf25ef430492711343a6de9e5931461c4bac9_640.jpg",
@@ -281360,22 +281492,16 @@
      },
      {
       "id": "b66b0ad7010a3912",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Mezuniyet kepleri içerdiği için kaçınılacaklar listesindedir, esnaf mesleki eğitim haberiyle bağdaşmaz.",
       "url": "https://pixabay.com/get/gcc40924eead4866ffb0155ca0f4ec766e36fc2e23b664d5f318977251b23010a0ee41a1fb813a0dac3fccee2d29f19bb1ab08dfe95ca65e215cee7e8e6a181a5_640.jpg",
       "neden": "puan 3 < 7; kesin ret: kacinilacak"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "933e57ddf53c26a3",
      "yerel_url": "/images/haber-gorsel/933e57ddf53c26a3.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Belge takdimi ve sertifika törenini somut olarak gösterir, esnaf eğitimi haberiyle uyumludur.",
      "gorunen": "Cübbe giyen iki kişinin sertifika belgeleriyle tokalaşması",
@@ -281657,7 +281783,7 @@
   },
   "20261224-alanyada-gida-israfini-onlemek-icin-sonkap-projesi-hayata-d2874.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T14:02:14+03:00",
+   "tarih": "2026-12-25T15:05:00+03:00",
    "baslik": "Alanya'da gıda israfını önlemek için Sonkap Projesi hayata geçirildi",
    "durum": "bekliyor",
    "metin": {},
@@ -281673,13 +281799,170 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Gıda israfı ve projeyi market içi genel görüntüsüyle dolaylı yoldan destekliyor.",
+     "gorunen": "Süpermarket raf ve reyonları",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 6 < 7"
+    },
+    "brief": {
+     "ana_konu": "Alanya'da gıda israfını önlemek ve kalan ürünleri değerlendirmek için Sonkap Projesi hayata geçirildi.",
+     "olmasi_gereken": [
+      "restoran tezgahı",
+      "fırın gıda ürünleri",
+      "akıllı telefon uygulama ekranı"
+     ],
+     "varliklar": [
+      {
+       "ad": "Alanya Otelciler Pansiyoncular Lokantacılar Kafeteryacılar ve Turistik Eşya Satı",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "çöpe atılmış çöp yığınları",
+      "aç insan"
+     ],
+     "sorgular_en": [
+      "bakery display counter food",
+      "smartphone food delivery app",
+      "restaurant food waste prevention"
+     ],
+     "sorgular_tr": [
+      "Alanya Esnaf ve Sanatkarlar Odası",
+      "gıda israfı",
+      "fırın vitrini"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "5540616f3da91157",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Gıda ürünlerini gösteriyor ancak kategori düzeyinde genel bir stok görseli.",
+      "url": "https://pixabay.com/get/g84b3fe7308450533022ce8e04d0cf51d8c6f451719ea66c727472acbc866596fbed4614d02819c6e67e77814a5a5819d02da4a2d14524ec73651fda17f0027b1_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "c6146adc3baafde8",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Mobil uygulama ve gıda teması var ancak genel bir konsept görseli.",
+      "url": "https://pixabay.com/get/g2f064b59618b8b2f96c6d119442ba572011c3778f4b1e1b04e9b8818704ac88a58202e1b9c85ea10eb2f36ddf14aa18ab89771c9d06e4757775fa9e411db87c3_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "49ea1812930432f6",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Uzakdoğu mutfağına ait olması habere yabancı ve Alanya ile alakasız.",
+      "url": "https://pixabay.com/get/g01f3bf4af78060e4d2a451eab9d54a131d1c72d590fe538449f42a9bc1cdb7fb53505c4bb91b4d132c9384aeed06942724d42890af3f7359b11df0226430bf35_640.jpg",
+      "neden": "puan 3 < 7; kesin ret: baska_sehir (tokyo)"
+     },
+     {
+      "id": "beda9ac9517fcbb0",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Uygulama teması var ancak süpermarket reyonu habere tam uymuyor.",
+      "url": "https://pixabay.com/get/g00f2a39d90607fbe27773d57a146d7c4b4d1a4cc42567417821aa3576a73d450f2daa9b2696bc246223db3b3fefaa082969e81dbafe469a04a5b9c26f7086b7d_640.jpg",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "c3b0c66de3c54087",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Yalnızca tek bir atıştırmalık ürünü gösteriyor, kapsamlı değil.",
+      "url": "https://pixabay.com/get/ga1432be12f4db20dc7038b33d68861b8e86db960c8ef804888c63f728ef5e358d3a69bc34dd61102475d592e1ac9b92c1d644cb6da64a71e90b45b13c1e1772e_640.jpg",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "ff219530a0f98b37",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Yabancı kurye çantası ve sokak dokusu Alanya haberiyle uyuşmuyor.",
+      "url": "https://pixabay.com/get/g5da3842d1420e59ec65812402211e6ad280fa316f322fefad85ac4ab2eba0a86efd72ad9dd6115fd09eeed25d980ec036e2de12f1fcb41074d688d5fdc2f2e6e_640.jpg",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "703440888256f76c",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Spesifik bir yemek türü, yerel gıda israfı projesiyle ilişkisiz.",
+      "url": "https://pixabay.com/get/g687fde68cf3e8b6196d6af8024c6c7251aea42f649707ec8d926f0c91188bdfd017b0bafe94ba6001986db271adb5693_640.jpg",
+      "neden": "puan 3 < 7"
+     },
+     {
+      "id": "03c89f4437360029",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Brief'te istenen fırın ve gıda ürünlerini net şekilde gösteriyor.",
+      "url": "https://pixabay.com/get/g0f43ed491bbab967ab476bf35a1eee62b45514337d11ca18fe5a45558ea113aafad98df083970c64f28a9d2b4e126b6def0db99fe7c3c8e775c4f12e39994bbd_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "85685b598855d42e",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "İşletme tezgahı ve ürün satış ortamını net biçimde gösteriyor.",
+      "url": "https://pixabay.com/get/gda6ffc890289c39081a2aae26659e348ee49955a50425878413dda66db371b3f938d4f29620f59dbf0f85e1e3038e1e211b3eec4b134fadd248602b0533cc119_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     }
+    ],
+    "notlar": [
+     "Alanya Belediyesi sayfası aynı haber değil (benzerlik %60)",
+     "kurum sayfası okunamadı (Alanya Belediyesi): Page.goto: Download is starting\nCall log:\n  - navigating to \"https://www.alanya.",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "033327a032cc51db",
+     "yerel_url": "/images/haber-gorsel/033327a032cc51db.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Restoran ve fırın gıda ürünleri tezgahını çok başarılı yansıtıyor.",
+     "gorunen": "Zengin çeşit ekmek ve unlu mamullerin bulunduğu fırın tezgahı",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g59303af28be20c53d0c302b809bf1407e39f60619e7f7f3ae51758128af116a219ff9601b2eb7759874c5cc7a957e1b1e5120ca99c973e19bde40d7dc71a9594_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/033327a032cc51db.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Zengin çeşit ekmek ve unlu mamullerin bulunduğu fırın tezgahı",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Restoran ve fırın gıda ürünleri tezgahını çok başarılı yansıtıyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "f7f33394dce1",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Restoran ve fırın gıda ürünleri tezgahını çok başarılı yansıtıyor.",
+      "tarih": "2026-12-25T15:06:47+03:00"
+     },
+     "kimlik": "033327a032cc51db",
+     "phash": "a899a1f55f518d89",
+     "konum": "50% 50%"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   },
   "20261224-alanyada-1-ocak-2027de-kagit-fatura-donemi-sona-eriyor-65cef.md": {
    "surum": "t2",
@@ -281714,7 +281997,7 @@
   },
   "20261225-alanyada-planli-su-kesintisi-bulunmuyor-29a42.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T14:02:14+03:00",
+   "tarih": "2026-12-25T15:05:00+03:00",
    "baslik": "Alanya'da planlı su kesintisi bulunmuyor",
    "durum": "bekliyor",
    "metin": {},
@@ -281731,22 +282014,22 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Haber Alanya'daki su kesintisi durumunu ele alıyor; görsel genel bir su/musluk teması sunuyor, habere doğrudan özel değil.",
-     "gorunen": "Musluktan akan temiz su",
+     "puan": 7,
+     "gerekce": "Su kesintisi haberini doğrudan musluk ve akan su görseliyle başarıyla destekliyor.",
+     "gorunen": "Musluktan akan temiz su akışı",
      "ihlaller": [],
-     "taninir_yuz": false,
-     "neden": "puan 4 < 7"
-    }
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Musluktan akan temiz su akışı"
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "toplu",
    "grup_nedeni": []
   },
   "20261225-alanyada-evsizler-sicak-yuvalara-yerlestiriliyor-db3ea.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T14:02:14+03:00",
+   "tarih": "2026-12-25T15:05:00+03:00",
    "baslik": "Alanya'da evsizler sıcak yuvalara yerleştiriliyor",
    "durum": "bekliyor",
    "metin": {},
@@ -281763,32 +282046,234 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Haber sokaktaki evsizlerin barınma projelerini anlatıyor; görsel evsizlik temasına uygun ancak spesifik Alanya uygulamasını göstermiyor.",
-     "gorunen": "Sokakta yaşayan evsiz bir kişinin siyah beyaz görüntüsü",
+     "puan": 8,
+     "gerekce": "Evsizlerin barınma ihtiyacını ve sokakta yaşam mücadelesini yansıtıyor.",
+     "gorunen": "Sokakta battaniye ve eşyalarıyla oturan evsiz bir kişi",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Sokakta battaniye ve eşyalarıyla oturan evsiz bir kişi"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261225-alanya-belediyesi-2027-yili-icin-12-bin-ton-dokme-cimento-bbadf.md": {
+   "surum": "t2",
+   "tarih": "2026-12-25T15:05:00+03:00",
+   "baslik": "Alanya Belediyesi 2027 yılı için 12 bin ton dökme çimento alımı ihalesi yapacak",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/3d21c5236ccaace4.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Çimento ihalesi haberi için endüstriyel tesis görseli genel düzeyde ilişki kuruyor.",
+     "gorunen": "Endüstriyel silolar ve şantiye alanı",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "neden": "puan 6 < 7"
+    },
+    "brief": {
+     "ana_konu": "Alanya Belediyesi, 2027 yılı için 12 bin ton dökme çimento alımı ve nakliyesi amacıyla ihale düzenleyecek.",
+     "olmasi_gereken": [
+      "çimento silosu",
+      "dökme çimento",
+      "inşaat alanı",
+      "belediye binası"
+     ],
+     "varliklar": [
+      {
+       "ad": "Alanya Belediyesi",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Alanya Belediyesi Fen İşleri Müdürlüğü",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "kapalı oy sandığı",
+      "futbol sahası",
+      "tarihi eser"
+     ],
+     "sorgular_en": [
+      "bulk cement silo",
+      "cement truck construction",
+      "municipality building Turkey"
+     ],
+     "sorgular_tr": [
+      "Alanya Belediyesi",
+      "çimento silosu",
+      "dökme çimento"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "69ba43438409a3ba",
+      "kaynak": "kurum",
+      "puan": null,
+      "gerekce": null,
+      "url": "/images/kurum/5fad426ee1c53f4c.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261130-alanyada-12-tasinmaz-icin-uc-yi)"
+     },
+     {
+      "id": "82c5ff2248c06eab",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g17f02632101bb50c89a0853282811ef29156524107a6b3706465169019c331eb1111ac6ee4b806346dc1720b389f2dfefc0f269ed65236069f3b5fd8a4613094_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "88a82716d41ccccb",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberin Alanya Belediyesi çimento ihalesiyle ilgisi yok, ayrıca İstanbul/Beyoğlu'ndaki bir bina.",
+      "url": "https://pixabay.com/get/g499a777bfa1f4f63583780385ba0b0e04e3662f35d8cdcf89725f38e08a9f515590967d335dfc0cd96ee4ff608f2ab6af87f071726b8f74d9e0ec2bc24ca8da6_640.jpg",
+      "neden": "puan 0 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (istanbul)"
+     },
+     {
+      "id": "f6b52636efe4dac4",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g293553bf6d46eeb8214e4031a97c4d43518055500fffb0825ca6c7fa01a062e2f1ae9cfe61551983877fe48a7d978876d8e14fb7f8a2c91e5dc59330a56a4b80_640.jpg",
+      "neden": "puanlanmadı: eksik veya çelişkili inceleme"
+     },
+     {
+      "id": "7a2758a938494870",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Alanya'daki çimento ihalesi haberiyle tamamen ilgisiz uzak bir şehir silueti.",
+      "url": "https://pixabay.com/get/gfdb3e1a65926ed4652c90c6e6e0c5b3b1444f31da8f491b7b42e2499cc536e697161d1493d12dd9bb7914ec8c57a5f6ca02c87b635eb119f032731b0ffd5df28_640.jpg",
+      "neden": "puan 0 < 7; kesin ret: baska_sehir"
+     },
+     {
+      "id": "5b0ff9742e1d9c1b",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Genel bir konut silueti, çimento alımı ihalesi haberi için özel bir anlam taşımıyor.",
+      "url": "https://pixabay.com/get/g7771a55ae3657cfc9157c42c7f49fb8b2c8b3c6950d578af5f834d2e0af4f5d859a6b91ec9a7e9cd6037003e47c04ff42b960c149b22180dde42bde9726b7bc3_640.jpg",
+      "neden": "puan 0 < 7; kesin ret: baska_sehir (istanbul)"
+     },
+     {
+      "id": "e3443696e3fae400",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Çimento kamyonu uygun olsa da yabancı dildeki büyük tabelalar ve yazılar nedeniyle haber için ideal değil.",
+      "url": "https://pixabay.com/get/g42540308ca9f70c77a40a257d44021ee968e3a3e9e6bdb66d78a69c406521acdd84ec09414a625b9b6c5ad7457d8326d_640.jpg",
+      "neden": "puan 5 < 7; kesin ret: yazi_logo"
+     },
+     {
+      "id": "d0040997c1ede30d",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Haberin temel unsurlarından olan çimento silolarını yakından ve net biçimde gösteriyor.",
+      "url": "https://pixabay.com/get/gac6a4de73cfd36823180a2269b07cb6cebe432639842742e354b5d0370a0f003ee3ec7f96eb9455bd5b05f968b6ae723fcf8c1854601990c2235832371611e48_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "741068247319468a",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Dökme çimento ve inşaat konusunu destekleyen somut bir mikser kamyon görseli.",
+      "url": "https://pixabay.com/get/g7c4084ebf1b6b300cbe79fd235bfd3278eb1d7cda6f311067d3b36c04a0b50fbb1b52cb9e66f1dc2344377815c83226896bb87fd588fcb02a3c770847978d691_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "70e8869d16a7b85d",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Çimento nakliyesi ile ilgili uygun bir kamyon görseli, doğrudan konuyu yansıtıyor.",
+      "url": "https://pixabay.com/get/g71737f68ca85b9fd1a179941b177a5d19b94660ecb992e09b18bb962bcf9a5695cfe3f470526a1ec9c5aef9a39cbe25d7b1ff7570ee7d8df4f2bf61edd038deb_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "f02e70c83140667f",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Nakliye ve çimento tedariği sürecine uygun, şantiyedeki kamyonları gösteriyor.",
+      "url": "https://pixabay.com/get/g23e1d6747b1c740d4f65fa0eb813c03e53be7c77d811bdbfa1198683c4abcb55d5ae8968d220b007c18ee085d5cb2764086142110d4e23469c3600456cc551f1_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     }
+    ],
+    "notlar": [
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %37)",
+     "Commons 'Alanya Belediyesi': 13 dosya izin filtresinde elendi"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "3d21c5236ccaace4",
+     "yerel_url": "/images/haber-gorsel/3d21c5236ccaace4.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Çimento silolarını ve endüstriyel tesis yapısını net bir şekilde gösteriyor, haberle doğrudan ilgili.",
+     "gorunen": "Endüstriyel tesisler, silolar ve rıhtımda bir vinç",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/gb9b5111f59a4b600f03baf42eeafb283905afbae5229fe47bdd41e98a48227f02773c65efdab7ce6c274eed3d739cfc86d6af5fd7e8acca321143220605c46e4_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/3d21c5236ccaace4.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Endüstriyel tesisler, silolar ve rıhtımda bir vinç",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Çimento silolarını ve endüstriyel tesis yapısını net bir şekilde gösteriyor, haberle doğrudan ilgili.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "57831fe36d9e",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Çimento silolarını ve endüstriyel tesis yapısını net bir şekilde gösteriyor, haberle doğrudan ilgili.",
+      "tarih": "2026-12-25T15:05:53+03:00"
+     },
+     "kimlik": "3d21c5236ccaace4",
+     "phash": "dec0cc1f71709e4c",
+     "konum": "60% 50%"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-25T14:05:00+03:00",
-  "islenen": 2364,
-  "toplu_grup": 414,
-  "tek_tek_grup": 1944,
-  "degisiklik_yok": 6,
-  "gorsel_yenilenen": 810,
+  "guncelleme": "2026-12-25T15:07:06+03:00",
+  "islenen": 2365,
+  "toplu_grup": 417,
+  "tek_tek_grup": 1947,
+  "degisiklik_yok": 1,
+  "gorsel_yenilenen": 813,
   "yayindan_kaldirilacak": 1060,
-  "gorsel_korunan": 488,
+  "gorsel_korunan": 491,
   "karantina_onerisi": 23,
   "adres_degisen": 457,
-  "bekleyen": 6,
+  "bekleyen": 1,
   "uygulanan": 1
  }
 }
