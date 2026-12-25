@@ -43,7 +43,7 @@ kaynak_url: https://www.antalyagundem.com.tr/antalyada-doga-savunuculari-yarende
 bekleme:
   ilk: '2026-12-23T20:40:42+03:00'
   deneme: 2
-  sonraki: '2026-12-25T10:49:29+03:00'
+  sonraki: '2026-12-25T11:51:14+03:00'
   brief:
     ana_konu: Gündoğmuş Yarendede Dağı'nda mermer ocağına karşı yapılacak buluşma çağrısı
     olmasi_gereken:
