@@ -43,7 +43,7 @@ kaynak_url: https://www.antalyagundem.com.tr/yeni-parti-antalya-milletvekili-kri
 bekleme:
   ilk: '2026-12-23T11:39:52+03:00'
   deneme: 2
-  sonraki: '2026-12-25T05:18:51+03:00'
+  sonraki: '2026-12-25T06:19:05+03:00'
   brief:
     ana_konu: Elektrik tarifesi düzenlemesi ve fatura artışları hakkında açıklama
     olmasi_gereken:
