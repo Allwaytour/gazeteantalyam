@@ -42,7 +42,7 @@ kaynak_url: https://www.sondakika.com/guncel/haber-antalya-da-minibus-kanala-dus
 bekleme:
   ilk: '2026-12-23T22:39:08+03:00'
   deneme: 0
-  sonraki: '2026-12-25T05:27:26+03:00'
+  sonraki: '2026-12-25T10:19:45+03:00'
   brief:
     ana_konu: Alkollü sürücünün minibüsle kanala düşmesi
     olmasi_gereken:
@@ -62,7 +62,7 @@ bekleme:
     - kanala düşen araç
     tarihi_haber: false
     hassas: true
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798054357
 ---
 Konyaaltı ilçesi Arapsuyu Mahallesi 641 Sokak'ta saat 20.00 sıralarında trafik kazası meydana geldi. Gökhan M. yönetimindeki 35 AYS 593 plakalı minibüs, sürücüsünün direksiyon hakimiyetini kaybetmesi sonucu yol kenarındaki kanala düştü.

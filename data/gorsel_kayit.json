@@ -1,391 +1,5 @@
 [
  {
-  "tarih": "2026-12-23T05:01:34+03:00",
-  "haber": "20261222-turk-is-antalya-il-baskani-kayserden-asgari-ucret-tepkisi-de97c.md",
-  "baslik": "Türk-İş Antalya İl Başkanı Kayser'den asgari ücret tepkisi",
-  "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-  "arama_surum": null,
-  "aday_sayisi": 10,
-  "incelenen": null,
-  "indirme": null,
-  "gecici": false,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "787c7dc7c1f1e0fa",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/ga8e66f786de25e4e6a3a8f745f61ca4a1a4e"
-   },
-   {
-    "id": "184c4979623233fa",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g8bfbdf73782c93a69c6f063460683eba3279"
-   },
-   {
-    "id": "46b02401e644133d",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g45898342c017ef88b4db55639bf2ed8d3a8a"
-   },
-   {
-    "id": "8419d4437caf67fe",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/gce3a22cd33143c9e2bfe93d4586c8f53e398"
-   },
-   {
-    "id": "18e1bf424817389f",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g809ab1cee15c8c291aabdd4ad473799839da"
-   },
-   {
-    "id": "5bdf422f362858a9",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g478a5f4cf4337d4f94d5700638adb2782269"
-   },
-   {
-    "id": "f90e2b6c6e2450f0",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g2c6f2cee13d90f98d8a23c639c8e03de15f5"
-   },
-   {
-    "id": "02d0a36cf8b15445",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g52bd9420112bb8f1c438827db433165cbd83"
-   },
-   {
-    "id": "b7604c471ef21f0e",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g5017987994429e2cb7358c0c5c3ad6a4ed6e"
-   },
-   {
-    "id": "373b16c27e43fb9d",
-    "puan": null,
-    "neden": "indirilemedi: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g86214fad375be98090293e130617d76ca364"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-23T05:37:31+03:00",
-  "haber": "20261222-alanya-kaymakami-ozturke-altso-meslek-yuksekokulundan-c6667.md",
-  "baslik": "Alanya Kaymakamı Öztürk'e ALTSO Meslek Yüksekokulu'ndan ziyaret",
-  "sonuc": "seçildi (10/10, kurum)",
-  "arama_surum": null,
-  "aday_sayisi": 11,
-  "incelenen": null,
-  "indirme": null,
-  "gecici": false,
-  "secilen": {
-   "id": "347979ecc2959b75",
-   "puan": 10,
-   "gerekce": "Haberin konusu olan kurum ziyaretini ve resmi görüşme ortamını doğrudan yansıtmaktadır.",
-   "gorunen": "Bir konferans salonunda bir araya gelmiş kalabalık bir grup insan.",
-   "taninir_yuz": false,
-   "cekim_yili": ""
-  },
-  "reddedilen": [
-   {
-    "id": "02d0a36cf8b15445",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
-   },
-   {
-    "id": "8419d4437caf67fe",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
-   },
-   {
-    "id": "c35142c2c880c242",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261121-kemer-belediyesindeki-80-milyon)"
-   },
-   {
-    "id": "373b16c27e43fb9d",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
-   },
-   {
-    "id": "5b372a109abdf63c",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261122-antalya-asya-tohumculuk-kongres)"
-   },
-   {
-    "id": "f03eac2cc21412e1",
-    "puan": 1,
-    "neden": "puan 1 < 7; kesin ret: yabanci_polis"
-   },
-   {
-    "id": "c4b41f83db9ff716",
-    "puan": 0,
-    "neden": "puan 0 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (singapore, singapur)"
-   },
-   {
-    "id": "ac0cbb393901305c",
-    "puan": 0,
-    "neden": "puan 0 < 7; kesin ret: yabanci_kurum, yabanci_bayrak; kesin ret: baska_sehir (berlin)"
-   },
-   {
-    "id": "285b21f8bd3e0566",
-    "puan": 0,
-    "neden": "puan 0 < 7; kesin ret: yabanci_kurum, yabanci_bayrak; kesin ret: baska_sehir (berlin)"
-   },
-   {
-    "id": "398ef5dfbbd680e5",
-    "puan": 1,
-    "neden": "puan 1 < 7"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-23T06:07:32+03:00",
-  "haber": "20261222-batman-petrolspor-devre-arasi-kampi-icin-antalyaya-geliyor-1bc6e.md",
-  "baslik": "Batman Petrolspor devre arası kampı için Antalya'ya geliyor",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "arama_surum": null,
-  "aday_sayisi": 9,
-  "incelenen": null,
-  "indirme": null,
-  "gecici": false,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "a1019a08867dd2a2",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyasporda-juergen-elitim-an)"
-   },
-   {
-    "id": "ce847c6ab5c158e0",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanyaspor-isparta-32-maci-hazi)"
-   },
-   {
-    "id": "ae8e61ff48f956b1",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261109-antalyanin-genc-yildizlari-umit)"
-   },
-   {
-    "id": "af1271dfdc8d6ef7",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261217-antalyasporun-19-hafta-macini-y)"
-   },
-   {
-    "id": "02c35b97c42dfe7e",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyaspor-maci-oncesi-fethiye)"
-   },
-   {
-    "id": "863aaabaf6ac615e",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261127-istanbul-karmasi-uefa-regions-c)"
-   },
-   {
-    "id": "4f6113750b60c0d6",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-manavgat-belediyespor-deplasman)"
-   },
-   {
-    "id": "3bc848e42e8f7009",
-    "puan": 4,
-    "neden": "puan 4 < 7; kesin ret: yabanci_bayrak"
-   },
-   {
-    "id": "5f359763c7356071",
-    "puan": 0,
-    "neden": "puan 0 < 7; kesin ret: celiski"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-23T07:07:37+03:00",
-  "haber": "20261222-atsorm-buyume-cebe-yansimiyor-sanayi-ve-turizmde-cozum-sart-6eddd.md",
-  "baslik": "Atsorm: Büyüme cebe yansımıyor, sanayi ve turizmde çözüm şart",
-  "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-  "arama_surum": null,
-  "aday_sayisi": 9,
-  "incelenen": null,
-  "indirme": null,
-  "gecici": false,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "5b372a109abdf63c",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261122-antalya-asya-tohumculuk-kongres)"
-   },
-   {
-    "id": "02d0a36cf8b15445",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
-   },
-   {
-    "id": "ed45d5c5a1847fbf",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-goc-yonetimi-zirvesi-)"
-   },
-   {
-    "id": "8419d4437caf67fe",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
-   },
-   {
-    "id": "6ed862684bfd9a4e",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-btp-antalya-teskilatindan-gazil)"
-   },
-   {
-    "id": "118dbee07662937f",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261117-kemer-belediyesinde-zimmet-iddi)"
-   },
-   {
-    "id": "bfbac9803ec6431f",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261201-antalya-turizminde-yaklasik-5-b)"
-   },
-   {
-    "id": "373b16c27e43fb9d",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
-   },
-   {
-    "id": "31f40cdb27f0c25f",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanyada-309-egitimciye-bilimse)"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-23T07:08:20+03:00",
-  "haber": "20261222-icisleri-bakanligi-musaviri-enginden-alanya-kaymakamina-ec35e.md",
-  "baslik": "İçişleri Bakanlığı müşaviri Engin'den Alanya kaymakamına ziyaret",
-  "sonuc": "eşiği (7) geçen uygun görsel yok",
-  "arama_surum": null,
-  "aday_sayisi": 10,
-  "incelenen": null,
-  "indirme": null,
-  "gecici": false,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "8419d4437caf67fe",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
-   },
-   {
-    "id": "02d0a36cf8b15445",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
-   },
-   {
-    "id": "373b16c27e43fb9d",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
-   },
-   {
-    "id": "916e01d2c0f74f45",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261117-antalyada-duzenlenen-cop31de-ik)"
-   },
-   {
-    "id": "5b372a109abdf63c",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261122-antalya-asya-tohumculuk-kongres)"
-   },
-   {
-    "id": "118dbee07662937f",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261117-kemer-belediyesinde-zimmet-iddi)"
-   },
-   {
-    "id": "de23afa68ebd8542",
-    "puan": 1,
-    "neden": "puan 1 < 7; kesin ret: yabanci_kurum; kesin ret: baska_sehir (berlin)"
-   },
-   {
-    "id": "d999f385427323d0",
-    "puan": 1,
-    "neden": "puan 1 < 7; kesin ret: yabanci_kurum"
-   },
-   {
-    "id": "33474b2e8b8a4e3a",
-    "puan": 2,
-    "neden": "puan 2 < 7; kesin ret: yanlis_kisi; kişi haberinde stok/arşiv fotoğrafta tanınabilir yüz (adı geçen kişi sanılır)"
-   },
-   {
-    "id": "49194ea0bbcc19b9",
-    "puan": 1,
-    "neden": "puan 1 < 7; kesin ret: yabanci_bayrak"
-   }
-  ]
- },
- {
-  "tarih": "2026-12-23T07:37:37+03:00",
-  "haber": "20261222-antalyada-ortak-gelecekte-biriz-calistayi-duzenlendi-dd9f3.md",
-  "baslik": "Antalya'da Ortak Gelecekte Biriz çalıştayı düzenlendi",
-  "sonuc": "adayların hepsi elendi (tekrar/indirme)",
-  "arama_surum": null,
-  "aday_sayisi": 11,
-  "incelenen": null,
-  "indirme": null,
-  "gecici": false,
-  "secilen": {},
-  "reddedilen": [
-   {
-    "id": "d099891c3584ecb2",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261222-kultur-ve-turizm-bakani-ersoyda)"
-   },
-   {
-    "id": "e453bdd9ff2d7d55",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261206-antalyada-hava-bugun-cok-bulutl)"
-   },
-   {
-    "id": "dab455596872e8e9",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261127-kepezde-ozel-bireylere-yonelik-)"
-   },
-   {
-    "id": "8419d4437caf67fe",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
-   },
-   {
-    "id": "3a932016e4511819",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-ogrencilere-yonelik-u)"
-   },
-   {
-    "id": "33be8e68da3e3a32",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-kemerdeki-bes-yildizli-otelin-a)"
-   },
-   {
-    "id": "62b41d8ea27aad0d",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-alanya-kadin-danisma-merkezinde)"
-   },
-   {
-    "id": "060bd51eaaa2f18b",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-cop31-sureci-surerken)"
-   },
-   {
-    "id": "8534ee90393e8a02",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalya-ogretmen-akademilerinde)"
-   },
-   {
-    "id": "02d0a36cf8b15445",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
-   },
-   {
-    "id": "30050b3da30848f1",
-    "puan": null,
-    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-duzenlenen-kongrede-o)"
-   }
-  ]
- },
- {
   "tarih": "2026-12-23T07:38:22+03:00",
   "haber": "20261222-bakan-ersoydan-antalyada-yeni-turizm-pazarlari-mesaji-61249.md",
   "baslik": "Bakan Ersoy'dan Antalya'da yeni turizm pazarları mesajı",
@@ -58463,6 +58077,735 @@
     "id": "dc8ba7c059d8928e",
     "puan": null,
     "neden": "bu haber için önceki denemede reddedildi"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-25T09:34:46+03:00",
+  "haber": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
+  "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
+  "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+  "arama_surum": "antalya-4",
+  "aday_sayisi": 22,
+  "incelenen": 0,
+  "indirme": 1,
+  "gecici": true,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "41ea778249769ca1",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "3af3b8790683ea91",
+    "puan": null,
+    "neden": "teknik ret: boyut veya dosya biçimi"
+   },
+   {
+    "id": "02d0a36cf8b15445",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
+   },
+   {
+    "id": "39a82dd1d1a7fee2",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "a84cb215333288a4",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "8419d4437caf67fe",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
+   },
+   {
+    "id": "ec091976042ae3c5",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "11e878460b711855",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "c23e9fa67480db8f",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "f03eac2cc21412e1",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "aaa3f97f6c9e769f",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "373b16c27e43fb9d",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
+   },
+   {
+    "id": "42d6864bdc0b7d1e",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "c8cffa0c6088b16b",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "d56a8a660bc1c86d",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "916e01d2c0f74f45",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261117-antalyada-duzenlenen-cop31de-ik)"
+   },
+   {
+    "id": "fcb0f724413cf6c7",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "184c4979623233fa",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "746f180dc9d156de",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "3501a93ff123e29c",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "fe51d4753cf9ca8d",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "5f5680391794f43c",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-25T09:34:50+03:00",
+  "haber": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
+  "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
+  "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+  "arama_surum": "antalya-4",
+  "aday_sayisi": 18,
+  "incelenen": 0,
+  "indirme": 0,
+  "gecici": true,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "060bd51eaaa2f18b",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-cop31-sureci-surerken)"
+   },
+   {
+    "id": "053e2ff62b44485a",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261112-yorsiad-uyeleri-saglik-bulusmas)"
+   },
+   {
+    "id": "5bdf422f362858a9",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261204-asgari-ucret-komisyonu-yapisi-d)"
+   },
+   {
+    "id": "b9dba1721785b650",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-konyaalti-belediyesi-hayatparkt)"
+   },
+   {
+    "id": "4499c16acdff3b9c",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-cop31-sureci-surerken)"
+   },
+   {
+    "id": "3a932016e4511819",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-ogrencilere-yonelik-u)"
+   },
+   {
+    "id": "373b16c27e43fb9d",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
+   },
+   {
+    "id": "d215724bc22c9568",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "5b372a109abdf63c",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261122-antalya-asya-tohumculuk-kongres)"
+   },
+   {
+    "id": "576b71da3ec188e0",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "184c4979623233fa",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "8419d4437caf67fe",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
+   },
+   {
+    "id": "e453bdd9ff2d7d55",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261206-antalyada-hava-bugun-cok-bulutl)"
+   },
+   {
+    "id": "8990c88589a957ea",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261119-turist-rehberleri-antalya-zirve)"
+   },
+   {
+    "id": "33be8e68da3e3a32",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-kemerdeki-bes-yildizli-otelin-a)"
+   },
+   {
+    "id": "689d1958dfdc2372",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261111-antalyada-iklim-ideathonu-2026-)"
+   },
+   {
+    "id": "02d0a36cf8b15445",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
+   },
+   {
+    "id": "00da45d50884ef1e",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261103-alanya-muteahhitler-derneginde-)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-25T09:34:52+03:00",
+  "haber": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+  "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+  "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+  "arama_surum": "antalya-4",
+  "aday_sayisi": 15,
+  "incelenen": 0,
+  "indirme": 0,
+  "gecici": true,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "31f40cdb27f0c25f",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanyada-309-egitimciye-bilimse)"
+   },
+   {
+    "id": "de1b59ad4afbaf36",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-goz-hekimleri-60-ulusal-kongre-)"
+   },
+   {
+    "id": "d7927dbfede9f552",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261213-turkan-saylan-antalyada-anildi-)"
+   },
+   {
+    "id": "0003a6d8a5f2198f",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261204-antalya-halkla-iliskiler-derneg)"
+   },
+   {
+    "id": "bfbac9803ec6431f",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261201-antalya-turizminde-yaklasik-5-b)"
+   },
+   {
+    "id": "ed45d5c5a1847fbf",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-goc-yonetimi-zirvesi-)"
+   },
+   {
+    "id": "02d0a36cf8b15445",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-manavgatta-engelli-calisanlarin)"
+   },
+   {
+    "id": "6ed862684bfd9a4e",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261128-btp-antalya-teskilatindan-gazil)"
+   },
+   {
+    "id": "f8dd54a0a6f7f401",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "8419d4437caf67fe",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyada-kayit-disi-emlakcilikl)"
+   },
+   {
+    "id": "c9c577b46a8fd6c4",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261130-sigorta-sektorunun-bulusmasi-an)"
+   },
+   {
+    "id": "698d5ef7be1938fe",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261110-antalyada-duzenlenen-cop31de-ma)"
+   },
+   {
+    "id": "373b16c27e43fb9d",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalya-serbest-muhasebeci-mali)"
+   },
+   {
+    "id": "5b372a109abdf63c",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261122-antalya-asya-tohumculuk-kongres)"
+   },
+   {
+    "id": "118dbee07662937f",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261117-kemer-belediyesinde-zimmet-iddi)"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-25T09:34:56+03:00",
+  "haber": "20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
+  "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
+  "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+  "arama_surum": "antalya-4",
+  "aday_sayisi": 30,
+  "incelenen": 0,
+  "indirme": 2,
+  "gecici": true,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "850a34d539a936de",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "eeec6bba392c93e9",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "9d9eac22f187764a",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261218-antalyada-trafik-ve-ulasim-soru)"
+   },
+   {
+    "id": "31fd2e86b6cb15ab",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "1828c2b9b59ec531",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "18a0464173507773",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "e17c313414b87634",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "d65f5dc4c11a1b19",
+    "puan": null,
+    "neden": "teknik ret: boyut veya dosya biçimi"
+   },
+   {
+    "id": "63b49024c715d210",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "ac11275070709501",
+    "puan": null,
+    "neden": "teknik ret: yatay haber kadrajına uygun değil"
+   },
+   {
+    "id": "b203e1c9ab579dcb",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "1555d5cb4b562c89",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261207-antalyada-otobus-hattinin-guzer)"
+   },
+   {
+    "id": "cc421f173a3e53f5",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "113818871153f0e8",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "630be82deb05cd3f",
+    "puan": null,
+    "neden": "aynı görsel son 60 günde kullanıldı (20261106-kepezde-yasli-ve-engelli-vatand)"
+   },
+   {
+    "id": "1304ce50b66badb2",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "9f94b947fac5a2a8",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "8820614a52bd4d38",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "44f3e1163a2391b4",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "f4902bd958054a4a",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "e84b466e95d7a6c2",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "3ff3519a941b251a",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "1f141d73f33c1fc9",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "dc5e90f9915f1580",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "e5977a07cf8ed530",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "365ca0624d933bdd",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "ea100bc310766c94",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "b25f148db74ad8f1",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "974482f59ba97a0a",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "6eb16e6d7134984c",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-25T09:35:43+03:00",
+  "haber": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
+  "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
+  "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+  "arama_surum": "antalya-4",
+  "aday_sayisi": 20,
+  "incelenen": 0,
+  "indirme": 0,
+  "gecici": true,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "5b0ff9742e1d9c1b",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "de23afa68ebd8542",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "5128112befd160ad",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "d999f385427323d0",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "c4ce3c853c128ec0",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "2c9d13819c0849ef",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "9e61d16f5a8128df",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "b403a352aad5a9e7",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "2ddf6e42694d1a04",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "b95d45ea7f413ea0",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "bf3bb3c94130dfe3",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "90d1aa2245beca1b",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "b899c97d3f9bf376",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "d13c80ae7b28a4ec",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "0151bdc13bbd6030",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "f3b1650991b055d8",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "43c7638338e067ef",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "b4a94b5bc7bb5b3f",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "d85ba4cdd9a67eb3",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "50eca34950608722",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   }
+  ]
+ },
+ {
+  "tarih": "2026-12-25T09:35:44+03:00",
+  "haber": "20261223-konyaaltinda-kanala-dusen-minibusun-surucusu-2-62-promil-7cafa.md",
+  "baslik": "Konyaaltı'nda kanala düşen minibüsün sürücüsü 2.62 promil alkollü çıktı",
+  "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+  "arama_surum": "antalya-4",
+  "aday_sayisi": 24,
+  "incelenen": 4,
+  "indirme": 4,
+  "gecici": true,
+  "secilen": {},
+  "reddedilen": [
+   {
+    "id": "8c5ee1ad65f511c1",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "ad7e92abef3b2c8e",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "77f73ae270a3d8b4",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "572ffab57728eb94",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "ba8c9a6ad072d371",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "235d66db8033f188",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "4e68a38c33c1d581",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "b9ace140536029a7",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "eb9ec9acd87649f0",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "42f7926cd4d9a9f3",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "adc00a07097aa270",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "277fd3a1abd9ceef",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "5f672384a91aeff7",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "772c95a9ffaecce2",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "1e6e22ee90a9643b",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "f55bb185c4833199",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "a06f755083345aa2",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "1b2248c7bf4c8493",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "040a583cddf755c5",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "b2fe94307ee1cc96",
+    "puan": null,
+    "neden": "bu haber için önceki denemede reddedildi"
+   },
+   {
+    "id": "4739f26883108f2d",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "f1a6ddaa057ad1c5",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "7636190febafde4b",
+    "puan": 1,
+    "neden": "puan 1 < 7"
+   },
+   {
+    "id": "5e4fb29b607f1cf3",
+    "puan": 1,
+    "neden": "puan 1 < 7"
    }
   ]
  }
