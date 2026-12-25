@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-16T04:51:11+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-16T05:21:11+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6937,112 +6922,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-26T02:36:15+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-24T23:34:04+03:00",
-   "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
-   "dosya": "20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "bekliyor (sonraki deneme 04:39)"
-  },
-  {
-   "tarih": "2026-12-24T23:34:04+03:00",
-   "baslik": "Antalya'da tarım sektörünün sorunları ve beklentileri ele alındı",
-   "dosya": "20261223-antalyada-tarim-sektorunun-sorunlari-ve-beklentileri-ele-1e489.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "bekliyor (sonraki deneme 02:42)"
-  },
-  {
-   "tarih": "2026-12-24T23:34:04+03:00",
-   "baslik": "Antalya'da zeytin rekoltesi arttı ancak üreticinin kazancı düştü",
-   "dosya": "20261223-antalyada-zeytin-rekoltesi-artti-ancak-ureticinin-kazanci-4c953.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T00:03:54+03:00",
-   "baslik": "Alanya esnafına e-fatura uyarısı yapıldı",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanya-esnafina-e-fatura-uyarisi-kagit-kocanlar-tarihe-karisiyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261224-alanya-esnafina-e-fatura-uyarisi-yapildi-72488.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "81a34626577efff0",
-    "puan": 9,
-    "gerekce": "Haberde geçen e-fatura ve dijital muhasebe süreçlerini doğrudan ve net bir şekilde yansıtıyor.",
-    "gorunen": "Bilgisayar ekranında fatura/muhasebe tablosu ve hesap makinesi",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-25T00:05:02+03:00",
-   "baslik": "Antalya'da zemin etütlerinde yeni dönem: 1 milyon 300 bin lira teminat",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/karancidan-antalya-icin-zemin-etudu-aciklamasi-maliyetler-artiyor-denetimler-sikilasiyor/392132",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261224-antalyada-zemin-etutlerinde-yeni-donem-1-milyon-300-bin-lira-d7c0c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "faf3d5d99276346f",
-    "puan": 9,
-    "gerekce": "Antalya'daki zemin etütleri ve yeni düzenleme haberi için aranan sondaj makinesi şartını mükemmel karşılıyor.",
-    "gorunen": "Açık alanda çalışan profesyonel zemin sondaj makinesi",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-25T00:05:28+03:00",
-   "baslik": "Antalya uluslararası turizm gücünü markalı konut yatırımlarına taşıyabilir",
-   "kaynak": "Turizm Ajansı",
-   "kaynak_url": "https://www.turizmajansi.com/haber/antalya-turizmdeki-gucunu-milyar-dolarlik-gayrimenkul-firsatina-donusturebilir-h75200",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261224-antalya-uluslararasi-turizm-gucunu-markali-konut-541fb.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "87b931ca0715d68c",
-    "puan": 8,
-    "gerekce": "Markalı lüks konut iç mekanını başarılı ve ferah bir şekilde yansıtıyor, habere estetik katkı sağlıyor.",
-    "gorunen": "Şık dekorasyonlu, modern oturma grubu ve raflar bulunan lüks salon",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
   {
    "tarih": "2026-12-25T00:06:20+03:00",
    "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
@@ -11221,6 +11116,54 @@
    "deneme": 2,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T02:36:31+03:00",
+   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
+   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T02:36:31+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T02:36:31+03:00",
+   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
+   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T02:36:31+03:00",
+   "baslik": "Konyaaltı'nda kanala düşen minibüsün sürücüsü 2.62 promil alkollü çıktı",
+   "dosya": "20261223-konyaaltinda-kanala-dusen-minibusun-surucusu-2-62-promil-7cafa.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T02:36:31+03:00",
+   "baslik": "Antalya Müzesi inşaatında çalışmalar durdu ve açılış tarihi ertelendi",
+   "dosya": "20261224-antalya-muzesi-insaatinda-calismalar-durdu-ve-acilis-tarihi-80594.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T02:36:31+03:00",
+   "baslik": "Antalya'da 24 Aralık nöbetçi eczaneler listesi açıklandı",
+   "dosya": "20261224-antalyada-24-aralik-nobetci-eczaneler-listesi-aciklandi-08f83.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 00:34)"
   }
  ]
 }
