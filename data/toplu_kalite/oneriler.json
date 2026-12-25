@@ -277900,7 +277900,7 @@
   },
   "20261223-alanyada-tir-dorsesinde-cikan-yangin-korkuttu-5e095.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T04:03:39+03:00",
+   "tarih": "2026-12-25T04:44:47+03:00",
    "baslik": "Alanya'da tır dorsesinde çıkan yangın korkuttu",
    "durum": "bekliyor",
    "metin": {},
@@ -277918,8 +277918,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Alanya'daki tır yangını haberi için yabancı itfaiye ekiplerinin olduğu stok görsel seçilmiş, bu nedenle çelişki oluşturuyor.",
-     "gorunen": "Otoyolda tırın dorsesine köpükle müdahale eden yabancı kıyafetli itfaiye ekipleri.",
+     "gerekce": "Tır yangınını genel olarak temsil eder ancak Alanya'daki olaya ait değildir ve yabancı itfaiye üniformaları içermektedir.",
+     "gorunen": "Otoyolda tır dorsesine köpük sıkan yabancı itfaiye ekipleri ve merdivenli araç.",
      "ihlaller": [
       "yabanci_polis"
      ],
@@ -277927,7 +277927,7 @@
      "neden": "puan 5 < 7; kesin ret: yabanci_polis"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -278731,7 +278731,7 @@
   },
   "20261224-motosiklet-surucusunun-olumune-neden-olan-saniga-2-yil-6-ay-aa1d8.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T04:03:39+03:00",
+   "tarih": "2026-12-25T04:44:47+03:00",
    "baslik": "Motosiklet sürücüsünün ölümüne neden olan sanığa 2 yıl 6 ay hapis",
    "durum": "bekliyor",
    "metin": {},
@@ -278749,14 +278749,14 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
-     "gerekce": "Haberin konusu olan spesifik kazayı ve davasını göstermiyor, genel bir mahkeme ve terazi görseli kullanılmış.",
+     "gerekce": "Mahkeme salonunu ve adaleti simgeleyen genel bir stok görselidir, özel bir davaya ait değildir.",
      "gorunen": "Ahşap bir kürsü üzerinde duran adalet terazisi ve arka planda mahkeme salonu.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 4 < 7"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": [
@@ -278972,7 +278972,7 @@
   },
   "20261224-alanyada-terk-edilmis-araclarin-kaldirilmasi-icin-toplanti-62818.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T04:03:39+03:00",
+   "tarih": "2026-12-25T04:44:47+03:00",
    "baslik": "Alanya'da terk edilmiş araçların kaldırılması için toplantı yapıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -278989,17 +278989,15 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 3,
-     "gerekce": "Alanya'daki güncel bir toplantı haberi için ormanda çürümüş ve yabancı plakalı eski bir araba görseli kullanılması uyumsuz.",
-     "gorunen": "Ormanlık alanda yapraklar ve yosunlarla kaplanmış, terk edilmiş eski model otomobil.",
-     "ihlaller": [
-      "yabanci_plaka"
-     ],
+     "puan": 5,
+     "gerekce": "Atıl araç haberini temsil eden genel bir konsept fotoğraftır, Alanya'daki gerçek operasyonu göstermez.",
+     "gorunen": "Ormanlık alanda paslanmış ve doğayla bütünleşmiş terk edilmiş klasik bir otomobil.",
+     "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 3 < 7; kesin ret: yabanci_plaka; güncel haberde eski/arşiv fotoğrafı"
+     "neden": "puan 5 < 7"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -279728,7 +279726,7 @@
   },
   "20261224-basaksehirden-antalyasporun-iki-oyuncusuna-teklif-4f0d5.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T04:03:39+03:00",
+   "tarih": "2026-12-25T04:44:47+03:00",
    "baslik": "Başakşehir'den Antalyaspor'un iki oyuncusuna teklif",
    "durum": "bekliyor",
    "metin": {},
@@ -279746,14 +279744,14 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Transfer haberini doğrudan temsil etmiyor, sadece genel bir futbol sahası ve korner bayrağı gösteriyor.",
-     "gorunen": "Yeşil çim sahada köşede duran turuncu renkli korner bayrağı ve çizgi.",
+     "gerekce": "Haber futbol transferiyle ilgilidir; doğrudan oyuncuları veya kulüpleri göstermeyen genel bir saha görselidir.",
+     "gorunen": "Futbol sahasının çimlerinde turuncu bir köşe bayrağı.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -280685,7 +280683,7 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-25T04:05:03+03:00",
+  "guncelleme": "2026-12-25T04:45:59+03:00",
   "islenen": 2353,
   "toplu_grup": 411,
   "tek_tek_grup": 1938,
