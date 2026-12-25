@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-15T18:20:18+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 9.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-15T18:50:17+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6943,111 +6928,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-25T16:05:06+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "kurum": 1,
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 9.0,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-24T13:05:41+03:00",
-   "baslik": "Antalya 2026'da 24,6 milyon konaklama tesisi girişiyle dünya birincisi oldu",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-zirveye-yerlesti-recep-yavuzdan-rakam-uyarisi-geldi/392127",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "editör denetimi yapılamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "hata: 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
-   },
-   "dosya": "karantina/haber/20261224-antalya-2026da-24-6-milyon-konaklama-tesisi-girisiyle-dunya-154ad.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-24T13:06:50+03:00",
-   "baslik": "Zemin ve etüt kuruluşlarında yeni dönem başlıyor",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyali-baskan-yasanacak-degisimi-anlatti-zemin-ve-etut-ile-ilgili-hersey-degisiyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "yeni özel ad"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261224-zemin-ve-etut-kuruluslarinda-yeni-donem-basliyor-cfaff.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-24T13:07:01+03:00",
-   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
-   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T13:07:01+03:00",
-   "baslik": "Antalya 24,6 milyon ziyaretçiyle dünya turizm sıralamasında zirveye yerleşti",
-   "dosya": "20261223-antalya-24-6-milyon-ziyaretciyle-dunya-turizm-siralamasinda-196ea.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T13:07:01+03:00",
-   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
-   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T13:07:01+03:00",
-   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
-   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T13:07:01+03:00",
-   "baslik": "Antalya'da Batmanlılar Taziye Evi ve Semt Konağı hizmete açıldı",
-   "dosya": "20261223-antalyada-batmanlilar-taziye-evi-ve-semt-konagi-hizmete-4afc4.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T13:07:01+03:00",
-   "baslik": "Antalya'da çocuk koordinasyon kurulu toplandı",
-   "dosya": "20261223-antalyada-cocuk-koordinasyon-kurulu-toplandi-f3481.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-24T13:33:54+03:00",
-   "baslik": "Evidea, ikinci Antalya mağazasını 30 Aralık'ta Alanya'da açıyor",
-   "kaynak": "AVMDergi",
-   "kaynak_url": "https://www.avmdergi.com/evidea-antalyadaki-buyumesini-alanya-cadde-magazasiyla-surduruyor/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: tarih"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261224-evidea-ikinci-antalya-magazasini-30-aralikta-alanyada-aciyor-0cf4e.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-12-24T13:36:41+03:00",
    "baslik": "Sağlık bakanlığı Antalya'ya 303 işçi alacak",
@@ -11358,6 +11257,123 @@
    "tarih": "2026-12-25T15:36:28+03:00",
    "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
    "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T16:05:20+03:00",
+   "baslik": "Alanya Belediyesi iki mahallede 1.800 metrelik yolu asfaltladı",
+   "kaynak": "Alanya Belediyesi",
+   "kaynak_url": "https://www.alanya.bel.tr/haberler/alanya-belediyesi-iki-mahallede-1-800-metrelik-yolu-asfaltladi/128712",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261225-alanya-belediyesi-iki-mahallede-1-800-metrelik-yolu-487ae.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "e750f2ceddb02fc4",
+    "puan": 10,
+    "gerekce": "Haberin gerçek olay yerine ait özgün fotoğrafıdır, asfaltlama çalışmasını ve iş makinelerini net olarak göstermektedir.",
+    "gorunen": "Asfaltlanmış geniş cadde üzerinde kamyon ve iş makinesi çalışıyor",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-25T16:05:40+03:00",
+   "baslik": "Dokumapark'ta 'Bileşke II' karma resim sergisi açıldı",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/antalya-da-12-ressamin-eserleri-bileske-de/579893/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik",
+     "kaynak karşılaştırması: kurum"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261225-dokumaparkta-bileske-ii-karma-resim-sergisi-acildi-dcec9.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-25T16:05:46+03:00",
+   "baslik": "Alanya'da yılbaşı öncesi grip ve Covid-19 uyarısı",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanyada-yilbasi-oncesi-grip-ve-covid-19-uyarisi-salgin-var-mi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261225-alanyada-yilbasi-oncesi-grip-ve-covid-19-uyarisi-6ec9a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "cece3c631394dbef",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan aşı, maske ve tıbbi malzemeleri net bir şekilde yansıtıyor, okuru yanıltmıyor.",
+    "gorunen": "Mavi zemin üzerinde tıbbi maske, aşı şişeleri ve şırınga",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-25T16:06:10+03:00",
+   "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
+   "dosya": "20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T16:06:10+03:00",
+   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
+   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T16:06:10+03:00",
+   "baslik": "Gündoğmuş'ta mermer ocağına karşı 27 Aralık'ta buluşma çağrısı",
+   "dosya": "20261223-gundogmusta-mermer-ocagina-karsi-27-aralikta-bulusma-cagrisi-66ae8.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T16:06:10+03:00",
+   "baslik": "Kemer'de 2027 yılbaşı panayırı programı belli oldu",
+   "dosya": "20261223-kemerde-2027-yilbasi-panayiri-programi-belli-oldu-f3ccb.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T16:06:10+03:00",
+   "baslik": "Konyaaltı'nda kanala düşen minibüsün sürücüsü 2.62 promil alkollü çıktı",
+   "dosya": "20261223-konyaaltinda-kanala-dusen-minibusun-surucusu-2-62-promil-7cafa.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-25T16:06:10+03:00",
+   "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
+   "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
