@@ -44,7 +44,7 @@ kaynak_url: https://www.akdenizmanset.com.tr/antalyada-zeytinin-var-yili-uretici
 bekleme:
   ilk: '2026-12-23T23:09:26+03:00'
   deneme: 2
-  sonraki: '2026-12-24T11:09:26+03:00'
+  sonraki: '2026-12-25T07:19:29+03:00'
   brief:
     ana_konu: Antalya'da artan zeytin rekoltesi ve buna bağlı yaşanan ekonomik sorunlar.
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - zeytinyağı üretimi
     tarihi_haber: false
     hassas: false
-  son_sonuc: adayların hepsi elendi (tekrar/indirme/kalite)
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798050420
 ---
 Antalya'da bu sezon yaşanan zeytin bolluğu, üreticinin beklediği ekonomik kazancı sağlamadı. Ürün miktarındaki artış piyasada fiyatların düşmesine neden olurken, hasat, işçilik, gübre, ilaç, enerji ve nakliye gibi girdi maliyetleri yüksek kalmaya devam etti. Üretimdeki artışın kazanca dönüşememesi sektörde sıkıntı yarattı.
