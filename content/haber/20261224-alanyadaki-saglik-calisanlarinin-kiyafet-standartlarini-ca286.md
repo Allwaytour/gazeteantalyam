@@ -2,8 +2,6 @@
 title: Alanya'daki sağlık çalışanlarının kıyafet standartlarını bakanlık belirleyecek
 date: '2026-12-24T19:55:00+03:00'
 ozet: Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasını taşıyan yönetmelik değişikliği, Resmî Gazete'de yayımlandı.
-gorsel: /images/kategori/saglik.png
-gorsel_kredi: ''
 kategoriler:
 - Sağlık
 ilceler:
@@ -16,24 +14,32 @@ gorsel_sinif: hastane
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1-haber3
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Mavi cerrahi kıyafetli, boneli, gözlüklü ve stetoskoplu kadın sağlık çalışanı
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Sağlık çalışanı ve kıyafet yönetmeliği haberinin konusunu doğrudan yansıtan başarılı bir stüdyo görselidir.'
+  surum: b2
   konu_imza: e728bd6c07cf
-  gorsel_url: /images/kategori/saglik.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/82fc7fff1a5d9a9c.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Sağlık çalışanı ve kıyafet yönetmeliği haberinin konusunu doğrudan yansıtan başarılı bir stüdyo görselidir.
+    tarih: '2026-12-25T19:39:42+03:00'
+  hat: b2
+  arama_surum: antalya-4
+  durum: onaylandi
   kurum: k6
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,32 +47,9 @@ otomatik: true
 yz: true
 kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanyadaki-saglik-calisanlarinin-kiyafet-standartlari-yeniden-belirlenecek
-bekleme:
-  ilk: '2026-12-24T20:06:28+03:00'
-  deneme: 0
-  sonraki: '2026-12-24T22:06:28+03:00'
-  brief:
-    ana_konu: Alanya'daki sağlık çalışanlarının kıyafet standartlarının Sağlık Bakanlığı tarafından belirlenmesi
-    olmasi_gereken:
-    - hastane
-    - sağlık personeli
-    varliklar:
-    - ad: Alanya Eğitim ve Araştırma Hastanesi
-      tur: kurum
-    - ad: Sağlık Bakanlığı
-      tur: kurum
-    kacinilacaklar:
-    - siyasi figürler
-    sorgular_en:
-    - Turkish hospital building
-    - medical staff in hospital
-    sorgular_tr:
-    - Alanya Eğitim ve Araştırma Hastanesi
-    - hastane ve sağlık çalışanları
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): görüntü puanlaması yapılamadı: RuntimeError'
-  kaynak_ts: 1798131300
+gorsel: /images/haber-gorsel/82fc7fff1a5d9a9c.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 35%
 ---
 Alanya'daki kamu hastanelerinde çalışan sağlık personelinin görev kıyafetlerine ilişkin yeni düzenleme yürürlüğe girdi. Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasını taşıyan 12147 sayılı Yataklı Tedavi Kurumları İşletme Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik, 24 Aralık 2026 tarihli Resmî Gazete'de yayımlandı.
 
