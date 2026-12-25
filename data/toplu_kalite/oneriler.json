@@ -278871,7 +278871,7 @@
   },
   "20261224-motosiklet-surucusunun-olumune-neden-olan-saniga-2-yil-6-ay-aa1d8.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T23:06:04+03:00",
+   "tarih": "2026-12-26T02:06:13+03:00",
    "baslik": "Motosiklet sürücüsünün ölümüne neden olan sanığa 2 yıl 6 ay hapis",
    "durum": "bekliyor",
    "metin": {},
@@ -278889,17 +278889,197 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Haberin mahkeme kararını yansıtması açısından adalet terazisi sembolü kullanılmış ancak somut olayı veya kişileri göstermiyor.",
-     "gorunen": "Mahkeme salonunda adalet terazisi.",
+     "gerekce": "Haber yargılama ve hapis cezası kararıyla ilgili; adalet terazisi sembolik olarak ilgili ancak somut davayı veya sanığı göstermiyor.",
+     "gorunen": "Mahkeme salonunda kürsü üzerinde adalet terazisi",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Antalya Kepez'de motosiklet sürücüsünün ölümüne neden olan sanık yargı sonucunda hapis cezası aldı.",
+     "olmasi_gereken": [
+      "mahkeme salonu",
+      "adalet heykeli",
+      "adliye binası"
+     ],
+     "varliklar": [
+      {
+       "ad": "Sabri Sezan",
+       "tur": "kisi"
+      },
+      {
+       "ad": "Orhan A.",
+       "tur": "kisi"
+      },
+      {
+       "ad": "Kepez Devlet Hastanesi",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "kutlama",
+      "eğlence ortamı",
+      "futbol maçı"
+     ],
+     "sorgular_en": [
+      "courthouse building",
+      "justice scales"
+     ],
+     "sorgular_tr": [
+      "adliye binası",
+      "mahkeme salonu"
+     ],
+     "tarihi_haber": false,
+     "hassas": true
+    },
+    "reddedilen": [
+     {
+      "id": "25959fffabcb08de",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g1508d560a87b11ef06741a46ef1cd03263948eae141c6acfb793da9cbed1a41fbf94cdfea1d090ca038767eb7a538f14244be5313c461eacb9aae404f984a1a5_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "f5a8c87e9fbaf642",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gd91f89cd39acea9da7b9f8a671d196305849123f6af61d9eab2ebb7ae020ffc474d71127620ce49b5cdfc02a3191d657e4a16ac73aecb1f9e6e003ec70a22537_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "7a9cbedeb5d8f7df",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g0604684e45852c169e46b00ca0513333d85c24d3be4927307b76b4be06d53e00bf840ab7de283626e3e8164be182051cccfa2621f0437be9318494ab6f1531b4_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261218-antalyada-ticari-isletmelerde-z)"
+     },
+     {
+      "id": "30cf6ff2083360f7",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g70b2230e6c9b0b3916886890b78c61374869eee6a306be2a153fa31a18ec37a735c3501b2d1f9b36f319b86fc94fdc01_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalya-barosundan-tahir-elci-a)"
+     },
+     {
+      "id": "a8703977a4249901",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Adliye binası konseptine uysa da belirli bir olayla doğrudan bağı yoktur, kategori düzeyindedir.",
+      "url": "https://pixabay.com/get/gffec9be9268555c06693d72ace9f13ba21784bfcfdee6dcbe2307b9085a29e4e4dbdeb3778080e5c88fce4cb443ab45e79010622f28448fe403f26bff7e1a653_640.jpg",
+      "neden": "puan 6 < 7; kesin ret: baska_sehir (brussels)"
+     },
+     {
+      "id": "644a74e15ab51653",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Görüntü bozulmaları ve hatalı pikselleşmeler içerdiği için haber için uygun değildir.",
+      "url": "https://pixabay.com/get/g67071f532baa7d247654df746609574e7126b3205e209c183360c069d0895a28ccb46472bf3b6dad0009ed1c6c2b444e7c8fadae395ea1cb30de2f75f6953086_640.png",
+      "neden": "puan 3 < 7"
+     },
+     {
+      "id": "f7ed7e7803fd289f",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Heykeller haberi temsil etse de Musa figürü haberin bağlamından uzaktır.",
+      "url": "https://pixabay.com/get/gcf7cfc2f3e2ae3361e9f6c816373e9fde040a5750ebe4d9af647683577dc533b9660bdca81cd36f007dc4b607e42fe76a59b7ed6ab110ac8017cf1e2632d6163_640.jpg",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "e49506fe56f6d1ea",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Yabancı bayrak ve yabancı kurum unsuru barındırdığı için Türkiye'deki bir asayiş haberiyle uyuşmaz.",
+      "url": "https://pixabay.com/get/g86cefde9f18f779c7a5afd54a57c384eba2d26064fa6ef929e0898682f23caae35bc6865531a6b4c602d09b6936f43c4a8e585f7e4f968c069e4b3ee72533732_640.jpg",
+      "neden": "puan 2 < 7; kesin ret: yabanci_bayrak"
+     },
+     {
+      "id": "4a37528613a5c6e5",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "ABD'ye ait bir adliye binası ve yabancı bayrak içerdiği için Türkiye haberine uygun değildir.",
+      "url": "https://pixabay.com/get/g6dc9839a3c1ebc35c76aea6c674af1b9194a99ef737f56ab0fba8df2c7b6c461640fd908401451f8d71546605c01a7485161d151fd410471bed3d3882e85f022_640.jpg",
+      "neden": "puan 2 < 7; kesin ret: yabanci_bayrak"
+     },
+     {
+      "id": "1c32e6c15d4d1d0a",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Yabancı bir ülkeye ait adliye binası olduğu için Türkiye'deki bir dava haberinde kullanılamaz.",
+      "url": "https://pixabay.com/get/g4abaad3a2c0622900d57c3679ced858af8c57e2127347c5c4d4628ee22b9bf2c662cf80755e0a22c8bd54d1805bf133103a07133a353599501b9547a69e03378_640.jpg",
+      "neden": "puan 2 < 7; kesin ret: yabanci_bayrak"
+     },
+     {
+      "id": "396c25cdc83b128e",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Haberin mahkeme ve adalet boyutunu simgeleyen uygun bir görseldir.",
+      "url": "https://pixabay.com/get/gad70ca3782812bdf0500735bec9de255b0cef3fb6735b0ab5ee6c039f4b2035cf1cc78f30e2a3247565e899e386e190073e1b827fc2ad9bcda75e7d724165825_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "afb291ccb72030b6",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Adalet ve mahkeme sürecini simgeleyen başarılı bir konsept görseldir.",
+      "url": "https://pixabay.com/get/gbaf98d04a131fc2f9ee452e6a6765f953dab7ccbddeb269cd8b242dbb41a67c95abcb51a914f68d4e66e673166cc924d1cc0c365a38e1685d48a0cecc64b89c8_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     }
+    ],
+    "notlar": [
+     "Kepez Belediyesi sayfası aynı haber değil (benzerlik %9)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "8b85e62e66b9ce7a",
+     "yerel_url": "/images/haber-gorsel/8b85e62e66b9ce7a.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Adalet temasını ve Themis heykelini net olarak yansıtır, haberle doğrudan ilgili bir stok görseldir.",
+     "gorunen": "Mavi gökyüzü fonunda altın rengi Adalet Heykeli (Themis) figürü.",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/gc1672efd3a47c8e79a02befe8a45e8cab148c787d4741a14ad5c5208c797e259db00f17c1c8a08c8c84bbf3ba2334358ae79bfbe6fa447f4ecd1b88a8e904963_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/8b85e62e66b9ce7a.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Mavi gökyüzü fonunda altın rengi Adalet Heykeli (Themis) figürü.",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Adalet temasını ve Themis heykelini net olarak yansıtır, haberle doğrudan ilgili bir stok görseldir.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "bfdf6031d97b",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Adalet temasını ve Themis heykelini net olarak yansıtır, haberle doğrudan ilgili bir stok görseldir.",
+      "tarih": "2026-12-26T02:06:49+03:00"
+     },
+     "kimlik": "8b85e62e66b9ce7a",
+     "phash": "c4330d33dc70cd5e",
+     "konum": "50% 50%"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "tek",
    "grup_nedeni": [
+    "görsel değişiyor",
     "ölüm/suç/intihar/çocuk haberi"
    ]
   },
@@ -282508,7 +282688,7 @@
   },
   "20261225-antalyasporda-bunyamin-balci-transferi-icin-gorusmeler-9a076.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T23:06:04+03:00",
+   "tarih": "2026-12-26T02:06:13+03:00",
    "baslik": "Antalyaspor'da Bünyamin Balcı transferi için görüşmeler sürüyor",
    "durum": "bekliyor",
    "metin": {},
@@ -282525,12 +282705,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Görsel futbol kategorisini ve sahasını genel olarak temsil ediyor ancak özel olarak Bünyamin Balcı'yı veya kulüpleri göstermiyor.",
-     "gorunen": "Futbol sahasında köşe bayrağı ve top.",
+     "puan": 4,
+     "gerekce": "Haber transfer görüşmeleriyle ilgili ancak görsel sadece genel bir futbol sahası detayını gösteriyor, oyuncu veya kulüpleri yansıtmıyor.",
+     "gorunen": "Çim sahanın köşesinde futbol topu ve köşe bayrağı",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7; kesin ret: spor dalı doğrulanamadı"
+     "neden": "puan 4 < 7; kesin ret: spor dalı doğrulanamadı"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -283760,9 +283940,6 @@
     "once": {
      "url": "/images/haber-gorsel/41e2720bf9eebc98.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Uçuş haberini genel olarak destekliyor ancak görseldeki şehir Antalya veya Cidde olmadığından puanı sınırlı tutuldu.",
      "gorunen": "Şehir ve nehir üzerinde alçaktan uçan yolcu uçağı.",
@@ -283795,22 +283972,12 @@
       "tren",
       "vapur"
      ],
-     "sorgular_en": [
-      "commercial airplane taking off",
-      "airplane at airport terminal"
-     ],
-     "sorgular_tr": [
-      "Corendon Airlines",
-      "Antalya Havalimanı",
-      "uçak kalkış"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "12b6b1c5ed0c7e00",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g9207eff51c12746a13ed6950001047162187725c6bc8b10b45c0c3d87f1e2a2a0db8003d38ef085aed30837ddc5a35972e64d84ca2b86c64af2e59ee8c23a1aa_640.jpg",
@@ -283818,7 +283985,6 @@
      },
      {
       "id": "c9890155051d71d4",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g186ec51dbf417234e69e3976ef688e94c68266f3fa99159b5ca86754b09f5ab329f54363780b4768a5bb36a9e1aaf5594e2f19d4d906364e04d7f69dd33f2557_640.jpg",
@@ -283826,7 +283992,6 @@
      },
      {
       "id": "92a6844606ad4eda",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g73f4f3d501b0d5b0308f4459c620937da1000c5ba3ab550ea2b0543645ebe98a71eed5c29c35911d4a5a210b8fcd0fafbb0db519389b3784045afc9ce46126d4_640.jpg",
@@ -283834,7 +283999,6 @@
      },
      {
       "id": "31b2dffc04918457",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g798ed74452cf77987d0766de0aa9f5eb7d328b34219dd846f2b2052bb95cf6749e03906870984be60e48f5b0c2a8723111befe1fa291f503f094201ba9e18c74_640.jpg",
@@ -283842,7 +284006,6 @@
      },
      {
       "id": "084964c2aa1bc3cb",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g3421ff8d9a7983d12cb5a58ce18974379e3f0871d7bb7a08107031f67a54a1a934b25f8db674f832f35cf5a916b833e1979df5abad0a64d7af76c31747ea89a2_640.jpg",
@@ -283850,7 +284013,6 @@
      },
      {
       "id": "b9f7bd03fdb65ef3",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gce7f2ecb407ceace3dab67d59a76ceecd621216732bebc7243bd7b87b4206663fa6613c05e5269a9bce29da5adeceb512826858cb9d00e9ad7302728779cbfb5_640.jpg",
@@ -283858,7 +284020,6 @@
      },
      {
       "id": "bf455522da840601",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gac5b774d710b96cea22dd267bf02e865c77f00b385465a6f74218701f148a873a41d05d2d398c01d3945d9a9b12d36c6cd85d28864307846a9b834920b60bf40_640.jpg",
@@ -283866,7 +284027,6 @@
      },
      {
       "id": "e7a60333ef062b81",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g0a40ce77853f517e32a8a4392d00b0fbc2edbf00c6cdac7bb902dd06b491c15df67bf5a5764ed195dd867a4c861fb8ff543ad0e71387bb39bbfae0928f65882d_640.jpg",
@@ -283874,7 +284034,6 @@
      },
      {
       "id": "40c1673250f6e161",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g470c3635a3c2120e37f76bee78efdfb3f46b91c9b442f81f7a6586b4337b05229cf9b95b4f2d21b360f56d34fdff6d54266b5da86b032ad1c7b7ab5cc65e411c_640.jpg",
@@ -283882,7 +284041,6 @@
      },
      {
       "id": "5e7085a9e61c4c66",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g3e4f0c7e948058c282ead02fe6f91185406d96525e31be74241b0a13fd57d6357e6b52c1d1e427f3570ac7d7bf4c6998bae614fc8d21fccbb8e71c83ad1d34d5_640.jpg",
@@ -283890,7 +284048,6 @@
      },
      {
       "id": "7baa408bb3967081",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gcd84e26de0f35f2a5f23ee110d5476a11d91c2a09d66cfc378da7bc13132739e2cbec2306e01f1a54c96158d0259fc243a3479eaa2cfe7a5225e3d098e0fc2ef_640.jpg",
@@ -283898,24 +284055,16 @@
      },
      {
       "id": "89e9869e0c0c2c3f",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g54a3e4742f4941a7b15f1ab1b8a0e4e284420346a59b9565bf1a6d2182d7bddf1397d9c4f5058a6287d239241f434ca00f0fcd2b24e8c37d3135ed33085a25bc_640.jpg",
       "neden": "bu haber için önceki denemede reddedildi"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)",
-     "Commons 'Antalya': 11 dosya izin filtresinde elendi",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "41e2720bf9eebc98",
      "yerel_url": "/images/haber-gorsel/41e2720bf9eebc98.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Uçuş haberini doğrudan destekleyen net bir yolcu uçağı görseli.",
      "gorunen": "Şehir üzerinde alçalan yolcu uçağı",
@@ -283959,17 +284108,17 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-25T23:06:50+03:00",
+  "guncelleme": "2026-12-26T02:06:57+03:00",
   "islenen": 2379,
   "toplu_grup": 420,
-  "tek_tek_grup": 1957,
-  "degisiklik_yok": 2,
-  "gorsel_yenilenen": 822,
+  "tek_tek_grup": 1958,
+  "degisiklik_yok": 1,
+  "gorsel_yenilenen": 823,
   "yayindan_kaldirilacak": 1060,
   "gorsel_korunan": 495,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 2,
+  "bekleyen": 1,
   "uygulanan": 1
  }
 }
