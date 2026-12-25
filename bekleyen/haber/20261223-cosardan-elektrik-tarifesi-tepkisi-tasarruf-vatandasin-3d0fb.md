@@ -43,7 +43,7 @@ kaynak_url: https://www.antalyagundem.com.tr/yeni-parti-antalya-milletvekili-kri
 bekleme:
   ilk: '2026-12-23T11:39:52+03:00'
   deneme: 2
-  sonraki: '2026-12-25T01:19:14+03:00'
+  sonraki: '2026-12-25T05:18:51+03:00'
   brief:
     ana_konu: Elektrik tarifesi düzenlemesi ve fatura artışları hakkında açıklama
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - elektrik faturası
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798014120
 ---
 Yeni Parti Antalya Milletvekili Aliye Coşar, Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar'ın yanıtlaması istemiyle Meclise soru önergesi sundu. Coşar, 1 Ocak 2027 tarihinden itibaren geçerli olacak elektrik tarifesi düzenlemesinin ekonomik sıkıntılarla boğuşan vatandaşların fatura yükünü daha da artıracağını vurguladı. Devlet destekli tarifeden yararlanma sınırının yüzde 25 oranında düşürüldüğünü hatırlatan milletvekili, bu kararın hangi bilimsel verilere dayanarak alındığının açıklanmasını talep etti.
