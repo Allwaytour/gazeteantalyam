@@ -277900,7 +277900,7 @@
   },
   "20261223-alanyada-tir-dorsesinde-cikan-yangin-korkuttu-5e095.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T06:34:13+03:00",
+   "tarih": "2026-12-25T09:34:38+03:00",
    "baslik": "Alanya'da tır dorsesinde çıkan yangın korkuttu",
    "durum": "bekliyor",
    "metin": {},
@@ -277917,14 +277917,14 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 3,
-     "gerekce": "Haber Alanya'daki bir tır yangınıyla ilgiliyken, görselde yabancı itfaiye/kaza ekipleri yer almakta olup yerel olayla uyuşmamaktadır.",
-     "gorunen": "Otoyolda tırın dorsesini köpükle söndüren yabancı üniformalı itfaiye ekipleri.",
+     "puan": 4,
+     "gerekce": "Tır yangını haberini temsil eden genel bir görseldir ancak yabancı itfaiye üniformaları içermektedir.",
+     "gorunen": "Otoyol kenarında tırın dorsesini köpükle söndüren yabancı itfaiye ekipleri ve merdivenli araç.",
      "ihlaller": [
       "yabanci_polis"
      ],
      "taninir_yuz": false,
-     "neden": "puan 3 < 7; kesin ret: yabanci_polis"
+     "neden": "puan 4 < 7; kesin ret: yabanci_polis"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -278731,7 +278731,7 @@
   },
   "20261224-motosiklet-surucusunun-olumune-neden-olan-saniga-2-yil-6-ay-aa1d8.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T06:34:13+03:00",
+   "tarih": "2026-12-25T09:34:38+03:00",
    "baslik": "Motosiklet sürücüsünün ölümüne neden olan sanığa 2 yıl 6 ay hapis",
    "durum": "bekliyor",
    "metin": {},
@@ -278749,8 +278749,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
-     "gerekce": "Özel bir davanın duruşmasını değil, genel bir adalet ve mahkeme temasını temsil eden temsilî bir görsel kullanılmıştır.",
-     "gorunen": "Mahkeme salonunda duruşma masası üzerinde duran adalet terazisi.",
+     "gerekce": "Haberde geçen dava ve hapis cezası kararını sembolize eden genel bir mahkeme ve terazi stok görselidir.",
+     "gorunen": "Ahşap bir masa üzerinde adalet terazisi ve arka planda mahkeme salonu oturma düzeni.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 4 < 7"
@@ -278972,7 +278972,7 @@
   },
   "20261224-alanyada-terk-edilmis-araclarin-kaldirilmasi-icin-toplanti-62818.md": {
    "surum": "t2",
-   "tarih": "2026-12-25T06:34:13+03:00",
+   "tarih": "2026-12-25T09:34:38+03:00",
    "baslik": "Alanya'da terk edilmiş araçların kaldırılması için toplantı yapıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -278990,11 +278990,11 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Haberdeki atıl araç konusunu genel olarak yansıtır ancak Alanya'daki spesifik olayı göstermeyen temsilî bir hurda araç görselidir.",
-     "gorunen": "Ormanlık alanda bitki örtüsüyle kaplanmış, terk edilmiş ve paslanmış eski model bir otomobil.",
+     "gerekce": "Terk edilmiş araç haberini dolaylı olarak yansıtmakla birlikte, stok bir görseldir ve Alanya'daki özel durumu yansıtmaz.",
+     "gorunen": "Ormanlık alanda terk edilmiş, paslanmış ve bitkilerle kaplanmış klasik bir otomobil.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7; güncel haberde eski/arşiv fotoğrafı"
+     "neden": "puan 5 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -279740,9 +279740,6 @@
     "once": {
      "url": "/images/haber-gorsel/8adaf93e7c80cc5d.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Transfer haberinde kulüpleri veya futbolcuları doğrudan göstermez, yalnızca kategori düzeyinde genel bir futbol sahası sunar.",
      "gorunen": "Çim sahada köşe bayrağı ve futbol sahası çizgileri.",
@@ -279770,21 +279767,12 @@
       "basketbol maçı",
       "tenis kortu"
      ],
-     "sorgular_en": [
-      "football transfer negotiation",
-      "soccer players on pitch"
-     ],
-     "sorgular_tr": [
-      "futbol sahası",
-      "futbol maçı"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "02d0a36cf8b15445",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ga0673be79ac5ba88b77ef4fd66669c467cfb20d8e8b29b824a11be8ff76ffece43794497b69bce411848fec20b261eb8bf53edebd9dd87c73e73bea9062fcc3e_640.jpg",
@@ -279792,7 +279780,6 @@
      },
      {
       "id": "a1019a08867dd2a2",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g125e705e8bca5f6b56f2254a19ce803e517a950eae1790d851eeaa59218bef8f7e687e4cbfc06d14f127b37adf7354dc_640.jpg",
@@ -279800,7 +279787,6 @@
      },
      {
       "id": "fe52796c1a81b5e9",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gf048f7ba79deb0ccd426f7d826e13909f95246f07e1c2a8e2937f587a359e735f2c2858fdf4141d2ce527ad30b0f276a174cee9643510dbc989db7bd108059ce_640.jpg",
@@ -279808,7 +279794,6 @@
      },
      {
       "id": "4f6113750b60c0d6",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gdc41c2e767211ec766752ce4cfef0ebcf903e86057b14519a27361a273908f84e29b82f505c00d5ac3fea055bd63289e04856c052ad911b40af6d0e2a1b65033_640.jpg",
@@ -279816,7 +279801,6 @@
      },
      {
       "id": "4d199707537267b7",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gca56ebc23afda77c906246bbcd6f2d8d62876797e3c3deb97a09b58de36336e5897179447ac3e9f343bb90e91e1fcc7878ed8920d0400e78b12731d7fcc23e52_640.jpg",
@@ -279824,7 +279808,6 @@
      },
      {
       "id": "830dd293f12a2aa5",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g751a5f561cee8e15e62c1f93dc74d6d7005b63e1e1c6f2c431d813ac4a76d4087d48d1c501a8ed3ddeac2e28b9413802c3eba448e2ae7c58fcc2cafabe82a042_640.jpg",
@@ -279832,7 +279815,6 @@
      },
      {
       "id": "863aaabaf6ac615e",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g7c13cb873fddf898186cc3f89334445ab7f5cb6431327c6fbaba1e666759b8ddfaf5c121de18579b6b0b0b20be905aac2628759cbc5f43f6d2cde3b4296a3b9f_640.jpg",
@@ -279840,7 +279822,6 @@
      },
      {
       "id": "f457459fc5fadd2f",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g0e45f7d09e40eead077ba659c232af15acdf9ccda552cc7a8d091f47beb5fbc4040153dd0604de622d12af4e344ef728_640.jpg",
@@ -279848,7 +279829,6 @@
      },
      {
       "id": "998fba5d109caf26",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gbf1e1953c85c2c6209c65e5cbdb4b4dab5736bea49dfe98be8737f9a93574fc1a609544fec4071101631b598909d4a9774ef6b6686db648ffa92ed632737c676_640.jpg",
@@ -279856,7 +279836,6 @@
      },
      {
       "id": "b738edef7afac053",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ge8dd02a529d38474a90d21b020814cc3019305d4570cb8ab0bdffe86c735a1a61a0a06b17ae835faae619118d6b99a39_640.jpg",
@@ -279864,7 +279843,6 @@
      },
      {
       "id": "3e4075b32c690b02",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g485504718cccc15da6cadb1df726d4c0e8505cfa2bead61ebed4d9def8d915a6b29962ce6137c0f583a0f41323cb1ef39c47fce617f9342676e7c609e6a1d957_640.jpg",
@@ -279872,16 +279850,11 @@
      },
      {
       "id": "af69989a85b550a7",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g95be19e995773f6ef9fc9efc943b80ca0839186bc5f0915cf92a638d90f9faeab09d177c2c8394dd764e054de09d2c379c90417206f0a22fd05c6df8956304bf_640.jpg",
       "neden": "aynı görsel son 60 günde kullanıldı (20261208-antalyasporlu-oyuncunun-da-adi-)"
      }
-    ],
-    "notlar": [
-     "Commons 'futbol sahası': 12 dosya izin filtresinde elendi",
-     "Commons 'futbol maçı': 13 dosya izin filtresinde elendi"
     ],
     "karar": "kaldir",
     "sonuc": "eşiği (7) geçen uygun görsel yok"
@@ -280833,9 +280806,6 @@
     "once": {
      "url": "/images/haber-gorsel/7b70d16aaa494b8d.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Şirketin kış uçuşları haberi için ilgili havayoluna ait uçağın uçuş halindeki görseli konuyu başarıyla desteklemektedir.",
      "gorunen": "Bulutlu gökyüzünde uçuş anındaki SunExpress uçağı.",
@@ -280851,7 +280821,7 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-25T06:35:33+03:00",
+  "guncelleme": "2026-12-25T09:35:38+03:00",
   "islenen": 2354,
   "toplu_grup": 412,
   "tek_tek_grup": 1939,
