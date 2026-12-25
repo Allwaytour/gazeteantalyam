@@ -42,7 +42,7 @@ kaynak_url: https://www.sondakika.com/guncel/haber-antalya-da-minibus-kanala-dus
 bekleme:
   ilk: '2026-12-23T22:39:08+03:00'
   deneme: 0
-  sonraki: '2026-12-26T00:51:43+03:00'
+  sonraki: '2026-12-26T01:51:29+03:00'
   brief:
     ana_konu: Alkollü sürücünün minibüsle kanala düşmesi
     olmasi_gereken:
