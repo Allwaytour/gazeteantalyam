@@ -282658,7 +282658,7 @@
   },
   "20261225-antalyasporda-bunyamin-balci-transferi-icin-gorusmeler-9a076.md": {
    "surum": "t2",
-   "tarih": "2026-12-26T13:34:15+03:00",
+   "tarih": "2026-12-26T15:37:59+03:00",
    "baslik": "Antalyaspor'da Bünyamin Balcı transferi için görüşmeler sürüyor",
    "durum": "bekliyor",
    "metin": {},
@@ -282676,7 +282676,7 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Transfer görüşmesi haberini somut olarak göstermeyen, genel bir futbol sahası detay görseli.",
+     "gerekce": "Transfer görüşmesi haberi için genel futbol sahası kullanılmış, futbolcu veya kulüplerle doğrudan bağı yok.",
      "gorunen": "Çim sahada köşe bayrağı ve futbol topu",
      "ihlaller": [],
      "taninir_yuz": false,
@@ -284427,7 +284427,7 @@
   },
   "20261226-corendon-airlinesin-antalya-cidde-seferleri-14-ocakta-36dc0.md": {
    "surum": "t2",
-   "tarih": "2026-12-26T13:34:14+03:00",
+   "tarih": "2026-12-26T15:37:57+03:00",
    "baslik": "Corendon Airlines'ın Antalya-Cidde seferleri 14 Ocak'ta başlıyor",
    "durum": "bekliyor",
    "metin": {},
@@ -284445,21 +284445,206 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
-     "gerekce": "Uçuş haberini temsil eden genel bir uçak görseli, kategori ile uyumlu ancak spesifik bir olay belgesi değil.",
-     "gorunen": "Bulutların arasında uçan bir yolcu uçağı",
+     "gerekce": "Uçuş haberini genel olarak temsil eden stok havada uçak görseli, özel bir seferi veya havayolunu doğrulamıyor.",
+     "gorunen": "Bulutlu gökyüzünde uçmakta olan bir yolcu uçağı",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 6 < 7"
+    },
+    "brief": {
+     "ana_konu": "Corendon Airlines, 14 Ocak 2027'de Antalya'dan Cidde'ye tarifeli uçuşlara başlıyor.",
+     "olmasi_gereken": [
+      "uçak",
+      "havalimanı",
+      "Corendon Airlines uçağı"
+     ],
+     "varliklar": [
+      {
+       "ad": "Corendon Airlines",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Antalya",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Cidde",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Atılay Batu",
+       "tur": "kisi"
+      }
+     ],
+     "kacinilacaklar": [
+      "eski tip pervaneli uçak",
+      "farklı havayolu şirketleri"
+     ],
+     "sorgular_en": [
+      "Corendon Airlines airplane",
+      "commercial airplane airport"
+     ],
+     "sorgular_tr": [
+      "Corendon Airlines uçak",
+      "Antalya Havalimanı uçak"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "89e9869e0c0c2c3f",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g6fbbeda134866e85c45521062f7e03c8715752904c8edf8691a8951ff3da7c8a0e2046f7201999e4633ff407ea72d109c6838a8e7a77c3e925cc13002998ffe1_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "92a6844606ad4eda",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g58fc856946e4fb57fd65b0e9761380d936728912a8aefeec965a61c8fbd3141bf51cd25892a0e4dfb9e4d3b57314747b17fc31959594800b3a53d9dd77e2d5f8_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261123-antalya-havalimaninda-cop31-iki)"
+     },
+     {
+      "id": "faa863f6f091d82a",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gb3540e6064ee64d31f3cdbe4e4b0883a418197c65dddc4c68e260b7a75339daf9e5eb85f2e11156ae95f553f01a1f48fd1cc49214b03fbee472b245ee13b2511_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "5e7085a9e61c4c66",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g7e8554b2da1d7649d984f3d802e29127b6017ea1da715243b9f7678eaf96cacdc1f911551ae318d64fc2a39eaa1453e8bd61eb9ef8e3885f9ca8b3a7315e65b3_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261205-avrupa-hava-trafiginde-istanbul)"
+     },
+     {
+      "id": "9af9753004604821",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g98acf3fc756bc96cce5c56bbecf639ba1018bb8e0457a2b9ec9a1b240539f26a9d4fbebca06491c34485f8f6db24de91e4e17662836ab1fd3dace2f2696c1e13_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "084964c2aa1bc3cb",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g51077f25ab4732ca26498d9def83a45c6efd4a3974d1f0b56e7f1037ed58e90b4e8d613b87a05944c0c192fc92bbffd285ffc14cf09d4e4ead3055eec2847e8a_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261205-istanbul-kahire-seferini-yapan-)"
+     },
+     {
+      "id": "41e2720bf9eebc98",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g9a179c6f234bc83f277f0c3b34ce3b4dfb6b540f899524ecb75a0208babdbd831b61c83a75e82e83d5faf25d3d65a000bcb55a620ba60c051c957e7bbcda6ed8_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261225-antalya-ile-cidde-arasinda-dire)"
+     },
+     {
+      "id": "40c1673250f6e161",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g8aaaef3827faa5369f17b759545f3fc23c39cd9ab6c93713a8d74a7a8e4a8157d3d18d839b90f78b91aacb602246832ce92edfa0707100a6a69740fd907ad2ed_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261201-altsodan-gazipasa-alanya-havali)"
+     },
+     {
+      "id": "31b2dffc04918457",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gc80c3cac7acaec4bab79a637b277657ba1ce2576fd7f8316b78d312bd0585c51f1519a31e52a2cdc0c223dbf8a055d8ddfa78d1cdf7621909f49360d871a8808_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261214-hull-cityden-antalyaya-turizm-a)"
+     },
+     {
+      "id": "e7a60333ef062b81",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gd01d4d0ae1a2e275ab9e984afe6b24d16d4f35eef772ec27cfd14865d588ac37539ce17a412a5ec0a65320be106537ff7b83b8d6320b7397d6690ef13d29f880_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261108-iran-airtour-20-yil-sonra-antal)"
+     },
+     {
+      "id": "e726b2937768ed82",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g9fc40a9b699b17179c974811c116d2366b8887362df97b8db52d83a7613cad5e3da68d02be7186af23f325ab977daa8b_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "bf455522da840601",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ga43883b3ce7fbcdb825098380f04db9919f945207d39928778b5d6eeb0b215c9192c1be1e42d4cb672eae50f37eef958eaf80222f0a35ee050e54c0557cad5d5_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "commons arama hatası (ValueError)",
+     "Commons 'Antalya': 11 dosya izin filtresinde elendi",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "ac5935147f291ee5",
+     "yerel_url": "/images/haber-gorsel/ac5935147f291ee5.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Havalimanı ve uçak unsurlarını açıkça gösterdiği için habere uygundur.",
+     "gorunen": "Pistte kalkış hazırlığı yapan yolcu uçağı",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g927f13d9304229ece01448a84090605de7128b204329ed378b5c22817f5c9c8b5dca671c21b76c0d97caf00be0757de2b4686f505eee87be4946f4034553cc86_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/ac5935147f291ee5.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Pistte kalkış hazırlığı yapan yolcu uçağı",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Havalimanı ve uçak unsurlarını açıkça gösterdiği için habere uygundur.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "cd735e0d5a3a",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Havalimanı ve uçak unsurlarını açıkça gösterdiği için habere uygundur.",
+      "tarih": "2026-12-26T15:38:23+03:00"
+     },
+     "kimlik": "ac5935147f291ee5",
+     "phash": "b6c15c36e9857629",
+     "konum": "50% 55%"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   },
   "20261226-antalyasporda-dogukan-ozkan-sozlesmesini-tek-tarafli-9b4e7.md": {
    "surum": "t2",
-   "tarih": "2026-12-26T13:34:15+03:00",
+   "tarih": "2026-12-26T15:37:58+03:00",
    "baslik": "Antalyaspor'da Doğukan Özkan sözleşmesini tek taraflı feshetti",
    "durum": "bekliyor",
    "metin": {},
@@ -284477,8 +284662,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Futbol haberi için genel bir futbol topu ve kale ağı görseli kullanılmış, doğrudan sözleşme feshini göstermiyor.",
-     "gorunen": "Futbol kalesi ve ağlarına yaslanmış bir futbol topu",
+     "gerekce": "Futbolcu sözleşme feshi haberi için genel bir futbol karesi kullanılmış; futbolcunun kendisi veya kulüp unsuru yok.",
+     "gorunen": "Futbol kalesinin ağlarındaki futbol topu",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
@@ -284520,7 +284705,7 @@
   },
   "20261226-52-orduspor-fk-ikinci-yari-hazirliklari-icin-antalyada-kampa-57444.md": {
    "surum": "t2",
-   "tarih": "2026-12-26T13:34:15+03:00",
+   "tarih": "2026-12-26T15:37:59+03:00",
    "baslik": "52 Orduspor FK ikinci yarı hazırlıkları için Antalya'da kampa girdi",
    "durum": "bekliyor",
    "metin": {},
@@ -284538,8 +284723,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Kamp ve takım hazırlığı haberi için genel bir futbol sahası detay görseli, kategori düzeyinde ilişkili.",
-     "gorunen": "Yukarıdan çekilmiş yeşil çim saha ve köşe bayrağı",
+     "gerekce": "Kamp haberini kategori düzeyinde temsil eden genel çim saha görseli, takımı veya Antalya'yı göstermiyor.",
+     "gorunen": "Çim saha ve köşe bayrağı",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7; kesin ret: spor dalı doğrulanamadı"
@@ -284549,20 +284734,266 @@
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
+  },
+  "20261226-antalyada-24-saatte-hazirlanan-yilbasi-gecesi-hirsizi-oyunu-a3014.md": {
+   "surum": "t2",
+   "tarih": "2026-12-26T15:37:59+03:00",
+   "baslik": "Antalya'da 24 saatte hazırlanan Yılbaşı Gecesi Hırsızı oyunu sahnelendi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/f391d68bab285642.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 10,
+     "gerekce": "Haberde adı geçen tiyatro oyununun sahnesinden gerçek oyuncuların yer aldığı birebir ve doğru görsel.",
+     "gorunen": "Tiyatro sahnesinde kostümlü kadın ve erkek oyuncular",
+     "ihlaller": [],
+     "taninir_yuz": true
+    },
+    "karar": "korundu",
+    "alt_sonra": "Tiyatro sahnesinde kostümlü kadın ve erkek oyuncular"
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "kişi fotoğrafı"
+   ]
+  },
+  "20261226-alanyada-plakasini-bandana-ile-gizleyip-makas-atan-6a2f3.md": {
+   "surum": "t2",
+   "tarih": "2026-12-26T15:37:59+03:00",
+   "baslik": "Alanya'da plakasını bandana ile gizleyip makas atan motosikletli kaza yaptı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/c159aa3c5ab9d6f9.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Motosiklet kazası haberini yansıtıyor ancak olay yeri Alanya İncekum Değil, genel kaza temsilcisi.",
+     "gorunen": "Kaza yapmış otomobil ve devrilmiş mavi motosiklet",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 6 < 7"
+    },
+    "brief": {
+     "ana_konu": "Alanya'da plakasını bandana ile gizleyip tehlikeli hareketler yapan motosikletli kaza yaptı.",
+     "olmasi_gereken": [
+      "motosiklet",
+      "kaza yeri",
+      "karayolu"
+     ],
+     "varliklar": [
+      {
+       "ad": "Alanya",
+       "tur": "mekan"
+      },
+      {
+       "ad": "İncekum Mahallesi",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Avsallar Mahallesi",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "yaralı insan",
+      "kan",
+      "şiddet içeren detaylar"
+     ],
+     "sorgular_en": [
+      "motorcycle accident road",
+      "motorcycle on highway"
+     ],
+     "sorgular_tr": [
+      "motosiklet kazası",
+      "Alanya karayolu motosiklet"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "b9e6e720736d95af",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g03775d27496a4830586eae42fe585d5cb5623f280f1ae30667e45ae23a9ef5ce0df0933b94bcb4cb8abd6985785ac808cab429dfaf0e39562a1e4b27c5c776be_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261214-manavgattaki-kavsak-kazasinda-k)"
+     },
+     {
+      "id": "810da0ec18982b76",
+      "kaynak": "commons",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Parasailers_in_Alanya%2C_T%C3%BCrkiye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261115-alanyada-kasim-ayinda-yaz-manza)"
+     },
+     {
+      "id": "d82ed22c4d4f0669",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gff315975c132862c767a75eb3fbd1b3cec0a836aac1ee52c8550043e565f88217d9ddab605f9ff0df2aee6488aec0a3fb1299aed93a672a51c70baee688266a6_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "b9b4145ec842f7d1",
+      "kaynak": "commons",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/View_from_Alanya_Teleferik_%28Cable_Car%29%2C_Alanya%2C_T%C3%BCrkiye%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261031-alanyada-geleneksel-pisi-bulusm)"
+     },
+     {
+      "id": "6f4ace4c23816e20",
+      "kaynak": "commons",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Red_Tower_%28Foreground%29%2C_Alanya_Castle_%28Background%29%2C_Alanya%2C_T%C3%BCrkiye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261105-alanya-turizminin-gelecegi-icin)"
+     },
+     {
+      "id": "cf3cb6e2d97cd4cd",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g51a1d5b75872b52a986eff3a0c51d1d111ba8e6a036ac0f1c6eb294ef545e426882f730abfb324e0db79af9126ce2c9193cb4e424503ca77fc46e95dba9c3662_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "111481799aac4ab9",
+      "kaynak": "commons",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Pirate-Themed_Tour_Ships_in_Alanya%2C_T%C3%BCrkiye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261108-alanya-turizminde-finlandiya-pa)"
+     },
+     {
+      "id": "b05e53dba37f3daf",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g2da871436243fe80ef96207805303eedf06a364815a0a56f16e3981aa74243896ee8cc57a98290802c34c4ab116fee8d03dee3fd49df95d72383ca100ad970a8_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261201-antalya-alanya-otoyolu-projesin)"
+     },
+     {
+      "id": "d13f82db40ca393a",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gfc46343694e790b8412898bca9d830dbcf15354dc3ed71a42a0b3d54255487fe545eb995d51d5bfc34c34872abf37692b8f69f2433df951b6210c02175e1eb21_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "dcd30538d41db905",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g089188031da6a91bbe6f49a740f3a70dd68c7f45606516a30c783512e0b2025f08ab806ad67de93876f2d0bfe7fe07ad_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "f0e21a2648a34ec5",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g6e15625a546730609be23712ddd6988caeaa81470e7d9ac08ab668eaf051cf9f7a4ea092c8fb538e6030dff4725720155dad72a2defe2b0c381e3e3345c76c96_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "9b92bb71e2aea8bb",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gc5b3e76ea17e529b75b00b64d3fde71c39c4da67ee82fab821d7199acc7990ddccfc142e062d73d002d6db37fd893477b90de1adab141a3e43f97142f5b29bf6_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261113-antalyada-d-400-karayolundaki-d)"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Alanya': 5 dosya izin filtresinde elendi",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "c159aa3c5ab9d6f9",
+     "yerel_url": "/images/haber-gorsel/c159aa3c5ab9d6f9.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Motosiklet kazasını ve hasarlı aracı net bir şekilde gösteriyor, habere uygun.",
+     "gorunen": "Asfaltta kaza yapmış mavi renkli bir motosiklet ve arkasındaki hasarlı araç",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/ga6b28f1dd597a7bf8a435c4d5ebd0396243b6a4799c914f697dd0999eeb223bb6e686fe8b41e449a24400bdbdf8f60769036511d5ef74ec4b41e48a241fe0a5b_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/c159aa3c5ab9d6f9.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Asfaltta kaza yapmış mavi renkli bir motosiklet ve arkasındaki hasarlı araç",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Motosiklet kazasını ve hasarlı aracı net bir şekilde gösteriyor, habere uygun.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "3b4ed8b9ca3e",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Motosiklet kazasını ve hasarlı aracı net bir şekilde gösteriyor, habere uygun.",
+      "tarih": "2026-12-26T15:38:57+03:00"
+     },
+     "kimlik": "c159aa3c5ab9d6f9",
+     "phash": "9295a752b6ba52c5",
+     "konum": "50% 50%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-26T13:35:09+03:00",
-  "islenen": 2385,
+  "guncelleme": "2026-12-26T15:39:25+03:00",
+  "islenen": 2387,
   "toplu_grup": 421,
-  "tek_tek_grup": 1960,
-  "degisiklik_yok": 4,
-  "gorsel_yenilenen": 825,
+  "tek_tek_grup": 1963,
+  "degisiklik_yok": 3,
+  "gorsel_yenilenen": 827,
   "yayindan_kaldirilacak": 1060,
-  "gorsel_korunan": 496,
+  "gorsel_korunan": 497,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 4,
+  "bekleyen": 3,
   "uygulanan": 1
  }
 }
