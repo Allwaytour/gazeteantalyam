@@ -282658,7 +282658,7 @@
   },
   "20261225-antalyasporda-bunyamin-balci-transferi-icin-gorusmeler-9a076.md": {
    "surum": "t2",
-   "tarih": "2026-12-26T04:41:23+03:00",
+   "tarih": "2026-12-26T07:36:55+03:00",
    "baslik": "Antalyaspor'da Bünyamin Balcı transferi için görüşmeler sürüyor",
    "durum": "bekliyor",
    "metin": {},
@@ -282676,8 +282676,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
-     "gerekce": "Görsel yalnızca genel futbol kategorisiyle ilişkilidir; futbolcu Bünyamin Balcı'yı veya transfer görüşmelerini yansıtmamaktadır.",
-     "gorunen": "Çim saha üzerinde köşe bayrağı ve futbol topu",
+     "gerekce": "Fotoğraf futbol ile ilgili genel bir görseldir; Antalyaspor, Samsunspor veya Bünyamin Balcı ile doğrudan bir ilişkisi yoktur.",
+     "gorunen": "Çim sahada köşe bayrağı ve futbol topu",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 4 < 7; kesin ret: spor dalı doğrulanamadı"
@@ -284075,15 +284075,226 @@
    "grup_nedeni": [
     "görsel değişiyor"
    ]
+  },
+  "20261224-iatadan-powerbank-yasagi-1-ocak-2027de-basliyor-aaee4.md": {
+   "surum": "t2",
+   "tarih": "2026-12-26T07:36:59+03:00",
+   "baslik": "Iata'dan powerbank yasağı: 1 Ocak 2027'de başlıyor",
+   "durum": "bekliyor",
+   "metin": {
+    "title": {
+     "once": "Iata'dan powerbank yasağı: 1 Ocak 2027'de başlıyor",
+     "sonra": "IATA'dan powerbank yasağı: 1 Ocak 2027'de başlıyor"
+    }
+   },
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [
+    "baslik: Iata → IATA"
+   ],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/5b8b06a899bd0a3d.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Görsel powerbank konusunu somut olarak gösteriyor ancak IATA yasağı veya uçuş güvenliğiyle doğrudan bir bağlantısı bulunmuyor.",
+     "gorunen": "Masada bir akıllı telefon ve ona bağlı mavi taşınabilir şarj cihazı (powerbank)",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Iata, 1 Ocak 2027'den itibaren 100 Wh kapasiteyi aşan powerbank'lerin uçaklara alınmayacağını duyurdu.",
+     "olmasi_gereken": [
+      "powerbank",
+      "taşınabilir şarj cihazı",
+      "uçak kabini"
+     ],
+     "varliklar": [
+      {
+       "ad": "Uluslararası Havayolu Taşımacılığı Birliği",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "araba aküsü",
+      "bozuk pil"
+     ],
+     "sorgular_en": [
+      "power bank portable charger",
+      "airplane passenger cabin"
+     ],
+     "sorgular_tr": [
+      "taşınabilir şarj cihazı powerbank",
+      "uçak yolcusu kabin"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "caf9168618589fdc",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g1591df774bd7c014ea8dcff7279d9dcf50766682fe1f64e611903204e92f4782361e5e8b0a5f369e2642dad9934efa21_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "158abda17f356137",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g47427f2224582a98f72122d53492d07e63dc19f9a38743dd679b1d1d307953a193c39ab78c7999c83d692b2c4c7787e8_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "16ab51337f3f660c",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g3fcb469d66b0990b541c9d82a88b93d5fce60c44f66bab1f907c898afb08aabda72fde8e857564f7935e9661cd70257b0f5a5a8e44ea5076701930cd71e06fab_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "6a06ac8866faabab",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Uçak ortamı ve teknolojik cihaz ilişkisi var ancak powerbank değil akıllı saat görünüyor.",
+      "url": "https://pixabay.com/get/gf45ac4c4f0599f907e8a19fde534a896721cd4898479c60bbbd953fa1f9be58d129cd95ad2588f9892769ddcbf8312d7c1622ccc230f02d7f581f1a6d3420888_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "abd9a22b423bd87a",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Powerbank gösterilse de üzerinde belirgin bir logo/yazı bulunuyor ve uçak ortamı yok.",
+      "url": "https://pixabay.com/get/g981e77eb47beb4a67c1a0fba981d5cc26d304ec28858afd34985f4409b73a4247d92b0f9abc82f8dc4429ce899bbf7ac_640.jpg",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "9af9753004604821",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Uçak içi detayları gösteriyor ancak genel bir kabin görüntüsü.",
+      "url": "https://pixabay.com/get/gb097155942ca85629d8eca69fc287e27fbed398717002958bf422b96e0b54624a83cb869d06e8c60ae148c33c4d0351fbb987b8b716b525a63e32f56ddfc9854_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "5b8b06a899bd0a3d",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Powerbank'i gösteriyor ancak uçak bağlantısı eksik.",
+      "url": "https://pixabay.com/get/gdbb5bafd18fe133e7441d87987605e736fb4ba99d3c13ce2c6ee9e342aaeb19f8051c166ef8176abf9c6c277a963a97b_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "4d6fc11c8a236b90",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Uçak seyahatini simgeliyor ancak powerbank yasağı haberi için dolaylı kalıyor.",
+      "url": "https://pixabay.com/get/gf96cfbcfb2a00344787153ecff8f02c25b7f76b0e7a936b76c0a03a5cf45f8116f910790c3e81d8d8fa2d7e00bc7a3f9afe7e09883b07a23db3139d57c12fdec_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "6e8483b9f6186d31",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Powerbank ve şarj cihazını net bir şekilde gösteriyor, haberle doğrudan ilgili.",
+      "url": "https://pixabay.com/get/gba0ba893179b41cb871958124c2512f26c7df5dc893c709654e449be47688b57ce523b56134e5f9402962a0c5d003752998cb6737285eaea1e0389ddf30adc7d_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "89e9869e0c0c2c3f",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Uçak kabinini ve yolcuları gösteriyor ancak ana konu olan powerbank doğrudan odak değil.",
+      "url": "https://pixabay.com/get/ga968a3c7f6b319f3abe37006198ca13c4a7534e8116bc7b47242e5de667e1fb6c6cd39edcfdd60ebf5b2b83ba3f15db84e989f2e572e57dd728fc4eda3502427_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "f8b0b5757182ee18",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Uçak kabinini net bir şekilde yansıtıyor, seyahat bağlamına uygun.",
+      "url": "https://pixabay.com/get/ga3f53ef94e19e7a452f5005c99201456d0baf592705c9cccb000ee20d4b3f7f864dfb85d5a8ec1c84803d794f62f12f7b10aea524f4844b76fd22f8987828f22_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "faa863f6f091d82a",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Uçak kabini atmosferini başarıyla yansıtıyor.",
+      "url": "https://pixabay.com/get/g25362f64009b8975b4b3d9e24359b5d75e470d7d20c84c3d6a45cf7ad71133ec877edc0a84ad6219c20ebeb238e91f56f9920f82e43aaad2daf925868075e9fc_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "685c75cd83f702ac",
+     "yerel_url": "/images/haber-gorsel/685c75cd83f702ac.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Powerbank ve taşınabilir şarj cihazlarını net olarak gösteriyor ancak uçak ortamı eksik.",
+     "gorunen": "Masa üzerinde powerbank, tablet ve sırt çantası",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g82f98821c5031075ca4302e15e4d1326f9c4e0411bb66066d9c6e61932ebc0595c0242c90c13301b7a4230f36dbc7f95df9347481abdffd426cc6e8966023cf5_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/685c75cd83f702ac.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Masa üzerinde powerbank, tablet ve sırt çantası",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Powerbank ve taşınabilir şarj cihazlarını net olarak gösteriyor ancak uçak ortamı eksik.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "7530916bbd09",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Powerbank ve taşınabilir şarj cihazlarını net olarak gösteriyor ancak uçak ortamı eksik.",
+      "tarih": "2026-12-26T07:37:33+03:00"
+     },
+     "kimlik": "685c75cd83f702ac",
+     "phash": "895f3a806b97cc72",
+     "konum": "50% 50%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-26T04:42:05+03:00",
-  "islenen": 2379,
+  "guncelleme": "2026-12-26T07:37:41+03:00",
+  "islenen": 2380,
   "toplu_grup": 420,
-  "tek_tek_grup": 1958,
+  "tek_tek_grup": 1959,
   "degisiklik_yok": 1,
-  "gorsel_yenilenen": 823,
+  "gorsel_yenilenen": 824,
   "yayindan_kaldirilacak": 1060,
   "gorsel_korunan": 495,
   "karantina_onerisi": 24,
