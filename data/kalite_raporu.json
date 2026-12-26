@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-16T19:22:32+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-16T19:52:33+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -6940,118 +6927,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-26T18:07:54+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-25T15:36:28+03:00",
-   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
-   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T15:36:28+03:00",
-   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
-   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T16:05:20+03:00",
-   "baslik": "Alanya Belediyesi iki mahallede 1.800 metrelik yolu asfaltladı",
-   "kaynak": "Alanya Belediyesi",
-   "kaynak_url": "https://www.alanya.bel.tr/haberler/alanya-belediyesi-iki-mahallede-1-800-metrelik-yolu-asfaltladi/128712",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261225-alanya-belediyesi-iki-mahallede-1-800-metrelik-yolu-487ae.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "e750f2ceddb02fc4",
-    "puan": 10,
-    "gerekce": "Haberin gerçek olay yerine ait özgün fotoğrafıdır, asfaltlama çalışmasını ve iş makinelerini net olarak göstermektedir.",
-    "gorunen": "Asfaltlanmış geniş cadde üzerinde kamyon ve iş makinesi çalışıyor",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-25T16:05:40+03:00",
-   "baslik": "Dokumapark'ta 'Bileşke II' karma resim sergisi açıldı",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/antalya-da-12-ressamin-eserleri-bileske-de/579893/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: baslik",
-     "kaynak karşılaştırması: kurum"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261225-dokumaparkta-bileske-ii-karma-resim-sergisi-acildi-dcec9.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-25T16:05:46+03:00",
-   "baslik": "Alanya'da yılbaşı öncesi grip ve Covid-19 uyarısı",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyada-yilbasi-oncesi-grip-ve-covid-19-uyarisi-salgin-var-mi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261225-alanyada-yilbasi-oncesi-grip-ve-covid-19-uyarisi-6ec9a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "cece3c631394dbef",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan aşı, maske ve tıbbi malzemeleri net bir şekilde yansıtıyor, okuru yanıltmıyor.",
-    "gorunen": "Mavi zemin üzerinde tıbbi maske, aşı şişeleri ve şırınga",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-25T16:06:10+03:00",
-   "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
-   "dosya": "20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T16:06:10+03:00",
-   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
-   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T16:06:10+03:00",
-   "baslik": "Gündoğmuş'ta mermer ocağına karşı 27 Aralık'ta buluşma çağrısı",
-   "dosya": "20261223-gundogmusta-mermer-ocagina-karsi-27-aralikta-bulusma-cagrisi-66ae8.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-25T16:06:10+03:00",
    "baslik": "Kemer'de 2027 yılbaşı panayırı programı belli oldu",
@@ -11300,6 +11191,93 @@
    "tarih": "2026-12-26T17:38:22+03:00",
    "baslik": "Btp Antalya heyetinden Birleşik Emekliler Sendikasına ziyaret",
    "dosya": "20261224-btp-antalya-heyetinden-birlesik-emekliler-sendikasina-4a8b6.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T18:08:15+03:00",
+   "baslik": "Antalyaspor'da mali kriz: 19 futbolcu kulübe ihtarname gönderdi",
+   "kaynak": "İşçi Haber",
+   "kaynak_url": "https://www.iscihaber.net/spor/60-yillik-tff-1-lig-ekibinde-kriz-ustune-kriz-cikti/294048",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: isim"
+    ],
+    "degisiklikler": [],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261226-antalyasporda-mali-kriz-19-futbolcu-kulube-ihtarname-21530.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-26T18:08:50+03:00",
+   "baslik": "Kripto para alacağı tartışmasında gasp iddiasını reddetti",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/gasp-ve-tehdit-iddialarina-yanit-asilsiz-suclamalarla-itibarim-zedeleniyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261226-kripto-para-alacagi-tartismasinda-gasp-iddiasini-reddetti-ffd0d.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-26T18:09:37+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T18:09:37+03:00",
+   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
+   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T18:09:37+03:00",
+   "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
+   "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
+   "deneme": 1,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "bekliyor (sonraki deneme 01:34)"
+  },
+  {
+   "tarih": "2026-12-26T18:09:37+03:00",
+   "baslik": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı",
+   "dosya": "20261224-alanyada-sahillere-denize-girmek-tehlikelidir-tabelalari-1cadf.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T18:09:37+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T18:09:37+03:00",
+   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
+   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
