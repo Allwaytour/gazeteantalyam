@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-16T23:53:00+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-17T00:23:25+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6946,115 +6933,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.33,
    "islenen": 11
+  },
+  {
+   "tarih": "2026-12-26T22:37:40+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-25T20:05:56+03:00",
-   "baslik": "Alanya'da Anavatan Partisi teşkilatı topluca istifa etti",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/anavatan-partisinde-sok-ayrilik-alanyada-kimseler-kalmadi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261225-alanyada-anavatan-partisi-teskilati-topluca-istifa-etti-71644.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-25T20:06:40+03:00",
-   "baslik": "Manavgat'ta yeni yıl pazarı hava koşulları nedeniyle ertelendi",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/manavgatta-yeni-yil-pazarina-hava-engeli-acilis-tarihi-degisti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "yeni özel ad"
-    ],
-    "degisiklikler": [
-     "baslik: Yeni → yeni",
-     "baslik: Yıl → yıl",
-     "baslik: Pazarı → pazarı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261225-manavgatta-yeni-yil-pazari-hava-kosullari-nedeniyle-e9c25.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-25T20:07:05+03:00",
-   "baslik": "Kepez Belediyespor kadın hentbol takımı Eskişehir'e konuk oluyor",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyali-hentbolcular-2026yi-eskisehirde-kapatiyor-36-gun-sonra-maca-cikiyorlar",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261225-kepez-belediyespor-kadin-hentbol-takimi-eskisehire-konuk-ce90b.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "1f45d96bd115cda7",
-    "puan": 8,
-    "gerekce": "Haberin oynanacağı salon ve hentbol kalesi net şekilde görülmektedir.",
-    "gorunen": "Kapalı spor salonu, hentbol kalesi ve zemin çizgileri",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-25T20:07:34+03:00",
-   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
-   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T20:07:34+03:00",
-   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
-   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T20:07:34+03:00",
-   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
-   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T20:07:34+03:00",
-   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
-   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T20:07:34+03:00",
-   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
-   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-25T20:07:34+03:00",
    "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
@@ -11268,6 +11162,93 @@
    "tarih": "2026-12-26T22:11:38+03:00",
    "baslik": "Antalya Müzesi inşaatında çalışmalar durdu ve açılış tarihi ertelendi",
    "dosya": "20261224-antalya-muzesi-insaatinda-calismalar-durdu-ve-acilis-tarihi-80594.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T22:37:59+03:00",
+   "baslik": "Antalya'da 19 ilçede yeni hizmet dönemi başlatacağız",
+   "kaynak": "Haber Antalya",
+   "kaynak_url": "https://www.haberantalya.com/busra-ozdemir-antalyada-yeni-bir-hizmet-donemi-baslatiyoruz/535614",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261226-antalyada-19-ilcede-yeni-hizmet-donemi-baslatacagiz-58ea7.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-26T22:39:27+03:00",
+   "baslik": "Yeşilyurtspor'un Antalya kampı 27 Aralık'ta başlayacak",
+   "kaynak": "Son Dakika",
+   "kaynak_url": "https://www.sondakika.com/spor/haber-yesilyurtspor-un-antalya-kampi-27-aralik-ta-20564311/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: tarih"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261226-yesilyurtsporun-antalya-kampi-27-aralikta-baslayacak-664e9.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-26T22:39:40+03:00",
+   "baslik": "Antalya'da kaçakçılık operasyonlarında 8 şüpheli tutuklandı",
+   "dosya": "20261224-antalyada-kacakcilik-operasyonlarinda-8-supheli-tutuklandi-5d7dc.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T22:39:40+03:00",
+   "baslik": "Antalya'da motosiklet kazasında ölen gencin davasında sanığa hapis cezası",
+   "dosya": "20261224-antalyada-motosiklet-kazasinda-olen-gencin-davasinda-saniga-41ea6.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T22:39:40+03:00",
+   "baslik": "Btp Antalya heyetinden Birleşik Emekliler Sendikasına ziyaret",
+   "dosya": "20261224-btp-antalya-heyetinden-birlesik-emekliler-sendikasina-4a8b6.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T22:39:40+03:00",
+   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
+   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T22:39:40+03:00",
+   "baslik": "İMO Başkanı Akdoğan'dan Antalya için Deprem Master Planı ve bina güvenliği uyarısı",
+   "dosya": "20261224-imo-baskani-akdogandan-antalya-icin-deprem-master-plani-ve-b11c2.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T22:39:40+03:00",
+   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
+   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"

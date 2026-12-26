@@ -42,7 +42,7 @@ kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-3-incir-ve-celenk
 bekleme:
   ilk: '2026-12-24T21:03:59+03:00'
   deneme: 0
-  sonraki: '2026-12-26T22:25:31+03:00'
+  sonraki: '2026-12-26T23:24:40+03:00'
   brief:
     ana_konu: Kepez'de düzenlenen 3. İncir ve Çelenk Festivali
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - yöresel ürünler fuarı
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798134456
 ---
 Kepez'deki Erdem Bayazıt Kültür Merkezi'nde 3. İncir ve Çelenk Festivali kapılarını açtı. 24 Aralık 2026 Perşembe günü başlayan etkinlikte Yörük kültürü ve yöresel değerler vatandaşlarla buluştu. Festival programında kültürel ürünlerin sergilenmesinin yanı sıra folklor gösterisi ve Ümmü Erbil konseri yer aldı. Etkinlik K15 ekranlarından canlı yayımlandı.

@@ -44,7 +44,7 @@ kaynak_url: https://www.antalyaekspres.com.tr/akdogan-konyadaki-facia-antalyada-
 bekleme:
   ilk: '2026-12-24T12:04:18+03:00'
   deneme: 0
-  sonraki: '2026-12-26T22:25:31+03:00'
+  sonraki: '2026-12-26T23:24:40+03:00'
   brief:
     ana_konu: İnşaat Mühendisleri Odası Antalya Şube Başkanı Mehmet Soner Akdoğan'ın deprem güvenliği konulu basın toplantısı.
     olmasi_gereken:
