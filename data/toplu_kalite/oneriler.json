@@ -282658,7 +282658,7 @@
   },
   "20261225-antalyasporda-bunyamin-balci-transferi-icin-gorusmeler-9a076.md": {
    "surum": "t2",
-   "tarih": "2026-12-26T10:07:08+03:00",
+   "tarih": "2026-12-26T13:07:19+03:00",
    "baslik": "Antalyaspor'da Bünyamin Balcı transferi için görüşmeler sürüyor",
    "durum": "bekliyor",
    "metin": {},
@@ -282675,12 +282675,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Futbol transfer haberi için genel bir futbol sahası detayı kullanılmış, ancak özel olarak oyuncuyu veya kulüpleri göstermiyor.",
-     "gorunen": "Çim sahada köşe bayrağı ve futbol topu",
+     "puan": 5,
+     "gerekce": "Transfer görüşmesi haberiyle sadece kategori düzeyinde (futbol) ilişkili, oyuncuya veya kulüplere dair görsel kanıt yok.",
+     "gorunen": "Suni çim sahada köşe bayrağı ve top",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7; kesin ret: spor dalı doğrulanamadı"
+     "neden": "puan 5 < 7; kesin ret: spor dalı doğrulanamadı"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -284256,20 +284256,344 @@
    "grup_nedeni": [
     "görsel değişiyor"
    ]
+  },
+  "20261226-kundu-ile-kemer-arasinda-deniz-otobusu-seferleri-onerisi-0fd74.md": {
+   "surum": "t2",
+   "tarih": "2026-12-26T13:07:17+03:00",
+   "baslik": "Kundu ile Kemer arasında deniz otobüsü seferleri önerisi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/54c551a664437cff.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Deniz otobüsü önerisini temsil ediyor ancak belirli bir hat veya iskeleyi göstermediği için genel kalıyor.",
+     "gorunen": "Denizde seyreden beyaz bir deniz otobüsü",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 6 < 7"
+    },
+    "brief": {
+     "ana_konu": "Kundu ile Kemer arasında deniz otobüsü seferleri başlatılması önerildi.",
+     "olmasi_gereken": [
+      "deniz otobüsü",
+      "iskele",
+      "sahil"
+     ],
+     "varliklar": [
+      {
+       "ad": "Denizcileşme Platformu",
+       "tur": "kurum"
+      },
+      {
+       "ad": "İzzet Ünlü",
+       "tur": "kisi"
+      },
+      {
+       "ad": "Antalya",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "tren",
+      "metrobüs"
+     ],
+     "sorgular_en": [
+      "sea bus pier",
+      "passenger ferry dock"
+     ],
+     "sorgular_tr": [
+      "deniz otobüsü iskele",
+      "Antalya sahil iskele"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "83ea910f55ec8e85",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g12061101a641b832848286daecd7140ef6cab0d76991eb53d91e3a943ac7913f9444f867dcd69a84186f2997626c53497b32a0fa87c79d2bdfd0cf87a6339940_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "d9eb2dd61f2f38bd",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Deniz otobüsü önerisiyle genel olarak ilgili ancak kruvaziyer gemi haberin içeriğine tam uymuyor.",
+      "url": "https://pixabay.com/get/g6b68593dabb61e7a6a5746ebb39f7d1b9f55f2ccc3089a94c0802c01ef8f06a1b371a2898a4272e2999b5e76d520e7b81a8204e6d4a6e993b5d50b6786a7bc0b_640.jpg",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "965fbb4a10594f5f",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Feribot görseli konuyu dolaylı yoldan yansıtıyor ancak yabancı bayrak ve nehir ortamı uygun değil.",
+      "url": "https://pixabay.com/get/gb91e93a2af3c41c935dfd3eff9dd9dcc1167c781d4cbab35114688621948bf353867b357a6df6518b0326068ccfdf2f411170b0fafc7c1401e03da579a62d82e_640.jpg",
+      "neden": "puan 6 < 7; kesin ret: yabanci_bayrak"
+     },
+     {
+      "id": "d9179eb248cb71ae",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "İskele öğesi bulunsa da insan figürlü stok görsel haberin içeriğini yansıtmaktan uzak.",
+      "url": "https://pixabay.com/get/g1213bf49c223df1fb956fd9065701344dd2b4002ce92453dfaa0f1eef5789e8018167d71f947d54f3519da33f6873f24_640.jpg",
+      "neden": "puan 3 < 7"
+     },
+     {
+      "id": "22e2c727d6cecad3",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Brief'te istenen iskele ögesini gösteriyor ancak deniz otobüsü eksik olduğu için puanı sınırlı.",
+      "url": "https://pixabay.com/get/g71e49d675798e6e7273a7a797b27ea52db96c8b986c3689066dcf882190400faa9517081d54d251eafea2b28214c7bc547fe050a15f73e12eab9b24238d17335_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "5c69910a098f9d7d",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Feribot ve iskele terminali konuyu destekliyor fakat Kanada bayrağı ve yabancı yazılar içeriyor.",
+      "url": "https://pixabay.com/get/g88c363939b174cfdf6590b5cf77b6fa8e10181a113d4f6c5ce71619054c1a388207512ef80507accbe92eec9ab2281302cd9b37cb3b5aee1b34dd9d917fe99a5_640.jpg",
+      "neden": "puan 5 < 7; kesin ret: yabanci_bayrak"
+     },
+     {
+      "id": "84f28d7022a73c27",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haberin konusu olan deniz otobüsü veya ulaşım ağıyla doğrudan bir ilişkisi bulunmuyor.",
+      "url": "https://pixabay.com/get/g32f1bdf77a3de2aca627f7ac8af92432501e207277bd6e1bbbf9f114662ba1e1be265c09b40fd36af94c8ff4f62919c4_640.jpg",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "faf3ddddb0dc8396",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Yolcu gemisi ve iskele yapısı yer alıyor ancak Cenevre'deki Jet d'Eau fıskiyesi nedeniyle yabancı şehir.",
+      "url": "https://pixabay.com/get/g0d73ae7e187bfd3b570f89a291d48f66922c92752533d93e653a4547381c13d8b4002b9d28db2ec971c5803cd80e4fa17d9e8d6c6d0ea7cf4a0347b55a72f920_640.jpg",
+      "neden": "puan 5 < 7; kesin ret: baska_sehir (cenevre, geneva)"
+     },
+     {
+      "id": "9127bff22144d30d",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Sadece dalga ve kazık gösteren soyut bir sahil görseli, ekonomi veya ulaşım haberi için yetersiz.",
+      "url": "https://pixabay.com/get/gc2fe9b23655427e877df523f9f09c0f7b248d618ffe2f8c13c8bd9442a4cbdae0af0fe1edd83b74427827811dad7766af0b273c5601a59337155f873e42eaaaa_640.jpg",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "e9e98ba2f0ce8279",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "İskele yapısını gösterse de deniz otobüsü veya toplu taşıma unsurundan yoksun, genel bir peyzaj.",
+      "url": "https://pixabay.com/get/ge409722fe1d73b78b0a360bd6735589ea2d104c6c96388f036052103b3bbfb12a0f072404ef8823cabf2dc9595a117c1426c631e43a84746a8cce373fbc0fc95_640.jpg",
+      "neden": "puan 5 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "2c467cea7d7a95ba",
+     "yerel_url": "/images/haber-gorsel/2c467cea7d7a95ba.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Deniz otobüsü ve iskele ortamını net şekilde göstererek haberin ulaşım konusunu doğrudan destekliyor.",
+     "gorunen": "Akşam saatlerinde iskeleye yanaşan modern bir deniz otobüsü/feribot",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/gb350732b4af46a95f9e1ba88d497881396fcb8f3c7a24d307e673af3cd0f1be9606f9878e1c7fc3a1c0ed554c50e3524b66c5254874ed0fb9ac5323b6770e5a8_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/2c467cea7d7a95ba.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Akşam saatlerinde iskeleye yanaşan modern bir deniz otobüsü/feribot",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Deniz otobüsü ve iskele ortamını net şekilde göstererek haberin ulaşım konusunu doğrudan destekliyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "1a2bb801ca62",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Deniz otobüsü ve iskele ortamını net şekilde göstererek haberin ulaşım konusunu doğrudan destekliyor.",
+      "tarih": "2026-12-26T13:08:48+03:00"
+     },
+     "kimlik": "2c467cea7d7a95ba",
+     "phash": "9ae533c25967926c",
+     "konum": "50% 50%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
+  },
+  "20261226-corendon-airlinesin-antalya-cidde-seferleri-14-ocakta-36dc0.md": {
+   "surum": "t2",
+   "tarih": "2026-12-26T13:07:18+03:00",
+   "baslik": "Corendon Airlines'ın Antalya-Cidde seferleri 14 Ocak'ta başlıyor",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/e4d36f17502873c0.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Uçak seferleri haberiyle ilişkili ancak havayolu şirketine veya Cidde hattına özel bir detay içermiyor.",
+     "gorunen": "Bulutların arasında uçan bir yolcu uçağı",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 6 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261226-antalyasporda-dogukan-ozkan-sozlesmesini-tek-tarafli-9b4e7.md": {
+   "surum": "t2",
+   "tarih": "2026-12-26T13:07:19+03:00",
+   "baslik": "Antalyaspor'da Doğukan Özkan sözleşmesini tek taraflı feshetti",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/be11e32fb1af2d9d.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Futbol transfer feshi haberi için genel bir futbol görseli kullanılmış, özel bir kişi veya kulüp detayı yok.",
+     "gorunen": "Futbol kalesinin ağları ve içinde futbol topu",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261226-antalya-ultra-maratonu-basladi-38-ulkeden-1700-sporcu-04365.md": {
+   "surum": "t2",
+   "tarih": "2026-12-26T13:07:19+03:00",
+   "baslik": "Antalya Ultra Maratonu başladı: 38 ülkeden 1700 sporcu yarışıyor",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/80af7d3590653796.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Ultra maraton yarışını ve su parkurunu doğrudan yansıtıyor, okura olay hakkında net bilgi veriyor.",
+     "gorunen": "Su içinde koşan numaralı tişört giymiş erkek sporcu",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Su içinde koşan numaralı tişört giymiş erkek sporcu"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261226-52-orduspor-fk-ikinci-yari-hazirliklari-icin-antalyada-kampa-57444.md": {
+   "surum": "t2",
+   "tarih": "2026-12-26T13:07:19+03:00",
+   "baslik": "52 Orduspor FK ikinci yarı hazırlıkları için Antalya'da kampa girdi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/3f9ff3cedcc3c68e.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Kamp haberi için genel bir saha görseli seçilmiş; Orduspor veya Antalya kampına dair ayırt edici unsur barındırmıyor.",
+     "gorunen": "Yeşil futbol sahasının köşe bayrağı ve çizgileri",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7; kesin ret: spor dalı doğrulanamadı"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-26T10:07:46+03:00",
-  "islenen": 2380,
-  "toplu_grup": 420,
-  "tek_tek_grup": 1959,
-  "degisiklik_yok": 1,
-  "gorsel_yenilenen": 824,
+  "guncelleme": "2026-12-26T13:09:29+03:00",
+  "islenen": 2385,
+  "toplu_grup": 421,
+  "tek_tek_grup": 1960,
+  "degisiklik_yok": 4,
+  "gorsel_yenilenen": 825,
   "yayindan_kaldirilacak": 1060,
-  "gorsel_korunan": 495,
+  "gorsel_korunan": 496,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 1,
+  "bekleyen": 4,
   "uygulanan": 1
  }
 }
