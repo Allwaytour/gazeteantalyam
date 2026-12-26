@@ -41,8 +41,8 @@ kaynak: Habertürk
 kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-motosikletli-gencin-oldugu-kazaya-iliskin-saniga-2-yil-6-ay-hapis-cezasi-verildi-119561272
 bekleme:
   ilk: '2026-12-24T15:33:52+03:00'
-  deneme: 1
-  sonraki: '2026-12-24T21:33:52+03:00'
+  deneme: 2
+  sonraki: '2026-12-25T03:33:52+03:00'
   brief:
     ana_konu: Antalya'da motosiklet kazası davası sonucunda sanığa hapis cezası verilmesi
     olmasi_gereken:
