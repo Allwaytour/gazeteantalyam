@@ -2,8 +2,6 @@
 title: 'Iata''dan powerbank yasağı: 1 Ocak 2027''de başlıyor'
 date: '2026-12-24T16:12:00+03:00'
 ozet: Uluslararası Havayolu Taşımacılığı Birliği, 100 Wh kapasiteyi aşan powerbank'lerin uçaklara alınmayacağını duyurdu. Yolcu başına taşınabilecek cihaz sayısı da ikiyle sınırlandırıldı.
-gorsel: /images/kategori/ekonomi.png
-gorsel_kredi: ''
 kategoriler:
 - Ekonomi
 ilceler: []
@@ -13,24 +11,32 @@ gorsel_sinif: ucak
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1-haber3
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Akıllı telefona bağlı mavi bir powerbank.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Haberin ana konusu olan powerbank cihazını net bir şekilde gösteriyor. Görsel temiz ve konuyla doğrudan ilgili.'
+  surum: b2
   konu_imza: 558a22d1a464
-  gorsel_url: /images/kategori/ekonomi.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/5b8b06a899bd0a3d.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Haberin ana konusu olan powerbank cihazını net bir şekilde gösteriyor. Görsel temiz ve konuyla doğrudan ilgili.
+    tarih: '2026-12-26T04:46:14+03:00'
+  hat: b2
+  arama_surum: antalya-4
+  durum: onaylandi
   kurum: k6
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -38,30 +44,9 @@ otomatik: true
 yz: true
 kaynak: Gün Haber
 kaynak_url: https://www.gunhaber.com.tr/haber/bu-esya-artik-yasak-ucaga-alinmayacak/579843/
-bekleme:
-  ilk: '2026-12-24T22:05:29+03:00'
-  deneme: 0
-  sonraki: '2026-12-25T00:05:29+03:00'
-  brief:
-    ana_konu: Uluslararası Havayolu Taşımacılığı Birliği'nin powerbank düzenlemesi
-    olmasi_gereken:
-    - powerbank
-    - taşınabilir şarj cihazı
-    varliklar:
-    - ad: Uluslararası Havayolu Taşımacılığı Birliği
-      tur: kurum
-    kacinilacaklar:
-    - yasak tabelası
-    sorgular_en:
-    - power bank portable charger
-    - lithium ion powerbank
-    sorgular_tr:
-    - powerbank
-    - taşınabilir şarj cihazı
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): eşiği (7) geçen uygun görsel yok'
-  kaynak_ts: 1798117920
+gorsel: /images/haber-gorsel/5b8b06a899bd0a3d.jpg
+gorsel_kredi: ''
+gorsel_konum: 60% 50%
 ---
 Uluslararası Havayolu Taşımacılığı Birliği, uçuş güvenliğini artırmak amacıyla lityum iyon bataryalı taşınabilir şarj cihazlarına yönelik kuralları sıkılaştırıyor.
 
