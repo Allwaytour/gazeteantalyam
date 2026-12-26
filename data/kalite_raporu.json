@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-17T02:23:00+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-17T02:53:19+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6952,120 +6939,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-27T01:38:23+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-25T22:37:10+03:00",
-   "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
-   "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T23:36:17+03:00",
-   "baslik": "Gürcistan'daki yoğun sis Antalya uçuşlarında gecikmelere yol açtı",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/gurcistanda-yogun-sis-antalya-seferlerini-de-etkiledi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261225-gurcistandaki-yogun-sis-antalya-ucuslarinda-gecikmelere-yol-ff8ee.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons, pixabay): adayların hepsi elendi (tekrar/indirme/kalite)"
-   }
-  },
-  {
-   "tarih": "2026-12-25T23:36:33+03:00",
-   "baslik": "Antalya Kasaplar Odası'ndan banka POS komisyonlarına denetim çağrısı",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/antalyada-kasaplardan-bankalarin-pos-komisyonlarina-sert-tepki",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261225-antalya-kasaplar-odasindan-banka-pos-komisyonlarina-denetim-5d83c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons, pixabay): aday yok"
-   }
-  },
-  {
-   "tarih": "2026-12-25T23:37:06+03:00",
-   "baslik": "Aedaş Antalya'da 26 aralık 2026'da elektrik kesintisi uygulayacak",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-26-aralik-2026-elektrik-kesintilerinin-tam-listesi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "yeni özel ad"
-    ],
-    "degisiklikler": [
-     "baslik: AEDAŞ → Aedaş",
-     "baslik: Aralık → aralık"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261225-aedas-antalyada-26-aralik-2026da-elektrik-kesintisi-6394f.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-25T23:37:12+03:00",
-   "baslik": "Alanya'da evsiz vatandaşlar için kış dönemi barınma çalışması başlatıldı",
-   "kaynak": "Manşet Alanya",
-   "kaynak_url": "https://www.mansetalanya.com/alanya-kaymakamligi-harekete-gecti-sokakta-kimse-kalmayacak",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261225-alanyada-evsiz-vatandaslar-icin-kis-donemi-barinma-calismasi-527b9.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons, pixabay): aday yok"
-   }
-  },
-  {
-   "tarih": "2026-12-25T23:37:18+03:00",
-   "baslik": "AK Parti Alanya teşkilatı eski üyelerini ziyaret ediyor",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/ak-parti-alanyadan-ahde-vefa-ziyaretleri",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: tarih"
-    ],
-    "degisiklikler": [
-     "metin:  → \"",
-     "metin:  → \""
-    ],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261225-ak-parti-alanya-teskilati-eski-uyelerini-ziyaret-ediyor-e6c03.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-12-25T23:37:24+03:00",
    "baslik": "46 ilde sahte içki operasyonu: 148 şüpheli hakkında işlem yapıldı",
@@ -11266,6 +11155,54 @@
    "tarih": "2026-12-27T01:11:07+03:00",
    "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
    "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T01:38:41+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T01:38:41+03:00",
+   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
+   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T01:38:41+03:00",
+   "baslik": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı",
+   "dosya": "20261224-alanyada-sahillere-denize-girmek-tehlikelidir-tabelalari-1cadf.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T01:38:41+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T01:38:41+03:00",
+   "baslik": "İMO Başkanı Akdoğan'dan Antalya için Deprem Master Planı ve bina güvenliği uyarısı",
+   "dosya": "20261224-imo-baskani-akdogandan-antalya-icin-deprem-master-plani-ve-b11c2.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T01:38:41+03:00",
+   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
+   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
