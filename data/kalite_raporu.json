@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-16T16:22:08+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-16T16:52:26+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6930,122 +6915,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-26T14:07:11+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 2,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-25T11:36:44+03:00",
-   "baslik": "Antalya'da iki okulda siber güvenlik eğitimi başladı",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-gelecegin-siber-guvenlik-uzmanlari-yetisiyor-119562042",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: kurum",
-     "kaynak karşılaştırması: yer"
-    ],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261225-antalyada-iki-okulda-siber-guvenlik-egitimi-basladi-f687c.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-25T11:36:53+03:00",
-   "baslik": "Alanya'da elektrik kesintisi uygulanacak mahalleler ve saatleri",
-   "kaynak": "Alanya Gazetesi",
-   "kaynak_url": "https://www.alanyagazetesi.com.tr/alanya-da-elektrik-kesintisi-cok-sayida-mahallede-saatlerce-elektrik-olmayacak-4570",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: tarih"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261225-alanyada-elektrik-kesintisi-uygulanacak-mahalleler-ve-55144.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-25T11:37:04+03:00",
-   "baslik": "Pfdk'dan Batman Petrolspor'a 215 bin lira ceza",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/olayli-batman-petrolspor-antalyaspor-macinin-faturasi-belli-oldu-batman-petrolspor-cephesine-215-bin-tl-ceza",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: genelleme",
-     "kaynak karşılaştırması: rakam"
-    ],
-    "degisiklikler": [
-     "baslik: PFDK → Pfdk"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261225-pfdkdan-batman-petrolspora-215-bin-lira-ceza-c3b56.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-25T11:38:21+03:00",
-   "baslik": "Antalya'da 29 yıl insülin kullanan hasta pankreas nakliyle sağlığına kavuştu",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/gunde-4-defa-yaptigi-insulinden-pankreas-nakliyle-kurtuldu-119562035",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261225-antalyada-29-yil-insulin-kullanan-hasta-pankreas-nakliyle-eca3b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-25T11:39:19+03:00",
-   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
-   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T11:39:19+03:00",
-   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
-   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T11:39:19+03:00",
-   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
-   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T11:39:19+03:00",
-   "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
-   "dosya": "20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-25T11:39:19+03:00",
    "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
@@ -11322,6 +11207,92 @@
    "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
    "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
    "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T14:07:28+03:00",
+   "baslik": "Alanya'da bazı mahallelerde 27-28 Aralık'ta elektrik kesintisi uygulanacak",
+   "kaynak": "Sporx.com",
+   "kaynak_url": "https://www.sporx.com/alanya-elektrik-kesintisi-27-28-aralik-mahmutlar-kargicak-oba-ve-yaylalarda-elektrikler-ne-zaman-gelecek-SXHBQ1188532SXQ",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: tarih",
+     "kaynakta kimliği belirsiz yetkiliye atıf yok",
+     "yeni özel ad"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261226-alanyada-bazi-mahallelerde-27-28-aralikta-elektrik-kesintisi-783ae.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-26T14:07:38+03:00",
+   "baslik": "Antalya'da oto galerinin önünde park halindeki 4 otomobil yandı",
+   "kaynak": "Haberimiz Var",
+   "kaynak_url": "https://www.haberimizvar.net/antalyada-4-otomobil-birden-alev-aldi-8634881",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: kurum"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261226-antalyada-oto-galerinin-onunde-park-halindeki-4-otomobil-9a6e6.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-26T14:08:12+03:00",
+   "baslik": "Antalya Müzesi inşaatında çalışmalar durdu ve açılış tarihi ertelendi",
+   "dosya": "20261224-antalya-muzesi-insaatinda-calismalar-durdu-ve-acilis-tarihi-80594.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T14:08:12+03:00",
+   "baslik": "Antalya'da 24 Aralık nöbetçi eczaneler listesi açıklandı",
+   "dosya": "20261224-antalyada-24-aralik-nobetci-eczaneler-listesi-aciklandi-08f83.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T14:08:12+03:00",
+   "baslik": "Antalya'da kaçakçılık operasyonlarında 8 şüpheli tutuklandı",
+   "dosya": "20261224-antalyada-kacakcilik-operasyonlarinda-8-supheli-tutuklandi-5d7dc.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T14:08:12+03:00",
+   "baslik": "Antalya'da motosiklet kazasında ölen gencin davasında sanığa hapis cezası",
+   "dosya": "20261224-antalyada-motosiklet-kazasinda-olen-gencin-davasinda-saniga-41ea6.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T14:08:12+03:00",
+   "baslik": "Antalya'da taksi esnafı için hasılat esaslı vergi sistemi masaya yatırıldı",
+   "dosya": "20261224-antalyada-taksi-esnafi-icin-hasilat-esasli-vergi-sistemi-84037.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T14:08:12+03:00",
+   "baslik": "Btp Antalya heyetinden Birleşik Emekliler Sendikasına ziyaret",
+   "dosya": "20261224-btp-antalya-heyetinden-birlesik-emekliler-sendikasina-4a8b6.md",
+   "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
