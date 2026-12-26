@@ -42,7 +42,7 @@ kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-taksi-vergisi-ist
 bekleme:
   ilk: '2026-12-24T23:03:57+03:00'
   deneme: 0
-  sonraki: '2026-12-26T05:30:35+03:00'
+  sonraki: '2026-12-26T09:21:57+03:00'
   brief:
     ana_konu: Antalya'da taksi esnafı için vergi ve mali cihaz uygulamalarının ele alındığı toplantı
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - toplantı masası
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798139205
 ---
 Antalya Şoförler ve Otomobilciler Odası'nda Vergi Dairesi yetkilileri ve durak başkanlarının katılımıyla bilgilendirme ve istişare toplantısı düzenlendi. Toplantıda taksi mali cihazı (ÖKC), hasılat esaslı vergilendirme sistemi ve yüzde 1,5 KDV oranı ele alındı. Taraflar, sahadaki işleyiş ve uygulamaya dönük başlıklar üzerinde görüş alışverişinde bulundu.

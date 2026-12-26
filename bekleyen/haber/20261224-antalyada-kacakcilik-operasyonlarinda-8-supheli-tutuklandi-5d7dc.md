@@ -41,7 +41,7 @@ kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-bir-haftalik-kaca
 bekleme:
   ilk: '2026-12-24T15:04:07+03:00'
   deneme: 0
-  sonraki: '2026-12-26T08:21:56+03:00'
+  sonraki: '2026-12-26T09:21:57+03:00'
   brief:
     ana_konu: Antalya'da polis ekiplerinin gerçekleştirdiği kaçakçılık operasyonu.
     olmasi_gereken:

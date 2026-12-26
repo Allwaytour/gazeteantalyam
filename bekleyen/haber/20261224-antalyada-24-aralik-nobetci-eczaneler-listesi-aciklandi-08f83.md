@@ -41,7 +41,7 @@ kaynak_url: https://www.antalyaekspres.com.tr/antalyada-24-aralikta-nobetci-ecza
 bekleme:
   ilk: '2026-12-24T18:34:39+03:00'
   deneme: 2
-  sonraki: '2026-12-26T08:21:56+03:00'
+  sonraki: '2026-12-26T09:21:57+03:00'
   brief:
     ana_konu: Antalya'da nöbetçi eczanelerin duyurulması
     olmasi_gereken:
