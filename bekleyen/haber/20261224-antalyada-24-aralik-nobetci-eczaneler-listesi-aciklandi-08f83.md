@@ -40,8 +40,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/antalyada-24-aralikta-nobetci-eczaneler-1
 bekleme:
   ilk: '2026-12-24T18:34:39+03:00'
-  deneme: 1
-  sonraki: '2026-12-26T05:51:50+03:00'
+  deneme: 2
+  sonraki: '2026-12-25T06:34:39+03:00'
   brief:
     ana_konu: Antalya'da nöbetçi eczanelerin duyurulması
     olmasi_gereken:
@@ -62,7 +62,7 @@ bekleme:
     - nöbetçi eczane tabelası
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: adayların hepsi elendi (tekrar/indirme/kalite)
   kaynak_ts: 1798125120
 ---
 Antalya genelinde gece boyunca sağlık hizmeti sunacak nöbetçi eczaneler belirlendi. Muratpaşa, Alanya, Kepez ve Kaş başta olmak üzere tüm ilçelerde görev yapacak eczanelerin listesi 24 Aralık 2026 tarihi için güncellendi.
