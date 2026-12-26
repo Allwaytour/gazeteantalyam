@@ -41,8 +41,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/tren-bileti-alirken-dolandirilmayin-tcddden-kritik-uyari
 bekleme:
   ilk: '2026-12-23T19:34:14+03:00'
-  deneme: 1
-  sonraki: '2026-12-26T23:54:39+03:00'
+  deneme: 2
+  sonraki: '2026-12-24T07:34:14+03:00'
   brief:
     ana_konu: TCDD Taşımacılık'ın sahte bilet sitelerine karşı yaptığı uyarı
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - tren bileti alma ekranı
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): aday yok'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1798042200
 ---
 Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketi (TCDD Taşımacılık AŞ), çevrim içi bilet alım süreçlerinde vatandaşların mağduriyet yaşamaması için kritik bir uyarıda bulundu. Son dönemde arama motorlarında yer alan sponsorlu reklamların dolandırıcılar tarafından kötüye kullanıldığı tespit edildi.

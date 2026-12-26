@@ -43,8 +43,8 @@ kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/acilis-tarihi-geldi-insaat-halen-bitmedi
 bekleme:
   ilk: '2026-12-24T12:03:26+03:00'
-  deneme: 0
-  sonraki: '2026-12-26T23:54:39+03:00'
+  deneme: 1
+  sonraki: '2026-12-24T18:03:26+03:00'
   brief:
     ana_konu: Antalya Müzesi inşaat sahasındaki çalışmaların durdurulması ve gecikmesi
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - inşaat şantiyesi
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: adayların hepsi elendi (tekrar/indirme/kalite)
   kaynak_ts: 1798101300
 ---
 Antalya Müzesi'nin panosunda yer alan 24 Aralık 2026 tarihine gelinmesine rağmen inşaatın henüz başlama aşamasında olması tepki çekti. Antalya Müze Çalışma Grubu Sözcüsü ve Akdeniz Üniversitesi Nöroloji Anabilim Dalı Öğretim Üyesi Prof. Dr. Hilmi Uysal, şantiyede yaklaşık 10 gündür çalışma yapılmadığını söyledi. İnşaatın temel kazısı aşamasında olduğunu belirten Uysal, inşaat faaliyetinin neredeyse durduğunu ifade etti.
