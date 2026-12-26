@@ -43,7 +43,7 @@ kaynak_url: https://www.gazetealanya.com/alanyada-sahillere-deniz-tehlikeli-tabe
 bekleme:
   ilk: '2026-12-24T14:33:57+03:00'
   deneme: 0
-  sonraki: '2026-12-26T22:56:38+03:00'
+  sonraki: '2026-12-26T23:54:39+03:00'
   brief:
     ana_konu: Alanya sahilinde denize girmenin tehlikeli olduğunu belirten uyarı tabelası asılması.
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - plaj uyarı tabelası
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): aday yok'
   kaynak_ts: 1798111500
 ---
 Alanya'da kış sezonuyla birlikte sahillerde bu yıl ilk kez yeni bir güvenlik tedbiri hayata geçirildi. Alanya Turistik İşletmeciler Derneği (ALTİD) tarafından yürütülen çalışma kapsamında, kentin birçok noktasındaki plajlara kırmızı bayrak uyarısı taşıyan "Denize girmek tehlikelidir" tabelaları asıldı.

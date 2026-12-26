@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-17T00:53:02+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-12-17T01:22:55+03:00",
    "surum": "k1/b2",
    "yayinlanan": 4,
@@ -6948,124 +6935,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 10
+  },
+  {
+   "tarih": "2026-12-26T23:08:18+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-25T21:06:01+03:00",
-   "baslik": "Antalya'da bir bayiden engelli bireyler için askıda bilet uygulaması",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/antalyada-engelli-bireyler-icin-askida-piyango-bileti-uygulamasi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: Milli → Millî",
-     "metin: Milli → Millî"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261225-antalyada-bir-bayiden-engelli-bireyler-icin-askida-bilet-21af6.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): görüntü puanlaması eksik"
-   }
-  },
-  {
-   "tarih": "2026-12-25T21:07:03+03:00",
-   "baslik": "Metehan Mimaroğlu ile Alanyaspor prensipte anlaştı",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/alanyasporda-metehan-mimaroglu-sesleri-prensipte-anlasildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: baslik"
-    ],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261225-metehan-mimaroglu-ile-alanyaspor-prensipte-anlasti-b617c.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-25T21:07:18+03:00",
-   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
-   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T21:07:18+03:00",
-   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
-   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T21:07:18+03:00",
-   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
-   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T21:07:18+03:00",
-   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
-   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "bekliyor (sonraki deneme 07:08)"
-  },
-  {
-   "tarih": "2026-12-25T21:07:18+03:00",
-   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
-   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T21:07:18+03:00",
-   "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
-   "dosya": "20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
-   "deneme": 3,
-   "sonuc": "eşiği (7) geçen uygun görsel yok",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-25T21:35:51+03:00",
-   "baslik": "Hyatt ve Martı Otel Grubu Kemer ve Marmaris otelleri için anlaştı",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/marti-ve-hyatt-anlasti-4-tesis-kuresel-marka-agina-katiliyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261225-hyatt-ve-marti-otel-grubu-kemer-ve-marmaris-otelleri-icin-3764b.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "db71e11f1d3e2137",
-    "puan": 8,
-    "gerekce": "Haberin geçtiği Kemer ilçesinin coğrafi yapısını ve sahildeki turistik tesisleri doğrudan gösteriyor.",
-    "gorunen": "Kemer sahil şeridi ve arkasında yükselen dağ manzarası",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
   {
    "tarih": "2026-12-25T21:36:13+03:00",
    "baslik": "Alanya'da öğrenciler arasında solunum yolu hastalıkları endişesi",
@@ -11279,6 +11166,119 @@
    "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T23:08:33+03:00",
+   "baslik": "Antalyaspor maçı sonrası PFDK'dan Batman Petrolspor'a ceza yağdı",
+   "kaynak": "Batman Pusula Gazetesi",
+   "kaynak_url": "https://www.batmanpusula.com/batman-petrolspora-pfdkdan-agir-fatura-baskan-ve-antrenor-de-cezadan-kurtulamadi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: birim"
+    ],
+    "degisiklikler": [
+     "metin: resmi → resmî",
+     "metin: resmi → resmî"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261226-antalyaspor-maci-sonrasi-pfdkdan-batman-petrolspora-ceza-5dbb9.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-26T23:08:39+03:00",
+   "baslik": "Antalya'da 15 ilçede üç günlük planlı elektrik kesintisi yapılacak",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/3-gun-surecek-antalyada-99-planli-elektrik-kesintisi-27-28-29-aralik-mahalle-mahalle-tam-liste/392304",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261226-antalyada-15-ilcede-uc-gunluk-planli-elektrik-kesintisi-f0d53.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "c07342b9707ac187",
+    "puan": 8,
+    "gerekce": "Enerji nakil hatlarını ve elektrik altyapısını net şekilde gösteriyor, haberle doğrudan ilgili.",
+    "gorunen": "Mavi gökyüzü altında elektrik direği ve enerji nakil hatları",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-26T23:09:18+03:00",
+   "baslik": "Fenerbahçe ile Antalyaspor 40. randevuda",
+   "kaynak": "Haber 7",
+   "kaynak_url": "https://m.haber7.com/spor/haber/1779637-fenerbahce-ile-antalyaspor-40-randevuda",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261226-fenerbahce-ile-antalyaspor-40-randevuda-f82dc.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons, pixabay): adayların hepsi elendi (tekrar/indirme/kalite)"
+   }
+  },
+  {
+   "tarih": "2026-12-26T23:09:39+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons, pixabay): aday yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T23:09:39+03:00",
+   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
+   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons, pixabay): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T23:09:39+03:00",
+   "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
+   "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons, pixabay): aday yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T23:09:39+03:00",
+   "baslik": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı",
+   "dosya": "20261224-alanyada-sahillere-denize-girmek-tehlikelidir-tabelalari-1cadf.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons, pixabay): aday yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T23:09:39+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons, pixabay): aday yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T23:09:39+03:00",
+   "baslik": "Antalya Müzesi inşaatında çalışmalar durdu ve açılış tarihi ertelendi",
+   "dosya": "20261224-antalya-muzesi-insaatinda-calismalar-durdu-ve-acilis-tarihi-80594.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
  ]
