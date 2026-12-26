@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-16T18:27:52+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-16T18:52:29+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6938,119 +6925,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-26T17:07:52+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-25T13:36:21+03:00",
-   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
-   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T14:35:08+03:00",
-   "baslik": "Alanya'da evsizler kış aylarında güvenli konaklama alanlarına yerleştirilecek",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyada-sokakta-kimse-kalmayacak-iste-evsizlere-konaklama-projesi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261225-alanyada-evsizler-kis-aylarinda-guvenli-konaklama-alanlarina-3a8f7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-25T14:35:51+03:00",
-   "baslik": "Celil Kara: Alanya'da 2027'de 12 ay üretim ve ticaret hedefleniyor",
-   "kaynak": "www.mansetalanya.com",
-   "kaynak_url": "https://www.mansetalanya.com/alanyaya-2027-rotasi-12-ay-uretim-12-ay-ticaret",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "metin çok uzun"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261225-celil-kara-alanyada-2027de-12-ay-uretim-ve-ticaret-42c2b.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-25T14:36:02+03:00",
-   "baslik": "Alanya Belediyesi 2027 yılı için 12 bin ton dökme çimento alımı ihalesi yapacak",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/alanya-belediyesi-12-bin-ton-cimento-alacak",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261225-alanya-belediyesi-2027-yili-icin-12-bin-ton-dokme-cimento-bbadf.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "3d21c5236ccaace4",
-    "puan": 8,
-    "gerekce": "Haberde belirtilen çimento silolarını doğrudan göstermektedir, konuyla uyumludur.",
-    "gorunen": "Endüstriyel bir tesiste büyük çimento siloları ve iskele görünümü",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-25T14:36:50+03:00",
-   "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
-   "dosya": "20261223-ak-parti-antalya-il-genclik-kollari-baskanligina-batuhan-3342f.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T14:36:50+03:00",
-   "baslik": "Akdeniz Üniversitesindeki gizli kamera ve usulsüzlük soruşturmasında yeni detaylar",
-   "dosya": "20261223-akdeniz-universitesindeki-gizli-kamera-ve-usulsuzluk-4966c.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T14:36:50+03:00",
-   "baslik": "Alanya heyetinden Ankara'da yatırım temasları",
-   "dosya": "20261223-alanya-heyetinden-ankarada-yatirim-temaslari-84acd.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T14:36:50+03:00",
-   "baslik": "Alanya'nın yatırım talepleri Ankara'da ilgili bakanlıklara iletildi",
-   "dosya": "20261223-alanyanin-yatirim-talepleri-ankarada-ilgili-bakanliklara-c82e7.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T14:36:50+03:00",
-   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
-   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-25T14:36:50+03:00",
    "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
@@ -11298,6 +11190,130 @@
    "dosya": "20261224-btp-antalya-heyetinden-birlesik-emekliler-sendikasina-4a8b6.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T17:08:31+03:00",
+   "baslik": "Alanya esnafı İstanbul'daki Ahiler Buluşması'nda temsil edildi",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanya-esnafi-turkiye-ahiler-bulusmasinda-temsil-edildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "etiketler: Türkçe karakteri eksik kelimeler: Aliriza"
+    ],
+    "degisiklikler": [
+     "metin: Ali rıza → Aliriza",
+     "metin: Ali rıza → Aliriza"
+    ],
+    "kurallar": [
+     "baslik: kesme işareti tek karaktere indirildi",
+     "metin: kesme işareti tek karaktere indirildi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261226-alanya-esnafi-istanbuldaki-ahiler-bulusmasinda-temsil-edildi-49b9d.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-26T17:08:47+03:00",
+   "baslik": "Antalya Öğretmenevi'nden izlenme sitemi",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-ogretmenevinden-carpici-kiyaslama-cok-uzulduk-aslinda-tam-tersi-olmaliydi/392299",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261226-antalya-ogretmenevinden-izlenme-sitemi-3d44d.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "ad971a8ed15a8dec",
+    "puan": 8,
+    "gerekce": "Sıfır atık ve geri dönüşüm konseptini net şekilde simgeliyor, habere uygun.",
+    "gorunen": "İçinde ağaç ve doğa barındıran geri dönüşüm sembolü",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-26T17:09:36+03:00",
+   "baslik": "Antalya Ultra Maratonu nedeniyle sahil yolu 6 saat trafiğe kapatılacak",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-sahil-yolu-6-saat-trafige-kapatilacak",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261226-antalya-ultra-maratonu-nedeniyle-sahil-yolu-6-saat-trafige-eba2d.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "207f4d7a195ea9fb",
+    "puan": 8,
+    "gerekce": "Maraton atmosferini ve çok sayıda katılımcıyı başarıyla yansıtan, haberin konusuna uygun bir yol koşusu karesi.",
+    "gorunen": "Kalabalık bir grup maraton koşucusu",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-26T17:10:12+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T17:10:12+03:00",
+   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
+   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T17:10:12+03:00",
+   "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
+   "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T17:10:12+03:00",
+   "baslik": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı",
+   "dosya": "20261224-alanyada-sahillere-denize-girmek-tehlikelidir-tabelalari-1cadf.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T17:10:12+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T17:10:12+03:00",
+   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
+   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "durum": "hata; 45 dakika sonra yeniden"
   }
  ]
