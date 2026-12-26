@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-16T17:22:17+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-16T17:52:30+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6928,158 +6915,30 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-26T15:07:46+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Antalya'da 24 saatte hazırlanan Yılbaşı Gecesi Hırsızı oyunu sahnelendi",
+     "kaynak": "DHA | Demirören Haber Ajansı",
+     "url": "https://www.dha.com.tr/yerel-haberler/antalya/yilbasi-gecesi-hirsizi-alkislandi-3007577"
+    }
+   ],
+   "ort_gorsel_puani": 7.5,
+   "islenen": 10
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-25T11:50:01+03:00",
-   "baslik": "Alanya'da 1 Ocak 2027'de kâğıt fatura dönemi sona eriyor",
-   "dosya": "20261224-alanyada-1-ocak-2027de-kagit-fatura-donemi-sona-eriyor-65cef.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-25T11:50:01+03:00",
-   "baslik": "Alanya'da gıda israfını önlemek için Sonkap Projesi hayata geçirildi",
-   "dosya": "20261224-alanyada-gida-israfini-onlemek-icin-sonkap-projesi-hayata-d2874.md",
-   "deneme": 1,
-   "sonuc": "seçildi (7/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-25T11:50:01+03:00",
-   "baslik": "Alanya'da grip, RSV ve Covid-19 vakalarında başvuru artışı yaşanıyor",
-   "dosya": "20261224-alanyada-grip-rsv-ve-covid-19-vakalarinda-basvuru-artisi-cf66f.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-25T11:50:01+03:00",
-   "baslik": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı",
-   "dosya": "20261224-alanyada-sahillere-denize-girmek-tehlikelidir-tabelalari-1cadf.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T11:50:01+03:00",
-   "baslik": "Alanya'da sarı kodlu sağanak yağış uyarısı verildi",
-   "dosya": "20261224-alanyada-sari-kodlu-saganak-yagis-uyarisi-verildi-b6b83.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T12:36:07+03:00",
-   "baslik": "Alanya'da baba oğul kavgasında oğul satırla saldırdı, baba tabancayla vurdu",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/alanyada-baba-ogul-tartismasi-kanli-bitti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261225-alanyada-baba-ogul-kavgasinda-ogul-satirla-saldirdi-baba-fdb6c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-25T12:37:18+03:00",
-   "baslik": "Alanya'da eşi tarafından eve kilitlenen anne ve bebek kurtarıldı",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/alanyada-esini-ve-3-aylik-bebegini-eve-kilitleyip-gitti-anne-ile-bebek-itfaiye-ve-jandarma-119562159",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261225-alanyada-esi-tarafindan-eve-kilitlenen-anne-ve-bebek-dbaa3.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): görüntü puanlaması yapılamadı: RuntimeError"
-   }
-  },
-  {
-   "tarih": "2026-12-25T12:40:12+03:00",
-   "baslik": "Alanya'da planlı su kesintisi bulunmuyor",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-su-kesintisi-yasanacak-25-aralik-su-kesintisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261225-alanyada-planli-su-kesintisi-bulunmuyor-29a42.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "719a3e9a8949d91a",
-    "puan": 8,
-    "gerekce": "Brief'te istenen musluk ve akan su öğesini net ve kaliteli biçimde karşılıyor.",
-    "gorunen": "Mutfak evyesindeki musluktan tazyikli şekilde akan su",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-25T12:41:58+03:00",
-   "baslik": "Alanya'da evsizler sıcak yuvalara yerleştiriliyor",
-   "kaynak": "www.alanyagazetesi.com.tr",
-   "kaynak_url": "https://www.alanyagazetesi.com.tr/alanya-da-evsizlere-konaklama-projesi-basladi-gordugunuz-an-112-yi-arayin-4571",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261225-alanyada-evsizler-sicak-yuvalara-yerlestiriliyor-db3ea.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "1ae4cac50db509cf",
-    "puan": 7,
-    "gerekce": "Sokakta yaşayan evsiz insan konusunu somut şekilde yansıtmaktadır.",
-    "gorunen": "Sokakta battaniye altında oturan evsiz bir kişi ve köpeği.",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-25T12:42:50+03:00",
-   "baslik": "Antalyaspor'da Ömer Faruk Beyaz ve Fotis Pseftis fesih başvurusunda bulundu",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/o-futbolcular-da-fesih-basvurusu-yapti-iste-antalyasporda-futbolcularin-son-durumu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261225-antalyasporda-omer-faruk-beyaz-ve-fotis-pseftis-fesih-3176f.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-25T12:43:40+03:00",
    "baslik": "Ak Parti Antalya İl Gençlik Kolları Başkanlığına Batuhan Memiş aday oldu",
@@ -11231,6 +11090,143 @@
    "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
    "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
    "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T15:08:05+03:00",
+   "baslik": "Antalya'da acil servislerde yoğunluk yaşanıyor",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/antalyada-acil-servislerde-yogunluk-koronavirus-vakalari-suruyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261226-antalyada-acil-servislerde-yogunluk-yasaniyor-fa0eb.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-26T15:09:02+03:00",
+   "baslik": "Alanya'da plakasını bandana ile gizleyip makas atan motosikletli kaza yaptı",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/tikla-izle-ibretlik-olay-alanyada-plakayi-gizledi-makas-atti-kaza-yapti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261226-alanyada-plakasini-bandana-ile-gizleyip-makas-atan-6a2f3.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "c159aa3c5ab9d6f9",
+    "puan": 7,
+    "gerekce": "Motosiklet kazasını ve hasarlı aracı somut şekilde gösteriyor, haberi iyi destekliyor.",
+    "gorunen": "Asfaltta kazaya karışmış mavi bir motosiklet ve otomobil",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-26T15:09:34+03:00",
+   "baslik": "Antalya'nın en yüksek puanlı 10 lisesi açıklandı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/rehber-ogretmen-keskin-antalyanin-en-yuksek-puanli-10-lisesini-acikladi-zirvede-hangi-okul-var",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261226-antalyanin-en-yuksek-puanli-10-lisesi-aciklandi-503a4.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-26T15:09:41+03:00",
+   "baslik": "Antalya'da 24 saatte hazırlanan Yılbaşı Gecesi Hırsızı oyunu sahnelendi",
+   "kaynak": "DHA | Demirören Haber Ajansı",
+   "kaynak_url": "https://www.dha.com.tr/yerel-haberler/antalya/yilbasi-gecesi-hirsizi-alkislandi-3007577",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261226-antalyada-24-saatte-hazirlanan-yilbasi-gecesi-hirsizi-oyunu-a3014.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "f391d68bab285642",
+    "puan": 8,
+    "gerekce": "Tiyatro sahnesini ve oyuncuları açıkça gösteriyor, habere uygun bir stok görsel.",
+    "gorunen": "Sahne üstünde kostümlü oyuncuların yer aldığı bir tiyatro oyunu performansı.",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-26T15:10:06+03:00",
+   "baslik": "Antalya Müzesi inşaatında çalışmalar durdu ve açılış tarihi ertelendi",
+   "dosya": "20261224-antalya-muzesi-insaatinda-calismalar-durdu-ve-acilis-tarihi-80594.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T15:10:06+03:00",
+   "baslik": "Antalya'da 24 Aralık nöbetçi eczaneler listesi açıklandı",
+   "dosya": "20261224-antalyada-24-aralik-nobetci-eczaneler-listesi-aciklandi-08f83.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T15:10:06+03:00",
+   "baslik": "Antalya'da kaçakçılık operasyonlarında 8 şüpheli tutuklandı",
+   "dosya": "20261224-antalyada-kacakcilik-operasyonlarinda-8-supheli-tutuklandi-5d7dc.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T15:10:06+03:00",
+   "baslik": "Antalya'da motosiklet kazasında ölen gencin davasında sanığa hapis cezası",
+   "dosya": "20261224-antalyada-motosiklet-kazasinda-olen-gencin-davasinda-saniga-41ea6.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T15:10:06+03:00",
+   "baslik": "Antalya'da taksi esnafı için hasılat esaslı vergi sistemi masaya yatırıldı",
+   "dosya": "20261224-antalyada-taksi-esnafi-icin-hasilat-esasli-vergi-sistemi-84037.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T15:10:06+03:00",
+   "baslik": "Btp Antalya heyetinden Birleşik Emekliler Sendikasına ziyaret",
+   "dosya": "20261224-btp-antalya-heyetinden-birlesik-emekliler-sendikasina-4a8b6.md",
+   "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }

@@ -42,7 +42,7 @@ kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-taksi-vergisi-ist
 bekleme:
   ilk: '2026-12-24T23:03:57+03:00'
   deneme: 0
-  sonraki: '2026-12-26T14:53:12+03:00'
+  sonraki: '2026-12-26T15:55:06+03:00'
   brief:
     ana_konu: Antalya'da taksi esnafı için vergi ve mali cihaz uygulamalarının ele alındığı toplantı
     olmasi_gereken:
