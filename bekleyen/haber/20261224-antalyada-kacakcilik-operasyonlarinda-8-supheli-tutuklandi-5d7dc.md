@@ -41,7 +41,7 @@ kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-bir-haftalik-kaca
 bekleme:
   ilk: '2026-12-24T15:04:07+03:00'
   deneme: 1
-  sonraki: '2026-12-24T21:04:07+03:00'
+  sonraki: '2026-12-26T22:25:31+03:00'
   brief:
     ana_konu: Antalya'da polis ekiplerinin gerçekleştirdiği kaçakçılık operasyonu.
     olmasi_gereken:
@@ -61,7 +61,7 @@ bekleme:
     - polis operasyonu
     tarihi_haber: false
     hassas: true
-  son_sonuc: adayların hepsi elendi (tekrar/indirme/kalite)
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798112033
 ---
 Antalya Emniyet Müdürlüğü ekiplerinin kent genelinde son bir haftada yürüttüğü kaçakçılık ve organize suçlarla mücadele çalışmalarında 6 farklı olaya müdahale edildi. Operasyonlarda 43 kişi hakkında adli işlem yapılırken, 8 kişi tutuklandı ve arama kararı bulunan 1 kişi yakalandı.
