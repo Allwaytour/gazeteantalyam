@@ -2,8 +2,6 @@
 title: Alanya'da sarı kodlu sağanak yağış uyarısı verildi
 date: '2026-12-24T20:01:00+03:00'
 ozet: Meteoroloji verilerine göre ilçede kuvvetli sağanak bekleniyor. Alanya'da 25 Aralık 2026 Cuma günü için henüz okul tatili kararı bulunmuyor.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler:
@@ -15,24 +13,32 @@ gorsel_sinif: yagis
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1-haber3
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Gece saatlerinde yağmur altında şemsiye tutan bir kadın
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Yağmurlu hava temasını doğrudan destekliyor, okuru yanıltmıyor.'
+  surum: b2
   konu_imza: 73b5c84b7414
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/ab3632fe4d57fb17.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Yağmurlu hava temasını doğrudan destekliyor, okuru yanıltmıyor.
+    tarih: '2026-12-26T16:10:58+03:00'
+  hat: b2
+  arama_surum: antalya-4
+  durum: onaylandi
   kurum: k6
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -40,31 +46,9 @@ otomatik: true
 yz: true
 kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/yarin-alanyada-okullar-tatil-mi-25-aralik-2026-cuma
-bekleme:
-  ilk: '2026-12-24T20:04:42+03:00'
-  deneme: 0
-  sonraki: '2026-12-26T15:23:10+03:00'
-  brief:
-    ana_konu: Alanya'da Meteoroloji tarafından sarı kodlu sağanak yağış uyarısı yapılması
-    olmasi_gereken:
-    - yağmurlu hava
-    - bulutlu gökyüzü
-    varliklar:
-    - ad: Alanya
-      tur: mekan
-    kacinilacaklar:
-    - kar
-    - güneş
-    sorgular_en:
-    - heavy rain street
-    - storm weather Turkey
-    sorgular_tr:
-    - şiddetli yağmur
-    - sağanak yağış
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
-  kaynak_ts: 1798131660
+gorsel: /images/haber-gorsel/ab3632fe4d57fb17.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Meteoroloji Genel Müdürlüğü tahminlerine göre Alanya'da 25 Aralık 2026 Cuma günü hava sağanak yağışlı geçecek. İlçede en düşük sıcaklık 15, en yüksek sıcaklık ise 22 derece olarak öngörülüyor.
 
