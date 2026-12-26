@@ -43,7 +43,7 @@ kaynak_url: https://www.yenialanya.com/yarin-alanyada-okullar-tatil-mi-25-aralik
 bekleme:
   ilk: '2026-12-24T20:04:42+03:00'
   deneme: 0
-  sonraki: '2026-12-26T14:24:05+03:00'
+  sonraki: '2026-12-26T15:23:10+03:00'
   brief:
     ana_konu: Alanya'da Meteoroloji tarafından sarı kodlu sağanak yağış uyarısı yapılması
     olmasi_gereken:
