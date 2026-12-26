@@ -41,8 +41,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/antalya/sevgi-evi-iddiasi-gundem-oldu-bakanlik-inceleme-baslatti/392077
 bekleme:
   ilk: '2026-12-23T19:10:30+03:00'
-  deneme: 1
-  sonraki: '2026-12-26T10:22:23+03:00'
+  deneme: 2
+  sonraki: '2026-12-24T07:10:30+03:00'
   brief:
     ana_konu: Sosyal medyadaki iddialar üzerine Aile ve Sosyal Hizmetler Bakanlığı tarafından başlatılan inceleme.
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - kamu binası
     tarihi_haber: false
     hassas: true
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: adayların hepsi elendi (tekrar/indirme/kalite)
   kaynak_ts: 1798034880
 ---
 Antalya'da sosyal medya platformlarında paylaşılan bir video, çocukların güvenliği hakkında tartışmalara yol açtı. Sevgi Evi karşısında yaşadığını ifade eden bir vatandaş, kurumdan geldiğini öne sürdüğü çocuk seslerini kayda aldı. Paylaşımda yer alan ve yardım çağrısı içeren sözler kamuoyunda geniş yankı uyandırdı.
