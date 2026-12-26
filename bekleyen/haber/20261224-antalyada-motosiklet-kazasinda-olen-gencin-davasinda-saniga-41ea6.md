@@ -42,7 +42,7 @@ kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-mot
 bekleme:
   ilk: '2026-12-24T15:33:52+03:00'
   deneme: 2
-  sonraki: '2026-12-27T01:56:07+03:00'
+  sonraki: '2026-12-27T02:55:02+03:00'
   brief:
     ana_konu: Antalya'da motosiklet kazası davası sonucunda sanığa hapis cezası verilmesi
     olmasi_gereken:
@@ -61,7 +61,7 @@ bekleme:
     - Antalya Adliyesi
     tarihi_haber: false
     hassas: true
-  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798114241
 ---
 Antalya 34. Asliye Ceza Mahkemesindeki duruşmaya tutuksuz sanık Orhan A. katılmadı. Duruşmada maktul Sezan'ın babası müşteki Yusuf Sezan ile taraf avukatları hazır bulundu. Hakimin açıkladığı karara göre sanık, "taksirle bir kişinin ölümüne neden olma" suçundan 2 yıl 6 ay hapis cezası aldı. Sanığın pişmanlık göstermemesi nedeniyle cezada indirim uygulanmadı.
