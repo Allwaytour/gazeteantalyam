@@ -44,7 +44,7 @@ kaynak_url: https://www.antalyaekspres.com.tr/acilis-tarihi-geldi-insaat-halen-b
 bekleme:
   ilk: '2026-12-24T12:03:26+03:00'
   deneme: 0
-  sonraki: '2026-12-26T04:21:17+03:00'
+  sonraki: '2026-12-26T05:21:42+03:00'
   brief:
     ana_konu: Antalya Müzesi inşaat sahasındaki çalışmaların durdurulması ve gecikmesi
     olmasi_gereken:
