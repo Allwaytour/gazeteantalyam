@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-16T23:22:49+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-16T23:53:00+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6943,143 +6930,25 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-26T22:08:15+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2,
+    "commons": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.33,
+   "islenen": 11
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-25T19:24:45+03:00",
-   "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
-   "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T19:24:45+03:00",
-   "baslik": "Alanya Belediyespor Sungurlu maçına hazırlanıyor",
-   "dosya": "20261224-alanya-belediyespor-sungurlu-macina-hazirlaniyor-07cf8.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "bekliyor (sonraki deneme 04:34)"
-  },
-  {
-   "tarih": "2026-12-25T19:35:54+03:00",
-   "baslik": "TG Enerji Akseki'de depolamalı GES projesinin yerini değiştirdi",
-   "kaynak": "Enerji Günlüğü",
-   "kaynak_url": "https://www.enerjigunlugu.net/tg-enerji-antalyada-kuracagi-geste-yer-degisikligi-yapacak-71150h.htm",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261225-tg-enerji-aksekide-depolamali-ges-projesinin-yerini-4d3c5.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "e116490e0620b7b3",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan güneş enerjisi santrali sahasını ve panelleri net bir şekilde göstermektedir.",
-    "gorunen": "Yeşil arazi üzerine kurulu güneş enerjisi panelleri",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-25T19:36:20+03:00",
-   "baslik": "Miran: 4688 sayılı Kanun yeniden düzenlenmelidir",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/egitim-bir-sen-antalya-1-nolu-sube-baskani-miran-4688-sayili-kanun-yeniden-duzenlenmelidir-119562552",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261225-miran-4688-sayili-kanun-yeniden-duzenlenmelidir-f3f5c.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-25T19:37:19+03:00",
-   "baslik": "Hüda Par il başkanı Durmaz'dan Antalya'da organik üretim ziyareti",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/durmazdan-organik-uretim-vurgusu-yeni-girisimcilere-firsat",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: HÜDA → Hüda",
-     "baslik: PAR → Par",
-     "baslik: İl → il",
-     "baslik: Başkanı → başkanı"
-    ],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261225-huda-par-il-baskani-durmazdan-antalyada-organik-uretim-e06e5.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-25T19:37:58+03:00",
-   "baslik": "Alanya Belediyespor Sungurlu maçına hazırlanıyor",
-   "dosya": "20261224-alanya-belediyespor-sungurlu-macina-hazirlaniyor-07cf8.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T19:37:58+03:00",
-   "baslik": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı",
-   "dosya": "20261224-alanyada-sahillere-denize-girmek-tehlikelidir-tabelalari-1cadf.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T19:37:58+03:00",
-   "baslik": "Alanya'da sarı kodlu sağanak yağış uyarısı verildi",
-   "dosya": "20261224-alanyada-sari-kodlu-saganak-yagis-uyarisi-verildi-b6b83.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T19:37:58+03:00",
-   "baslik": "Alanya'daki engelsiz atölyede 2 bin lamba üretildi",
-   "dosya": "20261224-alanyadaki-engelsiz-atolyede-2-bin-lamba-uretildi-b05a7.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-25T19:37:58+03:00",
-   "baslik": "Alanya'daki sağlık çalışanlarının kıyafet standartlarını bakanlık belirleyecek",
-   "dosya": "20261224-alanyadaki-saglik-calisanlarinin-kiyafet-standartlarini-ca286.md",
-   "deneme": 1,
-   "sonuc": "seçildi (8/10, pixabay)",
-   "durum": "yayinlandi"
-  },
-  {
-   "tarih": "2026-12-25T19:37:58+03:00",
-   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
-   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-25T20:05:56+03:00",
    "baslik": "Alanya'da Anavatan Partisi teşkilatı topluca istifa etti",
@@ -11238,6 +11107,169 @@
    "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T22:08:31+03:00",
+   "baslik": "Alanya açıklarında 2,6 büyüklüğünde deprem meydana geldi",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/akdenizde-alanya-aciklarinda-deprem-mi-oldu-kandilli-verileri-aciklandi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynakta bulunmayan sayı"
+    ],
+    "degisiklikler": [
+     "spot: Rasathanesinin → Rasathanesi'nin",
+     "metin: Enstitüsünün → Enstitüsü'nün"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261226-alanya-aciklarinda-2-6-buyuklugunde-deprem-meydana-geldi-92695.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-26T22:08:38+03:00",
+   "baslik": "Antalya'da altı ilçede planlı elektrik kesintisi yapılacak",
+   "kaynak": "Çağdaş Burdur Gazetesi",
+   "kaynak_url": "https://www.cagdasburdur.com/antalyada-27-aralikta-elektrik-kesintisi-6-ilcede-elektrikler-kesilecek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261226-antalyada-alti-ilcede-planli-elektrik-kesintisi-yapilacak-f847c.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "24db213f6815dee5",
+    "puan": 8,
+    "gerekce": "Brief'te istenen elektrik panosunu ve kabloları net şekilde göstermektedir, haberin içeriğiyle doğrudan uyumludur.",
+    "gorunen": "Elektrik panosu ve kablolar",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-26T22:08:56+03:00",
+   "baslik": "Alanya Ahmet Tokuş Bulvarı'nda parke taşlar sökülüyor",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/alanya-sahil-yolunda-parke-donemi-sona-eriyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261226-alanya-ahmet-tokus-bulvarinda-parke-taslar-sokuluyor-c4e44.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "efc5210ceae93cdc",
+    "puan": 7,
+    "gerekce": "Haberin konusu olan bisiklet yolları ve sahil şeridini gösteriyor ancak Alanya yerine Antalya'da çekilmiş olması puan kırıyor.",
+    "gorunen": "Antalya sahilinde bisiklet yolu ve park halindeki araçlar",
+    "taninir_yuz": false,
+    "cekim_yili": "2020",
+    "yerel_esleme": true
+   }
+  },
+  {
+   "tarih": "2026-12-26T22:09:14+03:00",
+   "baslik": "Anamur'da Eyüp Can Güner'in ölümüne ağırlaştırılmış müebbet hapis",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/12-yasindaki-eyup-canin-olumunde-gerekceli-karar-aciklandi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261226-anamurda-eyup-can-gunerin-olumune-agirlastirilmis-muebbet-47c56.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-26T22:09:41+03:00",
+   "baslik": "Antalya'da marketlerde yılbaşı sepetleri 7 bin liraya ulaşıyor",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/2027-yilbasi-sepetlerinde-fiyat-yarisi-basladi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261226-antalyada-marketlerde-yilbasi-sepetleri-7-bin-liraya-c1244.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "91514bac39b6e6c8",
+    "puan": 7,
+    "gerekce": "Alışveriş sepeti ve market ortamı görseli haberin gıda ve sepet temasını kısmen destekliyor.",
+    "gorunen": "Market kasası önünde taze domatesler ve alışveriş sepeti",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-26T22:11:38+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T22:11:38+03:00",
+   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
+   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T22:11:38+03:00",
+   "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
+   "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T22:11:38+03:00",
+   "baslik": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı",
+   "dosya": "20261224-alanyada-sahillere-denize-girmek-tehlikelidir-tabelalari-1cadf.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T22:11:38+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T22:11:38+03:00",
+   "baslik": "Antalya Müzesi inşaatında çalışmalar durdu ve açılış tarihi ertelendi",
+   "dosya": "20261224-antalya-muzesi-insaatinda-calismalar-durdu-ve-acilis-tarihi-80594.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
  ]
