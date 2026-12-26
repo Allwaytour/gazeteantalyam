@@ -44,7 +44,7 @@ kaynak_url: https://www.antalyaekspres.com.tr/akdogan-konyadaki-facia-antalyada-
 bekleme:
   ilk: '2026-12-24T12:04:18+03:00'
   deneme: 0
-  sonraki: '2026-12-26T05:30:35+03:00'
+  sonraki: '2026-12-26T12:24:05+03:00'
   brief:
     ana_konu: İnşaat Mühendisleri Odası Antalya Şube Başkanı Mehmet Soner Akdoğan'ın deprem güvenliği konulu basın toplantısı.
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - açıklama kürsüsü
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798101120
 ---
 İnşaat Mühendisleri Odası Antalya Şubesi tarafından düzenlenen basın toplantısında konuşan Şube Başkanı Mehmet Soner Akdoğan, Antalya'nın deprem güvenliği ve Deprem Master Planı'na ilişkin açıklama yaptı. Büyükşehir Belediyesi tarafından hazırlanan Deprem Master Planı'nı değerli bulduklarını belirten Akdoğan, raporun saha verilerinin yetersiz olduğunu savundu.

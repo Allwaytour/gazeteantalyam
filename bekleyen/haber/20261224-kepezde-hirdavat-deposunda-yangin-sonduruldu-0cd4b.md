@@ -41,7 +41,7 @@ kaynak_url: https://www.antalyaekspres.com.tr/kepezde-hirdavat-deposunda-yangin
 bekleme:
   ilk: '2026-12-24T11:49:43+03:00'
   deneme: 0
-  sonraki: '2026-12-24T13:49:43+03:00'
+  sonraki: '2026-12-26T12:24:05+03:00'
   brief:
     ana_konu: Kepez'deki bir hırdavat deposunda çıkan yangına itfaiyenin müdahale etmesi
     olmasi_gereken:
