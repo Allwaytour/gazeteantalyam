@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-16T15:22:07+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-16T15:52:10+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6930,91 +6915,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 11
+  },
+  {
+   "tarih": "2026-12-26T12:37:16+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-25T10:34:45+03:00",
-   "baslik": "Antalya için planlama ajansı önerisi yeniden gündeme getirildi",
-   "dosya": "20261223-antalya-icin-planlama-ajansi-onerisi-yeniden-gundeme-46587.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T10:34:45+03:00",
-   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
-   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T10:34:45+03:00",
-   "baslik": "Antalya'da otobüsçülerden takograf zorunluluğunun kaldırılması talebi",
-   "dosya": "20261223-antalyada-otobusculerden-takograf-zorunlulugunun-be3c5.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T10:34:45+03:00",
-   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
-   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T10:34:45+03:00",
-   "baslik": "Konyaaltı'nda kanala düşen minibüsün sürücüsü 2.62 promil alkollü çıktı",
-   "dosya": "20261223-konyaaltinda-kanala-dusen-minibusun-surucusu-2-62-promil-7cafa.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-25T11:05:05+03:00",
-   "baslik": "Corendon airlines antalya ile cidde arasında uçuşlara başlıyor",
-   "kaynak": "Turizm Proje Dergisi",
-   "kaynak_url": "https://www.turizmprojedergisi.com/haber-detay/corendon-airlines-antalya-ile-cidde-yi-birbirine-bagliyor/7969",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: rakam"
-    ],
-    "degisiklikler": [
-     "baslik: Airlines → airlines",
-     "baslik: Antalya → antalya",
-     "baslik: Cidde → cidde"
-    ],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261225-corendon-airlines-antalya-ile-cidde-arasinda-ucuslara-a0d52.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-25T11:05:19+03:00",
-   "baslik": "Aksu'da kimyasal ilaçsız Kaliforniya biberi üretiliyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/aksu/antalyada-45-donumluk-serada-kimyasal-ilacsiz-uretim-ihracatta-fire-vermiyor/392186",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "yeni özel ad"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261225-aksuda-kimyasal-ilacsiz-kaliforniya-biberi-uretiliyor-85024.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-12-25T11:05:30+03:00",
    "baslik": "Aksu'da öğrencilere sıfır atık ve geri dönüşüm eğitimi verildi",
@@ -11344,6 +11262,79 @@
    "tarih": "2026-12-26T12:08:37+03:00",
    "baslik": "Alanya'da sarı kodlu sağanak yağış uyarısı verildi",
    "dosya": "20261224-alanyada-sari-kodlu-saganak-yagis-uyarisi-verildi-b6b83.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T12:39:15+03:00",
+   "baslik": "52 Orduspor FK ikinci yarı hazırlıkları için Antalya'da kampa girdi",
+   "kaynak": "Ünye Kent Gazetesi",
+   "kaynak_url": "https://unyekent.com/haber/52-orduspor-fk-ikinci-yari-hazirliklarina-antalyada-basladi-74439",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261226-52-orduspor-fk-ikinci-yari-hazirliklari-icin-antalyada-kampa-57444.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "3f9ff3cedcc3c68e",
+    "puan": 7,
+    "gerekce": "İnsansız ve işaretsiz uygun saha nesnesi.",
+    "gorunen": "Çim saha ve köşe bayrağı",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-26T12:40:48+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T12:40:48+03:00",
+   "baslik": "Antalya Müzesi inşaatında çalışmalar durdu ve açılış tarihi ertelendi",
+   "dosya": "20261224-antalya-muzesi-insaatinda-calismalar-durdu-ve-acilis-tarihi-80594.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T12:40:48+03:00",
+   "baslik": "Antalya'da 24 Aralık nöbetçi eczaneler listesi açıklandı",
+   "dosya": "20261224-antalyada-24-aralik-nobetci-eczaneler-listesi-aciklandi-08f83.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T12:40:48+03:00",
+   "baslik": "Antalya'da kaçakçılık operasyonlarında 8 şüpheli tutuklandı",
+   "dosya": "20261224-antalyada-kacakcilik-operasyonlarinda-8-supheli-tutuklandi-5d7dc.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T12:40:48+03:00",
+   "baslik": "Antalya'da motosiklet kazasında ölen gencin davasında sanığa hapis cezası",
+   "dosya": "20261224-antalyada-motosiklet-kazasinda-olen-gencin-davasinda-saniga-41ea6.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-26T12:40:48+03:00",
+   "baslik": "Antalya'da taksi esnafı için hasılat esaslı vergi sistemi masaya yatırıldı",
+   "dosya": "20261224-antalyada-taksi-esnafi-icin-hasilat-esasli-vergi-sistemi-84037.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
