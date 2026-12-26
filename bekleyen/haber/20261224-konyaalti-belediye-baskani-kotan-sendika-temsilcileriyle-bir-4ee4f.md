@@ -45,7 +45,7 @@ kaynak_url: https://www.dha.com.tr/yerel-haberler/antalya/baskan-kotan-sendikala
 bekleme:
   ilk: '2026-12-24T21:05:07+03:00'
   deneme: 0
-  sonraki: '2026-12-26T19:04:27+03:00'
+  sonraki: '2026-12-26T23:33:39+03:00'
   brief:
     ana_konu: Konyaaltı Belediye Başkanı Cem Kotan, işçi sendikaları temsilcilerini ağırladı.
     olmasi_gereken:
@@ -68,7 +68,7 @@ bekleme:
     - başkanlık makamı toplantı
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798114901
 ---
 Konyaaltı Belediye Başkanı Cem Kotan, Çağdaş Belediye ve Genel Hizmetler İşçileri Sendikası ve Türkiye Devrimci İşçi Sendikaları Konfederasyonu Antalya Şubesi temsilcilerini ağırladı. Görüşmelerde çalışma hayatı, sendikal haklar ve belediye emekçilerinin koşulları ele alındı.

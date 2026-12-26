@@ -42,7 +42,7 @@ kaynak_url: http://12punto.com.tr/gundem/antalyada-12-gundur-kayip-olan-10-yasin
 bekleme:
   ilk: '2026-12-24T17:33:42+03:00'
   deneme: 0
-  sonraki: '2026-12-24T19:33:42+03:00'
+  sonraki: '2026-12-26T23:33:39+03:00'
   brief:
     ana_konu: Serik'te dereye düşen çocuğun cansız bedenine ulaşıldı
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - jandarma arama çalışması
     tarihi_haber: false
     hassas: true
-  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798121356
 ---
 Antalya'nın Serik ilçesinde 13 Aralık'ta kardeşiyle birlikte dereye düşerek akıntıya kapılan 10 yaşındaki Murat Çakar'dan acı haber geldi. Murat'ın cansız bedeni, arama çalışmalarının 12'nci gününde olay yerine yaklaşık 15 kilometre mesafede bulundu.

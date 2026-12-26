@@ -41,7 +41,7 @@ kaynak_url: https://www.antalyaekspres.com.tr/kepezde-hirdavat-deposunda-yangin
 bekleme:
   ilk: '2026-12-24T11:49:43+03:00'
   deneme: 0
-  sonraki: '2026-12-26T19:04:27+03:00'
+  sonraki: '2026-12-26T23:33:39+03:00'
   brief:
     ana_konu: Kepez'deki bir hırdavat deposunda çıkan yangına itfaiyenin müdahale etmesi
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - itfaiye söndürme çalışması
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): aday yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798101360
 ---
 Kepez ilçesine bağlı Avni Tolunay Mahallesi'ndeki bir hırdavat deposunda, saat 10.00 sıralarında yangın çıktı. Depodan yükselen dumanı görenlerin ihbarıyla bölgeye polis, itfaiye ve sağlık ekibi sevk edildi. Olay yerine gelen itfaiye ekibinin çalışmasıyla yangın kontrol altına alınarak söndürüldü. Söndürme çalışmaları sürdüğü sırada depoda bulunan malzemelerin bir kısmı dışarı çıkarılarak kurtarıldı. Yangında zarar gören ve yanan malzemeler de dışarı alındı. Yangının söndürülmesinin ardından itfaiye ekibi köpük sıkma çalışması yaptı. Yangının çıkış nedeni araştırılıyor.
