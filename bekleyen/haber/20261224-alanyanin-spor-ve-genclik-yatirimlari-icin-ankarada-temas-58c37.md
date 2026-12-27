@@ -45,7 +45,7 @@ kaynak_url: https://www.mansetalanya.com/olimpik-havuz-spor-salonu-genclik-merke
 bekleme:
   ilk: '2026-12-24T23:33:57+03:00'
   deneme: 1
-  sonraki: '2026-12-27T06:24:01+03:00'
+  sonraki: '2026-12-27T07:24:10+03:00'
   brief:
     ana_konu: AK Parti Alanya İlçe Başkanı Mehmet Şarani Tavlı'nın Gençlik ve Spor Bakan Yardımcısı Hamza Yerlikaya'yı ziyareti
     olmasi_gereken:
