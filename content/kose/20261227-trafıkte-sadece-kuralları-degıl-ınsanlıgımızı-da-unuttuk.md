@@ -5,6 +5,9 @@ date: 2026-12-27T22:59:00+03:00
 ozet: Antalya'nın trafik sorununu yıllardır konuşuyoruz. Yetersiz yolları, kavşakları, artan araç sayısını ve ulaşım yatırımlarını tartışıyoruz.
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261227-trafikte-sadece-kurallari-degil-insanligimizi-da-unuttuk/
+aliases:
+- '/kose/20261227-trafıkte-sadece-kuralları-degıl-ınsanlıgımızı-da-unuttuk/'
 ---
 
 Peki, hiç dönüp kendimize bakıyor muyuz?
