@@ -282658,7 +282658,7 @@
   },
   "20261225-antalyasporda-bunyamin-balci-transferi-icin-gorusmeler-9a076.md": {
    "surum": "t2",
-   "tarih": "2026-12-27T09:27:47+03:00",
+   "tarih": "2026-12-27T11:09:23+03:00",
    "baslik": "Antalyaspor'da Bünyamin Balcı transferi için görüşmeler sürüyor",
    "durum": "bekliyor",
    "metin": {},
@@ -282675,12 +282675,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 2,
-     "gerekce": "Haberle sadece kategori düzeyinde ilişkili, stok görsel.",
-     "gorunen": "Futbol sahası köşe gönderi",
+     "puan": 5,
+     "gerekce": "Transfer görüşmesi haberi için doğrudan futbol temalı stok görsel tercih edilmiş, konuyu dolaylı yansıtıyor.",
+     "gorunen": "Yakın plan futbol sahası köşe bayrağı ve top",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 2 < 7; kesin ret: spor dalı doğrulanamadı"
+     "neden": "puan 5 < 7; kesin ret: spor dalı doğrulanamadı"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -284613,7 +284613,7 @@
   },
   "20261226-antalyasporda-dogukan-ozkan-sozlesmesini-tek-tarafli-9b4e7.md": {
    "surum": "t2",
-   "tarih": "2026-12-27T09:27:47+03:00",
+   "tarih": "2026-12-27T11:09:23+03:00",
    "baslik": "Antalyaspor'da Doğukan Özkan sözleşmesini tek taraflı feshetti",
    "durum": "bekliyor",
    "metin": {},
@@ -284630,18 +284630,162 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 2,
-     "gerekce": "Haberle sadece kategori düzeyinde ilişkili, stok görsel.",
-     "gorunen": "Futbol kalesi ve top",
+     "puan": 5,
+     "gerekce": "Spor haberiyle doğrudan ilgili ancak oyuncu feshi haberi için genel bir futbol görseli düzeyinde kalıyor.",
+     "gorunen": "Futbol kalesinin ağları ve içinde futbol topu",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 2 < 7"
-    }
+     "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Antalyasporlu futbolcu Doğukan Özkan sözleşmesini tek taraflı feshetti.",
+     "olmasi_gereken": [
+      "futbol kalecisi",
+      "futbol topu",
+      "antrenman sahası"
+     ],
+     "varliklar": [
+      {
+       "ad": "Antalyaspor",
+       "tur": "takim"
+      },
+      {
+       "ad": "Beşiktaş",
+       "tur": "takim"
+      },
+      {
+       "ad": "Doğukan Özkan",
+       "tur": "kisi"
+      },
+      {
+       "ad": "Kenneth Paal",
+       "tur": "kisi"
+      }
+     ],
+     "kacinilacaklar": [
+      "basketbol topu",
+      "tenis kortu"
+     ],
+     "sorgular_en": [
+      "football goalkeeper training",
+      "soccer player sad on pitch"
+     ],
+     "sorgular_tr": [
+      "Antalyaspor antrenman",
+      "futbol kalecisi"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "5d953f29f727c963",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g12c33a0fa138af3cda670f32411e3b260058b3d7f072f43fa6bb4a257cd01e6d49e77dd28b50f9f63b3d6b8b29eeb988e4536f35047cb2ec6f5fc2bd551d380c_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanya-1221-fsk-son-dakikalarda)"
+     },
+     {
+      "id": "a1019a08867dd2a2",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g492798f67f8307c7165d39897743fdf2a364d28c36a41c1fa538363c6e104ceb730382b31dbc6653b62150d57a9cf642_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyasporda-juergen-elitim-an)"
+     },
+     {
+      "id": "4f6113750b60c0d6",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gbef77e2b5439d8f198533840982ee476753c99975594df333f73a7ffb851234fe2feda1848749df77ca14ac05bd07fefc9392fa11318e7e9129623811e6eead7_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-manavgat-belediyespor-deplasman)"
+     },
+     {
+      "id": "4d199707537267b7",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g929aee8a6aa25c2c0ce771aae995b6fee4d96c1cfd1572370e821d29b7f99ee8985271350408ae6125719d718b8d245866d98d8db08b5ed09c3bd15bbd003955_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261119-antalyaspor-erokspor-deplasmani)"
+     },
+     {
+      "id": "863aaabaf6ac615e",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g39cde1c5715a74cc985bf44304e51025c54c89e8f259955beb2d043bf3247da4836986e8cffc84dce658be657007f5fd1f9f282fdcec78f5ef881210c5803e81_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-istanbul-karmasi-uefa-regions-c)"
+     },
+     {
+      "id": "998fba5d109caf26",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g5783ee2421b1a75863de197029f27914d7b4e277cf044d39a4a4e7bab08a5886d15ae1a4cda7de9ce6cb8256963530b54efb76235dca43e7cfc3091d51c358e8_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261222-1207-antalyaspor-evinde-yukseko)"
+     },
+     {
+      "id": "830dd293f12a2aa5",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g9ef08fc9d9e38a310024fd624524516f96389b165c892438dc44e1750382036cd276807ec4a26893a8534325cf07564762ea68e074984aafe99834d7f119ca6c_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261129-galatasarayda-besiktas-derbisi-)"
+     },
+     {
+      "id": "f457459fc5fadd2f",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g5620025a7b253327e3285965e6fdb30602a8608b050c2c32e78c7c69c3142c7e2125e233906bc2c4ce65526b8647e53d_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyaspor-kotu-gidise-konyaspo)"
+     },
+     {
+      "id": "b738edef7afac053",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g769877ab71c0ddfa47bac8661fb9d51305d38ca82589c6fbd6b51617bffe1a8c6694346ec6993ea62d6a29d3bd5a318b_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanyaspor-ile-konyaspor-alanya)"
+     },
+     {
+      "id": "3e4075b32c690b02",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g5a2d15555602aa18547b3b329109d2b6dd50566efce50713e927e4042969a2622b8e8c804150b7f2b495964f142cc759e029863efe80fd52126e2f8e783f8395_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261210-antalyaspor-ile-manisa-fk-maci-)"
+     },
+     {
+      "id": "af69989a85b550a7",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g98a2623500fdb1123fef4b2c87593af5df62cab5820a7c67b87678b843c709af2dff8755775fc54c3f06965e7b78dd0793dea8f8b5ebefc6e2cc6a26541985a5_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261208-antalyasporlu-oyuncunun-da-adi-)"
+     },
+     {
+      "id": "4ba46b4b796b989a",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Uygun güncel maç karesi bulunmadığından insansız ve işaretsiz branş nesnesi olarak kullanılabilir.",
+      "url": "https://pixabay.com/get/ga5423531dad4a129aaf5c555ee106b7115d7565179b47413a4ed06208d7b84d4bb0de5074a12d0238f2a6e6a46daa81ceea63cc1b51ea6f33cbe62993f42f9fb_640.jpg",
+      "neden": "kesin ret: spor dalı doğrulanamadı"
+     }
+    ],
+    "notlar": [
+     "Commons 'futbol kalecisi': 1 dosya izin filtresinde elendi"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
+   ]
   },
   "20261226-antalya-ultra-maratonu-basladi-38-ulkeden-1700-sporcu-04365.md": {
    "surum": "t2",
@@ -284674,7 +284818,7 @@
   },
   "20261226-52-orduspor-fk-ikinci-yari-hazirliklari-icin-antalyada-kampa-57444.md": {
    "surum": "t2",
-   "tarih": "2026-12-27T09:27:47+03:00",
+   "tarih": "2026-12-27T11:09:23+03:00",
    "baslik": "52 Orduspor FK ikinci yarı hazırlıkları için Antalya'da kampa girdi",
    "durum": "bekliyor",
    "metin": {},
@@ -284691,18 +284835,154 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 2,
-     "gerekce": "Haberle sadece kategori düzeyinde ilişkili, stok görsel.",
-     "gorunen": "Futbol sahası köşe gönderi",
+     "puan": 4,
+     "gerekce": "Kamp haberi için saha görseli kullanılmış; genel futbol temalı stok fotoğraf niteliğinde.",
+     "gorunen": "Yeşil saha ve köşe bayrağı",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 2 < 7; kesin ret: spor dalı doğrulanamadı"
-    }
+     "neden": "puan 4 < 7; kesin ret: spor dalı doğrulanamadı"
+    },
+    "brief": {
+     "ana_konu": "52 Orduspor FK, devre arası kampı için Antalya'da çalışmalarına başladı.",
+     "olmasi_gereken": [
+      "futbol takımı antrenmanı",
+      "futbolcular",
+      "çim saha"
+     ],
+     "varliklar": [
+      {
+       "ad": "52 Orduspor FK",
+       "tur": "takim"
+      },
+      {
+       "ad": "Antalya",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "kapalı spor salonu",
+      "basketbol maçı"
+     ],
+     "sorgular_en": [
+      "football team winter training camp",
+      "soccer players training on grass"
+     ],
+     "sorgular_tr": [
+      "futbol takımı kamp antrenmanı",
+      "Antalya futbol sahası"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "a1019a08867dd2a2",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g46891ede4a7767a56295053b372857b3f9df7cd385ac9b74662f9381c9403b896ee82a8690b476075c7bb57037ec485e_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyasporda-juergen-elitim-an)"
+     },
+     {
+      "id": "ce847c6ab5c158e0",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g6c9fea983fa16fb221c70761e8d391f9614868d39ee22913502b96c2997f4a5b002e485aa276d745d6a1cd4e6c60fd00d6345446ade526a8fe1680de30b62320_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanyaspor-isparta-32-maci-hazi)"
+     },
+     {
+      "id": "ae8e61ff48f956b1",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gcf63458eceaeef362b23287868672fa6610522f517735d5e983d07f4c8a9ff031bf6b7d5837fbced95a128b2ae65ba795d66a96b39bbb262e863fb9e3da5d66a_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261109-antalyanin-genc-yildizlari-umit)"
+     },
+     {
+      "id": "af1271dfdc8d6ef7",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g6c9fbeb4a0a335e479c0c9bcd2a34f94b68ace8286fa300c01d88dfacdcdc53523cbca1a711c199b635ec82c0e5df8b59930c04b66e69a4cc0f4bf9c93f671d2_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261217-antalyasporun-19-hafta-macini-y)"
+     },
+     {
+      "id": "4f6113750b60c0d6",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g6029c0004258fe309230b9dca2ce1d58efa0a9ad7a6f5fdc988f78d78ff5c1a52c95f895fc490998582945db633ef6860a58cd369dd33b7dc2d1d04e84c7ab4e_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-manavgat-belediyespor-deplasman)"
+     },
+     {
+      "id": "863aaabaf6ac615e",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g0df6dee76513eb17e0d042feb13a6a6349b97f6eb4b91a6e607b0423dd5192484a0ffde8589db4a37f2f6f0df623d5c95d815e1ea26941083d04b73f28686b7d_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-istanbul-karmasi-uefa-regions-c)"
+     },
+     {
+      "id": "02c35b97c42dfe7e",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ga71d0e3d82cc756d111c97b9cab2bad5c87096b477ff6b1b9eb81bea443fa6fc51c48210aa4f47b2bf33570d60d0c8d7135e94d3d75f0423aea5c5c6c0239279_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyaspor-maci-oncesi-fethiye)"
+     },
+     {
+      "id": "830dd293f12a2aa5",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g1688a89ce4effb96285fd6e9e0b9982cb5adb566a33af0dd01dbf96c5da1d9e243d6de41f56da2cf7434fb69b0bcecebe34bbde528c7ffe94387c7ac6464bb07_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261129-galatasarayda-besiktas-derbisi-)"
+     },
+     {
+      "id": "f457459fc5fadd2f",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g8e85db8e81d04c286c62544d4a9b37518c079e3050e1e80f99f9cad044ce7a55ece64d07d22ae084b0975934388034cf_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyaspor-kotu-gidise-konyaspo)"
+     },
+     {
+      "id": "b738edef7afac053",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gb4a5e57aa14c3657341d2f2184b07b21ebb828b3f0c13082b5c3eafb4e67f751873b0969e5bedd42b29ee6fb070c1d14_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanyaspor-ile-konyaspor-alanya)"
+     },
+     {
+      "id": "3bc848e42e8f7009",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Uygun güncel maç/antrenman karesi olmadığından insansız ve işaretsiz futbol topu nesnesi kullanıldı.",
+      "url": "https://pixabay.com/get/gb31b4500279a9e8e4acf66d32f30cd2ea0a1d2ae5631a116dd7f8b0c2506b2152a6678757c71f275c1162afd2c7eaa468220e17e0c59c6c9f68b718981b5c4d5_640.jpg",
+      "neden": "kesin ret: spor dalı doğrulanamadı"
+     },
+     {
+      "id": "5f359763c7356071",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haber futbol takımı kampı ile ilgilidir, görselde ise Amerikan futbolu ekipmanları ve sporcuları yer almaktadır.",
+      "url": "https://pixabay.com/get/ga31dc60707e234b1383b27545a2de1f1099899ef86d1a91cc3aa80004fca4a44520f4cd69eec89e0609833670efe2caf6e22e95748bb338ce8626f6e69811519_640.jpg",
+      "neden": "puan 0 < 7; kesin ret: celiski; kesin ret: spor dalı doğrulanamadı"
+     }
+    ],
+    "notlar": [
+     "Commons 'Antalya futbol sahası': 6 dosya izin filtresinde elendi"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "görüntü puanlaması yapılamadı: ReadTimeout",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
+   ]
   },
   "20261226-antalyada-24-saatte-hazirlanan-yilbasi-gecesi-hirsizi-oyunu-a3014.md": {
    "surum": "t2",
@@ -285637,7 +285917,7 @@
   },
   "20261226-muratpasada-dort-otomobil-yandi-kom-sube-inceleme-baslatti-5af98.md": {
    "surum": "t2",
-   "tarih": "2026-12-27T09:27:30+03:00",
+   "tarih": "2026-12-27T11:09:22+03:00",
    "baslik": "Muratpaşa'da dört otomobil yandı: KOM şube inceleme başlattı",
    "durum": "bekliyor",
    "metin": {},
@@ -285654,12 +285934,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Haberdeki olayla (araç yangını) ilgili ancak stok görsel niteliğinde, spesifik olayı yansıtmıyor.",
-     "gorunen": "Yanan bir otomobil",
+     "puan": 4,
+     "gerekce": "Olayı temsil eden genel bir araç yangını görseli, ancak spesifik Muratpaşa olayını yansıtmadığı için orta puan verildi.",
+     "gorunen": "Yolda yanan bir otomobil ve yoğun duman",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "neden": "puan 4 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -285847,7 +286127,7 @@
   },
   "20261224-antalyada-taksi-esnafi-icin-hasilat-esasli-vergi-sistemi-84037.md": {
    "surum": "t2",
-   "tarih": "2026-12-27T09:27:47+03:00",
+   "tarih": "2026-12-27T11:09:23+03:00",
    "baslik": "Antalya'da taksi esnafı için hasılat esaslı vergi sistemi masaya yatırıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -285864,12 +286144,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 2,
-     "gerekce": "Haberle sadece kategori düzeyinde ilişkili, stok görsel.",
-     "gorunen": "Boş bir toplantı masası",
+     "puan": 5,
+     "gerekce": "Vergi sistemi toplantısını temsil eden genel bir toplantı masası görseli, haberle kategori düzeyinde ilişkili.",
+     "gorunen": "Toplantı masası, sandalyeler venot defterleri",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 2 < 7"
+     "neden": "puan 5 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -286846,17 +287126,17 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-27T09:33:19+03:00",
+  "guncelleme": "2026-12-27T11:12:29+03:00",
   "islenen": 2404,
   "toplu_grup": 426,
-  "tek_tek_grup": 1973,
-  "degisiklik_yok": 5,
+  "tek_tek_grup": 1975,
+  "degisiklik_yok": 3,
   "gorsel_yenilenen": 836,
-  "yayindan_kaldirilacak": 1061,
+  "yayindan_kaldirilacak": 1063,
   "gorsel_korunan": 502,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 5,
+  "bekleyen": 3,
   "uygulanan": 1
  }
 }
