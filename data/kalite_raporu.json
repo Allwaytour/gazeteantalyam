@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-17T20:03:26+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 1,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-17T20:25:18+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6947,141 +6932,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-27T18:40:36+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 10
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-26T16:39:21+03:00",
-   "baslik": "Antalya'da 24 Aralık nöbetçi eczaneler listesi açıklandı",
-   "dosya": "20261224-antalyada-24-aralik-nobetci-eczaneler-listesi-aciklandi-08f83.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T16:39:21+03:00",
-   "baslik": "Antalya'da kaçakçılık operasyonlarında 8 şüpheli tutuklandı",
-   "dosya": "20261224-antalyada-kacakcilik-operasyonlarinda-8-supheli-tutuklandi-5d7dc.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T16:39:21+03:00",
-   "baslik": "Antalya'da motosiklet kazasında ölen gencin davasında sanığa hapis cezası",
-   "dosya": "20261224-antalyada-motosiklet-kazasinda-olen-gencin-davasinda-saniga-41ea6.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T16:39:21+03:00",
-   "baslik": "Antalya'da taksi esnafı için hasılat esaslı vergi sistemi masaya yatırıldı",
-   "dosya": "20261224-antalyada-taksi-esnafi-icin-hasilat-esasli-vergi-sistemi-84037.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T16:39:21+03:00",
-   "baslik": "Btp Antalya heyetinden Birleşik Emekliler Sendikasına ziyaret",
-   "dosya": "20261224-btp-antalya-heyetinden-birlesik-emekliler-sendikasina-4a8b6.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T17:08:31+03:00",
-   "baslik": "Alanya esnafı İstanbul'daki Ahiler Buluşması'nda temsil edildi",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanya-esnafi-turkiye-ahiler-bulusmasinda-temsil-edildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "etiketler: Türkçe karakteri eksik kelimeler: Aliriza"
-    ],
-    "degisiklikler": [
-     "metin: Ali rıza → Aliriza",
-     "metin: Ali rıza → Aliriza"
-    ],
-    "kurallar": [
-     "baslik: kesme işareti tek karaktere indirildi",
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261226-alanya-esnafi-istanbuldaki-ahiler-bulusmasinda-temsil-edildi-49b9d.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-26T17:08:47+03:00",
-   "baslik": "Antalya Öğretmenevi'nden izlenme sitemi",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-ogretmenevinden-carpici-kiyaslama-cok-uzulduk-aslinda-tam-tersi-olmaliydi/392299",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261226-antalya-ogretmenevinden-izlenme-sitemi-3d44d.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "ad971a8ed15a8dec",
-    "puan": 8,
-    "gerekce": "Sıfır atık ve geri dönüşüm konseptini net şekilde simgeliyor, habere uygun.",
-    "gorunen": "İçinde ağaç ve doğa barındıran geri dönüşüm sembolü",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-26T17:09:36+03:00",
-   "baslik": "Antalya Ultra Maratonu nedeniyle sahil yolu 6 saat trafiğe kapatılacak",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-sahil-yolu-6-saat-trafige-kapatilacak",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261226-antalya-ultra-maratonu-nedeniyle-sahil-yolu-6-saat-trafige-eba2d.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "207f4d7a195ea9fb",
-    "puan": 8,
-    "gerekce": "Maraton atmosferini ve çok sayıda katılımcıyı başarıyla yansıtan, haberin konusuna uygun bir yol koşusu karesi.",
-    "gorunen": "Kalabalık bir grup maraton koşucusu",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-26T17:10:12+03:00",
-   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
-   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T17:10:12+03:00",
-   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
-   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-26T17:10:12+03:00",
    "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
@@ -11226,6 +11094,135 @@
    "tarih": "2026-12-27T18:10:37+03:00",
    "baslik": "Kepez'de hırdavat deposunda yangın söndürüldü",
    "dosya": "20261224-kepezde-hirdavat-deposunda-yangin-sonduruldu-0cd4b.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T18:41:01+03:00",
+   "baslik": "Finike Belediyespor, 1966 Serik Cumalıspor'u 4-1 mağlup etti",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/finike-belediyespor-1966-serik-cumalisporu-4-1-yendi-119564068",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261227-finike-belediyespor-1966-serik-cumalisporu-4-1-maglup-etti-5b114.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "095eaa8b3d298def",
+    "puan": 7,
+    "gerekce": "Uygun güncel maç karesi bulunamadığı için insansız ve işaretsiz branş nesnesi kuralıyla 7 puan aldı.",
+    "gorunen": "Çimenler üzerinde futbol kalesi ağı ve top",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-27T18:41:33+03:00",
+   "baslik": "Döşemealtı'nda özel hastane ruhsatı icradan satışa çıkıyor",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/dosemealtinda-hastane-ruhsati-1495-milyon-tlye-satilik-1",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261227-dosemealtinda-ozel-hastane-ruhsati-icradan-satisa-cikiyor-9912f.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): görüntü puanlaması yapılamadı: JSONDecodeError"
+   }
+  },
+  {
+   "tarih": "2026-12-27T18:41:58+03:00",
+   "baslik": "Eski Antalya Valisi Altıparmak'tan özgür düşünce ve beyin göçü çağrısı",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/eski-antalya-valisi-ahmet-altiparmaktan-ozgur-dusunce-ve-basin-vurgusu/392364",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261227-eski-antalya-valisi-altiparmaktan-ozgur-dusunce-ve-beyin-3c9e9.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-27T18:42:45+03:00",
+   "baslik": "Manavgat'ta tırın toprak alana çarptığı kazada sürücü yaralandı",
+   "kaynak": "Son Dakika",
+   "kaynak_url": "https://www.sondakika.com/3-sayfa/haber-kontrolden-cikan-tirin-toprak-alana-carptigi-20566786/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: yer"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261227-manavgatta-tirin-toprak-alana-carptigi-kazada-surucu-46f44.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-27T18:43:19+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T18:43:19+03:00",
+   "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
+   "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T18:43:19+03:00",
+   "baslik": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı",
+   "dosya": "20261224-alanyada-sahillere-denize-girmek-tehlikelidir-tabelalari-1cadf.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T18:43:19+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T18:43:19+03:00",
+   "baslik": "Antalya Müzesi inşaatında çalışmalar durdu ve açılış tarihi ertelendi",
+   "dosya": "20261224-antalya-muzesi-insaatinda-calismalar-durdu-ve-acilis-tarihi-80594.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T18:43:19+03:00",
+   "baslik": "Konyaaltı Belediye Başkanı Kotan sendika temsilcileriyle bir araya geldi",
+   "dosya": "20261224-konyaalti-belediye-baskani-kotan-sendika-temsilcileriyle-bir-4ee4f.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
