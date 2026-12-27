@@ -42,7 +42,7 @@ kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyada-3-incir-ve-celenk
 bekleme:
   ilk: '2026-12-24T21:03:59+03:00'
   deneme: 0
-  sonraki: '2026-12-27T15:56:43+03:00'
+  sonraki: '2026-12-27T16:57:58+03:00'
   brief:
     ana_konu: Kepez'de düzenlenen 3. İncir ve Çelenk Festivali
     olmasi_gereken:
