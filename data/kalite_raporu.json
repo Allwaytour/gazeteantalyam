@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-18T00:25:20+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-18T00:55:33+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6942,123 +6929,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-27T23:10:26+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-26T21:40:31+03:00",
-   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
-   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T21:40:31+03:00",
-   "baslik": "İMO Başkanı Akdoğan'dan Antalya için Deprem Master Planı ve bina güvenliği uyarısı",
-   "dosya": "20261224-imo-baskani-akdogandan-antalya-icin-deprem-master-plani-ve-b11c2.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T21:40:31+03:00",
-   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
-   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T22:08:31+03:00",
-   "baslik": "Alanya açıklarında 2,6 büyüklüğünde deprem meydana geldi",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/akdenizde-alanya-aciklarinda-deprem-mi-oldu-kandilli-verileri-aciklandi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynakta bulunmayan sayı"
-    ],
-    "degisiklikler": [
-     "spot: Rasathanesinin → Rasathanesi'nin",
-     "metin: Enstitüsünün → Enstitüsü'nün"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261226-alanya-aciklarinda-2-6-buyuklugunde-deprem-meydana-geldi-92695.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-26T22:08:38+03:00",
-   "baslik": "Antalya'da altı ilçede planlı elektrik kesintisi yapılacak",
-   "kaynak": "Çağdaş Burdur Gazetesi",
-   "kaynak_url": "https://www.cagdasburdur.com/antalyada-27-aralikta-elektrik-kesintisi-6-ilcede-elektrikler-kesilecek",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261226-antalyada-alti-ilcede-planli-elektrik-kesintisi-yapilacak-f847c.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "24db213f6815dee5",
-    "puan": 8,
-    "gerekce": "Brief'te istenen elektrik panosunu ve kabloları net şekilde göstermektedir, haberin içeriğiyle doğrudan uyumludur.",
-    "gorunen": "Elektrik panosu ve kablolar",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-26T22:08:56+03:00",
-   "baslik": "Alanya Ahmet Tokuş Bulvarı'nda parke taşlar sökülüyor",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/alanya-sahil-yolunda-parke-donemi-sona-eriyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261226-alanya-ahmet-tokus-bulvarinda-parke-taslar-sokuluyor-c4e44.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "efc5210ceae93cdc",
-    "puan": 7,
-    "gerekce": "Haberin konusu olan bisiklet yolları ve sahil şeridini gösteriyor ancak Alanya yerine Antalya'da çekilmiş olması puan kırıyor.",
-    "gorunen": "Antalya sahilinde bisiklet yolu ve park halindeki araçlar",
-    "taninir_yuz": false,
-    "cekim_yili": "2020",
-    "yerel_esleme": true
-   }
-  },
-  {
-   "tarih": "2026-12-26T22:09:14+03:00",
-   "baslik": "Anamur'da Eyüp Can Güner'in ölümüne ağırlaştırılmış müebbet hapis",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/12-yasindaki-eyup-canin-olumunde-gerekceli-karar-aciklandi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261226-anamurda-eyup-can-gunerin-olumune-agirlastirilmis-muebbet-47c56.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-26T22:09:41+03:00",
    "baslik": "Antalya'da marketlerde yılbaşı sepetleri 7 bin liraya ulaşıyor",
@@ -11200,6 +11086,78 @@
    "tarih": "2026-12-27T22:42:05+03:00",
    "baslik": "Konyaaltı Belediye Başkanı Kotan sendika temsilcileriyle bir araya geldi",
    "dosya": "20261224-konyaalti-belediye-baskani-kotan-sendika-temsilcileriyle-bir-4ee4f.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T23:10:44+03:00",
+   "baslik": "Feslikan Yaylası'nda mahsur kalan sürücüye 112'yi ararken araç çarptı",
+   "kaynak": "Son Dakika",
+   "kaynak_url": "https://www.sondakika.com/cevre/haber-antalya-da-karda-mahsur-kalan-surucunun-20567144/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: bana → \"Bana",
+     "metin:  → \""
+    ],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261227-feslikan-yaylasinda-mahsur-kalan-surucuye-112yi-ararken-arac-9ec76.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-27T23:11:16+03:00",
+   "baslik": "Antalya Müzesi inşaatında çalışmalar durdu ve açılış tarihi ertelendi",
+   "dosya": "20261224-antalya-muzesi-insaatinda-calismalar-durdu-ve-acilis-tarihi-80594.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T23:11:16+03:00",
+   "baslik": "Antalya'da kaçakçılık operasyonlarında 8 şüpheli tutuklandı",
+   "dosya": "20261224-antalyada-kacakcilik-operasyonlarinda-8-supheli-tutuklandi-5d7dc.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T23:11:16+03:00",
+   "baslik": "Btp Antalya heyetinden Birleşik Emekliler Sendikasına ziyaret",
+   "dosya": "20261224-btp-antalya-heyetinden-birlesik-emekliler-sendikasina-4a8b6.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T23:11:16+03:00",
+   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
+   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T23:11:16+03:00",
+   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
+   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T23:11:16+03:00",
+   "baslik": "Kepez'de hırdavat deposunda yangın söndürüldü",
+   "dosya": "20261224-kepezde-hirdavat-deposunda-yangin-sonduruldu-0cd4b.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
