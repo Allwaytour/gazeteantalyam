@@ -45,7 +45,7 @@ kaynak_url: https://www.dha.com.tr/yerel-haberler/antalya/baskan-kotan-sendikala
 bekleme:
   ilk: '2026-12-24T21:05:07+03:00'
   deneme: 1
-  sonraki: '2026-12-28T02:25:54+03:00'
+  sonraki: '2026-12-28T03:26:20+03:00'
   brief:
     ana_konu: Konyaaltı Belediye Başkanı Cem Kotan, işçi sendikaları temsilcilerini ağırladı.
     olmasi_gereken:
