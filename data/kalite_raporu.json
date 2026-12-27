@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-18T00:05:19+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-18T00:25:20+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6940,98 +6927,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-27T22:40:38+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-26T21:10:28+03:00",
-   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
-   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T21:10:28+03:00",
-   "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
-   "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T21:10:28+03:00",
-   "baslik": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı",
-   "dosya": "20261224-alanyada-sahillere-denize-girmek-tehlikelidir-tabelalari-1cadf.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T21:10:28+03:00",
-   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
-   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T21:10:28+03:00",
-   "baslik": "Antalya Müzesi inşaatında çalışmalar durdu ve açılış tarihi ertelendi",
-   "dosya": "20261224-antalya-muzesi-insaatinda-calismalar-durdu-ve-acilis-tarihi-80594.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T21:38:36+03:00",
-   "baslik": "Uluslararası Antalya Ultra Maratonu başladı",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/6-uluslararasi-antalya-ultra-maraton-da-renkli-goruntuler/579937/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261226-uluslararasi-antalya-ultra-maratonu-basladi-8e809.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "6adec1c84f00faf9",
-    "puan": 8,
-    "gerekce": "Doğa ve zorlu parkur koşusunu (ultra maraton) somut ve etkileyici bir şekilde açıkça göstermektedir.",
-    "gorunen": "Ormanlık ve zorlu parkurda zincir taşıyarak koşan sporcu.",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-26T21:40:31+03:00",
-   "baslik": "Antalya'da kaçakçılık operasyonlarında 8 şüpheli tutuklandı",
-   "dosya": "20261224-antalyada-kacakcilik-operasyonlarinda-8-supheli-tutuklandi-5d7dc.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T21:40:31+03:00",
-   "baslik": "Antalya'da motosiklet kazasında ölen gencin davasında sanığa hapis cezası",
-   "dosya": "20261224-antalyada-motosiklet-kazasinda-olen-gencin-davasinda-saniga-41ea6.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T21:40:31+03:00",
-   "baslik": "Btp Antalya heyetinden Birleşik Emekliler Sendikasına ziyaret",
-   "dosya": "20261224-btp-antalya-heyetinden-birlesik-emekliler-sendikasina-4a8b6.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-26T21:40:31+03:00",
    "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
@@ -11173,6 +11086,120 @@
    "tarih": "2026-12-27T22:12:03+03:00",
    "baslik": "Kepez'de hırdavat deposunda yangın söndürüldü",
    "dosya": "20261224-kepezde-hirdavat-deposunda-yangin-sonduruldu-0cd4b.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T22:40:58+03:00",
+   "baslik": "Antalya'da Feslikan Yaylası yolunda mahsur kalan sürücüler 3 saat bekledi",
+   "kaynak": "Saray Medya",
+   "kaynak_url": "https://www.saraymedya.com/haber/antalya-da-karli-yolda-mahsur-kalan-suruculer-3-saat-bekledi_338962/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261227-antalyada-feslikan-yaylasi-yolunda-mahsur-kalan-suruculer-3-0bae2.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-27T22:41:14+03:00",
+   "baslik": "Batman Petrolspor, Antalyasporlu Soner Dikmen'i gündemine aldı",
+   "kaynak": "Dosya Haber",
+   "kaynak_url": "https://dosyahaber.com/post/batman-petrolspor-antalyasporlu-soner-dikmen-i-gundemine-aldi-1798399545",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: rakam"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261227-batman-petrolspor-antalyasporlu-soner-dikmeni-gundemine-aldi-dc281.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-27T22:41:35+03:00",
+   "baslik": "Antalyaspor'da ödeme krizi: İhtarname gönderen futbolcu sayısı 19 oldu",
+   "kaynak": "Antalya Körfez Gazetesi",
+   "kaynak_url": "https://www.antalyakorfez.com/antalyasporda-kriz-derinlesiyor-iki-yildiz-bedavaya-gidiyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261227-antalyasporda-odeme-krizi-ihtarname-gonderen-futbolcu-sayisi-7e9e5.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "719fcac29677be29",
+    "puan": 7,
+    "gerekce": "Uygun güncel maç/stadyum karesi bulunmadığından insansız ve işaretsiz branş nesnesi olarak uygundur.",
+    "gorunen": "Mavi renkli futbol kale ağı dokusu",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-27T22:42:05+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T22:42:05+03:00",
+   "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
+   "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T22:42:05+03:00",
+   "baslik": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı",
+   "dosya": "20261224-alanyada-sahillere-denize-girmek-tehlikelidir-tabelalari-1cadf.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T22:42:05+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T22:42:05+03:00",
+   "baslik": "İMO Başkanı Akdoğan'dan Antalya için Deprem Master Planı ve bina güvenliği uyarısı",
+   "dosya": "20261224-imo-baskani-akdogandan-antalya-icin-deprem-master-plani-ve-b11c2.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-27T22:42:05+03:00",
+   "baslik": "Konyaaltı Belediye Başkanı Kotan sendika temsilcileriyle bir araya geldi",
+   "dosya": "20261224-konyaalti-belediye-baskani-kotan-sendika-temsilcileriyle-bir-4ee4f.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
