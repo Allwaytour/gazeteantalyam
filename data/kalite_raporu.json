@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-18T01:25:39+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-18T01:55:18+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6942,168 +6929,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-28T00:10:53+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 2,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 11
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-26T22:37:59+03:00",
-   "baslik": "Antalya'da 19 ilçede yeni hizmet dönemi başlatacağız",
-   "kaynak": "Haber Antalya",
-   "kaynak_url": "https://www.haberantalya.com/busra-ozdemir-antalyada-yeni-bir-hizmet-donemi-baslatiyoruz/535614",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261226-antalyada-19-ilcede-yeni-hizmet-donemi-baslatacagiz-58ea7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-26T22:39:27+03:00",
-   "baslik": "Yeşilyurtspor'un Antalya kampı 27 Aralık'ta başlayacak",
-   "kaynak": "Son Dakika",
-   "kaynak_url": "https://www.sondakika.com/spor/haber-yesilyurtspor-un-antalya-kampi-27-aralik-ta-20564311/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: tarih"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261226-yesilyurtsporun-antalya-kampi-27-aralikta-baslayacak-664e9.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-26T22:39:40+03:00",
-   "baslik": "Antalya'da kaçakçılık operasyonlarında 8 şüpheli tutuklandı",
-   "dosya": "20261224-antalyada-kacakcilik-operasyonlarinda-8-supheli-tutuklandi-5d7dc.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T22:39:40+03:00",
-   "baslik": "Antalya'da motosiklet kazasında ölen gencin davasında sanığa hapis cezası",
-   "dosya": "20261224-antalyada-motosiklet-kazasinda-olen-gencin-davasinda-saniga-41ea6.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T22:39:40+03:00",
-   "baslik": "Btp Antalya heyetinden Birleşik Emekliler Sendikasına ziyaret",
-   "dosya": "20261224-btp-antalya-heyetinden-birlesik-emekliler-sendikasina-4a8b6.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T22:39:40+03:00",
-   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
-   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T22:39:40+03:00",
-   "baslik": "İMO Başkanı Akdoğan'dan Antalya için Deprem Master Planı ve bina güvenliği uyarısı",
-   "dosya": "20261224-imo-baskani-akdogandan-antalya-icin-deprem-master-plani-ve-b11c2.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T22:39:40+03:00",
-   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
-   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-26T22:47:56+03:00",
-   "baslik": "Bozkır-Antalya kara yolunda buzlanma kazalara yol açtı",
-   "kaynak": "Haber Önses",
-   "kaynak_url": "https://www.haberonses.com/haber-bozkir-antalya-yolunda-buzlanma-kazalari-beraberinde-getirdi-1000204.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261226-bozkir-antalya-kara-yolunda-buzlanma-kazalara-yol-acti-f7096.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "a3559b7f733003bd",
-    "puan": 7,
-    "gerekce": "Karlı ve buzlu otoyol ortamını net şekilde gösterdiği için habere uygun bir stok görsel.",
-    "gorunen": "Kollektif trafik akışının olduğu karlı ve buzlu otoyol",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-26T22:48:16+03:00",
-   "baslik": "Ali Çetin'den belediye başkanlarının parti içi transfer eleştirilerine yanıt",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyadaki-ak-parti-transferlerine-ali-cetinden-olay-sozler/392292",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: baslik",
-     "kaynak karşılaştırması: tarih"
-    ],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261226-ali-cetinden-belediye-baskanlarinin-parti-ici-transfer-8b9bc.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-26T22:48:21+03:00",
-   "baslik": "MHP Alanya İlçe Teşkilatından Alanya Güneşi Gazetesi'ne yıl dönümü ziyareti",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/mhp-alanyadan-alanya-gunesi-gazetesine-15-yil-kutlamasi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: yer",
-     "yeni özel ad"
-    ],
-    "degisiklikler": [
-     "baslik: Gazetesine → Gazetesi'ne",
-     "metin: merkezinde → Merkezi'nde",
-     "metin:  → \"",
-     "metin:  → \""
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261226-mhp-alanya-ilce-teskilatindan-alanya-gunesi-gazetesine-yil-455ac.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-12-26T22:48:31+03:00",
    "baslik": "Alanya'da 3 günlük elektrik kesintisi başlayacak",
@@ -11154,6 +10997,164 @@
    "tarih": "2026-12-27T23:41:57+03:00",
    "baslik": "Konyaaltı Belediye Başkanı Kotan sendika temsilcileriyle bir araya geldi",
    "dosya": "20261224-konyaalti-belediye-baskani-kotan-sendika-temsilcileriyle-bir-4ee4f.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T00:11:12+03:00",
+   "baslik": "Alanya'da firari hükümlü araç yıkamada yakalandı",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/firari-hukumlu-yikamacida-yakalandi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261228-alanyada-firari-hukumlu-arac-yikamada-yakalandi-539f9.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-28T00:11:40+03:00",
+   "baslik": "Antalya Denizcileşme Platformu 2026-2027 stratejik vizyon raporunu açıkladı",
+   "kaynak": "Türkiye Turizm",
+   "kaynak_url": "https://www.turkiyeturizm.com/antalya-2027-mavi-ekonominin-parlayan-yildizi-olacak-82460h.htm",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Stratejik → stratejik",
+     "baslik: Vizyon → vizyon",
+     "baslik: Raporu'nu → raporunu"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261228-antalya-denizcilesme-platformu-2026-2027-stratejik-vizyon-faf4c.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "1fa2795c192f6a06",
+    "puan": 8,
+    "gerekce": "Antalya marina ve tekneleri net bir şekilde gösteriyor.",
+    "gorunen": "Antalya marina ve limanda demirli tekneler",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-28T00:12:10+03:00",
+   "baslik": "Side'de kurulan yeni yıl pazarında yöresel ürünler sergilendi",
+   "kaynak": "Türkiye Turizm",
+   "kaynak_url": "https://www.turkiyeturizm.com/sideyeni-yil-pazarinda-yoresel-urunleri-vitrine-cikti-82459h.htm",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: tarih"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261227-sidede-kurulan-yeni-yil-pazarinda-yoresel-urunler-sergilendi-88d8f.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-28T00:12:21+03:00",
+   "baslik": "Alanya'da kitap okuma sürecini tamamlayanlar hayal panosu hazırladı",
+   "kaynak": "Alanya Gazetesi",
+   "kaynak_url": "https://www.alanyagazetesi.com.tr/alanya-halk-egitim-merkezi-nde-okuyorum-donusuyorum-projesi-devam-ediyor-4585",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261227-alanyada-kitap-okuma-surecini-tamamlayanlar-hayal-panosu-349ca.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-28T00:13:37+03:00",
+   "baslik": "Alanya Ziraat Odası delege seçimleri tamamlandı",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanya-ziraat-odasi-delege-secimleri-tamam",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "konuşan kişi ilk kullanımda soyadıyla bırakılmış",
+     "yeni özel ad"
+    ],
+    "degisiklikler": [
+     "spot: Baskan → Başkan",
+     "spot: CKS → ÇKS",
+     "spot: icin → için"
+    ],
+    "kurallar": [
+     "metin: kesme işareti tek karaktere indirildi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261227-alanya-ziraat-odasi-delege-secimleri-tamamlandi-38774.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-28T00:13:49+03:00",
+   "baslik": "Antalya Müzesi inşaatında çalışmalar durdu ve açılış tarihi ertelendi",
+   "dosya": "20261224-antalya-muzesi-insaatinda-calismalar-durdu-ve-acilis-tarihi-80594.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T00:13:49+03:00",
+   "baslik": "Antalya'da kaçakçılık operasyonlarında 8 şüpheli tutuklandı",
+   "dosya": "20261224-antalyada-kacakcilik-operasyonlarinda-8-supheli-tutuklandi-5d7dc.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T00:13:49+03:00",
+   "baslik": "Btp Antalya heyetinden Birleşik Emekliler Sendikasına ziyaret",
+   "dosya": "20261224-btp-antalya-heyetinden-birlesik-emekliler-sendikasina-4a8b6.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T00:13:49+03:00",
+   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
+   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T00:13:49+03:00",
+   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
+   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T00:13:49+03:00",
+   "baslik": "Kepez'de hırdavat deposunda yangın söndürüldü",
+   "dosya": "20261224-kepezde-hirdavat-deposunda-yangin-sonduruldu-0cd4b.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
