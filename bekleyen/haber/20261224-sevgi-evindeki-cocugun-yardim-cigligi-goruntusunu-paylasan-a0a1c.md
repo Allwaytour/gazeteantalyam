@@ -43,7 +43,7 @@ kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyadaki-sevgi-evinde-ye
 bekleme:
   ilk: '2026-12-24T19:33:43+03:00'
   deneme: 1
-  sonraki: '2026-12-28T20:01:06+03:00'
+  sonraki: '2026-12-28T21:59:54+03:00'
   brief:
     ana_konu: Muratpaşa'daki çocuk yuvasında yaşanan olayların ardından kurumda yapılan görüşme ve denetimler.
     olmasi_gereken:
