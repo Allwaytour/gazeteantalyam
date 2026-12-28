@@ -282658,7 +282658,7 @@
   },
   "20261225-antalyasporda-bunyamin-balci-transferi-icin-gorusmeler-9a076.md": {
    "surum": "t2",
-   "tarih": "2026-12-28T03:41:01+03:00",
+   "tarih": "2026-12-28T09:11:31+03:00",
    "baslik": "Antalyaspor'da Bünyamin Balcı transferi için görüşmeler sürüyor",
    "durum": "bekliyor",
    "metin": {},
@@ -282675,12 +282675,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Transfer görüşmesi haberi için doğrudan oyuncuyu göstermeyen genel futbol görseli tercih edilmiş.",
+     "puan": 4,
+     "gerekce": "Transfer görüşmesi haberine doğrudan futbolcu fotoğrafı konulmadığı için genel bir futbol görseli kullanılmış.",
      "gorunen": "Futbol sahasının köşe bayrağı ve top",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7; kesin ret: spor dalı doğrulanamadı"
+     "neden": "puan 4 < 7; kesin ret: spor dalı doğrulanamadı"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -286225,7 +286225,7 @@
   },
   "20261224-antalyada-taksi-esnafi-icin-hasilat-esasli-vergi-sistemi-84037.md": {
    "surum": "t2",
-   "tarih": "2026-12-28T03:41:01+03:00",
+   "tarih": "2026-12-28T09:11:31+03:00",
    "baslik": "Antalya'da taksi esnafı için hasılat esaslı vergi sistemi masaya yatırıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -286242,12 +286242,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Kurumlar arası görüşme haberini temsil eden genel bir toplantı masası stok görseli.",
+     "puan": 4,
+     "gerekce": "Toplantı/görüşme haberini temsil eden genel bir ofis ortamı.",
      "gorunen": "Toplantı masası ve sandalyeler",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "neden": "puan 4 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -288223,7 +288223,7 @@
   },
   "20261227-alanyada-yilbasi-doneminde-beklenen-turizm-hareketliligi-27f5d.md": {
    "surum": "t2",
-   "tarih": "2026-12-28T03:41:01+03:00",
+   "tarih": "2026-12-28T09:11:31+03:00",
    "baslik": "Alanya'da yılbaşı döneminde beklenen turizm hareketliliği yaşanmıyor",
    "durum": "bekliyor",
    "metin": {},
@@ -288240,22 +288240,202 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 6,
-     "gerekce": "Alanya'daki turizm hareketliliğini dolaylı yoldan simgeleyen genel bir tatil beldesi görseli.",
-     "gorunen": "Delikten görünen palmiyeli yürüyüş yolu",
+     "puan": 5,
+     "gerekce": "Alanya'daki turizm hareketliliğini dolaylı yoldan yansıtıyor ancak spesifik olayı göstermiyor.",
+     "gorunen": "Delikli bir taşın içinden görünen palmiyeli yürüyüş yolu",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 6 < 7"
+     "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Alanya'da yılbaşı döneminde beklenen turizm hareketliliği yaşanmıyor.",
+     "olmasi_gereken": [
+      "turistik otel",
+      "boş plaj",
+      "Alanya sahili"
+     ],
+     "varliklar": [
+      {
+       "ad": "Alanya Turistik İşletmeciler Derneği",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Cem Özcan",
+       "tur": "kisi"
+      },
+      {
+       "ad": "Alanya",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "kalabalık yaz turist grubu",
+      "denize giren insanlar"
+     ],
+     "sorgular_en": [
+      "empty beach winter resort",
+      "Alanya coastline winter"
+     ],
+     "sorgular_tr": [
+      "Alanya kış sahili",
+      "boş otel havuzu kış"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "232a1f67f003ec39",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gee6bc2d0a3a03cff39650a2f9fb4c2075f5c429f7b5c09b8853d1c6b85e5b105086864c247ee67effc7c8861fe576e5bde5b617756aa27b1a4973a41e929ac4c_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-dertour-2027-yaz-sezonunda-alan)"
+     },
+     {
+      "id": "df4af3e724ef85fb",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gdc16e8fda09beea81bf95474589ea717e413b66a3d4d2d630eee7582c63297471dd0fa0af558e21045b13d441bb03bc4_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "4de2dae685f5cdcb",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gf57d04d61d8910d806a40e7b7f8b0324de6e69c15e9e8af9789f509d6d992ffdc97dcdd93a516f9e8a86647b34b1ffb8_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "e311fed77d09e69a",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g8628774c4b5713693577fa31068e2ccf5864f61418f3eb4fdf0d250f44992fd9227af6147cabe4c50bf39a1739baf849d998f5ca1fc24ba8f32bfca140fb566a_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "15c1260cbaaca56e",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g3d3e67d9276dc944d86a62042be84d437658a3dce9165fa7a35d09de27e02d321b485d0366331b652e785e6aea666ae6c74796854e792459b33a7ae2548ac9cd_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261220-kuresel-turizmde-yavaslama-gozl)"
+     },
+     {
+      "id": "f9319d7332c9a707",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g88fd1b20e25491d3ef4fe7ab95acdf14bc2f29e2b375746a0b7295c534e094ac25beefa861bde6f1905e9f259ea4eaceb33dc940f848d9cdf41bb1b9f558c379_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261121-alanya-iskelesinde-50-milyon-li)"
+     },
+     {
+      "id": "5229b23eab87fd9c",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g07c24c95501dbe34d4c956d5acfe8b56f864906ab29067e4f03409437ebac0271d04cecdcfb61945a6a0c4e0d8d766e9d0b10a695e87d2c6f044f1c6b603835d_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "acdf7cb25bf586cd",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g35174123995abf6c82c28b9b14c4255fdc6438ee62ad2cd29962c478ae8dec6c8a6a55a23957e20d1332020b7029057d0fdfcd9f0bd25fbe4b3fa53d6f017117_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261203-alanyada-turizm-tesisinde-kapas)"
+     },
+     {
+      "id": "e9806a7f8b1a19d4",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g6d7c63cd2a2340e022b8ed3932d1c13b9867e7654d5ea481878ede301db0e499103b275a2b204fb3c0ffe6105c4c1c6e091d4008f787abe9090c02115eb5fd99_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261215-alanyadaki-yabanci-yatirimcilar)"
+     },
+     {
+      "id": "2ea61fba6349f372",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Alanya'nın Akdeniz iklimi ile tamamen çelişen kutup manzarası içeriyor, uygun değil.",
+      "url": "https://pixabay.com/get/g09a13d4ea1bd7d813360b29863d2a102463100c3738e0886ec27e88556550e227f9485b0239132d315659185c9b8ef6c_640.jpg",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "3e7652df4d75144d",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Alanya haberi için tamamen alakasız ve yanıltıcı bir kutup görseli.",
+      "url": "https://pixabay.com/get/g915659da93524d8e6bfb968abfe65e2ebb86ec1d4d615da627d463482d5afcc57a9eb0a4675d9f2ed7dcf7d8dce4d6786303b8d1f4dca29eed594289af11fbe8_640.jpg",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "fd93079530ab50c9",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Akdeniz'deki turizm haberiyle uyuşmayan buzullu manzara.",
+      "url": "https://pixabay.com/get/g828cbfd96bc1f5d5e13554919117415928ece8a5976030aec7e05ce34297b0a4268fd0a72fb70857d23c616581125925cda17fff67f4fab5efa289a20b064404_640.jpg",
+      "neden": "puan 2 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "8cbedbc400c349f9",
+     "yerel_url": "/images/haber-gorsel/8cbedbc400c349f9.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Alanya'daki turizm durgunluğunu ve boş plajları başarıyla temsil ediyor.",
+     "gorunen": "Kış mevsiminde boş kalmış kumsal ve hasır şemsiyeler.",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g61cefe39e8dc824af5eaebb0e0f839b61d4f2835efb9c2854ace423fedec279a8930778ec2d075d1c1c9d471791074a7bc27fb27507ae33667526c8563e0e9e5_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/8cbedbc400c349f9.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Kış mevsiminde boş kalmış kumsal ve hasır şemsiyeler.",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Alanya'daki turizm durgunluğunu ve boş plajları başarıyla temsil ediyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "f50f5175223d",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Alanya'daki turizm durgunluğunu ve boş plajları başarıyla temsil ediyor.",
+      "tarih": "2026-12-28T09:12:02+03:00"
+     },
+     "kimlik": "8cbedbc400c349f9",
+     "phash": "9680f99f46843d6b",
+     "konum": "50% 60%"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   },
   "20261227-alanya-1221-fsk-ikinci-yari-hazirliklarina-alanyada-basliyor-5268e.md": {
    "surum": "t2",
-   "tarih": "2026-12-28T03:41:01+03:00",
+   "tarih": "2026-12-28T09:11:31+03:00",
    "baslik": "Alanya 1221 FSK ikinci yarı hazırlıklarına Alanya'da başlıyor",
    "durum": "bekliyor",
    "metin": {},
@@ -288273,8 +288453,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Kulübün hazırlık kampı haberi için genel futbol temalı stok görsel kullanılmış.",
-     "gorunen": "Sonbahar yaprakları arasındaki futbol kalesi ve top",
+     "gerekce": "Genel antrenman veya futbol temalı stok görsel niteliğinde.",
+     "gorunen": "Yaprakların arasında futbol kalesi ve top",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
@@ -288541,9 +288721,6 @@
     "once": {
      "url": "/images/haber-gorsel/558e3a6f62ba7eca.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Kazayı ve çekiciyi gösteriyor ancak Konyaaltı'ndaki spesifik olaya ait değil, genel bir kaza görseli.",
      "gorunen": "Kaza yapmış siyah otomobil ve başında duran görevli",
@@ -288570,21 +288747,12 @@
       "kan",
       "ambulans"
      ],
-     "sorgular_en": [
-      "car accident damaged car airbag",
-      "traffic collision police street"
-     ],
-     "sorgular_tr": [
-      "trafik kazası hasarlı araç",
-      "Antalya trafik polisi"
-     ],
      "tarihi_haber": false,
      "hassas": true
     },
     "reddedilen": [
      {
       "id": "7d305f9b68eb856c",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g63542238e1a3201780424bdc01ec4c4f6757dee609c2fb23b24b3ec18389c88227d8ba15d3763d5d1b4b4de64676ee1d_640.jpg",
@@ -288592,7 +288760,6 @@
      },
      {
       "id": "21b382d1cdadab5a",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ga506555326e8bbcb5c9c1792a32fb4d5a7451804739c24617a3ff13c33a7dbbffe464d273ddf42ea9837603a44d352fcbe3031617d7e621f4a82b1c8cb9851c2_640.jpg",
@@ -288600,7 +288767,6 @@
      },
      {
       "id": "f0e21a2648a34ec5",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g7b048f572c605729f42e464a858ad342aa30c43585a73caec01f08c137d664fcc77397ba6e3ef32f7eb6a16c20227bc948e9f368456f5bfb6c4f4c9f48026171_640.jpg",
@@ -288608,7 +288774,6 @@
      },
      {
       "id": "eda7867dd4560fce",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g2e21972fa0bf912ef771c17c4502ecaedb4f39a22f70e55afce5dab3277343684e96435012627cdd36b59ff89a10b6748ed9d08e4e1047074430662107b2dd24_640.jpg",
@@ -288616,7 +288781,6 @@
      },
      {
       "id": "9d9eac22f187764a",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gf857285fbd42750592f7d363ab67eba552010f661e30b196fd50c4427eb85fb170e0a95321c323dac12e0dc8eea379aae17c372dd44686ad1a7d499d5c0447b2_640.jpg",
@@ -288624,7 +288788,6 @@
      },
      {
       "id": "10fa12e0271502f4",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Yabancı polis otosu içerdiği için Türkiye'deki yerel bir kaza haberi için uygun değil.",
       "url": "https://pixabay.com/get/g27166a8360e5c3dd44facfcdd8f900fe3435021ea6ff2d7f6b265010bcdfa463988bb75834cb74e7a7d24f45ba3ca89b58325296ea6714b5be671184eaf11183_640.jpg",
@@ -288632,7 +288795,6 @@
      },
      {
       "id": "0075e33efbddcfb4",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Yabancı polis araçları ve plaka detayları Türkiye asayiş haberine uymuyor.",
       "url": "https://pixabay.com/get/gb68e675cc3090ee93c330585f03d4bbe04d16fffb19c3e995b1b2b37d3ec977d134b1893ecf7f4fa849c142d66d2f32142c8b30e3aee379446cf530ba9c8d821_640.jpg",
@@ -288640,7 +288802,6 @@
      },
      {
       "id": "cd0f7cf26162efba",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Gerçek bir kaza değil, çarpışma testi ve bariz marka yazıları içeriyor.",
       "url": "https://pixabay.com/get/gd503d2e9c9987722a2cf834d448fb03f2cd60e5400693ebffcb9bc169f04303d1aba2294f74ac6c99f0ebb6972d9fa2dd48d4427d87b5ccd5386e5f45b62f64a_640.jpg",
@@ -288648,7 +288809,6 @@
      },
      {
       "id": "d059eb4fdb4af20c",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Yabancı polis üniforması üzerindeki yabancı yazı ve işaretler nedeniyle uygunsuz.",
       "url": "https://pixabay.com/get/g8cd873f2c1ed7def8bd5176c8be5b0147485490c475801d5f1cb6c940abf31bad824ff1d7d7e1eb7513030fd61f06aefd8e0918eae8a33ad1d187beb2e9771f1_640.jpg",
@@ -288656,7 +288816,6 @@
      },
      {
       "id": "e0049010ff143517",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Yabancı polis üniforması ve kadının yüzünün net görünmesi nedeniyle uygun değil.",
       "url": "https://pixabay.com/get/gfa34de307bda19d69e03def529094f769e5f776a212c6931153e199f5013ab80232288ac5a31bd3ebeeb96040f3375a7ab04e40199db4b4d04011a3721f83962_640.jpg",
@@ -288664,7 +288823,6 @@
      },
      {
       "id": "791d62ec4ee27507",
-      "kaynak": "pixabay",
       "puan": 8,
       "gerekce": "Haberde geçen açılmış hava yastığı detayını doğrudan ve başarılı şekilde yansıtıyor.",
       "url": "https://pixabay.com/get/gcfc0b18252e05fd5a78e3837d9486822d16c2d2c0c2c7ea9fdb67ddc7459f8602a2685dad044a665d7a93e48946e2ad7100342658f1cd8850ea6a53f826a2734_640.jpg",
@@ -288672,23 +288830,16 @@
      },
      {
       "id": "2b264e2aeea83ad4",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Açılmış hava yastığı detayını gösteriyor ancak açı biraz dar.",
       "url": "https://pixabay.com/get/g01f5cdc29b78e3f67258ba8ef3a73ccf6c7e9f0a40aa6018da47475a6101998e73e6191b5c4b2fc09cba4199e75925ad15fb2abefe61a1dd5f260f706c1bd48b_640.jpg",
       "neden": "daha öncelikli uygun aday seçildi"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "d571b52729d2dd22",
      "yerel_url": "/images/haber-gorsel/d571b52729d2dd22.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Hasarlı araç ve hava yastığı unsurunu net biçimde gösteriyor, haberi iyi temsil ediyor.",
      "gorunen": "Kırmızı renkli hasarlı bir otomobilin açılmış hava yastığı ve kaporta ezikleri.",
@@ -288733,7 +288884,7 @@
   },
   "20261227-finike-belediyespor-1966-serik-cumalisporu-4-1-maglup-etti-5b114.md": {
    "surum": "t2",
-   "tarih": "2026-12-28T03:41:01+03:00",
+   "tarih": "2026-12-28T09:11:31+03:00",
    "baslik": "Finike Belediyespor, 1966 Serik Cumalıspor'u 4-1 mağlup etti",
    "durum": "bekliyor",
    "metin": {},
@@ -288751,8 +288902,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Maç haberini temsil eden genel bir futbol görseli, kategori düzeyinde ilişkili.",
-     "gorunen": "Futbol kalesi ve ağlar içerisindeki futbol topu",
+     "gerekce": "Genel futbol görseli, özel maçı göstermiyor.",
+     "gorunen": "Futbol kalesinin ağlarındaki top",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7; kesin ret: spor dalı doğrulanamadı"
@@ -288972,7 +289123,7 @@
   },
   "20261224-antalya-muzesi-insaatinda-calismalar-durdu-ve-acilis-tarihi-80594.md": {
    "surum": "t2",
-   "tarih": "2026-12-28T03:41:03+03:00",
+   "tarih": "2026-12-28T09:11:33+03:00",
    "baslik": "Antalya Müzesi inşaatında çalışmalar durdu ve açılış tarihi ertelendi",
    "durum": "bekliyor",
    "metin": {},
@@ -288990,31 +289141,475 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
-     "gerekce": "Haber Antalya Müzesi inşaatının durmasıyla ilgilidir, ancak fotoğraf mevcut sergi salonundaki heykelleri göstermektedir; inşaatla doğrudan ilişkisi yoktur.",
-     "gorunen": "Müzede sergilenen antik mermer heykeller ve yerdeki yansımaları",
+     "gerekce": "Haber Antalya Müzesi inşaatının durmasıyla ilgilidir, ancak fotoğraf mevcut sergilenen heykelleri göstermektedir. Dolaylı ve genel bir müze görselidir.",
+     "gorunen": "Müzedeki antik heykel sergisi",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 4 < 7"
+    },
+    "brief": {
+     "ana_konu": "Antalya Müzesi inşaatında çalışmalar durdu ve açılış tarihi ertelendi.",
+     "olmasi_gereken": [
+      "inşaat şantiyesi",
+      "temel kazısı",
+      "müze binası şantiyesi"
+     ],
+     "varliklar": [
+      {
+       "ad": "Antalya Müzesi",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Hilmi Uysal",
+       "tur": "kisi"
+      },
+      {
+       "ad": "Mehmet Soner Akdoğan",
+       "tur": "kisi"
+      },
+      {
+       "ad": "İnşaat Mühendisleri Odası Antalya Şubesi",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Akdeniz Üniversitesi",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "tarihi eserler",
+      "açılmış müze salonu"
+     ],
+     "sorgular_en": [
+      "construction site excavation",
+      "building construction halted"
+     ],
+     "sorgular_tr": [
+      "inşaat şantiyesi temel kazısı",
+      "müze inşaatı"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "4e4475f5c69405db",
+      "kaynak": "commons",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Antalya_Archaeology_Museum_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "d48eaadeb3794ae1",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g85ff4d0fd27a6d6d03231915286e5687cf669314b65bafde14e92b4a2ff40b8c14a98e9b8b8938dc1696d30293d024c6_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261121-ibradidaki-hastane-projesinde-z)"
+     },
+     {
+      "id": "fbd29d938ce6b258",
+      "kaynak": "commons",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Antalya_M%C3%BCze_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "neden": "teknik ret: boyut veya dosya biçimi"
+     },
+     {
+      "id": "07264e4620f1ecf7",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g8afe3cc363bba6a2c2d1d34dcf9e7c0740c99a261110bf7093e6b8e6798b52e8607f8da1d62fc77ac36f5125df65b0927b3f4209770cd64c1f96f90296302484_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261120-antalya-vakiflar-bolge-mudurlug)"
+     },
+     {
+      "id": "2e44e1b4f90ec8a7",
+      "kaynak": "commons",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Antalya_M%C3%BCze_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "neden": "teknik ret: boyut veya dosya biçimi"
+     },
+     {
+      "id": "cb36e01fdf1ed025",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g13fc74d03a6550c8f28a3645b4250e4f894d8f7ef09eb124648820e1d351d8aa7d9b3e2a63e4d468aaa4860909f9718774a74c912c43f3d6b6c693cf641987a2_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261220-antalya-zeytinkoyde-donusum-bas)"
+     },
+     {
+      "id": "1138f1d6c6fa84f3",
+      "kaynak": "commons",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Antalya_M%C3%BCze_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "neden": "teknik ret: boyut veya dosya biçimi"
+     },
+     {
+      "id": "7eea0e9134c81428",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g4b657d0c78aca1201e3900b19d1b1b7634a1031f7c555c772f3f1217eb6cba08674bc5167bfa7a38e287527664749704_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261201-altintasin-imar-sorunlari-adale)"
+     },
+     {
+      "id": "3d952302957061c0",
+      "kaynak": "commons",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Antalya_M%C3%BCze_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "neden": "teknik ret: boyut veya dosya biçimi"
+     },
+     {
+      "id": "24aaac90a622a0bf",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ga1879b83bc5e44bb6b7231cf68eaa9e411100e4392864494243631425f60db5343e9012df650cd3138f7e21c228363766d4d25992057dcce6c0852991adc16a6_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261130-alanyadaki-incekum-halk-plajind)"
+     },
+     {
+      "id": "116423ebafd76347",
+      "kaynak": "commons",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Antalya_M%C3%BCze_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "neden": "teknik ret: boyut veya dosya biçimi"
+     },
+     {
+      "id": "54e2d92c8eb07001",
+      "kaynak": "commons",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Antalya_M%C3%BCze_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "neden": "teknik ret: boyut veya dosya biçimi"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Yerel dizin: 8 başlık, 8 sayfa",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "1868c062aeada4d8",
+     "yerel_url": "/images/haber-gorsel/1868c062aeada4d8.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Haberde geçen temel kazısı aşamasını ve şantiye ortamını somut ve doğru şekilde yansıtmaktadır.",
+     "gorunen": "İnşaat sahasında temel kazısı ve demir donatılar",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g482ad36809fca8b46bf569befc7b2237364e3bfeca1a61e5c1e31083c8ad9253f39a7a5ae3db279fad93f84e2ab641b127e11468fad7c1ea4608b20d8efd7e31_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/1868c062aeada4d8.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "İnşaat sahasında temel kazısı ve demir donatılar",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Haberde geçen temel kazısı aşamasını ve şantiye ortamını somut ve doğru şekilde yansıtmaktadır.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "e26b17f5abde",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Haberde geçen temel kazısı aşamasını ve şantiye ortamını somut ve doğru şekilde yansıtmaktadır.",
+      "tarih": "2026-12-28T09:12:55+03:00"
+     },
+     "kimlik": "1868c062aeada4d8",
+     "phash": "dfc08083b9eed195",
+     "konum": "50% 50%"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons, pixabay): eşiği (7) geçen uygun görsel yok",
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
+  },
+  "20261224-kepezde-hirdavat-deposunda-yangin-sonduruldu-0cd4b.md": {
+   "surum": "t2",
+   "tarih": "2026-12-28T09:11:31+03:00",
+   "baslik": "Kepez'de hırdavat deposunda yangın söndürüldü",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/321840a7df5eeb55.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Yangın söndürme anını gösteriyor ancak spesifik depo yangınına ait değil, genel itfaiye görseli.",
+     "gorunen": "İtfaiye kıyafetli ve tüplü ekipler yangına müdahale ediyor",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 6 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
+  },
+  "20261224-alanyada-sahillere-denize-girmek-tehlikelidir-tabelalari-1cadf.md": {
+   "surum": "t2",
+   "tarih": "2026-12-28T09:11:33+03:00",
+   "baslik": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı",
+   "durum": "bekliyor",
+   "metin": {
+    "title": {
+     "once": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı",
+     "sonra": "Alanya'da sahillere 'denize girmek tehlikelidir' tabelaları asıldı"
+    }
+   },
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [
+    "başlık cümle düzenine getirildi: Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı → Alanya'da sahillere 'denize girmek tehlikelidir' tabelaları asıldı"
+   ],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/2ac2c386bc3eb658.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 2,
+     "gerekce": "Haber Alanya'daki Türkçe uyarı tabelalarıyla ilgilidir. Fotoğrafta ise yabancı dilde (İngilizce) bir tabela yer almakta olup konuyla uyuşmamaktadır.",
+     "gorunen": "Sahilde İngilizce uyarı tabelası ve cankurtaran kulesi",
+     "ihlaller": [
+      "yazi_logo"
+     ],
+     "taninir_yuz": false,
+     "neden": "puan 2 < 7; kesin ret: yazi_logo"
+    },
+    "brief": {
+     "ana_konu": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı.",
+     "olmasi_gereken": [
+      "kırmızı bayrak",
+      "uyarı tabelası",
+      "kış sahili",
+      "dalgalı deniz"
+     ],
+     "varliklar": [
+      {
+       "ad": "Alanya Turistik İşletmeciler Derneği",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Cem Özcan",
+       "tur": "kisi"
+      },
+      {
+       "ad": "Alanya",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "güneşlenen insanlar",
+      "yaz sahili",
+      "denize giren tatilciler"
+     ],
+     "sorgular_en": [
+      "danger swim warning sign beach",
+      "red flag beach rough sea winter"
+     ],
+     "sorgular_tr": [
+      "denize girmek tehlikelidir tabelası",
+      "kırmızı bayrak sahil dalgalı deniz"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "aff1d50f348b9576",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gbd483f5ba05b49c7c9c7c4539498e808444d426546c56100f77a7e563654533ba88d1065f94096114571aa2fd293e7d4093245c3a74197ae46693185558bb3e4_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "cc87e031307196e4",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gbfba3b3cbc16529116ce2894b6d63bb6502b02e9cfb16f5ad641daabd706417c6a8c1a6cd4c9d8afc1f005745b92669486f28917fb35117778d0c49ea699fa7d_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261205-bodrum-ve-kas-arasinda-firtina-)"
+     },
+     {
+      "id": "58115121f2afe1a8",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gf015900a1fd1630bbbf9d0dcd631ef45a87e02e38072cdde6359897136ab0c27721deea119524c2796807c46ab40bed8193c1d76c2de88c0b18b8c86a79c8c7f_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "28bcdac3b05a3929",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g929e828ba1113541aaa9dbb6dc0ab288628ed941599310baa619e0a4f57ad2b1639b70706a6d11667ff1391630abf774_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "0a263b70d37b3d34",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g46cdbd19db087ac8cfabe80022e5839383d05535ccee7dbd63830bdde50f7e7a90c58e86c7f7dafdb3d753a22c0f01cd0af0e72c633ca91d587d6b2c9bf440b8_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-antalya-icin-soguk-hava-ve-firt)"
+     },
+     {
+      "id": "6ce642cd9a294081",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Haberin konusu olan uyarı tabelası veya kırmızı bayrak görselde yer almıyor, sadece genel bir deniz görüntüsü.",
+      "url": "https://pixabay.com/get/g862bdd35f0a1e3b54a63c618cdec4cf41d84b59c6c9fc13e6283d80ece608b4aabc5de7f53d5b7ec814ae22f19d31fc0babca1c6e263dd6abb6dc6228e477210_640.jpg",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "02ea648b76d92167",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Tabela var ancak sörf yapan kişi 'kaçınılacaklar' listesindeki 'denize giren tatilciler' ile örtüşüyor.",
+      "url": "https://pixabay.com/get/g2c13eec66926714715ef95d614169a224ba3de9d0d2b3303be4de0a7b8184c959641d1e11187d4ed95da51cce352ff7b_640.jpg",
+      "neden": "puan 5 < 7; kesin ret: kacinilacak"
+     },
+     {
+      "id": "97fcfa22f4f7bdc3",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Haberin ana unsuru olan uyarı tabelası veya kırmızı bayrak eksik, sadece genel bir deniz görseli.",
+      "url": "https://pixabay.com/get/ga052f21aa5da3f7f46a4c5e2d3eb1dd2e38723e288f13d63cd1ae02102600673e609f1a19f13c6c9cef60618ae316d96607abc78c78b4cc72a9491a09e9f6712_640.jpg",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "859db31afc71c37f",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Tabela haberle ilgili ancak Türkiye'deki standart kırmızı bayrak uygulamasıyla tam örtüşmüyor, genel bir uyarı görseli.",
+      "url": "https://pixabay.com/get/g60befaaead1798ff99c1aab07eb230be45084317177c9386f29ac20b5ffea51e6680d74c1cf24b17e338ed276d440d55_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "d2b19867871d8867",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Haberle doğrudan bir ilgisi yok, sadece deniz ve gemi görüntüsü.",
+      "url": "https://pixabay.com/get/ga4327d831c407d75ffbce66738fb84f109026f511af659e7b477aebc353c6d30c75af14ac865e65f84c9ba45be410f9c48103af2ee228e35f3c01ef869e827f9_640.jpg",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "4d737f8d6fa9aa45",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Haberin konusuyla doğrudan bir bağı yok, sadece genel bir deniz detayı.",
+      "url": "https://pixabay.com/get/g9a524cfa361bbb644a92819409afd157cfe51b4ac4c7a9dc2534eb0f1375c312706c239224b659dac904343f17ef38867550d8f17385c8fc5a835066b7d80782_640.jpg",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "70a1a098dccb542c",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberle hiçbir ilgisi olmayan, tamamen alakasız bir stok görsel.",
+      "url": "https://pixabay.com/get/g151190ea73160a999ff8cf6bbd4edaac65b2ebf58d409c33fcce4b00ccb28ba28e0c1468a9b137d2cbcfa9451ac7764a_640.jpg",
+      "neden": "puan 0 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "0f6f164b949730c7",
+     "yerel_url": "/images/haber-gorsel/0f6f164b949730c7.jpg",
+     "kaynak": "pixabay",
+     "puan": 9,
+     "gerekce": "Haberin ana konusu olan kırmızı bayrak ve uyarı mesajını tam olarak yansıtıyor.",
+     "gorunen": "Sahilde dalgalı denize karşı asılmış 'Danger for swimming' yazılı kırmızı bayrak.",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/gd31c0aada41c26c2cca5d36b8794b7f19c6ec91f39744987f2b3bdc69a2bfaa80e9e0f10f8c65895209733a8fc3e98d961d00d0496c21b4436d6d26ab81ea66c_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/0f6f164b949730c7.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Sahilde dalgalı denize karşı asılmış 'Danger for swimming' yazılı kırmızı bayrak.",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 9/10: Haberin ana konusu olan kırmızı bayrak ve uyarı mesajını tam olarak yansıtıyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "44339910a5bf",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 9,
+      "esik": 7,
+      "gerekce": "Haberin ana konusu olan kırmızı bayrak ve uyarı mesajını tam olarak yansıtıyor.",
+      "tarih": "2026-12-28T09:13:26+03:00"
+     },
+     "kimlik": "0f6f164b949730c7",
+     "phash": "f3ec18e626519b70",
+     "konum": "50% 50%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-28T03:42:12+03:00",
-  "islenen": 2423,
+  "guncelleme": "2026-12-28T09:13:33+03:00",
+  "islenen": 2425,
   "toplu_grup": 433,
-  "tek_tek_grup": 1984,
-  "degisiklik_yok": 6,
-  "gorsel_yenilenen": 844,
+  "tek_tek_grup": 1987,
+  "degisiklik_yok": 5,
+  "gorsel_yenilenen": 847,
   "yayindan_kaldirilacak": 1064,
   "gorsel_korunan": 509,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 6,
+  "bekleyen": 5,
   "uygulanan": 1
  }
 }
