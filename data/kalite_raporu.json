@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-18T16:26:47+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 4,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-18T16:56:46+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6927,162 +6914,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-28T15:11:57+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 3,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 3
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.33,
+   "islenen": 11
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-27T13:10:25+03:00",
-   "baslik": "Alanya Belediyesi 4 kişinin defin programını açıkladı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanyada-vefat-edenler-27-aralik-2026",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "sayı ile birimi kaynakta birlikte bulunamadı",
-     "kaynakta bulunmayan sayı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261227-alanya-belediyesi-4-kisinin-defin-programini-acikladi-fefd9.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-27T13:10:39+03:00",
-   "baslik": "Antalya'da emeklilerden memur maaşı eşitliği ve intibak yasası çağrısı",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/emeklilerden-2027-oncesi-net-cagri",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261227-antalyada-emeklilerden-memur-maasi-esitligi-ve-intibak-c1a22.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-27T13:10:58+03:00",
-   "baslik": "Alanya'da baba Şaban Yiğitbay kızının tedavisi için destek istedi",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/alanyada-vicdanlari-sizlatan-olay-kizinin-tedavisi-icin-bobregini-satisa-cikardi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261227-alanyada-baba-saban-yigitbay-kizinin-tedavisi-icin-destek-83f17.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-27T13:11:37+03:00",
-   "baslik": "Konyaaltı Belediye Başkanı Kotan sendika temsilcileriyle bir araya geldi",
-   "dosya": "20261224-konyaalti-belediye-baskani-kotan-sendika-temsilcileriyle-bir-4ee4f.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-27T13:11:37+03:00",
-   "baslik": "Manavgat Yeni Yıl Pazarı Cumhuriyet Meydanı'na taşınıyor",
-   "dosya": "20261224-manavgat-yeni-yil-pazari-cumhuriyet-meydanina-tasiniyor-eb7db.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-27T13:11:37+03:00",
-   "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
-   "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-27T13:11:37+03:00",
-   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
-   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-27T13:11:37+03:00",
-   "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
-   "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-27T13:11:37+03:00",
-   "baslik": "Sevgi Evi'ndeki çocuğun yardım çığlığı görüntüsünü paylaşan komşu konuştu",
-   "dosya": "20261224-sevgi-evindeki-cocugun-yardim-cigligi-goruntusunu-paylasan-a0a1c.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-27T13:40:00+03:00",
-   "baslik": "Aksu'da sağanak nedeniyle su altında kalan caddede 3 araç mahsur kaldı",
-   "kaynak": "Son Dakika",
-   "kaynak_url": "https://www.sondakika.com/guncel/haber-antalya-da-saganakta-su-altinda-kalan-caddede-3-20566101/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261227-aksuda-saganak-nedeniyle-su-altinda-kalan-caddede-3-arac-f992d.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "07fe739545c742f9",
-    "puan": 7,
-    "gerekce": "Su basan cadde ve araç teması haberi iyi yansıtıyor, ancak yerel detaylar eksik.",
-    "gorunen": "Şiddetli yağmur altında su birikintisinden geçen otomobiller",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-27T13:40:47+03:00",
-   "baslik": "Aksu'da sağanak nedeniyle mahsur kalan 5 kişiyi itfaiye kurtardı",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-saganak-etkili-oldu-2-119563801",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261227-aksuda-saganak-nedeniyle-mahsur-kalan-5-kisiyi-itfaiye-6e619.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
   {
    "tarih": "2026-12-27T13:41:38+03:00",
    "baslik": "Antalya'da sağanak uçuşları etkiledi: İki uçak İzmir'e yönlendirildi",
@@ -11118,6 +10967,179 @@
    "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
    "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
    "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T15:12:34+03:00",
+   "baslik": "Serik'te sağanak yağış sonrası hasar tespit çalışmaları başladı",
+   "kaynak": "Gün Haber",
+   "kaynak_url": "https://www.gunhaber.com.tr/haber/serik-te-saganak-sonrasi-hasar-tespitine-baslandi/579999/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261228-serikte-saganak-yagis-sonrasi-hasar-tespit-calismalari-674b9.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "1230297b2ed21292",
+    "puan": 7,
+    "gerekce": "Sel ve su baskını sonrasındaki hasar izlerini ve temizlik sürecini gösteriyor.",
+    "gorunen": "Çamurlu sokakta çöp ve eşya kalıntıları arasında yürüyen kişi",
+    "taninir_yuz": true,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-28T15:13:38+03:00",
+   "baslik": "Ender kuzucu: Alım gücündeki düşüş inşaat sektöründe talebi geriletti",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-konut-sektorunde-yeni-donem-ender-kuzucu-degerlendirdi/392423",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Kuzucu → kuzucu"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261228-ender-kuzucu-alim-gucundeki-dusus-insaat-sektorunde-talebi-795bb.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "a443fc8f7773b73d",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan inşaat ve yapı malzemeleri sektörünü doğrudan ve net bir şekilde temsil ediyor.",
+    "gorunen": "İnşaat malzemeleri deposu ve raflarda istiflenmiş ahşap paneller.",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-28T15:14:06+03:00",
+   "baslik": "Birol Aydın: Türkiye çoklu organ yetmezliği yaşıyor",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/turkiye-coklu-organ-yetmezligi-yasiyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261228-birol-aydin-turkiye-coklu-organ-yetmezligi-yasiyor-3bcde.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-28T15:14:27+03:00",
+   "baslik": "BBP İl Başkanı Yılmaz'dan Antalya'daki altyapı sorunlarına eleştiri",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/her-yagmurda-ayni-manzara",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261228-bbp-il-baskani-yilmazdan-antalyadaki-altyapi-sorunlarina-9cfe3.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "e08a5642a3f05da7",
+    "puan": 7,
+    "gerekce": "Sağanak yağış sonrası su basan cadde ve trafikteki olumsuzlukları net şekilde göstermektedir.",
+    "gorunen": "Su basmış cadde üzerinde ilerleyen araçlar ve yürüyen insanlar.",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-28T15:14:44+03:00",
+   "baslik": "Mmo şube başkanı Kılıç'tan Antalya için altyapı çağrısı",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/mmo-once-altyapi-sonra-yapilasma",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: MMO → Mmo",
+     "baslik: Şube → şube",
+     "baslik: Başkanı → başkanı"
+    ],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261228-mmo-sube-baskani-kilictan-antalya-icin-altyapi-cagrisi-27173.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-28T15:15:05+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T15:15:05+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T15:15:05+03:00",
+   "baslik": "Btp Antalya heyetinden Birleşik Emekliler Sendikasına ziyaret",
+   "dosya": "20261224-btp-antalya-heyetinden-birlesik-emekliler-sendikasina-4a8b6.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T15:15:05+03:00",
+   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
+   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T15:15:05+03:00",
+   "baslik": "Sevgi Evi'ndeki çocuğun yardım çığlığı görüntüsünü paylaşan komşu konuştu",
+   "dosya": "20261224-sevgi-evindeki-cocugun-yardim-cigligi-goruntusunu-paylasan-a0a1c.md",
+   "deneme": 1,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "bekliyor (sonraki deneme 01:33)"
+  },
+  {
+   "tarih": "2026-12-28T15:15:05+03:00",
+   "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
+   "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
+   "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
