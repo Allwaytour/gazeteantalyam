@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-18T20:49:42+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-18T21:02:57+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6934,112 +6921,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-28T19:42:19+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-27T17:11:23+03:00",
-   "baslik": "Kepez'de hırdavat deposunda yangın söndürüldü",
-   "dosya": "20261224-kepezde-hirdavat-deposunda-yangin-sonduruldu-0cd4b.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-27T17:40:24+03:00",
-   "baslik": "Aksu'da taşan derede mahsur kalan kişi iş makinesiyle kurtarıldı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-dere-tasti-mahsur-kalan-vatandas-is-makinesiyle-kurtarildi/392354",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: gösteren → gösterən",
-     "metin:  → ,",
-     "metin:  → ,",
-     "metin:  → ,",
-     "metin:  → ,"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261227-aksuda-tasan-derede-mahsur-kalan-kisi-is-makinesiyle-4892d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-27T17:41:24+03:00",
-   "baslik": "Muratpaşa'da toprak kayması: İki bina tedbir amaçlı boşaltıldı",
-   "kaynak": "Son Dakika",
-   "kaynak_url": "https://www.sondakika.com/guncel/haber-antalya-da-yagmur-suyunun-etkisiyle-insaat-20566682/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261227-muratpasada-toprak-kaymasi-iki-bina-tedbir-amacli-bosaltildi-56807.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-27T17:42:22+03:00",
-   "baslik": "Muratpaşa'da toprak kayması: İki bina tahliye edildi",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-saganak-etkili-oldu-4-119563801",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261227-muratpasada-toprak-kaymasi-iki-bina-tahliye-edildi-cbd1d.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-27T17:42:39+03:00",
-   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
-   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-27T17:42:39+03:00",
-   "baslik": "Antalya'daki sevgi evi iddiası için bakanlık inceleme başlattı",
-   "dosya": "20261223-antalyadaki-sevgi-evi-iddiasi-icin-bakanlik-inceleme-59020.md",
-   "deneme": 3,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-27T17:42:39+03:00",
-   "baslik": "TCDD Taşımacılık'tan sahte bilet ve internet sitesi uyarısı",
-   "dosya": "20261223-tcdd-tasimaciliktan-sahte-bilet-ve-internet-sitesi-uyarisi-d7e26.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-27T17:42:39+03:00",
-   "baslik": "Alanya'da sahillere 'Denize girmek tehlikelidir' tabelaları asıldı",
-   "dosya": "20261224-alanyada-sahillere-denize-girmek-tehlikelidir-tabelalari-1cadf.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-27T17:42:39+03:00",
    "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
@@ -11145,6 +11044,98 @@
    "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
    "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
    "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T19:44:18+03:00",
+   "baslik": "Antalya'da sağanak seraları su altında bıraktı: 700 dönüm alanda hasar var",
+   "kaynak": "KARAR",
+   "kaynak_url": "https://www.karar.com/guncel-haberler/antalyada-24-saatte-metrekareye-137-kilogram-yagis-700-donume-yakin-2093236",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261228-antalyada-saganak-seralari-su-altinda-birakti-700-donum-ab2c5.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-28T19:45:09+03:00",
+   "baslik": "Antalya'da asansörün devrilmesiyle düşen 13 yaşındaki işçi hayatını kaybetti",
+   "kaynak": "Evrensel",
+   "kaynak_url": "https://www.evrensel.net/haber/6015896/antalya-da-cocuk-isci-cinayeti-13-yasindaki-seyit-ali-orgen-calistigi-santiyede-yasamini-yitirdi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261228-antalyada-asansorun-devrilmesiyle-dusen-13-yasindaki-isci-501a9.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "efe35875e940caf9",
+    "puan": 7,
+    "gerekce": "İnşaat şantiyesi ve iskele yapısını gösteriyor ancak olayla doğrudan bağı yok.",
+    "gorunen": "Bina cephesine kurulmuş metal yapı iskeleleri.",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-28T19:46:27+03:00",
+   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
+   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T19:46:27+03:00",
+   "baslik": "Konyaaltı Belediye Başkanı Kotan sendika temsilcileriyle bir araya geldi",
+   "dosya": "20261224-konyaalti-belediye-baskani-kotan-sendika-temsilcileriyle-bir-4ee4f.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T19:46:27+03:00",
+   "baslik": "Manavgat Yeni Yıl Pazarı Cumhuriyet Meydanı'na taşınıyor",
+   "dosya": "20261224-manavgat-yeni-yil-pazari-cumhuriyet-meydanina-tasiniyor-eb7db.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T19:46:27+03:00",
+   "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
+   "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T19:46:27+03:00",
+   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
+   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-28T19:46:27+03:00",
+   "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
+   "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
+   "deneme": 3,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
