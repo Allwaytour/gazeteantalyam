@@ -42,8 +42,8 @@ kaynak: Akdeniz Gerçek
 kaynak_url: https://www.akdenizgercek.com.tr/manavgat/manavgat-yeni-yil-pazari-cumhuriyet-meydanina-tasiniyor/392144
 bekleme:
   ilk: '2026-12-24T21:04:23+03:00'
-  deneme: 1
-  sonraki: '2026-12-25T03:04:23+03:00'
+  deneme: 2
+  sonraki: '2026-12-25T09:04:23+03:00'
   brief:
     ana_konu: Manavgat Yeni Yıl Pazarı'nın Cumhuriyet Meydanı'nda kurulması
     olmasi_gereken:
