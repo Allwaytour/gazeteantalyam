@@ -282658,7 +282658,7 @@
   },
   "20261225-antalyasporda-bunyamin-balci-transferi-icin-gorusmeler-9a076.md": {
    "surum": "t2",
-   "tarih": "2026-12-28T20:12:36+03:00",
+   "tarih": "2026-12-28T22:43:24+03:00",
    "baslik": "Antalyaspor'da Bünyamin Balcı transferi için görüşmeler sürüyor",
    "durum": "bekliyor",
    "metin": {},
@@ -282674,13 +282674,160 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Spesifik bir futbolcu transfer görüşmesi için genel futbol görseli kullanılmış, dolaylı ilişkili.",
+     "gorunen": "Çim sahada köşe bayrağı ve futbol topu.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7; kesin ret: spor dalı doğrulanamadı"
+    },
+    "brief": {
+     "ana_konu": "Samsunspor, Antalyaspor forması giyen Bünyamin Balcı'yı transfer etmek için görüşmelerini sürdürüyor.",
+     "olmasi_gereken": [
+      "futbolcu",
+      "futbol topu",
+      "yeşil saha"
+     ],
+     "varliklar": [
+      {
+       "ad": "Samsunspor",
+       "tur": "takim"
+      },
+      {
+       "ad": "Antalyaspor",
+       "tur": "takim"
+      },
+      {
+       "ad": "Bünyamin Balcı",
+       "tur": "kisi"
+      }
+     ],
+     "kacinilacaklar": [
+      "basketbol topu",
+      "stadyum tribünü dolu"
+     ],
+     "sorgular_en": [
+      "football player training",
+      "soccer player portrait"
+     ],
+     "sorgular_tr": [
+      "futbolcu idman",
+      "futbol sahası"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "02c35b97c42dfe7e",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gf7bf6ed01f8ef2b6bc3392e3f07265bdc22077850076736529e355cb494e7b0841592333b0ddeeae456da08ed1a0a39d96f4f2f61932b45d28d89dfb7bc5b989_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyaspor-maci-oncesi-fethiye)"
+     },
+     {
+      "id": "a1019a08867dd2a2",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ga86cf62bdf22dc7dc64f4ea4d591ccfc96ed0daba713918ea0e7d6dea5cc96148973d1f4b1c3ffe871c4327c2ee80d37_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyasporda-juergen-elitim-an)"
+     },
+     {
+      "id": "ae8e61ff48f956b1",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g078e4a3f58cc5cd1f0566fa32b36bc7a5549998388bfc2681f5c5905b6227e345d55f630a10bb0ae8727f2670a3f13f033f7a7a6950c6b763f6e299468cb37e4_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261109-antalyanin-genc-yildizlari-umit)"
+     },
+     {
+      "id": "4f6113750b60c0d6",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gb33a18936776d2d784b6be3d09f0f02e26864813fdeb475b033478092a6d896b96d084e65529df8b7a2ed707cf587833b79d2024f26d88db60393000c7655d2e_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-manavgat-belediyespor-deplasman)"
+     },
+     {
+      "id": "ce847c6ab5c158e0",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g0cce7d3fd4fbb68c392c942f90399a2497f690695ad5b1191952effc1f1aec9906ec78b4162eb84573ccd1e12c48c2bc5fe7937eacedc23656ea8d841efbf61b_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanyaspor-isparta-32-maci-hazi)"
+     },
+     {
+      "id": "863aaabaf6ac615e",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g5590ec4867235242720836800cbe33f1bcce7bc9d29f41619fd0235e8c5e81bcde863f956850592d07d3cbf6c431fb0714a7db605223ff3687dc66802c4e8462_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-istanbul-karmasi-uefa-regions-c)"
+     },
+     {
+      "id": "94c193169626f552",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g8437bd07fdbf93481a40981eb759702ea367c816bb43efd01acd967c23c50df61cfe70ecd2496227814e0c66cde1d19b55747be0eb08dc9fcb11d4e5eb10f44f_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261205-muglaspor-yarin-sahasinda-antal)"
+     },
+     {
+      "id": "2e985d7800e0e20c",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g389506a219965542ed75fb96a777cb8549b7f9925983fe6dbce9363b1f1bb49157030efdf8fdf7358d3014df07973815448a4d2a69d50bd8923211c91b6687a9_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261104-kemer-belediyesinden-genc-sporc)"
+     },
+     {
+      "id": "5f359763c7356071",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haber futbol ile ilgili, görselde Amerikan futbolu oyuncuları yer alıyor. Branş çelişkisi nedeniyle reddedildi.",
+      "url": "https://pixabay.com/get/g51296ad9ec2a10e387105e5b150e7ba8fd866da3b0b9481e244e06f01be4dcc08fcb69eac4430b7593c8d98175e4057dd41e1e56b82fb0c2ae3fd5f9aba87e1e_640.jpg",
+      "neden": "puan 0 < 7; kesin ret: celiski; kesin ret: spor dalı doğrulanamadı"
+     },
+     {
+      "id": "7f2fb9297b53f738",
+      "kaynak": "commons",
+      "puan": 5,
+      "gerekce": "Haberle doğrudan ilgisi olmayan, eski tarihli ve yabancı bir stadyum görseli. Genel bir spor görseli olarak düşük puan aldı.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Szczecin_stadion_przy_ul_Twardowskiego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "neden": "puan 5 < 7; kesin ret: spor dalı doğrulanamadı; güncel haberde eski/arşiv fotoğrafı"
+     },
+     {
+      "id": "efdd02dc8e336198",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haber futbol ile ilgili, görselde Amerikan futbolu oyuncusu yer alıyor. Branş çelişkisi nedeniyle reddedildi.",
+      "url": "https://pixabay.com/get/gac16107cc4fb81839b7cc7e896c4b43ee2eee2880a247a8c071ed25d88bbf0decc2392174b2cd139162d518a350b6f9c2948214a8b83c804f0299bfd18a92387_640.jpg",
+      "neden": "puan 0 < 7; kesin ret: celiski; kesin ret: spor dalı doğrulanamadı"
+     },
+     {
+      "id": "72e0477db43a7346",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Stok görsel. Haberle doğrudan ilgisi olmayan, kimliği belirsiz bir çocuk fotoğrafı. Transfer haberi için uygun değil.",
+      "url": "https://pixabay.com/get/g0e4e1b3ea8e6aa9852f29c5a6021fd299ebad867bbbf9f679349b10d6ee116eb61f32751a6de973db1d528100aa360787a4b131cb3c4d268e4999696877b81a5_640.jpg",
+      "neden": "puan 5 < 7; kesin ret: spor dalı doğrulanamadı; kişi haberinde kurumun fotoğraf açıklaması ile tam ad doğrulanamadı"
+     }
+    ],
+    "notlar": [
+     "Commons 'futbolcu idman': 4 dosya izin filtresinde elendi",
+     "Commons 'futbol sahası': 11 dosya izin filtresinde elendi"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
+   ]
   },
   "20261225-alanyada-yilbasi-oncesi-grip-ve-covid-19-uyarisi-6ec9a.md": {
    "surum": "t2",
@@ -286219,7 +286366,7 @@
   },
   "20261224-antalyada-taksi-esnafi-icin-hasilat-esasli-vergi-sistemi-84037.md": {
    "surum": "t2",
-   "tarih": "2026-12-28T20:12:36+03:00",
+   "tarih": "2026-12-28T22:43:24+03:00",
    "baslik": "Antalya'da taksi esnafı için hasılat esaslı vergi sistemi masaya yatırıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -286235,10 +286382,16 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Vergi ve oda görüşmesi haberine genel toplantı masası görseli seçilmiş, kategori düzeyinde ilişkili.",
+     "gorunen": "Toplantı masası, sandalyeler ve üzerindeki not kağıtları.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -288393,7 +288546,7 @@
   },
   "20261227-alanya-1221-fsk-ikinci-yari-hazirliklarina-alanyada-basliyor-5268e.md": {
    "surum": "t2",
-   "tarih": "2026-12-28T20:12:36+03:00",
+   "tarih": "2026-12-28T22:43:24+03:00",
    "baslik": "Alanya 1221 FSK ikinci yarı hazırlıklarına Alanya'da başlıyor",
    "durum": "bekliyor",
    "metin": {},
@@ -288409,12 +288562,18 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
-    }
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Hazırlık antrenmanı haberine uygun futbol temalı genel görsel.",
+     "gorunen": "Futbol kalesi ve ağları içerisinde top.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Futbol kalesi ve ağları içerisinde top."
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "toplu",
    "grup_nedeni": []
   },
   "20261227-aksuda-yagmur-sulari-poliklinik-penceresine-kadar-yukseldi-3fcbf.md": {
@@ -288836,7 +288995,7 @@
   },
   "20261227-finike-belediyespor-1966-serik-cumalisporu-4-1-maglup-etti-5b114.md": {
    "surum": "t2",
-   "tarih": "2026-12-28T20:12:36+03:00",
+   "tarih": "2026-12-28T22:43:24+03:00",
    "baslik": "Finike Belediyespor, 1966 Serik Cumalıspor'u 4-1 mağlup etti",
    "durum": "bekliyor",
    "metin": {},
@@ -288852,10 +289011,16 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Amatör lig maç sonucu haberi için genel bir futbol kalesi ve top görseli kullanılmış, maça özel değil.",
+     "gorunen": "Futbol kalesinin fileleri ve içinde duran futbol topu",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7; kesin ret: spor dalı doğrulanamadı"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -289704,9 +289869,6 @@
     "once": {
      "url": "/images/haber-gorsel/1230297b2ed21292.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Yağış ve sel sonrası hasar tespiti yapılan alanı ve enkazı net şekilde gösteriyor, haberle uyumlu.",
      "gorunen": "Sağanak yağış sonrası hasar gören sokak ve enkaz yığınları.",
@@ -289765,9 +289927,6 @@
     "once": {
      "url": "/images/haber-gorsel/e08a5642a3f05da7.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Antalya'daki altyapı ve sel sorununu genel hatlarıyla yansıtıyor ancak spesifik ilçe veya siyasetçi vurgusu yok.",
      "gorunen": "Su basmış caddede ilerleyen araçlar ve yürüyen insanlar.",
@@ -289801,21 +289960,12 @@
       "kurak toprak",
       "kar manzarası"
      ],
-     "sorgular_en": [
-      "flooded street heavy rain cars",
-      "urban flood stormwater street"
-     ],
-     "sorgular_tr": [
-      "su basan cadde",
-      "Antalya sağanak yağış"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "562451afb0292f21",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g2e13fb2f84341c57bed704eaf4f92c54bae00a42a3bf6afc1e36e6363f4d0f2315a1024fe4b95b1e94caccc429cda1f60f4aabe653d6dd7e173916534ba36c4e_640.jpg",
@@ -289823,7 +289973,6 @@
      },
      {
       "id": "e3af714ea39cfee1",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gffb4470a290e2ce78a0928331b955ae4a06090b6faf02210effbf9dddd3c0276d88e3ca1993cec31c9db776e8e20219d36bdd8d6593ba57e2a7f100dc76f8a7a_640.jpg",
@@ -289831,7 +289980,6 @@
      },
      {
       "id": "ab3632fe4d57fb17",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g70fd484f242aae961ae2cfb0008aeec91b29b2f4809f34005e9ffcd389caca67075be270421627d7f0678b5d566e8d1d812e6f099cb2cd442148e9d1a609d27d_640.jpg",
@@ -289839,7 +289987,6 @@
      },
      {
       "id": "8ec49fedc42a5d8d",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gddc8de13bae61aa92269e241a4db14d64ca1f62b8785663c43f2417c4297be245b7ed585392d6df8373bae894d5d9527957b67d4f3d4bd04774a9551ebd8a531_640.jpg",
@@ -289847,7 +289994,6 @@
      },
      {
       "id": "57119b5f6eddd888",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g5159f0f8b57b393219b577263e8375eaa1a7c2de4a6f60a617f2cb154a7696ed1ef94d8813aab3786913e7893796319d_640.jpg",
@@ -289855,7 +290001,6 @@
      },
      {
       "id": "57ffef269233713e",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g2924089d5c1d6505bdffefc276fe1f502539698b3da7043e9c76d522924808444da418a33ceb6a191f61f6f2ae4e806274d466f5849ee6cde3f057b588addb8b_640.jpg",
@@ -289863,7 +290008,6 @@
      },
      {
       "id": "0215e28e30f8fdc4",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g315bbac1ea4d7dc61164f575a6b30951246f8c5c1da4d8621c8ff037888fb69b7ba1f010f153b8aad48356b3fcf892b409fae117d320a756ecd984d0b5010651_640.jpg",
@@ -289871,7 +290015,6 @@
      },
      {
       "id": "e1f1eb743c329a0b",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g67a39badea1bf7d18f7658442aab2da054be23330ddd35a3b4b4a8c645a9cc4a676ff5aef711a948cfff5819daec8cae_640.jpg",
@@ -289879,7 +290022,6 @@
      },
      {
       "id": "71413b32b16cd7c0",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Su baskını ve sokak temasına uygun ancak yabancı bir ülkede çekilmiş stok görsel.",
       "url": "https://pixabay.com/get/g9f1efefaf034acc4230702ea93c8fe797d34a837c9a64cde55f58fe82115870bc179407a9e8493fd6e2773eaa781cc3ac209eb40a67dec851f4637357a72fed9_640.jpg",
@@ -289887,7 +290029,6 @@
      },
      {
       "id": "41a6a88ac70e75f6",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Yağmur ve cadde temasına uyuyor fakat doğrudan su baskını veya göle dönen yol içermiyor.",
       "url": "https://pixabay.com/get/ga41c4f4120c81ea4d7f230df4dffb63f515b4ef67ed827af36de01c693d7a35980eb8098d3bf31af383299ae5c6c04aa52f803eb0a1eff3c05aa06f6a6c1a0b4_640.jpg",
@@ -289895,7 +290036,6 @@
      },
      {
       "id": "dba9258464beba1f",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Yağmur haberleri için genel bir atmosfer görseli ancak somut altyapı sorununu yansıtmıyor.",
       "url": "https://pixabay.com/get/g9d35cca59b12b5a633990fd6f696fb2448a524b72c7e5d65db1dbdb4bd71ed44e3e29c27f9869ac3f29d0c7f60d24b6ca345a05a8e7b8198f85c3106f6d53717_640.jpg",
@@ -289903,24 +290043,16 @@
      },
      {
       "id": "ae021f59cc011a14",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Sağanak yağışa uygun bir atmosfer sunuyor ancak altyapı sorununu doğrudan göstermiyor.",
       "url": "https://pixabay.com/get/g5efdef52f0eff64a1bdf95d013bc5df8b66d3bd834814978252771bd69ed20feca78a61ee579af941156a21c352bfc67c43105880aa202a94b3f7827307fdeb7_640.jpg",
       "neden": "puan 5 < 7"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "e08a5642a3f05da7",
      "yerel_url": "/images/haber-gorsel/e08a5642a3f05da7.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Su baskını ve göle dönen yolları net şekilde gösteriyor, habere uygun.",
      "gorunen": "Su basmış cadde içerisinde ilerleyen otomobil ve motosiklet",
@@ -290007,9 +290139,6 @@
     "once": {
      "url": "/images/haber-gorsel/cd9011eff3d819ef.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "ÖSYM yerleştirme sonuçları haberi için uygun eğitim temalı illüstratif görsel.",
      "gorunen": "Dizüstü bilgisayar ekranında eğitim belgesi ve kalem tutan el illüstrasyonu.",
@@ -290039,9 +290168,6 @@
     "once": {
      "url": "/images/haber-gorsel/25d90aae97b9ab69.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 9,
      "gerekce": "Yüzme şampiyonasında rekor kıran sporcunun sırtüstü yüzme anını doğrudan yansıtıyor.",
      "gorunen": "Havuzda sırtüstü yüzerek yarışan sporcu.",
@@ -290071,9 +290197,6 @@
     "once": {
      "url": "/images/haber-gorsel/8da200360688af99.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 9,
      "gerekce": "Haberde adı geçen Konyaaltı Sahili'ni ve 18 derecelik havada sahilin görünümünü birebir yansıtıyor.",
      "gorunen": "Güneşli havada Konyaaltı Sahili ve arkasında dağ manzarası.",
@@ -290103,9 +290226,6 @@
     "once": {
      "url": "/images/haber-gorsel/efe35875e940caf9.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Şantiyedeki kaza haberine uygun iskele görseli kullanılmış ancak somut olayı doğrudan göstermiyor.",
      "gorunen": "Bir binanın dış cephesine kurulmuş metal yapı iskelesi.",
@@ -290123,7 +290243,7 @@
   },
   "20261228-alanya-universitesi-yokak-kalite-egitimine-katildi-240f7.md": {
    "surum": "t2",
-   "tarih": "2026-12-28T20:12:36+03:00",
+   "tarih": "2026-12-28T22:43:24+03:00",
    "baslik": "Alanya Üniversitesi YÖKAK kalite eğitimine katıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -290139,17 +290259,23 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Eğitim ve kalite toplantısı haberine genel bir anfi salonu görseli ile eşlik edilmiş, doğrudan kurumu göstermiyor.",
+     "gorunen": "Boş ahşap ve kademeli üniversite anfi salonu",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
   },
   "20261228-aksu-ve-serikteki-selde-100-dekar-tarim-alani-zarar-gordu-66584.md": {
    "surum": "t2",
-   "tarih": "2026-12-28T20:12:36+03:00",
+   "tarih": "2026-12-28T22:43:24+03:00",
    "baslik": "Aksu ve Serik'teki selde 100 dekar tarım alanı zarar gördü",
    "durum": "bekliyor",
    "metin": {},
@@ -290165,27 +290291,305 @@
      "tur": "gercek",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Aksu ve Serik'teki sel sonrası hasar tespiti haberini somut şekilde doğrulayan saha çalışması görseli.",
+     "gorunen": "Sera önünde inceleme yapan yetkili ve çiftçi",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Sera önünde inceleme yapan yetkili ve çiftçi"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
+   "surum": "t2",
+   "tarih": "2026-12-28T22:43:03+03:00",
+   "baslik": "Antalya'da otobüs kazası: 10 ölü",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": true,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/74e076a03ccfdbba.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Spesifik bir otobüs kazasını değil, genel bir karayolu uzun pozlama görüntüsünü gösteriyor, olayla dolaylı ilişkili.",
+     "gorunen": "Gece vakti virajlı bir yolda uzun pozlama yapılmış araç ışıkları",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "degisiklik_var": false,
    "grup": "bekliyor",
+   "grup_nedeni": [
+    "ölüm/suç/intihar/çocuk haberi"
+   ]
+  },
+  "20261228-antalyada-13-ilcede-planli-elektrik-kesintisi-yapilacak-259a0.md": {
+   "surum": "t2",
+   "tarih": "2026-12-28T22:43:03+03:00",
+   "baslik": "Antalya'da 13 ilçede planlı elektrik kesintisi yapılacak",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/f499d1512678dbb2.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Antalya'daki kesinti haberini destekleyen genel elektrik direkleri görseli, ancak şehre özel bir detay içermiyor.",
+     "gorunen": "Gün batımında tarlalar arasından geçen yüksek gerilim elektrik hatları ve direkleri",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Antalya'da bakım ve yatırım çalışmaları nedeniyle 13 ilçede planlı elektrik kesintisi uygulanacak.",
+     "olmasi_gereken": [
+      "elektrik direği",
+      "trafo",
+      "elektrik kabloları"
+     ],
+     "varliklar": [
+      {
+       "ad": "Antalya",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "karanlık şehir silüeti",
+      "mum"
+     ],
+     "sorgular_en": [
+      "power lines electric pole",
+      "electricity transformer station"
+     ],
+     "sorgular_tr": [
+      "elektrik direği",
+      "trafo merkezi"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "608d53ed742279c2",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g9e51818b107c9e2a7337ff01866cd7a389567ec73d3a0120ae2a3e654ce09e588c03c37352b34ccfd811629ef54ce1745341efc602e78fb7ea746977cca218d1_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261226-antalyada-27-aralikta-elektrik-)"
+     },
+     {
+      "id": "3adc1f9a34973bdd",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gecb070d116bd0873772d5e5a2eb6b243d57f50815db76c564ebdac533fb8bf57a451587836db078d209283ed5c660b3b7b3cde4b2ee22cf074f2c8ecf38d50da_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261102-alanyada-tarimsal-elektrik-abon)"
+     },
+     {
+      "id": "f8b067d69b35ea6b",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g20b62102d5672087b964c91e0792ca24db575d81d4fc44e248bd31e51a8c99bb4af73cee74de6c9a809a128a12c5b84dd92caa90590486d2e464c8102904a2bf_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261224-antalyada-11-ilcede-planli-elek)"
+     },
+     {
+      "id": "3a18a11da6e3f546",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Elektrik kesintisi haberinin altyapı boyutunu somut biçimde destekliyor.",
+      "url": "https://pixabay.com/get/g229c305d19301158cbde51a16bca793f41e799aaf92548b9ebda0f9507ca2298bc791e4d6bfa99be51d6510f9de9410a19b6353301d9affd91afb1959e59fe27_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "0c6c041e26281294",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Bakım çalışmalarının yapıldığı trafo ve şalt tesisini gösteriyor.",
+      "url": "https://pixabay.com/get/gfa9864006ebdba55ee8920ee7a8a915d01e48f1f5ba212fe0934c5cbd36cf9a26eef565dae2e215272541e2ae51a9d5046c2a8a59018e84eaa772ca4e1389db1_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "31ece46c32348ead",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Yatırım ve bakım haberleri için uygun trafo merkezi görseli.",
+      "url": "https://pixabay.com/get/gb27fde5e45332d2a0c7e8b0221e602b9840ec688f657e383c850b77711057a3aa9cd12855f6a1771169665010dee7c93_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "07c8bc84989bfa11",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Elektrik şebekesini ve trafo bileşenlerini ayrıntılı gösteriyor.",
+      "url": "https://pixabay.com/get/gca63778c5a4b8f42a4959f90cfe0a8175cf27f1a74dfbf3342c87867a26f42aeeff0af1952d98d240070126b2ad99fc5ffb3b94a22e0779acf7c306d29bef5f2_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "948c59b944edc4b0",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Elektrik direğini ve kablolarını net gösteriyor, haberle doğrudan ilgili.",
+      "url": "https://pixabay.com/get/ge6679d422aec810d219bfc8c0ccd766fd569dfe371d3b25923d2567fe4cd1aae6993666b6b9544494f0416ec7a49b27ff7d9349f6a9611bf8f95440ef0ce5b3c_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "55e5ef184719d8c8",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Elektrik iletim altyapısını başarılı ve dikkat çekici şekilde gösteriyor.",
+      "url": "https://pixabay.com/get/gbe4d2077be958e28a4ea68a2c0c29445f6d67ea329511ec7f3a246d5ce10463764c16fa1c13e4bc24fb2f9af2e85d11010b9ff20074dbb60a9ad82c26d9ebb84_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "36096a5898b35c95",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Elektrik iletim hatlarını açık ve net biçimde yansıtıyor.",
+      "url": "https://pixabay.com/get/ge28bdc7b8ede196e7b40f84338a04dfb6fbe2e00e9d90b37bc94fe58cf9d1e334da8bc9378643136862826a0d9f4a5ffd84192609f75889a24fa4b195a257695_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "a969f7a5eea8098e",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Şehir içi elektrik dağıtım hatlarını ve direğini net gösteriyor.",
+      "url": "https://pixabay.com/get/gf4062770f0cfe62dd6c21c83653ad46f2a499e40e883189ded3ebdc8dfc02cbd77f038612c1eea37847e7921f0fbb70237248ca47d41ee0075d8eb7364d0ee09_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "d8159aa0528a11e6",
+      "kaynak": "commons",
+      "puan": 7,
+      "gerekce": "Elektrik altyapısını ve direkleri net şekilde yansıtıyor.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Powerlines_at_the_crossroads.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "neden": "daha öncelikli uygun aday seçildi"
+     }
+    ],
+    "notlar": [
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %35)",
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %29)",
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %35)",
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %35)",
+     "commons arama hatası (ValueError)",
+     "Commons 'elektrik direği': 8 dosya izin filtresinde elendi"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "43f07f27e1bafca2",
+     "yerel_url": "/images/haber-gorsel/43f07f27e1bafca2.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Bakım ve yatırım çalışmalarını temsil eden trafo merkezini gösteriyor.",
+     "gorunen": "Yüksek gerilim trafo merkezi ve elektrik şebekesi tesisleri",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/gcdbe74a80ce50abd9f3b89319bd969e3a210950d8e0a0ce112910221ac4a659c4b1252840848d11f630342c258a7d9583e2dcca2e440bfbcddff4c7eebe87400_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/43f07f27e1bafca2.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Yüksek gerilim trafo merkezi ve elektrik şebekesi tesisleri",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Bakım ve yatırım çalışmalarını temsil eden trafo merkezini gösteriyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "87bbd80f69c0",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Bakım ve yatırım çalışmalarını temsil eden trafo merkezini gösteriyor.",
+      "tarih": "2026-12-28T22:46:33+03:00"
+     },
+     "kimlik": "43f07f27e1bafca2",
+     "phash": "d5d5886cc6c5ea98",
+     "konum": "50% 50%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
+  },
+  "20261228-antalya-dahil-uc-ilde-903-ton-arek-cevizi-ele-gecirildi-bb9f1.md": {
+   "surum": "t2",
+   "tarih": "2026-12-28T22:43:04+03:00",
+   "baslik": "Antalya dahil üç ilde 903 ton arek cevizi ele geçirildi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/14317279ce0dfbcb.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Haberde ele geçirilen arek cevizlerini doğrudan gösteriyor, okuru yanıltmıyor.",
+     "gorunen": "Ağaç dalında asılı duran turuncu renkli arek cevizleri",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Ağaç dalında asılı duran turuncu renkli arek cevizleri"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
    "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-28T20:14:14+03:00",
-  "islenen": 2437,
-  "toplu_grup": 441,
-  "tek_tek_grup": 1990,
-  "degisiklik_yok": 6,
-  "gorsel_yenilenen": 849,
-  "yayindan_kaldirilacak": 1064,
-  "gorsel_korunan": 518,
+  "guncelleme": "2026-12-28T22:47:57+03:00",
+  "islenen": 2440,
+  "toplu_grup": 444,
+  "tek_tek_grup": 1992,
+  "degisiklik_yok": 4,
+  "gorsel_yenilenen": 850,
+  "yayindan_kaldirilacak": 1065,
+  "gorsel_korunan": 521,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 6,
+  "bekleyen": 4,
   "uygulanan": 1
  }
 }
