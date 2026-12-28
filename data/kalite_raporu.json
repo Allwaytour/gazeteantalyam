@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-19T00:27:26+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-19T00:44:52+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6940,108 +6925,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 10
+  },
+  {
+   "tarih": "2026-12-29T00:12:54+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 2,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-27T20:41:47+03:00",
-   "baslik": "Konyaaltı Belediye Başkanı Kotan sendika temsilcileriyle bir araya geldi",
-   "dosya": "20261224-konyaalti-belediye-baskani-kotan-sendika-temsilcileriyle-bir-4ee4f.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-27T21:10:48+03:00",
-   "baslik": "Alanya Stars Hokey Kulübünde Mahir Oktay yeniden başkan seçildi",
-   "kaynak": "Manşet Alanya",
-   "kaynak_url": "https://www.mansetalanya.com/mahir-oktay-yeniden-dumende-alanya-starsta-istikrar-suruyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "yeni özel ad"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261227-alanya-stars-hokey-kulubunde-mahir-oktay-yeniden-baskan-c59a9.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-27T21:10:54+03:00",
-   "baslik": "Konyaaltı'nda taksi ile otomobil çarpıştı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/asayis/antalyada-taksi-ile-otomobil-carpisti-hava-yastiklari-acildi/392368",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261227-konyaaltinda-taksi-ile-otomobil-carpisti-674b3.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "558e3a6f62ba7eca",
-    "puan": 8,
-    "gerekce": "Hasarlı araç ve yol kenarı kaza ortamını net bir şekilde yansıtıyor, habere oldukça uygun.",
-    "gorunen": "Hasarlı bir otomobil ve başında bekleyen çekici aracı.",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-27T21:11:26+03:00",
-   "baslik": "Antalya'da kaçakçılık operasyonlarında 8 şüpheli tutuklandı",
-   "dosya": "20261224-antalyada-kacakcilik-operasyonlarinda-8-supheli-tutuklandi-5d7dc.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-27T21:11:26+03:00",
-   "baslik": "Btp Antalya heyetinden Birleşik Emekliler Sendikasına ziyaret",
-   "dosya": "20261224-btp-antalya-heyetinden-birlesik-emekliler-sendikasina-4a8b6.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-27T21:11:26+03:00",
-   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
-   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-27T21:11:26+03:00",
-   "baslik": "İMO Başkanı Akdoğan'dan Antalya için Deprem Master Planı ve bina güvenliği uyarısı",
-   "dosya": "20261224-imo-baskani-akdogandan-antalya-icin-deprem-master-plani-ve-b11c2.md",
-   "deneme": 2,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "bekliyor (sonraki deneme 00:04)"
-  },
-  {
-   "tarih": "2026-12-27T21:11:26+03:00",
-   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
-   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-27T21:11:26+03:00",
-   "baslik": "Kepez'de hırdavat deposunda yangın söndürüldü",
-   "dosya": "20261224-kepezde-hirdavat-deposunda-yangin-sonduruldu-0cd4b.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-27T21:41:59+03:00",
    "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
@@ -11168,6 +11067,113 @@
    "dosya": "20261225-alanyada-esi-tarafindan-eve-kilitlenen-anne-ve-bebek-dbaa3.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T00:13:10+03:00",
+   "baslik": "Yeniden Refah Partisi Alanya İlçe Başkanı Dündar'dan Türkşeker raporuna tepki",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/simdi-de-sekerleri-calmislar",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: tarih",
+     "kaynak karşılaştırması: tekrar"
+    ],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Yeniden Refah Partisi Alanya İlçe Başkanı Dündar'dan TÜRKŞEKER raporuna tepki → Yeniden Refah Partisi Alanya İlçe Başkanı Dündar'dan Türkşeker raporuna tepki"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261229-yeniden-refah-partisi-alanya-ilce-baskani-dundardan-9c7ea.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-29T00:13:17+03:00",
+   "baslik": "Antalya'da muhtelif mahalleler için kilitli parke ve bordür ihalesi yapılacak",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/muhtelif-mahallelerde-prefabrik-kilitli-parke-ve-beton-bordur-isi-yapilacak",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261229-antalyada-muhtelif-mahalleler-icin-kilitli-parke-ve-bordur-8fbe6.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-29T00:14:59+03:00",
+   "baslik": "Başakşehir, Galatasaraylı Arda Ünyay'ı transfer etmek istiyor",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/arda-unyay-transferiyle-gundeme-gelen-nuri-sahin-kimdir",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: kurum",
+     "açıklama yapılmadığı kaynakta belirtilmiyor"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261228-basaksehir-galatasarayli-arda-unyayi-transfer-etmek-istiyor-b1eb0.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-29T00:15:09+03:00",
+   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
+   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T00:15:09+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T00:15:09+03:00",
+   "baslik": "Btp Antalya heyetinden Birleşik Emekliler Sendikasına ziyaret",
+   "dosya": "20261224-btp-antalya-heyetinden-birlesik-emekliler-sendikasina-4a8b6.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T00:15:09+03:00",
+   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
+   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T00:15:09+03:00",
+   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
+   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T00:15:09+03:00",
+   "baslik": "Konyaaltı Belediye Başkanı Kotan sendika temsilcileriyle bir araya geldi",
+   "dosya": "20261224-konyaalti-belediye-baskani-kotan-sendika-temsilcileriyle-bir-4ee4f.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
  ]
