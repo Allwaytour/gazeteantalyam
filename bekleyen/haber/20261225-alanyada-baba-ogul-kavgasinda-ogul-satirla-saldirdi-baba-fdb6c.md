@@ -41,7 +41,7 @@ kaynak_url: https://www.akdenizmanset.com.tr/alanyada-baba-ogul-tartismasi-kanli
 bekleme:
   ilk: '2026-12-25T12:36:21+03:00'
   deneme: 0
-  sonraki: '2026-12-28T14:00:34+03:00'
+  sonraki: '2026-12-29T00:42:24+03:00'
   brief:
     ana_konu: Alanya'da baba ile oğlun silahlı ve satırlı kavga olayı.
     olmasi_gereken:
@@ -62,7 +62,7 @@ bekleme:
     - polis ekipleri olay yeri
     tarihi_haber: false
     hassas: true
-  son_sonuc: 'görüntü puanlaması yapılamadı: RuntimeError'
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798191000
 ---
 Alanya'nın Avsallar Mahallesi'nde saat 09.45 sıralarında E.Ö. (50) ve eşi K.Ö. (49) yaya olarak yürüdüğü sırada, aralarında husumet bulunan oğulları T.Ö. (31) aracıyla çiftin üzerine doğru sürdü. Araçtan inen T.Ö. yanında bulunan satırla babasına saldırmak istedi. Bunun üzerine E.Ö. yanında taşıdığı tabancayla oğluna 4-5 el ateş etti. Ayak ve karın bölgesinden yaralanan T.Ö. için olay yerine sağlık ekipleri sevk edildi. Olayın ardından şüpheli baba E.Ö. yakalanarak gözaltına alındı ve olayla ilgili inceleme başlatıldı.

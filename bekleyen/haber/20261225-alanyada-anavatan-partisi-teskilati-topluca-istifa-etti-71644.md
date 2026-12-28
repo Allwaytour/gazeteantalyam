@@ -45,7 +45,7 @@ kaynak_url: https://www.yenialanya.com/anavatan-partisinde-sok-ayrilik-alanyada-
 bekleme:
   ilk: '2026-12-25T20:06:11+03:00'
   deneme: 0
-  sonraki: '2026-12-28T14:00:34+03:00'
+  sonraki: '2026-12-29T00:42:24+03:00'
   brief:
     ana_konu: Anavatan Partisi Alanya teşkilatının toplu istifası
     olmasi_gereken:
