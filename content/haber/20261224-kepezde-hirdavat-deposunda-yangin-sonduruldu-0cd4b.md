@@ -2,8 +2,6 @@
 title: Kepez'de hırdavat deposunda yangın söndürüldü
 date: '2026-12-24T11:36:00+03:00'
 ozet: Avni Tolunay Mahallesi'ndeki depoda çıkan yangın itfaiye ekiplerince söndürüldü. Ekipler bölgede soğutma çalışması yapıyor.
-gorsel: /images/kategori/asayis.png
-gorsel_kredi: ''
 kategoriler:
 - Asayiş
 ilceler:
@@ -13,24 +11,32 @@ gorsel_sinif: yangin
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1-haber3
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Binada müdahale eden itfaiye ekipleri ve hortum.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: İtfaiye ekibi ve bina içi müdahaleyi açıkça gösteriyor, haberi iyi destekliyor.'
+  surum: b2
   konu_imza: 65a6a62decf5
-  gorsel_url: /images/kategori/asayis.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/321840a7df5eeb55.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: İtfaiye ekibi ve bina içi müdahaleyi açıkça gösteriyor, haberi iyi destekliyor.
+    tarih: '2026-12-28T05:42:38+03:00'
+  hat: b2
+  arama_surum: antalya-4
+  durum: onaylandi
   kurum: k6
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -38,32 +44,8 @@ otomatik: true
 yz: true
 kaynak: Antalya Ekspres
 kaynak_url: https://www.antalyaekspres.com.tr/kepezde-hirdavat-deposunda-yangin
-bekleme:
-  ilk: '2026-12-24T11:49:43+03:00'
-  deneme: 0
-  sonraki: '2026-12-28T05:17:32+03:00'
-  brief:
-    ana_konu: Kepez'deki bir hırdavat deposunda çıkan yangına itfaiyenin müdahale etmesi
-    olmasi_gereken:
-    - itfaiye aracı
-    - depo binası
-    - duman
-    varliklar:
-    - ad: Avni Tolunay Mahallesi
-      tur: mekan
-    kacinilacaklar:
-    - yaralılar
-    - sağlık personeli
-    - kalabalık
-    sorgular_en:
-    - warehouse fire
-    - firefighter extinguishing fire
-    sorgular_tr:
-    - depo yangını
-    - itfaiye söndürme çalışması
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
-  kaynak_ts: 1798101360
+gorsel: /images/haber-gorsel/321840a7df5eeb55.jpg
+gorsel_kredi: ''
+gorsel_konum: 60% 50%
 ---
 Kepez ilçesine bağlı Avni Tolunay Mahallesi'ndeki bir hırdavat deposunda, saat 10.00 sıralarında yangın çıktı. Depodan yükselen dumanı görenlerin ihbarıyla bölgeye polis, itfaiye ve sağlık ekibi sevk edildi. Olay yerine gelen itfaiye ekibinin çalışmasıyla yangın kontrol altına alınarak söndürüldü. Söndürme çalışmaları sürdüğü sırada depoda bulunan malzemelerin bir kısmı dışarı çıkarılarak kurtarıldı. Yangında zarar gören ve yanan malzemeler de dışarı alındı. Yangının söndürülmesinin ardından itfaiye ekibi köpük sıkma çalışması yaptı. Yangının çıkış nedeni araştırılıyor.
