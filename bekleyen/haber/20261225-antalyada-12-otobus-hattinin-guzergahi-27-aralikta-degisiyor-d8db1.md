@@ -40,7 +40,7 @@ kaynak_url: https://www.antalyagundem.com.tr/antalyada-12-otobus-hattinda-guzerg
 bekleme:
   ilk: '2026-12-25T22:05:54+03:00'
   deneme: 0
-  sonraki: '2026-12-26T00:05:54+03:00'
+  sonraki: '2026-12-29T07:28:51+03:00'
   brief:
     ana_konu: Antalya'da 12 otobüs hattının güzergahı değiştirildi
     olmasi_gereken:
