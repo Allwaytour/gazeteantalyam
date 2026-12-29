@@ -286339,7 +286339,7 @@
   },
   "20261224-antalyada-taksi-esnafi-icin-hasilat-esasli-vergi-sistemi-84037.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T23:45:31+03:00",
+   "tarih": "2026-12-30T02:55:06+03:00",
    "baslik": "Antalya'da taksi esnafı için hasılat esaslı vergi sistemi masaya yatırıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -286356,12 +286356,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Toplantı haberini temsil eden soyut ve genel bir masa/ofis görselidir.",
-     "gorunen": "Boş bir toplantı masası ve sandalyeler.",
+     "puan": 5,
+     "gerekce": "Görüşme ve toplantı haberini temsil eden genel bir masa, ancak taksi esnafı veya odaya dair özgül bir detay yok.",
+     "gorunen": "Toplantı masası ve üzerinde düzenlenmiş kağıt ile kalemler",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "neden": "puan 5 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -290535,7 +290535,7 @@
   },
   "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T23:45:31+03:00",
+   "tarih": "2026-12-30T02:55:06+03:00",
    "baslik": "Antalya'da otobüs kazası: 10 ölü",
    "durum": "bekliyor",
    "metin": {},
@@ -290552,12 +290552,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 3,
-     "gerekce": "Spesifik kazayı göstermeyen, genel bir karayolu stok fotoğrafıdır.",
-     "gorunen": "Gece vakti ışık izleri bırakan virajlı karayolu.",
+     "puan": 4,
+     "gerekce": "Kaza haberi için somut bir kaza veya otobüs barındırmıyor, sadece dolaylı bir yol görseli sunuyor.",
+     "gorunen": "Gece vakti virajlı bir yolda hareket halindeki araçların ışık izleri",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 3 < 7"
+     "neden": "puan 4 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -291241,7 +291241,7 @@
   },
   "20261229-saglik-senden-315-kadroya-tepki-d3736.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T23:45:27+03:00",
+   "tarih": "2026-12-30T02:55:06+03:00",
    "baslik": "Sağlık-Sen'den 315 kadroya tepki",
    "durum": "bekliyor",
    "metin": {},
@@ -291258,18 +291258,199 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Spesifik olayı değil, genel sağlık kategorisini temsil eden stok görsel kullanılmıştır.",
-     "gorunen": "Mavi üniformalı, stetoskop tutan sağlık çalışanı.",
+     "puan": 6,
+     "gerekce": "Sağlık personeli alımı haberiyle ilişkili genel bir görsel ancak belirli kişileri veya kurumu göstermiyor.",
+     "gorunen": "Mavi üniformalı, gözlüklü ve steteskop tutan bir sağlık çalışanı",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "neden": "puan 6 < 7"
+    },
+    "brief": {
+     "ana_konu": "Sağlık Bakanlığının Antalya'ya ayırdığı 315 personel kadrosu Sağlık-Sen tarafından yetersiz bulundu.",
+     "olmasi_gereken": [
+      "hastane binası",
+      "sağlık çalışanı",
+      "sendika basın açıklaması mikrofon"
+     ],
+     "varliklar": [
+      {
+       "ad": "Sağlık-Sen",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Sağlık Bakanlığı",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Osman Kasap",
+       "tur": "kisi"
+      }
+     ],
+     "kacinilacaklar": [
+      "ameliyathane",
+      "mahkeme salonu"
+     ],
+     "sorgular_en": [
+      "hospital building exterior",
+      "nurse in hospital corridor"
+     ],
+     "sorgular_tr": [
+      "Antalya Sağlık Müdürlüğü",
+      "hastane binası"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "78761f56aa59f831",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gca26a77909f3c62b05fe6ed8312d5c67473db15136e90fa32b86bf41c7fcc6e400dd6b7345794576e0c96fd74781d247889e6d0e6c4d8448334e32ecd54a35df_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-akciger-kanserinde-sigara-uyari)"
+     },
+     {
+      "id": "47f4e965ee2be155",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g6c7b0c9d67f8efbd4c028d6f6cd7531b9f43e6d5dd0f8dd3f0d15021cb86b0e1e914ef2d9471fe67c880a3f6c33c6f67f6bf75627743e176243b47510eaacdfd_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261115-rusyada-al-namamisti-antalyadak)"
+     },
+     {
+      "id": "db24b453ee3aaae5",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gd3a9b0a2719de3d4a5092663576c9fc17d1bc360011b27e2cbc6e07e3d5dc1596d5cde0f1ba731c55a1e85ef1b2c111760719160e010f0c41fdc9ba44e90471d_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-yavuz-bingol-12-gunluk-hastane-)"
+     },
+     {
+      "id": "29942a21e3eef28c",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g4a2a3322e7d98d396ab0fe42d59b820575ae7ff6bd6ccf65d34e4e8087b80b5919827de0eb0d5e37a6129463642f3be362049fa83ffbf3586b3263186d92ea72_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261223-kirgizistanli-hasta-antalyada-b)"
+     },
+     {
+      "id": "ba6bcfefc5cf3e5e",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gae6aa28dc9f11b18aed344161a1be2dc2387ea686e386218cd044d88bd865083fad8e2a24cd59b366bbc918840720fa2_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261119-yeni-parti-alanya-ilce-baskani-)"
+     },
+     {
+      "id": "82fc7fff1a5d9a9c",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gba5a0c26c80c5f0cdb8a41a2be3a12f4760451ddca1d3476d991574df6c45892fe40a582c116af3bf48b58532cfd027c88044aaa6d3221671769e3f6878e92f9_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261224-alanyadaki-saglik-calisanlarini)"
+     },
+     {
+      "id": "df75919b814d5aa1",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gb77a4ba4cf4ea63585ac8ef91fadc7299c9005feef7afd89e7636548485dbdeb2c07b2c744cd384e50034ff85db6036a87c0a7ac717983251ee8029df64ad621_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalya-ataturk-devlet-hastanes)"
+     },
+     {
+      "id": "e5d9eb4f03892fb9",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g70aeb3951832d47965a71b50b084b45cf6b4a26a6b2cd7d587bf33335e8dc904a86386c4517f70946781f06608e761ef_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261222-alanyada-hastanede-tedavi-goren)"
+     },
+     {
+      "id": "687c9150d4f934b9",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g936d439715fccc42ef777e4e8c2eccdb2f4cd0bc5ea0c33318b18296e3a26c6b595041922cea1b8fb0faaa96ecd621fb7568a48b30746e0e68fa1b9df365cf79_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261224-alanyadaki-saglik-calisanlarini)"
+     },
+     {
+      "id": "07e1b49aac20f121",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g6172d0892e400b9317bb5705362577dd2ea733e6d9ec59e6f2b08ac2dd9f1b542801feeb427663b9de9f4745952c7371f1d87a46d26e9ebb76167d9cbeaff21f_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261225-altso-uc-saglik-kurulusuyla-ind)"
+     },
+     {
+      "id": "fc6791d967e38bac",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Sağlık personeli alımı haberiyle genel olarak ilgili ancak stüdyo ortamında çekilmiş yapay bir stok görseldir.",
+      "url": "https://pixabay.com/get/g52a8d7581f5e54fb68a6034c3aa502d370a886c7a9e8dc77eac9d23008cf9931121b21127c561a1ecd45fdffc00110730e6079c8a6bfcd6dee9418eeb3a91675_640.jpg",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "416d30d10fcf98f3",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Berlin Charite hastanesinin tarihi binası olduğu için Türkiye'deki kadro haberiyle uyuşmaz ve başka şehir/ülke ihlali barındırır.",
+      "url": "https://pixabay.com/get/gcdf3bd268da1ababe9b9e0446925146802523e77b510a2f494f9a7d9d5e4d1e1aafda5179583fd735b3d5585074457bbf0f7c02534eb51724461232ac2b54563_640.jpg",
+      "neden": "puan 4 < 7; kesin ret: baska_sehir; kesin ret: baska_sehir (berlin)"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "e74ea97ad7fe9e80",
+     "yerel_url": "/images/haber-gorsel/e74ea97ad7fe9e80.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Sağlık personeli ve hastane ortamını gösterdiği için personel alımı haberini destekleyen uygun bir stok fotoğraftır.",
+     "gorunen": "Hastane koridorunda evrak inceleyen sağlık çalışanları",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g51624c56d8ad314ec9b07b5702607afe0f2bb5547160646494c7981196d7b8a4e26c651774b299691cfdf4d06f09dd92a785f52d5229f036499e712427765a4b_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/e74ea97ad7fe9e80.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Hastane koridorunda evrak inceleyen sağlık çalışanları",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Sağlık personeli ve hastane ortamını gösterdiği için personel alımı haberini destekleyen uygun bir stok fotoğraftır.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "9ff4797e19fe",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Sağlık personeli ve hastane ortamını gösterdiği için personel alımı haberini destekleyen uygun bir stok fotoğraftır.",
+      "tarih": "2026-12-30T02:55:21+03:00"
+     },
+     "kimlik": "e74ea97ad7fe9e80",
+     "phash": "c59dc0b41af6e2a9",
+     "konum": "50% 40%"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   },
   "20261229-kaleici-ara-sokaklari-yilbasi-gecesi-arac-trafigine-f5e27.md": {
    "surum": "t2",
@@ -291287,9 +291468,6 @@
     "once": {
      "url": "/images/haber-gorsel/7621d05fe30f43ab.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Haberin konusu olan Kaleiçi bölgesini ve ara sokakların bulunduğu mekânı doğru şekilde göstermektedir.",
      "gorunen": "Antalya Kaleiçi'nin tarihi evleri ve deniz manzarası.",
@@ -291319,9 +291497,6 @@
     "once": {
      "url": "/images/haber-gorsel/515adffd7a3a8d62.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Alanya turizmini ve sahil şeridini yansıtan uygun bir turizm görselidir.",
      "gorunen": "Alanya sahilinde güneşlenen tatilciler ve plaj görünümü.",
@@ -291334,20 +291509,52 @@
    "degisiklik_var": true,
    "grup": "toplu",
    "grup_nedeni": []
+  },
+  "20261230-alanyanin-uc-mahallesinde-kanalizasyon-altyapisi-alarm-3da18.md": {
+   "surum": "t2",
+   "tarih": "2026-12-30T02:55:06+03:00",
+   "baslik": "Alanya'nın üç mahallesinde kanalizasyon altyapısı alarm veriyor",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/6399f6dc4ad8e09b.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Kanalizasyon altyapı sorununu doğrudan ve net bir şekilde temsil ediyor, okuru yanıltmıyor.",
+     "gorunen": "Asfaltta yer alan bir kanalizasyon rögar kapağı",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Asfaltta yer alan bir kanalizasyon rögar kapağı"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-29T23:46:28+03:00",
-  "islenen": 2453,
-  "toplu_grup": 454,
-  "tek_tek_grup": 1996,
-  "degisiklik_yok": 3,
-  "gorsel_yenilenen": 852,
+  "guncelleme": "2026-12-30T02:55:41+03:00",
+  "islenen": 2454,
+  "toplu_grup": 455,
+  "tek_tek_grup": 1997,
+  "degisiklik_yok": 2,
+  "gorsel_yenilenen": 853,
   "yayindan_kaldirilacak": 1066,
-  "gorsel_korunan": 532,
+  "gorsel_korunan": 533,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 3,
+  "bekleyen": 2,
   "uygulanan": 1
  }
 }
