@@ -43,7 +43,7 @@ kaynak_url: https://www.akdenizgercek.com.tr/antalya/antalyadaki-sevgi-evinde-ye
 bekleme:
   ilk: '2026-12-24T19:33:43+03:00'
   deneme: 1
-  sonraki: '2026-12-29T09:59:31+03:00'
+  sonraki: '2026-12-29T10:59:28+03:00'
   brief:
     ana_konu: Muratpaşa'daki çocuk yuvasında yaşanan olayların ardından kurumda yapılan görüşme ve denetimler.
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - çocuk yuvası
     tarihi_haber: false
     hassas: true
-  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798120624
 ---
 Muratpaşa ilçesi Gebizli Mahallesi'ndeki çocuk kuruluşundan gelen yardım çığlıklarını kaydederek sosyal medyada paylaşan H.T., kurum müdürü ve Antalya Aile ve Sosyal Hizmetler İl Müdürlüğünden bir yetkiliyle görüştü. Görüşmenin ardından kurumda yeniden denetim yapıldığını belirten H.T., çocuğu gördüğünü ve olay anına ilişkin güvenlik kamerası kayıtlarını izlediğini açıkladı.
