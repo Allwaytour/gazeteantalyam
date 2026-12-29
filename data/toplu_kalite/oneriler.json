@@ -286339,7 +286339,7 @@
   },
   "20261224-antalyada-taksi-esnafi-icin-hasilat-esasli-vergi-sistemi-84037.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T04:28:11+03:00",
+   "tarih": "2026-12-29T07:13:54+03:00",
    "baslik": "Antalya'da taksi esnafı için hasılat esaslı vergi sistemi masaya yatırıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -286357,8 +286357,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Vergi görüşmesi haberini genel bir toplantı ortamıyla simgeliyor, doğrudan özel bir detayı içermiyor.",
-     "gorunen": "Toplantı masası ve sandalyeler.",
+     "gerekce": "Görsel genel bir toplantı masasını gösteriyor ancak taksi esnafı veya vergi sistemiyle doğrudan somut bir bağı bulunmuyor.",
+     "gorunen": "Toplantı masası üzerinde bloknotlar, kalemler ve sandalyeler",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
@@ -288965,7 +288965,7 @@
   },
   "20261227-finike-belediyespor-1966-serik-cumalisporu-4-1-maglup-etti-5b114.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T04:28:11+03:00",
+   "tarih": "2026-12-29T07:13:51+03:00",
    "baslik": "Finike Belediyespor, 1966 Serik Cumalıspor'u 4-1 mağlup etti",
    "durum": "bekliyor",
    "metin": {},
@@ -288982,12 +288982,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 6,
-     "gerekce": "Futbol maçını kategori düzeyinde temsil ediyor ancak spesifik maçı göstermediği için puanı sınırlı.",
-     "gorunen": "Futbol kalesinin ağı ve çim sahadaki futbol topu.",
+     "puan": 7,
+     "gerekce": "Amatör futbol maçını doğrudan temsil eden somut bir futbol kalesi ve top görseli; okuru yanıltmıyor ancak özel maça ait değil.",
+     "gorunen": "Çimenler üzerine konulmuş futbol topu ve kalenin fileli ağı",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 6 < 7; kesin ret: spor dalı doğrulanamadı"
+     "neden": "kesin ret: spor dalı doğrulanamadı"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -290227,9 +290227,6 @@
     "once": {
      "url": "/images/haber-gorsel/c74c9ddcdbf035e6.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Eğitim ve toplantı ortamını yansıtıyor ancak haberde geçen kurumu özel olarak temsil etmiyor.",
      "gorunen": "Boş bir üniversite amfisi veya konferans salonu.",
@@ -290262,21 +290259,12 @@
       "ilkokul sınıfı",
       "futbol maçı"
      ],
-     "sorgular_en": [
-      "university conference seminar",
-      "academic meeting presentation"
-     ],
-     "sorgular_tr": [
-      "üniversite toplantı salonu",
-      "akademik seminer"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "30050b3da30848f1",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gf7ff384307e3c7e2647f16db304da306d201039a1ca8a73b4a5307bcc46083192f1014d6618aff5f55941450936590a08e0eb970eab3738e030e55132c9128a8_640.jpg",
@@ -290284,7 +290272,6 @@
      },
      {
       "id": "653a078c5c0b49cf",
-      "kaynak": "commons",
       "puan": null,
       "gerekce": null,
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ankara_universitesi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -290292,7 +290279,6 @@
      },
      {
       "id": "3ff2b14f496eecb0",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g3199f5aec00c1f06ec6eb2cf39ed87fa2a8038ffa5c9d7a06af1a1311c1b4ab948c06dbb915404099a5e3402e1dca18a_640.jpg",
@@ -290300,7 +290286,6 @@
      },
      {
       "id": "0f6ca71576232511",
-      "kaynak": "commons",
       "puan": null,
       "gerekce": null,
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ankara_%C3%9Cniversitesi_Dil_ve_Tarih-Co%C4%9Frafya_Fak%C3%BCltesi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -290308,7 +290293,6 @@
      },
      {
       "id": "75381e7f70501305",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gec955536ecdc8e66d5398e4ab106169bf73b9bb7beb892626fa4d0f25ba970a63fc42c18d21280e685cfbcb90f6232d4a8efdac44639ea2c7c249fdb1d23512e_640.jpg",
@@ -290316,7 +290300,6 @@
      },
      {
       "id": "01c10c03a6490426",
-      "kaynak": "commons",
       "puan": null,
       "gerekce": null,
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Ankara_%C3%9Cniversitesi_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -290324,7 +290307,6 @@
      },
      {
       "id": "8419d4437caf67fe",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gf9835f0181845a520a0f2c343ca64e20f708e934a74a107424a030386b4e64d769eb15798f8f28004e51c2e8e17498ab1180e2b25f1135a399b55ab8723e56a6_640.jpg",
@@ -290332,7 +290314,6 @@
      },
      {
       "id": "35baeb91f16f8ee8",
-      "kaynak": "commons",
       "puan": null,
       "gerekce": null,
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ankara_%C3%9Cniversitesi_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -290340,7 +290321,6 @@
      },
      {
       "id": "de1b59ad4afbaf36",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g28bf3f8d35e1096eeceb1a4b2ac97662fbe2f94fce2d75320de23f802dad99acae2e2c058d64318d8ae0fadaafdc00ad8e2c16b6a0b36ca77a30b4380cb26219_640.jpg",
@@ -290348,7 +290328,6 @@
      },
      {
       "id": "31f40cdb27f0c25f",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gb69d350445647ba92e7113538fc8f08eaa1b89eee11e27377d651de7ef6b61fae390cea00eeef5d0bef882c56910d1717b8acab42cbdee2b693b83f1bbce6d3a_640.jpg",
@@ -290356,7 +290335,6 @@
      },
      {
       "id": "87bf3f20294aff16",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g48a9906f26256dd7489fbedefc4e2f2dac5d6b6bd5f8b2d09a077a42de9dfc74fc3f9032a8746000fe4ab287b4db44e1f2ac9bb66e8d4feeca06a57ade791cff_640.jpg",
@@ -290364,24 +290342,16 @@
      },
      {
       "id": "c9c577b46a8fd6c4",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g8d3cf950a06b36db90f345faa867c06de322aeff3011691596612a35d6268a7e48e426b40d86612de0c061d8b29e891e354804d9d213ea8332295a5b31fa08fa_640.jpg",
       "neden": "aynı görsel son 60 günde kullanıldı (20261130-sigorta-sektorunun-bulusmasi-an)"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "Commons 'Ankara Üniversitesi': 2 dosya izin filtresinde elendi",
-     "commons arama hatası (ValueError)",
-     "Commons 'akademik seminer': 12 dosya izin filtresinde elendi"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "f4fb2aee8dbd1a30",
      "yerel_url": "/images/haber-gorsel/f4fb2aee8dbd1a30.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Seminer veya toplantı salonunu gösterdiği için brief'teki mekan kriterine uygundur, okuru yanıltmaz.",
      "gorunen": "Düzenli dizilmiş boş konferans veya seminer salonu koltukları",
@@ -290454,7 +290424,7 @@
   },
   "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T04:28:08+03:00",
+   "tarih": "2026-12-29T07:13:51+03:00",
    "baslik": "Antalya'da otobüs kazası: 10 ölü",
    "durum": "bekliyor",
    "metin": {},
@@ -290471,12 +290441,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Görsel belirli bir kazayı göstermiyor, sadece genel bir karayolu manzarası sunuyor.",
-     "gorunen": "Gece vakti ışık izleri bırakan virajlı bir karayolu.",
+     "puan": 2,
+     "gerekce": "Görsel belirli bir otobüs kazasını değil, genel bir karayolu uzun pozlama manzarasını gösteriyor. Olayla ilgisi çok zayıf.",
+     "gorunen": "Gece vakti virajlı bir yolda hareket halindeki araçların ışık izleri",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "neden": "puan 2 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -290688,17 +290658,49 @@
    "degisiklik_var": true,
    "grup": "toplu",
    "grup_nedeni": []
+  },
+  "20261225-antalya-kasaplar-odasindan-banka-pos-komisyonlarina-denetim-5d83c.md": {
+   "surum": "t2",
+   "tarih": "2026-12-29T07:13:54+03:00",
+   "baslik": "Antalya Kasaplar Odası'ndan banka POS komisyonlarına denetim çağrısı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/cdd109e5a7b8d3f0.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Haberin ana konusu olan banka POS komisyonlarını ve ödeme cihazını net bir şekilde somutlaştırıyor.",
+     "gorunen": "Ahşap masa üzerinde duran POS cihazı",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Ahşap masa üzerinde duran POS cihazı"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-29T04:29:15+03:00",
-  "islenen": 2440,
-  "toplu_grup": 444,
+  "guncelleme": "2026-12-29T07:14:43+03:00",
+  "islenen": 2441,
+  "toplu_grup": 445,
   "tek_tek_grup": 1993,
   "degisiklik_yok": 3,
   "gorsel_yenilenen": 851,
   "yayindan_kaldirilacak": 1065,
-  "gorsel_korunan": 521,
+  "gorsel_korunan": 522,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
   "bekleyen": 3,
