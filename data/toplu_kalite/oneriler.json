@@ -286339,7 +286339,7 @@
   },
   "20261224-antalyada-taksi-esnafi-icin-hasilat-esasli-vergi-sistemi-84037.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T20:31:25+03:00",
+   "tarih": "2026-12-29T20:45:16+03:00",
    "baslik": "Antalya'da taksi esnafı için hasılat esaslı vergi sistemi masaya yatırıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -286357,8 +286357,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Vergi sistemi görüşmesini konu alan haber için genel bir toplantı masası görseli tercih edilmiş, dolaylı olarak uyumlu.",
-     "gorunen": "Üzerinde not defterleri ve kalemler bulunan uzun bir toplantı masası",
+     "gerekce": "Görsel vergi sistemi veya oda toplantısı haberini dolaylı olarak temsil eden genel bir toplantı masası konseptidir, spesifik bir kurumu veya kişiyi göstermez.",
+     "gorunen": "Toplantı masası üzerinde düzenlenmiş not kağıtları, kalemler ve arkada siyah ofis sandalyeleri",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
@@ -290535,7 +290535,7 @@
   },
   "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T20:31:25+03:00",
+   "tarih": "2026-12-29T20:45:16+03:00",
    "baslik": "Antalya'da otobüs kazası: 10 ölü",
    "durum": "bekliyor",
    "metin": {},
@@ -290553,8 +290553,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
-     "gerekce": "Otobüs kazası haberi için kaza yerine ait olmayan genel bir yol ve ışık izi stok fotoğrafı kullanılmış.",
-     "gorunen": "Gece vakti virajlı bir yolda araç farlarının oluşturduğu ışık izleri",
+     "gerekce": "Görsel, Antalya'daki otobüs kazasını değil, genel bir gece yol ve trafik manzarasını temsil etmektedir. Dolaylı ve jenerik bir telifli stok görselidir.",
+     "gorunen": "Gece vakti virajlı bir yolda hareket eden araçların far ışıklarının uzun pozlama ile çekilmiş görüntüsü",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 4 < 7"
@@ -291072,9 +291072,6 @@
     "once": {
      "url": "/images/haber-gorsel/29aa9e3bb16b9e73.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Elektrik tarifesi haberine genel bir sayaç görseli kullanılmış, doğrudan olayı veya kişiyi yansıtmasa da kategoriyle ilgili.",
      "gorunen": "Tuğla duvara monte edilmiş eski tip elektrik sayacı ve priz",
@@ -291107,21 +291104,12 @@
       "mum",
       "gaz lambası"
      ],
-     "sorgular_en": [
-      "electric meter home",
-      "electricity bill invoice"
-     ],
-     "sorgular_tr": [
-      "elektrik saati",
-      "elektrik faturası"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "46d939d5a8b7252a",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g154d6186d8acebebe3a0b5a7536d1aa819108d6768892207b53ea712b0c3942820ee87fb9ee509899f1f64cf328d95f2be1003539a37bc7c283449825cb928bd_640.jpg",
@@ -291129,7 +291117,6 @@
      },
      {
       "id": "611188e3a5dcf2f7",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g70a288a934d0c76d11deed50073f756ae6f0e034a20689b4e8bc63b7077565222bc9746bfc8e8f74c2ce4b394f722237_640.jpg",
@@ -291137,7 +291124,6 @@
      },
      {
       "id": "b36536b6df6aa08a",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ga4897755a6a7299046f2cb30ae08d815f105d559c200af86bc448a12950d054547b39d554dcb5951b2d8f9ab7cbe2d8a452576f483afd248777ddd4829f93511_640.jpg",
@@ -291145,7 +291131,6 @@
      },
      {
       "id": "0a134d4edfdb22d6",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gf750d64c80c902b3d3bef6d73e45f9829951967655adc1b7cd750498f12ebd84828819808bc2326738e881dd5d8044a2_640.jpg",
@@ -291153,7 +291138,6 @@
      },
      {
       "id": "d84a686f30a9b1a1",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g67dc8e49b1fe9deedbf085b7c447460652ad16ee8b9279bf7243c58499a5ecd738d4c36e416c236e06474f30389bda19_640.jpg",
@@ -291161,7 +291145,6 @@
      },
      {
       "id": "da79a2b15d81d3b3",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g0a6f619af1346a847d7dbb62e38580687e8c092e8901e1881b866ea069725f0b647af9cf459b714f1e038342031bddd270029e679955ad3ad5c24d6c614f19ae_640.jpg",
@@ -291169,7 +291152,6 @@
      },
      {
       "id": "a561b97715e50ffa",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g23f835eda6b4f35cfc4218bf8eb4acc43536e75f239ec59c0476d112d5ddbc737055eec27425c1cf162a652accbe905c_640.jpg",
@@ -291177,7 +291159,6 @@
      },
      {
       "id": "628667f1f5ccae2e",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gebcf178d26e7c55b8215c9d68e1d0810538f1d9bf5fd2134dc17bc4f5b9b31c0d142d6335d5ffbc7874e169a3c8428fc76c5b490dff42c90f68153d577a0af98_640.jpg",
@@ -291185,7 +291166,6 @@
      },
      {
       "id": "bb473d07844d11d0",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gb199528193421d0bbf80b4297e9aa5aa2d6d301b2a9fd6af0213c227c4dd949cb37cb7dd5758acba7ea6f1ea171f28ad_640.jpg",
@@ -291193,7 +291173,6 @@
      },
      {
       "id": "10f6021fd84e177a",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g351f30306dedc8e3024763e1560fcf3fce37816b1f20263c747a2bfd6b7399329e70dc820cb8905a1140f1dc7801ca641ea839314d15796afef3fccb9df45eba_640.jpg",
@@ -291201,7 +291180,6 @@
      },
      {
       "id": "46b345b1acec11e2",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g3bb6b49689f214d8caedf12afeb7bdf2bef8432026fa8a4b5dff810f885decac60bd985eb09075da0e5ba5641490310390a42db0cf57e1bacc727e594f091d93_640.jpg",
@@ -291209,22 +291187,16 @@
      },
      {
       "id": "c995470cf9858900",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Elektrik tarifesi haberiyle genel düzeyde ilgili olsa da dolaylıdır, somut fatura veya sayaç göstermez.",
       "url": "https://pixabay.com/get/gd908701fe6046f6793cb5e55118b71bd64d9a368f447a76c0cb4a2c629f3ecd250e59391701d2db6bd43844415b4c914_640.jpg",
       "neden": "puan 4 < 7"
      }
     ],
-    "notlar": [
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %9)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "29aa9e3bb16b9e73",
      "yerel_url": "/images/haber-gorsel/29aa9e3bb16b9e73.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Brief'te istenen elektrik saati nesnesini net olarak gösteriyor, okuru yanıltmıyor.",
      "gorunen": "Tuğla duvar üzerindeki ahşap kutu içinde eski tip elektrik saati",
@@ -291269,7 +291241,7 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-29T20:34:20+03:00",
+  "guncelleme": "2026-12-29T20:45:51+03:00",
   "islenen": 2450,
   "toplu_grup": 452,
   "tek_tek_grup": 1996,
