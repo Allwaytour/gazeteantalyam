@@ -286339,7 +286339,7 @@
   },
   "20261224-antalyada-taksi-esnafi-icin-hasilat-esasli-vergi-sistemi-84037.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T12:44:25+03:00",
+   "tarih": "2026-12-29T15:15:18+03:00",
    "baslik": "Antalya'da taksi esnafı için hasılat esaslı vergi sistemi masaya yatırıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -286357,14 +286357,14 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Toplantı haberini dolaylı olarak temsil eden genel bir toplantı odası stok görselidir.",
-     "gorunen": "Boş bir toplantı masası ve sandalyeler",
+     "gerekce": "Vergi sistemi toplantısını temsil eden genel bir toplantı masası görselidir, taksi esnafı veya odaya dair özgün detay içermez.",
+     "gorunen": "Toplantı masası üzerinde düzenlenmiş not kağıtları ve sandalyeler",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -290535,7 +290535,7 @@
   },
   "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T12:44:25+03:00",
+   "tarih": "2026-12-29T15:15:18+03:00",
    "baslik": "Antalya'da otobüs kazası: 10 ölü",
    "durum": "bekliyor",
    "metin": {},
@@ -290553,14 +290553,14 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
-     "gerekce": "Spesifik bir otobüs kazasını değil, genel bir gece yolu ve trafik hareketini temsil eden stok görsel.",
-     "gorunen": "Gece vakti virajlı bir yolda uzun pozlanmış araç ışıkları",
+     "gerekce": "Otobüs kazası haberi için spesifik bir kaza görüntüsü olmayıp yalnızca genel bir karayolu ve trafik ışık izlerini göstermektedir.",
+     "gorunen": "Gece vakti virajlı bir karayolunda hareket eden araçların ışık izleri",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 4 < 7"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": [
@@ -290815,9 +290815,6 @@
     "once": {
      "url": "/images/haber-gorsel/dcbbb30cfbfafcd6.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Görsel Alanya'nın turizm potansiyelini ve kalesini net bir şekilde yansıtıyor, okuru yanıltmıyor.",
      "gorunen": "Alanya Kalesi surlarından deniz manzarası",
@@ -290830,20 +290827,101 @@
    "degisiklik_var": true,
    "grup": "toplu",
    "grup_nedeni": []
+  },
+  "20261229-kaleicindeki-butik-otel-yangini-davasinda-otel-sahibi-ve-0f24b.md": {
+   "surum": "t2",
+   "tarih": "2026-12-29T15:15:18+03:00",
+   "baslik": "Kaleiçi'ndeki butik otel yangını davasında otel sahibi ve müdüre hapis",
+   "durum": "bekliyor",
+   "metin": {
+    "etiketler": {
+     "once": [
+      "butik otel",
+      "Antalya 3. Ağır Ceza Mahkemesi",
+      "Antalya Cumhuriyet Başsavcılığı"
+     ],
+     "sonra": [
+      "Butik otel",
+      "Antalya 3. Ağır Ceza Mahkemesi",
+      "Antalya Cumhuriyet Başsavcılığı"
+     ]
+    }
+   },
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [
+    "etiket: butik otel → Butik otel"
+   ],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": true,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/a319b1968bc3cb51.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Görsel, davanın konusu olan Kaleiçi bölgesini genel olarak göstermektedir, okuru yanıltmaz ancak spesifik oteli göstermez.",
+     "gorunen": "Antalya Kaleiçi bölgesinin kiremit çatılı tarihi evleri ve deniz manzarası",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Antalya Kaleiçi bölgesinin kiremit çatılı tarihi evleri ve deniz manzarası"
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "ölüm/suç/intihar/çocuk haberi"
+   ]
+  },
+  "20261229-antalya-korfezinde-firtina-bekleniyor-9ec1a.md": {
+   "surum": "t2",
+   "tarih": "2026-12-29T15:15:18+03:00",
+   "baslik": "Antalya Körfezi'nde fırtına bekleniyor",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/10f6f4464c2076a3.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Fırtına uyarısı haberiyle ilgili kategori düzeyinde ve atmosferi yansıtan bir görseldir ancak Antalya Körfezi'ni kanıtlamaz.",
+     "gorunen": "Deniz dalgalarının kıyıdaki dalgakırana ve deniz fenerine çarptığı fırtınalı hava",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 6 < 7"
+    }
+   },
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-29T12:44:49+03:00",
-  "islenen": 2442,
+  "guncelleme": "2026-12-29T15:16:17+03:00",
+  "islenen": 2444,
   "toplu_grup": 446,
-  "tek_tek_grup": 1994,
-  "degisiklik_yok": 2,
+  "tek_tek_grup": 1995,
+  "degisiklik_yok": 3,
   "gorsel_yenilenen": 851,
   "yayindan_kaldirilacak": 1066,
-  "gorsel_korunan": 523,
+  "gorsel_korunan": 524,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 2,
+  "bekleyen": 3,
   "uygulanan": 1
  }
 }
