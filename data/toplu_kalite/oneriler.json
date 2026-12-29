@@ -286339,7 +286339,7 @@
   },
   "20261224-antalyada-taksi-esnafi-icin-hasilat-esasli-vergi-sistemi-84037.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T07:13:54+03:00",
+   "tarih": "2026-12-29T09:44:30+03:00",
    "baslik": "Antalya'da taksi esnafı için hasılat esaslı vergi sistemi masaya yatırıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -286356,15 +286356,15 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Görsel genel bir toplantı masasını gösteriyor ancak taksi esnafı veya vergi sistemiyle doğrudan somut bir bağı bulunmuyor.",
-     "gorunen": "Toplantı masası üzerinde bloknotlar, kalemler ve sandalyeler",
+     "puan": 4,
+     "gerekce": "Özel bir kurum toplantısını veya taksi esnafını yansıtmayan genel bir toplantı masası.",
+     "gorunen": "Toplantı masası üzerinde düzenlenmiş kağıtlar ve kalemler.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "neden": "puan 4 < 7"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "görüntü puanlaması yapılamadı: ReadTimeout",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -288965,7 +288965,7 @@
   },
   "20261227-finike-belediyespor-1966-serik-cumalisporu-4-1-maglup-etti-5b114.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T07:13:51+03:00",
+   "tarih": "2026-12-29T09:44:30+03:00",
    "baslik": "Finike Belediyespor, 1966 Serik Cumalıspor'u 4-1 mağlup etti",
    "durum": "bekliyor",
    "metin": {},
@@ -288982,18 +288982,155 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 7,
-     "gerekce": "Amatör futbol maçını doğrudan temsil eden somut bir futbol kalesi ve top görseli; okuru yanıltmıyor ancak özel maça ait değil.",
-     "gorunen": "Çimenler üzerine konulmuş futbol topu ve kalenin fileli ağı",
+     "puan": 4,
+     "gerekce": "Spesifik maçı veya takımları göstermiyor, kategori düzeyinde genel bir futbol görseli.",
+     "gorunen": "Futbol kalesinin ağı ve çimlerin üzerindeki futbol topu.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "kesin ret: spor dalı doğrulanamadı"
-    }
+     "neden": "puan 4 < 7; kesin ret: spor dalı doğrulanamadı"
+    },
+    "brief": {
+     "ana_konu": "Süper Amatör Lig'de Finike Belediyespor ile 1966 Serik Cumalıspor arasında oynanan futbol maçı.",
+     "olmasi_gereken": [
+      "futbol sahası",
+      "futbolcular",
+      "futbol topu",
+      "yağmurlu hava"
+     ],
+     "varliklar": [
+      {
+       "ad": "Finike Belediyespor",
+       "tur": "takim"
+      },
+      {
+       "ad": "1966 Serik Cumalıspor",
+       "tur": "takim"
+      }
+     ],
+     "kacinilacaklar": [
+      "kapalı salon sporları",
+      "basketbol topu"
+     ],
+     "sorgular_en": [
+      "amateur football match rain",
+      "soccer players in rain"
+     ],
+     "sorgular_tr": [
+      "futbol maçı yağmurlu",
+      "amatör futbol takımı"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "a1019a08867dd2a2",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gbdc1214acb52153aa6edf5add9180613ed5c8cbdf5515673e8446bae0d1f7ad1dc3a2ae5ac679e3e228528f1e2bf9bce_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyasporda-juergen-elitim-an)"
+     },
+     {
+      "id": "3e4075b32c690b02",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g80ad1b62253ffbe58b747fb12328f80a06ff9e12542ad9fa1b20369b6356f4a11b4466bfaa0973353cdf821ff84796556bb14be8ade03b7731fae7945b69a460_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261210-antalyaspor-ile-manisa-fk-maci-)"
+     },
+     {
+      "id": "ce847c6ab5c158e0",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ge5851579f146f8a751defe884f31b90f18a47634e5395a2d05003335654364670ff363910472e7e0c127d6b632f39d5bcc016d1ac2723d50aea088009ce72184_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanyaspor-isparta-32-maci-hazi)"
+     },
+     {
+      "id": "f457459fc5fadd2f",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gdda9764846e7904ff48f5b0c9dc0d0b4e0c91164e1704182426ba4920b1710cf403485203635ebb4da330aca66cd64fb_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-alanyaspor-kotu-gidise-konyaspo)"
+     },
+     {
+      "id": "4b76c09e9b679a64",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g645145a68b0a0681ac883e97999e44f98082f97047df3b243c7b447071b1b34e0088c0ecff4169b1cd62ffa6cc072cce92e3262154f0928c6971288450c764bb_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261103-alanyada-plaj-futbolunda-rekor-)"
+     },
+     {
+      "id": "b738edef7afac053",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ge7c3ca95f9c986adee8e2b9fe75fc715ab53f0ee7df831e20304e856dbb5c4b5ff022f8739b95a6a5f7f123d850cfcae_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-alanyaspor-ile-konyaspor-alanya)"
+     },
+     {
+      "id": "ae8e61ff48f956b1",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g9b569d04d8c2b42069aef31db0f393982b19374b4e0f3e35aed022f1b6c684b4cf06dbd3583ea1bd4d5c2a72b233beaeb8c754f358b9093d29df3b5bf1eed8c8_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261109-antalyanin-genc-yildizlari-umit)"
+     },
+     {
+      "id": "04c3ad8c718ec226",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g4157279c6737cd09d04b57be4e43d941df60a70ebd752d3365d92aa9f6b0c79c5448aceb48316849223a7686e6459f02_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261204-1-lig-kuluplerinden-yayin-gelir)"
+     },
+     {
+      "id": "5aa6cd77d7a37e4e",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gca2f304f0c44bf4ee9a65935f290cf63c15d12c46c1b4635dca3b03034021492d526c245abb27fcfd92a60a017f74730223887d68eee36172cb0b2da4d18463f_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261214-bucak-belediye-oguzhanspor-lide)"
+     },
+     {
+      "id": "2087ef8f96192e3b",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gc4c3536c24a2cdfdea751a146f6b52dde1e3b7134dee4db3400fdda44e3340ded2be661612ab167c9fc0fdefcc863ad0e2c2aa995a461c3bc7516eee0d857f0b_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-antalyaspor-ve-alanyaspordan-be)"
+     },
+     {
+      "id": "02c35b97c42dfe7e",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g50d41a9fb218daa8161d68c8ad59499ecc2b803926c3b234e145cbbb037b97fbf7710ceb35c659637e33f83a98446e770648dcfc205ecb6175df5f789c86d7fb_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyaspor-maci-oncesi-fethiye)"
+     },
+     {
+      "id": "4f6113750b60c0d6",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g55d8564b99174fdd836684ad9f4d8bb09a3df17c85e06134c5245136328c39d3474bafe8ea1eec90652fb1bed87bd205209b2c768d93d047ab248574faec0850_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-manavgat-belediyespor-deplasman)"
+     }
+    ],
+    "notlar": [
+     "Commons 'amatör futbol takımı': 10 dosya izin filtresinde elendi"
+    ],
+    "karar": "kaldir",
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "uygun görsel yok: haber yayından kaldırılacak (adreste not kalır)"
+   ]
   },
   "20261227-antalyasporda-odeme-krizi-ihtarname-gonderen-futbolcu-sayisi-7e9e5.md": {
    "surum": "t2",
@@ -290424,7 +290561,7 @@
   },
   "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T07:13:51+03:00",
+   "tarih": "2026-12-29T09:44:30+03:00",
    "baslik": "Antalya'da otobüs kazası: 10 ölü",
    "durum": "bekliyor",
    "metin": {},
@@ -290441,12 +290578,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 2,
-     "gerekce": "Görsel belirli bir otobüs kazasını değil, genel bir karayolu uzun pozlama manzarasını gösteriyor. Olayla ilgisi çok zayıf.",
-     "gorunen": "Gece vakti virajlı bir yolda hareket halindeki araçların ışık izleri",
+     "puan": 4,
+     "gerekce": "Görsel belirli bir kaza yerine ait değil, genel bir yol manzarası sunuyor.",
+     "gorunen": "Gece saatlerinde uzun pozlama ile çekilmiş virajlı bir karayolu.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 2 < 7"
+     "neden": "puan 4 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -290675,9 +290812,6 @@
     "once": {
      "url": "/images/haber-gorsel/cdd109e5a7b8d3f0.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Haberin ana konusu olan banka POS komisyonlarını ve ödeme cihazını net bir şekilde somutlaştırıyor.",
      "gorunen": "Ahşap masa üzerinde duran POS cihazı",
@@ -290693,17 +290827,17 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-29T07:14:43+03:00",
+  "guncelleme": "2026-12-29T09:47:12+03:00",
   "islenen": 2441,
   "toplu_grup": 445,
-  "tek_tek_grup": 1993,
-  "degisiklik_yok": 3,
+  "tek_tek_grup": 1994,
+  "degisiklik_yok": 2,
   "gorsel_yenilenen": 851,
-  "yayindan_kaldirilacak": 1065,
+  "yayindan_kaldirilacak": 1066,
   "gorsel_korunan": 522,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 3,
+  "bekleyen": 2,
   "uygulanan": 1
  }
 }
