@@ -44,7 +44,7 @@ kaynak_url: https://www.dha.com.tr/yerel-haberler/antalya/atb-yilin-son-meclisin
 bekleme:
   ilk: '2026-12-23T19:10:40+03:00'
   deneme: 2
-  sonraki: '2026-12-29T10:29:32+03:00'
+  sonraki: '2026-12-29T11:30:00+03:00'
   brief:
     ana_konu: Antalya Ticaret Borsası'nın aralık ayı meclis toplantısı düzenlendi.
     olmasi_gereken:
