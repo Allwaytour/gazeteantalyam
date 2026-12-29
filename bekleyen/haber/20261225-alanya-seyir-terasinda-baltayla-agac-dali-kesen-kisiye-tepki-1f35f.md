@@ -41,7 +41,7 @@ kaynak_url: https://www.alanyaturk.com/alanya-seyir-terasinda-tepki-ceken-gorunt
 bekleme:
   ilk: '2026-12-25T13:05:52+03:00'
   deneme: 0
-  sonraki: '2026-12-29T22:33:37+03:00'
+  sonraki: '2026-12-29T23:32:11+03:00'
   brief:
     ana_konu: Alanya Teras Seyir Alanı'nda ağaç dalı kesilmesi olayı.
     olmasi_gereken:
