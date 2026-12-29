@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-19T19:59:16+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-19T20:29:33+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6933,105 +6918,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-29T21:45:24+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "commons": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-28T18:42:31+03:00",
-   "baslik": "Manavgat Yeni Yıl Pazarı Cumhuriyet Meydanı'na taşınıyor",
-   "dosya": "20261224-manavgat-yeni-yil-pazari-cumhuriyet-meydanina-tasiniyor-eb7db.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-28T18:42:31+03:00",
-   "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
-   "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-28T18:42:31+03:00",
-   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
-   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-28T18:42:31+03:00",
-   "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
-   "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-28T19:12:27+03:00",
-   "baslik": "Antalya'da 64 bin öğrenci kentin tarihini yerinde öğrendi",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-64-bin-ogrenci-kentin-tarihini-yerinde-ogrendi-119564874",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: baslik",
-     "kaynak karşılaştırması: tarih"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261228-antalyada-64-bin-ogrenci-kentin-tarihini-yerinde-ogrendi-a3317.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-28T19:13:22+03:00",
-   "baslik": "Antalya'da yürütülen projeyle 64 bin 48 öğrenci kent tarihiyle buluştu",
-   "kaynak": "Son Dakika",
-   "kaynak_url": "https://www.sondakika.com/guncel/haber-antalya-daki-proje-64-bin-48-ogrenciyi-kent-20569545/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: tarih"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261228-antalyada-yurutulen-projeyle-64-bin-48-ogrenci-kent-2f35c.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-28T19:15:18+03:00",
-   "baslik": "Serik SYDV heyet seçiminde iki muhtar yeniden göreve seçildi",
-   "kaynak": "Serik Postası Gazetesi",
-   "kaynak_url": "https://serikpostasi.com/haber/serik-sydv-mutevelli-heyetinde-iki-muhtar-guven-tazeledi-9554",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261228-serik-sydv-heyet-seciminde-iki-muhtar-yeniden-goreve-secildi-aa136.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-28T19:16:06+03:00",
-   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
-   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-28T19:16:06+03:00",
    "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
@@ -11296,6 +11200,110 @@
    "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T21:47:39+03:00",
+   "baslik": "Antalyaspor başkanı Ergün transfer yasağı dosyalarının çoğunu çözdü",
+   "kaynak": "Antalya Son Haber",
+   "kaynak_url": "https://www.antalyasonhaber.com/ergun-kanimizin-son-damlasina-kadar-savasacagiz-361912h.htm",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: rakam",
+     "kaynak karşılaştırması: yer"
+    ],
+    "degisiklikler": [
+     "baslik: Başkanı → başkanı"
+    ],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261229-antalyaspor-baskani-ergun-transfer-yasagi-dosyalarinin-e762c.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-29T21:47:53+03:00",
+   "baslik": "Kaleiçi ara sokakları yılbaşı gecesi araç trafiğine kapatılacak",
+   "kaynak": "Akdeniz Gerçek",
+   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-yilbasi-gecesi-bu-yollara-dikkat-saat-1400te-kapanacak/392519",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Ara → ara",
+     "baslik: Sokakları → sokakları",
+     "baslik: Yılbaşı → yılbaşı",
+     "baslik: Gecesi → gecesi",
+     "baslik: Araç → araç",
+     "baslik: Trafiğine → trafiğine",
+     "baslik: Kapatılacak → kapatılacak"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261229-kaleici-ara-sokaklari-yilbasi-gecesi-arac-trafigine-f5e27.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "7621d05fe30f43ab",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan Kaleiçi bölgesini ve tarihi dokuyu net bir şekilde gösteriyor.",
+    "gorunen": "Antalya Kaleiçi'nin kiremit çatılı tarihi evleri ve uzaktaki deniz manzarası",
+    "taninir_yuz": false,
+    "cekim_yili": "2014",
+    "yerel_esleme": true
+   }
+  },
+  {
+   "tarih": "2026-12-29T21:48:37+03:00",
+   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
+   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T21:48:37+03:00",
+   "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
+   "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T21:48:37+03:00",
+   "baslik": "Sevgi Evi'ndeki çocuğun yardım çığlığı görüntüsünü paylaşan komşu konuştu",
+   "dosya": "20261224-sevgi-evindeki-cocugun-yardim-cigligi-goruntusunu-paylasan-a0a1c.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T21:48:37+03:00",
+   "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
+   "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T21:48:37+03:00",
+   "baslik": "Alanya Seyir Terası'nda baltayla ağaç dalı kesen kişiye tepki",
+   "dosya": "20261225-alanya-seyir-terasinda-baltayla-agac-dali-kesen-kisiye-tepki-1f35f.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T21:48:37+03:00",
+   "baslik": "Alanya Ülkü Ocakları'nda Yeşilay heyeti ağırlandı",
+   "dosya": "20261225-alanya-ulku-ocaklarinda-yesilay-heyeti-agirlandi-7aab6.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
  ]

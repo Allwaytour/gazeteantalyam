@@ -43,7 +43,7 @@ kaynak_url: https://www.antalyagundem.com.tr/yeni-partili-gunduzden-konyaaltina-
 bekleme:
   ilk: '2026-12-24T21:34:12+03:00'
   deneme: 0
-  sonraki: '2026-12-29T21:02:58+03:00'
+  sonraki: '2026-12-29T22:33:37+03:00'
   brief:
     ana_konu: Yeni Parti Konyaaltı İlçe Başkanlığının semt pazarları ve Kent Meydanı'ndaki üyelik stantları çalışması.
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - parti standı
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798136400
 ---
 Yeni Parti Konyaaltı İlçe Başkanı Demet Gündüz, ilçedeki semt pazarları ve Kent Meydanı'nda kurulan üyelik stantlarında vatandaşlarla bir araya geldi.
