@@ -43,7 +43,7 @@ kaynak_url: https://www.akdenizgercek.com.tr/manavgat/manavgat-yeni-yil-pazari-c
 bekleme:
   ilk: '2026-12-24T21:04:23+03:00'
   deneme: 2
-  sonraki: '2026-12-29T23:03:33+03:00'
+  sonraki: '2026-12-30T00:03:03+03:00'
   brief:
     ana_konu: Manavgat Yeni Yıl Pazarı'nın Cumhuriyet Meydanı'nda kurulması
     olmasi_gereken:
