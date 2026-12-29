@@ -43,7 +43,7 @@ kaynak_url: https://www.yenimesaj.com.tr/btp-antalya-heyetinden-birlesik-emeklil
 bekleme:
   ilk: '2026-12-24T12:32:52+03:00'
   deneme: 2
-  sonraki: '2026-12-29T09:28:59+03:00'
+  sonraki: '2026-12-29T10:29:32+03:00'
   brief:
     ana_konu: BTP Antalya teşkilatının Birleşik Emekliler Sendikası Antalya Şubesine yaptığı ziyaret
     olmasi_gereken:
