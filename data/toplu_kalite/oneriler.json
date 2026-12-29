@@ -286339,7 +286339,7 @@
   },
   "20261224-antalyada-taksi-esnafi-icin-hasilat-esasli-vergi-sistemi-84037.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T20:45:16+03:00",
+   "tarih": "2026-12-29T23:45:31+03:00",
    "baslik": "Antalya'da taksi esnafı için hasılat esaslı vergi sistemi masaya yatırıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -286356,12 +286356,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Görsel vergi sistemi veya oda toplantısı haberini dolaylı olarak temsil eden genel bir toplantı masası konseptidir, spesifik bir kurumu veya kişiyi göstermez.",
-     "gorunen": "Toplantı masası üzerinde düzenlenmiş not kağıtları, kalemler ve arkada siyah ofis sandalyeleri",
+     "puan": 4,
+     "gerekce": "Toplantı haberini temsil eden soyut ve genel bir masa/ofis görselidir.",
+     "gorunen": "Boş bir toplantı masası ve sandalyeler.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "neden": "puan 4 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -290535,7 +290535,7 @@
   },
   "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T20:45:16+03:00",
+   "tarih": "2026-12-29T23:45:31+03:00",
    "baslik": "Antalya'da otobüs kazası: 10 ölü",
    "durum": "bekliyor",
    "metin": {},
@@ -290552,12 +290552,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Görsel, Antalya'daki otobüs kazasını değil, genel bir gece yol ve trafik manzarasını temsil etmektedir. Dolaylı ve jenerik bir telifli stok görselidir.",
-     "gorunen": "Gece vakti virajlı bir yolda hareket eden araçların far ışıklarının uzun pozlama ile çekilmiş görüntüsü",
+     "puan": 3,
+     "gerekce": "Spesifik kazayı göstermeyen, genel bir karayolu stok fotoğrafıdır.",
+     "gorunen": "Gece vakti ışık izleri bırakan virajlı karayolu.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "neden": "puan 3 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -291238,20 +291238,116 @@
     "görsel değişiyor",
     "anlam düzeyinde yazım düzeltmesi"
    ]
+  },
+  "20261229-saglik-senden-315-kadroya-tepki-d3736.md": {
+   "surum": "t2",
+   "tarih": "2026-12-29T23:45:27+03:00",
+   "baslik": "Sağlık-Sen'den 315 kadroya tepki",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/fc6791d967e38bac.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Spesifik olayı değil, genel sağlık kategorisini temsil eden stok görsel kullanılmıştır.",
+     "gorunen": "Mavi üniformalı, stetoskop tutan sağlık çalışanı.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261229-kaleici-ara-sokaklari-yilbasi-gecesi-arac-trafigine-f5e27.md": {
+   "surum": "t2",
+   "tarih": "2026-12-29T23:45:27+03:00",
+   "baslik": "Kaleiçi ara sokakları yılbaşı gecesi araç trafiğine kapatılacak",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/7621d05fe30f43ab.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Haberin konusu olan Kaleiçi bölgesini ve ara sokakların bulunduğu mekânı doğru şekilde göstermektedir.",
+     "gorunen": "Antalya Kaleiçi'nin tarihi evleri ve deniz manzarası.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Antalya Kaleiçi'nin tarihi evleri ve deniz manzarası."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261229-alanya-turizminde-yeni-strateji-12-ay-kesintisiz-sezon-3bf28.md": {
+   "surum": "t2",
+   "tarih": "2026-12-29T23:45:31+03:00",
+   "baslik": "Alanya turizminde yeni strateji: 12 ay kesintisiz sezon hedefi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/515adffd7a3a8d62.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Alanya turizmini ve sahil şeridini yansıtan uygun bir turizm görselidir.",
+     "gorunen": "Alanya sahilinde güneşlenen tatilciler ve plaj görünümü.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Alanya sahilinde güneşlenen tatilciler ve plaj görünümü."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-29T20:45:51+03:00",
-  "islenen": 2450,
-  "toplu_grup": 452,
+  "guncelleme": "2026-12-29T23:46:28+03:00",
+  "islenen": 2453,
+  "toplu_grup": 454,
   "tek_tek_grup": 1996,
-  "degisiklik_yok": 2,
+  "degisiklik_yok": 3,
   "gorsel_yenilenen": 852,
   "yayindan_kaldirilacak": 1066,
-  "gorsel_korunan": 530,
+  "gorsel_korunan": 532,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 2,
+  "bekleyen": 3,
   "uygulanan": 1
  }
 }
