@@ -41,7 +41,7 @@ kaynak_url: https://www.alanyaturk.com/alanya-seyir-terasinda-tepki-ceken-gorunt
 bekleme:
   ilk: '2026-12-25T13:05:52+03:00'
   deneme: 0
-  sonraki: '2026-12-30T02:31:10+03:00'
+  sonraki: '2026-12-30T03:31:19+03:00'
   brief:
     ana_konu: Alanya Teras Seyir Alanı'nda ağaç dalı kesilmesi olayı.
     olmasi_gereken:
@@ -60,7 +60,7 @@ bekleme:
     - Alanya Seyir Terası
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798192740
 ---
 Alanya Teras Seyir Alanı'nda gece saatlerinde ısınmak ve mangal yakmak amacıyla kurumuş ağacın dalını baltayla kesen bir kişi tepki çekti.
