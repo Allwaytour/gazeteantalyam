@@ -43,8 +43,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanyada-sokakta-kimse-kalmayacak-iste-evsizlere-konaklama-projesi
 bekleme:
   ilk: '2026-12-25T14:35:40+03:00'
-  deneme: 0
-  sonraki: '2026-12-29T07:28:51+03:00'
+  deneme: 1
+  sonraki: '2026-12-25T20:35:40+03:00'
   brief:
     ana_konu: Alanya'da evsiz vatandaşlar için hayata geçirilen konaklama projesi
     olmasi_gereken:
@@ -64,7 +64,7 @@ bekleme:
     - sosyal hizmetler binası
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1798197780
 ---
 Alanya Kaymakamlığı koordinasyonunda hayata geçirilen Evsizlere Konaklama Projesi kapsamında, ilçede barınma imkânı bulunmayan vatandaşlar için kurumlar arası iş birliğiyle çalışma başlatıldı.
