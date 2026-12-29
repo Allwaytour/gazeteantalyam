@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-19T23:29:27+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-19T23:59:33+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6933,94 +6920,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2026-12-30T01:45:50+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-28T23:56:36+03:00",
-   "baslik": "16 ilde düzenlenen siber suç operasyonlarında 80 kişi tutuklandı",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/16-ilde-siber-suc-operasyonu-80-tutuklama/579994/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: rakam",
-     "sayı ile birimi kaynakta birlikte bulunamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261228-16-ilde-duzenlenen-siber-suc-operasyonlarinda-80-kisi-abb6f.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-28T23:56:45+03:00",
-   "baslik": "Alanya esnafının SGK prim borçları için yapılandırma talebi",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanya-esnafinin-sgk-borclari-masaya-yatirildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261228-alanya-esnafinin-sgk-prim-borclari-icin-yapilandirma-talebi-55a26.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-28T23:57:09+03:00",
-   "baslik": "Gündoğmuş'ta mermer ocağı projesine karşı protesto",
-   "kaynak": "Yeni Yaşam Gazetesi",
-   "kaynak_url": "https://yeniyasamgazetesi.com.tr/haber/antalya-yaylalarinda-mermer-ocagi-alarmi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: tarih"
-    ],
-    "degisiklikler": [
-     "spot:  → \"",
-     "spot:  → \"",
-     "metin:  → \"",
-     "metin:  → \""
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261228-gundogmusta-mermer-ocagi-projesine-karsi-protesto-f18ac.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-28T23:57:24+03:00",
-   "baslik": "Alanya Seyir Terası'nda baltayla ağaç dalı kesen kişiye tepki",
-   "dosya": "20261225-alanya-seyir-terasinda-baltayla-agac-dali-kesen-kisiye-tepki-1f35f.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-28T23:57:24+03:00",
-   "baslik": "Alanya Ülkü Ocakları'nda Yeşilay heyeti ağırlandı",
-   "dosya": "20261225-alanya-ulku-ocaklarinda-yesilay-heyeti-agirlandi-7aab6.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-28T23:57:24+03:00",
-   "baslik": "Alanya Üniversitesi YÖK raporuna göre uluslararası değişimde birinci",
-   "dosya": "20261225-alanya-universitesi-yok-raporuna-gore-uluslararasi-degisimde-1359d.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-28T23:57:24+03:00",
    "baslik": "Alanya'da Anavatan Partisi teşkilatı topluca istifa etti",
@@ -11359,6 +11274,54 @@
    "tarih": "2026-12-30T01:16:10+03:00",
    "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
    "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T01:46:10+03:00",
+   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
+   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T01:46:10+03:00",
+   "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
+   "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T01:46:10+03:00",
+   "baslik": "Sevgi Evi'ndeki çocuğun yardım çığlığı görüntüsünü paylaşan komşu konuştu",
+   "dosya": "20261224-sevgi-evindeki-cocugun-yardim-cigligi-goruntusunu-paylasan-a0a1c.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T01:46:10+03:00",
+   "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
+   "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T01:46:10+03:00",
+   "baslik": "Alanya Seyir Terası'nda baltayla ağaç dalı kesen kişiye tepki",
+   "dosya": "20261225-alanya-seyir-terasinda-baltayla-agac-dali-kesen-kisiye-tepki-1f35f.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T01:46:10+03:00",
+   "baslik": "Alanya Ülkü Ocakları'nda Yeşilay heyeti ağırlandı",
+   "dosya": "20261225-alanya-ulku-ocaklarinda-yesilay-heyeti-agirlandi-7aab6.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
