@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-19T17:29:05+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-19T17:59:03+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6941,125 +6926,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-29T18:45:15+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 2,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-28T16:13:40+03:00",
-   "baslik": "Serik'te sağanak yağışta 22 tarım işçisi tahliye edildi",
-   "kaynak": "Haberler",
-   "kaynak_url": "https://www.haberler.com/guncel/serik-te-su-baskini-sonrasi-hasar-tespiti-basladi-20569333-haberi/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "yayımlanmış veya sıradaki haberle aynı içerik"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261228-serikte-saganak-yagista-22-tarim-iscisi-tahliye-edildi-73df3.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-28T16:14:02+03:00",
-   "baslik": "Alanya Üniversitesi YÖKAK kalite eğitimine katıldı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanya-universitesi-yokak-egitimine-katildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261228-alanya-universitesi-yokak-kalite-egitimine-katildi-240f7.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "c74c9ddcdbf035e6",
-    "puan": 7,
-    "gerekce": "Üniversite salonu kriterine uygundur, ancak etkinlik ve katılımcı bulunmadığı için puanı sınırlıdır.",
-    "gorunen": "Geniş boş üniversite amfisi",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-28T16:14:25+03:00",
-   "baslik": "Emre Ersoy, Antalya'daki yüzme şampiyonasında dört rekor kırdı",
-   "kaynak": "Haber Kıbrıs",
-   "kaynak_url": "https://haberkibris.com/emre-ersoydan-antalyada-buyuk-basari-1340-2026-12-28.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261228-emre-ersoy-antalyadaki-yuzme-sampiyonasinda-dort-rekor-kirdi-ee275.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "25d90aae97b9ab69",
-    "puan": 8,
-    "gerekce": "Sırtüstü yüzme yarışını ve kulvarı başarılı şekilde temsil ediyor.",
-    "gorunen": "Bone ve gözce takmış sırtüstü yüzen sporcu",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-28T16:15:19+03:00",
-   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
-   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-28T16:15:19+03:00",
-   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
-   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-28T16:15:19+03:00",
-   "baslik": "Btp Antalya heyetinden Birleşik Emekliler Sendikasına ziyaret",
-   "dosya": "20261224-btp-antalya-heyetinden-birlesik-emekliler-sendikasina-4a8b6.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-28T16:15:19+03:00",
-   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
-   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-28T16:15:19+03:00",
-   "baslik": "Sevgi Evi'ndeki çocuğun yardım çığlığı görüntüsünü paylaşan komşu konuştu",
-   "dosya": "20261224-sevgi-evindeki-cocugun-yardim-cigligi-goruntusunu-paylasan-a0a1c.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-28T16:15:19+03:00",
-   "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
-   "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-28T16:42:30+03:00",
    "baslik": "Antalya'da fırtına sonrası güneşli hava: 18 derece",
@@ -11313,6 +11195,114 @@
    "baslik": "Alanya Seyir Terası'nda baltayla ağaç dalı kesen kişiye tepki",
    "dosya": "20261225-alanya-seyir-terasinda-baltayla-agac-dali-kesen-kisiye-tepki-1f35f.md",
    "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T18:45:27+03:00",
+   "baslik": "Alanyaspor Metehan Mimaroğlu ile 1,5 yıllık sözleşme imzaladı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/alanyasporda-transfer-hareketliligi-metehan-mimaroglu-15-yillik-imzayi-atti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: kurum"
+    ],
+    "degisiklikler": [],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı",
+     "spot: kesme işareti tek karaktere indirildi",
+     "metin: kesme işareti tek karaktere indirildi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261229-alanyaspor-metehan-mimaroglu-ile-1-5-yillik-sozlesme-f9292.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-29T18:47:30+03:00",
+   "baslik": "Kepez'de NATO yakıt borusu hasar gördü",
+   "kaynak": "Akdeniz Gazetesi",
+   "kaynak_url": "https://www.akdenizgazetesi.com/natonun-yakit-borusu-antalyada-patladi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik",
+     "kaynak karşılaştırması: birim"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261229-kepezde-nato-yakit-borusu-hasar-gordu-6fd5b.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-29T18:47:57+03:00",
+   "baslik": "Ramazan Dinçsoy Serik'te esnaf ziyaretlerini sürdürüyor",
+   "kaynak": "Serik Postası Gazetesi",
+   "kaynak_url": "https://serikpostasi.com/haber/guclu-esnaf-guclu-serik-9559",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261229-ramazan-dincsoy-serikte-esnaf-ziyaretlerini-surduruyor-f32e4.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-29T18:49:09+03:00",
+   "baslik": "Konyaaltı Belediye Başkanı Kotan sendika temsilcileriyle bir araya geldi",
+   "dosya": "20261224-konyaalti-belediye-baskani-kotan-sendika-temsilcileriyle-bir-4ee4f.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T18:49:09+03:00",
+   "baslik": "Manavgat Yeni Yıl Pazarı Cumhuriyet Meydanı'na taşınıyor",
+   "dosya": "20261224-manavgat-yeni-yil-pazari-cumhuriyet-meydanina-tasiniyor-eb7db.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T18:49:09+03:00",
+   "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
+   "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T18:49:09+03:00",
+   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
+   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T18:49:09+03:00",
+   "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
+   "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-29T18:49:09+03:00",
+   "baslik": "Sevgi Evi'ndeki çocuğun yardım çığlığı görüntüsünü paylaşan komşu konuştu",
+   "dosya": "20261224-sevgi-evindeki-cocugun-yardim-cigligi-goruntusunu-paylasan-a0a1c.md",
+   "deneme": 2,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
