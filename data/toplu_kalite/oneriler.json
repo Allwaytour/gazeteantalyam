@@ -286339,7 +286339,7 @@
   },
   "20261224-antalyada-taksi-esnafi-icin-hasilat-esasli-vergi-sistemi-84037.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T15:15:18+03:00",
+   "tarih": "2026-12-29T18:15:24+03:00",
    "baslik": "Antalya'da taksi esnafı için hasılat esaslı vergi sistemi masaya yatırıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -286355,16 +286355,10 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Vergi sistemi toplantısını temsil eden genel bir toplantı masası görselidir, taksi esnafı veya odaya dair özgün detay içermez.",
-     "gorunen": "Toplantı masası üzerinde düzenlenmiş not kağıtları ve sandalyeler",
-     "ihlaller": [],
-     "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş"
     }
    },
-   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
+   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -290535,7 +290529,7 @@
   },
   "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T15:15:18+03:00",
+   "tarih": "2026-12-29T18:15:24+03:00",
    "baslik": "Antalya'da otobüs kazası: 10 ölü",
    "durum": "bekliyor",
    "metin": {},
@@ -290551,16 +290545,10 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Otobüs kazası haberi için spesifik bir kaza görüntüsü olmayıp yalnızca genel bir karayolu ve trafik ışık izlerini göstermektedir.",
-     "gorunen": "Gece vakti virajlı bir karayolunda hareket eden araçların ışık izleri",
-     "ihlaller": [],
-     "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş"
     }
    },
-   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
+   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": [
@@ -290859,9 +290847,6 @@
     "once": {
      "url": "/images/haber-gorsel/a319b1968bc3cb51.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Görsel, davanın konusu olan Kaleiçi bölgesini genel olarak göstermektedir, okuru yanıltmaz ancak spesifik oteli göstermez.",
      "gorunen": "Antalya Kaleiçi bölgesinin kiremit çatılı tarihi evleri ve deniz manzarası",
@@ -290879,7 +290864,7 @@
   },
   "20261229-antalya-korfezinde-firtina-bekleniyor-9ec1a.md": {
    "surum": "t2",
-   "tarih": "2026-12-29T15:15:18+03:00",
+   "tarih": "2026-12-29T18:15:11+03:00",
    "baslik": "Antalya Körfezi'nde fırtına bekleniyor",
    "durum": "bekliyor",
    "metin": {},
@@ -290896,32 +290881,194 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 6,
-     "gerekce": "Fırtına uyarısı haberiyle ilgili kategori düzeyinde ve atmosferi yansıtan bir görseldir ancak Antalya Körfezi'ni kanıtlamaz.",
-     "gorunen": "Deniz dalgalarının kıyıdaki dalgakırana ve deniz fenerine çarptığı fırtınalı hava",
+     "puan": 8,
+     "gerekce": "Antalya Körfezi'ndeki fırtına uyarısını ve denizdeki dalgaları başarılı bir atmosferle yansıtıyor.",
+     "gorunen": "Fırtınalı denizde dalgaların dövdüğü deniz feneri.",
      "ihlaller": [],
-     "taninir_yuz": false,
-     "neden": "puan 6 < 7"
-    }
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Fırtınalı denizde dalgaların dövdüğü deniz feneri."
    },
-   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261229-shark-guitars-antalya-uretimi-gitarlarini-satisa-sundu-8c005.md": {
+   "surum": "t2",
+   "tarih": "2026-12-29T18:15:11+03:00",
+   "baslik": "Shark Guitars, Antalya üretimi gitarlarını satışa sundu",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/64d1ad424f40a266.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Haberde adı geçen Shark Guitars'a ait özel bir model kanıtlanamasa da elektro gitarları net şekilde gösteriyor.",
+     "gorunen": "Stantta yan yana dizilmiş elektro gitarlar.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Stantta yan yana dizilmiş elektro gitarlar."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261229-antalya-buyuksehir-meclisi-yil-sonu-toplantisinda-45-maddeyi-c156b.md": {
+   "surum": "t2",
+   "tarih": "2026-12-29T18:15:11+03:00",
+   "baslik": "Antalya Büyükşehir Meclisi yıl sonu toplantısında 45 maddeyi karara bağladı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/kurum/d6a13ab2b52c64d0.jpg",
+     "tur": "gercek",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 10,
+     "gerekce": "Toplantıyı ve meclis salonunu birebir gösteriyor, haberle tam uyumlu.",
+     "gorunen": "Antalya Büyükşehir Meclisi'nin genel toplantı salonu görünümü.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Antalya Büyükşehir Meclisi'nin genel toplantı salonu görünümü."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261229-alanyadaki-kan-bagisi-kampanyasinda-94-unite-kan-toplandi-3050e.md": {
+   "surum": "t2",
+   "tarih": "2026-12-29T18:15:16+03:00",
+   "baslik": "Alanya'daki kan bağışı kampanyasında 94 ünite kan toplandı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/57c458d8cae20143.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Kan bağışı kampanyası haberini somut ve doğru nesnelerle destekliyor.",
+     "gorunen": "Mavi eldivenli sağlık personelinin tuttğu kan torbası ve tüpler.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Mavi eldivenli sağlık personelinin tuttğu kan torbası ve tüpler."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261229-alanya-turizm-tanitiminda-veri-odakli-stratejiye-geciyor-61148.md": {
+   "surum": "t2",
+   "tarih": "2026-12-29T18:15:24+03:00",
+   "baslik": "Alanya turizm tanıtımında veri odaklı stratejiye geçiyor",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [
+    "metin: katıldıkritable→katıldığıyla (büyük değişiklik (6 harf))"
+   ],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/c9815f05c6d329e2.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 9,
+     "gerekce": "Alanya'nın turizm potansiyelini ve kent siluetini doğrudan ve net biçimde yansıtıyor.",
+     "gorunen": "Alanya Kalesi ve kentin havadan gün batımı manzarası.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Alanya Kalesi ve kentin havadan gün batımı manzarası."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261229-alacabel-tuneli-30-aralikta-aciliyor-44cd7.md": {
+   "surum": "t2",
+   "tarih": "2026-12-29T18:15:24+03:00",
+   "baslik": "Alacabel Tüneli 30 Aralık'ta açılıyor",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/c6c7359778d5074f.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Alacabel Tüneli'ni temsil eden çift tüplü tünel yapısını başarılı şekilde gösteriyor.",
+     "gorunen": "Gece vakti ışıklandırılmış çift tüplü tünel girişleri.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Gece vakti ışıklandırılmış çift tüplü tünel girişleri."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
    "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-29T15:16:17+03:00",
-  "islenen": 2444,
-  "toplu_grup": 446,
+  "guncelleme": "2026-12-29T18:16:40+03:00",
+  "islenen": 2449,
+  "toplu_grup": 452,
   "tek_tek_grup": 1995,
-  "degisiklik_yok": 3,
+  "degisiklik_yok": 2,
   "gorsel_yenilenen": 851,
   "yayindan_kaldirilacak": 1066,
-  "gorsel_korunan": 524,
+  "gorsel_korunan": 530,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 3,
+  "bekleyen": 2,
   "uygulanan": 1
  }
 }
