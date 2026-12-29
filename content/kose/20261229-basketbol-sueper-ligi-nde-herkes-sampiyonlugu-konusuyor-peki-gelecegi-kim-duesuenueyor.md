@@ -5,6 +5,9 @@ date: 2026-12-29T18:34:00+03:00
 ozet: Ancak Türk basketbolunu sadece skorlarla değerlendirmek büyük bir eksiklik olur!
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261229-basketbol-super-liginde-herkes-sampiyonlugu-konusuyor-peki-gelecegi-kim/
+aliases:
+- '/kose/20261229-basketbol-sueper-ligi-nde-herkes-sampiyonlugu-konusuyor-peki-gelecegi-kim-duesuenueyor/'
 ---
 
 Türkiye Sigorta Basketbol Süper Ligi'nde 2026-2027 sezonu bütün heyecanıyla devam ediyor. 13. haftaya girilirken zirvede Bahçeşehir Koleji'nin yükselişi dikkat çekiyor. 25 Aralık'ta Trabzonspor'u 101-79 mağlup eden Bahçeşehir, 11. galibiyetine ulaşarak liderliğini güçlendirdi.

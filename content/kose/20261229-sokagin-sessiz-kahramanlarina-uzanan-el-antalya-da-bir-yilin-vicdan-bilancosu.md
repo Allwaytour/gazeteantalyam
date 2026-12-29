@@ -5,6 +5,9 @@ date: 2026-12-29T18:38:00+03:00
 ozet: 2026 yılını geride bırakmaya hazırlanırken, bu terazide ağır basan çok kıymetli bir tabloya, Antalya Büyükşehir Belediyesi’nin yıl boyunca sessiz ama kararlı bir şekilde sürdürdüğü hizmetlere yakından bakmak gerekiyor.
 kaldirildi: ''
 kaldirma_nedeni: ''
+url: /kose/20261229-sokagin-sessiz-kahramanlarina-uzanan-el-antalyada-bir-yilin-vicdan-bilancosu/
+aliases:
+- '/kose/20261229-sokagin-sessiz-kahramanlarina-uzanan-el-antalya-da-bir-yilin-vicdan-bilancosu/'
 ---
 
 Bir şehrin gerçek büyüklüğü; yükselen gökdelenlerinde, uzayan bulvarlarında ya da vitrinlerdeki ışıltısında değil, en savunmasız canlılarına nasıl davrandığında saklıdır. Antalya gibi iklimi kadar insanı da sıcak bir kentte, sokakları paylaştığımız can dostlarımızın yaşam hakkı her zaman şehrin vicdan terazisi olmuştur. 2026 yılını geride bırakmaya hazırlanırken, bu terazide ağır basan çok kıymetli bir tabloya, Antalya Büyükşehir Belediyesi’nin yıl boyunca sessiz ama kararlı bir şekilde sürdürdüğü hizmetlere yakından bakmak gerekiyor.
