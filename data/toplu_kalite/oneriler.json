@@ -290532,7 +290532,7 @@
   },
   "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
    "surum": "t2",
-   "tarih": "2026-12-30T21:47:30+03:00",
+   "tarih": "2026-12-31T00:18:17+03:00",
    "baslik": "Antalya'da otobüs kazası: 10 ölü",
    "durum": "bekliyor",
    "metin": {},
@@ -290548,10 +290548,16 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 3,
+     "gerekce": "Ölümcül otobüs kazası haberi için olay yeri yerine genel bir yol ışık izi fotoğrafı seçilmiş, yetersiz.",
+     "gorunen": "Gece vakti virajlı yolda hareket halindeki araçların ışık izleri",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 3 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": [
@@ -292187,7 +292193,7 @@
   },
   "20261230-alanyada-yilbasi-icin-814-personel-gorev-yapacak-c2500.md": {
    "surum": "t2",
-   "tarih": "2026-12-30T21:47:30+03:00",
+   "tarih": "2026-12-31T00:18:17+03:00",
    "baslik": "Alanya'da yılbaşı için 814 personel görev yapacak",
    "durum": "bekliyor",
    "metin": {},
@@ -292203,10 +292209,16 @@
      "tur": "stok",
      "kredi": "",
      "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş"
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Alanya'daki yılbaşı asayiş tedbirleri için genel kategori düzeyinde sahil güvenlik görseli kullanılmış.",
+     "gorunen": "Denizde seyreden sahil güvenlik botu ve gemisi",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
     }
    },
-   "bekliyor": "mevcut görsel puanlanamadı (bütçe/kota)",
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -292414,17 +292426,81 @@
    "degisiklik_var": true,
    "grup": "toplu",
    "grup_nedeni": []
+  },
+  "20261230-atasem-kepez-kursiyerlerinden-yilbasi-sofrasi-hazirligi-bdb5f.md": {
+   "surum": "t2",
+   "tarih": "2026-12-31T00:18:17+03:00",
+   "baslik": "Atasem Kepez kursiyerlerinden yılbaşı sofrası hazırlığı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/07e739b159e078ec.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Kursiyerlerin yemek hazırlığı aşamasını başarıyla yansıtıyor, haberi iyi temsil ediyor.",
+     "gorunen": "Mutfakta yemek hazırlayan aşçı kıyafetli neşeli kursiyerler",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Mutfakta yemek hazırlayan aşçı kıyafetli neşeli kursiyerler"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261230-alanyada-uretilen-tropikal-meyveler-avrupa-ve-iskandinav-d8085.md": {
+   "surum": "t2",
+   "tarih": "2026-12-31T00:18:17+03:00",
+   "baslik": "Alanya'da üretilen tropikal meyveler Avrupa ve İskandinav pazarında",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/756a0a8b01b82ff9.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 10,
+     "gerekce": "Alanya'da üretilen avokadoları ve ihracat konusunu doğrudan ve net bir şekilde gösteriyor.",
+     "gorunen": "Yakın plan taze yeşil avokadolar",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Yakın plan taze yeşil avokadolar"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-30T21:47:39+03:00",
-  "islenen": 2464,
-  "toplu_grup": 460,
+  "guncelleme": "2026-12-31T00:21:04+03:00",
+  "islenen": 2466,
+  "toplu_grup": 462,
   "tek_tek_grup": 2002,
   "degisiklik_yok": 2,
   "gorsel_yenilenen": 857,
   "yayindan_kaldirilacak": 1066,
-  "gorsel_korunan": 539,
+  "gorsel_korunan": 541,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
   "bekleyen": 2,
