@@ -1,22 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-20T13:00:23+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {
-    "pixabay": 2,
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-20T13:30:36+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6910,144 +6894,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-30T15:47:18+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 2,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-29T14:15:08+03:00",
-   "baslik": "İlhan Çobanoğlu'nu öldüren sanık için ağırlaştırılmış müebbet talebi",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/internetten-tanistigi-kisiyi-olduren-sanik-icin-agirlastirilmis-muebbet-hapis-talebi-119565643",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261229-ilhan-cobanoglunu-olduren-sanik-icin-agirlastirilmis-muebbet-306e8.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-29T14:17:09+03:00",
-   "baslik": "Antalya Barosu'ndan ABD'nin Küba'ya saldırısına kınama",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalya-barosundan-kuba-icin-dunyaya-cagri-uluslararasi-hukuk-guclu-devletlerin-oyun-sahasi-degildir/392492",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Saldırısına → saldırısına",
-     "baslik: Kınama → kınama"
-    ],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261229-antalya-barosundan-abdnin-kubaya-saldirisina-kinama-fc8d1.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-29T14:18:10+03:00",
-   "baslik": "Samsunspor başkanı Yıldırım'dan Bünyamin Balcı açıklaması",
-   "kaynak": "Kanal 362",
-   "kaynak_url": "https://www.kanal362.com.tr/samsunspor-baskani-yuksel-yildirimdan-bunyamin-balci-transferi-aciklamasi/54168",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: baslik",
-     "kaynak karşılaştırması: rakam"
-    ],
-    "degisiklikler": [
-     "baslik: Başkanı → başkanı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261229-samsunspor-baskani-yildirimdan-bunyamin-balci-aciklamasi-f9539.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-29T14:18:18+03:00",
-   "baslik": "Antalya itfaiyesi 2026'da 13 bin 241 olaya müdahale etti",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/antalya-buyuksehir-itfaiyesi-2026-da-13-bin-241-olaya-mudahale-etti/580044/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: rakam"
-    ],
-    "degisiklikler": [
-     "metin: itkiyesi → itfaiyesi"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261229-antalya-itfaiyesi-2026da-13-bin-241-olaya-mudahale-etti-5bae7.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-29T14:18:33+03:00",
-   "baslik": "Antalya Büyükşehir Belediyesi 120 bin lale soğanı dikti",
-   "kaynak": "Gün Haber",
-   "kaynak_url": "https://www.gunhaber.com.tr/haber/antalya-bahara-120-bin-laleyle-hazirlaniyor/580043/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261229-antalya-buyuksehir-belediyesi-120-bin-lale-sogani-dikti-56d6a.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): görüntü puanlaması yapılamadı: RuntimeError"
-   }
-  },
-  {
-   "tarih": "2026-12-29T14:19:47+03:00",
-   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
-   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T14:19:47+03:00",
-   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
-   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T14:19:47+03:00",
-   "baslik": "Btp Antalya heyetinden Birleşik Emekliler Sendikasına ziyaret",
-   "dosya": "20261224-btp-antalya-heyetinden-birlesik-emekliler-sendikasina-4a8b6.md",
-   "deneme": 3,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-29T14:19:47+03:00",
-   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
-   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-29T14:19:47+03:00",
    "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
@@ -11301,6 +11165,118 @@
    "dosya": "20261225-alanyada-anavatan-partisi-teskilati-topluca-istifa-etti-71644.md",
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T15:48:00+03:00",
+   "baslik": "Antalyalı bestekâr Ergül İşgüzar'ın adını taşıyan topluluk konser verdi",
+   "kaynak": "Antalya İleri",
+   "kaynak_url": "https://www.ilerigazetem.com/antalyada-bestelerin-konseri/136869",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: alinti",
+     "kaynak karşılaştırması: tarih"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261230-antalyali-bestekar-ergul-isguzarin-adini-tasiyan-topluluk-575ea.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-30T15:48:06+03:00",
+   "baslik": "Antalya'da emekliler eylem yaptı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/emeklilerden-2026nin-son-saatlerinde-isyan-cigligi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "yeni özel ad"
+    ],
+    "degisiklikler": [],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261230-antalyada-emekliler-eylem-yapti-64a36.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-30T15:48:30+03:00",
+   "baslik": "Alanya'da dijital miras eğitimi ve teknik geziler düzenlendi",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanya-kalesi-ve-kizilkulenin-sirri-dijital-dunyaya-tasindi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261230-alanyada-dijital-miras-egitimi-ve-teknik-geziler-duzenlendi-ef04e.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "621153b1730d8145",
+    "puan": 7,
+    "gerekce": "Haberin eğitim ve derslik bağlamını doğrudan destekliyor, insan olmasa da mekânı temsil ediyor.",
+    "gorunen": "Boş bir derslik, sıra ve masalar",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-30T15:50:06+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T15:50:06+03:00",
+   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
+   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T15:50:06+03:00",
+   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
+   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T15:50:06+03:00",
+   "baslik": "Manavgat Yeni Yıl Pazarı Cumhuriyet Meydanı'na taşınıyor",
+   "dosya": "20261224-manavgat-yeni-yil-pazari-cumhuriyet-meydanina-tasiniyor-eb7db.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T15:50:06+03:00",
+   "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
+   "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T15:50:06+03:00",
+   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
+   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "durum": "hata; 45 dakika sonra yeniden"
   }
  ]
