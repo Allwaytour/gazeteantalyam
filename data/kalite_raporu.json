@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-20T19:00:44+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-20T19:13:43+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6904,113 +6889,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 8
+  },
+  {
+   "tarih": "2026-12-30T22:47:55+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 4,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 10
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-29T18:49:09+03:00",
-   "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
-   "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T18:49:09+03:00",
-   "baslik": "Sevgi Evi'ndeki çocuğun yardım çığlığı görüntüsünü paylaşan komşu konuştu",
-   "dosya": "20261224-sevgi-evindeki-cocugun-yardim-cigligi-goruntusunu-paylasan-a0a1c.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T19:15:13+03:00",
-   "baslik": "Antalya'nın bazı ilçelerinde elektrik kesintisi yapılacak",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/29-aralikta-elektrik-kesintisi-yapilacak-ilceler",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "spot: AKDENİZ → Akdeniz",
-     "metin: AKDENİZ → Akdeniz"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261229-antalyanin-bazi-ilcelerinde-elektrik-kesintisi-yapilacak-5bfe9.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-29T19:17:13+03:00",
-   "baslik": "Antalya Ticaret Borsası aralık ayı meclis toplantısını gerçekleştirdi",
-   "dosya": "20261223-antalya-ticaret-borsasi-aralik-ayi-meclis-toplantisini-e8349.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T19:17:13+03:00",
-   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
-   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T19:17:13+03:00",
-   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
-   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T19:17:13+03:00",
-   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
-   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T19:17:13+03:00",
-   "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
-   "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T19:17:13+03:00",
-   "baslik": "Alanya Seyir Terası'nda baltayla ağaç dalı kesen kişiye tepki",
-   "dosya": "20261225-alanya-seyir-terasinda-baltayla-agac-dali-kesen-kisiye-tepki-1f35f.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T19:45:40+03:00",
-   "baslik": "Alanya protestolu senet borcunda Türkiye'de ilk 5'te yer aldı",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/borc-alarmi-alanya-protestolu-senette-turkiyede-ilk-5e-girdi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: yer"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261229-alanya-protestolu-senet-borcunda-turkiyede-ilk-5te-yer-aldi-40062.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-12-29T19:46:13+03:00",
    "baslik": "Alanya'da pazarcı ve hal esnafından ortak dayanışma kararı",
@@ -11163,6 +11057,154 @@
    "baslik": "Alanya'da baba oğul kavgasında oğul satırla saldırdı, baba tabancayla vurdu",
    "dosya": "20261225-alanyada-baba-ogul-kavgasinda-ogul-satirla-saldirdi-baba-fdb6c.md",
    "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T22:48:14+03:00",
+   "baslik": "Alanya'da tropikal meyve ihracat hedefi 300 milyon adet olarak belirlendi",
+   "kaynak": "KARAR",
+   "kaynak_url": "https://www.karar.com/guncel-haberler/250-gr-uzeri-kapis-kapis-satiliyor-alanyadan-avrupaya-ihracat-hedefi-2093738",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "baslik: metin Türkçe karaktersiz"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261230-alanyada-tropikal-meyve-ihracat-hedefi-300-milyon-adet-2e26f.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-30T22:48:26+03:00",
+   "baslik": "İçişleri Bakanlığından Ramazan genelgesi: Gösterişli iftarlara son",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/icislerinden-81-ile-ramazan-genelgesi-gosterisli-iftarlara-son",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "yeni özel ad"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261230-icisleri-bakanligindan-ramazan-genelgesi-gosterisli-757ef.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-30T22:49:25+03:00",
+   "baslik": "Manavgat'taki tanıtım etkinliğinin hazÄ±rlÄ±klarÄ± değerlendirildi",
+   "kaynak": "Nehir Haber",
+   "kaynak_url": "https://www.nehir.net/manavgat-son-dakika-haberleri/ne-varsa-manavgat-ta-var-etkinliginin-hazirliklari-degerlendirildi-27249242",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "yazım değişikliği haberin anlamını etkileyebilir",
+     "tarih kaynakla uyuşmuyor",
+     "yeni özel ad"
+    ],
+    "degisiklikler": [
+     "baslik: tanitim → tanıtım",
+     "baslik: etkinliÄinin → etkinliğinin",
+     "baslik: deÄerlendirildi → değerlendirildi",
+     "spot: OdasÄ±nda → Odasında",
+     "spot: yapÄ±lan → yapılan",
+     "spot: toplantÄ±da → toplantıda",
+     "spot: dÃ¼zenlenecek → düzenlenecek",
+     "spot: etkinliÄin → etkinliğin",
+     "spot: planlamasÄ± → planlaması",
+     "metin: Ä±n → ın",
+     "metin: deÄerlerini → değerlerini",
+     "metin: tanÄ±tmak → tanıtmak",
+     "metin: amacÄ±yla → amacıyla",
+     "metin: dÃ¼zenlenecek → düzenlenecek",
+     "metin: etkinliÄinin → etkinliğinin",
+     "metin: OdasÄ±nda → Odasında",
+     "metin: gerÃ§ekleÅtirilen → gerçekleştirilen",
+     "metin: toplantÄ±da → toplantıda",
+     "metin: deÄerlendirildi → değerlendirildi",
+     "metin: OdasÄ± → Odası",
+     "metin: OdasÄ± → Odası",
+     "metin: SanatkÃ¢rlar → Sanatkârlar",
+     "metin: OdasÄ± → Odası",
+     "metin: OdasÄ± → Odası",
+     "metin: DerneÄi → Derneği"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261230-manavgattaki-tanitim-etkinliginin-haza-rla-klara-f4b2d.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-30T22:49:30+03:00",
+   "baslik": "Alanya'da 102 mahallenin tek kadın delegesi Emine Esen oldu",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/alanyada-102-mahallenin-tek-kadin-delegesi-oldu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261230-alanyada-102-mahallenin-tek-kadin-delegesi-emine-esen-oldu-e305b.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-30T22:49:53+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T22:49:53+03:00",
+   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
+   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T22:49:53+03:00",
+   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
+   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T22:49:53+03:00",
+   "baslik": "Manavgat Yeni Yıl Pazarı Cumhuriyet Meydanı'na taşınıyor",
+   "dosya": "20261224-manavgat-yeni-yil-pazari-cumhuriyet-meydanina-tasiniyor-eb7db.md",
+   "deneme": 3,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-30T22:49:53+03:00",
+   "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
+   "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T22:49:53+03:00",
+   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
+   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
+   "deneme": 2,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
