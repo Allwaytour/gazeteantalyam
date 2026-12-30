@@ -290532,7 +290532,7 @@
   },
   "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
    "surum": "t2",
-   "tarih": "2026-12-30T16:17:01+03:00",
+   "tarih": "2026-12-30T18:47:28+03:00",
    "baslik": "Antalya'da otobüs kazası: 10 ölü",
    "durum": "bekliyor",
    "metin": {},
@@ -290549,12 +290549,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 3,
-     "gerekce": "Ölümcül bir kaza haberinde kaza yerine dair hiçbir somut detay içermeyen, genel bir yol fotoğrafı.",
-     "gorunen": "Gece vakti virajlı bir yolda araç ışıklarının uzun pozlama çekimi",
+     "puan": 4,
+     "gerekce": "Haber otobüs kazasını ve ölüm olayını konu alırken görsel yalnızca genel bir gece yolu ve ışık efektini göstermektedir.",
+     "gorunen": "Gece vakti virajlı yolda hareket halindeki araçların ışık izleri.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 3 < 7"
+     "neden": "puan 4 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -291802,9 +291802,6 @@
     "once": {
      "url": "/images/haber-gorsel/94a80f1dd25ddaf4.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Haberin ana konusu olan tur teknesini doğrudan ve net bir şekilde gösteriyor, okuru yanıltmıyor.",
      "gorunen": "Denizde seyreden tur teknesi ve sahil silueti",
@@ -291834,9 +291831,6 @@
     "once": {
      "url": "/images/haber-gorsel/6db56b1d8fe905f9.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Kreş ve gündüz bakımevi haberini genel düzeyde temsil eden stok tarzı bir sınıf görseli.",
      "gorunen": "Bulanık arka planda anaokulu sınıfı ve masada renkli kalemler",
@@ -291871,21 +291865,12 @@
       "hastane acil servisi",
       "hasta yatağı"
      ],
-     "sorgular_en": [
-      "kindergarten classroom children toys",
-      "preschool kids playing day care"
-     ],
-     "sorgular_tr": [
-      "kreş sınıfı çocuklar",
-      "anaokulu etkinlik"
-     ],
      "tarihi_haber": false,
      "hassas": true
     },
     "reddedilen": [
      {
       "id": "85a0fff8252660c0",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gac396ef6209ebae743bde30fce8a8b6b1b5a13d249fd26c11f2d76de9940d437b2afbe3cd29fd82f68a9335ab688a0af166344dfa7e7e8ab7b8d3ef94c69e346_640.jpg",
@@ -291893,7 +291878,6 @@
      },
      {
       "id": "0695774c88259aa1",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g2faed87c00a2b700a8ef999c7e984d54e2c73ee5071f101917c05876f5d8c500d9e7ee26b9a265d70f3cdb31519c2a774de6a65ebcd708ea521690f77643e7ef_640.jpg",
@@ -291901,7 +291885,6 @@
      },
      {
       "id": "9aff19fdde419b39",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g289eeeaff6505932b13c059ba6104fe59e562268422d39861dcd404734ac4221a5daeaf168f904e8b9571639c818ad69_640.jpg",
@@ -291909,7 +291892,6 @@
      },
      {
       "id": "6f0b04ef3cf232dd",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g479116bef32a41c7634cb9f7d057366492bfaabb320267a9649e1196a008a28067132d64c1107d982e1135a9946ca7f8e93f8116d8928869c2212942db82b18c_640.jpg",
@@ -291917,7 +291899,6 @@
      },
      {
       "id": "d9103f598659056d",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gcfb9a136ea55a8b7cba85c53a7a6eda5ed70bc4a99a590ae3652f3e7a4581d63b027486d520bd23485e04e2818d4a0aaa27e1462ec41ccbe907d013d1f2cb466_640.jpg",
@@ -291925,7 +291906,6 @@
      },
      {
       "id": "eed71fec41895ebe",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Genel olarak dayanışma ve çocuk temasıyla dolaylı olarak ilgili, kreş ortamını doğrudan yansıtmıyor.",
       "url": "https://pixabay.com/get/g7e81fb4d964f18a3ba143d9e214fa8603069e8cd634f04a94c895244caadcb40357636165c3bb838e67a05020b1041d9505f172e2e4048d6166ac006b6ac94d9_640.jpg",
@@ -291933,7 +291913,6 @@
      },
      {
       "id": "a77f0bec3483c961",
-      "kaynak": "pixabay",
       "puan": 1,
       "gerekce": "Haberle ve kreş ortamıyla hiçbir ilgisi bulunmayan alakasız bir kırsal yaşam görseli.",
       "url": "https://pixabay.com/get/g34e2ccefa8ce8a94499267dc02afd6892c1fd4f1e02fb516058deeac7f947debecfc75a049c9882dbb87ae630079722e5444323861fd777ffc68bab13a898889_640.jpg",
@@ -291941,7 +291920,6 @@
      },
      {
       "id": "4566c58d1aa9d0d1",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Bebek ve bağ teması içerse de kreş veya gündüz bakımevi ortamını yansıtmıyor.",
       "url": "https://pixabay.com/get/g32054e7ebfcc1970e630272c6f1eac41a99b901b131bc079d06142ce38f81ddf8a38f943ae999a5dc8ff674c3bfe8efdea82f22710b77dc0811e94ca55ca0449_640.jpg",
@@ -291949,7 +291927,6 @@
      },
      {
       "id": "839f0f5fd9261a33",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Yenidoğan ve aile temalı, kreş ve gündüz bakımevi haberiyle doğrudan uyuşmuyor.",
       "url": "https://pixabay.com/get/g11e2a5d65b4af2c928012d0cf9945cd4eeebd24bdcf37cadf12704b911291cee28302ac3bc080a03a54b3e79479e4dac_640.jpg",
@@ -291957,7 +291934,6 @@
      },
      {
       "id": "81ff6c0010df4fed",
-      "kaynak": "pixabay",
       "puan": 1,
       "gerekce": "Eğitim kategorisiyle kısmen ilişkili olsa da kreş ortamını veya çocukları temsil etmiyor.",
       "url": "https://pixabay.com/get/g2da1e0aa3a51e3a3ac731b48e5ce881386147b60d84ae93501e20de31f7535983917be456d6826ce5c1e5df0003ac357_640.jpg",
@@ -291965,7 +291941,6 @@
      },
      {
       "id": "f6f24f551b0f5ce9",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Babalık temalı estetik bir kare ancak kreş hizmeti haberiyle doğrudan bağ kurmuyor.",
       "url": "https://pixabay.com/get/gc3abb8e8bb73634beb99041fd104413b083de89b3dbc74a69d6b68b815873286bc3f27b2dea900fe1ba6ddcd0357ff2496b7f6285dfc84d4b6209dc8b83b02cc_640.jpg",
@@ -291973,24 +291948,16 @@
      },
      {
       "id": "3e32b98d73b99919",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Alfabe materyalleri bulunuyor ancak kreş veya çocuk faaliyetini somut olarak göstermiyor.",
       "url": "https://pixabay.com/get/g850069a929458cb7afa8afa5b1a270703a7379ad37d8b7c7b24c5925b140cc7e6e31491f18e21abfa528e5a2d3ee0ff3b5da7169e167d5f006e4bd8ba3ed84a5_640.jpg",
       "neden": "puan 3 < 7"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "4fa664056748aaa1",
      "yerel_url": "/images/haber-gorsel/4fa664056748aaa1.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Kreş sınıfı ve oyuncak öğelerini açıkça gösteriyor, okuru yanıltmıyor.",
      "gorunen": "Renkli yapı bloklarıyla oynayan çocuğun elleri.",
@@ -292049,9 +292016,6 @@
     "once": {
      "url": "/images/haber-gorsel/621153b1730d8145.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Eğitim haberini dolaylı olarak yansıtıyor ancak somut dijital miras eğitimiyle doğrudan ilişkisi yok.",
      "gorunen": "Boş derslik, sıra ve masalar, duvarda harita",
@@ -292093,21 +292057,12 @@
       "futbol sahası",
       "laboratuvar"
      ],
-     "sorgular_en": [
-      "digital cultural heritage education classroom",
-      "Alanya Castle historic site Turkey"
-     ],
-     "sorgular_tr": [
-      "Alanya Kalesi",
-      "Side Antik Kenti"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "5ecc84466e9a9b46",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g4f6d78242d288f334f986fb4b6dafca0b52a50c2f68d5a0262bbd67c6c022df49d713deb2d99708d33b543f2cb6ada8b6d65413480f05ec56843c6b62ec274d6_640.jpg",
@@ -292115,7 +292070,6 @@
      },
      {
       "id": "232a1f67f003ec39",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g0240990590df3e04a0d544b38c90fef0a01cb9644d19e6208dacb84797a4f6d2c3ba59d579ca850440da65cc771242f192ad3f9a38c430ae62c98b2e50a4907e_640.jpg",
@@ -292123,7 +292077,6 @@
      },
      {
       "id": "dab455596872e8e9",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gbe2e22356e0e0a96bc6e91a05d42789b08f47ab683bc2b808a839ec0fe7e303569dbbbeeeea8f9caffd115fda4cecb945daa63683735c2a5c8b4167b8860a38a_640.jpg",
@@ -292131,7 +292084,6 @@
      },
      {
       "id": "37a4258e8d27d852",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g930bb7bbacd948420018074071a9b13ff6f14b55050d7f45127df7b7a4c903b58045e06a3cc31837c858bc74f99ebe7f3d9211d7c232b27273d34173f40428d4_640.jpg",
@@ -292139,7 +292091,6 @@
      },
      {
       "id": "e3f95812b2a6c17f",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g5a23f0131a4ed63878ee018e38a9ba37a435cccc23a4b046f686a8687a7764df01fac5812ab148fe479b64a09ab37395f544637bdcd6247558e2dccfb584342b_640.jpg",
@@ -292147,7 +292098,6 @@
      },
      {
       "id": "3eca04e95ffbc7ed",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g4d83c2540f095f9b08461d3a62b6265d767b27ed0e9a0abdf91145354b4d73815f99f617a0fe0a25b9e128efa2abb83d89061c81f5691389161c03ea06a3f601_640.jpg",
@@ -292155,7 +292105,6 @@
      },
      {
       "id": "3a932016e4511819",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gdebe6189ed7f6ae166d3c82843f579ac4d79f69d43ce6d24f8c0a06e7f37a456edefd71f23eafb5806a34b42c11b11dc9eedd8b6d49cd8deaa2ab86102bd6010_640.jpg",
@@ -292163,7 +292112,6 @@
      },
      {
       "id": "965f5a9ef3bfc45e",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g5bbb22def5f3638ad21ee60499fe98265bbc71d268a87876395a9bf0c4d0f816a743fda1de5acffb7f63cf20f6f8ef9353be5c8ef346a0ade4e88b8001bc1471_640.jpg",
@@ -292171,7 +292119,6 @@
      },
      {
       "id": "7a10ea8a6b76007c",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g035734d5343ac8e0fc2bb126dd0f2fcfa55862febce47e44c8e3e703d6298ff5bcebfeb8b0018bece779861f85daa7b7_640.jpg",
@@ -292179,7 +292126,6 @@
      },
      {
       "id": "8afcb96a36d62b13",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ga9cccc73049a019bed5e08278b52f66db6812d4d607bfe03f463b92efd70a0a3da6585c9143a78e02ec1bc7d81a80bac61ab015969e9411a25fb288eceefa3af_640.jpg",
@@ -292187,7 +292133,6 @@
      },
      {
       "id": "244230f42e01c712",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g80816ede6280fd95ea4e7dcf9402f770b755251cd54a9128aa719705e536324989c01770a483e1d5f0dc31d9cf4b9151_640.jpg",
@@ -292195,23 +292140,16 @@
      },
      {
       "id": "21f93742b4740e8e",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gc80dbf7ca2c9488b75b1b39d15b0b583ce3e2a123e6b394eff39b53d091da27b2be20c5e5e22f798bdaab68be852a11a_640.jpg",
       "neden": "bu haber için önceki denemede reddedildi"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)",
-     "Commons 'Side Antik Kenti': 5 dosya izin filtresinde elendi"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "4c00832556775b12",
      "yerel_url": "/images/haber-gorsel/4c00832556775b12.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Haberin konusu olan Alanya'daki tarihi kalıntıları ve kültürel mirası doğrudan göstermektedir, okuru yanıltmaz.",
      "gorunen": "Alanya'daki tarihi kalıntılar ve sur kalıntıları",
@@ -292252,20 +292190,258 @@
    "grup_nedeni": [
     "görsel değişiyor"
    ]
+  },
+  "20261230-alanyada-yilbasi-icin-814-personel-gorev-yapacak-c2500.md": {
+   "surum": "t2",
+   "tarih": "2026-12-30T18:47:28+03:00",
+   "baslik": "Alanya'da yılbaşı için 814 personel görev yapacak",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/354bc1bde6b48611.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Haber yılbaşı personeli görevlendirmesiyle ilgiliyken sahil güvenlik botlarını göstermek yalnızca kategori düzeyinde dolaylı bir ilişkidir.",
+     "gorunen": "Denizde seyreden Sahil Güvenlik gemisi ve botu.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261230-alanyada-iki-otomobil-carpisti-8-yarali-0cb43.md": {
+   "surum": "t2",
+   "tarih": "2026-12-30T18:47:28+03:00",
+   "baslik": "Alanya'da iki otomobil çarpıştı: 8 yaralı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": true,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/40fc2bcbac6c6280.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Haber iki otomobilin çarpışmasını anlatırken görselde bir binek otomobil ile büyük bir tır yer almaktadır.",
+     "gorunen": "Hasar almış otomobil ve tır.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Alanya'da iki otomobilin çarpışması sonucu 8 kişi yaralandı.",
+     "olmasi_gereken": [
+      "kazaya karışmış otomobil",
+      "jandarma trafik ekibi",
+      "ambulans"
+     ],
+     "varliklar": [
+      {
+       "ad": "Alanya Alaaddin Keykubat Üniversitesi Hastanesi",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "stadyum",
+      "kapalı alanda konser"
+     ],
+     "sorgular_en": [
+      "car accident traffic police",
+      "damaged cars highway",
+      "ambulance at crash site"
+     ],
+     "sorgular_tr": [
+      "trafik kazası",
+      "kaza yapan arabalar",
+      "jandarma trafik"
+     ],
+     "tarihi_haber": false,
+     "hassas": true
+    },
+    "reddedilen": [
+     {
+      "id": "f0e21a2648a34ec5",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gebdbe325c0597807a7c121c21b983a4011da8ee77317927fdd03f2d6cc5b1c5cb6656868625ad1624c165111e6ecb14a3440796194e9edf2a084824c6fc26fcc_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "21b382d1cdadab5a",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gabc0236e619c13d8536bb796b149e850a225f4e03dbd7ea56966b704ce014eb34457c4ef18784fc9d0826e46ce62d0a1a908819462a08dc98bce5b4d40b48288_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "4c924f74be7a3fbd",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gd7bbdd166158e35269f6bff353d26174bc40b9e80ef147e2006068effb5980681a08e6a4d8dccca040825aab7dd8565bf21d282d73f39a3dd91ec3bc254f88c6_640.jpg",
+      "neden": "son 60 günde kullanılan bir görsele çok benzer (20261224-gazipasada-takla-atan-otomobili, pHash farkı 10)"
+     },
+     {
+      "id": "3ebeecfbe6ce31c4",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ge9419f528ef3ed0594ff3e7d7996c2456f71978b490e732e6b4aa5539bf6b23c23d5dadee930d3f23f3fc9f32a01fc546d29de92df92c721dcd02f207c4988f5_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "0a263b70d37b3d34",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g6b92087c01f2214bab8436786b233984425f37cd14408118c6269c0490ac1a490deee62d4607952befceb22fcd505ae9638d02d4acad2575b243461393495ea3_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-antalya-icin-soguk-hava-ve-firt)"
+     },
+     {
+      "id": "03e2a5c6c9abbc53",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Deprem veya afet sonrası çekilmiş bir enkaz görüntüsü, trafik kazası haberiyle uyumsuz ve yanıltıcıdır.",
+      "url": "https://pixabay.com/get/g366ff78eb0f98326321780f47a6225fdf65041f43254edc5e549007ea763eaa6e58ed2f87403dcde473c9e34e7464a98_640.jpg",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "112bff6c6bd9ce46",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberle tamamen alakasız, kurak arazide düşmüş bir uçak enkazını gösteriyor.",
+      "url": "https://pixabay.com/get/g1e9b30ff41955ab479e874852368f4662384608c6d01accd575d7021d240e00dc45c016aecb998c5e45cd4e0fe98b3d2ce1870b9a876277ebc12c6127663dba8_640.jpg",
+      "neden": "puan 1 < 7"
+     },
+     {
+      "id": "7632325e845aac85",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Taşıyıcı tır üzerinde hasarlı araçlar var ancak genel olarak bir trafik kazasını veya olay yerini yansıtmaktan uzak.",
+      "url": "https://pixabay.com/get/gd2f846044e673d6e6c575893abdaf41f0c988b838d7a490d4c2da3939304d8505888576470840dd1d9055be75e060cba84fb2ca5361c7cc6c6ce6d14a1bb5dce_640.jpg",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "26e8b6b43f672a1a",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Alanya'daki otomobil kazası haberiyle hiçbir ilgisi olmayan uçak enkazı görselidir.",
+      "url": "https://pixabay.com/get/gcbd07d681705678c37cfad52aa224a2ec1cb63cfa77633fa42b45720b94aff066e82fc5c79fbba3ad12b0a010261f91f2ab949b8e1f178a163dd0f7642541619_640.jpg",
+      "neden": "puan 1 < 7"
+     },
+     {
+      "id": "c7ed04cc50bfd23b",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Genel bir yol ve araç manzarası sunsa da spesifik bir trafik kazasını ve haberin detaylarını yansıtmıyor.",
+      "url": "https://pixabay.com/get/gcdec1a58475c5dab79ae523a801f8adde082b320ffaa24a2f49261c6f670a934ef9c9623721deebb4463035b2dd68b4181d76fbb3b3824ceee37156cd94a8797_640.jpg",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "316fac5408b39676",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Asayiş ve trafik kazası haberiyle tamamen ilgisiz deniz dalgası görselidir.",
+      "url": "https://pixabay.com/get/geda97ae32582287b7b56397bc8c79fef1732f2fe21adac02a2dfd9296f66f59c727ab25b52b2d926d3d39e90228abdd845920c2b5e299c310fdd87c651a5443d_640.jpg",
+      "neden": "puan 0 < 7"
+     },
+     {
+      "id": "945d19f9469232f7",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Yabancı polis ve araç unsurları barındırdığı için Türkiye'deki bir asayiş haberi için uygun değildir.",
+      "url": "https://pixabay.com/get/g260716720e0f9b88a56eb81e25793ec2d4410a377898ede949b435af9d313a2562a7824e55e69906f5c961a8f87f7f73_640.jpg",
+      "neden": "puan 3 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "91470470f78b97a2",
+     "yerel_url": "/images/haber-gorsel/91470470f78b97a2.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Kaza yapmış otomobil somut olarak görünüyor, okuru yanıltmıyor ancak yerel detay içermiyor.",
+     "gorunen": "Otoyol kenarında ön kısmı ağır hasar almış beyaz otomobil",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g44855a2fa6dcbfc9cfffff5b5535d0aac5f577ff12a1223fa6a9402c18b771fbac4841400d7eb315a68fce29e4fb8bd91aed6b5fdc26766af574480b6bdeb1b0_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/91470470f78b97a2.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Otoyol kenarında ön kısmı ağır hasar almış beyaz otomobil",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Kaza yapmış otomobil somut olarak görünüyor, okuru yanıltmıyor ancak yerel detay içermiyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "48e55cd2efe0",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Kaza yapmış otomobil somut olarak görünüyor, okuru yanıltmıyor ancak yerel detay içermiyor.",
+      "tarih": "2026-12-30T18:49:48+03:00"
+     },
+     "kimlik": "91470470f78b97a2",
+     "phash": "e61129699df832a7",
+     "konum": "50% 50%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor",
+    "ölüm/suç/intihar/çocuk haberi"
+   ]
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-30T16:18:02+03:00",
-  "islenen": 2461,
+  "guncelleme": "2026-12-30T18:50:04+03:00",
+  "islenen": 2463,
   "toplu_grup": 459,
-  "tek_tek_grup": 2001,
-  "degisiklik_yok": 1,
-  "gorsel_yenilenen": 856,
+  "tek_tek_grup": 2002,
+  "degisiklik_yok": 2,
+  "gorsel_yenilenen": 857,
   "yayindan_kaldirilacak": 1066,
   "gorsel_korunan": 538,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 1,
+  "bekleyen": 2,
   "uygulanan": 1
  }
 }
