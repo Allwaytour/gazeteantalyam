@@ -44,7 +44,7 @@ kaynak_url: https://www.alanyaturk.com/alanya-ulku-ocaklarinda-yesilay-heyeti-bu
 bekleme:
   ilk: '2026-12-25T19:24:27+03:00'
   deneme: 0
-  sonraki: '2026-12-30T09:31:53+03:00'
+  sonraki: '2026-12-30T10:31:50+03:00'
   brief:
     ana_konu: Alanya Ülkü Ocakları'nda Yeşilay heyeti buluşması
     olmasi_gereken:
