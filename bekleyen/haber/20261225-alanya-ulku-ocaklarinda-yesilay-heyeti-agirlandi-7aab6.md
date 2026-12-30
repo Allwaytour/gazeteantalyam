@@ -43,8 +43,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanya-ulku-ocaklarinda-yesilay-heyeti-bulusmasi
 bekleme:
   ilk: '2026-12-25T19:24:27+03:00'
-  deneme: 0
-  sonraki: '2026-12-30T12:19:13+03:00'
+  deneme: 1
+  sonraki: '2026-12-26T01:24:27+03:00'
   brief:
     ana_konu: Alanya Ülkü Ocakları'nda Yeşilay heyeti buluşması
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - toplantı
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: adayların hepsi elendi (tekrar/indirme/kalite)
   kaynak_ts: 1798207680
 ---
 Alanya Ülkü Ocakları Başkanı Avukat Mehmet Öz, Yeşilay Eğitim Komisyonu Başkanı Gamze Ünver, Gençlik Komisyonu Başkanı Osman Gökan ve beraberindeki heyeti ağırladı. Ziyarette karşılıklı görüş alışverişinde bulunuldu.
