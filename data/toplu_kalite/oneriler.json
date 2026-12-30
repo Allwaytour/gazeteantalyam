@@ -290532,7 +290532,7 @@
   },
   "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
    "surum": "t2",
-   "tarih": "2026-12-30T18:47:28+03:00",
+   "tarih": "2026-12-30T20:16:10+03:00",
    "baslik": "Antalya'da otobüs kazası: 10 ölü",
    "durum": "bekliyor",
    "metin": {},
@@ -290550,8 +290550,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
-     "gerekce": "Haber otobüs kazasını ve ölüm olayını konu alırken görsel yalnızca genel bir gece yolu ve ışık efektini göstermektedir.",
-     "gorunen": "Gece vakti virajlı yolda hareket halindeki araçların ışık izleri.",
+     "gerekce": "Kaza haberi için somut bir kaza veya otobüs görüntüsü yok, yalnızca genel bir karayolu uzun pozlama karesi kullanılmış.",
+     "gorunen": "Gece vakti virajlı bir karayolunda araçların ışık izleri",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 4 < 7"
@@ -292193,7 +292193,7 @@
   },
   "20261230-alanyada-yilbasi-icin-814-personel-gorev-yapacak-c2500.md": {
    "surum": "t2",
-   "tarih": "2026-12-30T18:47:28+03:00",
+   "tarih": "2026-12-30T20:16:10+03:00",
    "baslik": "Alanya'da yılbaşı için 814 personel görev yapacak",
    "durum": "bekliyor",
    "metin": {},
@@ -292210,12 +292210,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Haber yılbaşı personeli görevlendirmesiyle ilgiliyken sahil güvenlik botlarını göstermek yalnızca kategori düzeyinde dolaylı bir ilişkidir.",
-     "gorunen": "Denizde seyreden Sahil Güvenlik gemisi ve botu.",
+     "puan": 5,
+     "gerekce": "Asayiş ve güvenlik tedbirleriyle ilgili olsa da, haber Alanya'daki kara/genel personeli konu alıyor; deniz polisi dolaylı kalmış.",
+     "gorunen": "Denizde seyreden sahil güvenlik gemisi ve botu",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "neden": "puan 5 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -292239,9 +292239,6 @@
     "once": {
      "url": "/images/haber-gorsel/40fc2bcbac6c6280.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Haber iki otomobilin çarpışmasını anlatırken görselde bir binek otomobil ile büyük bir tır yer almaktadır.",
      "gorunen": "Hasar almış otomobil ve tır.",
@@ -292266,23 +292263,12 @@
       "stadyum",
       "kapalı alanda konser"
      ],
-     "sorgular_en": [
-      "car accident traffic police",
-      "damaged cars highway",
-      "ambulance at crash site"
-     ],
-     "sorgular_tr": [
-      "trafik kazası",
-      "kaza yapan arabalar",
-      "jandarma trafik"
-     ],
      "tarihi_haber": false,
      "hassas": true
     },
     "reddedilen": [
      {
       "id": "f0e21a2648a34ec5",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gebdbe325c0597807a7c121c21b983a4011da8ee77317927fdd03f2d6cc5b1c5cb6656868625ad1624c165111e6ecb14a3440796194e9edf2a084824c6fc26fcc_640.jpg",
@@ -292290,7 +292276,6 @@
      },
      {
       "id": "21b382d1cdadab5a",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gabc0236e619c13d8536bb796b149e850a225f4e03dbd7ea56966b704ce014eb34457c4ef18784fc9d0826e46ce62d0a1a908819462a08dc98bce5b4d40b48288_640.jpg",
@@ -292298,7 +292283,6 @@
      },
      {
       "id": "4c924f74be7a3fbd",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gd7bbdd166158e35269f6bff353d26174bc40b9e80ef147e2006068effb5980681a08e6a4d8dccca040825aab7dd8565bf21d282d73f39a3dd91ec3bc254f88c6_640.jpg",
@@ -292306,7 +292290,6 @@
      },
      {
       "id": "3ebeecfbe6ce31c4",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ge9419f528ef3ed0594ff3e7d7996c2456f71978b490e732e6b4aa5539bf6b23c23d5dadee930d3f23f3fc9f32a01fc546d29de92df92c721dcd02f207c4988f5_640.jpg",
@@ -292314,7 +292297,6 @@
      },
      {
       "id": "0a263b70d37b3d34",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g6b92087c01f2214bab8436786b233984425f37cd14408118c6269c0490ac1a490deee62d4607952befceb22fcd505ae9638d02d4acad2575b243461393495ea3_640.jpg",
@@ -292322,7 +292304,6 @@
      },
      {
       "id": "03e2a5c6c9abbc53",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Deprem veya afet sonrası çekilmiş bir enkaz görüntüsü, trafik kazası haberiyle uyumsuz ve yanıltıcıdır.",
       "url": "https://pixabay.com/get/g366ff78eb0f98326321780f47a6225fdf65041f43254edc5e549007ea763eaa6e58ed2f87403dcde473c9e34e7464a98_640.jpg",
@@ -292330,7 +292311,6 @@
      },
      {
       "id": "112bff6c6bd9ce46",
-      "kaynak": "pixabay",
       "puan": 1,
       "gerekce": "Haberle tamamen alakasız, kurak arazide düşmüş bir uçak enkazını gösteriyor.",
       "url": "https://pixabay.com/get/g1e9b30ff41955ab479e874852368f4662384608c6d01accd575d7021d240e00dc45c016aecb998c5e45cd4e0fe98b3d2ce1870b9a876277ebc12c6127663dba8_640.jpg",
@@ -292338,7 +292318,6 @@
      },
      {
       "id": "7632325e845aac85",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Taşıyıcı tır üzerinde hasarlı araçlar var ancak genel olarak bir trafik kazasını veya olay yerini yansıtmaktan uzak.",
       "url": "https://pixabay.com/get/gd2f846044e673d6e6c575893abdaf41f0c988b838d7a490d4c2da3939304d8505888576470840dd1d9055be75e060cba84fb2ca5361c7cc6c6ce6d14a1bb5dce_640.jpg",
@@ -292346,7 +292325,6 @@
      },
      {
       "id": "26e8b6b43f672a1a",
-      "kaynak": "pixabay",
       "puan": 1,
       "gerekce": "Alanya'daki otomobil kazası haberiyle hiçbir ilgisi olmayan uçak enkazı görselidir.",
       "url": "https://pixabay.com/get/gcbd07d681705678c37cfad52aa224a2ec1cb63cfa77633fa42b45720b94aff066e82fc5c79fbba3ad12b0a010261f91f2ab949b8e1f178a163dd0f7642541619_640.jpg",
@@ -292354,7 +292332,6 @@
      },
      {
       "id": "c7ed04cc50bfd23b",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Genel bir yol ve araç manzarası sunsa da spesifik bir trafik kazasını ve haberin detaylarını yansıtmıyor.",
       "url": "https://pixabay.com/get/gcdec1a58475c5dab79ae523a801f8adde082b320ffaa24a2f49261c6f670a934ef9c9623721deebb4463035b2dd68b4181d76fbb3b3824ceee37156cd94a8797_640.jpg",
@@ -292362,7 +292339,6 @@
      },
      {
       "id": "316fac5408b39676",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Asayiş ve trafik kazası haberiyle tamamen ilgisiz deniz dalgası görselidir.",
       "url": "https://pixabay.com/get/geda97ae32582287b7b56397bc8c79fef1732f2fe21adac02a2dfd9296f66f59c727ab25b52b2d926d3d39e90228abdd845920c2b5e299c310fdd87c651a5443d_640.jpg",
@@ -292370,23 +292346,16 @@
      },
      {
       "id": "945d19f9469232f7",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Yabancı polis ve araç unsurları barındırdığı için Türkiye'deki bir asayiş haberi için uygun değildir.",
       "url": "https://pixabay.com/get/g260716720e0f9b88a56eb81e25793ec2d4410a377898ede949b435af9d313a2562a7824e55e69906f5c961a8f87f7f73_640.jpg",
       "neden": "puan 3 < 7"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "91470470f78b97a2",
      "yerel_url": "/images/haber-gorsel/91470470f78b97a2.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Kaza yapmış otomobil somut olarak görünüyor, okuru yanıltmıyor ancak yerel detay içermiyor.",
      "gorunen": "Otoyol kenarında ön kısmı ağır hasar almış beyaz otomobil",
@@ -292428,17 +292397,49 @@
     "görsel değişiyor",
     "ölüm/suç/intihar/çocuk haberi"
    ]
+  },
+  "20261230-antalyada-yilbasi-otel-fiyatlari-70-bin-ile-120-bin-lira-ae257.md": {
+   "surum": "t2",
+   "tarih": "2026-12-30T20:16:10+03:00",
+   "baslik": "Antalya'da yılbaşı otel fiyatları 70 bin ile 120 bin lira arasında değişiyor",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/1c6819dd6ad52ad9.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Görsel Antalya'daki turizm ve otel konseptini çok iyi yansıtıyor, haberi başarıyla destekliyor.",
+     "gorunen": "Palmiyelerle çevrili bir tatil oteli ve yüzme havuzunun akşam vakti genel görünümü",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Palmiyelerle çevrili bir tatil oteli ve yüzme havuzunun akşam vakti genel görünümü"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-30T18:50:04+03:00",
-  "islenen": 2463,
-  "toplu_grup": 459,
+  "guncelleme": "2026-12-30T20:19:09+03:00",
+  "islenen": 2464,
+  "toplu_grup": 460,
   "tek_tek_grup": 2002,
   "degisiklik_yok": 2,
   "gorsel_yenilenen": 857,
   "yayindan_kaldirilacak": 1066,
-  "gorsel_korunan": 538,
+  "gorsel_korunan": 539,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
   "bekleyen": 2,
