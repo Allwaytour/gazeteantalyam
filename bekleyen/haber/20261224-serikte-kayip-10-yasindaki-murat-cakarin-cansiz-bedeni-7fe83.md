@@ -42,7 +42,7 @@ kaynak_url: http://12punto.com.tr/gundem/antalyada-12-gundur-kayip-olan-10-yasin
 bekleme:
   ilk: '2026-12-24T17:33:42+03:00'
   deneme: 2
-  sonraki: '2026-12-30T10:31:50+03:00'
+  sonraki: '2026-12-30T11:31:54+03:00'
   brief:
     ana_konu: Serik'te dereye düşen çocuğun cansız bedenine ulaşıldı
     olmasi_gereken:
