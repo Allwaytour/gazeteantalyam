@@ -42,7 +42,7 @@ kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/alanyada-esin
 bekleme:
   ilk: '2026-12-25T12:39:09+03:00'
   deneme: 0
-  sonraki: '2026-12-31T02:07:43+03:00'
+  sonraki: '2026-12-31T03:03:35+03:00'
   brief:
     ana_konu: Alanya'da jandarma ve itfaiye ekiplerinin evde mahsur kalanları kurtarma çalışması
     olmasi_gereken:
