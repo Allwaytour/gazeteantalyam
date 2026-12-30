@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-20T16:00:52+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-20T16:31:03+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -6900,153 +6885,30 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-30T19:29:24+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 2,
+   "gorsel_yok": 1,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [
+    {
+     "baslik": "Antalya'da 67 yıl 6 ay hapis cezasıyla aranan hükümlü tutuklandı",
+     "kaynak": "www.iha.com.tr",
+     "url": "https://www.iha.com.tr/antalya-haberleri/antalyada-32-ayri-dosyadan-67-yil-6-ay-hapis-cezasiyla-aranan-hukumlu-yakalandi-1000024076"
+    }
+   ],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 10
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-29T16:17:42+03:00",
-   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
-   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T16:17:42+03:00",
-   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
-   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T16:17:42+03:00",
-   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
-   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T16:17:42+03:00",
-   "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
-   "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T16:17:42+03:00",
-   "baslik": "Alanya Seyir Terası'nda baltayla ağaç dalı kesen kişiye tepki",
-   "dosya": "20261225-alanya-seyir-terasinda-baltayla-agac-dali-kesen-kisiye-tepki-1f35f.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T16:45:30+03:00",
-   "baslik": "Alanya turizm tanıtımında veri odaklı stratejiye geçiyor",
-   "kaynak": "Turizm Gazetesi",
-   "kaynak_url": "https://www.turizmgazetesi.com/haber/alanya-turizm-tanitiminda-strateji-degistiriyor-hedef-olculebilir-sonuclar/96470",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261229-alanya-turizm-tanitiminda-veri-odakli-stratejiye-geciyor-61148.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "c9815f05c6d329e2",
-    "puan": 10,
-    "gerekce": "Haberde adı geçen Alanya'nın simge mekânını ve sahil dokusunu doğrudan ve doğru şekilde gösteriyor.",
-    "gorunen": "Alanya Kalesi ve yarımadasının havadan genel görünümü, Akdeniz kıyısı",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-29T16:47:54+03:00",
-   "baslik": "Shark Guitars, Antalya üretimi gitarlarını satışa sundu",
-   "kaynak": "N24",
-   "kaynak_url": "https://n24.com.tr/sektorel/shark-guitars-antalya-uretimi-elektro-gitarlarini-satisa-sundu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261229-shark-guitars-antalya-uretimi-gitarlarini-satisa-sundu-8c005.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "64d1ad424f40a266",
-    "puan": 8,
-    "gerekce": "Mağazada sergilenen elektro gitarları net şekilde gösteriyor, haberin perakende satış bağlamına uygun.",
-    "gorunen": "Müzik mağazasında sergilenen siyah-beyaz elektro gitarlar",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-29T16:49:05+03:00",
-   "baslik": "Antalya'da polis sosyal tesislerinin yılbaşı menü fiyatları açıklandı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/antalya/antalyada-polis-sosyal-tesislerinde-yilbasi-menusu-aciklandi/392503",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin:  \n\n → \n\n"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261229-antalyada-polis-sosyal-tesislerinin-yilbasi-menu-fiyatlari-9dda7.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): görüntü puanlaması yapılamadı: RuntimeError"
-   }
-  },
-  {
-   "tarih": "2026-12-29T16:50:29+03:00",
-   "baslik": "Antalya'da genç futbolcular için yetenek seçmeleri düzenlenecek",
-   "kaynak": "Mersin Haber",
-   "kaynak_url": "https://www.mersinhaber.com/haber-antalya-kunduda-9-17-yas-arasi-genc-futbolcular-secmelere-katilacak/882170",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261229-antalyada-genc-futbolcular-icin-yetenek-secmeleri-27a07.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-29T16:50:47+03:00",
-   "baslik": "Konyaaltı Belediye Başkanı Kotan sendika temsilcileriyle bir araya geldi",
-   "dosya": "20261224-konyaalti-belediye-baskani-kotan-sendika-temsilcileriyle-bir-4ee4f.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-29T16:50:47+03:00",
    "baslik": "Manavgat Yeni Yıl Pazarı Cumhuriyet Meydanı'na taşınıyor",
@@ -11211,6 +11073,139 @@
    "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
    "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
    "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T19:29:46+03:00",
+   "baslik": "Antalya'da 67 yıl 6 ay hapis cezasıyla aranan hükümlü tutuklandı",
+   "kaynak": "www.iha.com.tr",
+   "kaynak_url": "https://www.iha.com.tr/antalya-haberleri/antalyada-32-ayri-dosyadan-67-yil-6-ay-hapis-cezasiyla-aranan-hukumlu-yakalandi-1000024076",
+   "ajans_kaynakli": true,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261230-antalyada-67-yil-6-ay-hapis-cezasiyla-aranan-hukumlu-5a8b4.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-30T19:31:20+03:00",
+   "baslik": "Antalya'da yılbaşı otel fiyatları 70 bin ile 120 bin lira arasında değişiyor",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/antalyada-yilbasi-dolulugu-zirvede-3-gunluk-tatil-120-bin-tl",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261230-antalyada-yilbasi-otel-fiyatlari-70-bin-ile-120-bin-lira-ae257.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "1c6819dd6ad52ad9",
+    "puan": 8,
+    "gerekce": "Lüks otel ve tatil köyü kriterini karşılıyor, Antalya'daki otel fiyatları haberi için uygun.",
+    "gorunen": "Palmiyelerle çevrili lüks bir otel ve havuz",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-30T19:31:36+03:00",
+   "baslik": "Kepez'de iş yerinden 12 milyon 400 bin TL'lik makine çalan 2 şüpheli tutuklandı",
+   "kaynak": "Son Dakika",
+   "kaynak_url": "https://www.sondakika.com/3-sayfa/haber-antalya-kepez-de-12-milyon-400-bin-tl-lik-makineyi-20576674/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik",
+     "kaynak karşılaştırması: rakam"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261230-kepezde-is-yerinden-12-milyon-400-bin-tllik-makine-calan-2-bf615.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-30T19:32:02+03:00",
+   "baslik": "Antalya'da uyuşturucu operasyonunda 10 kişi tutuklandı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-yilbasi-oncesi-uyusturucu-operasyonunda-10-supheli-tutuklandi-119566986",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "sayı ile birimi kaynakta birlikte bulunamadı"
+    ],
+    "degisiklikler": [
+     "metin: hakimlikçe → hâkimlikçe"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261230-antalyada-uyusturucu-operasyonunda-10-kisi-tutuklandi-ecae5.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-30T19:32:09+03:00",
+   "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
+   "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T19:32:09+03:00",
+   "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
+   "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T19:32:09+03:00",
+   "baslik": "Alanya Seyir Terası'nda baltayla ağaç dalı kesen kişiye tepki",
+   "dosya": "20261225-alanya-seyir-terasinda-baltayla-agac-dali-kesen-kisiye-tepki-1f35f.md",
+   "deneme": 3,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "iptal"
+  },
+  {
+   "tarih": "2026-12-30T19:32:09+03:00",
+   "baslik": "Alanya Ülkü Ocakları'nda Yeşilay heyeti ağırlandı",
+   "dosya": "20261225-alanya-ulku-ocaklarinda-yesilay-heyeti-agirlandi-7aab6.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T19:32:09+03:00",
+   "baslik": "Alanya Üniversitesi YÖK raporuna göre uluslararası değişimde birinci",
+   "dosya": "20261225-alanya-universitesi-yok-raporuna-gore-uluslararasi-degisimde-1359d.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T19:32:09+03:00",
+   "baslik": "Alanya'da Anavatan Partisi teşkilatı topluca istifa etti",
+   "dosya": "20261225-alanyada-anavatan-partisi-teskilati-topluca-istifa-etti-71644.md",
+   "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
