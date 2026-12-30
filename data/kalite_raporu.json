@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-20T21:31:17+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 4
-  },
-  {
    "tarih": "2026-12-20T22:01:20+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6906,163 +6893,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-31T01:49:18+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 1,
+   "karantina": 2,
+   "gorsel_yok": 4,
+   "iptal": 0,
+   "kaynak": {
+    "commons": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 10.0,
+   "islenen": 12
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-29T22:18:33+03:00",
-   "baslik": "Manavgat Yeni Yıl Pazarı Cumhuriyet Meydanı'na taşınıyor",
-   "dosya": "20261224-manavgat-yeni-yil-pazari-cumhuriyet-meydanina-tasiniyor-eb7db.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T22:18:33+03:00",
-   "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
-   "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T22:45:59+03:00",
-   "baslik": "Hilmi Er'den yeni yıl mesajı: Mücadelemiz devam edecek",
-   "kaynak": "www.alanyagazetesi.com.tr",
-   "kaynak_url": "https://www.alanyagazetesi.com.tr/iyi-parti-alanya-ilce-baskani-hilmi-er-mucadelemiz-devam-edecek-4603",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: tarih"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261229-hilmi-erden-yeni-yil-mesaji-mucadelemiz-devam-edecek-2df3e.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-29T22:46:13+03:00",
-   "baslik": "Alanya'da AK Parti ilçe danışma meclisi toplantısı yapıldı",
-   "kaynak": "www.alanyagazetesi.com.tr",
-   "kaynak_url": "https://www.alanyagazetesi.com.tr/alanya-da-2026-yilinin-son-ilce-danisma-meclisi-toplantisi-yapildi-4602",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: İlçe → ilçe",
-     "baslik: Danışma → danışma",
-     "baslik: Meclisi → meclisi",
-     "baslik: Toplantısı → toplantısı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261229-alanyada-ak-parti-ilce-danisma-meclisi-toplantisi-yapildi-3a05e.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-29T22:46:46+03:00",
-   "baslik": "Alacabel tüneli yarın açılıyor: Antalya-Konya yolu kısalacak",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/ic-anadoluyu-akdenize-baglayan-alacabel-tuneli-yarin-aciliyor-tunelin-hizmete-girmesiyle-119566015",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: rakam",
-     "doğrudan alıntı kaynakta bulunamadı",
-     "kaynakta bulunmayan sayı"
-    ],
-    "degisiklikler": [
-     "baslik: Tüneli → tüneli"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261229-alacabel-tuneli-yarin-aciliyor-antalya-konya-yolu-kisalacak-a3d78.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-29T22:47:11+03:00",
-   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
-   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T22:47:11+03:00",
-   "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
-   "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T22:47:11+03:00",
-   "baslik": "Sevgi Evi'ndeki çocuğun yardım çığlığı görüntüsünü paylaşan komşu konuştu",
-   "dosya": "20261224-sevgi-evindeki-cocugun-yardim-cigligi-goruntusunu-paylasan-a0a1c.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T22:47:11+03:00",
-   "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
-   "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T22:47:11+03:00",
-   "baslik": "Alanya Seyir Terası'nda baltayla ağaç dalı kesen kişiye tepki",
-   "dosya": "20261225-alanya-seyir-terasinda-baltayla-agac-dali-kesen-kisiye-tepki-1f35f.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T22:47:11+03:00",
-   "baslik": "Alanya Ülkü Ocakları'nda Yeşilay heyeti ağırlandı",
-   "dosya": "20261225-alanya-ulku-ocaklarinda-yesilay-heyeti-agirlandi-7aab6.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T23:15:40+03:00",
-   "baslik": "Antalya dahil 6 ilde kaçak emtia soruşturmasında 9 kişi tutuklandı",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/asayis/antalya-dahil-6-ilde-dev-operasyon-8-doktor-tutuklandi/392524",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: baslik"
-    ],
-    "degisiklikler": [
-     "baslik: Dahil → dahil",
-     "baslik: İlde → ilde",
-     "baslik: Kaçak → kaçak",
-     "baslik: Emtia → emtia",
-     "baslik: Soruşturmasında → soruşturmasında",
-     "baslik: Kişi → kişi",
-     "baslik: Tutuklandı → tutuklandı"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261229-antalya-dahil-6-ilde-kacak-emtia-sorusturmasinda-9-kisi-dec0b.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-12-29T23:15:54+03:00",
    "baslik": "Bahçeli'den Doğu Akdeniz mesajı: Türkiye'yi Antalya Körfezi'ne sıkıştırmak istiyorlar",
@@ -11184,6 +11032,178 @@
    "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
    "deneme": 3,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T01:49:47+03:00",
+   "baslik": "Alanya'da Karadenizliler Derneği, ALTSO yönetimini ağırladı",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/alkarder-altso-yonetimiyle-karadeniz-sofrasinda-bulustu",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik:  → ,",
+     "metin: AlTSO → ALTSO"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261231-alanyada-karadenizliler-dernegi-altso-yonetimini-agirladi-731ef.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)"
+   }
+  },
+  {
+   "tarih": "2026-12-31T01:49:53+03:00",
+   "baslik": "Kaş'ta 30 Aralık'ta planlı elektrik kesintisi yapılacak",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyada-elektrik-kesintisi-nerede-ne-zaman-31-aralik",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: tarih",
+     "yeni özel ad"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261230-kasta-30-aralikta-planli-elektrik-kesintisi-yapilacak-c7e26.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-31T01:50:00+03:00",
+   "baslik": "Antalya 12. Asliye Hukuk Mahkemesi Sinan Yıldız için tebligat ilanı yayımladı",
+   "kaynak": "Hürriyet",
+   "kaynak_url": "https://www.hurriyet.com.tr/resmi-ilanlar/antalya-12-asliye-hukuk-mahkemesi-43432109",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261230-antalya-12-asliye-hukuk-mahkemesi-sinan-yildiz-icin-tebligat-f00c4.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-31T01:50:14+03:00",
+   "baslik": "Antalya'da 95 yıllık helvacı dükkanı 4'üncü kuşakla devam ediyor",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-helvaci-dukkani-95inci-yilina-giriyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik",
+     "kaynak karşılaştırması: rakam",
+     "sayı ile birimi kaynakta birlikte bulunamadı"
+    ],
+    "degisiklikler": [
+     "etiket: helvacı dükkanı → Helvacı dükkanı"
+    ],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261230-antalyada-95-yillik-helvaci-dukkani-4uncu-kusakla-devam-15d7e.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-31T01:50:21+03:00",
+   "baslik": "Kaş Çamlıova'da planlanan mermer ocağı projesine tepki",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/kasta-mermer-ocagi-tepkisi-yuzyillarin-mirasi-feda-edilemez",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261230-kas-camliovada-planlanan-mermer-ocagi-projesine-tepki-7b2a0.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-31T01:50:42+03:00",
+   "baslik": "Alanya'da sportif turizm faaliyetleri için denetim kararları alındı",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/alanyada-sportif-turizm-toplantisi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261230-alanyada-sportif-turizm-faaliyetleri-icin-denetim-kararlari-77179.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-31T01:50:57+03:00",
+   "baslik": "Alanya'da evsiz vatandaşlar için kış dönemi barınma çalışması başlatıldı",
+   "dosya": "20261225-alanyada-evsiz-vatandaslar-icin-kis-donemi-barinma-calismasi-527b9.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T01:50:57+03:00",
+   "baslik": "Alanya'da evsizler kış aylarında güvenli konaklama alanlarına yerleştirilecek",
+   "dosya": "20261225-alanyada-evsizler-kis-aylarinda-guvenli-konaklama-alanlarina-3a8f7.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T01:50:57+03:00",
+   "baslik": "Alanya'da öğrenciler arasında solunum yolu hastalıkları endişesi",
+   "dosya": "20261225-alanyada-ogrenciler-arasinda-solunum-yolu-hastaliklari-5aa2d.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T01:50:57+03:00",
+   "baslik": "Antalya'da 12 otobüs hattının güzergahı 27 Aralık'ta değişiyor",
+   "dosya": "20261225-antalyada-12-otobus-hattinin-guzergahi-27-aralikta-degisiyor-d8db1.md",
+   "deneme": 1,
+   "sonuc": "seçildi (10/10, commons)",
+   "durum": "yayinlandi"
+  },
+  {
+   "tarih": "2026-12-31T01:50:57+03:00",
+   "baslik": "Antalya'da 29 yıl insülin kullanan hasta pankreas nakliyle sağlığına kavuştu",
+   "dosya": "20261225-antalyada-29-yil-insulin-kullanan-hasta-pankreas-nakliyle-eca3b.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T01:50:57+03:00",
+   "baslik": "Antalya'da bir bayiden engelli bireyler için askıda bilet uygulaması",
+   "dosya": "20261225-antalyada-bir-bayiden-engelli-bireyler-icin-askida-bilet-21af6.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "durum": "hata; 45 dakika sonra yeniden"
   }
  ]

@@ -2,8 +2,6 @@
 title: Antalya'da 12 otobüs hattının güzergahı 27 Aralık'ta değişiyor
 date: '2026-12-25T21:35:00+03:00'
 ozet: Toplu ulaşımda yapılan yeni düzenlemeyle 12 hatta bazı duraklar iptal edildi, dönüş ve bekleme noktaları değiştirildi.
-gorsel: /images/kategori/yasam.png
-gorsel_kredi: ''
 kategoriler:
 - Yaşam
 ilceler: []
@@ -12,24 +10,32 @@ gorsel_sinif: otobus
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1-haber3
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Antalya'da Yener Ulusoy Bulvarı'nda seyir halindeki halk otobüsleri ve durakta bekleyen yolcular.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 10/10: Haberin konusu olan Antalya''daki otobüs hattı düzenlemesini birebir yansıtan, yerel ulaşımı gösteren güncel ve doğru bir görsel.'
+  surum: b2
   konu_imza: 6a9f958eafc3
-  gorsel_url: /images/kategori/yasam.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/309b9ab83897bc3a.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 10
+    esik: 7
+    gerekce: Haberin konusu olan Antalya'daki otobüs hattı düzenlemesini birebir yansıtan, yerel ulaşımı gösteren güncel ve doğru bir görsel.
+    tarih: '2026-12-31T01:51:50+03:00'
+  hat: b2
+  arama_surum: antalya-4
+  durum: onaylandi
   kurum: k6
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -37,31 +43,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/antalyada-12-otobus-hattinda-guzergah-degisti
-bekleme:
-  ilk: '2026-12-25T22:05:54+03:00'
-  deneme: 0
-  sonraki: '2026-12-30T20:34:48+03:00'
-  brief:
-    ana_konu: Antalya'da 12 otobüs hattının güzergahı değiştirildi
-    olmasi_gereken:
-    - şehir içi otobüs
-    - durak
-    varliklar:
-    - ad: Antalya
-      tur: mekan
-    kacinilacaklar:
-    - taksi
-    - metro
-    sorgular_en:
-    - city bus street
-    - public bus transportation
-    sorgular_tr:
-    - halk otobüsü
-    - antalya ulaşım
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): görüntü puanlaması yapılamadı: RuntimeError'
-  kaynak_ts: 1798223700
+gorsel: /images/haber-gorsel/309b9ab83897bc3a.jpg
+gorsel_kredi: ''
+gorsel_konum: 40% 60%
 ---
 Antalya'da toplu ulaşımı kullanan yolcuları ilgilendiren yeni güzergah düzenlemesi yapıldı. Kent genelinde sefer düzenleyen halk otobüslerinden 12 hattın bazı durak ve güzergah noktaları iptal edildi, bazı hatlarda ise dönüş ve bekleme noktaları değiştirildi.
 
