@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-20T13:30:36+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 10.0,
-   "islenen": 1
-  },
-  {
    "tarih": "2026-12-20T13:40:26+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6909,118 +6894,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-30T16:47:41+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 2,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 10
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-29T14:19:47+03:00",
-   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
-   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T14:19:47+03:00",
-   "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
-   "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T14:46:37+03:00",
-   "baslik": "Alanya Üniversitesi öğrencileri Dim Çayı'nda su kalitesi ölçümü yaptı",
-   "kaynak": "Alanya Türk",
-   "kaynak_url": "https://www.alanyaturk.com/alanya-universitesi-ogrencileri-su-kaynaklarini-inceledi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: baslik"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261229-alanya-universitesi-ogrencileri-dim-cayinda-su-kalitesi-e70b9.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-29T14:47:01+03:00",
-   "baslik": "Antalya Körfezi'nde fırtına bekleniyor",
-   "kaynak": "Son Dakika",
-   "kaynak_url": "https://www.sondakika.com/antalya/haber-antalya-korfezi-nde-29-aralik-aksami-75-kilometre-20572345/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261229-antalya-korfezinde-firtina-bekleniyor-9ec1a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "10f6f4464c2076a3",
-    "puan": 8,
-    "gerekce": "Fırtına ve dalgalı deniz uyarıları için oldukça etkileyici ve uygun bir görsel.",
-    "gorunen": "Fırtınalı havada dalgaların dövdüğü deniz feneri ve kıyı.",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-29T14:47:48+03:00",
-   "baslik": "Konyaaltı Belediye Başkanı Kotan sendika temsilcileriyle bir araya geldi",
-   "dosya": "20261224-konyaalti-belediye-baskani-kotan-sendika-temsilcileriyle-bir-4ee4f.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T14:47:48+03:00",
-   "baslik": "Manavgat Yeni Yıl Pazarı Cumhuriyet Meydanı'na taşınıyor",
-   "dosya": "20261224-manavgat-yeni-yil-pazari-cumhuriyet-meydanina-tasiniyor-eb7db.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T14:47:48+03:00",
-   "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
-   "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T14:47:48+03:00",
-   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
-   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T14:47:48+03:00",
-   "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
-   "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-29T14:47:48+03:00",
-   "baslik": "Sevgi Evi'ndeki çocuğun yardım çığlığı görüntüsünü paylaşan komşu konuştu",
-   "dosya": "20261224-sevgi-evindeki-cocugun-yardim-cigligi-goruntusunu-paylasan-a0a1c.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-29T15:12:39+03:00",
    "baslik": "Antalya'da Altıntaş için 12 metrelik yapay dere inşa edilecek",
@@ -11277,6 +11168,147 @@
    "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
    "deneme": 2,
    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T16:48:05+03:00",
+   "baslik": "Yeni Parti Alanya İlçe Teşkilatı 2026'nın son toplantısını yaptı",
+   "kaynak": "Alanya Gazetesi",
+   "kaynak_url": "https://www.alanyagazetesi.com.tr/yeni-parti-alanya-dan-2027-mesaji-daha-guclu-ve-kararli-giriyoruz-4613",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik",
+     "kaynak karşılaştırması: tarih"
+    ],
+    "degisiklikler": [
+     "etiket: Yeni Parti Alanya Ilce Teşkilatı → Yeni Parti Alanya İlçe Teşkilatı"
+    ],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Yeni Parti Alanya İlçe Teşkilatı 2026'nın Son Toplantısını Yaptı → Yeni Parti Alanya İlçe Teşkilatı 2026'nın son toplantısını yaptı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261230-yeni-parti-alanya-ilce-teskilati-2026nin-son-toplantisini-caaca.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-30T16:48:53+03:00",
+   "baslik": "Alanya'da iki otomobil çarpıştı: 8 yaralı",
+   "kaynak": "Saray Medya",
+   "kaynak_url": "https://www.saraymedya.com/haber/alanya-da-8-yarali-surucu-alkollu-ve-ehliyetsiz-cikti_339922/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261230-alanyada-iki-otomobil-carpisti-8-yarali-0cb43.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "40fc2bcbac6c6280",
+    "puan": 7,
+    "gerekce": "Gerçek bir trafik kazası ve hasarlı araçları net şekilde gösteriyor, haberi doğrudan destekliyor.",
+    "gorunen": "Ön kısımlarından ağır hasar almış çarpışmış iki araç",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-30T16:49:59+03:00",
+   "baslik": "Alanya'da yılbaşı güvenliği için 700'e yakın personel görev yapacak",
+   "kaynak": "Alanya Gazetesi",
+   "kaynak_url": "https://www.alanyagazetesi.com.tr/alanya-yeni-yila-hazir-kaymakam-ozturk-sahadaki-ekip-sayisini-acikladi-4612",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik",
+     "kaynakta bulunmayan sayı",
+     "yeni özel ad"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261230-alanyada-yilbasi-guvenligi-icin-700e-yakin-personel-gorev-8919c.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-30T16:50:21+03:00",
+   "baslik": "Alanya'da yılbaşı için 814 personel görev yapacak",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/alanya-tum-birimleriyle-yilbasina-hazir",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20261230-alanyada-yilbasi-icin-814-personel-gorev-yapacak-c2500.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "354bc1bde6b48611",
+    "puan": 7,
+    "gerekce": "Alanya'daki sahil güvenlik tedbirlerini ve deniz denetimlerini doğrudan destekler niteliktedir.",
+    "gorunen": "Denizde seyreden sahil güvenlik gemisi ve botu",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2026-12-30T16:52:16+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T16:52:16+03:00",
+   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
+   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T16:52:16+03:00",
+   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
+   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T16:52:16+03:00",
+   "baslik": "Manavgat Yeni Yıl Pazarı Cumhuriyet Meydanı'na taşınıyor",
+   "dosya": "20261224-manavgat-yeni-yil-pazari-cumhuriyet-meydanina-tasiniyor-eb7db.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T16:52:16+03:00",
+   "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
+   "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-30T16:52:16+03:00",
+   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
+   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
  ]
