@@ -286339,7 +286339,7 @@
   },
   "20261224-antalyada-taksi-esnafi-icin-hasilat-esasli-vergi-sistemi-84037.md": {
    "surum": "t2",
-   "tarih": "2026-12-30T10:46:46+03:00",
+   "tarih": "2026-12-30T13:16:53+03:00",
    "baslik": "Antalya'da taksi esnafı için hasılat esaslı vergi sistemi masaya yatırıldı",
    "durum": "bekliyor",
    "metin": {},
@@ -286356,17 +286356,17 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Görsel toplantıyı simgeleyen genel bir ofis ortamıdır, ancak taksi esnafı veya vergi sistemiyle somut bir bağı yoktur.",
-     "gorunen": "Toplantı masası üzerinde düzenlenmiş kağıtlar, kalemler ve arkada ofis sandalyeleri.",
+     "puan": 7,
+     "gerekce": "Vergi sistemi ve oda görüşmelerini temsil eden bir toplantı masası ortamını başarılı şekilde yansıtıyor.",
+     "gorunen": "Toplantı masası üzerinde bloknotlar, kalemler ve arkada siyah sandalyeler.",
      "ihlaller": [],
-     "taninir_yuz": false,
-     "neden": "puan 5 < 7"
-    }
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Toplantı masası üzerinde bloknotlar, kalemler ve arkada siyah sandalyeler."
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "toplu",
    "grup_nedeni": []
   },
   "20261226-uluslararasi-antalya-ultra-maratonu-basladi-8e809.md": {
@@ -290535,7 +290535,7 @@
   },
   "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
    "surum": "t2",
-   "tarih": "2026-12-30T10:46:46+03:00",
+   "tarih": "2026-12-30T13:16:53+03:00",
    "baslik": "Antalya'da otobüs kazası: 10 ölü",
    "durum": "bekliyor",
    "metin": {},
@@ -290552,12 +290552,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Görsel, Antalya'daki otobüs kazasını değil, genel bir gece yolu uzun pozlama stok fotoğrafını göstermektedir; dolaylı olarak ilişkilidir.",
-     "gorunen": "Gece vakti virajlı yolda seyreden araçların far ışıklarıyla oluşturduğu uzun pozlama görüntüsü.",
+     "puan": 3,
+     "gerekce": "Ölümlü otobüs kazası haberi için genel bir yol görseli kullanılmış; kaza veya otobüs yer almadığı için yetersiz.",
+     "gorunen": "Gece vakti virajlı ve aydınlatılmış bir karayolunda uzun pozlama araç ışıkları.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "neden": "puan 3 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -291507,20 +291507,340 @@
    "degisiklik_var": true,
    "grup": "toplu",
    "grup_nedeni": []
+  },
+  "20261230-ticaret-bakanligi-245-personel-alacak-ve-antalyaya-kontenjan-2433a.md": {
+   "surum": "t2",
+   "tarih": "2026-12-30T13:16:51+03:00",
+   "baslik": "Ticaret Bakanlığı 245 personel alacak ve Antalya'ya kontenjan ayırdı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/7a4bad60d922890a.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Görsel başvuru sürecini simgeliyor ancak doğrudan bakanlık alımını veya Antalya'yı göstermiyor. Kategori düzeyinde ilişki nedeniyle puan sınırı uygulandı.",
+     "gorunen": "Üzerinde 'Apply now' yazan yeşil tuşun bulunduğu beyaz bilgisayar klavyesi.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 6 < 7"
+    },
+    "brief": {
+     "ana_konu": "Ticaret Bakanlığı'nın Antalya'da görevlendirmek üzere personel alacağı ilanı.",
+     "olmasi_gereken": [
+      "resmi evrak",
+      "başvuru formu",
+      "ofis ortamı",
+      "bilgisayar"
+     ],
+     "varliklar": [
+      {
+       "ad": "Ticaret Bakanlığı",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Antalya",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "mülakat masası",
+      "sınav salonu"
+     ],
+     "sorgular_en": [
+      "job application form desk",
+      "government office desk computer"
+     ],
+     "sorgular_tr": [
+      "Ticaret Bakanlığı",
+      "iş başvurusu evrak"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "dcc65e63c692e6bb",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gcd1d8daa7d98d46acdfc574cdadef58fac7288e3c9fdb5476020cd6716b2c68a3f5fc3d7af8beda46b2fef799e58f48c_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261212-antalyada-icisleri-bakanligi-pe)"
+     },
+     {
+      "id": "fe52796c1a81b5e9",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ga5962487caaaaf41d5c241b376c67b10fef51ff2d07cc56ea3b23c6f9c5f977229d05b4a7d98ba4b6e50445113e4ffd71f39fdcc9bb44e634a815fd47aca0bb9_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261121-menderes-turelden-umit-ozlale-h)"
+     },
+     {
+      "id": "9f0424243ae38b8b",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ga6f902b17defa9ba5619bb99a7e9d1689e98d6c271aff348dc05d43546ebe7ee10329968a0ce90021fb7255a7c2273eb0ddd4e8c34a3e0e744c3761626590324_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261106-emeklilik-dilekcesi-verecekler-)"
+     },
+     {
+      "id": "1adfec04cf86aaa9",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g699d1399bf8cb12b6c3ecf69ec8c973bfac1d4258cad908195bc86e5a3a90ae16507cc4a09142cfd8bf92cbb9eded61902b60e0df9f6e2e96d5ae91c8bc2007f_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261218-osym-destek-personeli-atama-ter)"
+     },
+     {
+      "id": "bbc33c9fb7e901b0",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g94ade6271859893f11089e3ad0b9b229f0490a9d19051ce956cfe6dd18d6df1186450c88c331e24329f7ade2c36af3b2a6e550d327f2a574dca966af276e58d4_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261111-alanyada-kaybolan-17-yasindaki-)"
+     },
+     {
+      "id": "99a1e8fe813feacf",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g52434614369068bd03369ad7ab070f804775aa2062f7285b54a5fa3875eea89df002fd13ecbec45c6ce8fe2e9cf51ab5_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261206-e-okul-sisteminde-not-silme-yet)"
+     },
+     {
+      "id": "5dfa990f7b47b49a",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g8c6301dbbfcae9ac9805fe67cd692a7b987f724e30246137e63c4aea04333b710ec226e67f647b128968e9646be87bac9bf0a15cd606f2d3ab76fc054ec2e0f5_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261203-alanya-icin-engelsiz-savunma-sa)"
+     },
+     {
+      "id": "09ea5692ad13588f",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g378f3bcf5d97ed0ebd340a602c0a4a49a751c48441e33828027ec84335489c071bde27cc4cff15e6a1a4c728e9435778_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261119-antalyada-genc-girisimciler-ikl)"
+     },
+     {
+      "id": "c7dc8464ca0b1dce",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Daktilo güncel personel alımı haberi için eski kalıyor, ancak başvuru temasını yansıtıyor.",
+      "url": "https://pixabay.com/get/gba1972d0cf06838d50f1f7f64a70ac2f671935790e9c6c974ae693f8259e8ea368ccac7540bde894ecb6f59174b819bef06c907c5f2a2e816cd2daf65696734a_640.jpg",
+      "neden": "puan 4 < 7; güncel haberde eski/arşiv fotoğrafı"
+     },
+     {
+      "id": "4314af5c6c447fb7",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Genel teknoloji ve ofis ortamını yansıtıyor ancak doğrudan başvuru vurgusu eksik.",
+      "url": "https://pixabay.com/get/g6138670cf169f0b96ae7598899efc509f7b764d277497d9bf0ef3714eb66d652cd9cb9395bec05a6f3051efc45249a59e835b7bf17de5b888f9489d06198ca8f_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "434835f7d5eae16c",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Başvuru evrakını gösteriyor ancak yabancı dilde özgeçmiş belgesi içeriyor.",
+      "url": "https://pixabay.com/get/gf9712f5c89ce7de80161378e7266abb738b891087e30c5dbe3aac4f655173085209688f1602a1b76723b20edd52bacee59b2e35de874ffbc56817737c0da26eb_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "35ea650f7417244a",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Çok steril ve genel bir masa konsepti, haberle doğrudan bağı zayıf.",
+      "url": "https://pixabay.com/get/g53226ed89b668e1cd120c3eda7256f152a62526d4c0623340123a5ee3021298414919271132d4e203a5c3a0c76092ae873404d2223f195be39a348d863cfc47b_640.jpg",
+      "neden": "puan 5 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Ticaret Bakanlığı': 3 dosya izin filtresinde elendi",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "ec5881ec410f8952",
+     "yerel_url": "/images/haber-gorsel/ec5881ec410f8952.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Ofis ortamı ve başvuru hazırlığı için uygun bir çalışma masası sunuyor.",
+     "gorunen": "Ahşap masada dizüstü bilgisayar, boş defter ve tükenmez kalem",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/ge268e40782263f62232dcf421fa9e24d56b937c28bc5b8ea5797fed8a211a947a84e02b0c91dd98be7f64276ec87688d_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/ec5881ec410f8952.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Ahşap masada dizüstü bilgisayar, boş defter ve tükenmez kalem",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Ofis ortamı ve başvuru hazırlığı için uygun bir çalışma masası sunuyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "d6a2de78ab6f",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Ofis ortamı ve başvuru hazırlığı için uygun bir çalışma masası sunuyor.",
+      "tarih": "2026-12-30T13:17:08+03:00"
+     },
+     "kimlik": "ec5881ec410f8952",
+     "phash": "916d389d47f06c55",
+     "konum": "50% 50%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
+  },
+  "20261230-sahte-icki-korluk-ve-olume-yol-acabilir-8155a.md": {
+   "surum": "t2",
+   "tarih": "2026-12-30T13:16:51+03:00",
+   "baslik": "Sahte içki körlük ve ölüme yol açabilir",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": true,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/4be2d2a9dbd20379.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Sahte içki uyarısı haberine uygun olarak alkollü içki temasını net şekilde yansıtıyor, okuru yanıltmıyor.",
+     "gorunen": "İki kadeh alkollü içki ve yanında 'Capt'n Jack' yazılı şişe.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "İki kadeh alkollü içki ve yanında 'Capt'n Jack' yazılı şişe."
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "ölüm/suç/intihar/çocuk haberi"
+   ]
+  },
+  "20261230-elektrik-tuketim-sinirinda-bolgesel-iklim-talebi-8255f.md": {
+   "surum": "t2",
+   "tarih": "2026-12-30T13:16:52+03:00",
+   "baslik": "Elektrik tüketim sınırında bölgesel iklim talebi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/5fb4e3a49cd23b60.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Elektrik tüketimi ve model talebini somut nesnelerle destekliyor ancak doğrudan bölgesel iklim modelini göstermiyor.",
+     "gorunen": "Sarı duvar üzerinde elektrik sayaç ekranı ve renkli prizlere takılı fişler.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Sarı duvar üzerinde elektrik sayaç ekranı ve renkli prizlere takılı fişler."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261230-antalyada-95-yillik-helva-gelenegini-ogretmenligi-birakarak-8d8b5.md": {
+   "surum": "t2",
+   "tarih": "2026-12-30T13:16:53+03:00",
+   "baslik": "Antalya'da 95 yıllık helva geleneğini öğretmenliği bırakarak yaşatıyorlar",
+   "durum": "bekliyor",
+   "metin": {
+    "etiketler": {
+     "once": [
+      "tahin ve helva dükkânı",
+      "Antalya Müzesi"
+     ],
+     "sonra": [
+      "Tahin ve helva dükkânı",
+      "Antalya Müzesi"
+     ]
+    }
+   },
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [
+    "etiket: tahin ve helva dükkânı → Tahin ve helva dükkânı"
+   ],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/fa63a8fa95eb18f6.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 9,
+     "gerekce": "Haberin konusu olan helva geleneğini ve ürününü birebir ve net biçimde gösteriyor.",
+     "gorunen": "Siyah zemin üzerinde dilimlenmiş Antep fıstıklı helva ve fıstık taneleri.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Siyah zemin üzerinde dilimlenmiş Antep fıstıklı helva ve fıstık taneleri."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-30T10:47:25+03:00",
-  "islenen": 2454,
-  "toplu_grup": 455,
-  "tek_tek_grup": 1997,
-  "degisiklik_yok": 2,
-  "gorsel_yenilenen": 853,
+  "guncelleme": "2026-12-30T13:17:26+03:00",
+  "islenen": 2458,
+  "toplu_grup": 458,
+  "tek_tek_grup": 1999,
+  "degisiklik_yok": 1,
+  "gorsel_yenilenen": 854,
   "yayindan_kaldirilacak": 1066,
-  "gorsel_korunan": 533,
+  "gorsel_korunan": 537,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 2,
+  "bekleyen": 1,
   "uygulanan": 1
  }
 }
