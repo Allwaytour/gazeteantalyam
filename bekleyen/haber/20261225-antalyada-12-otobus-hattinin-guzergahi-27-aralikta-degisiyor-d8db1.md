@@ -40,7 +40,7 @@ kaynak_url: https://www.antalyagundem.com.tr/antalyada-12-otobus-hattinda-guzerg
 bekleme:
   ilk: '2026-12-25T22:05:54+03:00'
   deneme: 0
-  sonraki: '2026-12-29T07:28:51+03:00'
+  sonraki: '2026-12-30T13:02:59+03:00'
   brief:
     ana_konu: Antalya'da 12 otobüs hattının güzergahı değiştirildi
     olmasi_gereken:
@@ -60,7 +60,7 @@ bekleme:
     - antalya ulaşım
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
+  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): aday yok'
   kaynak_ts: 1798223700
 ---
 Antalya'da toplu ulaşımı kullanan yolcuları ilgilendiren yeni güzergah düzenlemesi yapıldı. Kent genelinde sefer düzenleyen halk otobüslerinden 12 hattın bazı durak ve güzergah noktaları iptal edildi, bazı hatlarda ise dönüş ve bekleme noktaları değiştirildi.
