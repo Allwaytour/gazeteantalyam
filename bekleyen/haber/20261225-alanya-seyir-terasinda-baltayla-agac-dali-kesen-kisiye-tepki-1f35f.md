@@ -40,8 +40,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/alanya-seyir-terasinda-tepki-ceken-goruntuler-baltayla-agaci-kesmeye-calisti
 bekleme:
   ilk: '2026-12-25T13:05:52+03:00'
-  deneme: 1
-  sonraki: '2026-12-30T06:32:03+03:00'
+  deneme: 2
+  sonraki: '2026-12-26T01:05:52+03:00'
   brief:
     ana_konu: Alanya Teras Seyir Alanı'nda ağaç dalı kesilmesi olayı.
     olmasi_gereken:
@@ -60,7 +60,7 @@ bekleme:
     - Alanya Seyir Terası
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1798192740
 ---
 Alanya Teras Seyir Alanı'nda gece saatlerinde ısınmak ve mangal yakmak amacıyla kurumuş ağacın dalını baltayla kesen bir kişi tepki çekti.
