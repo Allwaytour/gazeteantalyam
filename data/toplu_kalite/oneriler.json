@@ -293665,7 +293665,7 @@
   },
   "20261231-alanyali-ogrenci-irfan-yeni-kuran-i-kerim-okuma-yarismasinda-88987.md": {
    "surum": "t2",
-   "tarih": "2026-12-31T22:19:57+03:00",
+   "tarih": "2027-01-01T01:20:02+03:00",
    "baslik": "Alanyalı öğrenci İrfan Yeni Kur'an-ı Kerim okuma yarışmasında üçüncü oldu",
    "durum": "bekliyor",
    "metin": {},
@@ -293682,17 +293682,17 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 3,
-     "gerekce": "Haberde adı geçen ödüllü öğrenci İrfan Yeni yerine başka bir çocuk kullanılmıştır, bu nedenle yanıltıcıdır.",
-     "gorunen": "Kur'an okuyan cübbeli ve takkeli küçük bir çocuk",
+     "puan": 4,
+     "gerekce": "Haberde adı geçen ödüllü öğrenci yerine stok model bir çocuk kullanılmıştır, bu nedenle yanlis_kisi ihlali vardır ve puanı düşüktür.",
+     "gorunen": "Önünde Kur'an-ı Kerim bulunan takkeli bir çocuk.",
      "ihlaller": [
       "yanlis_kisi"
      ],
      "taninir_yuz": true,
-     "neden": "puan 3 < 7; kesin ret: yanlis_kisi"
+     "neden": "puan 4 < 7; kesin ret: yanlis_kisi"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons, pixabay): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -293800,9 +293800,6 @@
     "once": {
      "url": "/images/haber-gorsel/9d9b8f944df4e99f.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
      "gerekce": "Fotoğraftaki araçların üzerinde yabancı dilde (Feuerwehr) yazılar bulunması Türkiye haberiyle çelişmektedir.",
      "gorunen": "İtfaiye araçları ve istasyon binası",
@@ -293829,21 +293826,12 @@
       "yangın felaketi enkazı",
       "ambulans"
      ],
-     "sorgular_en": [
-      "firefighter uniform",
-      "fire truck city"
-     ],
-     "sorgular_tr": [
-      "itfaiye eri",
-      "Antalya Büyükşehir Belediyesi"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "a80ed849c5f4a647",
-      "kaynak": "commons",
       "puan": null,
       "gerekce": null,
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Antalya_B%C3%BCy%C3%BCk%C5%9Fehir_Belediyesi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -293851,7 +293839,6 @@
      },
      {
       "id": "1ad991f59ec325bc",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "İtfaiye aracı gösteriyor ancak olayla doğrudan bir personel alımı bağı kurmuyor.",
       "url": "https://pixabay.com/get/g1a5aea4a5e5ea5a876632af5e4c54a4979722575b2b95e7a345ad293894e464aa340f964ba6adebe8c8746404b3b784c661830f7cc2f47d6f6d7646585b87540_640.jpg",
@@ -293859,7 +293846,6 @@
      },
      {
       "id": "34be5fc260bfa88e",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "İtfaiye eri eğitim veya müdahale anını gösteren genel bir görsel.",
       "url": "https://pixabay.com/get/g6210cb6c51d43485759db3f6cce1e22602de524dc37046938ed8c655c487dc0493467c9935c51e54563b48a7bd31bbda1856897b8362c5b10104d53011990de1_640.jpg",
@@ -293867,7 +293853,6 @@
      },
      {
       "id": "7a7d7ed15503a7e7",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Yabancı şehir ve araç detayları içeriyor, alım haberi için dolaylı.",
       "url": "https://pixabay.com/get/g0cf1d10872176329aacfee57c3c56e59dc6b216cf7759b86e48736385f15c339fc116ea87195d8a6e30586dae6a8d683e8f35c057a2a27dd46454e0946402b64_640.jpg",
@@ -293875,7 +293860,6 @@
      },
      {
       "id": "b32a02928fd6e480",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "İtfaiye eri temasını karşılıyor ancak yüz net olduğu için potansiyel yabancı personel detayı barındırıyor.",
       "url": "https://pixabay.com/get/gd9980aa6b5b98a316d70fcc095098ba5796e0669acbbbe25b5336ce080cdb8d63d7ad4e25f51123689027b534c2eaa38_640.jpg",
@@ -293883,7 +293867,6 @@
      },
      {
       "id": "4e41a0a72c974833",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Eski model bir itfaiye aracı, güncel alım haberi için uygun değil.",
       "url": "https://pixabay.com/get/g4701e23177db3bdaed5fb9b67656c20ad318b08f632d601450411691fda7843550d8f92cd4203f50956ac692ce6dca83f07b092d65a3a006940b8b610b688d10_640.jpg",
@@ -293891,7 +293874,6 @@
      },
      {
       "id": "e90e32113831960e",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Yangın felaketi çağrıştırması nedeniyle kaçınılacaklar listesine giriyor.",
       "url": "https://pixabay.com/get/g8a25b85c79e6e6b6886d47972f81605012467c981098ffbfd503d00db960e7fb2ac40ee0313b745228c693133054e19098518afe70fd47153a2e128cdd4990da_640.jpg",
@@ -293899,7 +293881,6 @@
      },
      {
       "id": "6254c31fc1a9ee48",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "İtfaiye aracı vurgusu var fakat haberin konusuyla doğrudan bağ kurmakta yetersiz.",
       "url": "https://pixabay.com/get/gcda80a60ae6601cdc8354b4416c4564c51353666dfcc66f18e859abf42fb0e147b92d64c8850b71bc93ac0325f2cf172_640.jpg",
@@ -293907,7 +293888,6 @@
      },
      {
       "id": "e7f877a2a63e2228",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Enkaz ve felaket görüntüsü içerdiği için kesinlikle kaçınılmalıdır.",
       "url": "https://pixabay.com/get/g00943cb2fd96b1d0dfdea6b613d4ba3204f4ba96d2dece920a623e3231a8b5945a7060f07168b7a81e4d90e175f3e2bf_640.jpg",
@@ -293915,26 +293895,16 @@
      },
      {
       "id": "f02e67f529461d7b",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Genel bir itfaiye aracı görseli, alım haberi için dolaylı kalıyor.",
       "url": "https://pixabay.com/get/geba663149e7aba1314257d16dd63ad17207ab324efc0d443255e3af1cbb9e91f7238667391879403fa7a03be359aa7d1_640.jpg",
       "neden": "puan 5 < 7"
      }
     ],
-    "notlar": [
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %29)",
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %29)",
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %23)",
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %17)",
-     "Yerel dizin: 1 başlık, 1 sayfa",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "05f6d9619bf48d4f",
      "yerel_url": "/images/haber-gorsel/05f6d9619bf48d4f.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "İtfaiye eri alımı haberi için uygun ve net bir stok görsel.",
      "gorunen": "Sırtlarında oksijen tüpleriyle yürüyen itfaiye erleri",
@@ -293975,20 +293945,52 @@
    "grup_nedeni": [
     "görsel değişiyor"
    ]
+  },
+  "20261231-alanya-esnaf-kredilerinde-yeni-donem-yuzde-33e-fatura-476db.md": {
+   "surum": "t2",
+   "tarih": "2027-01-01T01:20:03+03:00",
+   "baslik": "Alanya esnaf kredilerinde yeni dönem: Yüzde 33'e fatura zorunluluğu",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/8ce769076d769cfe.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Haber esnaf kredileri ve ticari kart şartı ile ilgilidir, ancak kullanılan görsel jenerik bir kredi kartı stok fotoğrafıdır.",
+     "gorunen": "Üst üste konulmuş kredi kartları.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-31T22:22:07+03:00",
-  "islenen": 2480,
+  "guncelleme": "2027-01-01T01:20:28+03:00",
+  "islenen": 2481,
   "toplu_grup": 469,
   "tek_tek_grup": 2010,
-  "degisiklik_yok": 1,
+  "degisiklik_yok": 2,
   "gorsel_yenilenen": 864,
   "yayindan_kaldirilacak": 1066,
   "gorsel_korunan": 549,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 1,
+  "bekleyen": 2,
   "uygulanan": 1
  }
 }
