@@ -290532,7 +290532,7 @@
   },
   "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
    "surum": "t2",
-   "tarih": "2026-12-31T14:19:12+03:00",
+   "tarih": "2026-12-31T16:49:14+03:00",
    "baslik": "Antalya'da otobüs kazası: 10 ölü",
    "durum": "bekliyor",
    "metin": {},
@@ -290549,15 +290549,15 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Spesifik otobüs kazası olayını yansıtmayan, genel bir karayolu uzun pozlama stok fotoğrafıdır.",
-     "gorunen": "Gece vakti virajlı bir karayolunda hareket eden araçların ışık izleri.",
+     "puan": 3,
+     "gerekce": "Görsel, Antalya'daki otobüs kazasıyla doğrudan ilişkili değildir; sadece genel bir karayolu ve trafik ışığı manzarası sunmaktadır.",
+     "gorunen": "Gece vakti virajlı bir yolda araçların far ışıklarının uzun pozlama ile çekilmiş hâli.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "neden": "puan 3 < 7"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons, pixabay): aday yok",
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": [
@@ -292895,9 +292895,6 @@
     "once": {
      "url": "/images/haber-gorsel/302f56d582433698.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Haberin konusu maraton koşucusu ve görselde açıkça yolda koşan bir sporcu yer alıyor, okuru yanıltmıyor.",
      "gorunen": "Asfaltta koşan sporcu",
@@ -292927,9 +292924,6 @@
     "once": {
      "url": "/images/kurum/63b68221bc9a7c20.jpg",
      "tur": "gercek",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 9,
      "gerekce": "Haberde geçen kreş öğrencilerinin portakal sıktığı anı ve etkinliği birebir ve net şekilde gösteriyor.",
      "gorunen": "Kreş öğrencileri portakal sıkıyor",
@@ -292945,7 +292939,7 @@
   },
   "20261231-dosemealtinda-1-milyar-liralik-kanalizasyon-sebekesi-c9e60.md": {
    "surum": "t2",
-   "tarih": "2026-12-31T14:19:10+03:00",
+   "tarih": "2026-12-31T16:49:13+03:00",
    "baslik": "Döşemealtı'nda 1 milyar liralık kanalizasyon şebekesi yapılıyor",
    "durum": "bekliyor",
    "metin": {},
@@ -292962,22 +292956,209 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Altyapı ve kanalizasyon çalışmalarını genel olarak yansıtıyor ancak spesifik Döşemealtı lokalini kanıtlamıyor.",
-     "gorunen": "Kırsal alanda altyapı ve kazı çalışması",
+     "puan": 4,
+     "gerekce": "Altyapı çalışmasını genel olarak temsil ediyor ancak stok görsel hissi veriyor ve özgün değil.",
+     "gorunen": "Kırsal bir alanda sürdürülen yol ve altyapı inşaat sahası",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "neden": "puan 4 < 7"
+    },
+    "brief": {
+     "ana_konu": "Antalya Büyükşehir Belediyesi, Döşemealtı ilçesinde 1 milyar liralık kanalizasyon şebekesi altyapı çalışmalarını sürdürüyor.",
+     "olmasi_gereken": [
+      "kanalizasyon borusu",
+      "altyapı kazı çalışması",
+      "iş makinesi"
+     ],
+     "varliklar": [
+      {
+       "ad": "Antalya Büyükşehir Belediyesi",
+       "tur": "kurum"
+      },
+      {
+       "ad": "ASAT",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Dünya Bankası",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Döşemealtı",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "kapalı alanda ofis toplantısı",
+      "stadyum"
+     ],
+     "sorgular_en": [
+      "sewage construction site",
+      "drainage pipe installation",
+      "city infrastructure project"
+     ],
+     "sorgular_tr": [
+      "kanalizasyon altyapı çalışması",
+      "Antalya ASAT çalışma",
+      "Döşemealtı şantiye"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "7d3ff725ed3560fa",
+      "kaynak": "kurum",
+      "puan": null,
+      "gerekce": null,
+      "url": "/images/kurum/e7b9ddbb253213c5.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "a80ed849c5f4a647",
+      "kaynak": "commons",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Antalya_B%C3%BCy%C3%BCk%C5%9Fehir_Belediyesi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261112-antalya-siyasetinde-busra-ozdem)"
+     },
+     {
+      "id": "07264e4620f1ecf7",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g929a22b28335ffbd1ebcee685c93859f25a16699cdf70d1ba9d965e5bfae645f48fa5217aca57de8aadfb16a1dad1188335b6f7645fdd0d8fd0e61d7c662a661_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261120-antalya-vakiflar-bolge-mudurlug)"
+     },
+     {
+      "id": "85d4faed657bc232",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g82e45cc54973f53d68d94eb69c0c41cd7be7023f3dcf8bd2d302f1f01803eace0ee211593f6658942faed7ccf558f0274bab5000ae37d50d5fcabd31a5240ba5_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261129-alanya-icin-onemli-karar-imar-p)"
+     },
+     {
+      "id": "01f976b2d650d482",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gd7cc8e894604c4da1966464f4382dd1a3367ab2f700461c0d583e27d3595be5375bfd9ab2f206e97bf8af9d0dba54f1e66f22bb959b7ce6b892ec61dd66926f3_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261201-altintasin-imar-sorunlari-adale)"
+     },
+     {
+      "id": "24aaac90a622a0bf",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g60985a6cbc68a99ea4cf07f82195d05edb2df38bb1f053e860abcac825640ee14eb56deb84c8afe9c8390410a9570fd6adf32468481f680315274b2fc01d0cf3_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261130-alanyadaki-incekum-halk-plajind)"
+     },
+     {
+      "id": "d48eaadeb3794ae1",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gcf387a6abd8501d14e7e96102fb4c9ec64c0281b07652015e3ad255df9b61f18c735c4a53963548842cc6356e1e37819_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261121-ibradidaki-hastane-projesinde-z)"
+     },
+     {
+      "id": "1bd367bc50ebb0c5",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gc093d1aa255efc71bfef6ff184e188110a5aa881f5ac956354456c6b956fdce756a058b2fe9822f8a368ea7c7f1a26f1ac5db67fd549fc5958147b8107a63b34_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261102-kemerde-8-mahallede-9-saatlik-s)"
+     },
+     {
+      "id": "7eea0e9134c81428",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gfe82e2bf53aa36caf9b2361fd714e6a0c82b0e2d7538a19b0dca5f9e393298fb3c30a0b7d96ac6e4298f59ecf73f4f5c_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261201-altintasin-imar-sorunlari-adale)"
+     },
+     {
+      "id": "c1197e0f2ac3c673",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g7d0aedc33780f58b65fc4a464dd78ac656092928a8b58b706be79f9c0f8ba8232d0e9d1ef5f47ac2b31703e25d57db6a857c1223e1c6d2e9ec44b0faf77b0f6e_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261120-serikte-sekiz-mahalleye-yeni-mu)"
+     },
+     {
+      "id": "071726b14b049ba1",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Altyapı çalışmasında kullanılan boruyu gösteriyor ancak stüdyo ortamında çekilmiş stok görsel.",
+      "url": "https://pixabay.com/get/g7bf7c884a874a2fcf89ce976a5543930f8909d0dc61a2ac2be3340c7b1b215bfe3c13aba11199fb4cf23f011dfd50bd270fd23d1fa444af6cfe363d5a1ddf23e_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "f660cd7a49325908",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Genel bir inşaat alanı görüntüsü, kanalizasyon şebekesiyle doğrudan ilişkisi zayıf.",
+      "url": "https://pixabay.com/get/g78a65d4d4f263a924803f3a11d875b463a596bd19ae759a0fc1236e1ef5702a23593c1ea34f4cf3f3883f7eaed77a2e90a925ccec1e370ce84f3aedd0ceea6d1_640.jpg",
+      "neden": "puan 4 < 7"
+     }
+    ],
+    "notlar": [
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %41)",
+     "Yerel dizin: 1 başlık, 1 sayfa",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "f605ab92cc983793",
+     "yerel_url": "/images/haber-gorsel/f605ab92cc983793.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Kanalizasyon şebekesi yapımında kullanılan boruları net şekilde gösteriyor, haberi iyi destekliyor.",
+     "gorunen": "Toprak zeminde üst üste istiflenmiş turuncu renkli altyapı ve kanalizasyon boruları",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g69b239f4e96bff08b1f6f59b4ffa183630f861a60d07b41c7f3109464ffcb57036412a64f67204404b3043703366321ea7e11032eacdccb8f06dcc94cf053cfb_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/f605ab92cc983793.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Toprak zeminde üst üste istiflenmiş turuncu renkli altyapı ve kanalizasyon boruları",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Kanalizasyon şebekesi yapımında kullanılan boruları net şekilde gösteriyor, haberi iyi destekliyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "a1fb87e1c469",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Kanalizasyon şebekesi yapımında kullanılan boruları net şekilde gösteriyor, haberi iyi destekliyor.",
+      "tarih": "2026-12-31T16:50:32+03:00"
+     },
+     "kimlik": "f605ab92cc983793",
+     "phash": "ad85f6382c4e9b98",
+     "konum": "50% 50%"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons, pixabay): onaylı dosyalar alınamadı",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   },
   "20261231-antalyanin-2026-yili-ocak-ekim-donemi-dis-ticaret-verileri-fceb2.md": {
    "surum": "t2",
-   "tarih": "2026-12-31T14:19:10+03:00",
+   "tarih": "2026-12-31T16:49:13+03:00",
    "baslik": "Antalya'nın 2026 yılı Ocak-Ekim dönemi dış ticaret verileri açıklandı",
    "durum": "bekliyor",
    "metin": {},
@@ -292995,21 +293176,201 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
-     "gerekce": "Dış ticaret ve ihracat haberi için liman genel bir görsel sunsa da Antalya limanına ait özel bir detay içermiyor.",
-     "gorunen": "Liman ve konteyner gemileri",
+     "gerekce": "Dış ticaret ve liman faaliyetleriyle kategori düzeyinde ilişkili ancak Antalya'ya özel değil.",
+     "gorunen": "Dev konteyner gemileri ve limandaki yükleme vinçleri",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 4 < 7"
+    },
+    "brief": {
+     "ana_konu": "TÜİK tarafından Antalya'nın 2026 yılı Ocak-Ekim dönemi dış ticaret verileri açıklandı.",
+     "olmasi_gereken": [
+      "ticaret",
+      "liman",
+      "konteyner",
+      "grafik"
+     ],
+     "varliklar": [
+      {
+       "ad": "Türkiye İstatistik Kurumu",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Antalya",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "spor müsabakası",
+      "magazin"
+     ],
+     "sorgular_en": [
+      "export import cargo port",
+      "international trade containers",
+      "economic statistics chart"
+     ],
+     "sorgular_tr": [
+      "Antalya liman ticaret",
+      "dış ticaret verileri",
+      "TÜİK bina"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "dee08965fa396183",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g642716db4e6be0f78a67a7a23dcf4890f27d63710a39ed83017783bffe46f6478705682c4ff85ea087aea80c1381efd77345a885723b1acd82b878528fea55cd_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261125-antalyali-denizcilerden-karaden)"
+     },
+     {
+      "id": "48dd15a0c61b6ffd",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g2a941cc8b8e627b90633dbc2e2dfefd23575270d717a1499a8abd8c6fc71056db865028369c20453f4660032e8ae17eebd675e8e55cfb2a73a3c15c4e82f3841_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261103-antalyanin-ekim-ayi-ihracati-18)"
+     },
+     {
+      "id": "10fdc0079ca24d28",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g25df598628c6db54066d3c8e8375cf20f69e083044c02c7077e1732b2b12974852bbe34920812864c2221bbfc3b526dbe14b09eb0e1ab5e286bad8bb883b00d5_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261201-antalyada-duzenlenen-calistayda)"
+     },
+     {
+      "id": "52044962a2d84fa2",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g876f019d9334baf36052ca56833e14d9a65564b8d216e6444d3079b9b77dfcb2fe04302c6a0a536d43fe074d5096bbf6985992810addc04a7550cb5d61e876cd_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "77a3260a3f6f2240",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g2fc3cdadb5a9aa89c87330644d65a465aa20256c2ec01d936bfa466679057adddee164aa7e560367aa20ca7511b4c659_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261201-antalyanin-en-buyuk-10-turizm-p)"
+     },
+     {
+      "id": "593e4371552b1b05",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gb7d31685cb9dce9ef6f0a4f2805281458929788250090334905ef71b5f70171d84f11064b66f756394eef2d637d0c054fb1a66c226b8ae58d5b7862e41174ada_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261204-tuik-verileri-aciklandi-antalya)"
+     },
+     {
+      "id": "2bd98b05f43690cd",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g80535dfa91f901dfe82856edbfac6a81279fc0263a9e7679a9b0e9cbd62821c6198c1121aec9d45a58849a65c622f5a8f28d8489616975f180a4d296ad17e160_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261209-tuik-verilerine-gore-antalyanin)"
+     },
+     {
+      "id": "2cd7cac0319f670c",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Ekonomi konusuyla dolaylı olarak ilişkili illüstrasyon, doğrudan dış ticaret verilerini veya Antalya'yı yansıtmaz.",
+      "url": "https://pixabay.com/get/g05262007a0f4f55aa1a8f4b6d0626a5b36815b2d4bdbf97092876f41ab2ebb6ea3d78d92a23ba4e12e3993666400d1d4e739407521816aa4452e79a47fa1f404_640.jpg",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "8382ccb8753b2f20",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "İstatistik ve veri haberleri için genel bir konsept görselidir, doğrudan dış ticaret verilerini temsil etmez.",
+      "url": "https://pixabay.com/get/g3d227390798c56ff1d2df204db74ba6c97a31d043a8a0dedcf6a3e8897f2eeed20d94bb92c18d4b9a32ef5c2db41415305436ca42d4255a5e45460f7a414723b_640.jpg",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "166fa7a8ca124437",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Dış ticaret ve taşımacılığı simgeleyen uygun bir stok görsel, ancak spesifik olarak Antalya'yı göstermez.",
+      "url": "https://pixabay.com/get/g44b88b1a57f7e33913a4d52eadb3c0001d878f673fdcebf1d4d4ba4d53a0f70b30d3ef75ac5dcbb64d418f72b17d23acaa0bb5a66fed7c4e0a09474ff757cac0_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "bc5965d31f15311d",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "İhracat ve ithalat taşımacılığını simgeleyen başarılı bir stok denizcilik görselidir.",
+      "url": "https://pixabay.com/get/gc912caf7a6342bbe1ad6d3460b34a79c1c2f19587febe71f72c6d2a0a620ce60420b485d7ce10bab608c4ca81ff7b24ab2d0f29296fee1116838c78ab979bbc1_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "e5d29b9217d62d49",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Liman ve ticaret temasını destekler nitelikte ancak genel bir liman görünümüdür.",
+      "url": "https://pixabay.com/get/g036e6b023c547f63e3a46813904ea7a294f7330e92bbc6b58cb9131744f294e05fc9634aee7d0af65e2705aed9074bf0f67759709df140e2310ad3e0b0c3fe08_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "commons arama hatası (ValueError)",
+     "Commons 'Antalya': 11 dosya izin filtresinde elendi",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "93312298d9ab31dd",
+     "yerel_url": "/images/haber-gorsel/93312298d9ab31dd.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Liman ve ticaret faaliyetlerini somut ve net bir şekilde gösteren kaliteli bir görsel.",
+     "gorunen": "Akşam saatlerinde limanda vinçler ve yük gemileri",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g5e35acddf343f72b7ff30f6bfc48be0601ef251ed9eba8103437ad67bcdd294b9097667ce14c4dea1f926092ef454bcf7ed76b865a035367b56f7c72d3bbae42_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/93312298d9ab31dd.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Akşam saatlerinde limanda vinçler ve yük gemileri",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Liman ve ticaret faaliyetlerini somut ve net bir şekilde gösteren kaliteli bir görsel.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "cec71043ec5a",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Liman ve ticaret faaliyetlerini somut ve net bir şekilde gösteren kaliteli bir görsel.",
+      "tarih": "2026-12-31T16:50:43+03:00"
+     },
+     "kimlik": "93312298d9ab31dd",
+     "phash": "e7d69e26d0182cd3",
+     "konum": "50% 50%"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons, pixabay): aday yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   },
   "20261231-antalyada-seracilik-kredisi-ust-limiti-130-milyon-tl-olarak-801cd.md": {
    "surum": "t2",
-   "tarih": "2026-12-31T14:19:11+03:00",
+   "tarih": "2026-12-31T16:49:14+03:00",
    "baslik": "Antalya'da seracılık kredisi üst limiti 130 milyon TL olarak belirlendi",
    "durum": "bekliyor",
    "metin": {},
@@ -293026,18 +293387,200 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 6,
-     "gerekce": "Seracılık ve bitki kredisini dolaylı olarak temsil eden sera içi saksı bitkileri görseli kullanılmış.",
-     "gorunen": "Ahşap raflarda saksı bitkileri ve kaktüsler",
+     "puan": 5,
+     "gerekce": "Seracılık ve bitki üretimini simgeliyor ancak kredi veya finansman haberiyle doğrudan bağ kurmuyor.",
+     "gorunen": "Ahşap raflar üzerinde dizilmiş çeşitli saksı bitkileri ve sukulentler",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 6 < 7"
+     "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Resmi Gazete'de yayımlanan karara göre Antalya'da seracılık kredisi üst limiti 130 milyon TL oldu.",
+     "olmasi_gereken": [
+      "sera",
+      "tarım",
+      "örtü altı tarım"
+     ],
+     "varliklar": [
+      {
+       "ad": "Resmi Gazete",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Ziraat Bankası",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Antalya",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "fabrika",
+      "kapalı devre bilgisayar"
+     ],
+     "sorgular_en": [
+      "modern agricultural greenhouse",
+      "farming greenhouse interior",
+      "vegetable farming greenhouse"
+     ],
+     "sorgular_tr": [
+      "Antalya sera üretimi",
+      "modern tarım serası",
+      "seracılık"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "4de7fb790f657765",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g628822c5ce2db4d97dca865126fc1994c1023dc5d2ac1d9660cf2c9d6e4a1021a235e45e1724de73e14868946a4515322b47c7f6da39837b133ba964bebfee36_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261215-antalya-tariminin-oncusu-dr-has)"
+     },
+     {
+      "id": "54d71a0b836c4d2c",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g74137f0be96683ff5b8e48a62aeb270cfb80d949bd332b27df862457e280128a165d2cb4ef9d2e146a5de621022f1f9e2135f21ad56d66baa180abc04be9f171_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-kumluca-ciftcisinin-sulama-ve-v)"
+     },
+     {
+      "id": "30942bf56dee4ee7",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gdb16bd31de3d6c824e477f1d7fc68a21b06bcbea4c933d640004c0f82fa85e94cd166c2eb97853cb350075a046f276f182234e7f688fdf9cf021a6dd05018abb_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261120-alanya-seralarinda-yapay-zeka-d)"
+     },
+     {
+      "id": "188ccb1b70eb6988",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g50e545d46f817d30f4d2595a507f3bad2c54cfee77284b540a677d7347c7cfa0aed6ede3f11ffb7d65a25e46c2473bced77b60da9c20d51cef81feb879007090_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261205-antalyada-ureticiler-zor-durumd)"
+     },
+     {
+      "id": "5cc53427997cc35e",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gbc0d2d8de7c092fb0175f78fb6954d4b040f343eb525faeb6c31168790b687531cd53fcd0ffdbc6075a97469ffb9084527120128e84ed37c9e41ed7f1bebb546_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261111-gazipasadaki-mulkiyet-ve-iletis)"
+     },
+     {
+      "id": "f4f564da36a2d2ef",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g5fed7c7f061b4d7de5630dfa81095ffe900598c43cd6ad4c185154dc8518f63435c0dd4f13ee00b11a9311c8f677bfb43feb55f9474bf4696083612dd6edfc2c_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261215-antalya-tariminin-oncusu-dr-has)"
+     },
+     {
+      "id": "62b187d61e3e4f73",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g6b551fd0c610513af2318b5c35884437e13f015ef270c8b956948a5d2cce166e958cfa04ad47bfdb8bdbae4ae673944e7643a37db3bc14a75a68d46fb968ca48_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261116-antalyada-iklim-degisikligine-k)"
+     },
+     {
+      "id": "d0c97f9fa04e7a29",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g9d15d9520937fb9fc25b8503b159c4d9f68f4b2ecb1466ba7ff27fd2d7a914c155959a949c23d38cd2cb3a2f0bca097c9e91634cb2dab567186bb9097942275d_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261209-aksulu-uretici-nurcan-kazikci-s)"
+     },
+     {
+      "id": "20222d3a8757fc2f",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gad5ea6f713d1fdd82e9202df87aab2dc27c0f942a3de9848f5ca46622fb63df098ed6da089d17aec33b4e790e54dbec06d47d058944d9364f34d4d36739d3c04_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261203-antalyada-seralardaki-don-riski)"
+     },
+     {
+      "id": "89a050cc16d858b3",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g7f754173abe6624ca5ad01d951f44ff363c17899b37a2217ab45602176be3b81b0258d7d554adaca4987f0841b2d644633b239c54ce41f0cc9248875650b76b3_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261206-antalya-tariminda-artan-maliyet)"
+     },
+     {
+      "id": "1cbf07caee8dc826",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g8df4f7e3e5dba721140f5b111d6369aa2774cb348284c7e9a917a432eb6d14be8a8a58ecc47cca4392af511e2bd9e225e4e10acedbb74e1ec3ffa86671459c70_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261209-candir-45-milyar-dolarlik-ekono)"
+     },
+     {
+      "id": "4f9f2d3b6d917ddc",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g835a98d124c38298c23aae9bc29a348f9dbc4f571f8c6b2b3f08ccd4a515ba26b5611841b2ac1302ff49f722b99aa20c23b36bcb36b3f677ea427b82a6188249_640.jpg",
+      "neden": "teknik ret: çözünürlük yetersiz"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "774113641c5a81e7",
+     "yerel_url": "/images/haber-gorsel/774113641c5a81e7.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Seracılık ve tarımsal üretimi somut bir şekilde çok iyi yansıtıyor.",
+     "gorunen": "Elde tutulan köklü bir fide ve arka planda sera",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/gb13c6081cdcdefff9bb7af2249d389f053b5dd6a86952259ddf49e15113d5ab37bb4f2c60608cc62c2146009db9c1b4da973893fed6b2b00f0ea5dc7c1aa6081_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/774113641c5a81e7.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Elde tutulan köklü bir fide ve arka planda sera",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Seracılık ve tarımsal üretimi somut bir şekilde çok iyi yansıtıyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "fab2dee3bd92",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Seracılık ve tarımsal üretimi somut bir şekilde çok iyi yansıtıyor.",
+      "tarih": "2026-12-31T16:50:55+03:00"
+     },
+     "kimlik": "774113641c5a81e7",
+     "phash": "b1c6d4f58c0a236f",
+     "konum": "50% 60%"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons, pixabay): aday yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   },
   "20261231-antalyada-gunes-enerjisi-yatirimlari-icin-2027-yili-75ac0.md": {
    "surum": "t2",
@@ -293055,9 +293598,6 @@
     "once": {
      "url": "/images/haber-gorsel/f6cca4dd30910c19.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Güneş enerjisi yatırımları konusunu çatıdaki güneş panelleriyle doğrudan ve anlaşılır biçimde gösteriyor.",
      "gorunen": "Bina çatısına kurulu güneş panelleri",
@@ -293073,7 +293613,7 @@
   },
   "20261231-alanyali-ogrenci-irfan-yeni-kuran-i-kerim-okuma-yarismasinda-88987.md": {
    "surum": "t2",
-   "tarih": "2026-12-31T14:19:11+03:00",
+   "tarih": "2026-12-31T16:49:14+03:00",
    "baslik": "Alanyalı öğrenci İrfan Yeni Kur'an-ı Kerim okuma yarışmasında üçüncü oldu",
    "durum": "bekliyor",
    "metin": {},
@@ -293090,15 +293630,15 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Haberdeki özel yarışmayı veya kişiyi göstermeyen, genel stok niteliğinde bir Kur'an eğitimi görselidir.",
-     "gorunen": "Takke takmış, önünde Kur'an-ı Kerim açık raf bulunan çocuk kameraya bakıyor.",
+     "puan": 3,
+     "gerekce": "Haberde adı geçen ödüllü öğrenci İrfan Yeni'nin yerine başka bir çocuğun yüzü öne çıktığı için uygun değil.",
+     "gorunen": "Önünde Kur'an-ı Kerim duran takkeli çocuk",
      "ihlaller": [],
      "taninir_yuz": true,
-     "neden": "puan 4 < 7"
+     "neden": "puan 3 < 7"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons, pixabay): aday yok",
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -293119,9 +293659,6 @@
     "once": {
      "url": "/images/haber-gorsel/f679f1504a04e49e.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Haberde zorunluluğu getirilen otomatik şok cihazını net ve doğrudan göstermektedir.",
      "gorunen": "Beyaz arka planda turuncu renkli otomatik eksternal defibrilatör (AED) cihazı.",
@@ -293134,20 +293671,84 @@
    "degisiklik_var": true,
    "grup": "toplu",
    "grup_nedeni": []
+  },
+  "20261231-gazipasadaki-eterna-houseta-ozel-bulusma-gerceklestirildi-0578c.md": {
+   "surum": "t2",
+   "tarih": "2026-12-31T16:49:12+03:00",
+   "baslik": "Gazipaşa'daki Eterna House'ta özel buluşma gerçekleştirildi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/f5eaf36fa36d74bd.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Yeni açılan tesisi ve atmosferi başarılı şekilde yansıtıyor, okuru yanıltmıyor.",
+     "gorunen": "Deniz kenarında ahşap teraslı modern bir restoran ve oturma alanları",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Deniz kenarında ahşap teraslı modern bir restoran ve oturma alanları"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261231-antalyada-gunesli-havayi-firsat-bilenler-konyaalti-sahilinde-0b208.md": {
+   "surum": "t2",
+   "tarih": "2026-12-31T16:49:14+03:00",
+   "baslik": "Antalya'da güneşli havayı fırsat bilenler Konyaaltı Sahili'nde denize girdi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/1b84aecc9eae2f00.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Haberin olayını ve Konyaaltı Sahili'ndeki kış vakti denize girme hareketliliğini açıkça gösteriyor.",
+     "gorunen": "Güneşli havada kumsalda yürüyen ve denize giren insanlar",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Güneşli havada kumsalda yürüyen ve denize giren insanlar"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-31T14:20:54+03:00",
-  "islenen": 2477,
-  "toplu_grup": 467,
-  "tek_tek_grup": 2005,
-  "degisiklik_yok": 5,
-  "gorsel_yenilenen": 859,
+  "guncelleme": "2026-12-31T16:51:18+03:00",
+  "islenen": 2479,
+  "toplu_grup": 469,
+  "tek_tek_grup": 2008,
+  "degisiklik_yok": 2,
+  "gorsel_yenilenen": 862,
   "yayindan_kaldirilacak": 1066,
-  "gorsel_korunan": 547,
+  "gorsel_korunan": 549,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 5,
+  "bekleyen": 2,
   "uygulanan": 1
  }
 }
