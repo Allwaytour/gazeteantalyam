@@ -44,7 +44,7 @@ kaynak_url: https://www.gazetealanya.com/alanyada-sokakta-kimse-kalmayacak-iste-
 bekleme:
   ilk: '2026-12-25T14:35:40+03:00'
   deneme: 1
-  sonraki: '2026-12-31T14:19:35+03:00'
+  sonraki: '2026-12-31T22:20:03+03:00'
   brief:
     ana_konu: Alanya'da evsiz vatandaşlar için hayata geçirilen konaklama projesi
     olmasi_gereken:

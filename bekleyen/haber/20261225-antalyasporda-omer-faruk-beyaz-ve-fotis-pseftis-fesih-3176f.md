@@ -44,7 +44,7 @@ kaynak_url: https://www.antalyagundem.com.tr/o-futbolcular-da-fesih-basvurusu-ya
 bekleme:
   ilk: '2026-12-25T12:43:28+03:00'
   deneme: 0
-  sonraki: '2026-12-25T14:43:28+03:00'
+  sonraki: '2026-12-31T22:20:03+03:00'
   brief:
     ana_konu: Antalyasporlu futbolcuların sözleşme feshi başvurusu
     olmasi_gereken:
