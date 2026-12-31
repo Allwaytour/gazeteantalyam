@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-21T15:03:02+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 2,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 2
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.5,
-   "islenen": 8
-  },
-  {
    "tarih": "2026-12-21T15:33:01+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6899,107 +6884,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-31T22:49:49+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 2,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-30T18:19:36+03:00",
-   "baslik": "Alanya'da Anavatan Partisi teşkilatı topluca istifa etti",
-   "dosya": "20261225-alanyada-anavatan-partisi-teskilati-topluca-istifa-etti-71644.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T19:18:05+03:00",
-   "baslik": "Aksu Belediyesi ihtiyaç sahibi ailelere yeni yıl paketi dağıtıyor",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/aksu-belediyesinden-ihtiyac-sahibi-ailelere-yeni-yil-surprizi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261230-aksu-belediyesi-ihtiyac-sahibi-ailelere-yeni-yil-paketi-a1c3b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-30T19:18:28+03:00",
-   "baslik": "Kepez'de iş yerinden 12 milyon liralık makineler çalındı",
-   "kaynak": "Mersin Haber",
-   "kaynak_url": "https://www.mersinhaber.com/haber-antalya-kepezde-is-yerinden-12-milyon-tllik-makineler-calindi/882572",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: baslik",
-     "kaynak karşılaştırması: rakam"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261230-kepezde-is-yerinden-12-milyon-liralik-makineler-calindi-c6923.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-30T19:19:29+03:00",
-   "baslik": "Kaş'ın Uğrar Mahallesi'nde 31 Aralık'ta elektrik kesintisi yapılacak",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/31-aralikta-elektrik-kesintisi-yapilacak-ilceler",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: tekrar"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261230-kasin-ugrar-mahallesinde-31-aralikta-elektrik-kesintisi-2b6e6.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-30T19:19:38+03:00",
-   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
-   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T19:19:38+03:00",
-   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
-   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T19:19:38+03:00",
-   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
-   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T19:19:38+03:00",
-   "baslik": "Manavgat Yeni Yıl Pazarı Cumhuriyet Meydanı'na taşınıyor",
-   "dosya": "20261224-manavgat-yeni-yil-pazari-cumhuriyet-meydanina-tasiniyor-eb7db.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-30T19:19:38+03:00",
    "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
@@ -11239,6 +11139,94 @@
    "deneme": 2,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T22:50:17+03:00",
+   "baslik": "Kaleiçi'nde yılbaşı gecesi için araç trafiği kapatıldı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/kaleicinde-yilbasi-gecesi-tarihi-sokaklar-dolup-tasti",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik"
+    ],
+    "degisiklikler": [
+     "metin: itibari ile → itibarıyla"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261231-kaleicinde-yilbasi-gecesi-icin-arac-trafigi-kapatildi-110bb.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-31T22:50:26+03:00",
+   "baslik": "Aksu Belediyesi 77 sıfır kilometre araç ve iş makinesini hizmete aldı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/aksu-belediyesinin-arac-filosuna-takviye-77-arac-hizmete-alindi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "doğrudan alıntı kaynakta bulunamadı"
+    ],
+    "degisiklikler": [
+     "metin: dahil → dâhil"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261231-aksu-belediyesi-77-sifir-kilometre-arac-ve-is-makinesini-b774b.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-31T22:50:38+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T22:50:38+03:00",
+   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
+   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T22:50:38+03:00",
+   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
+   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T22:50:38+03:00",
+   "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
+   "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T22:50:38+03:00",
+   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
+   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T22:50:38+03:00",
+   "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
+   "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
+   "deneme": 3,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "iptal"
   }
  ]
 }
