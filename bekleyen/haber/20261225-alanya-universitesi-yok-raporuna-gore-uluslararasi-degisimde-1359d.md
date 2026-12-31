@@ -42,8 +42,8 @@ kaynak: Gazete Alanya
 kaynak_url: https://www.gazetealanya.com/alanya-universitesi-yok-2026-raporunda-turkiyenin-ilk-20sinde
 bekleme:
   ilk: '2026-12-25T19:08:36+03:00'
-  deneme: 0
-  sonraki: '2026-12-31T13:05:12+03:00'
+  deneme: 1
+  sonraki: '2026-12-26T01:08:36+03:00'
   brief:
     ana_konu: Alanya Üniversitesi'nin YÖK 2026 raporundaki başarıları
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - universite kampusu
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1798208340
 ---
 Yükseköğretim Kurulu (YÖK) tarafından yayımlanan 2026 Üniversite İzleme ve Değerlendirme Genel Raporu'na göre Alanya Üniversitesi; uluslararasılaşma, sürdürülebilirlik ile topluma hizmet ve sosyal sorumluluk temalarında toplam altı göstergede Türkiye'nin ilk 20 üniversitesi arasında yer aldı.
