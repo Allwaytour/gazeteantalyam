@@ -290532,7 +290532,7 @@
   },
   "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
    "surum": "t2",
-   "tarih": "2026-12-31T19:49:49+03:00",
+   "tarih": "2026-12-31T20:29:38+03:00",
    "baslik": "Antalya'da otobüs kazası: 10 ölü",
    "durum": "bekliyor",
    "metin": {},
@@ -290550,17 +290550,197 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 3,
-     "gerekce": "Ölümlü otobüs kazası haberi için olay yeri veya kaza görseli yerine stok trafik fotoğrafı kullanılmış, yetersiz.",
-     "gorunen": "Gece vakti virajlı yolda araçların far izleri.",
+     "gerekce": "Ölümlü otobüs kazası haberi için spesifik bir kaza görüntüsü yerine genel bir yol ve trafik stok görseli kullanılmıştır.",
+     "gorunen": "Gece vakti virajlı bir yolda araç ışıklarının oluşturduğu uzun pozlama çizgileri.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 3 < 7"
+    },
+    "brief": {
+     "ana_konu": "Antalya'nın Döşemealtı ilçesinde yolcu otobüsünün devrilmesi sonucu 10 kişi hayatını kaybetti, 24 kişi yaralandı.",
+     "olmasi_gereken": [
+      "kaza yapmış otobüs",
+      "trafik polisi",
+      "ambulans",
+      "otoyol"
+     ],
+     "varliklar": [
+      {
+       "ad": "Döşemealtı",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Adli Tıp Kurumu",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Antalya",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "neşeli insan kalabalığı",
+      "güneşli yaz sahili"
+     ],
+     "sorgular_en": [
+      "bus accident highway police",
+      "overturned passenger bus crash"
+     ],
+     "sorgular_tr": [
+      "trafik kazası otobüs",
+      "kaza yapan otobüs"
+     ],
+     "tarihi_haber": false,
+     "hassas": true
+    },
+    "reddedilen": [
+     {
+      "id": "1555d5cb4b562c89",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gc4d03eb0c724bf1da0f5075aae1a714aaa98632a19f339ced748d3ce34f3dd0ffb0e5e3d02a6c9414c86d473177d2c31ed217a8ece24e807fc980f3a6e77f0b0_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261207-antalyada-otobus-hattinin-guzer)"
+     },
+     {
+      "id": "630be82deb05cd3f",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g291e3d582c1a7aed87d55f50020f81228baf8cc1d65313b36fd9daebef1865e72b8fb8eaba70debbc914cbc83bb55fc0ae416f0ea3e0bb61f7d6d88160176484_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261106-kepezde-yasli-ve-engelli-vatand)"
+     },
+     {
+      "id": "5762db3c0131a32a",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g3a7518e39b29a25c8e9dae01552c6d46684a1425d033fc2482429911608e9024aa366da91acc4f3b051727b20ba46f4704fe49d9dc061a3e718780db5161a7c3_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261205-serikte-kontrolden-cikan-otomob)"
+     },
+     {
+      "id": "5b766793806bcfa1",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g48d2ded059fce0b2ac4849570ffb92506afebf64d384444b9543decf2a5d6ee2dc1057c6a20334cdc8aa4a9b483ab63f16c97cf83afc2867c96815ab45b5c1d5_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261224-gazipasada-takla-atan-otomobili)"
+     },
+     {
+      "id": "f0e21a2648a34ec5",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberle ilgisi olmayan oyuncak figürlerinin yer aldığı mizahi bir stok görselidir.",
+      "url": "https://pixabay.com/get/g9d1893c457deec406db58a3ccd160dfcfef120a53f7ad10c318aa53ed6798f34f09815280b0848078bee33184f37eae309eb1849a6d0e369022dfcc141bd53e3_640.jpg",
+      "neden": "puan 0 < 7"
+     },
+     {
+      "id": "4aba22b8ade06a15",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Antalya'daki otobüs kazasıyla ilgisiz, yabancı ibareli polis aracını gösteren manzaralı bir stok fotoğraftır.",
+      "url": "https://pixabay.com/get/g75e781c752804162b6e4e9adc849845d1f1e8af9ae30210b6a3fa18bc50e79f4dc4db8114742a217f65993826ca4d3f4949093a33df7c76031fa17b6e1343a8c_640.jpg",
+      "neden": "puan 3 < 7; kesin ret: yabanci_polis"
+     },
+     {
+      "id": "63b49024c715d210",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Kaza haberiyle doğrudan ilişkisi olmayan, genel bir otobüs yolculuğu detayını gösteren siyah-beyaz fotoğraftır.",
+      "url": "https://pixabay.com/get/gfe6bb4bec235af40771fe2bbf022a7a1860361f2e885d98c72851629dff59b19aa11117ea9b6b3256fdc4c27264a47314a723251905cf2a0c3482b72c4ab08a8_640.jpg",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "945d19f9469232f7",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Kaza yerine ait olmayan, genel polis aracı ve memurunu gösteren dolaylı bir görseldir.",
+      "url": "https://pixabay.com/get/g5f42ef1ed3a11e32429499cade6ccbf799764af37c24ef66a95e355707e8d78592305e4c9dddd3ba7179a596951191b5_640.jpg",
+      "neden": "puan 3 < 7; hassas haberde tanınabilir kişi"
+     },
+     {
+      "id": "3b79caf484c3fac9",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Gerçek bir haber içeriğini yansıtmayan minyatür oyuncak kaza maketidir.",
+      "url": "https://pixabay.com/get/gfa9fa78703e743d371b566e1a05a9d9b17033f5c2c84e16cb0c50f53db8ec6654a73be6d883d1a1ef05f93743ec51f86e14b80e616e16bb71ad5ac9daf6bacdd_640.jpg",
+      "neden": "puan 1 < 7"
+     },
+     {
+      "id": "bd2f509721586d76",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Türkiye'deki otobüs kazasıyla uyuşmayan, yabancı bir polis aracının kaza yapmış halini gösterir.",
+      "url": "https://pixabay.com/get/g13ed1970d7dd8e05518fdccec04a4a48e47f9bda333a6d1d94c891257bb7fd69adbce4f67a286b6511af2469ab6368a8_640.jpg",
+      "neden": "puan 3 < 7; kesin ret: yabanci_polis"
+     },
+     {
+      "id": "70a1a098dccb542c",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Otobüs kazası haberiyle tamamen alakasız mizahi bir kaza sembolüdür.",
+      "url": "https://pixabay.com/get/gf9c3535ec2f726f8d80183b7d86133c86868422e194e201a5a939305197d9da6eac50097e9b39076aa5df6bc674abe2a_640.jpg",
+      "neden": "puan 0 < 7"
+     },
+     {
+      "id": "dcd30538d41db905",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Asayiş veya trafik kazası haberiyle hiçbir bağı olmayan genel bir sokak detaydır.",
+      "url": "https://pixabay.com/get/g59994731a547a0ab997ac1d55b28880f9264bf0a43464f6775ef2eac911cd6860d5cf1145d7e5673a205431e995a7927_640.jpg",
+      "neden": "puan 0 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Döşemealtı': 6 dosya izin filtresinde elendi",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "6e868e650db3263f",
+     "yerel_url": "/images/haber-gorsel/6e868e650db3263f.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Her ne kadar otomobil olsa da devrilmiş araç ve kurtarma çalışması konuyu başarıyla yansıtmaktadır.",
+     "gorunen": "Devrilmiş bir araca müdahale eden itfaiye ve kurtarma ekipleri.",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/gdd83089b1faf688896e83999e885694a459c123de7ac29872940fe4e19f7b1c73111cdaabcb5ccb893fdee726112176b7d9aa54f7a587ba7f956eea83c22e9d0_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/6e868e650db3263f.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Devrilmiş bir araca müdahale eden itfaiye ve kurtarma ekipleri.",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Her ne kadar otomobil olsa da devrilmiş araç ve kurtarma çalışması konuyu başarıyla yansıtmaktadır.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "abe17fb565ed",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Her ne kadar otomobil olsa da devrilmiş araç ve kurtarma çalışması konuyu başarıyla yansıtmaktadır.",
+      "tarih": "2026-12-31T20:30:02+03:00"
+     },
+     "kimlik": "6e868e650db3263f",
+     "phash": "b95e0a25cf50e11f",
+     "konum": "60% 60%"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
+   "degisiklik_var": true,
+   "grup": "tek",
    "grup_nedeni": [
+    "görsel değişiyor",
     "ölüm/suç/intihar/çocuk haberi"
    ]
   },
@@ -293515,7 +293695,7 @@
   },
   "20261231-alanyali-ogrenci-irfan-yeni-kuran-i-kerim-okuma-yarismasinda-88987.md": {
    "surum": "t2",
-   "tarih": "2026-12-31T19:49:49+03:00",
+   "tarih": "2026-12-31T20:29:38+03:00",
    "baslik": "Alanyalı öğrenci İrfan Yeni Kur'an-ı Kerim okuma yarışmasında üçüncü oldu",
    "durum": "bekliyor",
    "metin": {},
@@ -293533,8 +293713,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
-     "gerekce": "Haberde adı geçen İrfan Yeni yerine başka bir çocuk kullanılmış, yarışmayı değil genel bir tematik görseli yansıtıyor.",
-     "gorunen": "Caminin içinde rahle önünde oturan takkeli küçük çocuk.",
+     "gerekce": "Haberde adı geçen ödüllü öğrenci İrfan Yeni yerine başka bir çocuk kullanılmıştır, bu nedenle yanlış kişi ihlali vardır.",
+     "gorunen": "Önünde açık Kur'an-ı Kerim bulunan takkeli küçük bir erkek çocuk.",
      "ihlaller": [
       "yanlis_kisi"
      ],
@@ -293636,17 +293816,17 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-31T19:51:07+03:00",
+  "guncelleme": "2026-12-31T20:30:08+03:00",
   "islenen": 2479,
   "toplu_grup": 469,
-  "tek_tek_grup": 2008,
-  "degisiklik_yok": 2,
-  "gorsel_yenilenen": 862,
+  "tek_tek_grup": 2009,
+  "degisiklik_yok": 1,
+  "gorsel_yenilenen": 863,
   "yayindan_kaldirilacak": 1066,
   "gorsel_korunan": 549,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 2,
+  "bekleyen": 1,
   "uygulanan": 1
  }
 }
