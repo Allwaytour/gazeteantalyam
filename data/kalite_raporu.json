@@ -1,22 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-21T11:32:30+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 4,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {
-    "pixabay": 3,
-    "kurum": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.5,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-21T12:02:47+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6918,122 +6902,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 10
+  },
+  {
+   "tarih": "2026-12-31T18:19:26+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 3,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-30T13:50:13+03:00",
-   "baslik": "Alanya Mahmutlar'a 8 bin metrekarelik yeni yaşam alanı yapılıyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/alanya/alanya-mahmutlara-8-bin-metrekarelik-yeni-yasam-alani-geliyor/392556",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261230-alanya-mahmutlara-8-bin-metrekarelik-yeni-yasam-alani-ab868.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): görüntü puanlaması yapılamadı: RuntimeError"
-   }
-  },
-  {
-   "tarih": "2026-12-30T13:51:36+03:00",
-   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
-   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T13:51:36+03:00",
-   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
-   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T13:51:36+03:00",
-   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
-   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): görüntü puanlaması yapılamadı: RuntimeError",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T13:51:36+03:00",
-   "baslik": "Manavgat Yeni Yıl Pazarı Cumhuriyet Meydanı'na taşınıyor",
-   "dosya": "20261224-manavgat-yeni-yil-pazari-cumhuriyet-meydanina-tasiniyor-eb7db.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T13:51:36+03:00",
-   "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
-   "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T13:51:36+03:00",
-   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
-   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T14:18:16+03:00",
-   "baslik": "Evidea 65. mağazasını Alanya'da açtı",
-   "kaynak": "AVM Dergi",
-   "kaynak_url": "https://www.avmdergi.com/evidea-turkiye-genelindeki-65-magazasini-alanyada-acti/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: tarih"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261230-evidea-65-magazasini-alanyada-acti-1644a.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-30T14:18:39+03:00",
-   "baslik": "Antalya Kepez Şehir Hastanesi'nde Sağlık Yuvam Gündüz Bakımevi hizmet veriyor",
-   "kaynak": "Akdeniz Gerçek",
-   "kaynak_url": "https://www.akdenizgercek.com.tr/kepez/antalya-kepez-sehir-hastanesinde-saglik-calisanlarinin-cocuklarina-gunduz-bakimevi/392559",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Hastanesinde → Hastanesi'nde",
-     "metin: Hastanesinde → Hastanesi'nde"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261230-antalya-kepez-sehir-hastanesinde-saglik-yuvam-gunduz-49da6.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "6db56b1d8fe905f9",
-    "puan": 8,
-    "gerekce": "Kreş ve anaokulu sınıf ortamını başarılı şekilde yansıtıyor, okuru yanıltmıyor.",
-    "gorunen": "Bulanık arka planda anaokulu sınıfı ve masalar",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
   {
    "tarih": "2026-12-30T14:19:02+03:00",
    "baslik": "Antalya'da yerli CAR-T tedavisi uygulanan ilk hasta taburcu edildi",
@@ -11220,6 +11104,113 @@
    "baslik": "Alanya'da eşi tarafından eve kilitlenen anne ve bebek kurtarıldı",
    "dosya": "20261225-alanyada-esi-tarafindan-eve-kilitlenen-anne-ve-bebek-dbaa3.md",
    "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T18:19:44+03:00",
+   "baslik": "Manavgat'da silah kaçakçılığı operasyonunda yakalanan şüpheli tutuklandı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-silah-kacakciligi-operasyonunda-yakalanan-supheli-tutuklandi-119568037",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik",
+     "kaynak karşılaştırması: rakam"
+    ],
+    "degisiklikler": [
+     "baslik: ta → da"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261231-manavgatda-silah-kacakciligi-operasyonunda-yakalanan-supheli-84752.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-31T18:19:55+03:00",
+   "baslik": "Antalya otelleri 2027 yılbaşı konser programlarını açıkladı",
+   "kaynak": "CNN Türk",
+   "kaynak_url": "https://www.cnnturk.com/turkiye/2027-yilbasi-programlari-unlu-isimlerin-sahne-alacagi-mekanlar-ve-bilet-fiyatlari-antalya-istanbul-ve-kktc-otellerinde-yilbasi-3517726",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "tarih kaynakla uyuşmuyor"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261231-antalya-otelleri-2027-yilbasi-konser-programlarini-acikladi-708d7.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-31T18:20:02+03:00",
+   "baslik": "Alanya alaaddin keykubat Üniversitesi 2026 yılındaki çalışmalarını açıkladı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/alku-rektoru-turkdogan-2026-yilinda-bircok-alanda-basariya-imza-attik",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "yeni özel ad"
+    ],
+    "degisiklikler": [],
+    "kurallar": [
+     "başlık cümle düzenine getirildi: Alanya Alaaddin Keykubat Üniversitesi 2026 yılındaki çalışmalarını açıkladı → Alanya alaaddin keykubat Üniversitesi 2026 yılındaki çalışmalarını açıkladı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261231-alanya-alaaddin-keykubat-universitesi-2026-yilindaki-d718c.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-31T18:20:37+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T18:20:37+03:00",
+   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
+   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T18:20:37+03:00",
+   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
+   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T18:20:37+03:00",
+   "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
+   "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T18:20:37+03:00",
+   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
+   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T18:20:37+03:00",
+   "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
+   "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
+   "deneme": 3,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
