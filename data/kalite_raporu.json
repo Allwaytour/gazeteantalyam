@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-21T10:32:31+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-21T11:02:28+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6920,86 +6907,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.5,
    "islenen": 9
+  },
+  {
+   "tarih": "2026-12-31T17:19:28+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-30T11:50:04+03:00",
-   "baslik": "Alanya'da öğrenciler arasında solunum yolu hastalıkları endişesi",
-   "dosya": "20261225-alanyada-ogrenciler-arasinda-solunum-yolu-hastaliklari-5aa2d.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T12:17:36+03:00",
-   "baslik": "Yeni Parti'den AK Parti'ye Antalya tepkisi",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/yeni-partiden-ak-partiye-antalya-tepkisi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261230-yeni-partiden-ak-partiye-antalya-tepkisi-9f690.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-30T12:17:59+03:00",
-   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
-   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons, pixabay): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T12:17:59+03:00",
-   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
-   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons, pixabay): aday yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T12:17:59+03:00",
-   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
-   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons, pixabay): aday yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T12:17:59+03:00",
-   "baslik": "Manavgat Yeni Yıl Pazarı Cumhuriyet Meydanı'na taşınıyor",
-   "dosya": "20261224-manavgat-yeni-yil-pazari-cumhuriyet-meydanina-tasiniyor-eb7db.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons, pixabay): aday yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T12:17:59+03:00",
-   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
-   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons, pixabay): aday yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T12:17:59+03:00",
-   "baslik": "Antalya'da 12 otobüs hattının güzergahı 27 Aralık'ta değişiyor",
-   "dosya": "20261225-antalyada-12-otobus-hattinin-guzergahi-27-aralikta-degisiyor-d8db1.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons, pixabay): aday yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-30T12:47:56+03:00",
    "baslik": "Antalya'da 2027 yılı serbest muhasebecilik asgari ücretleri belirlendi",
@@ -11216,6 +11139,91 @@
    "baslik": "Alanya'da eşi tarafından eve kilitlenen anne ve bebek kurtarıldı",
    "dosya": "20261225-alanyada-esi-tarafindan-eve-kilitlenen-anne-ve-bebek-dbaa3.md",
    "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T17:19:46+03:00",
+   "baslik": "Alanya Avsallar Mahallesi için imar planı değişikliği askıya çıktı",
+   "kaynak": "Alanya Belediyesi",
+   "kaynak_url": "https://www.alanya.bel.tr/duyurular/avsallar-mahallesi-kargi-serisi-200-ve-202-nolu-orman-bolmelerinde-acik-spor-tesisi-alani-ve-kapali-spor-tesisi-alani-planlanmasina-iliskin-hazirlanan-1-1000-olcekli-uygulama-imar-plani-degisiklig/36663",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261231-alanya-avsallar-mahallesi-icin-imar-plani-degisikligi-askiya-fc61c.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-31T17:21:10+03:00",
+   "baslik": "Alanya'daki Oba Anadolu Lisesinin adı Hayri Doğan Anadolu Lisesi oldu",
+   "kaynak": "Alanya Türk",
+   "kaynak_url": "https://www.alanyaturk.com/hayri-doganin-adi-alanyada-liseye-verildi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynakta bulunmayan sayı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20261231-alanyadaki-oba-anadolu-lisesinin-adi-hayri-dogan-anadolu-11971.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2026-12-31T17:21:22+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T17:21:22+03:00",
+   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
+   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T17:21:22+03:00",
+   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
+   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T17:21:22+03:00",
+   "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
+   "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T17:21:22+03:00",
+   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
+   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T17:21:22+03:00",
+   "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
+   "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
+   "deneme": 3,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
