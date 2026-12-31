@@ -42,7 +42,7 @@ kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/dereye-dusen-
 bekleme:
   ilk: '2026-12-24T14:33:21+03:00'
   deneme: 1
-  sonraki: '2026-12-31T03:33:19+03:00'
+  sonraki: '2026-12-31T04:33:22+03:00'
   brief:
     ana_konu: Serik'te dereye düşen çocuğu arama çalışmaları
     olmasi_gereken:
@@ -65,7 +65,7 @@ bekleme:
     - AFAD çalışma
     tarihi_haber: false
     hassas: true
-  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798111522
 ---
 Serik ilçesi Tekke Mahallesi'nden geçen Tekke Deresi'nin kenarında 13 Aralık'ta saat 14.00 sıralarında oyun oynayan Murat ve Berat Çakar kardeşler, yağış nedeniyle su seviyesi yükselen dereye düştü. Yanlarındaki kız kardeşlerinin durumu bildirdiği babaları Sabri Çakar'ın ihbarı üzerine bölgeye AFAD, jandarma ve sağlık ekipleri sevk edildi. 14 Aralık'ta yapılan arama çalışmalarında Berat Çakar'ın cansız bedenine, suya düştüğü noktanın yaklaşık 4 kilometre ilerisinde, tarihi Ayvalı Kemer Köprüsü yakınlarındaki sazlıklar arasında ulaşıldı.
