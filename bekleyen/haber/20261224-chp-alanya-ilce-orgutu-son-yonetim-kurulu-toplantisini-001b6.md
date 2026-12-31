@@ -43,8 +43,8 @@ kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/chp-alanyada-2026nin-son-yonetim-kurulu-toplantisi-yapildi
 bekleme:
   ilk: '2026-12-24T16:36:10+03:00'
-  deneme: 1
-  sonraki: '2026-12-31T11:03:52+03:00'
+  deneme: 2
+  sonraki: '2026-12-25T04:36:10+03:00'
   brief:
     ana_konu: CHP Alanya İlçe Başkanlığında yönetim kurulu toplantısı yapılması
     olmasi_gereken:
@@ -66,7 +66,7 @@ bekleme:
     - siyasi parti yönetim kurulu
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: adayların hepsi elendi (tekrar/indirme/kalite)
   kaynak_ts: 1798118100
 ---
 Cumhuriyet Halk Partisi Alanya İlçe Başkanlığında Kadın ve Gençlik Kolları başkanlarının katılımıyla 2026 yılının son yönetim kurulu toplantısı yapıldı. Toplantıda, ilçe örgütünün yıl boyunca yürüttüğü çalışmalar genel hatlarıyla değerlendirilirken örgüt içi faaliyetler ve yeni yıl hedefleri üzerine görüş alışverişinde bulunuldu.
