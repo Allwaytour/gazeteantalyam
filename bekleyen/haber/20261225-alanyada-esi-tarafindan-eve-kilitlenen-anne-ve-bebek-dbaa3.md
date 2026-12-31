@@ -42,7 +42,7 @@ kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/alanyada-esin
 bekleme:
   ilk: '2026-12-25T12:39:09+03:00'
   deneme: 0
-  sonraki: '2026-12-31T03:03:35+03:00'
+  sonraki: '2026-12-31T04:03:29+03:00'
   brief:
     ana_konu: Alanya'da jandarma ve itfaiye ekiplerinin evde mahsur kalanları kurtarma çalışması
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - itfaiye ekipleri
     tarihi_haber: false
     hassas: true
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798191000
 ---
 Alanya'nın Avsallar Mahallesi'nde sabah saat 09.00 sıralarında A.Y. (23), eşi Ü.Y. (33) tarafından 3 aylık bebeğiyle birlikte evde kapı kilitlenerek mahsur bırakıldığını bildirdi. İhbar üzerine adrese jandarma ve itfaiye ekipleri sevk edildi.
