@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-21T18:33:17+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 1,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 1,
-   "kaynak": {
-    "pixabay": 1
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 7.0,
-   "islenen": 10
-  },
-  {
    "tarih": "2026-12-21T19:03:06+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6891,149 +6876,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 8
+  },
+  {
+   "tarih": "2027-01-01T02:19:51+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 2,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-30T22:21:33+03:00",
-   "baslik": "Alanya'da Anavatan Partisi teşkilatı topluca istifa etti",
-   "dosya": "20261225-alanyada-anavatan-partisi-teskilati-topluca-istifa-etti-71644.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T22:21:33+03:00",
-   "baslik": "Alanya'da baba oğul kavgasında oğul satırla saldırdı, baba tabancayla vurdu",
-   "dosya": "20261225-alanyada-baba-ogul-kavgasinda-ogul-satirla-saldirdi-baba-fdb6c.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T22:48:14+03:00",
-   "baslik": "Alanya'da tropikal meyve ihracat hedefi 300 milyon adet olarak belirlendi",
-   "kaynak": "KARAR",
-   "kaynak_url": "https://www.karar.com/guncel-haberler/250-gr-uzeri-kapis-kapis-satiliyor-alanyadan-avrupaya-ihracat-hedefi-2093738",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "baslik: metin Türkçe karaktersiz"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261230-alanyada-tropikal-meyve-ihracat-hedefi-300-milyon-adet-2e26f.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-30T22:48:26+03:00",
-   "baslik": "İçişleri Bakanlığından Ramazan genelgesi: Gösterişli iftarlara son",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/icislerinden-81-ile-ramazan-genelgesi-gosterisli-iftarlara-son",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "yeni özel ad"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261230-icisleri-bakanligindan-ramazan-genelgesi-gosterisli-757ef.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-30T22:49:25+03:00",
-   "baslik": "Manavgat'taki tanıtım etkinliğinin hazÄ±rlÄ±klarÄ± değerlendirildi",
-   "kaynak": "Nehir Haber",
-   "kaynak_url": "https://www.nehir.net/manavgat-son-dakika-haberleri/ne-varsa-manavgat-ta-var-etkinliginin-hazirliklari-degerlendirildi-27249242",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "yazım değişikliği haberin anlamını etkileyebilir",
-     "tarih kaynakla uyuşmuyor",
-     "yeni özel ad"
-    ],
-    "degisiklikler": [
-     "baslik: tanitim → tanıtım",
-     "baslik: etkinliÄinin → etkinliğinin",
-     "baslik: deÄerlendirildi → değerlendirildi",
-     "spot: OdasÄ±nda → Odasında",
-     "spot: yapÄ±lan → yapılan",
-     "spot: toplantÄ±da → toplantıda",
-     "spot: dÃ¼zenlenecek → düzenlenecek",
-     "spot: etkinliÄin → etkinliğin",
-     "spot: planlamasÄ± → planlaması",
-     "metin: Ä±n → ın",
-     "metin: deÄerlerini → değerlerini",
-     "metin: tanÄ±tmak → tanıtmak",
-     "metin: amacÄ±yla → amacıyla",
-     "metin: dÃ¼zenlenecek → düzenlenecek",
-     "metin: etkinliÄinin → etkinliğinin",
-     "metin: OdasÄ±nda → Odasında",
-     "metin: gerÃ§ekleÅtirilen → gerçekleştirilen",
-     "metin: toplantÄ±da → toplantıda",
-     "metin: deÄerlendirildi → değerlendirildi",
-     "metin: OdasÄ± → Odası",
-     "metin: OdasÄ± → Odası",
-     "metin: SanatkÃ¢rlar → Sanatkârlar",
-     "metin: OdasÄ± → Odası",
-     "metin: OdasÄ± → Odası",
-     "metin: DerneÄi → Derneği"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261230-manavgattaki-tanitim-etkinliginin-haza-rla-klara-f4b2d.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-30T22:49:30+03:00",
-   "baslik": "Alanya'da 102 mahallenin tek kadın delegesi Emine Esen oldu",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/alanyada-102-mahallenin-tek-kadin-delegesi-oldu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: baslik"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261230-alanyada-102-mahallenin-tek-kadin-delegesi-emine-esen-oldu-e305b.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-30T22:49:53+03:00",
-   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
-   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T22:49:53+03:00",
-   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
-   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T22:49:53+03:00",
-   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
-   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-30T22:49:53+03:00",
    "baslik": "Manavgat Yeni Yıl Pazarı Cumhuriyet Meydanı'na taşınıyor",
@@ -11215,6 +11075,117 @@
    "tarih": "2027-01-01T01:52:27+03:00",
    "baslik": "Alanya'da baba oğul kavgasında oğul satırla saldırdı, baba tabancayla vurdu",
    "dosya": "20261225-alanyada-baba-ogul-kavgasinda-ogul-satirla-saldirdi-baba-fdb6c.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T02:20:09+03:00",
+   "baslik": "Manavgat'ta Mekke'nin Fethi ve Kudüs Gecesi programı yapıldı",
+   "kaynak": "Habertürk",
+   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/manavgatta-mekkenin-fethi-ve-kudus-gecesi-programi-duzenlendi-119568453",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20270101-manavgatta-mekkenin-fethi-ve-kudus-gecesi-programi-yapildi-9f05b.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "e85f70806b9f896b",
+    "puan": 7,
+    "gerekce": "Etkinlik ve kalabalık bir salon ortamını net şekilde yansıttığı için uygun.",
+    "gorunen": "Dev ekranlı büyük bir konferans salonunu dolduran kalabalık",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2027-01-01T02:21:01+03:00",
+   "baslik": "Alanya'da turizm sektörü temsilcilerinden 2027 yılı için temkinli yaklaşım",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/sektor-temsilcileri-2027-beklentilerini-siraladi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20270101-alanyada-turizm-sektoru-temsilcilerinden-2027-yili-icin-128c1.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2027-01-01T02:22:28+03:00",
+   "baslik": "Kumluca'da site sakinlerinden kasap işletmesine koku ve gürültü tepkisi",
+   "kaynak": "Basın Gazetesi",
+   "kaynak_url": "https://www.basingazetesi.net/gundem/antalya-kumluca-da-site-sakinlerinden-kasap-isletmesine-tepki-96929",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261231-kumlucada-site-sakinlerinden-kasap-isletmesine-koku-ve-a26f2.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2027-01-01T02:22:47+03:00",
+   "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
+   "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T02:22:47+03:00",
+   "baslik": "Alanya Üniversitesi YÖK raporuna göre uluslararası değişimde birinci",
+   "dosya": "20261225-alanya-universitesi-yok-raporuna-gore-uluslararasi-degisimde-1359d.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T02:22:47+03:00",
+   "baslik": "Alanya'da Anavatan Partisi teşkilatı topluca istifa etti",
+   "dosya": "20261225-alanyada-anavatan-partisi-teskilati-topluca-istifa-etti-71644.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T02:22:47+03:00",
+   "baslik": "Alanya'da eşi tarafından eve kilitlenen anne ve bebek kurtarıldı",
+   "dosya": "20261225-alanyada-esi-tarafindan-eve-kilitlenen-anne-ve-bebek-dbaa3.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T02:22:47+03:00",
+   "baslik": "Alanya'da evsiz vatandaşlar için kış dönemi barınma çalışması başlatıldı",
+   "dosya": "20261225-alanyada-evsiz-vatandaslar-icin-kis-donemi-barinma-calismasi-527b9.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T02:22:47+03:00",
+   "baslik": "Alanya'da evsizler kış aylarında güvenli konaklama alanlarına yerleştirilecek",
+   "dosya": "20261225-alanyada-evsizler-kis-aylarinda-guvenli-konaklama-alanlarina-3a8f7.md",
    "deneme": 2,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
