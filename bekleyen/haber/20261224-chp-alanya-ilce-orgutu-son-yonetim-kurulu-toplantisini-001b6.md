@@ -44,7 +44,7 @@ kaynak_url: https://www.alanyaturk.com/chp-alanyada-2026nin-son-yonetim-kurulu-t
 bekleme:
   ilk: '2026-12-24T16:36:10+03:00'
   deneme: 2
-  sonraki: '2026-12-31T19:05:37+03:00'
+  sonraki: '2026-12-31T20:06:39+03:00'
   brief:
     ana_konu: CHP Alanya İlçe Başkanlığında yönetim kurulu toplantısı yapılması
     olmasi_gereken:
