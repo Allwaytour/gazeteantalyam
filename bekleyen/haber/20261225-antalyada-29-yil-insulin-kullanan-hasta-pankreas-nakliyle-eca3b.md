@@ -42,7 +42,7 @@ kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/gunde-4-defa-
 bekleme:
   ilk: '2026-12-25T11:39:08+03:00'
   deneme: 0
-  sonraki: '2026-12-31T06:44:51+03:00'
+  sonraki: '2026-12-31T14:19:35+03:00'
   brief:
     ana_konu: Pankreas nakliyle sağlığına kavuşan hasta ve tedavi süreci
     olmasi_gereken:
@@ -61,7 +61,7 @@ bekleme:
     - Antalya hastane binası
     tarihi_haber: false
     hassas: true
-  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798186847
 ---
 Çocuk yaşta Tip 1 diyabet tanısı konulan ve 29 yıl boyunca günde 4 kez insülin kullanan 32 yaşındaki Buket Çekiççioğlu, pankreas nakliyle rahatsızlığından kurtuldu.
