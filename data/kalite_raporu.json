@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-21T09:02:20+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 1,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-21T09:32:18+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6917,131 +6904,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 7
+  },
+  {
+   "tarih": "2026-12-31T15:19:00+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 7
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-30T11:20:45+03:00",
-   "baslik": "Konyaaltı Belediye Başkanı Kotan sendika temsilcileriyle bir araya geldi",
-   "dosya": "20261224-konyaalti-belediye-baskani-kotan-sendika-temsilcileriyle-bir-4ee4f.md",
-   "deneme": 3,
-   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "iptal"
-  },
-  {
-   "tarih": "2026-12-30T11:20:45+03:00",
-   "baslik": "Manavgat Yeni Yıl Pazarı Cumhuriyet Meydanı'na taşınıyor",
-   "dosya": "20261224-manavgat-yeni-yil-pazari-cumhuriyet-meydanina-tasiniyor-eb7db.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T11:20:45+03:00",
-   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
-   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-30T11:31:34+03:00",
-   "baslik": "Antalya Amatör Küme U17 Ligi'ndeki maçta 9 kırmızı kart çıktı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/futbol-macinda-gorulmemis-olay-saha-ici-ve-tribunler-karisti-9-kirmizi-kart-cikti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "yeni özel ad"
-    ],
-    "degisiklikler": [],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261230-antalya-amator-kume-u17-ligindeki-macta-9-kirmizi-kart-cikti-a8075.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-30T11:31:59+03:00",
-   "baslik": "Housekeeping 365 zirvesi Antalya'da başladı",
-   "kaynak": "Tourism Today",
-   "kaynak_url": "https://www.tourismtoday.net/turizm-haberleri/guncel/turizm-sektorunun-gorunmeyen-kahramanlari-housekeeping-365-zirvesi-ile-antalyada-bulustu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: tarih"
-    ],
-    "degisiklikler": [
-     "baslik: Housekeepıng → Housekeeping",
-     "metin: housekeepıng → housekeeping"
-    ],
-    "kurallar": [
-     "metin: kesme işareti tek karaktere indirildi",
-     "başlık cümle düzenine getirildi: Housekeeping 365 Zirvesi Antalya'da başladı → Housekeeping 365 zirvesi Antalya'da başladı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261230-housekeeping-365-zirvesi-antalyada-basladi-7afeb.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-30T11:32:30+03:00",
-   "baslik": "Ticaret Bakanlığı 245 personel alacak ve Antalya'ya kontenjan ayırdı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/kamuda-245-kisilik-istihdam-antalya-da-listede",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "metin: Resmi → Resmî"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261230-ticaret-bakanligi-245-personel-alacak-ve-antalyaya-kontenjan-2433a.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "7a4bad60d922890a",
-    "puan": 8,
-    "gerekce": "Personel alımı ve başvuru sürecini simgeleyen net ve uygun bir bilgisayar/klavye görselidir.",
-    "gorunen": "Üzerinde yeşil renkle 'Apply now' yazılı enter tuşu bulunan bilgisayar klavyesi.",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-30T11:33:07+03:00",
-   "baslik": "Elektrik tüketim sınırında bölgesel iklim talebi",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalya-dogalgaz-uygulamasini-elektrikte-talep-etti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261230-elektrik-tuketim-sinirinda-bolgesel-iklim-talebi-8255f.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "5fb4e3a49cd23b60",
-    "puan": 7,
-    "gerekce": "Elektrik tüketimini ve sayaç kavramını temsil ediyor, haberin konusuna uygun.",
-    "gorunen": "Sarı duvar üzerinde sayaç ve renkli prizler.",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
   {
    "tarih": "2026-12-30T11:33:48+03:00",
    "baslik": "Alanya MÜSİAD'da Filistin meselesi ve Gazze'deki insani durum ele alındı",
@@ -11278,6 +11156,77 @@
    "deneme": 3,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T15:19:42+03:00",
+   "baslik": "Alacabel tüneli trafiğe açıldı: 40 viraj devre dışı kaldı",
+   "kaynak": "Son Dakika",
+   "kaynak_url": "https://www.sondakika.com/cevre/haber-antalya-konya-guzergahinda-alacabel-tuneli-acildi-20579441/",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "baslik: Tüneli → tüneli"
+    ],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20261231-alacabel-tuneli-trafige-acildi-40-viraj-devre-disi-kaldi-c1c57.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2026-12-31T15:20:04+03:00",
+   "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
+   "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T15:20:04+03:00",
+   "baslik": "Alanya Ülkü Ocakları'nda Yeşilay heyeti ağırlandı",
+   "dosya": "20261225-alanya-ulku-ocaklarinda-yesilay-heyeti-agirlandi-7aab6.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T15:20:04+03:00",
+   "baslik": "Alanya Üniversitesi YÖK raporuna göre uluslararası değişimde birinci",
+   "dosya": "20261225-alanya-universitesi-yok-raporuna-gore-uluslararasi-degisimde-1359d.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T15:20:04+03:00",
+   "baslik": "Alanya'da Anavatan Partisi teşkilatı topluca istifa etti",
+   "dosya": "20261225-alanyada-anavatan-partisi-teskilati-topluca-istifa-etti-71644.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T15:20:04+03:00",
+   "baslik": "Alanya'da baba oğul kavgasında oğul satırla saldırdı, baba tabancayla vurdu",
+   "dosya": "20261225-alanyada-baba-ogul-kavgasinda-ogul-satirla-saldirdi-baba-fdb6c.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2026-12-31T15:20:04+03:00",
+   "baslik": "Alanya'da eşi tarafından eve kilitlenen anne ve bebek kurtarıldı",
+   "dosya": "20261225-alanyada-esi-tarafindan-eve-kilitlenen-anne-ve-bebek-dbaa3.md",
+   "deneme": 1,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "bekliyor (sonraki deneme 18:39)"
   }
  ]
 }
