@@ -44,7 +44,7 @@ kaynak_url: https://www.mansetalanya.com/alanya-kaymakamligi-harekete-gecti-soka
 bekleme:
   ilk: '2026-12-25T23:37:13+03:00'
   deneme: 1
-  sonraki: '2026-12-31T22:35:36+03:00'
+  sonraki: '2027-01-01T00:05:56+03:00'
   brief:
     ana_konu: Alanya'da evsiz vatandaşlar için başlatılan barınma projesi
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - kaymakamlık binası
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798200240
 ---
 Alanya Kaymakamlığı, kış şartlarında sokakta yaşamak zorunda kalan evsiz ve kimsesiz vatandaşlar için çalışma başlattı. Alanya Sosyal Yardımlaşma ve Dayanışma Vakfı, Alanya Sosyal Hizmet Merkezi Müdürlüğü ile emniyet ve jandarma ekiplerinin iş birliğiyle yürütülen projede, barınma imkânı bulunmayan kişiler tespit ediliyor.
