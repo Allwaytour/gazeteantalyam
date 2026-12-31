@@ -44,7 +44,7 @@ kaynak_url: https://www.mansetalanya.com/alanya-kaymakamligi-harekete-gecti-soka
 bekleme:
   ilk: '2026-12-25T23:37:13+03:00'
   deneme: 1
-  sonraki: '2026-12-31T21:36:02+03:00'
+  sonraki: '2026-12-31T22:35:36+03:00'
   brief:
     ana_konu: Alanya'da evsiz vatandaşlar için başlatılan barınma projesi
     olmasi_gereken:
