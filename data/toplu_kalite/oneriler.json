@@ -290532,7 +290532,7 @@
   },
   "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
    "surum": "t2",
-   "tarih": "2026-12-31T16:49:14+03:00",
+   "tarih": "2026-12-31T19:49:49+03:00",
    "baslik": "Antalya'da otobüs kazası: 10 ölü",
    "durum": "bekliyor",
    "metin": {},
@@ -290550,8 +290550,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 3,
-     "gerekce": "Görsel, Antalya'daki otobüs kazasıyla doğrudan ilişkili değildir; sadece genel bir karayolu ve trafik ışığı manzarası sunmaktadır.",
-     "gorunen": "Gece vakti virajlı bir yolda araçların far ışıklarının uzun pozlama ile çekilmiş hâli.",
+     "gerekce": "Ölümlü otobüs kazası haberi için olay yeri veya kaza görseli yerine stok trafik fotoğrafı kullanılmış, yetersiz.",
+     "gorunen": "Gece vakti virajlı yolda araçların far izleri.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 3 < 7"
@@ -292953,9 +292953,6 @@
     "once": {
      "url": "/images/haber-gorsel/10c01afc70f61665.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
      "gerekce": "Altyapı çalışmasını genel olarak temsil ediyor ancak stok görsel hissi veriyor ve özgün değil.",
      "gorunen": "Kırsal bir alanda sürdürülen yol ve altyapı inşaat sahası",
@@ -292992,23 +292989,12 @@
       "kapalı alanda ofis toplantısı",
       "stadyum"
      ],
-     "sorgular_en": [
-      "sewage construction site",
-      "drainage pipe installation",
-      "city infrastructure project"
-     ],
-     "sorgular_tr": [
-      "kanalizasyon altyapı çalışması",
-      "Antalya ASAT çalışma",
-      "Döşemealtı şantiye"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "7d3ff725ed3560fa",
-      "kaynak": "kurum",
       "puan": null,
       "gerekce": null,
       "url": "/images/kurum/e7b9ddbb253213c5.jpg",
@@ -293016,7 +293002,6 @@
      },
      {
       "id": "a80ed849c5f4a647",
-      "kaynak": "commons",
       "puan": null,
       "gerekce": null,
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Antalya_B%C3%BCy%C3%BCk%C5%9Fehir_Belediyesi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -293024,7 +293009,6 @@
      },
      {
       "id": "07264e4620f1ecf7",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g929a22b28335ffbd1ebcee685c93859f25a16699cdf70d1ba9d965e5bfae645f48fa5217aca57de8aadfb16a1dad1188335b6f7645fdd0d8fd0e61d7c662a661_640.jpg",
@@ -293032,7 +293016,6 @@
      },
      {
       "id": "85d4faed657bc232",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g82e45cc54973f53d68d94eb69c0c41cd7be7023f3dcf8bd2d302f1f01803eace0ee211593f6658942faed7ccf558f0274bab5000ae37d50d5fcabd31a5240ba5_640.jpg",
@@ -293040,7 +293023,6 @@
      },
      {
       "id": "01f976b2d650d482",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gd7cc8e894604c4da1966464f4382dd1a3367ab2f700461c0d583e27d3595be5375bfd9ab2f206e97bf8af9d0dba54f1e66f22bb959b7ce6b892ec61dd66926f3_640.jpg",
@@ -293048,7 +293030,6 @@
      },
      {
       "id": "24aaac90a622a0bf",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g60985a6cbc68a99ea4cf07f82195d05edb2df38bb1f053e860abcac825640ee14eb56deb84c8afe9c8390410a9570fd6adf32468481f680315274b2fc01d0cf3_640.jpg",
@@ -293056,7 +293037,6 @@
      },
      {
       "id": "d48eaadeb3794ae1",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gcf387a6abd8501d14e7e96102fb4c9ec64c0281b07652015e3ad255df9b61f18c735c4a53963548842cc6356e1e37819_640.jpg",
@@ -293064,7 +293044,6 @@
      },
      {
       "id": "1bd367bc50ebb0c5",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gc093d1aa255efc71bfef6ff184e188110a5aa881f5ac956354456c6b956fdce756a058b2fe9822f8a368ea7c7f1a26f1ac5db67fd549fc5958147b8107a63b34_640.jpg",
@@ -293072,7 +293051,6 @@
      },
      {
       "id": "7eea0e9134c81428",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gfe82e2bf53aa36caf9b2361fd714e6a0c82b0e2d7538a19b0dca5f9e393298fb3c30a0b7d96ac6e4298f59ecf73f4f5c_640.jpg",
@@ -293080,7 +293058,6 @@
      },
      {
       "id": "c1197e0f2ac3c673",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g7d0aedc33780f58b65fc4a464dd78ac656092928a8b58b706be79f9c0f8ba8232d0e9d1ef5f47ac2b31703e25d57db6a857c1223e1c6d2e9ec44b0faf77b0f6e_640.jpg",
@@ -293088,7 +293065,6 @@
      },
      {
       "id": "071726b14b049ba1",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Altyapı çalışmasında kullanılan boruyu gösteriyor ancak stüdyo ortamında çekilmiş stok görsel.",
       "url": "https://pixabay.com/get/g7bf7c884a874a2fcf89ce976a5543930f8909d0dc61a2ac2be3340c7b1b215bfe3c13aba11199fb4cf23f011dfd50bd270fd23d1fa444af6cfe363d5a1ddf23e_640.jpg",
@@ -293096,25 +293072,16 @@
      },
      {
       "id": "f660cd7a49325908",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Genel bir inşaat alanı görüntüsü, kanalizasyon şebekesiyle doğrudan ilişkisi zayıf.",
       "url": "https://pixabay.com/get/g78a65d4d4f263a924803f3a11d875b463a596bd19ae759a0fc1236e1ef5702a23593c1ea34f4cf3f3883f7eaed77a2e90a925ccec1e370ce84f3aedd0ceea6d1_640.jpg",
       "neden": "puan 4 < 7"
      }
     ],
-    "notlar": [
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %41)",
-     "Yerel dizin: 1 başlık, 1 sayfa",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "f605ab92cc983793",
      "yerel_url": "/images/haber-gorsel/f605ab92cc983793.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Kanalizasyon şebekesi yapımında kullanılan boruları net şekilde gösteriyor, haberi iyi destekliyor.",
      "gorunen": "Toprak zeminde üst üste istiflenmiş turuncu renkli altyapı ve kanalizasyon boruları",
@@ -293172,9 +293139,6 @@
     "once": {
      "url": "/images/haber-gorsel/93312298d9ab31dd.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
      "gerekce": "Dış ticaret ve liman faaliyetleriyle kategori düzeyinde ilişkili ancak Antalya'ya özel değil.",
      "gorunen": "Dev konteyner gemileri ve limandaki yükleme vinçleri",
@@ -293204,23 +293168,12 @@
       "spor müsabakası",
       "magazin"
      ],
-     "sorgular_en": [
-      "export import cargo port",
-      "international trade containers",
-      "economic statistics chart"
-     ],
-     "sorgular_tr": [
-      "Antalya liman ticaret",
-      "dış ticaret verileri",
-      "TÜİK bina"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "dee08965fa396183",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g642716db4e6be0f78a67a7a23dcf4890f27d63710a39ed83017783bffe46f6478705682c4ff85ea087aea80c1381efd77345a885723b1acd82b878528fea55cd_640.jpg",
@@ -293228,7 +293181,6 @@
      },
      {
       "id": "48dd15a0c61b6ffd",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g2a941cc8b8e627b90633dbc2e2dfefd23575270d717a1499a8abd8c6fc71056db865028369c20453f4660032e8ae17eebd675e8e55cfb2a73a3c15c4e82f3841_640.jpg",
@@ -293236,7 +293188,6 @@
      },
      {
       "id": "10fdc0079ca24d28",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g25df598628c6db54066d3c8e8375cf20f69e083044c02c7077e1732b2b12974852bbe34920812864c2221bbfc3b526dbe14b09eb0e1ab5e286bad8bb883b00d5_640.jpg",
@@ -293244,7 +293195,6 @@
      },
      {
       "id": "52044962a2d84fa2",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g876f019d9334baf36052ca56833e14d9a65564b8d216e6444d3079b9b77dfcb2fe04302c6a0a536d43fe074d5096bbf6985992810addc04a7550cb5d61e876cd_640.jpg",
@@ -293252,7 +293202,6 @@
      },
      {
       "id": "77a3260a3f6f2240",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g2fc3cdadb5a9aa89c87330644d65a465aa20256c2ec01d936bfa466679057adddee164aa7e560367aa20ca7511b4c659_640.jpg",
@@ -293260,7 +293209,6 @@
      },
      {
       "id": "593e4371552b1b05",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gb7d31685cb9dce9ef6f0a4f2805281458929788250090334905ef71b5f70171d84f11064b66f756394eef2d637d0c054fb1a66c226b8ae58d5b7862e41174ada_640.jpg",
@@ -293268,7 +293216,6 @@
      },
      {
       "id": "2bd98b05f43690cd",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g80535dfa91f901dfe82856edbfac6a81279fc0263a9e7679a9b0e9cbd62821c6198c1121aec9d45a58849a65c622f5a8f28d8489616975f180a4d296ad17e160_640.jpg",
@@ -293276,7 +293223,6 @@
      },
      {
       "id": "2cd7cac0319f670c",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Ekonomi konusuyla dolaylı olarak ilişkili illüstrasyon, doğrudan dış ticaret verilerini veya Antalya'yı yansıtmaz.",
       "url": "https://pixabay.com/get/g05262007a0f4f55aa1a8f4b6d0626a5b36815b2d4bdbf97092876f41ab2ebb6ea3d78d92a23ba4e12e3993666400d1d4e739407521816aa4452e79a47fa1f404_640.jpg",
@@ -293284,7 +293230,6 @@
      },
      {
       "id": "8382ccb8753b2f20",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "İstatistik ve veri haberleri için genel bir konsept görselidir, doğrudan dış ticaret verilerini temsil etmez.",
       "url": "https://pixabay.com/get/g3d227390798c56ff1d2df204db74ba6c97a31d043a8a0dedcf6a3e8897f2eeed20d94bb92c18d4b9a32ef5c2db41415305436ca42d4255a5e45460f7a414723b_640.jpg",
@@ -293292,7 +293237,6 @@
      },
      {
       "id": "166fa7a8ca124437",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Dış ticaret ve taşımacılığı simgeleyen uygun bir stok görsel, ancak spesifik olarak Antalya'yı göstermez.",
       "url": "https://pixabay.com/get/g44b88b1a57f7e33913a4d52eadb3c0001d878f673fdcebf1d4d4ba4d53a0f70b30d3ef75ac5dcbb64d418f72b17d23acaa0bb5a66fed7c4e0a09474ff757cac0_640.jpg",
@@ -293300,7 +293244,6 @@
      },
      {
       "id": "bc5965d31f15311d",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "İhracat ve ithalat taşımacılığını simgeleyen başarılı bir stok denizcilik görselidir.",
       "url": "https://pixabay.com/get/gc912caf7a6342bbe1ad6d3460b34a79c1c2f19587febe71f72c6d2a0a620ce60420b485d7ce10bab608c4ca81ff7b24ab2d0f29296fee1116838c78ab979bbc1_640.jpg",
@@ -293308,25 +293251,16 @@
      },
      {
       "id": "e5d29b9217d62d49",
-      "kaynak": "pixabay",
       "puan": 7,
       "gerekce": "Liman ve ticaret temasını destekler nitelikte ancak genel bir liman görünümüdür.",
       "url": "https://pixabay.com/get/g036e6b023c547f63e3a46813904ea7a294f7330e92bbc6b58cb9131744f294e05fc9634aee7d0af65e2705aed9074bf0f67759709df140e2310ad3e0b0c3fe08_640.jpg",
       "neden": "daha öncelikli uygun aday seçildi"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)",
-     "Commons 'Antalya': 11 dosya izin filtresinde elendi",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "93312298d9ab31dd",
      "yerel_url": "/images/haber-gorsel/93312298d9ab31dd.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Liman ve ticaret faaliyetlerini somut ve net bir şekilde gösteren kaliteli bir görsel.",
      "gorunen": "Akşam saatlerinde limanda vinçler ve yük gemileri",
@@ -293384,9 +293318,6 @@
     "once": {
      "url": "/images/haber-gorsel/ad91ad9a7a40bf1b.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Seracılık ve bitki üretimini simgeliyor ancak kredi veya finansman haberiyle doğrudan bağ kurmuyor.",
      "gorunen": "Ahşap raflar üzerinde dizilmiş çeşitli saksı bitkileri ve sukulentler",
@@ -293419,23 +293350,12 @@
       "fabrika",
       "kapalı devre bilgisayar"
      ],
-     "sorgular_en": [
-      "modern agricultural greenhouse",
-      "farming greenhouse interior",
-      "vegetable farming greenhouse"
-     ],
-     "sorgular_tr": [
-      "Antalya sera üretimi",
-      "modern tarım serası",
-      "seracılık"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "4de7fb790f657765",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g628822c5ce2db4d97dca865126fc1994c1023dc5d2ac1d9660cf2c9d6e4a1021a235e45e1724de73e14868946a4515322b47c7f6da39837b133ba964bebfee36_640.jpg",
@@ -293443,7 +293363,6 @@
      },
      {
       "id": "54d71a0b836c4d2c",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g74137f0be96683ff5b8e48a62aeb270cfb80d949bd332b27df862457e280128a165d2cb4ef9d2e146a5de621022f1f9e2135f21ad56d66baa180abc04be9f171_640.jpg",
@@ -293451,7 +293370,6 @@
      },
      {
       "id": "30942bf56dee4ee7",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gdb16bd31de3d6c824e477f1d7fc68a21b06bcbea4c933d640004c0f82fa85e94cd166c2eb97853cb350075a046f276f182234e7f688fdf9cf021a6dd05018abb_640.jpg",
@@ -293459,7 +293377,6 @@
      },
      {
       "id": "188ccb1b70eb6988",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g50e545d46f817d30f4d2595a507f3bad2c54cfee77284b540a677d7347c7cfa0aed6ede3f11ffb7d65a25e46c2473bced77b60da9c20d51cef81feb879007090_640.jpg",
@@ -293467,7 +293384,6 @@
      },
      {
       "id": "5cc53427997cc35e",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gbc0d2d8de7c092fb0175f78fb6954d4b040f343eb525faeb6c31168790b687531cd53fcd0ffdbc6075a97469ffb9084527120128e84ed37c9e41ed7f1bebb546_640.jpg",
@@ -293475,7 +293391,6 @@
      },
      {
       "id": "f4f564da36a2d2ef",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g5fed7c7f061b4d7de5630dfa81095ffe900598c43cd6ad4c185154dc8518f63435c0dd4f13ee00b11a9311c8f677bfb43feb55f9474bf4696083612dd6edfc2c_640.jpg",
@@ -293483,7 +293398,6 @@
      },
      {
       "id": "62b187d61e3e4f73",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g6b551fd0c610513af2318b5c35884437e13f015ef270c8b956948a5d2cce166e958cfa04ad47bfdb8bdbae4ae673944e7643a37db3bc14a75a68d46fb968ca48_640.jpg",
@@ -293491,7 +293405,6 @@
      },
      {
       "id": "d0c97f9fa04e7a29",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g9d15d9520937fb9fc25b8503b159c4d9f68f4b2ecb1466ba7ff27fd2d7a914c155959a949c23d38cd2cb3a2f0bca097c9e91634cb2dab567186bb9097942275d_640.jpg",
@@ -293499,7 +293412,6 @@
      },
      {
       "id": "20222d3a8757fc2f",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gad5ea6f713d1fdd82e9202df87aab2dc27c0f942a3de9848f5ca46622fb63df098ed6da089d17aec33b4e790e54dbec06d47d058944d9364f34d4d36739d3c04_640.jpg",
@@ -293507,7 +293419,6 @@
      },
      {
       "id": "89a050cc16d858b3",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g7f754173abe6624ca5ad01d951f44ff363c17899b37a2217ab45602176be3b81b0258d7d554adaca4987f0841b2d644633b239c54ce41f0cc9248875650b76b3_640.jpg",
@@ -293515,7 +293426,6 @@
      },
      {
       "id": "1cbf07caee8dc826",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g8df4f7e3e5dba721140f5b111d6369aa2774cb348284c7e9a917a432eb6d14be8a8a58ecc47cca4392af511e2bd9e225e4e10acedbb74e1ec3ffa86671459c70_640.jpg",
@@ -293523,24 +293433,16 @@
      },
      {
       "id": "4f9f2d3b6d917ddc",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g835a98d124c38298c23aae9bc29a348f9dbc4f571f8c6b2b3f08ccd4a515ba26b5611841b2ac1302ff49f722b99aa20c23b36bcb36b3f677ea427b82a6188249_640.jpg",
       "neden": "teknik ret: çözünürlük yetersiz"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "774113641c5a81e7",
      "yerel_url": "/images/haber-gorsel/774113641c5a81e7.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Seracılık ve tarımsal üretimi somut bir şekilde çok iyi yansıtıyor.",
      "gorunen": "Elde tutulan köklü bir fide ve arka planda sera",
@@ -293613,7 +293515,7 @@
   },
   "20261231-alanyali-ogrenci-irfan-yeni-kuran-i-kerim-okuma-yarismasinda-88987.md": {
    "surum": "t2",
-   "tarih": "2026-12-31T16:49:14+03:00",
+   "tarih": "2026-12-31T19:49:49+03:00",
    "baslik": "Alanyalı öğrenci İrfan Yeni Kur'an-ı Kerim okuma yarışmasında üçüncü oldu",
    "durum": "bekliyor",
    "metin": {},
@@ -293630,12 +293532,14 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 3,
-     "gerekce": "Haberde adı geçen ödüllü öğrenci İrfan Yeni'nin yerine başka bir çocuğun yüzü öne çıktığı için uygun değil.",
-     "gorunen": "Önünde Kur'an-ı Kerim duran takkeli çocuk",
-     "ihlaller": [],
+     "puan": 4,
+     "gerekce": "Haberde adı geçen İrfan Yeni yerine başka bir çocuk kullanılmış, yarışmayı değil genel bir tematik görseli yansıtıyor.",
+     "gorunen": "Caminin içinde rahle önünde oturan takkeli küçük çocuk.",
+     "ihlaller": [
+      "yanlis_kisi"
+     ],
      "taninir_yuz": true,
-     "neden": "puan 3 < 7"
+     "neden": "puan 4 < 7; kesin ret: yanlis_kisi"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -293688,9 +293592,6 @@
     "once": {
      "url": "/images/haber-gorsel/f5eaf36fa36d74bd.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Yeni açılan tesisi ve atmosferi başarılı şekilde yansıtıyor, okuru yanıltmıyor.",
      "gorunen": "Deniz kenarında ahşap teraslı modern bir restoran ve oturma alanları",
@@ -293720,9 +293621,6 @@
     "once": {
      "url": "/images/haber-gorsel/1b84aecc9eae2f00.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Haberin olayını ve Konyaaltı Sahili'ndeki kış vakti denize girme hareketliliğini açıkça gösteriyor.",
      "gorunen": "Güneşli havada kumsalda yürüyen ve denize giren insanlar",
@@ -293738,7 +293636,7 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-31T16:51:18+03:00",
+  "guncelleme": "2026-12-31T19:51:07+03:00",
   "islenen": 2479,
   "toplu_grup": 469,
   "tek_tek_grup": 2008,
