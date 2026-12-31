@@ -290532,7 +290532,7 @@
   },
   "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
    "surum": "t2",
-   "tarih": "2026-12-31T02:58:48+03:00",
+   "tarih": "2026-12-31T03:18:08+03:00",
    "baslik": "Antalya'da otobüs kazası: 10 ölü",
    "durum": "bekliyor",
    "metin": {},
@@ -290549,12 +290549,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 5,
-     "gerekce": "Otobüs kazası haberinde kaza anına veya otobüse yer verilmemiş, sadece genel bir karayolu uzun pozlama fotoğrafı kullanılmış.",
-     "gorunen": "Gece vakti virajlı bir yolda hareket halindeki araçların ışık izleri",
+     "puan": 3,
+     "gerekce": "Görsel belirli bir kazayı veya otobüsü göstermiyor, sadece genel bir gece yolu stok fotoğrafı niteliğinde.",
+     "gorunen": "Gece vakti virajlı bir yolda araçların far izlerinin oluşturduğu ışık çizgileri.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 5 < 7"
+     "neden": "puan 3 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -292207,9 +292207,6 @@
     "once": {
      "url": "/images/haber-gorsel/354bc1bde6b48611.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Yılbaşı güvenlik tedbirleri haberi için sahil güvenlik botu genel düzeyde ilgili olsa da kara birimlerini ve asayişi tam yansıtmıyor.",
      "gorunen": "Denizde seyreden sahil güvenlik botu ve gemisi",
@@ -292247,23 +292244,12 @@
       "yazlık plaj sahnesi",
       "gündüz güneşi"
      ],
-     "sorgular_en": [
-      "police patrol night street",
-      "security checkpoint police car",
-      "police officers night duty"
-     ],
-     "sorgular_tr": [
-      "polis ekibi gece devriye",
-      "Alanya emniyetasayiş",
-      "jandarma trafik kontrolü"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "b74aa4b39f20eb62",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g9e60f716df920de3104abd06c788daae9c40738932da232bbc6310934db1eb4888db77d8a017d62099f694f90c9d49fa61a361ca2651417a76408dd0a91e05bc_640.jpg",
@@ -292271,7 +292257,6 @@
      },
      {
       "id": "f0e21a2648a34ec5",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g52069e7de31edf73d056f063440322a6b5c862462f5ee1b75b000c271bac6cccbc877cb078aff3be912c057a6ba95e1ed33386bb3f37f130dee24b51fe1731bc_640.jpg",
@@ -292279,7 +292264,6 @@
      },
      {
       "id": "93a50723004c2628",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Gece güvenlik önlemi alan polisleri genel olarak yansıtıyor ancak yerli bir görselliği yok.",
       "url": "https://pixabay.com/get/gafa757a948b9d3f38f9645a096ea51e1291864c3fcc5f97cd17732ac6592e6f761bfce857bd9a559d0a9a8da139ed54a997a231502eaa6e5f3c7b0cea2ff964a_640.jpg",
@@ -292287,7 +292271,6 @@
      },
      {
       "id": "d376de3dde39dc9b",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Gerçek haber için uygun olmayan oyuncak figürler içermektedir.",
       "url": "https://pixabay.com/get/g99b04e1de1984ee2687bd8e9b227420e6a1fd32bd4b94c88e1d213e62de855ddd17de6f9572af0c320d209cb86e6028337351f0c7b77f4795585b9fe601ea23c_640.jpg",
@@ -292295,7 +292278,6 @@
      },
      {
       "id": "08376e4e30abbd4b",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Amerika'ya ait NYPD polis aracı Türkiye haberiyle tamamen çelişmektedir.",
       "url": "https://pixabay.com/get/g84a05eafbae19458f575134524caa7a833817557a6dcccb707d269a8eea6c14a3fa82c2b78716ec4869d8fe8be6bdff9e0b6fe6eccbec7877dec17971d1e190a_640.jpg",
@@ -292303,7 +292285,6 @@
      },
      {
       "id": "7e993b4d20cbb1c4",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Brief'teki gündüz güneşi ve yazlık/açık alan kısıtına uymuyor, ayrıca yabancı unsurlar barındırıyor.",
       "url": "https://pixabay.com/get/g675ac66a6c492aee74724c8fa730d1a8861ba033a2d6d5eeb58cf2284b3cf6e2b9d9c5d7bf86cfd8193c19d913b48464_640.jpg",
@@ -292311,7 +292292,6 @@
      },
      {
       "id": "0b6f39942bb6c94e",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Sadece teçhizat detayı gösteriyor, haberin kapsamını ve yılbaşı atmosferini yansıtmaktan uzak.",
       "url": "https://pixabay.com/get/g5e38d2515d27b42b4e109b4baf92899fe61f9ab176c072a003a3e3009b1a1d023dd21956dfd23259fabc2b9aa84f022e_640.jpg",
@@ -292319,7 +292299,6 @@
      },
      {
       "id": "b41f6876b301fbdc",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "ABD'ye ait polis merkezi ve araçları Türkiye'deki Alanya haberi için tamamen uygundur.",
       "url": "https://pixabay.com/get/g4522d931ade354843d2e8713bfea3263816b18b59f403380e20b1c59dd74dfb667145ac08be5624bc913447ac3ed4813_640.jpg",
@@ -292327,7 +292306,6 @@
      },
      {
       "id": "dfdd49bebb51f636",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Yakın plan teçhizat çekimi olup asayiş tedbirleri haberini tek başına temsil edemez.",
       "url": "https://pixabay.com/get/g4f389ffc32a5cb61f92ead5ee9095457dcaf34c6e1b401c1679e4c08d79f8c02885185e5f13154f96cf984eeb8f880ad5a9d471998d3976a9d62da494780bd48_640.jpg",
@@ -292335,7 +292313,6 @@
      },
      {
       "id": "3366afa8698628be",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Genel bir gece devriye görüntüsü sunsa da yabancı bir ülkeye ait olması puanı düşürüyor.",
       "url": "https://pixabay.com/get/ge263ecc95fac9ca197ff79a3e2c27858280b84fde689e6ac248fc54e428784c525b990f0b2ab3dfc836cff9b9a35e965b2a81925df41b38441bd4c511af3224a_640.jpg",
@@ -292343,26 +292320,16 @@
      },
      {
       "id": "4aba22b8ade06a15",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Yabancı dilde yazı ('Lögreglan') ve farklı coğrafya nedeniyle Türkiye haberi için uygun değil.",
       "url": "https://pixabay.com/get/gcae05397dd16d8540c6ebc71e10c097d6e2a86ecd8d6e11c3f7ddd74582aa2fb2f7faad9387dba7e5125c6ac7af3f46d47b874918fed2ee1186131fb6d90821a_640.jpg",
       "neden": "puan 5 < 7"
      }
     ],
-    "notlar": [
-     "Alanya Belediyesi sayfası aynı haber değil (benzerlik %46)",
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %15)",
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %23)",
-     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %38)",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "0d0f08066210da0f",
      "yerel_url": "/images/haber-gorsel/0d0f08066210da0f.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Gece görevi ve güvenlik önlemi konseptine uygun ancak yabancı unsurlar içeriyor.",
      "gorunen": "Gece vakti cadde üzerinde görev yapan polis memurları ve trafik ışıkları.",
@@ -292682,9 +292649,6 @@
     "once": {
      "url": "/images/haber-gorsel/c01d53d5679f68e1.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
      "gerekce": "Haber Alanya Belediyespor'un ligdeki konumuyla ilgili ancak görsel stok tarzı soyut bir voleybol topu içeriyor, özel bir maç veya takımı yansıtmıyor.",
      "gorunen": "Mavi su zemininde duran bir voleybol topu",
@@ -292721,23 +292685,12 @@
       "futbol sahası",
       "basketbol potası"
      ],
-     "sorgular_en": [
-      "volleyball match indoor",
-      "volleyball players spiking",
-      "men volleyball game"
-     ],
-     "sorgular_tr": [
-      "voleybol maçı salon",
-      "Efeler Ligi voleybol",
-      "Alanya Belediyespor voleybol"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "0e6ae9c9016115e2",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g4b706dec87dde17943e79f199da4d08e3dbba488a3086cacea3ccd1a80c046d9a37bd1b6c589c1e8682efe21372ac2c483b6d11cf4a192538ffc870811320a38_640.jpg",
@@ -292745,7 +292698,6 @@
      },
      {
       "id": "00837e950ece5812",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ga823bda44f6cb594da2edd4257a7969c6ba7336617717e9f45b9e9bad2dd638f4926c4cbebb71728c99e096dcb040c09_640.jpg",
@@ -292753,7 +292705,6 @@
      },
      {
       "id": "ddf691194fad7196",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gb1f992d49ba4cc1e39179fcc2a2dcb591fc29d0e91410c4f2aba16ada2a5bce152581c3697862deec6adcc45fc97b2ab_640.jpg",
@@ -292761,7 +292712,6 @@
      },
      {
       "id": "dadb307fc44bd6ae",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g3e65cdc557eadd28c6e26515d6491f6ac22e37e20eb9868830b1114d13c13091861ba369faee927aaebc0b2217528d20_640.jpg",
@@ -292769,7 +292719,6 @@
      },
      {
       "id": "ad84b91ad65d91e5",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gf30cae3a3478b8d35788057f4c4ff69cc16d194bcf1f78c3cc68488521b2ccdcccb252cc744a33b6bbf94376d366503c_640.jpg",
@@ -292777,7 +292726,6 @@
      },
      {
       "id": "5b82f989d62bf86e",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gbdfab946b50280706ca5f67ea8225676bf8ab5c26e70911c46ebafbfcb829b67fb8ce83aa8fcd0134b36eaf0315de2c8c45bed8ac3206a05317c3ee812043d64_640.jpg",
@@ -292785,7 +292733,6 @@
      },
      {
       "id": "69a35220d837b9f1",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g5bb64546fa36d1ae59a4459f6edc0c5f5d4f0aa484d93eb920ef5cbca3c8b76d476d5abccebebdd7222f7190c7c4797d1e9bfa8d0d46f498c6420d688c47461a_640.jpg",
@@ -292793,7 +292740,6 @@
      },
      {
       "id": "c54a1ae600095e93",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g7f503591621fdc28959fbf76f581731e71327ade708b8849e04fcd1960831784bc1e06e0c62edba7f742ee34e5979be1_640.jpg",
@@ -292801,7 +292747,6 @@
      },
      {
       "id": "952c8ce101125c97",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g3271e196171a3c9f15d48b32e2f44ff45f7ae6dd51fbc54239229e9d3954a25f473fdaf4705033ab376efb918230aba289de280d1f054206fb92ad74dfcbee96_640.jpg",
@@ -292809,7 +292754,6 @@
      },
      {
       "id": "7f02ec7adc9564a4",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g9aaadffc562e73a116c67b9fd92847ba48325338e6851c36d067f38b2d8fef04dc894da70c62ecb7bcac7b017500a2715bf67751e5214fa83ea3a7fd10e4cfd1_640.jpg",
@@ -292817,7 +292761,6 @@
      },
      {
       "id": "3317a85a8824b223",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g9e4492b6b883a9e82a78135d2300b97a500c82d691fa765afa45ecc9ad1646bad2288be56951a3541b48737ef20c10d68c0b7bf9d22f5786dbb84d6eb822b011_640.jpg",
@@ -292825,24 +292768,16 @@
      },
      {
       "id": "e472fc3cdc36004b",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gc799ac7cf5e866b5245e678bd131ff163bcd9de9ccc7166a26b4a5fa0322691aecb2d66fc97a729c40973766ce7ad3535f99bd944ea8adebf5eaf060e366bbc7_640.jpg",
       "neden": "bu haber için önceki denemede reddedildi"
      }
     ],
-    "notlar": [
-     "resmî spor sayfası incelenemedi",
-     "Spor taraması 4 sayfa, 0 izinli kare",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "c01d53d5679f68e1",
      "yerel_url": "/images/haber-gorsel/c01d53d5679f68e1.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Haber Efeler Ligi'ndeki voleybol takımıyla ilgili. Görsel voleybol branşına ait nesne içeriyor ancak salon voleybolu yerine havuz temalı.",
      "gorunen": "Havuz suyunda yüzen voleybol topu",
@@ -292900,9 +292835,6 @@
     "once": {
      "url": "/images/haber-gorsel/9257c88dfc1e77b1.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Alanya Belediyesi Tiyatrosu'nun oyunlarına uygun sahne ve oyuncu görseli kullanılmış, konuyu doğrudan destekliyor.",
      "gorunen": "Sahhnede kostümlü oyuncuların yer aldığı tiyatro oyunu performansı",
@@ -292934,9 +292866,6 @@
     "once": {
      "url": "/images/haber-gorsel/309b9ab83897bc3a.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Otobüs güzergahları ve durak düzenlemesi haberine uygun olarak toplu taşıma araçları ve duraktaki yolcular net şekilde görülüyor.",
      "gorunen": "Şehir içi caddede durakta bekleyen kalabalık ve seyir halindeki otobüsler",
@@ -292952,7 +292881,7 @@
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-31T03:00:58+03:00",
+  "guncelleme": "2026-12-31T03:18:33+03:00",
   "islenen": 2469,
   "toplu_grup": 463,
   "tek_tek_grup": 2005,
