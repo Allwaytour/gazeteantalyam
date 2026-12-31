@@ -43,7 +43,7 @@ kaynak_url: https://www.gazetealanya.com/alanya-universitesi-yok-2026-raporunda-
 bekleme:
   ilk: '2026-12-25T19:08:36+03:00'
   deneme: 0
-  sonraki: '2026-12-31T06:03:39+03:00'
+  sonraki: '2026-12-31T07:03:45+03:00'
   brief:
     ana_konu: Alanya Üniversitesi'nin YÖK 2026 raporundaki başarıları
     olmasi_gereken:
