@@ -290532,7 +290532,7 @@
   },
   "20261228-antalyada-otobus-kazasi-10-olu-32e43.md": {
    "surum": "t2",
-   "tarih": "2026-12-31T11:18:57+03:00",
+   "tarih": "2026-12-31T14:19:12+03:00",
    "baslik": "Antalya'da otobüs kazası: 10 ölü",
    "durum": "bekliyor",
    "metin": {},
@@ -290549,15 +290549,15 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 3,
-     "gerekce": "Görsel spesifik bir kaza yerine ait değil, genel bir otoyol stok fotoğrafıdır. Kaza haberiyle somut bir bağı yoktur.",
-     "gorunen": "Gece vakti virajlı bir yolda araçların far izlerinin göründüğü uzun pozlama kara yolu fotoğrafı.",
+     "puan": 4,
+     "gerekce": "Spesifik otobüs kazası olayını yansıtmayan, genel bir karayolu uzun pozlama stok fotoğrafıdır.",
+     "gorunen": "Gece vakti virajlı bir karayolunda hareket eden araçların ışık izleri.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 3 < 7"
+     "neden": "puan 4 < 7"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "geçici kaynak sorunu (commons, pixabay): aday yok",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": [
@@ -292878,20 +292878,276 @@
    "degisiklik_var": true,
    "grup": "toplu",
    "grup_nedeni": []
+  },
+  "20261231-turizmci-feridun-ergun-100-ulkede-100-maraton-kosmayi-88198.md": {
+   "surum": "t2",
+   "tarih": "2026-12-31T14:19:08+03:00",
+   "baslik": "Turizmci Feridun Ergün 100 ülkede 100 maraton koşmayı hedefliyor",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/302f56d582433698.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Haberin konusu maraton koşucusu ve görselde açıkça yolda koşan bir sporcu yer alıyor, okuru yanıltmıyor.",
+     "gorunen": "Asfaltta koşan sporcu",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Asfaltta koşan sporcu"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261231-kepezdeki-kres-ogrencileri-1-yas-buyudum-partisinde-portakal-2764c.md": {
+   "surum": "t2",
+   "tarih": "2026-12-31T14:19:08+03:00",
+   "baslik": "Kepez'deki kreş öğrencileri 1 yaş büyüdüm partisinde portakal sıktı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/kurum/63b68221bc9a7c20.jpg",
+     "tur": "gercek",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 9,
+     "gerekce": "Haberde geçen kreş öğrencilerinin portakal sıktığı anı ve etkinliği birebir ve net şekilde gösteriyor.",
+     "gorunen": "Kreş öğrencileri portakal sıkıyor",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Kreş öğrencileri portakal sıkıyor"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261231-dosemealtinda-1-milyar-liralik-kanalizasyon-sebekesi-c9e60.md": {
+   "surum": "t2",
+   "tarih": "2026-12-31T14:19:10+03:00",
+   "baslik": "Döşemealtı'nda 1 milyar liralık kanalizasyon şebekesi yapılıyor",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/10c01afc70f61665.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Altyapı ve kanalizasyon çalışmalarını genel olarak yansıtıyor ancak spesifik Döşemealtı lokalini kanıtlamıyor.",
+     "gorunen": "Kırsal alanda altyapı ve kazı çalışması",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons, pixabay): onaylı dosyalar alınamadı",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261231-antalyanin-2026-yili-ocak-ekim-donemi-dis-ticaret-verileri-fceb2.md": {
+   "surum": "t2",
+   "tarih": "2026-12-31T14:19:10+03:00",
+   "baslik": "Antalya'nın 2026 yılı Ocak-Ekim dönemi dış ticaret verileri açıklandı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/93312298d9ab31dd.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Dış ticaret ve ihracat haberi için liman genel bir görsel sunsa da Antalya limanına ait özel bir detay içermiyor.",
+     "gorunen": "Liman ve konteyner gemileri",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons, pixabay): aday yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261231-antalyada-seracilik-kredisi-ust-limiti-130-milyon-tl-olarak-801cd.md": {
+   "surum": "t2",
+   "tarih": "2026-12-31T14:19:11+03:00",
+   "baslik": "Antalya'da seracılık kredisi üst limiti 130 milyon TL olarak belirlendi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/ad91ad9a7a40bf1b.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Seracılık ve bitki kredisini dolaylı olarak temsil eden sera içi saksı bitkileri görseli kullanılmış.",
+     "gorunen": "Ahşap raflarda saksı bitkileri ve kaktüsler",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 6 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons, pixabay): aday yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261231-antalyada-gunes-enerjisi-yatirimlari-icin-2027-yili-75ac0.md": {
+   "surum": "t2",
+   "tarih": "2026-12-31T14:19:11+03:00",
+   "baslik": "Antalya'da güneş enerjisi yatırımları için 2027 yılı ücretleri açıklandı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/f6cca4dd30910c19.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Güneş enerjisi yatırımları konusunu çatıdaki güneş panelleriyle doğrudan ve anlaşılır biçimde gösteriyor.",
+     "gorunen": "Bina çatısına kurulu güneş panelleri",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Bina çatısına kurulu güneş panelleri"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261231-alanyali-ogrenci-irfan-yeni-kuran-i-kerim-okuma-yarismasinda-88987.md": {
+   "surum": "t2",
+   "tarih": "2026-12-31T14:19:11+03:00",
+   "baslik": "Alanyalı öğrenci İrfan Yeni Kur'an-ı Kerim okuma yarışmasında üçüncü oldu",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/c841c17a62d2f7f7.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Haberdeki özel yarışmayı veya kişiyi göstermeyen, genel stok niteliğinde bir Kur'an eğitimi görselidir.",
+     "gorunen": "Takke takmış, önünde Kur'an-ı Kerim açık raf bulunan çocuk kameraya bakıyor.",
+     "ihlaller": [],
+     "taninir_yuz": true,
+     "neden": "puan 4 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons, pixabay): aday yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261231-alanyadaki-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-06fb5.md": {
+   "surum": "t2",
+   "tarih": "2026-12-31T14:19:12+03:00",
+   "baslik": "Alanya'daki iş yerlerine otomatik şok cihazı zorunluluğu getirildi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/f679f1504a04e49e.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 8,
+     "gerekce": "Haberde zorunluluğu getirilen otomatik şok cihazını net ve doğrudan göstermektedir.",
+     "gorunen": "Beyaz arka planda turuncu renkli otomatik eksternal defibrilatör (AED) cihazı.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Beyaz arka planda turuncu renkli otomatik eksternal defibrilatör (AED) cihazı."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2026-12-31T11:19:23+03:00",
-  "islenen": 2469,
-  "toplu_grup": 463,
+  "guncelleme": "2026-12-31T14:20:54+03:00",
+  "islenen": 2477,
+  "toplu_grup": 467,
   "tek_tek_grup": 2005,
-  "degisiklik_yok": 1,
+  "degisiklik_yok": 5,
   "gorsel_yenilenen": 859,
   "yayindan_kaldirilacak": 1066,
-  "gorsel_korunan": 543,
+  "gorsel_korunan": 547,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 1,
+  "bekleyen": 5,
   "uygulanan": 1
  }
 }
