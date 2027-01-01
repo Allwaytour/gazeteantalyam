@@ -2,8 +2,6 @@
 title: CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi
 date: '2026-12-24T16:15:00+03:00'
 ozet: CHP Alanya İlçe Başkanlığında düzenlenen toplantıda 2026 yılı çalışmaları değerlendirildi, yeni yıl hedefleri ele alındı.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler:
@@ -16,24 +14,32 @@ gorsel_sinif: toplanti
 onem: 2
 yazim_denetim: y1
 kalite_denetim: k1-haber3
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Toplantı masası ve beyaz sandalyelerden oluşan modern bir oda.
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Toplantı masası ve ortamı gösteriyor, ancak spesifik olarak CHP Alanya İlçe Başkanlığını göstermediği için genel/stok düzeyinde kalıyor.'
+  surum: b2
   konu_imza: da0cf139ff69
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/f8dd54a0a6f7f401.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Toplantı masası ve ortamı gösteriyor, ancak spesifik olarak CHP Alanya İlçe Başkanlığını göstermediği için genel/stok düzeyinde kalıyor.
+    tarih: '2027-01-01T07:20:49+03:00'
+  hat: b2
+  arama_surum: antalya-4
+  durum: onaylandi
   kurum: k6
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,33 +47,9 @@ otomatik: true
 yz: true
 kaynak: Alanya Türk
 kaynak_url: https://www.alanyaturk.com/chp-alanyada-2026nin-son-yonetim-kurulu-toplantisi-yapildi
-bekleme:
-  ilk: '2026-12-24T16:36:10+03:00'
-  deneme: 2
-  sonraki: '2027-01-01T07:05:21+03:00'
-  brief:
-    ana_konu: CHP Alanya İlçe Başkanlığında yönetim kurulu toplantısı yapılması
-    olmasi_gereken:
-    - toplantı masası
-    - parti üyeleri
-    varliklar:
-    - ad: Gürkan Yılmaz
-      tur: kisi
-    - ad: CHP Alanya İlçe Başkanlığı
-      tur: kurum
-    kacinilacaklar:
-    - protesto
-    - sokak eylemi
-    sorgular_en:
-    - political party meeting Turkey
-    - committee meeting room
-    sorgular_tr:
-    - CHP toplantı
-    - siyasi parti yönetim kurulu
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
-  kaynak_ts: 1798118100
+gorsel: /images/haber-gorsel/f8dd54a0a6f7f401.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Cumhuriyet Halk Partisi Alanya İlçe Başkanlığında Kadın ve Gençlik Kolları başkanlarının katılımıyla 2026 yılının son yönetim kurulu toplantısı yapıldı. Toplantıda, ilçe örgütünün yıl boyunca yürüttüğü çalışmalar genel hatlarıyla değerlendirilirken örgüt içi faaliyetler ve yeni yıl hedefleri üzerine görüş alışverişinde bulunuldu.
 
