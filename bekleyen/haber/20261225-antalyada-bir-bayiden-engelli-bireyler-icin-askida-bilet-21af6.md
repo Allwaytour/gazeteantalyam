@@ -41,7 +41,7 @@ kaynak_url: https://www.yenialanya.com/antalyada-engelli-bireyler-icin-askida-pi
 bekleme:
   ilk: '2026-12-25T21:06:41+03:00'
   deneme: 0
-  sonraki: '2027-01-01T11:15:35+03:00'
+  sonraki: '2027-01-01T19:51:08+03:00'
   brief:
     ana_konu: Muratpaşa'da bir Milli Piyango bayisinde engelliler için askıda bilet uygulaması başlatılması
     olmasi_gereken:

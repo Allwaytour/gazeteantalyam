@@ -43,7 +43,7 @@ kaynak_url: https://www.akdenizgercek.com.tr/kemer/kemer-belediyesi-sessizligini
 bekleme:
   ilk: '2026-12-25T16:37:57+03:00'
   deneme: 0
-  sonraki: '2026-12-25T18:37:57+03:00'
+  sonraki: '2027-01-01T19:51:08+03:00'
   brief:
     ana_konu: İçişleri Bakanlığının Kemer Belediye Başkanı Necati Topaloğlu hakkında soruşturma izni vermesi.
     olmasi_gereken:
