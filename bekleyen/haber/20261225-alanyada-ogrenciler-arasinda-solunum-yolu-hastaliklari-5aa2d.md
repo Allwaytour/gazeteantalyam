@@ -42,7 +42,7 @@ kaynak_url: https://www.yenialanya.com/alanyada-ogrenciler-arasinda-solunum-yolu
 bekleme:
   ilk: '2026-12-25T21:36:59+03:00'
   deneme: 1
-  sonraki: '2026-12-26T03:36:59+03:00'
+  sonraki: '2027-01-01T17:37:28+03:00'
   brief:
     ana_konu: Alanya'da öğrencileri etkileyen solunum yolu hastalıkları ve uzman değerlendirmesi
     olmasi_gereken:
@@ -61,7 +61,7 @@ bekleme:
     - sağlık kuruluşu
     tarihi_haber: false
     hassas: true
-  son_sonuc: adayların hepsi elendi (tekrar/indirme/kalite)
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798222320
 ---
 Alanya'da okul çağındaki çocuklarda görülen yüksek ateş, öksürük ve halsizlik şikâyetleri ailelerin gündemine oturdu.
