@@ -294311,7 +294311,7 @@
   },
   "20261225-antalyasporda-omer-faruk-beyaz-ve-fotis-pseftis-fesih-3176f.md": {
    "surum": "t2",
-   "tarih": "2027-01-01T09:20:49+03:00",
+   "tarih": "2027-01-01T10:34:59+03:00",
    "baslik": "Antalyaspor'da Ömer Faruk Beyaz ve Fotis Pseftis fesih başvurusunda bulundu",
    "durum": "bekliyor",
    "metin": {},
@@ -294329,8 +294329,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
-     "gerekce": "Haber sporla ilgili ancak belirli futbolcuların fesih başvurusunu yansıtmayan genel bir saha ve çim biçme aracı görselidir.",
-     "gorunen": "Futbol sahasında çim biçme traktörü duruyor.",
+     "gerekce": "Futbol sahası ve çim biçme aracı gösteriyor ancak futbolcuların fesih başvurusuyla doğrudan bir ilişkisi bulunmuyor.",
+     "gorunen": "Çim sahada duran küçük bir çim biçme traktörü.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 4 < 7; kesin ret: spor dalı doğrulanamadı"
@@ -294343,7 +294343,7 @@
   },
   "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md": {
    "surum": "t2",
-   "tarih": "2027-01-01T09:20:49+03:00",
+   "tarih": "2027-01-01T10:34:59+03:00",
    "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
    "durum": "bekliyor",
    "metin": {},
@@ -294360,29 +294360,61 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Haberde geçen parti ilçe örgütü toplantısına genel düzeyde benziyor ancak Alanya teşkilatına veya özel bir toplantıya ait değil.",
-     "gorunen": "Toplantı masası ve etrafında beyaz sandalyeler.",
+     "puan": 5,
+     "gerekce": "Yönetim kurulu toplantısı haberine genel bir toplantı ortamı sunuyor ancak spesifik CHP Alanya ilçe örgütünü yansıtmıyor.",
+     "gorunen": "Boş bir toplantı odası, beyaz masa ve etrafında sandalyeler.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "neden": "puan 5 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
+  },
+  "20261225-gurcistandaki-yogun-sis-antalya-ucuslarinda-gecikmelere-yol-ff8ee.md": {
+   "surum": "t2",
+   "tarih": "2027-01-01T10:34:55+03:00",
+   "baslik": "Gürcistan'daki yoğun sis Antalya uçuşlarında gecikmelere yol açtı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/8916dca0e71440fc.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Uçuş gecikmeleri haberini genel olarak temsil ediyor ancak belirli bir havalimanı veya olayı göstermiyor.",
+     "gorunen": "Havaalanı pistinde duran özel bir uçak.",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Havaalanı pistinde duran özel bir uçak."
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2027-01-01T09:21:21+03:00",
-  "islenen": 2484,
-  "toplu_grup": 470,
+  "guncelleme": "2027-01-01T10:35:28+03:00",
+  "islenen": 2485,
+  "toplu_grup": 471,
   "tek_tek_grup": 2012,
   "degisiklik_yok": 2,
   "gorsel_yenilenen": 866,
   "yayindan_kaldirilacak": 1066,
-  "gorsel_korunan": 550,
+  "gorsel_korunan": 551,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
   "bekleyen": 2,
