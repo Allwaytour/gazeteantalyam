@@ -293665,7 +293665,7 @@
   },
   "20261231-alanyali-ogrenci-irfan-yeni-kuran-i-kerim-okuma-yarismasinda-88987.md": {
    "surum": "t2",
-   "tarih": "2027-01-01T01:20:02+03:00",
+   "tarih": "2027-01-01T03:50:18+03:00",
    "baslik": "Alanyalı öğrenci İrfan Yeni Kur'an-ı Kerim okuma yarışmasında üçüncü oldu",
    "durum": "bekliyor",
    "metin": {},
@@ -293682,20 +293682,203 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Haberde adı geçen ödüllü öğrenci yerine stok model bir çocuk kullanılmıştır, bu nedenle yanlis_kisi ihlali vardır ve puanı düşüktür.",
-     "gorunen": "Önünde Kur'an-ı Kerim bulunan takkeli bir çocuk.",
-     "ihlaller": [
-      "yanlis_kisi"
+     "puan": 5,
+     "gerekce": "Haberdeki yarışma ve öğrenci ile doğrudan ilişkili ancak stok/temsili bir görsel olduğu belli.",
+     "gorunen": "Önünde Kur'an-ı Kerim duran kürsü arkasında takkeli çocuk",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Alanyalı öğrenci İrfan Yeni, Kur'an-ı Kerim okuma yarışmasında il üçüncüsü oldu.",
+     "olmasi_gereken": [
+      "Kur'an-ı Kerim kitabı",
+      "mikrofon",
+      "okul salonu"
      ],
-     "taninir_yuz": true,
-     "neden": "puan 4 < 7; kesin ret: yanlis_kisi"
+     "varliklar": [
+      {
+       "ad": "İrfan Yeni",
+       "tur": "kisi"
+      },
+      {
+       "ad": "Şehit Volkan Canöz Anadolu İmam Hatip Lisesi",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Antalya İl Millî Eğitim Müdürlüğü",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Alanya",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "spor müsabakası",
+      "futbol topu"
+     ],
+     "sorgular_en": [
+      "Quran recitation competition",
+      "student reading quran microphone"
+     ],
+     "sorgular_tr": [
+      "Kur'an okuma yarışması",
+      "İmam Hatip Lisesi"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "5a51c9e76d59e92a",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g29d765454f298f3167b61bec2c286a199df82c2acc5dcc8497044e24bfbf842dd1462c1d4181b4fe995133cde341d341018a33f36c1786f5e32b6622b52e2f33_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261219-antalyadaki-orman-okulunda-3-ay)"
+     },
+     {
+      "id": "4c9ce136d6e9b59e",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gccb41fe3966d91afcfda2660b1e9c3336c921ec85699c53cd3d0cf21836fca4d41dc2ecfd0e99668b22d2ae64b2f29f39322cae9607c4d821de941a0be62e788_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "8914bdb9217c3647",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g88ac011f33daca1a2b7d57513a299fd5723fbd3f6cbe5f1438c3c658a674892eff104e184f8c6ecbfc90e433450077c9f7fbe383d446af21a4d7a328d488beb0_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261222-antalyada-yarin-okullar-tatil-m)"
+     },
+     {
+      "id": "746de93dc795c06c",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g2bf7510eff947b842df85252c9714410f148b299749a340ef092865d5ef0dc76a5fcb6048225d10724930552cd7312c82aa55e159c2fabf878c4bac8416182a7_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261210-kemerde-islam-dinini-secen-rus-)"
+     },
+     {
+      "id": "78ae5c40eb7d5ff0",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g094a30ea9cf5bb7c1661f82cfd903523f0c5aeaf6092cac7c2bd4ee1f9130f68ac3546665bc619df48784f4198f0e17fe906e2cec05483b2f2afd332f41ef6bf_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261114-alanyada-rus-cift-kelime-i-seha)"
+     },
+     {
+      "id": "4eb5fe7cc2000f78",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gbde049fa65e7a45a246d574bc315f3b6e10e893fab66933be238f051ddb385aefe7b8a01ddd455807ae72332b9d07035_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261203-toroslar-yuzme-spor-kulubu-spor)"
+     },
+     {
+      "id": "487e04cbdd9ecb60",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Kur'an okunmasını temsil ediyor ancak siyah-beyaz ton genel haber görseli için zayıf kalıyor.",
+      "url": "https://pixabay.com/get/g4f72aaf3c87ab2179582598f87ed6cd2a7b06c0dcfe4ae6b4c150f1a2d4e034bb2a6ed98d1afcd27920c3e8b0b08fcf76bf2f222b320a3c52573210483fe3792_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "a96896bb66a01018",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haberin konusu olan Kur'an-ı Kerim yarışmasıyla hiçbir bağı yok, genel eğitim stok görseli.",
+      "url": "https://pixabay.com/get/gda67f72960b767e4cec24ac9bb11637205a85180fe19390881f1f24576a62af3bd6c31d5f5655fca8c208cd50cae2ae8_640.jpg",
+      "neden": "puan 2 < 7; kişi haberinde kurumun fotoğraf açıklaması ile tam ad doğrulanamadı"
+     },
+     {
+      "id": "1d3ff43f77f97fe6",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Kur'an-ı Kerim'i andırsa da kapalı ve detaydan uzak olduğu için dolaylı kalıyor.",
+      "url": "https://pixabay.com/get/gd6730692e548a428d5b42169e021e2fd9fd165d67142da405a6fefe4e2dfc9eb3e34464db90d16b28e42d7b16f2b02fcaf03711cee90e778e7367df0c73ddd02_640.jpg",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "d61613446114b628",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Genel bir okuma eylemini gösteriyor ancak Kur'an okuma yarışmasıyla doğrudan ilişkisi zayıf.",
+      "url": "https://pixabay.com/get/g9465ff94423e4f693609e1068c67a3bcfc6f17cc4ce249de9365076df4a88f21b9f6513e036dcdd9a144f1bb5cd51dbb70e679650ad28a6eaadd0085d623162e_640.jpg",
+      "neden": "puan 4 < 7; kişi haberinde kurumun fotoğraf açıklaması ile tam ad doğrulanamadı"
+     },
+     {
+      "id": "a13ff415608088a1",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "İslami bir yarışma haberi için tamamen çelişkili ve ilgisiz bir dini motif içeriyor.",
+      "url": "https://pixabay.com/get/gf417bcd58940b82b31c35940457b815ec709a624d4f01d4f7ef1b5004759a048d1c54713b561200f2c8e782164067ba2eb0daaacde716167dceb276d6cbeda40_640.jpg",
+      "neden": "puan 0 < 7; kesin ret: dini_yapi, celiski"
+     },
+     {
+      "id": "45bf27ec65b5f46f",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Kur'an görseli içeriyor ancak yarışma ortamını veya okuma eylemini tam karşılamıyor.",
+      "url": "https://pixabay.com/get/ge77e9dfd453bd1111b89ff7f14bcc1b21cc618882b3c4cd87a6f23455ab5c685451e66610a17f36cbbe6e4b39d81731508be01fab8ceab9cfdd3648dc0f1d3d8_640.jpg",
+      "neden": "puan 5 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "47538334a1aa5cf6",
+     "yerel_url": "/images/haber-gorsel/47538334a1aa5cf6.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Haberin ana nesnesi olan Kur'an-ı Kerim'i yakından ve net bir şekilde gösteriyor, okuru yanıltmıyor.",
+     "gorunen": "Açık bir Kur'an-ı Kerim sayfası.",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/gdc19af3b56caa54067efed9cbf04bf6a4e68154440b25090a4695d7ee21f0a890ce4deb068869f2a047bf845654f30a69abced2829b15209656f9a627ce5d007_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/47538334a1aa5cf6.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Açık bir Kur'an-ı Kerim sayfası.",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Haberin ana nesnesi olan Kur'an-ı Kerim'i yakından ve net bir şekilde gösteriyor, okuru yanıltmıyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "116ed9c7bc12",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Haberin ana nesnesi olan Kur'an-ı Kerim'i yakından ve net bir şekilde gösteriyor, okuru yanıltmıyor.",
+      "tarih": "2027-01-01T03:51:20+03:00"
+     },
+     "kimlik": "47538334a1aa5cf6",
+     "phash": "96e5563d5a154a17",
+     "konum": "50% 50%"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "degisiklik_var": false,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   },
   "20261231-alanyadaki-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-06fb5.md": {
    "surum": "t2",
@@ -293948,7 +294131,7 @@
   },
   "20261231-alanya-esnaf-kredilerinde-yeni-donem-yuzde-33e-fatura-476db.md": {
    "surum": "t2",
-   "tarih": "2027-01-01T01:20:03+03:00",
+   "tarih": "2027-01-01T03:50:21+03:00",
    "baslik": "Alanya esnaf kredilerinde yeni dönem: Yüzde 33'e fatura zorunluluğu",
    "durum": "bekliyor",
    "metin": {},
@@ -293966,31 +294149,274 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Haber esnaf kredileri ve ticari kart şartı ile ilgilidir, ancak kullanılan görsel jenerik bir kredi kartı stok fotoğrafıdır.",
-     "gorunen": "Üst üste konulmuş kredi kartları.",
+     "gerekce": "Kredi kartı düzenlemesiyle ilgili genel bir stok görsel, konuyu dolaylı yoldan yansıtıyor.",
+     "gorunen": "Gold ve Visa logolu kredi kartları yakından görünüm",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Esnaf kredilerinde fatura veya ticari kart zorunluluğu dönemi başlıyor.",
+     "olmasi_gereken": [
+      "kredi kartı",
+      "fatura",
+      "banka şubesi"
+     ],
+     "varliklar": [
+      {
+       "ad": "Halkbank",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Resmî Gazete",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Alanya",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "bozuk para yığınları",
+      "eski hesap makinesi"
+     ],
+     "sorgular_en": [
+      "business credit card bank",
+      "invoice and commercial card"
+     ],
+     "sorgular_tr": [
+      "Halkbank",
+      "ticari kredi kartı fatura"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "0a134d4edfdb22d6",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g369b7b6e2f7d1ab796f95e3d4984caa63c5282b97480c8df3248b90f4279137b766e63e3c6ab0241498e4e30a5fb166a_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261130-antalyada-emlak-vergisi-ikinci-)"
+     },
+     {
+      "id": "d8f4a8fd24c18d5a",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g939834466c2086846db4fb6a99f94a4fc15f12e43d38a12a1ca927681245d3479701f46863ab9efca84950e6a8dae6511a3ba524c877105db7106dbace5c7fd2_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261215-antalyada-emekliler-ve-isciler-)"
+     },
+     {
+      "id": "8792439a09918e81",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g66f6aaceff100d4165c2acdf5cc81f75822c51c1e022b860c18bce4c91f41d6fa4efa566123a48718a9a417a93f9e89907aceb5d5ab2bc9076bbb772fba5dafa_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261223-antalyada-esnaftan-banka-komisy)"
+     },
+     {
+      "id": "726a6c92689258f5",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g7d7a84e051e71791a5968ce9b566c1f3589062f4caf1291759ac5e5286e1abd1d531638485f7bfc9743bb71b014b6b5d8132485b508ac3c60fb1bef97deecbcc_640.jpg",
+      "neden": "son 60 günde kullanılan bir görsele çok benzer (20261216-yilbasi-oncesi-sahte-alkol-uyar, pHash farkı 8)"
+     },
+     {
+      "id": "81a34626577efff0",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g1445de74d986c4da92de690adf386f48d7a21cb4140de32ac60c2ec719f49ff82e4eb0633029de1b9778aa690aa1fd80_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261224-alanya-esnafina-e-fatura-uyaris)"
+     },
+     {
+      "id": "aa6a5beea7c281c1",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g6dad76f5dcce8a95d41dd0d6ef32be28a966e825bfee1a2b4ef7f5a5b3a7b77bed880eb3eb1ec83482760c7b7249978c9a50fe86b3be9152661730ea76b93968_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "819bac0587160096",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g9b3dbd501947a04e10cbea5d2509aa2e5d401f5dba901083422f073816e85f2143895eca88985836fcb4dc9e0582be9679aacef4aab44b2724938cf3a53cf008_640.jpg",
+      "neden": "teknik ret: ayrıntı veya ışık yetersiz"
+     },
+     {
+      "id": "aec1cfa4904d32f8",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Fatura ve kartları gösteriyor ancak yabancı para (Euro) içeriyor.",
+      "url": "https://pixabay.com/get/gb2eceba0082489d7b0d4377b9973c474746cb2dff5d5e144201bac4351c453df9a7b98fb240436039f0542d0170deac0a2bd5a4c1fa1f43769af58404691d92b_640.jpg",
+      "neden": "kesin ret: yabanci_para"
+     },
+     {
+      "id": "8dd97165cd02dbc7",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Oyun kağıdı, ticari kredi ve bankacılıkla tamamen alakasız ve çelişkili.",
+      "url": "https://pixabay.com/get/gf161c989c73b0ed844866401068314318eee4d0809be9bb6be407ad4b302c55ac76bc69a796f31e37c3ff52927ed54bf_640.jpg",
+      "neden": "puan 0 < 7; kesin ret: celiski"
+     },
+     {
+      "id": "182e910050d919e7",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Fatura/evrak içeriği var ancak kredi kartı eksik ve dağınık bir masa.",
+      "url": "https://pixabay.com/get/gc8fe9e35d26773a0567e00d87cf5ebb3548a6b181566ec8cbd2ce284e6c24cf787aeb50918cde0be18d734da20ecba7d_640.jpg",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "8ce769076d769cfe",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Kredi kartı şartını somut biçimde gösteriyor, ancak fatura unsuru eksik.",
+      "url": "https://pixabay.com/get/g5bd01e68460015f42c410acff54a81909554af00d0ea6a1304a5310b51f69eb7f2b10471d53d5746ec171fbeb87f7c2c18d2ad9da2544130cbc4c91f596f4938_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "b1616d682b9e20c3",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Ticari kart ve kredi bağlamına uygun ancak fatura görseli yok.",
+      "url": "https://pixabay.com/get/g363bc25acadf0f88e627dbe694bf4e4175ec2e56775bd72a4af042ccef8c385ca5f8854c80d3524637d7026e42036145ac79c8ad7a3065e2940176132641378e_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Halkbank': 9 dosya izin filtresinde elendi",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "7c679346101e6d0e",
+     "yerel_url": "/images/haber-gorsel/7c679346101e6d0e.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Ticari kart ve dijital bankacılık işlemlerini çok iyi yansıtıyor.",
+     "gorunen": "Dizüstü bilgisayar kullanan ve kredi kartı tutan kişi",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g35416d8c6df8203f131b2f67e72c885c8e56459c5844f2623f97a708a2ed068a219d5ae3a1adceb29984a1f0f2ee91d60bc13c510cae7caae51ccd6cf4eb6d4e_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/7c679346101e6d0e.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Dizüstü bilgisayar kullanan ve kredi kartı tutan kişi",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Ticari kart ve dijital bankacılık işlemlerini çok iyi yansıtıyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "0e7684f89506",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Ticari kart ve dijital bankacılık işlemlerini çok iyi yansıtıyor.",
+      "tarih": "2027-01-01T03:51:29+03:00"
+     },
+     "kimlik": "7c679346101e6d0e",
+     "phash": "ed6fce4c189a6624",
+     "konum": "50% 50%"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
+  },
+  "20270101-manavgatta-mekkenin-fethi-ve-kudus-gecesi-programi-yapildi-9f05b.md": {
+   "surum": "t2",
+   "tarih": "2027-01-01T03:50:18+03:00",
+   "baslik": "Manavgat'ta Mekke'nin Fethi ve Kudüs Gecesi programı yapıldı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/e85f70806b9f896b.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 7,
+     "gerekce": "Kültür merkezindeki etkinliği ve kalabalığı gösteriyor ancak Manavgat AKM'ye ait ayırt edici bir detay içermiyor.",
+     "gorunen": "Büyük bir salonda sahne ve koltuklarda oturan kalabalık izleyiciler",
+     "ihlaller": [],
+     "taninir_yuz": false
+    },
+    "karar": "korundu",
+    "alt_sonra": "Büyük bir salonda sahne ve koltuklarda oturan kalabalık izleyiciler"
+   },
+   "degisiklik_var": true,
+   "grup": "toplu",
+   "grup_nedeni": []
+  },
+  "20261225-antalyasporda-omer-faruk-beyaz-ve-fotis-pseftis-fesih-3176f.md": {
+   "surum": "t2",
+   "tarih": "2027-01-01T03:50:40+03:00",
+   "baslik": "Antalyaspor'da Ömer Faruk Beyaz ve Fotis Pseftis fesih başvurusunda bulundu",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/b155cd32bb0069bf.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Antalyaspor'un fesih başvurusunu doğrudan yansıtmayan genel bir futbol sahası stok görseli.",
+     "gorunen": "Çim sahâ köşesinde duran küçük kırmızı çim biçme traktörü",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7; kesin ret: spor dalı doğrulanamadı"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2027-01-01T01:20:28+03:00",
-  "islenen": 2481,
-  "toplu_grup": 469,
-  "tek_tek_grup": 2010,
-  "degisiklik_yok": 2,
-  "gorsel_yenilenen": 864,
+  "guncelleme": "2027-01-01T03:51:41+03:00",
+  "islenen": 2483,
+  "toplu_grup": 470,
+  "tek_tek_grup": 2012,
+  "degisiklik_yok": 1,
+  "gorsel_yenilenen": 866,
   "yayindan_kaldirilacak": 1066,
-  "gorsel_korunan": 549,
+  "gorsel_korunan": 550,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 2,
+  "bekleyen": 1,
   "uygulanan": 1
  }
 }
