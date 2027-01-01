@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-22T07:04:55+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 2,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 2
-  },
-  {
    "tarih": "2026-12-22T07:35:06+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6897,135 +6884,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 8.0,
    "islenen": 11
+  },
+  {
+   "tarih": "2027-01-01T16:21:02+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 2,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 9
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-31T12:55:42+03:00",
-   "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
-   "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T12:55:42+03:00",
-   "baslik": "Alanya'da eşi tarafından eve kilitlenen anne ve bebek kurtarıldı",
-   "dosya": "20261225-alanyada-esi-tarafindan-eve-kilitlenen-anne-ve-bebek-dbaa3.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T13:19:47+03:00",
-   "baslik": "Serikspor teknik direktör Yusuf Şimşek ile yollarını ayırdı",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/seriksporda-yusuf-simsek-donemi-sona-erdi-iste-simsekin-serikspordaki-25-aylik-performansi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: baslik",
-     "kaynak karşılaştırması: rakam",
-     "kaynakta bulunmayan sayı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261231-serikspor-teknik-direktor-yusuf-simsek-ile-yollarini-ayirdi-99a36.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-31T13:20:42+03:00",
-   "baslik": "Antalya'da hastanelerin acil servislerinde grip yoğunluğu yaşanıyor",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-grip-alarmi-acillerde-yogunluk-artti",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "yeni özel ad"
-    ],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261231-antalyada-hastanelerin-acil-servislerinde-grip-yogunlugu-b1d38.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-31T13:21:06+03:00",
-   "baslik": "Antalya'da güneş enerjisi yatırımları için 2027 yılı ücretleri açıklandı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-gunes-enerjisi-yatirimi-yapacaklar-dikkat-2027-ucretleri-belli-oldu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261231-antalyada-gunes-enerjisi-yatirimlari-icin-2027-yili-75ac0.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "f6cca4dd30910c19",
-    "puan": 8,
-    "gerekce": "Haberin konusu olan çatı tipi güneş enerjisi sistemini net şekilde göstermektedir.",
-    "gorunen": "Bina çatısına kurulmuş çatı tipi güneş panelleri",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-31T13:21:23+03:00",
-   "baslik": "Antalya'da kış kampı sezonu başladı ve 1.650 kamp hedefleniyor",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/dunya-futbolunun-kis-rotasi-antalya-hedef-1650-kamp-165-milyon-euro",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261231-antalyada-kis-kampi-sezonu-basladi-ve-1-650-kamp-b3447.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-31T13:21:56+03:00",
-   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
-   "dosya": "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T13:21:56+03:00",
-   "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
-   "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T13:21:56+03:00",
-   "baslik": "Alanya Ülkü Ocakları'nda Yeşilay heyeti ağırlandı",
-   "dosya": "20261225-alanya-ulku-ocaklarinda-yesilay-heyeti-agirlandi-7aab6.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-31T13:21:56+03:00",
    "baslik": "Alanya Üniversitesi YÖK raporuna göre uluslararası değişimde birinci",
@@ -11285,6 +11161,127 @@
    "tarih": "2027-01-01T15:54:37+03:00",
    "baslik": "Antalya'da 29 yıl insülin kullanan hasta pankreas nakliyle sağlığına kavuştu",
    "dosya": "20261225-antalyada-29-yil-insulin-kullanan-hasta-pankreas-nakliyle-eca3b.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T16:21:27+03:00",
+   "baslik": "Antalya'da kuryelerden SRC belgesi tepkisi",
+   "kaynak": "Akdenizmanset",
+   "kaynak_url": "https://www.akdenizmanset.com.tr/kuryeler-netlik-istiyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Milli → Millî",
+     "etiket: Milli Eğitim Bakanlığı → Millî Eğitim Bakanlığı"
+    ],
+    "kurallar": [
+     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "20270101-antalyada-kuryelerden-src-belgesi-tepkisi-ce886.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "12033c91fb153c4d",
+    "puan": 8,
+    "gerekce": "Haberin konusu olan motosikletli kuryeyi ve şehir içi ulaşımı net şekilde yansıtıyor, okuru yanıltmıyor.",
+    "gorunen": "Motosikletli kurye trafikte seyir halinde.",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2027-01-01T16:22:48+03:00",
+   "baslik": "Alanya aşevinden Gazipaşa'daki 3 okula yemek desteği",
+   "kaynak": "Haber 7",
+   "kaynak_url": "https://m.haber7.com/guncel/haber/2526810-gazipasadaki-asevinden-3-okula-destek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: baslik",
+     "kaynak karşılaştırması: kurum",
+     "kaynak karşılaştırması: rakam",
+     "kaynak karşılaştırması: tekrar",
+     "kaynak karşılaştırması: yer",
+     "yeni özel ad"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20270101-alanya-asevinden-gazipasadaki-3-okula-yemek-destegi-a26da.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2027-01-01T16:23:00+03:00",
+   "baslik": "Kumluca'da üç başkandan mülk sahiplerine kira artışı çağrısı",
+   "kaynak": "Batı Antalya Haber",
+   "kaynak_url": "https://www.batiantalya.com.tr/kumlucada-uc-baskandan-mulk-sahiplerine-ortak-cagri-kira-artislari-makul-olsun",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: rakam"
+    ],
+    "degisiklikler": [],
+    "kurallar": [
+     "baslik: kesme işareti tek karaktere indirildi"
+    ],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20270101-kumlucada-uc-baskandan-mulk-sahiplerine-kira-artisi-cagrisi-1681e.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2027-01-01T16:23:12+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T16:23:12+03:00",
+   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
+   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T16:23:12+03:00",
+   "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
+   "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T16:23:12+03:00",
+   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
+   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T16:23:12+03:00",
+   "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
+   "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T16:23:12+03:00",
+   "baslik": "Alanya Üniversitesi YÖK raporuna göre uluslararası değişimde birinci",
+   "dosya": "20261225-alanya-universitesi-yok-raporuna-gore-uluslararasi-degisimde-1359d.md",
    "deneme": 2,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
