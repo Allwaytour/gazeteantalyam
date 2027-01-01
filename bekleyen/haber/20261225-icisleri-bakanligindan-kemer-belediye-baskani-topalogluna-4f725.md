@@ -43,7 +43,7 @@ kaynak_url: https://www.akdenizgercek.com.tr/kemer/kemer-belediyesi-sessizligini
 bekleme:
   ilk: '2026-12-25T16:37:57+03:00'
   deneme: 0
-  sonraki: '2027-01-01T19:51:08+03:00'
+  sonraki: '2027-01-02T02:08:26+03:00'
   brief:
     ana_konu: İçişleri Bakanlığının Kemer Belediye Başkanı Necati Topaloğlu hakkında soruşturma izni vermesi.
     olmasi_gereken:
@@ -62,7 +62,7 @@ bekleme:
     - Kemer Belediyesi
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
+  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): aday yok'
   kaynak_ts: 1798204907
 ---
 İçişleri Bakanlığı, Kemer Belediye Başkanı Necati Topaloğlu ve 6 bürokrat hakkında soruşturma izni verdi. Kaçak yapılarla ilgili yıkım kararlarının uygulanmadığı iddiasıyla verilen kararda, raporda yer alan 640 yapı dosyasına dikkat çekildi. Kemer Belediyesi konuya ilişkin açıklama yaparak, 640 dosyanın 466'sının Mustafa Gül döneminden devralındığını belirtti. Bakanlık kararında, yıkım kararlarının uygulanmaması, denetim eksiklikleri ve görevlerin yerine getirilmediği yönündeki iddialar yer aldı. 2019-2026 yılları arasında yıkım için iki kez ihale düzenlenmesine rağmen katılım sağlanmadığı belirtildi. Soruşturma izni verilen isimler arasında Başkan Yardımcısı G.B., eski Başkan Yardımcısı M.D.B., eski Zabıta Müdürü A.K., Zabıta Müdürü E.K. ile veri hazırlama ve kontrol işletmenleri T.M. ve M.Ö. yer aldı. Eski başkan yardımcısı vekili B.Y. hakkında ise soruşturma izni verilmedi. Bakanlık, soruşturma izninin kişilerin suçlu bulunduğu anlamına gelmediğini kaydetti.

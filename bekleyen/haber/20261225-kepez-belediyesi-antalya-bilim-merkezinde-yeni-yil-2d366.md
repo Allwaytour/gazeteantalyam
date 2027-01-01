@@ -43,7 +43,7 @@ kaynak_url: https://www.akdenizmanset.com.tr/kepezde-yeni-yil-heyecani-bilim-ve-
 bekleme:
   ilk: '2026-12-25T20:36:47+03:00'
   deneme: 0
-  sonraki: '2026-12-25T22:36:47+03:00'
+  sonraki: '2027-01-02T02:08:26+03:00'
   brief:
     ana_konu: Kepez Belediyesi Antalya Bilim Merkezi'nde düzenlenen Yeni Yıl Atölyeleri
     olmasi_gereken:
@@ -63,7 +63,7 @@ bekleme:
     - bilim atölyesi
     tarihi_haber: false
     hassas: true
-  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798204080
 ---
 Kepez Belediyesi Antalya Bilim Merkezi'nde 26-27 Aralık 2026 tarihlerinde Yeni Yıl Atölyeleri düzenlenecek. İki gün sürecek etkinliklerde 4-6 yaş ve 7-14 yaş gruplarındaki çocuklar ile kadınlara özel çalışmalar gerçekleştirilecek. 

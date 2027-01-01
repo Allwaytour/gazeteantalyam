@@ -45,7 +45,7 @@ kaynak_url: https://www.alanyagazetesi.com.tr/gazipasa-belediye-baskani-yilmaz-c
 bekleme:
   ilk: '2026-12-25T00:25:26+03:00'
   deneme: 0
-  sonraki: '2027-01-01T19:51:08+03:00'
+  sonraki: '2027-01-02T02:08:26+03:00'
   brief:
     ana_konu: Gazipaşa Belediye Başkanı Mehmet Ali Yılmaz'ın CHP Yerel Yönetimler Çalıştayı'na katılımı
     olmasi_gereken:
@@ -67,7 +67,7 @@ bekleme:
     - belediye başkanı konuşma
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): aday yok'
   kaynak_ts: 1798147204
 ---
 Gazipaşa Belediye Başkanı Mehmet Ali Yılmaz, Cumhuriyet Halk Partisi tarafından Ankara'da düzenlenen Yerel Yönetimler Çalıştayı'na katıldı. Cumhuriyet Halk Partisi Genel Başkanı Kemal Kılıçdaroğlu başkanlığında parti genel merkezinde gerçekleştirilen çalıştayda, yerel yönetimlerin yürüttüğü çalışmalar, parti örgütleriyle ilişkiler ve önümüzdeki döneme ilişkin hedefler ele alındı.
