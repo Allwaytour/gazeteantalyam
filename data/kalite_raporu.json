@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-21T22:03:56+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 3,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 6
-  },
-  {
    "tarih": "2026-12-21T22:33:43+03:00",
    "surum": "k1/b2",
    "yayinlanan": 1,
@@ -6887,111 +6874,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2027-01-01T05:50:14+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-31T01:39:05+03:00",
-   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
-   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T01:39:05+03:00",
-   "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
-   "dosya": "20261224-serikte-kayip-10-yasindaki-murat-cakarin-cansiz-bedeni-7fe83.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T01:49:47+03:00",
-   "baslik": "Alanya'da Karadenizliler Derneği, ALTSO yönetimini ağırladı",
-   "kaynak": "Yeni Alanya",
-   "kaynak_url": "https://www.yenialanya.com/alkarder-altso-yonetimiyle-karadeniz-sofrasinda-bulustu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik:  → ,",
-     "metin: AlTSO → ALTSO"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261231-alanyada-karadenizliler-dernegi-altso-yonetimini-agirladi-731ef.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)"
-   }
-  },
-  {
-   "tarih": "2026-12-31T01:49:53+03:00",
-   "baslik": "Kaş'ta 30 Aralık'ta planlı elektrik kesintisi yapılacak",
-   "kaynak": "Akdenizmanset",
-   "kaynak_url": "https://www.akdenizmanset.com.tr/antalyada-elektrik-kesintisi-nerede-ne-zaman-31-aralik",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: tarih",
-     "yeni özel ad"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261230-kasta-30-aralikta-planli-elektrik-kesintisi-yapilacak-c7e26.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-31T01:50:00+03:00",
-   "baslik": "Antalya 12. Asliye Hukuk Mahkemesi Sinan Yıldız için tebligat ilanı yayımladı",
-   "kaynak": "Hürriyet",
-   "kaynak_url": "https://www.hurriyet.com.tr/resmi-ilanlar/antalya-12-asliye-hukuk-mahkemesi-43432109",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261230-antalya-12-asliye-hukuk-mahkemesi-sinan-yildiz-icin-tebligat-f00c4.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-31T01:50:14+03:00",
-   "baslik": "Antalya'da 95 yıllık helvacı dükkanı 4'üncü kuşakla devam ediyor",
-   "kaynak": "Antalya Gündem Gazetesi",
-   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-helvaci-dukkani-95inci-yilina-giriyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: baslik",
-     "kaynak karşılaştırması: rakam",
-     "sayı ile birimi kaynakta birlikte bulunamadı"
-    ],
-    "degisiklikler": [
-     "etiket: helvacı dükkanı → Helvacı dükkanı"
-    ],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261230-antalyada-95-yillik-helvaci-dukkani-4uncu-kusakla-devam-15d7e.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-12-31T01:50:21+03:00",
    "baslik": "Kaş Çamlıova'da planlanan mermer ocağı projesine tepki",
@@ -11117,6 +11015,54 @@
    "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
    "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
    "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T05:50:27+03:00",
+   "baslik": "Alanya Üniversitesi YÖK raporuna göre uluslararası değişimde birinci",
+   "dosya": "20261225-alanya-universitesi-yok-raporuna-gore-uluslararasi-degisimde-1359d.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T05:50:27+03:00",
+   "baslik": "Alanya'da Anavatan Partisi teşkilatı topluca istifa etti",
+   "dosya": "20261225-alanyada-anavatan-partisi-teskilati-topluca-istifa-etti-71644.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T05:50:27+03:00",
+   "baslik": "Alanya'da baba oğul kavgasında oğul satırla saldırdı, baba tabancayla vurdu",
+   "dosya": "20261225-alanyada-baba-ogul-kavgasinda-ogul-satirla-saldirdi-baba-fdb6c.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T05:50:27+03:00",
+   "baslik": "Alanya'da eşi tarafından eve kilitlenen anne ve bebek kurtarıldı",
+   "dosya": "20261225-alanyada-esi-tarafindan-eve-kilitlenen-anne-ve-bebek-dbaa3.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T05:50:27+03:00",
+   "baslik": "Alanya'da evsiz vatandaşlar için kış dönemi barınma çalışması başlatıldı",
+   "dosya": "20261225-alanyada-evsiz-vatandaslar-icin-kis-donemi-barinma-calismasi-527b9.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T05:50:27+03:00",
+   "baslik": "Alanya'da evsizler kış aylarında güvenli konaklama alanlarına yerleştirilecek",
+   "dosya": "20261225-alanyada-evsizler-kis-aylarinda-guvenli-konaklama-alanlarina-3a8f7.md",
+   "deneme": 2,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
