@@ -2,8 +2,6 @@
 title: Antalyaspor'da Ömer Faruk Beyaz ve Fotis Pseftis fesih başvurusunda bulundu
 date: '2026-12-25T12:22:00+03:00'
 ozet: Sezon başından beri maaş alamayan Antalyaspor'da Ömer Faruk Beyaz TFF'ye, kaleci Fotis Pseftis ise FIFA'ya başvurdu.
-gorsel: /images/kategori/spor.png
-gorsel_kredi: ''
 kategoriler:
 - Spor
 ilceler: []
@@ -16,24 +14,32 @@ gorsel_sinif: futbol
 onem: 4
 yazim_denetim: y1
 kalite_denetim: k1-haber3
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Futbol sahası ve çim biçme aracı
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 7/10: Uygun güncel maç karesi bulunmadığından insansız ve işaretsiz branş nesnesi olarak kurallara uygundur.'
+  surum: b2
   konu_imza: 7baef7d272de
-  gorsel_url: /images/kategori/spor.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/b155cd32bb0069bf.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 7
+    esik: 7
+    gerekce: Uygun güncel maç karesi bulunmadığından insansız ve işaretsiz branş nesnesi olarak kurallara uygundur.
+    tarih: '2027-01-01T03:23:04+03:00'
+  hat: b2
+  arama_surum: antalya-4
+  durum: onaylandi
   kurum: k6
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -41,30 +47,9 @@ otomatik: true
 yz: true
 kaynak: Antalya Gündem Gazetesi
 kaynak_url: https://www.antalyagundem.com.tr/o-futbolcular-da-fesih-basvurusu-yapti-iste-antalyasporda-futbolcularin-son-durumu
-bekleme:
-  ilk: '2026-12-25T12:43:28+03:00'
-  deneme: 0
-  sonraki: '2026-12-31T22:20:03+03:00'
-  brief:
-    ana_konu: Antalyasporlu futbolcuların sözleşme feshi başvurusu
-    olmasi_gereken:
-    - futbolcular
-    - Antalyaspor arması veya antrenman sahası
-    varliklar:
-    - ad: Antalyaspor
-      tur: takim
-    kacinilacaklar:
-    - başka takım formaları
-    sorgular_en:
-    - Antalyaspor football players training
-    - soccer team pitch
-    sorgular_tr:
-    - Antalyaspor futbol takımı
-    - Antalyaspor antrenman
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
-  kaynak_ts: 1798190520
+gorsel: /images/haber-gorsel/b155cd32bb0069bf.jpg
+gorsel_kredi: ''
+gorsel_konum: 60% 70%
 ---
 Antalyaspor'da futbolcular sözleşmelerinin feshi için resmi başvuruda bulunmaya devam ediyor. Arazi satışını gerçekleştiremeyen ve kaynak bulamayan kırmızı-beyazlı ekipte, sözleşmelerinin tek taraflı fesih olması için başvuruda bulunan isimlere yenileri eklendi.
 
