@@ -45,7 +45,7 @@ kaynak_url: https://www.yenialanya.com/anavatan-partisinde-sok-ayrilik-alanyada-
 bekleme:
   ilk: '2026-12-25T20:06:11+03:00'
   deneme: 1
-  sonraki: '2027-01-01T14:07:21+03:00'
+  sonraki: '2027-01-01T15:07:31+03:00'
   brief:
     ana_konu: Anavatan Partisi Alanya teşkilatının toplu istifası
     olmasi_gereken:
@@ -67,7 +67,7 @@ bekleme:
     - basın açıklaması
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798217880
 ---
 Anavatan Partisi Genel Merkez Teşkilat Başkan Yardımcısı Murat Kurt, Alanya İlçe Başkanı Ramazan Durdu Söyler ve yönetim kurulu üyeleri görevlerinden topluca istifa etti. Alanya'da gerçekleşen istifa kararıyla birlikte teşkilat kademesinde görevler sonlandırıldı. Murat Kurt, süreçle ilgili değerlendirmesinde görev süreleri boyunca destek gösteren Anavatan Partisi Genel Başkanı İbrahim Çelebi'ye teşekkür etti. Kurt, görev süreleri boyunca duyulan güven ve sağlanan imkânların kıymetli olduğunu belirtti. Görevler ve makamların gelip geçici olduğunu vurgulayan Kurt, birlikte mücadele eden teşkilat mensuplarına ve yol arkadaşlarına teşekkür ederek haklarını helal etmelerini istedi.
