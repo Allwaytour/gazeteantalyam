@@ -2,8 +2,6 @@
 title: Gürcistan'daki yoğun sis Antalya uçuşlarında gecikmelere yol açtı
 date: '2026-12-25T22:51:00+03:00'
 ozet: Tiflis ve Batum havalimanlarındaki düşük görüş mesafesi nedeniyle Antalya seferleri aksadı. Yolcuların güncel bilgileri kontrol etmesi gerekiyor.
-gorsel: /images/kategori/gundem.png
-gorsel_kredi: ''
 kategoriler:
 - Gündem
 ilceler: []
@@ -14,24 +12,32 @@ gorsel_sinif: sis
 onem: 3
 yazim_denetim: y1
 kalite_denetim: k1-haber3
-gorsel_tur: kategori
+gorsel_tur: stok
 gorsel_secim:
-  tur: kategori
+  tur: stok
   kaynak_sayfa: ''
   fotografci: ''
-  kredi: Gazete Antalya
-  lisans: Gazete Antalya'nın kendi tasarımı
-  lisans_dayanagi: Sitenin kendi grafik dosyası
+  kredi: ''
+  lisans: ''
+  lisans_dayanagi: ''
   kosul: ''
-  gosterilen: ''
+  gosterilen: Havalimanı pistinde park halinde bekleyen uçak
   cekim_yili: ''
-  gerekce: ''
-  surum: h1-2026-11-07
+  gerekce: 'Görsel puanı 8/10: Uçuşların aksamasını ve havalimanı ortamını doğrudan destekleyen başarılı bir görseldir.'
+  surum: b2
   konu_imza: b60b712049db
-  gorsel_url: /images/kategori/gundem.png
-  kontrol: {}
+  gorsel_url: /images/haber-gorsel/8916dca0e71440fc.jpg
+  kontrol:
+    yapildi: true
+    sonuc: uygun
+    puan: 8
+    esik: 7
+    gerekce: Uçuşların aksamasını ve havalimanı ortamını doğrudan destekleyen başarılı bir görseldir.
+    tarih: '2027-01-01T10:31:51+03:00'
+  hat: b2
+  arama_surum: antalya-4
+  durum: onaylandi
   kurum: k6
-  kapak_surum: c8
 manset: false
 son_dakika: false
 yazar: Gazete Antalya
@@ -39,32 +45,9 @@ otomatik: true
 yz: true
 kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/gurcistanda-yogun-sis-antalya-seferlerini-de-etkiledi
-bekleme:
-  ilk: '2026-12-25T23:36:24+03:00'
-  deneme: 0
-  sonraki: '2026-12-26T01:36:24+03:00'
-  brief:
-    ana_konu: Gürcistan'daki yoğun sis nedeniyle Antalya uçuşlarında gecikmeler yaşanması
-    olmasi_gereken:
-    - sis
-    - havalimanı
-    - uçak
-    varliklar:
-    - ad: Tiflis Uluslararası Havalimanı
-      tur: kurum
-    kacinilacaklar:
-    - açık hava
-    - güneş
-    sorgular_en:
-    - dense fog airport
-    - foggy weather flight delay
-    sorgular_tr:
-    - sisli havalimanı
-    - uçak seferi gecikme
-    tarihi_haber: false
-    hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons, pixabay): adayların hepsi elendi (tekrar/indirme/kalite)'
-  kaynak_ts: 1798228260
+gorsel: /images/haber-gorsel/8916dca0e71440fc.jpg
+gorsel_kredi: ''
+gorsel_konum: 50% 50%
 ---
 Gürcistan'da etkili olan yoğun sis ve düşük görüş mesafesi, Tiflis ve Batum havalimanlarında hava ulaşımını olumsuz etkilerken Antalya seferlerinde de gecikmeler yaşandı. Görüş mesafesinin düşmesi nedeniyle Tiflis ve Batum uluslararası havalimanlarında uçuşlar aksadı. Antalya'nın da aralarında bulunduğu çok sayıda sefer gecikti.
 

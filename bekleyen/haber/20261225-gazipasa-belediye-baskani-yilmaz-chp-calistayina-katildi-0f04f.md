@@ -45,7 +45,7 @@ kaynak_url: https://www.alanyagazetesi.com.tr/gazipasa-belediye-baskani-yilmaz-c
 bekleme:
   ilk: '2026-12-25T00:25:26+03:00'
   deneme: 0
-  sonraki: '2026-12-25T02:25:26+03:00'
+  sonraki: '2027-01-01T11:15:35+03:00'
   brief:
     ana_konu: Gazipaşa Belediye Başkanı Mehmet Ali Yılmaz'ın CHP Yerel Yönetimler Çalıştayı'na katılımı
     olmasi_gereken:

@@ -42,7 +42,7 @@ kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/gunde-4-defa-
 bekleme:
   ilk: '2026-12-25T11:39:08+03:00'
   deneme: 1
-  sonraki: '2027-01-01T04:07:11+03:00'
+  sonraki: '2027-01-01T11:15:35+03:00'
   brief:
     ana_konu: Pankreas nakliyle sağlığına kavuşan hasta ve tedavi süreci
     olmasi_gereken:
