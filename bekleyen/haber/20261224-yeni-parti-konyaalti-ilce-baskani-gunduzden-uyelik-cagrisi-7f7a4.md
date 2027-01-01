@@ -43,7 +43,7 @@ kaynak_url: https://www.antalyagundem.com.tr/yeni-partili-gunduzden-konyaaltina-
 bekleme:
   ilk: '2026-12-24T21:34:12+03:00'
   deneme: 0
-  sonraki: '2027-01-01T13:37:17+03:00'
+  sonraki: '2027-01-01T14:36:28+03:00'
   brief:
     ana_konu: Yeni Parti Konyaaltı İlçe Başkanlığının semt pazarları ve Kent Meydanı'ndaki üyelik stantları çalışması.
     olmasi_gereken:
