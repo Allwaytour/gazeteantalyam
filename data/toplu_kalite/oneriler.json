@@ -294311,7 +294311,7 @@
   },
   "20261225-antalyasporda-omer-faruk-beyaz-ve-fotis-pseftis-fesih-3176f.md": {
    "surum": "t2",
-   "tarih": "2027-01-01T06:50:32+03:00",
+   "tarih": "2027-01-01T09:20:49+03:00",
    "baslik": "Antalyaspor'da Ömer Faruk Beyaz ve Fotis Pseftis fesih başvurusunda bulundu",
    "durum": "bekliyor",
    "metin": {},
@@ -294328,32 +294328,64 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 3,
-     "gerekce": "Görsel sadece genel bir futbol sahası ve çim biçme makinesi gösteriyor; Antalyaspor, Ömer Faruk Beyaz veya Fotis Pseftis ile doğrudan bir ilgisi yoktur.",
-     "gorunen": "Futbol sahasının köşesinde duran kırmızı bir çim biçme traktörü.",
+     "puan": 4,
+     "gerekce": "Haber sporla ilgili ancak belirli futbolcuların fesih başvurusunu yansıtmayan genel bir saha ve çim biçme aracı görselidir.",
+     "gorunen": "Futbol sahasında çim biçme traktörü duruyor.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 3 < 7; kesin ret: spor dalı doğrulanamadı"
+     "neden": "puan 4 < 7; kesin ret: spor dalı doğrulanamadı"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
+  },
+  "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md": {
+   "surum": "t2",
+   "tarih": "2027-01-01T09:20:49+03:00",
+   "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/f8dd54a0a6f7f401.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Haberde geçen parti ilçe örgütü toplantısına genel düzeyde benziyor ancak Alanya teşkilatına veya özel bir toplantıya ait değil.",
+     "gorunen": "Toplantı masası ve etrafında beyaz sandalyeler.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2027-01-01T06:50:58+03:00",
-  "islenen": 2483,
+  "guncelleme": "2027-01-01T09:21:21+03:00",
+  "islenen": 2484,
   "toplu_grup": 470,
   "tek_tek_grup": 2012,
-  "degisiklik_yok": 1,
+  "degisiklik_yok": 2,
   "gorsel_yenilenen": 866,
   "yayindan_kaldirilacak": 1066,
   "gorsel_korunan": 550,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 1,
+  "bekleyen": 2,
   "uygulanan": 1
  }
 }
