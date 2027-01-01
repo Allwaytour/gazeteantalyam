@@ -42,7 +42,7 @@ kaynak_url: https://www.yenialanya.com/alanyada-ogrenciler-arasinda-solunum-yolu
 bekleme:
   ilk: '2026-12-25T21:36:59+03:00'
   deneme: 0
-  sonraki: '2027-01-01T12:06:51+03:00'
+  sonraki: '2027-01-01T14:07:21+03:00'
   brief:
     ana_konu: Alanya'da öğrencileri etkileyen solunum yolu hastalıkları ve uzman değerlendirmesi
     olmasi_gereken:
