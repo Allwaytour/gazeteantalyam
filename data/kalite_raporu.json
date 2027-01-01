@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-22T06:35:06+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-22T07:04:55+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6895,148 +6882,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 6
+  },
+  {
+   "tarih": "2027-01-01T15:51:11+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 3,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 11
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-31T12:20:12+03:00",
-   "baslik": "Alanya Üniversitesi YÖK raporuna göre uluslararası değişimde birinci",
-   "dosya": "20261225-alanya-universitesi-yok-raporuna-gore-uluslararasi-degisimde-1359d.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T12:20:12+03:00",
-   "baslik": "Alanya'da Anavatan Partisi teşkilatı topluca istifa etti",
-   "dosya": "20261225-alanyada-anavatan-partisi-teskilati-topluca-istifa-etti-71644.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T12:20:12+03:00",
-   "baslik": "Alanya'da baba oğul kavgasında oğul satırla saldırdı, baba tabancayla vurdu",
-   "dosya": "20261225-alanyada-baba-ogul-kavgasinda-ogul-satirla-saldirdi-baba-fdb6c.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T12:49:25+03:00",
-   "baslik": "Saklıkent Kayak Merkezi'nde kar kalınlığı 28 santimetreye ulaştı",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/tatilciler-yeni-yila-karla-giriyor",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261231-saklikent-kayak-merkezinde-kar-kalinligi-28-santimetreye-b00c9.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-31T12:51:06+03:00",
-   "baslik": "Antalya'da seracılık kredisi üst limiti 130 milyon TL olarak belirlendi",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyali-ciftciye-mujde-tarimsal-kredilerde-130-milyon-tllik-donem",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20261231-antalyada-seracilik-kredisi-ust-limiti-130-milyon-tl-olarak-801cd.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "ad91ad9a7a40bf1b",
-    "puan": 8,
-    "gerekce": "Bitkisel üretim ve seracılık ortamını doğrudan temsil eden uygun bir görseldir.",
-    "gorunen": "Ahşap raflar üzerinde saksılarda dizili sukulent ve kaktüs bitkileri.",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2026-12-31T12:53:36+03:00",
-   "baslik": "Esnaf kredilerinde masraf üst sınırı ve yeni şartlar belirlendi",
-   "kaynak": "Antalya Ekspres",
-   "kaynak_url": "https://www.antalyaekspres.com.tr/esnafi-ilgilendiren-kredi-karari",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "metin sadeleştirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261231-esnaf-kredilerinde-masraf-ust-siniri-ve-yeni-sartlar-58fb9.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): görüntü puanlaması yapılamadı: RuntimeError"
-   }
-  },
-  {
-   "tarih": "2026-12-31T12:55:30+03:00",
-   "baslik": "Antalya-İstanbul hattı Avrupa'nın en yoğun iç hat uçuş rotası oldu",
-   "kaynak": "Doviz.com",
-   "kaynak_url": "https://haber.doviz.com/yerel-ve-sektorel-haberleri/avrupa-nin-en-yogun-ic-hat-ucus-rotasi-antalya-istanbul-oldu/977004",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynakta bulunmayan sayı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261231-antalya-istanbul-hatti-avrupanin-en-yogun-ic-hat-ucus-rotasi-4e31c.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-31T12:55:42+03:00",
-   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
-   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T12:55:42+03:00",
-   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
-   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T12:55:42+03:00",
-   "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
-   "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T12:55:42+03:00",
-   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
-   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-31T12:55:42+03:00",
    "baslik": "Serik'te kayıp 10 yaşındaki Murat Çakar'ın cansız bedeni bulundu",
@@ -11274,6 +11137,154 @@
    "tarih": "2027-01-01T15:21:43+03:00",
    "baslik": "Alanya Üniversitesi YÖK raporuna göre uluslararası değişimde birinci",
    "dosya": "20261225-alanya-universitesi-yok-raporuna-gore-uluslararasi-degisimde-1359d.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T15:51:29+03:00",
+   "baslik": "Kekova batığı 2026'nın 7 bilimsel keşfi arasında gösterildi",
+   "kaynak": "Ege Saati",
+   "kaynak_url": "https://www.egesaati.com.tr/antalya-aciklarinda-4-bin-700-yillik-gemi-dunya-konusuyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20270101-kekova-batigi-2026nin-7-bilimsel-kesfi-arasinda-gosterildi-8e58a.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2027-01-01T15:52:34+03:00",
+   "baslik": "Antalya'da kuvvetli yağış uyarısı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalya-icin-siddetli-yagis-uyarisi-metrekareye-150-kilo-yagmur-bekleniyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20270101-antalyada-kuvvetli-yagis-uyarisi-96d62.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "6820f31153ceda0e",
+    "puan": 8,
+    "gerekce": "Kuvvetli yağış ve sağanak temasını somut ve başarılı şekilde gösteriyor.",
+    "gorunen": "Çatının oluğundan şiddetle akan yağmur suları",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2027-01-01T15:53:49+03:00",
+   "baslik": "Antalya amatör liglerinde ilk 3 gün için 173 karşılaşma planlandı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/amatorler-2027ye-de-firtina-gibi-girdi-ilk-3-gun-icin-173-karsilasma-planlandi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20270101-antalya-amator-liglerinde-ilk-3-gun-icin-173-karsilasma-ba0fe.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2027-01-01T15:54:07+03:00",
+   "baslik": "Alanya'da uyuşturucu suçundan aranan 3 hükümlü tutuklandı",
+   "kaynak": "Gazete Alanya",
+   "kaynak_url": "https://www.gazetealanya.com/alanya-l-tipine-3-yeni-giris-alanyada-3-hukumlu-icin-kapilar-kapandi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "sayı ile birimi kaynakta birlikte bulunamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20270101-alanyada-uyusturucu-sucundan-aranan-3-hukumlu-tutuklandi-620c2.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2027-01-01T15:54:15+03:00",
+   "baslik": "Döşemealtı'nda yeni eğitim yatırımları planlandı",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-2027-plani-belli-oldu-yeni-proje-mujdesi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20270101-dosemealtinda-yeni-egitim-yatirimlari-planlandi-779eb.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2027-01-01T15:54:37+03:00",
+   "baslik": "Alanya'da Anavatan Partisi teşkilatı topluca istifa etti",
+   "dosya": "20261225-alanyada-anavatan-partisi-teskilati-topluca-istifa-etti-71644.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T15:54:37+03:00",
+   "baslik": "Alanya'da baba oğul kavgasında oğul satırla saldırdı, baba tabancayla vurdu",
+   "dosya": "20261225-alanyada-baba-ogul-kavgasinda-ogul-satirla-saldirdi-baba-fdb6c.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T15:54:37+03:00",
+   "baslik": "Alanya'da eşi tarafından eve kilitlenen anne ve bebek kurtarıldı",
+   "dosya": "20261225-alanyada-esi-tarafindan-eve-kilitlenen-anne-ve-bebek-dbaa3.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T15:54:37+03:00",
+   "baslik": "Alanya'da evsiz vatandaşlar için kış dönemi barınma çalışması başlatıldı",
+   "dosya": "20261225-alanyada-evsiz-vatandaslar-icin-kis-donemi-barinma-calismasi-527b9.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-01T15:54:37+03:00",
+   "baslik": "Alanya'da öğrenciler arasında solunum yolu hastalıkları endişesi",
+   "dosya": "20261225-alanyada-ogrenciler-arasinda-solunum-yolu-hastaliklari-5aa2d.md",
+   "deneme": 1,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "bekliyor (sonraki deneme 03:36)"
+  },
+  {
+   "tarih": "2027-01-01T15:54:37+03:00",
+   "baslik": "Antalya'da 29 yıl insülin kullanan hasta pankreas nakliyle sağlığına kavuştu",
+   "dosya": "20261225-antalyada-29-yil-insulin-kullanan-hasta-pankreas-nakliyle-eca3b.md",
    "deneme": 2,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"

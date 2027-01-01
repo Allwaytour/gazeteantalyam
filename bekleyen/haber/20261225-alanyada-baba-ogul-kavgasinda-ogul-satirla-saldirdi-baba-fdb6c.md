@@ -41,7 +41,7 @@ kaynak_url: https://www.akdenizmanset.com.tr/alanyada-baba-ogul-tartismasi-kanli
 bekleme:
   ilk: '2026-12-25T12:36:21+03:00'
   deneme: 1
-  sonraki: '2027-01-01T15:07:31+03:00'
+  sonraki: '2027-01-01T16:39:37+03:00'
   brief:
     ana_konu: Alanya'da baba ile oğlun silahlı ve satırlı kavga olayı.
     olmasi_gereken:
