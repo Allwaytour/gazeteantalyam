@@ -1,21 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-22T13:35:38+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 3,
-   "gec_yayinlanan": 1,
-   "karantina": 0,
-   "gorsel_yok": 1,
-   "iptal": 0,
-   "kaynak": {
-    "pixabay": 3
-   },
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": 8.0,
-   "islenen": 7
-  },
-  {
    "tarih": "2026-12-22T14:05:41+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6897,105 +6882,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 11
+  },
+  {
+   "tarih": "2027-01-02T00:21:53+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.0,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-31T20:49:56+03:00",
-   "baslik": "Antalya'da yılbaşında 2 bin 500 sağlık personeli görev başında",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-yilbasinda-2-bin-500-saglik-personeli-gorev-yapiyor-119568146",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261231-antalyada-yilbasinda-2-bin-500-saglik-personeli-gorev-324ce.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-31T20:50:34+03:00",
-   "baslik": "Konyaaltı'nda köpek gezdiren vatandaş 3 metreden düşerek yaralandı",
-   "kaynak": "Son Dakika",
-   "kaynak_url": "https://www.sondakika.com/guncel/haber-antalya-da-kopek-gezdiren-engin-e-yaklasik-3-20580706/",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261231-konyaaltinda-kopek-gezdiren-vatandas-3-metreden-duserek-c3b4b.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-31T20:50:53+03:00",
-   "baslik": "Konyaaltı'nda köpek gezdiren 71 yaşındaki adam 3 metre yükseklikten düştü",
-   "kaynak": "Habertürk",
-   "kaynak_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/kopek-gezdirirken-3-metre-yukseklikten-dustu-119568138",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "sayı ile birimi kaynakta birlikte bulunamadı"
-    ],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261231-konyaaltinda-kopek-gezdiren-71-yasindaki-adam-3-metre-d3b2e.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-31T20:51:02+03:00",
-   "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
-   "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T20:51:02+03:00",
-   "baslik": "Alanya Üniversitesi YÖK raporuna göre uluslararası değişimde birinci",
-   "dosya": "20261225-alanya-universitesi-yok-raporuna-gore-uluslararasi-degisimde-1359d.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T20:51:02+03:00",
-   "baslik": "Alanya'da Anavatan Partisi teşkilatı topluca istifa etti",
-   "dosya": "20261225-alanyada-anavatan-partisi-teskilati-topluca-istifa-etti-71644.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T20:51:02+03:00",
-   "baslik": "Alanya'da baba oğul kavgasında oğul satırla saldırdı, baba tabancayla vurdu",
-   "dosya": "20261225-alanyada-baba-ogul-kavgasinda-ogul-satirla-saldirdi-baba-fdb6c.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T20:51:02+03:00",
-   "baslik": "Alanya'da eşi tarafından eve kilitlenen anne ve bebek kurtarıldı",
-   "dosya": "20261225-alanyada-esi-tarafindan-eve-kilitlenen-anne-ve-bebek-dbaa3.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2026-12-31T20:51:02+03:00",
    "baslik": "Alanya'da evsiz vatandaşlar için kış dönemi barınma çalışması başlatıldı",
@@ -11244,6 +11148,99 @@
    "baslik": "Alanya Üniversitesi YÖK raporuna göre uluslararası değişimde birinci",
    "dosya": "20261225-alanya-universitesi-yok-raporuna-gore-uluslararasi-degisimde-1359d.md",
    "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T00:22:25+03:00",
+   "baslik": "Antalya'da kış kamplarından 165 milyon avro gelir bekleniyor",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/antalya-spor-turizminden-165-milyon-euro-bekliyor",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "kaynak karşılaştırması: iddia",
+     "kaynak karşılaştırması: rakam",
+     "doğrudan alıntı kaynakta bulunamadı"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20270102-antalyada-kis-kamplarindan-165-milyon-avro-gelir-bekleniyor-4ac3b.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2027-01-02T00:22:30+03:00",
+   "baslik": "Alanya'da özel sporcular padel sporunu ilk kez denedi",
+   "kaynak": "Yeni Alanya",
+   "kaynak_url": "https://www.yenialanya.com/ozel-sporcular-padel-sporunu-deneyimledi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20270102-alanyada-ozel-sporcular-padel-sporunu-ilk-kez-denedi-b5e14.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "0e0f35195839e8c7",
+    "puan": 8,
+    "gerekce": "Padel sporu ve ekipmanını net şekilde gösteriyor, haberi destekliyor.",
+    "gorunen": "Padel raketi ve topuyla oynayan bir oyuncu",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2027-01-02T00:23:47+03:00",
+   "baslik": "Alanya'da Anavatan Partisi teşkilatı topluca istifa etti",
+   "dosya": "20261225-alanyada-anavatan-partisi-teskilati-topluca-istifa-etti-71644.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T00:23:47+03:00",
+   "baslik": "Alanya'da baba oğul kavgasında oğul satırla saldırdı, baba tabancayla vurdu",
+   "dosya": "20261225-alanyada-baba-ogul-kavgasinda-ogul-satirla-saldirdi-baba-fdb6c.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T00:23:47+03:00",
+   "baslik": "Alanya'da eşi tarafından eve kilitlenen anne ve bebek kurtarıldı",
+   "dosya": "20261225-alanyada-esi-tarafindan-eve-kilitlenen-anne-ve-bebek-dbaa3.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T00:23:47+03:00",
+   "baslik": "Alanya'da evsiz vatandaşlar için kış dönemi barınma çalışması başlatıldı",
+   "dosya": "20261225-alanyada-evsiz-vatandaslar-icin-kis-donemi-barinma-calismasi-527b9.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T00:23:47+03:00",
+   "baslik": "Antalya'da 29 yıl insülin kullanan hasta pankreas nakliyle sağlığına kavuştu",
+   "dosya": "20261225-antalyada-29-yil-insulin-kullanan-hasta-pankreas-nakliyle-eca3b.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T00:23:47+03:00",
+   "baslik": "Antalya'da bir bayiden engelli bireyler için askıda bilet uygulaması",
+   "dosya": "20261225-antalyada-bir-bayiden-engelli-bireyler-icin-askida-bilet-21af6.md",
+   "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
