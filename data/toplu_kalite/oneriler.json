@@ -294465,7 +294465,7 @@
   },
   "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md": {
    "surum": "t2",
-   "tarih": "2027-01-01T17:51:15+03:00",
+   "tarih": "2027-01-01T20:21:28+03:00",
    "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
    "durum": "bekliyor",
    "metin": {},
@@ -294482,12 +294482,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 3,
-     "gerekce": "Görsel sadece boş bir toplantı odasını gösteriyor, Alanya ilçe örgütü toplantısıyla somut bir bağı bulunmuyor.",
-     "gorunen": "Boş bir toplantı masası ve etrafında beyaz sandalyeler",
+     "puan": 5,
+     "gerekce": "CHP Alanya ilçe örgütünün yönetim kurulu toplantısını somut olarak göstermiyor, boş ve genel bir toplantı odası stok görseli kullanılmış.",
+     "gorunen": "Beyaz bir toplantı masası, etrafında sandalyeler ve duvarda beyaz yazı tahtası",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 3 < 7"
+     "neden": "puan 5 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -294792,7 +294792,7 @@
   },
   "20270101-aykut-kaya-ucuncu-fen-ve-teknoloji-laboratuvarini-finikede-dc7d9.md": {
    "surum": "t2",
-   "tarih": "2027-01-01T17:51:15+03:00",
+   "tarih": "2027-01-01T20:21:28+03:00",
    "baslik": "Aykut Kaya üçüncü Fen ve Teknoloji Laboratuvarı'nı Finike'de açtı",
    "durum": "bekliyor",
    "metin": {
@@ -294817,8 +294817,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
-     "gerekce": "Haberle ilgili kategori düzeyinde bir laboratuvar ortamını gösteriyor ancak Cengiz Topel Ortaokulu veya milletvekiline dair kanıt yok.",
-     "gorunen": "Laboratuvar ortamında oturan öğrenciler",
+     "gerekce": "Finike'deki Cengiz Topel Ortaokulu'na ait özel bir açılış anı veya milletvekilini göstermiyor; genel bir laboratuvar ve öğrenci görseli kullanılmış.",
+     "gorunen": "Laboratuvar ortamında ders dinleyen öğrenciler ve fen ekipmanları",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 6 < 7"
@@ -294845,9 +294845,6 @@
     "once": {
      "url": "/images/haber-gorsel/4d81cc5f16d2c819.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Sera ve tarım işçisini gösteriyor ancak Kumluca'ya özel ayırt edici bir detay içermiyor.",
      "gorunen": "Sera içinde çalışan tarım işçisi ve yeşil yapraklı sebzeler",
@@ -294877,9 +294874,6 @@
     "once": {
      "url": "/images/haber-gorsel/6820f31153ceda0e.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 8,
      "gerekce": "Kuvvetli yağış uyarısı haberini ve yağmur olgusunu net bir şekilde görselleştiriyor.",
      "gorunen": "Çatının oluğundan yoğun şekilde akan yağmur suyu",
@@ -294909,9 +294903,6 @@
     "once": {
      "url": "/images/haber-gorsel/12033c91fb153c4d.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Kurye ve motosiklet öğesini gösterse de Antalya'ya ait bir detay içermiyor ve stok görsel niteliğinde.",
      "gorunen": "Motosikletli kurye trafikte seyir halinde",
@@ -294944,21 +294935,12 @@
       "trafik kazası",
       "hasarlı araç"
      ],
-     "sorgular_en": [
-      "motorcycle courier city street",
-      "delivery rider motorcycle"
-     ],
-     "sorgular_tr": [
-      "motosikletli kurye",
-      "kurye motosiklet"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "f5288a8f370432aa",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g8f58613c2e560253c538f2f54b0e0241ec7a2cdba0063aacf05bc10446a58d11de6cc54d04b55a78968a37883e5e0f81ef49288a3cdc013bb492aa03ad7269a5_640.jpg",
@@ -294966,7 +294948,6 @@
      },
      {
       "id": "c489c5f90d418dca",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ge7e4c706c023e28bed73ff082d10229ea5a5757e68244204b5f8073b451e493e8c44e1e02bea84e10b003dccee8912025615411db8d0995e89032bb5437844c5_640.jpg",
@@ -294974,7 +294955,6 @@
      },
      {
       "id": "90d2d2b8d31c527d",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g20e4912163614ff51768839a431ce533b98cc8031820485aaf8915dc6708e1b716689128c172826943ba30e779a4026f365fb892348d9750132f06c3db14f152_640.jpg",
@@ -294982,7 +294962,6 @@
      },
      {
       "id": "033df6a5e4f43b38",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gc6a96a22ab6bba04051b0e22c1c417af1c762f1dce10cdd656a219d687ba1b66dc0433154dadd77987e751c9e460a41e457f66c4ed441e1f4015128420c0771c_640.jpg",
@@ -294990,7 +294969,6 @@
      },
      {
       "id": "de4e6de2e0493c8d",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ga308caefdde1b39d2735578af530ee33f109e96a361f57fbfe31b63f1a6ab77fb310506ff2bb3d71f864c7edb25eef57329da3661308e70745932fe8ffa28aa5_640.jpg",
@@ -294998,7 +294976,6 @@
      },
      {
       "id": "d65742f1952bba30",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Genel bir trafik ve motosiklet görüntüsü sunuyor, kurye temasına dolaylı olarak uyuyor.",
       "url": "https://pixabay.com/get/gbb7ddd4e1a949da09d3fb89013a14dc566f60e7f57f68cd3431c0372209b3b3815082e5fb0ad49a4ce994ccbdab265ba5f713a2dd296ad743cfa996a18f434db_640.jpg",
@@ -295006,7 +294983,6 @@
      },
      {
       "id": "5cbb9e0285088005",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Konuyla dolaylı yoldan ilişkili bir detay çekimi.",
       "url": "https://pixabay.com/get/ga3fd7cbbd4a26c4e1f495474dbc03f49722b0feefa0465ad2844490697bebc570f40c37423c760973b54a175c5fbcb45a9a2b7b76a6b95ee45aba66c7ec8e4f8_640.jpg",
@@ -295014,7 +294990,6 @@
      },
      {
       "id": "a0734a5f91afff82",
-      "kaynak": "pixabay",
       "puan": 5,
       "gerekce": "Kurye haberleri için genel trafik ortamını gösteren dolaylı bir görsel.",
       "url": "https://pixabay.com/get/gf635f8d0d38029b1dbbbae984d482c80bcca05f4300140522df34e1618c04685e8a94f4ef295d78f97ffa1a94bdeea9b710ff61b9a2245637dfe4bfc2b69cea9_640.jpg",
@@ -295022,7 +294997,6 @@
      },
      {
       "id": "5089bce4b34820c9",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Haberin motosikletli kurye odaklı içeriğiyle zayıf ilişkiye sahip.",
       "url": "https://pixabay.com/get/g1699bd3c954873e997429a4a48f21616844a0fa174663689e916350558a533a62842b450bab8da459b8c026636cf100cf3f788aab8108b46d23d42e6d1fdd639_640.jpg",
@@ -295030,7 +295004,6 @@
      },
      {
       "id": "900047102f860d18",
-      "kaynak": "pixabay",
       "puan": 4,
       "gerekce": "Kurye bağlamına uyuyor ancak aşırı yüklenmiş yöresel bir taşımacılık sahnesi.",
       "url": "https://pixabay.com/get/g52352cdc962c698fea5fc5f7ad88fbda8f1046eb4ee817c749d35620cf941e04808d3aad2d21ea15be7946597853bbbedb4d0d0ddacc03b9605ea830dc6b0794_640.jpg",
@@ -295038,7 +295011,6 @@
      },
      {
       "id": "0a8491c180cff878",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Kurye veya motosikletli kurye öğesi barındırmıyor, ilgisiz.",
       "url": "https://pixabay.com/get/gc08ab2a4c9bd7317e05ef6a6b1a66369974b0186faf370dff448a8e1fc0e62337e33f1d4066c9d360769cb01ef58075c369cbd0222b54b4d7675f9d70de0b3ac_640.jpg",
@@ -295046,24 +295018,16 @@
      },
      {
       "id": "c67836a4a04e57a4",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Genel şehir trafiği görüntüsü, kurye haberiyle doğrudan ilişkisi yok.",
       "url": "https://pixabay.com/get/g6300e49eeea0a93468bd37ffcf3fbda7c49d10e0797e3ac7e831ca4f2566fd11e35ae6b8091c5a90ad364e1dcc110920a2c641bb08b19dd9d5818d2514f3eb9d_640.jpg",
       "neden": "puan 3 < 7"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)",
-     "Commons 'motosikletli kurye': 1 dosya izin filtresinde elendi",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "327f0b8b8c36e0d6",
      "yerel_url": "/images/haber-gorsel/327f0b8b8c36e0d6.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Motosikletli kuryeyi ve teslimat çantasını net bir şekilde gösterdiği için uygundur.",
      "gorunen": "Sırtında teslimat çantasıyla caddede bekleyen motosikletli kurye",
@@ -295121,9 +295085,6 @@
     "once": {
      "url": "/images/haber-gorsel/c1e06f407daa76ed.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Tekne turu haberini korsan temalı gemi görseliyle doğrudan destekliyor, Alanya'ya özgü coğrafi ayırt edicilik bulunmuyor.",
      "gorunen": "Denizde seyreden korsan temalı tur teknesi",
@@ -295153,9 +295114,6 @@
     "once": {
      "url": "/images/haber-gorsel/40e4950f64bd8e8b.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 7,
      "gerekce": "Avokado vergi düzenlemesi haberi için somut nesneyi net olarak gösteriyor, ancak Alanya'ya özel bir kanıt barındırmıyor.",
      "gorunen": "Bütün ve kesilmiş avokadolar",
@@ -295168,15 +295126,417 @@
    "degisiklik_var": true,
    "grup": "toplu",
    "grup_nedeni": []
+  },
+  "20270101-tarim-ve-orman-bakanligindan-beyaz-et-arzi-aciklamasi-c6886.md": {
+   "surum": "t2",
+   "tarih": "2027-01-01T20:21:28+03:00",
+   "baslik": "Tarım ve Orman Bakanlığından beyaz et arzı açıklaması",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/8a125bd801dfd359.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Görsel yumurtaları gösteriyor ancak spesifik olarak Tarım Bakanlığı açıklamasını veya beyaz et arzı konusunu doğrudan yansıtmıyor, kategori düzeyinde kalmış.",
+     "gorunen": "Sepet içinde yan yana duran çok sayıda kahverengi yumurta",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 6 < 7"
+    },
+    "brief": {
+     "ana_konu": "Tarım ve Orman Bakanlığı, beyaz et arzında kesinti olmayacağını açıkladı.",
+     "olmasi_gereken": [
+      "tavuk eti",
+      "üretim tesisi",
+      "tarım bakanlığı bina"
+     ],
+     "varliklar": [
+      {
+       "ad": "Tarım ve Orman Bakanlığı",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "kırmızı et",
+      "balık pazarı"
+     ],
+     "sorgular_en": [
+      "chicken meat production",
+      "poultry farm industry"
+     ],
+     "sorgular_tr": [
+      "Tarım ve Orman Bakanlığı",
+      "tavuk üretimi"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "0759717b1db8e353",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gdba52afaaa3deff2f2fa2f87e98032f7d6b4ba1b94d7ad377ea8082b6b4b55ea42b13a4e3ecf364f38f08fa1b87783dbf8ff689eefed0d00bdc11fe61826c4f7_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "314b473af61dcbb1",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g1bd94d363191480f3d8dd6ec3e65b9d8e8dcac177fa3e551cbfe3341446b8017ee31e87e559850ba924d66a1f061852d_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "fb01bcfe116ce718",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gc4f6165e5e9b7a787249580d1914368cbe049e670abf8c8dbf436115bf68cd1d5f8ae2186a15e0ce82afde2ff438f91fb5dca93b396920631eaaaf96ab230d5e_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261213-finikede-duzenlenen-sus-tavukla)"
+     },
+     {
+      "id": "0c08cb658234971a",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Tüketim aşamasını gösterdiği için habere dolaylı olarak uygundur.",
+      "url": "https://pixabay.com/get/g1065c46af761855d28b164471acb279fe6fc5737325def0c0861295a6ca87cb9276fa7d1ff01598dd289f431f7fa653e_640.jpg",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "fce4c3ef7134de53",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Kırmızı et ürünü olduğu için haberin konusu olan beyaz et ile uyuşmuyor.",
+      "url": "https://pixabay.com/get/ge04f3f7dddb8b4971b8b8b4226b4d8ba640f3d67a19f34861c299815bc10ac632e92ade1512a0624c2c543dd0a94c8248f8068cdda331ea29cbc6ca1144995d7_640.jpg",
+      "neden": "puan 1 < 7"
+     },
+     {
+      "id": "bfdcf369238f9aa8",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Şarküteri ürünü olup beyaz et üretimiyle doğrudan ilişkili değildir.",
+      "url": "https://pixabay.com/get/g511338161505b78e84e923e5dfaf4262addec1feba01bde4312ebbcbfc2123b6cccba6e7bdbc0e5b36f604192e90a52da3ab68b1748e15e496d1ee36bbce9d92_640.jpg",
+      "neden": "puan 1 < 7"
+     },
+     {
+      "id": "b32ff4d0130fbede",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Kümes hayvanını gösterse de genel bir kategorik görseldir.",
+      "url": "https://pixabay.com/get/ge365a444236c94d2ebd735a4517fc180ffd8da7cb05ae45d8ab0359a9512ebb225b26a610d5cb4aa3474d91a7525d444c3eaaccfca2904f36f247d11820fde1d_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "5d506ab51b28b069",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Tüketim odaklı olduğundan dolaylı bir ilişki taşır.",
+      "url": "https://pixabay.com/get/gdce7e033578e5d1797432d7ea4deca3bb17317f963ed8eae457b27017955c7649d072091b0704a9b9e9e7efa1e9b437a946448bfd0da3b3b254c21a7aeef0a9e_640.jpg",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "d366df37f1bff444",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Hazır yemek halindeki beyaz eti gösterir, üretim haberine kısmen uzaktır.",
+      "url": "https://pixabay.com/get/g568369ffb16a819ce3a7fac12bcff4d507c7d8239863f6201d1cc6624cbdb0a0f026c951a426630dd649d61a648f9b5b_640.jpg",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "e24b1bd50898b836",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Kanatlı hayvan üretim tesisindeki süreci ve üretimi açıkça gösteriyor.",
+      "url": "https://pixabay.com/get/gb5843ec59a753d697f0439f7f66a888756df5329025024c92487ad05a20843524bddba990bb59185bd6ef99c1e3964df551065c0928cbd66742a43fe678525cf_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "5a02f87bbe77b4a9",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Tarım ve hayvancılık üretim tesisini yansıttığı için konuya uygundur.",
+      "url": "https://pixabay.com/get/g755d64eb927ed188ee1978a3f9a2cdb220a47bdab7821f3882c94d9b62d9b380d1036ca6be345528750aff4783becfa3c3cfe13eb4586ddbd763d7786caf01ed_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     },
+     {
+      "id": "0a04f3c5599c9860",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Beyaz et üretimini ve kümes ortamını doğrudan göstermektedir.",
+      "url": "https://pixabay.com/get/g2bf62cb8ca4839502d1db5abb989d33e21127252d3b15a7511d2514a0570d6304a61073a76ad01c136b3d5dda9941e5c_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "Commons 'Tarım ve Orman Bakanlığı': 3 dosya izin filtresinde elendi",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "95f5eb8e41f62d24",
+     "yerel_url": "/images/haber-gorsel/95f5eb8e41f62d24.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Tavuk üretimini ve beyaz et arzını doğrudan temsil eden uygun bir kümes hayvanı görseli.",
+     "gorunen": "Kalabalık kahverengi tavuk sürüsü",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/gddf48c3d2b5792c719c48017ac028bc9b97de7cb309b568c6dc88ab1b2b58f835f39a353de96b5a027e9f46c8e91b984e142f6e01b87207d4248d8b098b6d533_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/95f5eb8e41f62d24.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Kalabalık kahverengi tavuk sürüsü",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Tavuk üretimini ve beyaz et arzını doğrudan temsil eden uygun bir kümes hayvanı görseli.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "a47ea766c60a",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Tavuk üretimini ve beyaz et arzını doğrudan temsil eden uygun bir kümes hayvanı görseli.",
+      "tarih": "2027-01-01T20:22:06+03:00"
+     },
+     "kimlik": "95f5eb8e41f62d24",
+     "phash": "a7bf6882f9850ee0",
+     "konum": "50% 50%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
+  },
+  "20261225-alanyada-ogrenciler-arasinda-solunum-yolu-hastaliklari-5aa2d.md": {
+   "surum": "t2",
+   "tarih": "2027-01-01T20:21:28+03:00",
+   "baslik": "Alanya'da öğrenciler arasında solunum yolu hastalıkları endişesi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": true,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/d4e3f3e84a241e41.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Haber Alanya'daki solunum yolu hastalıklarıyla ilgili ancak görsel yalnızca genel bir dış cephe binasını gösteriyor, hastalık veya okul ortamı yok.",
+     "gorunen": "Ağaçların arkasından görünen modern çok katlı bir bina ve mavi gökyüzü",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Alanya'da öğrenciler arasında solunum yolu hastalıkları endişesi yaşanıyor.",
+     "olmasi_gereken": [
+      "hasta çocuk",
+      "muayenehane",
+      "okul koridoru"
+     ],
+     "varliklar": [
+      {
+       "ad": "Başkent Üniversitesi Alanya Hastanesi",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Ali Rıza Meral",
+       "tur": "kisi"
+      }
+     ],
+     "kacinilacaklar": [
+      "ameliyathane",
+      "diş klinigi"
+     ],
+     "sorgular_en": [
+      "sick child coughing doctor",
+      "pediatric clinic examination"
+     ],
+     "sorgular_tr": [
+      "çocuk hastane muayene",
+      "öksüren çocuk"
+     ],
+     "tarihi_haber": false,
+     "hassas": true
+    },
+    "reddedilen": [
+     {
+      "id": "506da85b8769b725",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g5fddeb74407ca70fc68ae8686e1a25f5cce049d299bd4339002e3dfcb85a1b1652e1ae54047ab2fc20fa9db8a25832b8bfe3cead966dd3640d86f608d230f1ff_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261223-alanyada-velilerden-grip-ve-dev)"
+     },
+     {
+      "id": "f8d1ebcc2a317cd5",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Haberle dolaylı yoldan çocuk sağlığı teması kuruyor ancak sembolik bir görsel, gerçek bir hasta çocuk veya muayene ortamı yansıtmıyor.",
+      "url": "https://pixabay.com/get/gaf6db3193910a98470a5e9a35fb07ed8bb58602afc72e0937a52f003922306c8a3f5ad8b8b213394ff1685ee9d543011_640.jpg",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "361dcd767f896907",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Diş kliniği ortamı gösterdiği için kaçınılacaklar listesine giriyor ve solunum yolu hastalıklarıyla uyuşmuyor.",
+      "url": "https://pixabay.com/get/g2ce3016dc3e91758aa21027e6836db5354a9edc8115315f5e81e12bf1c6bf3b702d298447dd6eb936d6317455c241afa_640.jpg",
+      "neden": "puan 2 < 7; kesin ret: kacinilacak"
+     },
+     {
+      "id": "a6098be125bb9239",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Diş kliniği ortamı içerdiği için brief'teki kaçınılacaklar kuralına takılıyor.",
+      "url": "https://pixabay.com/get/gcf65239bbab07b15c5b9e9b67c4ab4b45867b216ffa7367e26132b1fde9d73b2e75f82883f6d5704f0532825f04f356ab193ae72eae1ff6cfe7c90af82e3c0f5_640.jpg",
+      "neden": "puan 2 < 7; kesin ret: kacinilacak"
+     },
+     {
+      "id": "7d8364d6ccbdf780",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Hastalık durumunu gösterse de solunum yolu enfeksiyonundan ziyade genel bir hastane/serum tedavisi izlenimi veriyor.",
+      "url": "https://pixabay.com/get/g74d059d3a8e44f516dbc5b5c8f28570559a29a454e87d54aa949c71566505b786397c1f9c40817c5631e379e1dadcd7fa8a857fbb058d2d06cd545943bad3aac_640.jpg",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "6bd1b3aba4e7727d",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Fizyoterapi ve ortopedi odaklı bir görüntü olduğu için solunum yolu hastalıkları haberiyle alakasız.",
+      "url": "https://pixabay.com/get/g443ebbef5804325c2c5a321fccdba75b9051347619550ba250c21486ae965e37262f5ac1affe33969ac88504d37c84dfa5e6ef68c0fc5fa4e7628bfb7f5b6ea5_640.jpg",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "ee087c512bfa393c",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Diş kliniği ortamı barındırdığı için kaçınılacaklar kuralına uymuyor.",
+      "url": "https://pixabay.com/get/g37c138735f43a3a6777a1ddd4b6ab56c52d13e2c4ac72c91ca29a2dbece51cd51adfd0960141bbb49ba48698996e6427_640.jpg",
+      "neden": "puan 2 < 7; kesin ret: kacinilacak"
+     },
+     {
+      "id": "159618052dbd049c",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Evde dinlenen hasta bir çocuğu gösteriyor, ancak klinik veya okul ortamını yansıtmadığı için orta düzeyde kalıyor.",
+      "url": "https://pixabay.com/get/g9091cd5ed1c14e4b20b095ea3f25fed64076b1ee64b81844cc6ab89700d921aa5f4cff20e9c18ddf9f514b2d6ad95849_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "40842cd1b54025ad",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Diş kliniği ortamı içermesi sebebiyle kaçınılacaklar kapsamında değerlendiriliyor.",
+      "url": "https://pixabay.com/get/g99e1c20735b496289c3d450524e3c960264ba63156c418768b207011310e059684605f9d3ab8d162abb235a33c3d78b2_640.jpg",
+      "neden": "puan 2 < 7; kesin ret: kacinilacak"
+     },
+     {
+      "id": "bf6dc1c1c116a3f6",
+      "kaynak": "pixabay",
+      "puan": 8,
+      "gerekce": "Çocuk sağlığı ve doktor muayenesi temasına uygun, net ve açıklayıcı bir görsel.",
+      "url": "https://pixabay.com/get/gbe67e49ddab6464303193b7ef5e51e72b4482b105793cb8be45706485702024fa69746c982d0906be9cb1fc581dccf7a9227c3a93c02854dc071f4bd7d66bd1d_640.jpg",
+      "neden": "daha öncelikli uygun aday seçildi"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "66bcb0f392c7ee2f",
+     "yerel_url": "/images/haber-gorsel/66bcb0f392c7ee2f.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Muayenehane ortamını ve çocuk sağlık kontrolünü başarılı şekilde yansıtıyor, habere uygun bir stok görsel.",
+     "gorunen": "Doktorun stetoskopla bebek muayenesi.",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/gfb51e6acb75e2344c35f985ffc43016b65cd1c51a04a459f5d71d30b990ab2e01c7065870212ce67999f17ba1a5f6f0148f33db0d8250640e52ea35fb9428a5a_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/66bcb0f392c7ee2f.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Doktorun stetoskopla bebek muayenesi.",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Muayenehane ortamını ve çocuk sağlık kontrolünü başarılı şekilde yansıtıyor, habere uygun bir stok görsel.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "87f2dd1bc7c6",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Muayenehane ortamını ve çocuk sağlık kontrolünü başarılı şekilde yansıtıyor, habere uygun bir stok görsel.",
+      "tarih": "2027-01-01T20:22:51+03:00"
+     },
+     "kimlik": "66bcb0f392c7ee2f",
+     "phash": "bab762a68c74c91c",
+     "konum": "50% 60%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor",
+    "ölüm/suç/intihar/çocuk haberi"
+   ]
   }
  },
  "ozet": {
-  "guncelleme": "2027-01-01T17:52:59+03:00",
-  "islenen": 2495,
+  "guncelleme": "2027-01-01T20:23:22+03:00",
+  "islenen": 2497,
   "toplu_grup": 478,
-  "tek_tek_grup": 2015,
+  "tek_tek_grup": 2017,
   "degisiklik_yok": 1,
-  "gorsel_yenilenen": 868,
+  "gorsel_yenilenen": 870,
   "yayindan_kaldirilacak": 1067,
   "gorsel_korunan": 558,
   "karantina_onerisi": 24,
