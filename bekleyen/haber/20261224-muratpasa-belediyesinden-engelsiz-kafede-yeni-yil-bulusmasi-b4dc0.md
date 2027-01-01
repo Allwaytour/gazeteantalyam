@@ -45,7 +45,7 @@ kaynak_url: https://www.gunhaber.com.tr/haber/antalya-engelsiz-kafe-de-yeni-yil-
 bekleme:
   ilk: '2026-12-24T12:02:40+03:00'
   deneme: 1
-  sonraki: '2027-01-01T18:09:25+03:00'
+  sonraki: '2027-01-01T19:06:41+03:00'
   brief:
     ana_konu: Muratpaşa Belediyesi Adalya Vakfı'nın Engelsiz Kafe'de düzenlediği yeni yıl buluşması
     olmasi_gereken:
