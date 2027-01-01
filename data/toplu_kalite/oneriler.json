@@ -294465,7 +294465,7 @@
   },
   "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md": {
    "surum": "t2",
-   "tarih": "2027-01-01T20:41:22+03:00",
+   "tarih": "2027-01-01T23:21:49+03:00",
    "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
    "durum": "bekliyor",
    "metin": {},
@@ -294482,12 +294482,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Örgüt toplantısını anlatmak için kullanılan stok toplantı masası görseli; haberle doğrudan bağ kurmuyor ve kişileri içermiyor.",
-     "gorunen": "Boş bir toplantı masası ve sandalyeler",
+     "puan": 5,
+     "gerekce": "Yönetim kurulu toplantısı haberi için genel bir toplantı odası temsilidir, gerçek toplantıyı göstermez.",
+     "gorunen": "Boş bir toplantı masası ve etrafında beyaz sandalyeler",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "neden": "puan 5 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -294792,7 +294792,7 @@
   },
   "20270101-aykut-kaya-ucuncu-fen-ve-teknoloji-laboratuvarini-finikede-dc7d9.md": {
    "surum": "t2",
-   "tarih": "2027-01-01T20:41:22+03:00",
+   "tarih": "2027-01-01T23:21:49+03:00",
    "baslik": "Aykut Kaya üçüncü Fen ve Teknoloji Laboratuvarı'nı Finike'de açtı",
    "durum": "bekliyor",
    "metin": {
@@ -294817,17 +294817,198 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Haberde geçen laboratuvar açılışını ve milletvekilini göstermiyor, yalnızca genel bir sınıf ortamını temsil ediyor.",
-     "gorunen": "Sınıfta oturan öğrenciler",
+     "gerekce": "Eğitim ve laboratuvar haberi için genel bir sınıf ortamı sunmaktadır, özel olarak Finike'yi veya ilgili okulu göstermez.",
+     "gorunen": "Sınıfta ders dinleyen ilkokul öğrencileri",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Yeni Parti Antalya Milletvekili Aykut Kaya'nın Finike'de Fen ve Teknoloji Laboratuvarı açması.",
+     "olmasi_gereken": [
+      "fen laboratuvarı",
+      "okul sınıfı",
+      "bilim ekipmanları",
+      "öğrenciler"
+     ],
+     "varliklar": [
+      {
+       "ad": "Aykut Kaya",
+       "tur": "kisi"
+      },
+      {
+       "ad": "Yeni Parti",
+       "tur": "kurum"
+      },
+      {
+       "ad": "Cengiz Topel Ortaokulu",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "spor salonu",
+      "yemekhane"
+     ],
+     "sorgular_en": [
+      "school science laboratory",
+      "stem lab students classroom"
+     ],
+     "sorgular_tr": [
+      "fen laboratuvarı",
+      "okul laboratuvarı"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "ff60856502791174",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g6b5dc3c81802cf8b47e4b0e4a4c844342e5ebf6bc62e9e0ef69e9e8858adbb454f58a2b108896f31a5b9c90247720ed5846ecd3379060e8ca2414b2251561cd1_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "5ecc84466e9a9b46",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gfb0851b2d92b60bab00e2094f4d97d34a672376887c9266090817187b280d5f8cfbba2fd077dff20e41e50770ae9901272c4b6b53e88728fad180864fae81beb_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261126-bakan-tekinden-ogretmen-atamala)"
+     },
+     {
+      "id": "9ed60b39867804c7",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ga52b6727be3568ddfb43f0e08fb16f7c6d40c4b622326c84e22b15c10d29ccff251bc8dd4f23599cba29ecaac0baf8c1d1e66430388030e2713e1dccb66a4640_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261224-alanya-universitesi-meslek-yuks)"
+     },
+     {
+      "id": "dab455596872e8e9",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g03ab090d9ed613c61c36a78e622e5e079be50b552723b310cc81550af94a1b2a6f4b5520012d3b451ea78d639add96aec2358742683dcb3ea5cc101ad519a3e0_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261127-kepezde-ozel-bireylere-yonelik-)"
+     },
+     {
+      "id": "e3f95812b2a6c17f",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gdc7521a26bc1d16918737748fa58f41f11a067e99ac0e73a75a26bae1c169c6e223da7648aeec775824004eba655fc3b5f90764b1a1204f6b704242cffd9f5fc_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261203-aksuda-ozel-egitim-ogrencileri-)"
+     },
+     {
+      "id": "3a932016e4511819",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gd021e3d1c7f0c7d4b3a454d1174aa9d7cffea73e92a5b1010cf130b5229cc283b862d9d30b4de8cb9d83f9246f130651f0795708e75ca12870d072e3c0b6e80b_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-antalyada-ogrencilere-yonelik-u)"
+     },
+     {
+      "id": "7a10ea8a6b76007c",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gc3debaf15dc9ca0c9358f4aae1e6b311a19f83fde3ffde7f712dee005a27cf5bebfd4f5dcd88ccb37d3ce3d436e74098_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261211-manavgatta-binlerce-ogrenciye-s)"
+     },
+     {
+      "id": "133e3bf9c533aa8c",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g8216ac1b6909f96ee341c867ea34a0cd0648c11cc3d50b8cd437ae9789d69e1c90d2e50298866ab619a1168d2ec9b08be3ead24396ec0d2b3c8f3b950734cf71_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "65a94410601b446d",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g3f5fb1f65d53a4d6c816b44590fd7bde94dd522c4c581e49b4edc7d026c63c5c4956f73487098f0a3c17e6bd2122bebbe73e930af0c6446e81d0f64cbe4f0105_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "b89ac44a10ef926e",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g9ed1c8c10bb2ae8f472677eeb28aa4c4c5a8ca4d20252521cdd5b18cb815dad7f75386aca001e96ebf441f00328e8dcc02627abba79a3f8f893b3b2968168dd8_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261202-alanyada-engelsiz-merkezde-uret)"
+     },
+     {
+      "id": "13094e260bc64410",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g4789a4c394683181dfe94daca3d0f46bf5e2ab0bbb86a40c95d0490a42478041a42e5be8fcd9ebdaa8a396fe74b88562a48636fc5cf63a5986c4909a4043063b_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "a6ba12a41961c217",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Eğitim ve fen temasıyla dolaylı olarak ilgili ancak öğrenci veya laboratuvar ortamı yok.",
+      "url": "https://pixabay.com/get/g668c0d31d2dc61ad9bfb0d14ae5382b50f78ee4de662495ec0a1f8106f58b930fe08866d68743a2b0c28665ae413e65323f619c13e39b0bd65d6e66e9b51b150_640.jpg",
+      "neden": "puan 5 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sayfası okunamadı (Konyaaltı Belediyesi): HTTPSConnectionPool(host='konyaalti.bel.tr', port=443): Max retries exceeded wit",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "1af43f30b80c4ae4",
+     "yerel_url": "/images/haber-gorsel/1af43f30b80c4ae4.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Fen ve teknoloji laboratuvarı bağlamını ve deney ekipmanlarını çok iyi yansıtıyor.",
+     "gorunen": "Gözlüklü bir öğrenci test tüpündeki renkli kimyasal dumanı inceliyor.",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/gfec38096758c0f9de23c39034fd338fc17c8e7b452e623240a5917af34079c19cc0961573cbb2468f6215fbfb2a3776eb67c5e68fff2b6543f57303b27f72e2c_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/1af43f30b80c4ae4.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Gözlüklü bir öğrenci test tüpündeki renkli kimyasal dumanı inceliyor.",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Fen ve teknoloji laboratuvarı bağlamını ve deney ekipmanlarını çok iyi yansıtıyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "a5c04aa33117",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Fen ve teknoloji laboratuvarı bağlamını ve deney ekipmanlarını çok iyi yansıtıyor.",
+      "tarih": "2027-01-01T23:22:42+03:00"
+     },
+     "kimlik": "1af43f30b80c4ae4",
+     "phash": "e498c73918cfd964",
+     "konum": "50% 45%"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "degisiklik_var": true,
-   "grup": "bekliyor",
-   "grup_nedeni": []
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
   },
   "20270101-kumlucada-gunluk-isci-yevmiyesi-2-bin-250-tl-oldu-f807e.md": {
    "surum": "t2",
@@ -295469,15 +295650,461 @@
     "görsel değişiyor",
     "ölüm/suç/intihar/çocuk haberi"
    ]
+  },
+  "20270101-sedat-pekerden-alanyadaki-cocuklara-kislik-giyim-destegi-2a34e.md": {
+   "surum": "t2",
+   "tarih": "2027-01-01T23:21:49+03:00",
+   "baslik": "Sedat Peker'den Alanya'daki çocuklara kışlık giyim desteği",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": true,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/3a867645eabcbf53.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 6,
+     "gerekce": "Haberdeki kışlık giyim desteğini temsil eden genel bir kıyafet görselidir, olayı birebir yansıtmaz.",
+     "gorunen": "Ahşap dolap içinde kışlık montlar, kazaklar, eldiven ve botlar",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 6 < 7"
+    },
+    "brief": {
+     "ana_konu": "Sedat Peker tarafından Alanya'daki çocuklara gönderilen kışlık giyim yardımlarının dağıtılması.",
+     "olmasi_gereken": [
+      "mont",
+      "bot",
+      "kazak",
+      "bere",
+      "atkı"
+     ],
+     "varliklar": [
+      {
+       "ad": "Sedat Peker",
+       "tur": "kisi"
+      }
+     ],
+     "kacinilacaklar": [
+      "yazlık kıyafetler",
+      "nakit para",
+      "gıda kolisi"
+     ],
+     "sorgular_en": [
+      "winter clothes donation for children",
+      "kids winter coats boots charity"
+     ],
+     "sorgular_tr": [
+      "kışlık giyim yardımı",
+      "çocuk mont bot yardımı"
+     ],
+     "tarihi_haber": false,
+     "hassas": true
+    },
+    "reddedilen": [
+     {
+      "id": "6d5017df883a9323",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g6e94793ad0b48edf35b42e619a3f92eb177b6c079515ef6f45f0f8d256a3e408c3a0ed09f057a9b79c83806512a88447f0d8b14c1a2b19ec291e5c28eed5b891_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "bfccd1db9163530d",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g381681cf8f3031a7e90b30b2488fe262e9245126ebdd56daa941e84fb14d3ee36f6b4047ce22f6e00faa801b0e99aac105b3910e7194ea88988240c35f328336_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "1065207e8240b4a8",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gd2b4e781f6966b40d22f3f942e740be4c899c0da14ab80c4472dd727e6ced995a3c875c50dbdfe2b902507da89abdb0eae061915b367aff2a89ef4e29fb15023_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "bce9c701ccae9506",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g4c78952a23698694378fd3d2ccd0ea1d1472d3e134ced5478dbbccff513316718e4d8a50268339083223b2b0eddd1223f13c8fccb10d7e0c8dc44d8af662ff91_640.png",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "d9e8b0396c4ecf4b",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ged47b90d598b1d4ec409f99fbd4dbe9db276e5e3fa696a6ae07d8fed918a44f123866e234f5fa6c8da0ff32dac4da94d5231811eecf04de9138fe9d9c9f2d071_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "958f30d16c4debf4",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g3477d0e116ec4879d01d02a4a6df35086eab0902859a6fbe5318ce4f3f752bfb628ec37087b6fe6459e247e42b3023b0b2b30c916441227a7d99a2560971006b_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "3c92ba99255c283d",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberle ilgisiz ve yabanci para birimi içeriyor.",
+      "url": "https://pixabay.com/get/g648702edc32c8be0f40e703be880dc826f79b67c5b8be1e91d6e94d96108a433e62a52441477cfa19633ac914adb956c_640.jpg",
+      "neden": "puan 0 < 7; kesin ret: yabanci_para"
+     },
+     {
+      "id": "8d5ba32ae77a5e86",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Kışlık giyim yardımıyla dolaylı olarak bağdaşmıyor, sokak müzisyenliği kutusu.",
+      "url": "https://pixabay.com/get/g58d4ead4e22ce932ae2f2ed422ea508faa3636118fcc1c1b90a3298a851ea7134fa22537a32fe741ace148924baebd8b_640.jpg",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "d6bcfb66734aec42",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Hassas içerik barındırıyor ve birebir dağıtım anını yansıtmıyor.",
+      "url": "https://pixabay.com/get/g42e6c512952deaefd036f3257fe3ea7afa5867dc8058f2ce4654e10cc414faf33d14ccde9f34001021bf140a71503bf6d601fb7b255e31a1d0bfebdf28da4df9_640.jpg",
+      "neden": "puan 3 < 7; kesin ret: hassas; hassas haberde tanınabilir kişi; kişi haberinde kurumun fotoğraf açıklaması ile tam ad doğrulanamadı"
+     },
+     {
+      "id": "46ff8ded7a90ed07",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Hassas çocuk haberinde yabancı bir yetişkinin yüzünü öne çıkarıyor.",
+      "url": "https://pixabay.com/get/gead4821d2005612d7af5da9e85dacd0154033ab6c663acd0611d380718f9148d5ad5dae99ba4bab54689bf4e0bf0dd912770a5b79041065db950f18874dd0d80_640.jpg",
+      "neden": "puan 2 < 7; kesin ret: hassas; hassas haberde tanınabilir kişi; kişi haberinde kurumun fotoğraf açıklaması ile tam ad doğrulanamadı"
+     },
+     {
+      "id": "6dbccf2b86979b1f",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Kategori düzeyinde çocuk ve kış temasıyla ilişkili ancak dolaylı.",
+      "url": "https://pixabay.com/get/g7d0623d23b9abdf123b0fe90c73ffd83b9b165f46dd98f68641043981c97f5436476259cb980dec3db5091252a6b2991f1b8bcc67655f46356f12610bf906e44_640.jpg",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "1a07c77a8e5929dd",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Hassas içerik barındırıyor, kışlık giyim yardımıyla doğrudan ilgisi yok.",
+      "url": "https://pixabay.com/get/g140a252ac5492141af71e68d876ef0459f8bb7a32db5839888e7ae051bb5390b1ee05e2d263a59b07112f1b37702c6e9fd73c4cc0f74958b904fae7a9967a901_640.jpg",
+      "neden": "puan 2 < 7; kesin ret: hassas; hassas haberde tanınabilir kişi; kişi haberinde kurumun fotoğraf açıklaması ile tam ad doğrulanamadı"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "3a867645eabcbf53",
+     "yerel_url": "/images/haber-gorsel/3a867645eabcbf53.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "Haberin konusunu oluşturan kışlık giyim malzemelerini ve botları açıkça gösteriyor.",
+     "gorunen": "Açık dolapta asılı kışlık montlar, kazak, eldiven ve botlar",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/gce6f2bcae059fca2d56f73b3144a3b228b63e40dd96ad542ff4ab130652fe4e9a3a6a9c23f0871f5c595eaf6ab94c7cce8a773e7c6b4f929869814ddd8fae867_640.png"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/3a867645eabcbf53.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Açık dolapta asılı kışlık montlar, kazak, eldiven ve botlar",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: Haberin konusunu oluşturan kışlık giyim malzemelerini ve botları açıkça gösteriyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "6d68ebb6c468",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "Haberin konusunu oluşturan kışlık giyim malzemelerini ve botları açıkça gösteriyor.",
+      "tarih": "2027-01-01T23:22:10+03:00"
+     },
+     "kimlik": "3a867645eabcbf53",
+     "phash": "a727f8188763589e",
+     "konum": "50% 60%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor",
+    "ölüm/suç/intihar/çocuk haberi"
+   ]
+  },
+  "20270101-alanyada-bisiklet-kazasinda-33-yasindaki-mevlut-soner-f2dbf.md": {
+   "surum": "t2",
+   "tarih": "2027-01-01T23:21:49+03:00",
+   "baslik": "Alanya'da bisiklet kazasında 33 yaşındaki Mevlüt Soner Bilgili yaşamını yitirdi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": true,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/a79b90c7949bd053.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Bisiklet kazasını sembolize etse de, Alanya'daki olayla ilgisi olmayan stok kış manzaralı bir görselliktir.",
+     "gorunen": "Karlı yolda düşmüş bir bisiklet",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
+    },
+    "brief": {
+     "ana_konu": "Alanya'da bisiklet sürerken düşerek hayatını kaybeden Mevlüt Soner Bilgili'nin haberi.",
+     "olmasi_gereken": [
+      "bisiklet",
+      "yol",
+      "polis şeridi"
+     ],
+     "varliklar": [
+      {
+       "ad": "Mevlüt Soner Bilgili",
+       "tur": "kisi"
+      }
+     ],
+     "kacinilacaklar": [
+      "stadyum",
+      "kapalı alanda egzersiz bisikleti"
+     ],
+     "sorgular_en": [
+      "bicycle on city road",
+      "road bike accident scene"
+     ],
+     "sorgular_tr": [
+      "bisiklet yolu",
+      "sokakta bisiklet"
+     ],
+     "tarihi_haber": false,
+     "hassas": true
+    },
+    "reddedilen": [
+     {
+      "id": "c6040830cd1b9318",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gf9de97a5d286ba8e6eb6c8ae8397c262177405b7d6e2e2ff1a33b70e68007734c4cc249032dab246f16eca617ad88f517f99c8f24535a40e5576574c1415a0b1_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "468ea7bd3cd4a221",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g6fbdea361ae7944e562f0a1948fc16b5d785f6d1ef121a30e79356dd3c0b4d6960e0d8db2f45edf7444c54dcbac652b1e6a0aa08097348078570e741f2a54902_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261111-antalyaya-bisikletle-ulastilar-)"
+     },
+     {
+      "id": "db1e553d85c531c8",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g154f50fcb5bf3624dc7db743087bb719d9f1a272fd4abedd36628b216e47c25165a0647fd29f81e0967d71fdeea06e5ad1fa36472a101bb2d88b904967cf4611_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261208-alanyadaki-yaya-gecidi-kazasind)"
+     },
+     {
+      "id": "0a8491c180cff878",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Haberle ve bisiklet konusuyla doğrudan bir ilişkisi bulunmuyor.",
+      "url": "https://pixabay.com/get/gbf2a8179d7fc02793fa94b7ec45d53599ae3229b6dc18d298253cc55a617efab0c6bd93c4867a51530e0ee1334edc810e8e9252e73179d4de215e3f26dda1ddd_640.jpg",
+      "neden": "puan 1 < 7"
+     },
+     {
+      "id": "d0b78a90c64238e3",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Bisiklet temasıyla kısmen ilgili olsa da ölümcül bir kaza haberi için uygun ve yeterli değil.",
+      "url": "https://pixabay.com/get/g1bba35d57b1920f7f48b3ce62d4629667f7ccea12b9935efde925dc2e22e51b813405f452167b7c8b6de3c758c99b0b179a4a9048ddb83a0e1a84d1d9a0176e4_640.jpg",
+      "neden": "puan 3 < 7"
+     },
+     {
+      "id": "224fc04eabf67118",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Bisiklet yoluyle ilgili ancak asayiş ve kaza haberi için yetersiz bir sembol görseli.",
+      "url": "https://pixabay.com/get/g86a4135fa75747a51b834aed15afe1c0e4c5f61106559cd25034e92dd207e51bfd505e6ad2dd8a15109aa22efc30a05eeca2218c7fd415e9b4a3de5cc01e0903_640.jpg",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "dcd30538d41db905",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberin konusuyla ve bisikletle hiçbir bağı olmayan ilgisiz bir stok görsel.",
+      "url": "https://pixabay.com/get/g7e9c6429fc38d57dbbd860157169a936205070418c62bcbade07d6ef7afa9a1a4aae5f8020cd2d45d8afa25204544e16_640.jpg",
+      "neden": "puan 0 < 7"
+     },
+     {
+      "id": "0a5358343fff0ce2",
+      "kaynak": "pixabay",
+      "puan": 5,
+      "gerekce": "Bisiklet sürerken çekilmiş genel bir görsel, ancak kaza haberi veya olay yeri ile bağdaşmıyor.",
+      "url": "https://pixabay.com/get/g074e7164428b6daafa1d3a2aa98b9591fffdcba1261ef56fc608dc1030837eb6764fda89e4b183232b9cf1488dac6f210f2378b8567b1281fa94e3ff630eb6c8_640.jpg",
+      "neden": "puan 5 < 7"
+     },
+     {
+      "id": "89abbb13c06f1a96",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Bisiklet detayını gösterse de kaza haberi için yetersiz ve dolaylı bir stok fotoğraf.",
+      "url": "https://pixabay.com/get/ga3b47c92569922096830b0335b3e3f182c228f41da637a30efa7ca805296ca5a96898f7960686ac3e4444e9559758e61520162db9e38633e72e381c37144e13f_640.jpg",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "c383b0e1bd6de211",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Doğada veya yolda bisiklet unsurunu gösteriyor fakat kaza haberi için özel bir anlam taşımıyor.",
+      "url": "https://pixabay.com/get/g4a2f86c547eb8be93e24626b3b32b129dcfd33ccc9e68c444b8dc576b21e5ab6d99dfaf1dd7e15c085b1e99c6f95c3979fc11cd117f3d816faa97fc369fd60eb_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "1266f1a59eaac7ac",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haber bisiklet kazasıyla ilgili ancak fotoğrafta motorlu taşıt (motosiklet) var, bu durum olguyla çelişiyor.",
+      "url": "https://pixabay.com/get/g0d098fbe42cf2e18afa2bbba3bc0d4fe5d561934c6f69f9794c564a9c1b6b64ea1861c8cd4a34b4246e1f8533f377fc92bbf781c54efae42a514150438eeafbe_640.jpg",
+      "neden": "puan 2 < 7; kesin ret: celiski"
+     },
+     {
+      "id": "885ada536d98a351",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Şehir yolunda bisiklet sürüşünü gösteriyor ancak kaza veya olay yeri olmaktan uzak, genel bir illüstrasyon.",
+      "url": "https://pixabay.com/get/g04c7782bc25025ff248188108e0d86dfc4f585b05a2736296ba00e090f4014e4fca117369a174eef0e1c067972aace5ab1391de690922f6c12e936137b1c589a_640.jpg",
+      "neden": "puan 6 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "commons arama hatası (ValueError)",
+     "Commons 'bisiklet yolu': 13 dosya izin filtresinde elendi",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "fb263da809b7575a",
+     "yerel_url": "/images/haber-gorsel/fb263da809b7575a.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Brief'teki bisiklet ve yol unsurlarını karşılıyor ancak kaza veya olay yeri değil, genel stok görsel.",
+     "gorunen": "Gecenin karanlığında sokakta park halinde duran siyah bir yol bisikleti",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g9b8934b90e8b81114fa7ac44b7c468da6b4d5c278affa63b2be638f4a806de063c006ae5f851ce8f545aad8d3652e8954b06b2cdd7363c2c01b80c464fb515c5_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/fb263da809b7575a.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Gecenin karanlığında sokakta park halinde duran siyah bir yol bisikleti",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Brief'teki bisiklet ve yol unsurlarını karşılıyor ancak kaza veya olay yeri değil, genel stok görsel.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "e007f1718ca0",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Brief'teki bisiklet ve yol unsurlarını karşılıyor ancak kaza veya olay yeri değil, genel stok görsel.",
+      "tarih": "2027-01-01T23:22:51+03:00"
+     },
+     "kimlik": "fb263da809b7575a",
+     "phash": "cb3b740e0e1337e1",
+     "konum": "75% 50%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor",
+    "ölüm/suç/intihar/çocuk haberi"
+   ]
+  },
+  "20270101-alanyada-2-katli-evde-cikan-yangin-itfaiye-ekiplerince-11545.md": {
+   "surum": "t2",
+   "tarih": "2027-01-01T23:21:49+03:00",
+   "baslik": "Alanya'da 2 katlı evde çıkan yangın itfaiye ekiplerince söndürüldü",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/8e7a33d2ff18b2af.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "İtfaiye müdahalesini gösterse de araç üzerindeki 'Feuerwehr' yazısı nedeniyle yabancı polis/itfaiye kuralına takılmaktadır.",
+     "gorunen": "Yanan bir bina önünde müdahale eden itfaiye araçları",
+     "ihlaller": [
+      "yabanci_polis"
+     ],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7; kesin ret: yabanci_polis"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2027-01-01T20:42:12+03:00",
-  "islenen": 2497,
+  "guncelleme": "2027-01-01T23:23:17+03:00",
+  "islenen": 2500,
   "toplu_grup": 478,
-  "tek_tek_grup": 2017,
-  "degisiklik_yok": 1,
-  "gorsel_yenilenen": 870,
+  "tek_tek_grup": 2020,
+  "degisiklik_yok": 2,
+  "gorsel_yenilenen": 873,
   "yayindan_kaldirilacak": 1067,
   "gorsel_korunan": 558,
   "karantina_onerisi": 24,
