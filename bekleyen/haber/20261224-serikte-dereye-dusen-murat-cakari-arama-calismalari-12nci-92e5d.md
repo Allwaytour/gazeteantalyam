@@ -42,7 +42,7 @@ kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/dereye-dusen-
 bekleme:
   ilk: '2026-12-24T14:33:21+03:00'
   deneme: 1
-  sonraki: '2027-01-02T15:08:58+03:00'
+  sonraki: '2027-01-02T16:09:35+03:00'
   brief:
     ana_konu: Serik'te dereye düşen çocuğu arama çalışmaları
     olmasi_gereken:
