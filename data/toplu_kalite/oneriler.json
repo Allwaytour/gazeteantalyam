@@ -294465,7 +294465,7 @@
   },
   "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md": {
    "surum": "t2",
-   "tarih": "2027-01-02T19:33:07+03:00",
+   "tarih": "2027-01-02T21:24:22+03:00",
    "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
    "durum": "bekliyor",
    "metin": {},
@@ -294483,8 +294483,8 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 3,
-     "gerekce": "Fotoğraf CHP Alanya ilçe örgütünün toplantısını değil, tamamen bağımsız boş bir toplantı odasını göstermektedir.",
-     "gorunen": "Modern bir toplantı odası, beyaz masa ve etrafında sandalyeler.",
+     "gerekce": "Toplantı haberini temsil eden ancak CHP ilçe teşkilatına veya Alanya'ya ait olmayan boş bir toplantı odası stok görseli.",
+     "gorunen": "Boş bir toplantı masası ve sandalyeler.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 3 < 7"
@@ -297102,7 +297102,7 @@
   },
   "20270102-antalya-belek-universitesi-dijital-iletisim-arastirmasinda-66f7d.md": {
    "surum": "t2",
-   "tarih": "2027-01-02T19:33:06+03:00",
+   "tarih": "2027-01-02T21:24:12+03:00",
    "baslik": "Antalya Belek Üniversitesi dijital iletişim araştırmasında lider oldu",
    "durum": "bekliyor",
    "metin": {},
@@ -297119,12 +297119,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 2,
-     "gerekce": "Görseldeki bina haberde adı geçen Antalya Belek Üniversitesi'ne ait değil, stok bir kampüs görselidir.",
-     "gorunen": "Klasik mimari tarzına sahip bir üniversite kampüs binası ve önünde yeşillikler.",
+     "puan": 4,
+     "gerekce": "Görsel bir üniversite binasını gösteriyor ancak Antalya Belek Üniversitesi'ne ait olup olmadığı belirsiz, genel bir stok kampüs fotoğrafı.",
+     "gorunen": "Modern mimariye sahip bir üniversite kampüs binası.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 2 < 7"
+     "neden": "puan 4 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -297312,7 +297312,7 @@
   },
   "20270102-alanyada-araliklarla-surecek-yagis-carsamba-gunu-a9c70.md": {
    "surum": "t2",
-   "tarih": "2027-01-02T19:33:07+03:00",
+   "tarih": "2027-01-02T21:24:22+03:00",
    "baslik": "Alanya'da aralıklarla sürecek yağış çarşamba günü kuvvetlenecek",
    "durum": "bekliyor",
    "metin": {},
@@ -297330,26 +297330,234 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Haber Alanya'daki yağışla ilgili ancak fotoğraf genel bir sokak ve şemsiye görseli, Alanya'yı yansıtmıyor.",
-     "gorunen": "Yağmurlu havada sokakta yürüyen ve şemsiye kullanan insanlar.",
+     "gerekce": "Yağış haberini destekleyen genel bir sokak ve şemsiye görseli, Alanya'ya özel bir detay içermiyor.",
+     "gorunen": "Yağmurlu günde şemsiye taşıyan insanlar.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Alanya'da aralıklarla sürecek yağışların çarşamba günü kuvvetlenmesi bekleniyor",
+     "olmasi_gereken": [
+      "yağmur",
+      "bulutlu gökyüzü",
+      "sahil ilçesi"
+     ],
+     "varliklar": [
+      {
+       "ad": "Alanya",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Antalya",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "karla kaplı dağlar",
+      "çöl güneşi"
+     ],
+     "sorgular_en": [
+      "Alanya coastline rain",
+      "rainy day coastal town"
+     ],
+     "sorgular_tr": [
+      "Alanya",
+      "Alanya sahil yağmur"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "232a1f67f003ec39",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ge09df6fe7061e4b744e217b9570bf2dfbb88a542798c162c394a9a5d01ba91a27c3f4cdc54f61e4e5f636bc949c47eb7c11445bb68b1450c76594243e5615d4f_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261128-dertour-2027-yaz-sezonunda-alan)"
+     },
+     {
+      "id": "cf85b50043e52bb4",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gd673a98f3b8152edc873914b8e14ed41b1b5a6a4e351644019aaacb4a8bbce7bb6f4fdf0bb25c5aa76d5d4dffa3d05d06ea0c932c9dd6eda25de9923e07838f7_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261130-alanya-icin-kuvvetli-yagis-ve-s)"
+     },
+     {
+      "id": "f9319d7332c9a707",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g47659650b5e7cf1dea4dd6bed58114beb5278b95b273988dd70edadbbcc7f7e6098c18c4a23dc1431807e7b951bbd4ad58fd84b7243ad6160e3c2545272c8c6d_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261121-alanya-iskelesinde-50-milyon-li)"
+     },
+     {
+      "id": "acdf7cb25bf586cd",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g0e7f49e6f85273726f49995ea551d42905f4684d5d37c9e5f2f3a22dbb00f4adf1434a3bc5d4c01cc83d8d822ea0eb5235de53cb931fb50cf678a5b23e53dc3f_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261203-alanyada-turizm-tesisinde-kapas)"
+     },
+     {
+      "id": "e9806a7f8b1a19d4",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ged30439b90e8390f9694ac5855a67e7ed47db5103fb9750ff3cc7f08c79914f8a3e3b1c5d8b0e0e8cb2678d883898986f23e205af4ce0e7b845f06efce5de6b5_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261215-alanyadaki-yabanci-yatirimcilar)"
+     },
+     {
+      "id": "562451afb0292f21",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g196717cd89f02ccbff3f0411a6d0f5f14ab3cb0b93d402ccfcbd5ef40dd04c632445750f7e3be3d03734c554d421aa51282717b41b401b01f6d7ecdab04b20a5_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261129-antalyada-kirmizi-isik-ihlali-k)"
+     },
+     {
+      "id": "b3cf2946639b42b1",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/ge170bba54fa55795d5ddb9d5381b7f2c4f4438384e8027e974cd1ed82586b50a69fd89b66c71fa2f54d58dbab0b3cde100eb529a09201ffe5de016f315826ebc_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261102-alanyanin-il-olmasi-gundemde-10)"
+     },
+     {
+      "id": "13769183f0efa691",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g5c99ec441d2521b480cccb8e0e616a43a9ae1c92c518163db9e72b92ff99b7c2bc28be6dc20de33e6b61f943c6142d320c3f13d7c5803856a6a3e701b6f66880_640.png",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261110-alanya-jet2nin-2027-yaz-rezerva)"
+     },
+     {
+      "id": "b01ce2b232dfdcd9",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Yağmur temasına uygun ancak Alanya ile mekânsal bağı zayıf genel bir sokak görüntüsü.",
+      "url": "https://pixabay.com/get/g65756c422a2d8f31f2f835587d5c7da3ebe87965b4ee503cb68ab57adc5a1e7510e1a252ca76b48f82d599114153214460140ca8e29ef583b2e6885e027835d5_640.jpg",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "e27e190013e0c402",
+      "kaynak": "pixabay",
+      "puan": 6,
+      "gerekce": "Sahil ilçesi ve yağmur/fırtına beklentisini yansıtıyor ancak Yunanistan'da çekilmiş olması coğrafi uyumsuzluk riski taşıyor.",
+      "url": "https://pixabay.com/get/g1117051b90212092d1bd9a4305b2a5e830f6cbc77463543d540f99017033f6c9c0fc01175a9c502a12378c522e7a1734f7acc1f331ddd086b3e76a9c7733493d_640.jpg",
+      "neden": "puan 6 < 7"
+     },
+     {
+      "id": "71413b32b16cd7c0",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Haber hafif yağış ve sıcaklık değişimiyle ilgili, buradaki su baskını ve sel görüntüsü olayı abartıyor.",
+      "url": "https://pixabay.com/get/gad9698ce5dcde7e26bea5bcd653f2853efeb90a74e9787dc40bc9f8daa4a716477d674c028d7513110b85f93dc4e892d9867d14db8d909707a70c3998f7ecee0_640.jpg",
+      "neden": "puan 3 < 7"
+     },
+     {
+      "id": "e3af714ea39cfee1",
+      "kaynak": "pixabay",
+      "puan": 3,
+      "gerekce": "Aşırı su baskını sahnesi, standart hava durumu haberi için fazla şiddetli.",
+      "url": "https://pixabay.com/get/g2febf16baac1a334d9b0972092e23df2bc3e5b33790e5a6316c90bf89d7244eec9e75886c9dd7f7caa0b3cc092c4d388563d0bbc9dfea3b275d4a8d50521019e_640.jpg",
+      "neden": "puan 3 < 7"
+     }
+    ],
+    "notlar": [
+     "kurum sitelerinde aynı haber bulunamadı",
+     "commons arama hatası (ValueError)",
+     "Commons 'Antalya': 11 dosya izin filtresinde elendi",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "4ca577f82ac20d0c",
+     "yerel_url": "/images/haber-gorsel/4ca577f82ac20d0c.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "Alanya'nın dağlık coğrafyasına ve hava durumuna uygun, bulutlu ve yağışlı doğa manzarası.",
+     "gorunen": "Bulutlu dağ manzarası ve yağış alan vadi.",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g8d006f4560e5892524b7b52204fd90ef7576ffe64ba2434520380259be4c889c8af1a423e154837285a3bf023cf77c4087d3b92458e03d45171ea63d4e9adf43_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/4ca577f82ac20d0c.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Bulutlu dağ manzarası ve yağış alan vadi.",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: Alanya'nın dağlık coğrafyasına ve hava durumuna uygun, bulutlu ve yağışlı doğa manzarası.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "9ab9ac977fbb",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "Alanya'nın dağlık coğrafyasına ve hava durumuna uygun, bulutlu ve yağışlı doğa manzarası.",
+      "tarih": "2027-01-02T21:26:30+03:00"
+     },
+     "kimlik": "4ca577f82ac20d0c",
+     "phash": "81833f554c4f4bce",
+     "konum": "50% 50%"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): görüntü puanlaması yapılamadı: RuntimeError",
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
+  },
+  "20270102-altintas-mahallesinde-4-6-ocak-saganak-uyarisi-4fe15.md": {
+   "surum": "t2",
+   "tarih": "2027-01-02T21:24:18+03:00",
+   "baslik": "Altıntaş Mahallesi'nde 4-6 Ocak sağanak uyarısı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/8c2f428a705cb195.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Sağanak yağış ve fırtınayı temsil eden genel bir stok görsel, haberin konusu olan Altıntaş Mahallesi'ni yansıtmıyor.",
+     "gorunen": "Şiddetli fırtınada su birikintisinden geçen bir kamyonet.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2027-01-02T19:34:37+03:00",
-  "islenen": 2510,
+  "guncelleme": "2027-01-02T21:26:42+03:00",
+  "islenen": 2511,
   "toplu_grup": 480,
-  "tek_tek_grup": 2027,
+  "tek_tek_grup": 2028,
   "degisiklik_yok": 3,
-  "gorsel_yenilenen": 880,
+  "gorsel_yenilenen": 881,
   "yayindan_kaldirilacak": 1067,
   "gorsel_korunan": 560,
   "karantina_onerisi": 24,
