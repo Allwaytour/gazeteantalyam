@@ -294465,7 +294465,7 @@
   },
   "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md": {
    "surum": "t2",
-   "tarih": "2027-01-02T10:23:12+03:00",
+   "tarih": "2027-01-02T12:53:22+03:00",
    "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
    "durum": "bekliyor",
    "metin": {},
@@ -294482,12 +294482,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 4,
-     "gerekce": "Toplantı odasını genel olarak gösterse de CHP Alanya ilçe örgütünün somut toplantısını yansıtmayan genel bir stok görseldir.",
-     "gorunen": "Beyaz masif masa, beyaz sandalyeler ve duvarda beyaz yazı tahtası bulunan boş toplantı odası",
+     "puan": 3,
+     "gerekce": "Haber CHP Alanya ilçe örgütünün yönetim kurulu toplantısıyla ilgili ancak görseldeki mekan tamamen soyut ve örgüte ait değil.",
+     "gorunen": "Boş bir toplantı masası ve sandalyeler.",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 4 < 7"
+     "neden": "puan 3 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -296540,7 +296540,7 @@
   },
   "20270101-elektrikte-3-bin-kwh-yillik-tuketim-siniri-yururluge-girdi-fd6b8.md": {
    "surum": "t2",
-   "tarih": "2027-01-02T10:23:12+03:00",
+   "tarih": "2027-01-02T12:53:22+03:00",
    "baslik": "Elektrikte 3 bin kWh yıllık tüketim sınırı yürürlüğe girdi",
    "durum": "bekliyor",
    "metin": {},
@@ -296558,14 +296558,14 @@
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
-     "gerekce": "Görsel elektrik kavramıyla dolaylı olarak ilişkilidir ancak belirli tüketim sınırı kararını somut olarak yansıtmamaktadır.",
-     "gorunen": "Model ST-670 sınıfı analog voltmetre",
+     "gerekce": "Elektrik tüketim sınırıyla ilgili habere genel bir elektrik teması katıyor ancak EPDK kararı veya tüketim sınırını doğrudan göstermiyor.",
+     "gorunen": "Analog bir voltmetre göstergesi.",
      "ihlaller": [],
      "taninir_yuz": false,
      "neden": "puan 5 < 7"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "geçici kaynak sorunu (commons): görüntü puanlaması yapılamadı: JSONDecodeError",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -296777,20 +296777,52 @@
    "degisiklik_var": true,
    "grup": "toplu",
    "grup_nedeni": []
+  },
+  "20270102-muratpasada-vasili-deresi-ve-falezler-temizlendi-7d4b7.md": {
+   "surum": "t2",
+   "tarih": "2027-01-02T12:53:20+03:00",
+   "baslik": "Muratpaşa'da Vasili Deresi ve falezler temizlendi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/9fa2289b2290b58d.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Fotoğraf dere temizliğini genel olarak yansıtıyor ancak Muratpaşa'daki spesifik Vasili Deresi ve falezleri kanıtlamıyor, stok görsel niteliğinde.",
+     "gorunen": "Dere yatağında temizlik yapan gönüllüler.",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2027-01-02T10:23:32+03:00",
-  "islenen": 2506,
+  "guncelleme": "2027-01-02T12:54:24+03:00",
+  "islenen": 2507,
   "toplu_grup": 480,
   "tek_tek_grup": 2024,
-  "degisiklik_yok": 2,
+  "degisiklik_yok": 3,
   "gorsel_yenilenen": 877,
   "yayindan_kaldirilacak": 1067,
   "gorsel_korunan": 560,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 2,
+  "bekleyen": 3,
   "uygulanan": 1
  }
 }
