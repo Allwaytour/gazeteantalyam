@@ -42,7 +42,7 @@ kaynak_url: https://www.antalyasonhaber.com/eminevim-antalyadaki-7nci-subesini-s
 bekleme:
   ilk: '2026-12-25T18:36:32+03:00'
   deneme: 1
-  sonraki: '2027-01-02T14:39:14+03:00'
+  sonraki: '2027-01-02T15:39:22+03:00'
   brief:
     ana_konu: Eminevim firmasının Serik'teki yeni şubesinin açılması
     olmasi_gereken:
