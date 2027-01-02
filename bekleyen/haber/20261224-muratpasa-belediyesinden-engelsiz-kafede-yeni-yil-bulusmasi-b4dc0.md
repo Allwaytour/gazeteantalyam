@@ -45,7 +45,7 @@ kaynak_url: https://www.gunhaber.com.tr/haber/antalya-engelsiz-kafe-de-yeni-yil-
 bekleme:
   ilk: '2026-12-24T12:02:40+03:00'
   deneme: 1
-  sonraki: '2027-01-02T18:10:38+03:00'
+  sonraki: '2027-01-02T19:09:50+03:00'
   brief:
     ana_konu: Muratpaşa Belediyesi Adalya Vakfı'nın Engelsiz Kafe'de düzenlediği yeni yıl buluşması
     olmasi_gereken:
@@ -68,7 +68,7 @@ bekleme:
     - Muratpaşa Belediyesi etkinlik
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
   kaynak_ts: 1798102020
 ---
 Muratpaşa Belediyesi Adalya Vakfı, özel gereksinimli bireyler ve ailelerini Engelsiz Kafe'de düzenlenen yeni yıl etkinliğinde bir araya getirdi. Balonlarla süslenen Engelsiz Kafe'de gerçekleşen etkinlikte dansçılar gösterilerini sergiledi. Özel gereksinimli bireyler ve ailelerinin katıldığı kutlamaya Muratpaşa Belediyesi Başkan Vekili Canan Keleş de katıldı. Etkinlikte müzik eşliğinde dans edildi, yeni yıl pastası kesildi.
