@@ -294465,7 +294465,7 @@
   },
   "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md": {
    "surum": "t2",
-   "tarih": "2027-01-02T15:53:38+03:00",
+   "tarih": "2027-01-02T18:23:44+03:00",
    "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
    "durum": "bekliyor",
    "metin": {},
@@ -294482,15 +294482,15 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 2,
-     "gerekce": "İlçe örgütü toplantısı haberi için insansız, stok bir toplantı odası görseli seçilmiş; haberle somut bir bağı bulunmuyor.",
-     "gorunen": "Boş bir toplantı masası ve beyaz tahta",
+     "puan": 4,
+     "gerekce": "Haberde geçen yönetim kurulu toplantısına uygun bir ortam gösterilse de görsel tamamen boş bir stok toplantı odası.",
+     "gorunen": "Toplantı masası ve etrafında beyaz sandalyeler",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 2 < 7"
+     "neden": "puan 4 < 7"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -296554,9 +296554,6 @@
     "once": {
      "url": "/images/haber-gorsel/bb473d07844d11d0.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 5,
      "gerekce": "Elektrik tüketim sınırı haberi için genel bir elektrik ölçüm cihazı görseli kullanılmış, doğrudan tüketim sınırını açıklamıyor.",
      "gorunen": "Analog voltmetre ölçüm cihazı kadranı",
@@ -296581,23 +296578,12 @@
       "benzin istasyonu",
       "su saati"
      ],
-     "sorgular_en": [
-      "electricity bill meter",
-      "electric power consumption home",
-      "energy saving meter"
-     ],
-     "sorgular_tr": [
-      "elektrik faturası",
-      "elektrik saati sayaç",
-      "enerji tasarrufu"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "91b517e81544e4aa",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gd92d6f127f9d86f287a7a5496dd1f508b95c721c9323ab7215c3b9d6790d3df579ed7ed720361da8c4d1eaecdf788194_640.jpg",
@@ -296605,7 +296591,6 @@
      },
      {
       "id": "eb59ab7e80055265",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ga7804b257ebbaafd9efad9c977aaf2f2b56b80a5e4a54df518ec6403e1e7156a539c2e3ddef2cb6e2abae8c1a4a2b3b1f1a5e44b88a4aba3db22acc4eb934e9a_640.jpg",
@@ -296613,7 +296598,6 @@
      },
      {
       "id": "123639a1d295c1dc",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g9b28db8c42bb62fdc7d8b1b56a09c96da9fb10acf116887f311e00703dc83fa611a9c3da3585833b24691c4f18822bfc_640.jpg",
@@ -296621,7 +296605,6 @@
      },
      {
       "id": "d84a686f30a9b1a1",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g8d1593e7b1c26e4e58550bd4501539b91d4be8d8e44b6a6f856524f3eea5b7914499777ca53100d3a6140ac94ecbfad7_640.jpg",
@@ -296629,7 +296612,6 @@
      },
      {
       "id": "46d939d5a8b7252a",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g2a8e52dcf2d6d00eccd4c78481894ae4de520c4a79691d88e758fadece1be7126b94c5ace15b166e45700f0db9e9cd6d9b847289e76cb74b99aee4257abdf6e1_640.jpg",
@@ -296637,7 +296619,6 @@
      },
      {
       "id": "10f6021fd84e177a",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g21381c678f198b3750d65a597850ef475259d11a5f4ccace4facec9aee1db87a1e8b796ec6bbcaccefb31e8d265803e75d9fb3583e26b02d58f445504ccd5188_640.jpg",
@@ -296645,7 +296626,6 @@
      },
      {
       "id": "b36536b6df6aa08a",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g945e337c2de58bd4b7aefc14bdadeaf6199a1ed381b07394f92b788e2b5ab4e24422ef9c1b6e3f8cce1398611668d569d67ebc51752059ee466ca68990334ed4_640.jpg",
@@ -296653,7 +296633,6 @@
      },
      {
       "id": "5fb4e3a49cd23b60",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gd062319ff007383a049c494a735637a0ef7d99e1225c953927c651f70b20f243f39fb8859e912db4e8e148a1cbd07070_640.jpg",
@@ -296661,7 +296640,6 @@
      },
      {
       "id": "46b345b1acec11e2",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gb93507d900bd52e1346469f454f63fd4f17b715d491ae8101f13bdccdaa21f90f8f148186e835dcd0e13e6a3886da0a1284ebd21a608affd447aaa458b23155c_640.jpg",
@@ -296669,7 +296647,6 @@
      },
      {
       "id": "38fe954fe8f9737d",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gc1187027ac35dcb4841386aa58746745ca90a3db3b27d5b06aa88ad85b3d683313e9afa875d3598f5c379f6abef2eb94ae86d74fc80b4bcee2f0b038ec5b6296_640.jpg",
@@ -296677,7 +296654,6 @@
      },
      {
       "id": "a561b97715e50ffa",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g9a93d4fcb24c4ead558f369b8557f75fc1b5cc4062a7373bd6ed0d36c0105ea28c464f013fa8bb8109f2855c8cdb1d97_640.jpg",
@@ -296685,24 +296661,16 @@
      },
      {
       "id": "29aa9e3bb16b9e73",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gb8d5f6a90fd834fba6ea729dff989d77cb358e8707f038a8a47d19115032060cec687f68c8766ca0403ba766f9a63c58ba812773fbc8a4d254716497e4265105_640.jpg",
       "neden": "aynı görsel son 60 günde kullanıldı (20261229-antalyada-elektrik-tarifesi-tep)"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "f6db6e326ea32482",
      "yerel_url": "/images/haber-gorsel/f6db6e326ea32482.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Elektrik tüketim sınırı haberi için uygun bir ölçüm cihazı ve priz görseli.",
      "gorunen": "Beyaz renkli dijital elektrik ölçüm cihazı ve priz.",
@@ -296968,9 +296936,6 @@
     "once": {
      "url": "/images/haber-gorsel/9fa2289b2290b58d.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 4,
      "gerekce": "Görsel dere temizliğini genel olarak yansıtıyor ancak Antalya Vasili Deresi'ne ait doğrulayıcı özel bir detay içermiyor.",
      "gorunen": "Dere yatağında temizlik yapan gönüllüler",
@@ -297008,23 +296973,12 @@
       "kapalı salon",
       "stadyum"
      ],
-     "sorgular_en": [
-      "river cleanup volunteers",
-      "cliff environmental cleaning",
-      "garbage collection nature"
-     ],
-     "sorgular_tr": [
-      "dere temizliği",
-      "falezler Antalya",
-      "çevre temizliği"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "e301f14d17a05302",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g224a318b155421689f99fecc403b71c4bc3f4398a3a63c4f17215e086b6b4fa8979309f8887d6caffe4baaea6fd38a8c24a1c98480b2b4fb6e340edcdd193be0_640.jpg",
@@ -297032,7 +296986,6 @@
      },
      {
       "id": "9f6dee3e3e0d5152",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g41e736c3a628e33c2840c096778267016ce10cc900f819ea48d76221401b076bd3b7e6f3bc61916b4d045dbdf81a00c5e79a15f46ec9523090fde6d0084c839c_640.jpg",
@@ -297040,7 +296993,6 @@
      },
      {
       "id": "9fa2289b2290b58d",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Dere yatağı temizliğiyle doğrudan ilişkili ancak stok görsel niteliğinde ve yerel detay içermiyor.",
       "url": "https://pixabay.com/get/gcd6c48e5c9c4c2d8f55d406b0c752c09ce4e28986fefb5a9121a9bbb340bd0197b10229f500411b96aea8a5a1974a8f0_640.jpg",
@@ -297048,7 +297000,6 @@
      },
      {
       "id": "690493b7b2ecaee9",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Haberdeki dere temizliği ve falezler bağlamını yansıtmayan genel bir çöp ve hurda yığını.",
       "url": "https://pixabay.com/get/gb0d85b896e03201f8e26691ebc42002ca9ddae1139b88550c0df9f495919a7a5bcc4e7c392e115894e9585302b2cc8dca2954fc8f1c592338d7ae5ab7d18bbca_640.jpg",
@@ -297056,7 +297007,6 @@
      },
      {
       "id": "bf00d61f5b95e82d",
-      "kaynak": "pixabay",
       "puan": 3,
       "gerekce": "Belediye temizlik çalışmalarına genel bir gönderme yapsa da dere yatağı ve falezlerle ilgisi yok.",
       "url": "https://pixabay.com/get/gd141cc636424c4f629fbd6cc03bf7ffb379935457fc809b4f1efd5f24d88c935abf6473824767c040192a4629127470264bf0980cf349a7a9b8929cde2632cf7_640.jpg",
@@ -297064,7 +297014,6 @@
      },
      {
       "id": "c4c57dd511c83549",
-      "kaynak": "pixabay",
       "puan": 0,
       "gerekce": "Haberin konusu olan dere ve falez temizliğiyle tamamen ilgisiz bir ev aleti.",
       "url": "https://pixabay.com/get/g650a7c3c57444c71bde8e8a8dc16d9a84f34b4d5463d13b4ab19ecff355318fea1214311c46479548ff8212cf13aa505_640.jpg",
@@ -297072,7 +297021,6 @@
      },
      {
       "id": "9cc82a296a79458e",
-      "kaynak": "pixabay",
       "puan": 6,
       "gerekce": "Ekiplerin temizlik çalışmasını gösteriyor ancak yerel özellik taşımayan genel bir stok fotoğraf.",
       "url": "https://pixabay.com/get/g2c442eab1de62ee68a43c56ebcb5540f3340430c8a2aa2f72b02cec4da45584bea443281b07cd24b99629a44761f1849_640.jpg",
@@ -297080,7 +297028,6 @@
      },
      {
       "id": "8d8e44a9254989b2",
-      "kaynak": "pixabay",
       "puan": 1,
       "gerekce": "Çevre kirliliği kategorisiyle ilişkilendirilebilir ancak temizlik haberiyle bağdaşmıyor.",
       "url": "https://pixabay.com/get/g2254cd81b0f413b3914943263a0480603efa2f48ff2fdc6c3528d56210812d2a50ea7a9b583e3a35e3056211dfc1d952d7d199af47904f12a76595a999f8778b_640.jpg",
@@ -297088,7 +297035,6 @@
      },
      {
       "id": "85952c0b577247d3",
-      "kaynak": "pixabay",
       "puan": 1,
       "gerekce": "Temizlik kelimesi üzerinden yanlış yorumlanmış, haberle hiçbir bağı olmayan doğa fotoğrafı.",
       "url": "https://pixabay.com/get/gb9ceac879c12222cac3d747da4eadc349de7d9bb833fadd0a80739a30c8c3aefdb39bc7ee68863a87aeda9972111e5ed14541026d56c961220f39ae19ca3979f_640.jpg",
@@ -297096,7 +297042,6 @@
      },
      {
       "id": "7c54e836252c3a4a",
-      "kaynak": "pixabay",
       "puan": 2,
       "gerekce": "Çevre kirliliğine işaret etse de temizlik çalışması haberini desteklemiyor.",
       "url": "https://pixabay.com/get/gcc64bca9b85ddc376aec511d0475a12e10afe0ce878f7ba85b960744331cb34a8e6f3ddfa9913891799272c157e41dfc409989c84899d2184ba99b349bf47178_640.jpg",
@@ -297104,24 +297049,16 @@
      },
      {
       "id": "cdea0e323b807a68",
-      "kaynak": "pixabay",
       "puan": 1,
       "gerekce": "Antik kalıntılar falezleri andırsa da ana öznesi kedi olan ilgisiz bir görsel.",
       "url": "https://pixabay.com/get/g223f81829eaa5bbf10d06a7a72669a730740eeec3cd88a7bee26c558e090d2c4ceb70189af57e288dde196033e32dd0dce2bfeb91e43993bac38d9e2d032dde0_640.jpg",
       "neden": "puan 1 < 7"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "99348be95e49c609",
      "yerel_url": "/images/haber-gorsel/99348be95e49c609.jpg",
-     "kaynak": "pixabay",
      "puan": 7,
      "gerekce": "Dere temizliği ve ekip çalışmasını net şekilde gösteriyor, haber metnine uygun bir stok görsel.",
      "gorunen": "Akarsu yatağında temizlik yapan ekipler ve taşlık alan",
@@ -297165,7 +297102,7 @@
   },
   "20270102-antalya-belek-universitesi-dijital-iletisim-arastirmasinda-66f7d.md": {
    "surum": "t2",
-   "tarih": "2027-01-02T15:53:37+03:00",
+   "tarih": "2027-01-02T18:23:43+03:00",
    "baslik": "Antalya Belek Üniversitesi dijital iletişim araştırmasında lider oldu",
    "durum": "bekliyor",
    "metin": {},
@@ -297182,15 +297119,15 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 3,
-     "gerekce": "Haberde adı geçen Antalya Belek Üniversitesi'nin kendi kampüsü değil, stok amaçlı kullanılan genel bir üniversite binası.",
-     "gorunen": "Klasik mimari tarzda üniversite binası dış görünümü",
+     "puan": 2,
+     "gerekce": "Görseldeki bina Antalya Belek Üniversitesi'ne ait değil, stok veya farklı bir kuruma ait bir yapı.",
+     "gorunen": "Neoklasik mimari tarzına sahip bir üniversite binası",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 3 < 7"
+     "neden": "puan 2 < 7"
     }
    },
-   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
    "degisiklik_var": false,
    "grup": "bekliyor",
    "grup_nedeni": []
@@ -297211,9 +297148,6 @@
     "once": {
      "url": "/images/haber-gorsel/22a58174293bb540.jpg",
      "tur": "stok",
-     "kredi": "",
-     "kaynak": "b2",
-     "kaynak_karari": "b2 kurallarıyla seçilmiş",
      "puan": 6,
      "gerekce": "Güneş enerjisi projesi haberini kategori düzeyinde temsil ediyor ancak Akseki Çimiköy'deki spesifik projeyi göstermiyor.",
      "gorunen": "Geniş araziye kurulmuş güneş paneli tarlası",
@@ -297242,23 +297176,12 @@
       "kömür madeni",
       "nükleer santral"
      ],
-     "sorgular_en": [
-      "solar energy farm panels",
-      "village meeting public consultation",
-      "renewable energy project"
-     ],
-     "sorgular_tr": [
-      "Akseki",
-      "güneş enerjisi santrali",
-      "köy okulu"
-     ],
      "tarihi_haber": false,
      "hassas": false
     },
     "reddedilen": [
      {
       "id": "fc75e61495878497",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gd6597e758b95b5b409250701f0c11b06eeb7d284a1ea3e8ed01906c9b130527bd90877a1dd4093bfb95bb316638bd613727138de19ce4521c084dd2a41552509_640.jpg",
@@ -297266,7 +297189,6 @@
      },
      {
       "id": "34095b83b98e0344",
-      "kaynak": "commons",
       "puan": null,
       "gerekce": null,
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Field_in_Krielow_2022-05-25_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -297274,7 +297196,6 @@
      },
      {
       "id": "698d5ef7be1938fe",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gd3e4cff4168a5f6263944b488ae4765d703e5bfff1e10dcf7098f293686ac00b618d056949fbd91dfdceef9d7d195b306938043d2dd11bfda95c22fb5e09ccfb_640.jpg",
@@ -297282,7 +297203,6 @@
      },
      {
       "id": "6af4e5c782cf3fc1",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gb259f6b2a974acc74caabce228ad1007d2835c428a51d8503e60ff44e01c1dcbdb698481009b3a28b1f737f187bd9897e6249a7b0150d461a969e85e1505b538_640.jpg",
@@ -297290,7 +297210,6 @@
      },
      {
       "id": "022e7e9b49eb1741",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g419a309e7bf1e90a2a8000610cffe64095a2d851ec1615993c9ed78d9730cfc25cec25768089616e1a3e08659f7370863a362eae60aab3e421b284e2d305275d_640.jpg",
@@ -297298,7 +297217,6 @@
      },
      {
       "id": "dc00b4d759e52f8d",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g755973ed39eef5d688dfab7f3debb7ae27504c785f731507d1140a5edc13fc9b09131915b03affa88602e4c3d878463bd6326a922d7e42f921d2fd743bec222d_640.jpg",
@@ -297306,7 +297224,6 @@
      },
      {
       "id": "1980ff68c8d74c84",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g4f45ad4442b2ac61c549727e8a4fb169877f146e0b3ab8e94554e8c07210c9f03a9563540ca47b8baf8d9507a7c524fb8b5dece1d8d8633c5bc26dd1e7c24cc7_640.jpg",
@@ -297314,7 +297231,6 @@
      },
      {
       "id": "564612262e879ff3",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g6de2268d5f98862a3756b8348b22d15598c45e06a6a8a9b6332f908dd0396b3f22715fd8e4439dd8c44433f1dc46f84ab72ea218b4573ab5642c5a5764aeb854_640.jpg",
@@ -297322,7 +297238,6 @@
      },
      {
       "id": "e96a0cba33146643",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/gf850899214ea041a5c7c30026121d62adb944a70fef714fae5e8c845414e3a27595fbccfdd5a2b0fd76bdd22f254ed4933d92e0bcf55417f091fcba61889762b_640.jpg",
@@ -297330,7 +297245,6 @@
      },
      {
       "id": "53d856c171570f59",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g5a831c95f8ecaabca07306fdcc5226534db564330fa5d00c87ad5c5d8aab63714435a196914ea19556210401b5419ae2032f65285be97f4c91c50add3a21cd89_640.jpg",
@@ -297338,7 +297252,6 @@
      },
      {
       "id": "03fd64417256a26d",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/g263ad03998fbb6ed687ede9689eefa08e6abdc8a06f8a052ff9a6ff3ffb49d686de0be934743e50889f1dd534e4aab04de62971b3e39b50010b696ca2fca0b23_640.jpg",
@@ -297346,24 +297259,16 @@
      },
      {
       "id": "f38306903bafe028",
-      "kaynak": "pixabay",
       "puan": null,
       "gerekce": null,
       "url": "https://pixabay.com/get/ga372948fda93c96f254fe2f2207f033697efce24dc80675b8096aec92b7f40816b78300731312d4c2678440b3dfdc00107a52ae8803e8ae82e132469eb204e80_640.jpg",
       "neden": "aynı görsel son 60 günde kullanıldı (20261221-manavgattaki-gunes-enerjisi-san)"
      }
     ],
-    "notlar": [
-     "kurum sitelerinde aynı haber bulunamadı",
-     "commons arama hatası (ValueError)",
-     "commons arama hatası (ValueError)",
-     "Commons 'güneş enerjisi santrali': 12 dosya izin filtresinde elendi"
-    ],
     "karar": "yenilendi",
     "sonra": {
      "id": "17cabd0a33d83989",
      "yerel_url": "/images/haber-gorsel/17cabd0a33d83989.jpg",
-     "kaynak": "pixabay",
      "puan": 8,
      "gerekce": "Haberin ana konusu olan güneş enerjisi santralini ve panellerini açıkça ve doğru şekilde gösteriyor.",
      "gorunen": "Çimenlik alanda kurulu geniş güneş enerjisi santrali",
@@ -297404,20 +297309,52 @@
    "grup_nedeni": [
     "görsel değişiyor"
    ]
+  },
+  "20270102-alanyada-araliklarla-surecek-yagis-carsamba-gunu-a9c70.md": {
+   "surum": "t2",
+   "tarih": "2027-01-02T18:23:44+03:00",
+   "baslik": "Alanya'da aralıklarla sürecek yağış çarşamba günü kuvvetlenecek",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/971f53fbd8339c2a.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Haber Alanya'daki yağışla ilgili ancak fotoğraf genel bir yağmur ve şemsiye konsept görseli niteliğinde.",
+     "gorunen": "Yağmurlu havada şemsiyeleriyle yürüyen yayalar",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    }
+   },
+   "bekliyor": "brief/görsel araması için bütçe ya da süre kalmadı",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
   }
  },
  "ozet": {
-  "guncelleme": "2027-01-02T15:55:08+03:00",
-  "islenen": 2509,
+  "guncelleme": "2027-01-02T18:24:39+03:00",
+  "islenen": 2510,
   "toplu_grup": 480,
   "tek_tek_grup": 2027,
-  "degisiklik_yok": 2,
+  "degisiklik_yok": 3,
   "gorsel_yenilenen": 880,
   "yayindan_kaldirilacak": 1067,
   "gorsel_korunan": 560,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 2,
+  "bekleyen": 3,
   "uygulanan": 1
  }
 }
