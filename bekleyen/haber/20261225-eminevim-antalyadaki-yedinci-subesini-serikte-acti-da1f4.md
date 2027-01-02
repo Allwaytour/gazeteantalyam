@@ -41,8 +41,8 @@ kaynak: Antalya Son Haber
 kaynak_url: https://www.antalyasonhaber.com/eminevim-antalyadaki-7nci-subesini-serikte-acti-372029h.htm
 bekleme:
   ilk: '2026-12-25T18:36:32+03:00'
-  deneme: 1
-  sonraki: '2027-01-02T20:41:20+03:00'
+  deneme: 2
+  sonraki: '2026-12-26T06:36:32+03:00'
   brief:
     ana_konu: Eminevim firmasının Serik'teki yeni şubesinin açılması
     olmasi_gereken:
@@ -60,7 +60,7 @@ bekleme:
     - kurumsal bina
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
+  son_sonuc: adayların hepsi elendi (tekrar/indirme/kalite)
   kaynak_ts: 1798212495
 ---
 Eminevim, Antalya'daki 7'nci şubesini Serik ilçesinde düzenlenen törenle hizmete açtı.
