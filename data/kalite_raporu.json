@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-22T16:35:52+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 2,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 5
-  },
-  {
    "tarih": "2026-12-22T17:05:47+03:00",
    "surum": "k1/b2",
    "yayinlanan": 2,
@@ -6891,115 +6878,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 7
+  },
+  {
+   "tarih": "2027-01-02T03:21:52+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 1,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 0,
+   "iptal": 1,
+   "kaynak": {
+    "pixabay": 1
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 7.0,
+   "islenen": 8
   }
  ],
  "haberler": [
-  {
-   "tarih": "2026-12-31T23:20:56+03:00",
-   "baslik": "Alanya Üniversitesi YÖK raporuna göre uluslararası değişimde birinci",
-   "dosya": "20261225-alanya-universitesi-yok-raporuna-gore-uluslararasi-degisimde-1359d.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T23:20:56+03:00",
-   "baslik": "Alanya'da Anavatan Partisi teşkilatı topluca istifa etti",
-   "dosya": "20261225-alanyada-anavatan-partisi-teskilati-topluca-istifa-etti-71644.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T23:20:56+03:00",
-   "baslik": "Alanya'da baba oğul kavgasında oğul satırla saldırdı, baba tabancayla vurdu",
-   "dosya": "20261225-alanyada-baba-ogul-kavgasinda-ogul-satirla-saldirdi-baba-fdb6c.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T23:20:56+03:00",
-   "baslik": "Alanya'da eşi tarafından eve kilitlenen anne ve bebek kurtarıldı",
-   "dosya": "20261225-alanyada-esi-tarafindan-eve-kilitlenen-anne-ve-bebek-dbaa3.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T23:20:56+03:00",
-   "baslik": "Alanya'da evsiz vatandaşlar için kış dönemi barınma çalışması başlatıldı",
-   "dosya": "20261225-alanyada-evsiz-vatandaslar-icin-kis-donemi-barinma-calismasi-527b9.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2026-12-31T23:50:07+03:00",
-   "baslik": "Mimarlar Odası'ndan falezlerdeki müdahalenin durdurulması çağrısı",
-   "kaynak": "Nehir Haber",
-   "kaynak_url": "https://www.nehir.net/cevre/mimarlar-odasi-ndan-antalya-falezleri-icin-acil-durdurma-cagrisi-27249266",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynakta bulunmayan sayı",
-     "tarih kaynakla uyuşmuyor",
-     "ilçe kaynakta yok",
-     "yeni özel ad"
-    ],
-    "degisiklikler": [
-     "baslik: Odasından → Odası'ndan",
-     "metin: görüntürcülerinin → görüntürecilerinin"
-    ],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261231-mimarlar-odasindan-falezlerdeki-mudahalenin-durdurulmasi-fe1e7.md",
-   "durum": "karantina"
-  },
-  {
-   "tarih": "2026-12-31T23:50:17+03:00",
-   "baslik": "Osmanlıspor deplasmanda Antalyaspor'u 4-3 yenerek Süper Lig'e yükseldi",
-   "kaynak": "Haber 7",
-   "kaynak_url": "https://m.haber7.com/spor/haber/1380957-macin-ardindan",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20261231-osmanlispor-deplasmanda-antalyasporu-4-3-yenerek-super-lige-9854a.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2026-12-31T23:50:39+03:00",
-   "baslik": "Tur operatörü Fun&Sun otellere ödeme vadelerini erteliyor",
-   "kaynak": "Turizm Ajansı",
-   "kaynak_url": "https://www.turizmajansi.com/haber/antalya-da-fun-sun-tedirginligi-artiyor-h75293",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": false,
-    "engeller": [
-     "kaynak karşılaştırması: rakam"
-    ],
-    "degisiklikler": [],
-    "kurallar": [
-     "spot: kesme işareti tek karaktere indirildi",
-     "metin: kesme işareti tek karaktere indirildi"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "karantina/haber/20261231-tur-operatoru-fun-sun-otellere-odeme-vadelerini-erteliyor-c3d07.md",
-   "durum": "karantina"
-  },
   {
    "tarih": "2026-12-31T23:50:47+03:00",
    "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
@@ -11187,6 +11083,99 @@
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
    "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T03:22:06+03:00",
+   "baslik": "Antalya'da 3 Ocak 2027 elektrik kesintileri uygulanacak",
+   "kaynak": "Antalya Gündem Gazetesi",
+   "kaynak_url": "https://www.antalyagundem.com.tr/antalyada-3-ocak-2027-elektrik-kesintilerinin-tam-listesi",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "yeni özel ad"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20270102-antalyada-3-ocak-2027-elektrik-kesintileri-uygulanacak-d2b5f.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2027-01-02T03:22:12+03:00",
+   "baslik": "Elektrikte 3 bin kWh yıllık tüketim sınırı yürürlüğe girdi",
+   "kaynak": "Haber Antalya",
+   "kaynak_url": "https://www.haberantalya.com/elektrik-faturasinda-3-bin-kwh-siniri-basladi/535895",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [
+     "metin: Siniri → Sınırı"
+    ],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20270101-elektrikte-3-bin-kwh-yillik-tuketim-siniri-yururluge-girdi-fd6b8.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "bb473d07844d11d0",
+    "puan": 7,
+    "gerekce": "Elektrik ölçüm ve değer sınırlarını simgeleyen uygun bir görsel.",
+    "gorunen": "Analog voltmetre ölçüm cihazı kadranı",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2027-01-02T03:22:30+03:00",
+   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
+   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T03:22:30+03:00",
+   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
+   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T03:22:30+03:00",
+   "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
+   "dosya": "20261224-muratpasa-belediyesinden-engelsiz-kafede-yeni-yil-bulusmasi-b4dc0.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T03:22:30+03:00",
+   "baslik": "Serik'te dereye düşen Murat Çakar'ı arama çalışmaları 12'nci gününde",
+   "dosya": "20261224-serikte-dereye-dusen-murat-cakari-arama-calismalari-12nci-92e5d.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T03:22:30+03:00",
+   "baslik": "Yeni Parti Konyaaltı İlçe Başkanı Gündüz'den üyelik çağrısı",
+   "dosya": "20261224-yeni-parti-konyaalti-ilce-baskani-gunduzden-uyelik-cagrisi-7f7a4.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T03:22:30+03:00",
+   "baslik": "Alanya Üniversitesi YÖK raporuna göre uluslararası değişimde birinci",
+   "dosya": "20261225-alanya-universitesi-yok-raporuna-gore-uluslararasi-degisimde-1359d.md",
+   "deneme": 3,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "iptal"
   }
  ]
 }
