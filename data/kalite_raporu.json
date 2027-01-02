@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-23T10:37:31+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 3,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 3
-  },
-  {
    "tarih": "2026-12-23T11:07:40+03:00",
    "surum": "k1/b2",
    "yayinlanan": 3,
@@ -6891,114 +6878,24 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": null,
    "islenen": 7
+  },
+  {
+   "tarih": "2027-01-02T22:23:50+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 2,
+   "gec_yayinlanan": 0,
+   "karantina": 1,
+   "gorsel_yok": 1,
+   "iptal": 0,
+   "kaynak": {
+    "pixabay": 2
+   },
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": 8.5,
+   "islenen": 10
   }
  ],
  "haberler": [
-  {
-   "tarih": "2027-01-01T18:52:02+03:00",
-   "baslik": "Alanya'da baba oğul kavgasında oğul satırla saldırdı, baba tabancayla vurdu",
-   "dosya": "20261225-alanyada-baba-ogul-kavgasinda-ogul-satirla-saldirdi-baba-fdb6c.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2027-01-01T18:52:02+03:00",
-   "baslik": "Alanya'da eşi tarafından eve kilitlenen anne ve bebek kurtarıldı",
-   "dosya": "20261225-alanyada-esi-tarafindan-eve-kilitlenen-anne-ve-bebek-dbaa3.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2027-01-01T18:52:02+03:00",
-   "baslik": "Alanya'da evsiz vatandaşlar için kış dönemi barınma çalışması başlatıldı",
-   "dosya": "20261225-alanyada-evsiz-vatandaslar-icin-kis-donemi-barinma-calismasi-527b9.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2027-01-01T18:52:02+03:00",
-   "baslik": "Alanya'da öğrenciler arasında solunum yolu hastalıkları endişesi",
-   "dosya": "20261225-alanyada-ogrenciler-arasinda-solunum-yolu-hastaliklari-5aa2d.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2027-01-01T18:52:02+03:00",
-   "baslik": "Antalya'da 29 yıl insülin kullanan hasta pankreas nakliyle sağlığına kavuştu",
-   "dosya": "20261225-antalyada-29-yil-insulin-kullanan-hasta-pankreas-nakliyle-eca3b.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2027-01-01T19:04:14+03:00",
-   "baslik": "Kumluca'da Türk müziği topluluğu yeni yılı konserle karşıladı",
-   "kaynak": "Batı Antalya Haber",
-   "kaynak_url": "https://www.batiantalya.com.tr/kumlucada-yeni-yila-turkulerle-merhaba",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [
-     "baslik: Müziği → müziği",
-     "baslik: Topluluğu → topluluğu"
-    ],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20270101-kumlucada-turk-muzigi-toplulugu-yeni-yili-konserle-karsiladi-25235.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2027-01-01T19:05:06+03:00",
-   "baslik": "Kekova batığı BBC'nin 2026 bilimsel keşifler listesinde ilk sırada",
-   "kaynak": "TRT Haber",
-   "kaynak_url": "https://www.trthaber.com/haber/kultur-sanat/kekova-batigi-bbcnin-2026-bilimsel-kesifler-listesinde-zirvede-968782.html",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20270101-kekova-batigi-bbcnin-2026-bilimsel-kesifler-listesinde-ilk-53ff4.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2027-01-01T19:06:08+03:00",
-   "baslik": "Antalya'da bir bayiden engelli bireyler için askıda bilet uygulaması",
-   "dosya": "20261225-antalyada-bir-bayiden-engelli-bireyler-icin-askida-bilet-21af6.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2027-01-01T19:06:08+03:00",
-   "baslik": "Antalya'da kilisede Noel ayini düzenlendi",
-   "dosya": "20261225-antalyada-kilisede-noel-ayini-duzenlendi-ea00c.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2027-01-01T19:06:08+03:00",
-   "baslik": "Eminevim, Antalya'daki yedinci şubesini Serik'te açtı",
-   "dosya": "20261225-eminevim-antalyadaki-yedinci-subesini-serikte-acti-da1f4.md",
-   "deneme": 1,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2027-01-01T19:06:08+03:00",
    "baslik": "Gazipaşa Belediye Başkanı Yılmaz CHP Çalıştayı'na katıldı",
@@ -10980,6 +10877,141 @@
    "baslik": "Alanya'da Anavatan Partisi teşkilatı topluca istifa etti",
    "dosya": "20261225-alanyada-anavatan-partisi-teskilati-topluca-istifa-etti-71644.md",
    "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T22:24:30+03:00",
+   "baslik": "Antalya'da 7 ilçe için elektrik kesintisi uyarısı",
+   "kaynak": "Çağdaş Burdur Gazetesi",
+   "kaynak_url": "https://www.cagdasburdur.com/antalyada-3-ocak-elektrik-kesintisi-7-ilcede-elektrikler-kesilecek",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20270102-antalyada-7-ilce-icin-elektrik-kesintisi-uyarisi-3c20a.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "188aca54d1ea566d",
+    "puan": 7,
+    "gerekce": "Dağıtım şebekesini ve trafo yapısını net şekilde gösterdiği için kesinti haberiyle uyumludur.",
+    "gorunen": "Ahşap elektrik direği üzerinde trafo ve enerji hatları",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2027-01-02T22:25:47+03:00",
+   "baslik": "Antalyaspor deplasmanda Batman Petrolspor'a 3-2 mağlup oldu",
+   "kaynak": "Batman Pusula Gazetesi",
+   "kaynak_url": "https://www.batmanpusula.com/901de-metehan-atti-ilk-yari-36-puanla-bitti-petrolspor-puan-durumunda-kacinci-siradaki-mac-ne-zaman",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "bekleyen/haber/20270102-antalyaspor-deplasmanda-batman-petrolspora-3-2-maglup-oldu-9aa7e.md",
+   "durum": "gorsel_bekliyor",
+   "gorsel": {
+    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
+   }
+  },
+  {
+   "tarih": "2027-01-02T22:27:30+03:00",
+   "baslik": "Antalya'da işletmeler için 2027 yılı geç ödeme faiz oranı yüzde 41 oldu",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-isletmeleri-ilgilendiren-karar-gec-odemeye-yuzde-41-faiz",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": false,
+    "engeller": [
+     "yeni özel ad"
+    ],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "karantina/haber/20270102-antalyada-isletmeler-icin-2027-yili-gec-odeme-faiz-orani-439c0.md",
+   "durum": "karantina"
+  },
+  {
+   "tarih": "2027-01-02T22:28:35+03:00",
+   "baslik": "Antalya'da 2026 yılının ilk 10 ayında 60 bin 98 konut satıldı",
+   "kaynak": "Antalya Ekspres",
+   "kaynak_url": "https://www.antalyaekspres.com.tr/antalyada-konut-satislari-geriledi-1",
+   "ajans_kaynakli": false,
+   "kalite": {
+    "gecti": true,
+    "engeller": [],
+    "degisiklikler": [],
+    "kurallar": [],
+    "editor": "yapıldı"
+   },
+   "dosya": "20270102-antalyada-2026-yilinin-ilk-10-ayinda-60-bin-98-konut-satildi-f2db7.md",
+   "durum": "yayinlandi",
+   "gorsel": {
+    "id": "ca4fbb072dac36a9",
+    "puan": 10,
+    "gerekce": "Antalya'da konut satış verileri haberi için falez kenarındaki lüks konutları birebir gösteren mükemmel bir görsel.",
+    "gorunen": "Antalya'da falezler kenarındaki konutlar ve park",
+    "taninir_yuz": false,
+    "cekim_yili": "",
+    "yerel_esleme": null
+   }
+  },
+  {
+   "tarih": "2027-01-02T22:29:08+03:00",
+   "baslik": "Alanya'da baba oğul kavgasında oğul satırla saldırdı, baba tabancayla vurdu",
+   "dosya": "20261225-alanyada-baba-ogul-kavgasinda-ogul-satirla-saldirdi-baba-fdb6c.md",
+   "deneme": 2,
+   "sonuc": "adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "bekliyor (sonraki deneme 00:36)"
+  },
+  {
+   "tarih": "2027-01-02T22:29:08+03:00",
+   "baslik": "Alanya'da evsiz vatandaşlar için kış dönemi barınma çalışması başlatıldı",
+   "dosya": "20261225-alanyada-evsiz-vatandaslar-icin-kis-donemi-barinma-calismasi-527b9.md",
+   "deneme": 3,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T22:29:08+03:00",
+   "baslik": "Antalya'da 29 yıl insülin kullanan hasta pankreas nakliyle sağlığına kavuştu",
+   "dosya": "20261225-antalyada-29-yil-insulin-kullanan-hasta-pankreas-nakliyle-eca3b.md",
+   "deneme": 2,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T22:29:08+03:00",
+   "baslik": "Antalya'da bir bayiden engelli bireyler için askıda bilet uygulaması",
+   "dosya": "20261225-antalyada-bir-bayiden-engelli-bireyler-icin-askida-bilet-21af6.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T22:29:08+03:00",
+   "baslik": "Antalya'da kilisede Noel ayini düzenlendi",
+   "dosya": "20261225-antalyada-kilisede-noel-ayini-duzenlendi-ea00c.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T22:29:08+03:00",
+   "baslik": "Eminevim, Antalya'daki yedinci şubesini Serik'te açtı",
+   "dosya": "20261225-eminevim-antalyadaki-yedinci-subesini-serikte-acti-da1f4.md",
+   "deneme": 3,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
   }
