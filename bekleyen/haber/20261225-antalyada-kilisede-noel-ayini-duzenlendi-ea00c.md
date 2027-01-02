@@ -41,7 +41,7 @@ kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-kil
 bekleme:
   ilk: '2026-12-25T13:36:13+03:00'
   deneme: 0
-  sonraki: '2027-01-02T07:07:12+03:00'
+  sonraki: '2027-01-02T08:07:45+03:00'
   brief:
     ana_konu: Nikolaus Kirche Kilisesi'nde düzenlenen Noel ayini
     olmasi_gereken:
@@ -62,7 +62,7 @@ bekleme:
     - kilisede mum
     tarihi_haber: false
     hassas: true
-  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798194068
 ---
 Antalya'nın Muratpaşa ilçesinde Noel dolayısıyla ayin düzenlendi. Haşim İşcan Mahallesi'ndeki Nikolaus Kirche Kilisesi'nde yapılan ayine, farklı milliyetlerden insanlar katıldı. Ayinde ilahiler ve İncil'den bölümler okundu, mum yakılarak dua edildi. Katolik cemaati temsilcilerinin yanı sıra turistlerin de katıldığı ayin dolayısıyla kilisenin içi Noel süsleriyle donatıldı. Ayin sonunda katılımcılar, birbirlerinin Noel'ini kutladı.
