@@ -42,7 +42,7 @@ kaynak_url: https://www.yenialanya.com/manavgat-belediyesi-5-ticari-isletmeyi-ih
 bekleme:
   ilk: '2026-12-25T21:38:42+03:00'
   deneme: 0
-  sonraki: '2026-12-25T23:38:42+03:00'
+  sonraki: '2027-01-02T06:47:27+03:00'
   brief:
     ana_konu: Manavgat Belediyesi ticari işletme kiralama ihalesi düzenliyor.
     olmasi_gereken:

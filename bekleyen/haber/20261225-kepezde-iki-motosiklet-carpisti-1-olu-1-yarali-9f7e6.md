@@ -43,7 +43,7 @@ kaynak_url: https://www.gunhaber.com.tr/haber/antalya-da-iki-motosikletli-carpis
 bekleme:
   ilk: '2026-12-25T13:35:36+03:00'
   deneme: 0
-  sonraki: '2026-12-25T15:35:36+03:00'
+  sonraki: '2027-01-02T06:47:27+03:00'
   brief:
     ana_konu: Kepez'de iki motosikletin çarpıştığı kazada bir sürücü yaşamını yitirdi, diğeri yaralandı.
     olmasi_gereken:
