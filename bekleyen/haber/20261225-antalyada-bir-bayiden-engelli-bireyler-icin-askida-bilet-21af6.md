@@ -41,7 +41,7 @@ kaynak_url: https://www.yenialanya.com/antalyada-engelli-bireyler-icin-askida-pi
 bekleme:
   ilk: '2026-12-25T21:06:41+03:00'
   deneme: 0
-  sonraki: '2027-01-02T04:37:21+03:00'
+  sonraki: '2027-01-02T05:37:05+03:00'
   brief:
     ana_konu: Muratpaşa'da bir Milli Piyango bayisinde engelliler için askıda bilet uygulaması başlatılması
     olmasi_gereken:
@@ -61,7 +61,7 @@ bekleme:
     - piyango bileti
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
+  son_sonuc: 'geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)'
   kaynak_ts: 1798220760
 ---
 Muratpaşa'da bir Millî Piyango bayisi, yılbaşı çekilişi öncesinde engelli bireyler için askıda bilet uygulaması başlattı.
