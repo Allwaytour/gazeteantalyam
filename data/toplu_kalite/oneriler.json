@@ -294465,7 +294465,7 @@
   },
   "20261224-chp-alanya-ilce-orgutu-son-yonetim-kurulu-toplantisini-001b6.md": {
    "surum": "t2",
-   "tarih": "2027-01-02T03:04:19+03:00",
+   "tarih": "2027-01-02T07:22:40+03:00",
    "baslik": "CHP Alanya ilçe örgütü son yönetim kurulu toplantısını gerçekleştirdi",
    "durum": "bekliyor",
    "metin": {},
@@ -294482,12 +294482,12 @@
      "kredi": "",
      "kaynak": "b2",
      "kaynak_karari": "b2 kurallarıyla seçilmiş",
-     "puan": 3,
-     "gerekce": "Görsel, CHP Alanya ilçe örgütü toplantısını temsil etmekten uzak, sadece genel bir toplantı masası gösteren yetersiz bir stok fotoğraftır.",
-     "gorunen": "Boş bir toplantı masası ve etrafında beyaz sandalyeler.",
+     "puan": 4,
+     "gerekce": "Haberdeki özel parti örgütü toplantısını göstermiyor, sadece genel bir toplantı masası ortamı sunuyor.",
+     "gorunen": "Toplantı masası ve beyaz sandalyeler",
      "ihlaller": [],
      "taninir_yuz": false,
-     "neden": "puan 3 < 7"
+     "neden": "puan 4 < 7"
     }
    },
    "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
@@ -296363,20 +296363,465 @@
    "grup_nedeni": [
     "görsel değişiyor"
    ]
+  },
+  "20270102-antalya-basketbol-liglerinde-307-takim-ve-2-bin-674-sporcu-c69c1.md": {
+   "surum": "t2",
+   "tarih": "2027-01-02T07:22:39+03:00",
+   "baslik": "Antalya basketbol liglerinde 307 takım ve 2 bin 674 sporcu mücadele ediyor",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/51fc6b5829942bc6.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Görsel Antalya'daki yerel ligleri veya somut haberi yansıtmıyor, sadece genel bir basketbol potası içeriyor.",
+     "gorunen": "Yıldız izleme efektli arka plan önünde konumlandırılmış basketbol potası",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7; kesin ret: spor dalı doğrulanamadı"
+    },
+    "brief": {
+     "ana_konu": "Antalya'daki yerel basketbol liglerinde çok sayıda takım ve sporcunun mücadele etmesi ve hakem kursu açılması",
+     "olmasi_gereken": [
+      "basketbol sahası",
+      "basketbol topu",
+      "basketbol maçı"
+     ],
+     "varliklar": [
+      {
+       "ad": "Antalya Basketbol İl Temsilciliği",
+       "tur": "kurum"
+      }
+     ],
+     "kacinilacaklar": [
+      "futbol sahası",
+      "tenis kortu"
+     ],
+     "sorgular_en": [
+      "basketball game indoor court",
+      "basketball players match"
+     ],
+     "sorgular_tr": [
+      "basketbol maçı",
+      "basketbol salonu"
+     ],
+     "tarihi_haber": false,
+     "hassas": false
+    },
+    "reddedilen": [
+     {
+      "id": "d8e65b6b346345cc",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g609014a3c424d93fae6534c82892c75fc5ea67e66954f30206ecb9c7271e728be5e5d471363f6d45dabc005d1e87c73f4554864cc492ed0a5b5d1d867d4f858f_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261225-antalya-genclik-spor-pizza-bull)"
+     },
+     {
+      "id": "b4720ce8db477b91",
+      "kaynak": "commons",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/8336Poblacion%2C_Baliuag%2C_Bulacan_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "e71d4838d0f363e4",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gcc862d6934cc4c05308cbf2be25b22da49ce60a48fba465b27dba5891f4b8b3538ca2cc28e610a03737b10b957bcbf6d_640.jpg",
+      "neden": "teknik ret: yatay haber kadrajına uygun değil"
+     },
+     {
+      "id": "7c47acf79b348904",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g4537f5238e4cca16553953ee0ac4415d4af5ff84d5ef098127aeac42c9fdaa73e5cede548d08db26e59c2875f7bbe7ed7a2331baabfb369cc56b390b71da861f_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "8ab72a76aea2faba",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gc8f13c8ac32f55b978ddbbb673ade9f72f89da9c52abcf390d61d5a88b788ccd00b1037a58bd62e0196d5849c82ff703706854482d931959e31ac34cd3ae77cf_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261226-antalya-genclik-spor-pizza-bull)"
+     },
+     {
+      "id": "baeb81378e0b0b9b",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g74833ac77073b6550f87e6c42d340ffed364b92c0a23f51b12443f8109b3c15fd770c002f5cd5538060977d5a7c82e3e5d6a9b4c8995c6365afc125006f77205_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "e361e9c07d5fc937",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g9f7fee4459f466e77e0592dcf52c01a658c3200f04bc714f1e03a296d2c8066a8c57716d9fcead6df3dfca0e76e4b549_640.jpg",
+      "neden": "bu haber için önceki denemede reddedildi"
+     },
+     {
+      "id": "7c412f03b536cb43",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g895656dd9b1b75d02f90de8e923e476ae4bbb41441ba97b2705e275f4fa3bbff09276d5f5f332e40ceba5cc01ff27b2a90e4e10065e7be6a78eda35a43b05fe2_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261222-antalya-genclik-spor-pizza-bull)"
+     },
+     {
+      "id": "51fc6b5829942bc6",
+      "kaynak": "pixabay",
+      "puan": 7,
+      "gerekce": "Haber metnindeki genel lig yoğunluğuyla doğrudan eşleşmese de branş nesnesini net gösteriyor.",
+      "url": "https://pixabay.com/get/g08a819b93d820cfdb71500cb065ff8bb3eb4121e57b9eae1679c999b467cb644e6182025d74244209358303c411ea60e69503e7fc78560dc5b9bcce9c13003be_640.jpg",
+      "neden": "kesin ret: spor fotoğrafında çelişki"
+     },
+     {
+      "id": "136b487d4df5da81",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Genel basketbol maçı görseli, yerel ligler haberiyle dolaylı olarak ilgilidir.",
+      "url": "https://pixabay.com/get/g44ffbba9da1ec6ffc08bff9cac10e7b85155c1f3bfd60dbc554c92208b041e146f961aacfd1f96ae8e1c78583159198491e92ae6ffb76554456fb9da332b3002_640.jpg",
+      "neden": "puan 4 < 7; kesin ret: takım ve oyuncu içermeyen fotoğraf doğrulanamadı"
+     },
+     {
+      "id": "79e1f185b5bba5bc",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Genel engelli basketbolu maçı, Antalya'daki genel yerel ligler haberiyle dolaylı ilişkilidir.",
+      "url": "https://pixabay.com/get/gbc8bbbb6f65153220185fc4dcb782c115d9cacfb4470fcbfcf6f2c1535a946c5a7a5209b32cf9c222aa7de2d84aa2286_640.jpg",
+      "neden": "puan 4 < 7; kesin ret: takım ve oyuncu içermeyen fotoğraf doğrulanamadı"
+     },
+     {
+      "id": "61bf4f5432cd7fc7",
+      "kaynak": "pixabay",
+      "puan": 0,
+      "gerekce": "Haberle ve basketbol branşıyla doğrudan hiçbir ilgisi bulunmamaktadır.",
+      "url": "https://pixabay.com/get/gf2ccdb92d59e70aabdc1fbd5db86ff9bd72e9c23f8d2e3618034023406f4d42720930014831854321ed603206d4968c19b6352a2799b869c8fde1a0b97562674_640.jpg",
+      "neden": "puan 0 < 7; kesin ret: spor dalı doğrulanamadı"
+     }
+    ],
+    "notlar": [
+     "Commons 'basketbol topu': 10 dosya izin filtresinde elendi",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "6616c00633c9d880",
+     "yerel_url": "/images/haber-gorsel/6616c00633c9d880.jpg",
+     "kaynak": "pixabay",
+     "puan": 7,
+     "gerekce": "İnsansız ve işaretsiz basketbol branş nesnesi, kurala uygun olarak 7 puan aldı.",
+     "gorunen": "Açık havada mavi gökyüzü fonunda basketbol potası ve filesi",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g8bff4a0bd074f3304cb050a0abbb94cbd3f2510ba76fb2522fea8bb5cd2475b7fb885bc9eca2cc55912c41190c200a1daed7e390b4d3430a39e573c675239cf1_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/6616c00633c9d880.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "Açık havada mavi gökyüzü fonunda basketbol potası ve filesi",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 7/10: İnsansız ve işaretsiz basketbol branş nesnesi, kurala uygun olarak 7 puan aldı.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "ba8f4fa39164",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 7,
+      "esik": 7,
+      "gerekce": "İnsansız ve işaretsiz basketbol branş nesnesi, kurala uygun olarak 7 puan aldı.",
+      "tarih": "2027-01-02T07:22:53+03:00"
+     },
+     "kimlik": "6616c00633c9d880",
+     "phash": "f6fe6919a427b006",
+     "konum": "50% 50%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor"
+   ]
+  },
+  "20270101-elektrikte-3-bin-kwh-yillik-tuketim-siniri-yururluge-girdi-fd6b8.md": {
+   "surum": "t2",
+   "tarih": "2027-01-02T07:22:40+03:00",
+   "baslik": "Elektrikte 3 bin kWh yıllık tüketim sınırı yürürlüğe girdi",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": false,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/bb473d07844d11d0.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 4,
+     "gerekce": "Haber elektrik tüketim sınırıyla ilgili ancak görsel genel bir voltmetre ve kategori düzeyinde ilişki sunuyor.",
+     "gorunen": "ST-670 model analog voltmetre göstergesi",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 4 < 7"
+    }
+   },
+   "bekliyor": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "degisiklik_var": false,
+   "grup": "bekliyor",
+   "grup_nedeni": []
+  },
+  "20261225-alanyada-esi-tarafindan-eve-kilitlenen-anne-ve-bebek-dbaa3.md": {
+   "surum": "t2",
+   "tarih": "2027-01-02T07:22:40+03:00",
+   "baslik": "Alanya'da eşi tarafından eve kilitlenen anne ve bebek kurtarıldı",
+   "durum": "bekliyor",
+   "metin": {},
+   "metin_mekanik": true,
+   "metin_degisiklikleri": [],
+   "engeller": [],
+   "reddedilen_duzeltmeler": [],
+   "notlar": [],
+   "hassas": true,
+   "gorsel": {
+    "once": {
+     "url": "/images/haber-gorsel/bb7ef55739d55afd.jpg",
+     "tur": "stok",
+     "kredi": "",
+     "kaynak": "b2",
+     "kaynak_karari": "b2 kurallarıyla seçilmiş",
+     "puan": 5,
+     "gerekce": "Olayı doğrudan göstermiyor ancak haberde geçen itfaiye ekibini temsil eden genel bir görsel niteliğinde.",
+     "gorunen": "İtfaiye üniformalı personel ve ellerinde eldivenler",
+     "ihlaller": [],
+     "taninir_yuz": false,
+     "neden": "puan 5 < 7"
+    },
+    "brief": {
+     "ana_konu": "Alanya'da evde mahsur kalan anne ve bebeğin itfaiye tarafından kurtarılması",
+     "olmasi_gereken": [
+      "itfaiye merdiveni",
+      "balkon",
+      "jandarma aracı"
+     ],
+     "varliklar": [
+      {
+       "ad": "Alanya",
+       "tur": "mekan"
+      },
+      {
+       "ad": "Avsallar",
+       "tur": "mekan"
+      }
+     ],
+     "kacinilacaklar": [
+      "yangın alevi",
+      "ambulans sedyesi"
+     ],
+     "sorgular_en": [
+      "firefighter balcony rescue",
+      "apartment balcony rescue"
+     ],
+     "sorgular_tr": [
+      "itfaiye balkondan kurtarma",
+      "Alanya itfaiye"
+     ],
+     "tarihi_haber": false,
+     "hassas": true
+    },
+    "reddedilen": [
+     {
+      "id": "809b64283c7fdcbc",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g6eea6cdad8066c3233f10fda530d54672bc471123f2286df73fac9c6fb0bdb73afec02d6a76860df8f98d2719d70a76757bc949dcdcd75601a3f826ec416f061_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261222-alanya-yabanciya-konut-satisind)"
+     },
+     {
+      "id": "49b3c689112ab5d7",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gbb1c04880ff62785aa22ba5e987648d34dd8d27e613136812ad42e24f5f4bd440c5d8c8558c079af0795a8888dde1d8e0488b60639d25bf84f62290bb9048b7f_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261121-alanya-kestelde-daire-yangini-c)"
+     },
+     {
+      "id": "21d45670919ea58a",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g0e1bcab4848cf8ec9e430135cf2028abe73943c65f95432b0b573e0c8fcd6d2e22090671a9c53248102d7d76df5a5f17_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261115-kepezde-6-katli-apartmanin-bodr)"
+     },
+     {
+      "id": "05f6d9619bf48d4f",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g83d9908f7b17d42b44801b579ca32c2b29f57b237058df02894d0548478a027cbcc794495bc1ba7e2d68394099b0c41840be15c0bfcf33bd860ad68e20657a14_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261231-antalya-buyuksehir-belediyesi-1)"
+     },
+     {
+      "id": "b9fd6aee56c6b3e9",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/g602f5d9295dd9e77d70e216df9d9f90d3c8ee59573f9f2c9e515c4811128a86215ee73e7859428caf7c765f5ad84deaadf27430f2a1c36afc788b2cec65b5746_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261221-sur-yapi-magdurlarindan-busra-o)"
+     },
+     {
+      "id": "8031a4cd92c04a09",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gebad857dbc44c4a03aca4bb30d9f9844af685d9a68cf8aac6d73311557d950a6811a49a8eae0df246c6db0786191c73aea1ad9162548bb5e09ab1632e5b08f14_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261207-antalyada-orman-yangini-mangal-)"
+     },
+     {
+      "id": "785c486edf918135",
+      "kaynak": "pixabay",
+      "puan": null,
+      "gerekce": null,
+      "url": "https://pixabay.com/get/gb293d3afb760d01079393c15c8137ffb99670926055cecf92619b23d0ea5754efda23bb501c2ca6ab4aee90cb85e9ed1a73d3948c0a01088ff2b80557817ee67_640.jpg",
+      "neden": "aynı görsel son 60 günde kullanıldı (20261203-alanyadaki-toki-projesinde-konu)"
+     },
+     {
+      "id": "13eeee20cb8f3d60",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Olayla ilgisi olmayan bir helikopteri gösteriyor, evde mahsur kalma durumuyla uyuşmuyor.",
+      "url": "https://pixabay.com/get/g9a417f7b0734b3729adb22c038d656176faab54787612a8643607b79468389b03bb5f6c96593d19c67db56dcfacac60bcece1be3f968b35b0136cb35c6ff57c2_640.jpg",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "5cc9afc2ef30692c",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haberde yangın alevi bulunmaması istendiği ve olay asayiş/mahsur kalma olduğu için uygun değil.",
+      "url": "https://pixabay.com/get/g6415cb8b8f3e76ab4ad78d3af59dfdf9355aa21c36a5e600c396233e3c84b7a9b1f6e998d517b3c9bd4647b464913ac5dd1b87d6ea72d8b18de28290463297ff_640.jpg",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "4b317d17d747c34b",
+      "kaynak": "pixabay",
+      "puan": 4,
+      "gerekce": "Yalnızca kategori düzeyinde bir ev/balkon görüntüsü sunuyor, itfaiye ve kurtarma öğesi yok.",
+      "url": "https://pixabay.com/get/g300e5dd4f3cb51f07e82dab5657945ea8f05dcb0f873a43ac8b22726bc61b000acb08d6dde2ea31c85c28c08be596ab83b1659ccafe8d21e388721aa6e5cbae2_640.jpg",
+      "neden": "puan 4 < 7"
+     },
+     {
+      "id": "30d759f8fe8803c9",
+      "kaynak": "pixabay",
+      "puan": 2,
+      "gerekce": "Haberin konusuyla doğrudan bir ilişkisi bulunmuyor, alakasız bir stok fotoğraf.",
+      "url": "https://pixabay.com/get/gf1bb376e33e56433ec7e6edd0fcf636c2d9eac7e1f9f7788eb2506209004a85a1ca05504b788d8407d770804679cb7987d1d109e387cba85a82deeed38b9a8be_640.jpg",
+      "neden": "puan 2 < 7"
+     },
+     {
+      "id": "497ec23bd8d67cda",
+      "kaynak": "pixabay",
+      "puan": 1,
+      "gerekce": "Büyük bir yangın felaketini gösteriyor; evde kilitli kalma vakasıyla bağdaşmıyor.",
+      "url": "https://pixabay.com/get/gc7b76d59ebcb912a969ad7f8355663215d378a73497ebacb0551035ee0cbec3b3738d12fe82bdbdb50acc514f444c949_640.jpg",
+      "neden": "puan 1 < 7"
+     }
+    ],
+    "notlar": [
+     "Alanya Belediyesi sayfası aynı haber değil (benzerlik %16)",
+     "Alanya Belediyesi sayfası aynı haber değil (benzerlik %16)",
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %16)",
+     "Antalya Büyükşehir Belediyesi sayfası aynı haber değil (benzerlik %22)",
+     "commons arama hatası (ValueError)",
+     "commons arama hatası (ValueError)"
+    ],
+    "karar": "yenilendi",
+    "sonra": {
+     "id": "bd9660db29d7a9ed",
+     "yerel_url": "/images/haber-gorsel/bd9660db29d7a9ed.jpg",
+     "kaynak": "pixabay",
+     "puan": 8,
+     "gerekce": "İtfaiye merdiveni ve balkon ilişkisini net şekilde göstererek haberi başarıyla destekliyor.",
+     "gorunen": "İtfaiye merdiveni ve balkondan kurtarma operasyonu",
+     "taninir_yuz": false,
+     "cekim_yili": "",
+     "yerel_esleme": null,
+     "onizleme": "https://pixabay.com/get/g5f18e6aab57c137dd80e297d245384c1bf029630b23f6fe0f0512f3ce48aadb2aa1e93617e37631efe54f515ba678501fb0b8867a38f40d9be423f16a1d5397a_640.jpg"
+    },
+    "secim": {
+     "tur": "stok",
+     "gorsel": "/images/haber-gorsel/bd9660db29d7a9ed.jpg",
+     "gorsel_kredi": "",
+     "durum": "onaylandi",
+     "gosterilen": "İtfaiye merdiveni ve balkondan kurtarma operasyonu",
+     "aciklama": "",
+     "fotografci": "",
+     "kaynak_sayfa": "",
+     "gerekce": "Görsel puanı 8/10: İtfaiye merdiveni ve balkon ilişkisini net şekilde göstererek haberi başarıyla destekliyor.",
+     "hat": "b2",
+     "surum": "b2",
+     "arama_surum": "antalya-4",
+     "konu_imza": "7734e99ea360",
+     "kontrol": {
+      "yapildi": true,
+      "sonuc": "uygun",
+      "puan": 8,
+      "esik": 7,
+      "gerekce": "İtfaiye merdiveni ve balkon ilişkisini net şekilde göstererek haberi başarıyla destekliyor.",
+      "tarih": "2027-01-02T07:24:20+03:00"
+     },
+     "kimlik": "bd9660db29d7a9ed",
+     "phash": "e8b76cad4ca23e28",
+     "konum": "50% 25%"
+    }
+   },
+   "degisiklik_var": true,
+   "grup": "tek",
+   "grup_nedeni": [
+    "görsel değişiyor",
+    "ölüm/suç/intihar/çocuk haberi"
+   ]
   }
  },
  "ozet": {
-  "guncelleme": "2027-01-02T03:04:37+03:00",
-  "islenen": 2502,
+  "guncelleme": "2027-01-02T07:24:30+03:00",
+  "islenen": 2505,
   "toplu_grup": 479,
-  "tek_tek_grup": 2022,
-  "degisiklik_yok": 1,
-  "gorsel_yenilenen": 875,
+  "tek_tek_grup": 2024,
+  "degisiklik_yok": 2,
+  "gorsel_yenilenen": 877,
   "yayindan_kaldirilacak": 1067,
   "gorsel_korunan": 559,
   "karantina_onerisi": 24,
   "adres_degisen": 457,
-  "bekleyen": 1,
+  "bekleyen": 2,
   "uygulanan": 1
  }
 }
