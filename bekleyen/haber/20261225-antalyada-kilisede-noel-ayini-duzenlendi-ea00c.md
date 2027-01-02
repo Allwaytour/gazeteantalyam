@@ -41,7 +41,7 @@ kaynak_url: https://yerel-haberler.haberturk.com/antalya-haberleri/antalyada-kil
 bekleme:
   ilk: '2026-12-25T13:36:13+03:00'
   deneme: 0
-  sonraki: '2027-01-02T20:09:33+03:00'
+  sonraki: '2027-01-02T20:55:36+03:00'
   brief:
     ana_konu: Nikolaus Kirche Kilisesi'nde düzenlenen Noel ayini
     olmasi_gereken:
