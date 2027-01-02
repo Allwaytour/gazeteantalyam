@@ -43,7 +43,7 @@ kaynak_url: https://www.akdenizmanset.com.tr/durmazdan-organik-uretim-vurgusu-ye
 bekleme:
   ilk: '2026-12-25T19:37:44+03:00'
   deneme: 0
-  sonraki: '2027-01-02T06:47:27+03:00'
+  sonraki: '2027-01-02T21:09:38+03:00'
   brief:
     ana_konu: HÜDA PAR Antalya İl Başkanı Muhammet Şerif Durmaz'ın tarım firması ziyareti
     olmasi_gereken:

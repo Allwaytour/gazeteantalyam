@@ -1,19 +1,6 @@
 {
  "turlar": [
   {
-   "tarih": "2026-12-23T09:07:18+03:00",
-   "surum": "k1/b2",
-   "yayinlanan": 0,
-   "gec_yayinlanan": 0,
-   "karantina": 0,
-   "gorsel_yok": 0,
-   "iptal": 0,
-   "kaynak": {},
-   "ajans_kaynakli": [],
-   "ort_gorsel_puani": null,
-   "islenen": 0
-  },
-  {
    "tarih": "2026-12-23T09:37:19+03:00",
    "surum": "k1/b2",
    "yayinlanan": 0,
@@ -6893,121 +6880,22 @@
    "ajans_kaynakli": [],
    "ort_gorsel_puani": 7.0,
    "islenen": 9
+  },
+  {
+   "tarih": "2027-01-02T20:24:31+03:00",
+   "surum": "k1/b2",
+   "yayinlanan": 0,
+   "gec_yayinlanan": 0,
+   "karantina": 0,
+   "gorsel_yok": 0,
+   "iptal": 0,
+   "kaynak": {},
+   "ajans_kaynakli": [],
+   "ort_gorsel_puani": null,
+   "islenen": 6
   }
  ],
  "haberler": [
-  {
-   "tarih": "2027-01-01T17:21:16+03:00",
-   "baslik": "Alanya'da tatilcilerin yüzde 18'i tekne turlarını tercih etti",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/ne-hamam-ne-safari-alanya-gelen-turistler-en-cok-buna-kostu",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20270101-alanyada-tatilcilerin-yuzde-18i-tekne-turlarini-tercih-etti-5b452.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "c1e06f407daa76ed",
-    "puan": 7,
-    "gerekce": "Haberde öne çıkan korsan temalı tekneleri ve deniz turunu doğrudan temsil ediyor.",
-    "gorunen": "Masmavi denizde demirlemiş korsan temalı tur gemisi.",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2027-01-01T17:22:31+03:00",
-   "baslik": "Galatasaray ve Alanyaspor Sefa Gülay'ı transfer etmek istiyor",
-   "kaynak": "Takvim",
-   "kaynak_url": "https://www.takvim.com.tr/spor/galatasaray/2027/01/01/galatasaraya-2-ligden-transfer-sefa-gulay",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [
-     "kaynakta bulunmayan ilçe etiketi çıkarıldı"
-    ],
-    "editor": "yapıldı"
-   },
-   "dosya": "bekleyen/haber/20270101-galatasaray-ve-alanyaspor-sefa-gulayi-transfer-etmek-istiyor-309e2.md",
-   "durum": "gorsel_bekliyor",
-   "gorsel": {
-    "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok"
-   }
-  },
-  {
-   "tarih": "2027-01-01T17:23:06+03:00",
-   "baslik": "Alanya'da ithal avokado vergisinde tonajlı sisteme geçildi",
-   "kaynak": "Gazete Alanya",
-   "kaynak_url": "https://www.gazetealanya.com/alanyada-2027ye-yeni-duzenleme-ve-zamlarla-girildi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20270101-alanyada-ithal-avokado-vergisinde-tonajli-sisteme-gecildi-7c387.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "40e4950f64bd8e8b",
-    "puan": 8,
-    "gerekce": "Avokadoyu net ve temiz bir şekilde gösterdiği için habere uygundur.",
-    "gorunen": "Bütün ve çekirdekli ortadan kesilmiş avokadolar",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2027-01-01T17:23:28+03:00",
-   "baslik": "Kumluca'da günlük işçi yevmiyesi 2 bin 250 TL oldu",
-   "kaynak": "Batı Antalya Haber",
-   "kaynak_url": "https://www.batiantalya.com.tr/kumlucada-2027-isci-ucretleri-belli-oldu-gunluk-yevmiye-2-bin-250-tlye-yukseldi",
-   "ajans_kaynakli": false,
-   "kalite": {
-    "gecti": true,
-    "engeller": [],
-    "degisiklikler": [],
-    "kurallar": [],
-    "editor": "yapıldı"
-   },
-   "dosya": "20270101-kumlucada-gunluk-isci-yevmiyesi-2-bin-250-tl-oldu-f807e.md",
-   "durum": "yayinlandi",
-   "gorsel": {
-    "id": "4d81cc5f16d2c819",
-    "puan": 8,
-    "gerekce": "Sera ortamı ve tarım işçilerini net bir şekilde gösterdiği için habere oldukça uygun.",
-    "gorunen": "Modern bir serada yeşillikler arasında çalışan işçi.",
-    "taninir_yuz": false,
-    "cekim_yili": "",
-    "yerel_esleme": null
-   }
-  },
-  {
-   "tarih": "2027-01-01T17:24:25+03:00",
-   "baslik": "Alanya'nın spor ve gençlik yatırımları için Ankara'da temas",
-   "dosya": "20261224-alanyanin-spor-ve-genclik-yatirimlari-icin-ankarada-temas-58c37.md",
-   "deneme": 3,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
-  {
-   "tarih": "2027-01-01T17:24:25+03:00",
-   "baslik": "Kepez'de 3. incir ve Çelenk Festivali başladı",
-   "dosya": "20261224-kepezde-3-incir-ve-celenk-festivali-basladi-983d4.md",
-   "deneme": 2,
-   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
-   "durum": "hata; 45 dakika sonra yeniden"
-  },
   {
    "tarih": "2027-01-01T17:24:25+03:00",
    "baslik": "Muratpaşa belediyesinden Engelsiz Kafe'de yeni yıl buluşması",
@@ -11059,6 +10947,54 @@
    "deneme": 1,
    "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
    "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T20:24:38+03:00",
+   "baslik": "Gazipaşa Belediye Başkanı Yılmaz CHP Çalıştayı'na katıldı",
+   "dosya": "20261225-gazipasa-belediye-baskani-yilmaz-chp-calistayina-katildi-0f04f.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T20:24:38+03:00",
+   "baslik": "Hüda Par il başkanı Durmaz'dan Antalya'da organik üretim ziyareti",
+   "dosya": "20261225-huda-par-il-baskani-durmazdan-antalyada-organik-uretim-e06e5.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T20:24:38+03:00",
+   "baslik": "İçişleri bakanlığından Kemer Belediye Başkanı Topaloğlu'na soruşturma izni",
+   "dosya": "20261225-icisleri-bakanligindan-kemer-belediye-baskani-topalogluna-4f725.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): adayların hepsi elendi (tekrar/indirme/kalite)",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T20:24:38+03:00",
+   "baslik": "Kepez Belediyesi Antalya Bilim Merkezi'nde Yeni Yıl Atölyeleri başlıyor",
+   "dosya": "20261225-kepez-belediyesi-antalya-bilim-merkezinde-yeni-yil-2d366.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T20:24:38+03:00",
+   "baslik": "Kepez'de iki motosiklet çarpıştı: 1 ölü, 1 yaralı",
+   "dosya": "20261225-kepezde-iki-motosiklet-carpisti-1-olu-1-yarali-9f7e6.md",
+   "deneme": 1,
+   "sonuc": "geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok",
+   "durum": "hata; 45 dakika sonra yeniden"
+  },
+  {
+   "tarih": "2027-01-02T20:24:38+03:00",
+   "baslik": "Manavgat Belediyesi 5 ticari işletmeyi açık teklif usulüyle kiraya verecek",
+   "dosya": "20261225-manavgat-belediyesi-5-ticari-isletmeyi-acik-teklif-usuluyle-a360f.md",
+   "deneme": 1,
+   "sonuc": "eşiği (7) geçen uygun görsel yok",
+   "durum": "bekliyor (sonraki deneme 03:38)"
   }
  ]
 }

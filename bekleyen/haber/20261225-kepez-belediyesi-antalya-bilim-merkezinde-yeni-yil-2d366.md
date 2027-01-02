@@ -43,7 +43,7 @@ kaynak_url: https://www.akdenizmanset.com.tr/kepezde-yeni-yil-heyecani-bilim-ve-
 bekleme:
   ilk: '2026-12-25T20:36:47+03:00'
   deneme: 0
-  sonraki: '2027-01-02T06:47:27+03:00'
+  sonraki: '2027-01-02T21:09:38+03:00'
   brief:
     ana_konu: Kepez Belediyesi Antalya Bilim Merkezi'nde düzenlenen Yeni Yıl Atölyeleri
     olmasi_gereken:

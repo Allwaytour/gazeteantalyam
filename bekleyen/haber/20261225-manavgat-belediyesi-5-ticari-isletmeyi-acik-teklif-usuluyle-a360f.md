@@ -41,8 +41,8 @@ kaynak: Yeni Alanya
 kaynak_url: https://www.yenialanya.com/manavgat-belediyesi-5-ticari-isletmeyi-ihaleyle-kiraya-verecek
 bekleme:
   ilk: '2026-12-25T21:38:42+03:00'
-  deneme: 0
-  sonraki: '2027-01-02T06:47:27+03:00'
+  deneme: 1
+  sonraki: '2026-12-26T03:38:42+03:00'
   brief:
     ana_konu: Manavgat Belediyesi ticari işletme kiralama ihalesi düzenliyor.
     olmasi_gereken:
@@ -61,7 +61,7 @@ bekleme:
     - Belediye hizmet binası
     tarihi_haber: false
     hassas: false
-  son_sonuc: 'geçici kaynak sorunu (commons): eşiği (7) geçen uygun görsel yok'
+  son_sonuc: eşiği (7) geçen uygun görsel yok
   kaynak_ts: 1798202100
 ---
 Manavgat Belediyesi, mülkiyetinde bulunan bir restoran, iki büfe, bir dükkân ve bir satış ünitesinden oluşan 5 ticari taşınmazı 30 Aralık 2026 Çarşamba günü açık teklif usulüyle kiraya verecek.
